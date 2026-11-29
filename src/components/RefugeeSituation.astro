@@ -78,6 +78,7 @@ const routes = border.routes.map((route) => {
 const detectionSources = [
   cite(ui.detectionsSource2024, border.source2024Url),
   cite(ui.detectionsSource2025, border.source2025Url),
+  cite(ui.detectionsSourceLatest, border.sourceLatestUrl),
 ];
 ---
 
@@ -192,6 +193,7 @@ const detectionSources = [
       </ul>
       <p class="oceans-source-note">{ui.detectionsNationalities}</p>
       <p class="oceans-source-note">{ui.detectionsHonesty}</p>
+      <p class="oceans-source-note">{ui.detectionsLatest}</p>
       <CitedSourceList heading={page.sourcesLabel} sources={detectionSources} />
     </div>
   </div>

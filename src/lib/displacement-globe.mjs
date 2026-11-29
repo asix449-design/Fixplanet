@@ -21,7 +21,7 @@ const HIDDEN_SOURCES = new Set([
 ]);
 
 const GAZA_CUT = {
-  en: 'On 23 September 2026, the United Nations Office for the Coordination of Humanitarian Affairs',
+  en: 'On 18 November 2026, the United Nations Office for the Coordination of Humanitarian Affairs',
   ru: 'По оценке Управления Организации Объединённых Наций по координации гуманитарных вопросов',
   pl: 'Według szacunków Biura Narodów Zjednoczonych do spraw Koordynacji Pomocy Humanitarnej',
   lv: 'Pēc Apvienoto Nāciju Organizācijas Humānās palīdzības koordinācijas biroja aplēsēm',

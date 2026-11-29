@@ -38,7 +38,7 @@ export const page: MigrationPage = {
     aria: 'Powiązane strony',
     refugees: {
       title: 'Uchodźcy i wykrycia na granicy',
-      text: 'Pięć dużych obozów na 31 sierpnia 2026 roku, pięć kart trendów z 2025 roku oraz wykrycia na zewnętrznych granicach Unii Europejskiej w 2024 i 2025 roku.',
+      text: 'Pięć dużych obozów na 31 października 2026 roku, pięć kart trendów z 2025 roku oraz wykrycia na zewnętrznych granicach Unii Europejskiej w 2024 i 2025 roku, z danymi wstępnymi za 2026 rok.',
     },
     remittances: {
       title: 'Przekazy pieniężne',

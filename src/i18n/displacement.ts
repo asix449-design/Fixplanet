@@ -270,7 +270,7 @@ const page: Record<Locale, Omit<DisplacementPage, 'places' | 'inside' | 'crises'
       },
       {
         title: 'A count of people on a date',
-        body: 'A count of people is the number in a group on a stated date. For most arrows that date is the end of 2025. The card prints the date next to each count.',
+        body: 'A count of people is the number in a group on a stated date. For most arrows that date is 30 June 2026. The card prints the date next to each count.',
       },
       {
         title: 'Displacements during a year',
@@ -379,7 +379,7 @@ const page: Record<Locale, Omit<DisplacementPage, 'places' | 'inside' | 'crises'
       },
       {
         title: 'Число людей на дату',
-        body: 'Число людей: величина группы на названную дату. У большинства стрелок дата приходится на конец 2025 года. Карточка печатает дату рядом с каждым числом.',
+        body: 'Число людей: величина группы на названную дату. У большинства стрелок это 30 июня 2026 года. Карточка печатает дату рядом с каждым числом.',
       },
       {
         title: 'Случаи перемещения за год',
@@ -488,7 +488,7 @@ const page: Record<Locale, Omit<DisplacementPage, 'places' | 'inside' | 'crises'
       },
       {
         title: 'Liczba osób na datę',
-        body: 'Liczba osób to wielkość grupy w podanym dniu. Dla większości strzałek data to koniec 2025 roku. Karta drukuje datę przy każdej liczbie.',
+        body: 'Liczba osób to wielkość grupy w podanym dniu. Dla większości strzałek data to 30 czerwca 2026 roku. Karta drukuje datę przy każdej liczbie.',
       },
       {
         title: 'Przemieszczenia w ciągu roku',
@@ -595,7 +595,7 @@ const page: Record<Locale, Omit<DisplacementPage, 'places' | 'inside' | 'crises'
       },
       {
         title: 'Cilvēku skaits datumā',
-        body: 'Cilvēku skaits ir grupas lielums nosauktajā datumā. Lielākajai daļai bultu datums ir 2025. gada beigas. Kartīte drukā datumu pie katra skaitļa.',
+        body: 'Cilvēku skaits ir grupas lielums nosauktajā datumā. Lielākajai daļai bultu datums ir 2026. gada 30. jūnijs. Kartīte drukā datumu pie katra skaitļa.',
       },
       {
         title: 'Pārvietošanās gada laikā',

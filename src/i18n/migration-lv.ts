@@ -38,7 +38,7 @@ export const page: MigrationPage = {
     aria: 'Saistītās lapas',
     refugees: {
       title: 'Bēgļi un robežu atklājumi',
-      text: 'Piecas lielas nometnes 2026. gada 31. augustā, piecas 2025. gada tendenču kartītes un atklājumi Eiropas Savienības ārējās robežās 2024. un 2025. gadā.',
+      text: 'Piecas lielas nometnes 2026. gada 31. oktobrī, piecas 2025. gada tendenču kartītes un atklājumi Eiropas Savienības ārējās robežās 2024. un 2025. gadā, ar provizoriskiem 2026. gada datiem.',
     },
     remittances: {
       title: 'Naudas pārvedumi',
