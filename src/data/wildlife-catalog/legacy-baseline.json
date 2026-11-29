@@ -4172,14 +4172,6 @@
       "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
     },
     {
-      "slug": "amur-leopard",
-      "locale": "ru",
-      "field": "what",
-      "rule": "C3",
-      "count": 1,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
       "slug": "amur-tiger",
       "locale": "ru",
       "field": "story",
@@ -4188,38 +4180,6 @@
       "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
     },
     {
-      "slug": "arabian-oryx",
-      "locale": "ru",
-      "field": "hook",
-      "rule": "C3",
-      "count": 5,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "arabian-oryx",
-      "locale": "ru",
-      "field": "story",
-      "rule": "C3",
-      "count": 6,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "arabian-oryx",
-      "locale": "ru",
-      "field": "when",
-      "rule": "C3",
-      "count": 10,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "axolotl",
-      "locale": "ru",
-      "field": "what",
-      "rule": "C3",
-      "count": 2,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
       "slug": "baiji",
       "locale": "ru",
       "field": "what",
@@ -4233,14 +4193,6 @@
       "field": "when",
       "rule": "C3",
       "count": 1,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "black-rhino",
-      "locale": "ru",
-      "field": "story",
-      "rule": "C3",
-      "count": 3,
       "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
     },
     {
@@ -4468,46 +4420,6 @@
       "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
     },
     {
-      "slug": "european-bison",
-      "locale": "ru",
-      "field": "hook",
-      "rule": "C3",
-      "count": 4,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "european-bison",
-      "locale": "ru",
-      "field": "when",
-      "rule": "C3",
-      "count": 4,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "european-stag-beetle",
-      "locale": "ru",
-      "field": "hook",
-      "rule": "C3",
-      "count": 3,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "european-stag-beetle",
-      "locale": "ru",
-      "field": "when",
-      "rule": "C3",
-      "count": 7,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "franklins-bumble-bee",
-      "locale": "ru",
-      "field": "imageAlt",
-      "rule": "C3",
-      "count": 1,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
       "slug": "goat",
       "locale": "ru",
       "field": "story",
@@ -4549,62 +4461,6 @@
     },
     {
       "slug": "haast-eagle",
-      "locale": "ru",
-      "field": "what",
-      "rule": "C3",
-      "count": 1,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "hermit-beetle",
-      "locale": "ru",
-      "field": "hook",
-      "rule": "C3",
-      "count": 2,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "hermit-beetle",
-      "locale": "ru",
-      "field": "range",
-      "rule": "C3",
-      "count": 1,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "hermit-beetle",
-      "locale": "ru",
-      "field": "when",
-      "rule": "C3",
-      "count": 7,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "hines-emerald",
-      "locale": "ru",
-      "field": "humanRole",
-      "rule": "C3",
-      "count": 1,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "hines-emerald",
-      "locale": "ru",
-      "field": "range",
-      "rule": "C3",
-      "count": 1,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "hines-emerald",
-      "locale": "ru",
-      "field": "story",
-      "rule": "C3",
-      "count": 2,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "hines-emerald",
       "locale": "ru",
       "field": "what",
       "rule": "C3",
@@ -4692,14 +4548,6 @@
       "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
     },
     {
-      "slug": "javan-rhinoceros",
-      "locale": "ru",
-      "field": "what",
-      "rule": "C3",
-      "count": 1,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
       "slug": "kakapo",
       "locale": "ru",
       "field": "range",
@@ -4721,22 +4569,6 @@
       "field": "when",
       "rule": "C3",
       "count": 2,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "lord-howe-island-stick-insect",
-      "locale": "ru",
-      "field": "humanRole",
-      "rule": "C3",
-      "count": 1,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "lord-howe-island-stick-insect",
-      "locale": "ru",
-      "field": "range",
-      "rule": "C3",
-      "count": 3,
       "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
     },
     {
@@ -4764,30 +4596,6 @@
       "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
     },
     {
-      "slug": "monarch",
-      "locale": "ru",
-      "field": "story",
-      "rule": "C3",
-      "count": 3,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "monarch",
-      "locale": "ru",
-      "field": "what",
-      "rule": "C3",
-      "count": 2,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "monarch",
-      "locale": "ru",
-      "field": "when",
-      "rule": "C3",
-      "count": 3,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
       "slug": "mountain-gorilla",
       "locale": "ru",
       "field": "what",
@@ -4798,49 +4606,9 @@
     {
       "slug": "north-american-beaver",
       "locale": "ru",
-      "field": "hook",
-      "rule": "C3",
-      "count": 2,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "north-american-beaver",
-      "locale": "ru",
       "field": "range",
       "rule": "C3",
       "count": 1,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "north-american-beaver",
-      "locale": "ru",
-      "field": "story",
-      "rule": "C3",
-      "count": 1,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "north-american-beaver",
-      "locale": "ru",
-      "field": "when",
-      "rule": "C3",
-      "count": 4,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "north-atlantic-right-whale",
-      "locale": "ru",
-      "field": "hook",
-      "rule": "C3",
-      "count": 1,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "north-atlantic-right-whale",
-      "locale": "ru",
-      "field": "what",
-      "rule": "C3",
-      "count": 3,
       "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
     },
     {
@@ -4918,77 +4686,13 @@
     {
       "slug": "rices-whale",
       "locale": "ru",
-      "field": "hook",
-      "rule": "C3",
-      "count": 1,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "rices-whale",
-      "locale": "ru",
-      "field": "imageAlt",
-      "rule": "C3",
-      "count": 1,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "rices-whale",
-      "locale": "ru",
       "field": "story",
       "rule": "C3",
       "count": 2,
       "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
     },
     {
-      "slug": "rices-whale",
-      "locale": "ru",
-      "field": "what",
-      "rule": "C3",
-      "count": 2,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
       "slug": "rusty-patched-bumble-bee",
-      "locale": "ru",
-      "field": "hook",
-      "rule": "C3",
-      "count": 3,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "rusty-patched-bumble-bee",
-      "locale": "ru",
-      "field": "humanRole",
-      "rule": "C3",
-      "count": 3,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "rusty-patched-bumble-bee",
-      "locale": "ru",
-      "field": "what",
-      "rule": "C3",
-      "count": 1,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "rusty-patched-bumble-bee",
-      "locale": "ru",
-      "field": "when",
-      "rule": "C3",
-      "count": 1,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "salt-creek-tiger-beetle",
-      "locale": "ru",
-      "field": "story",
-      "rule": "C3",
-      "count": 4,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "salt-creek-tiger-beetle",
       "locale": "ru",
       "field": "what",
       "rule": "C3",
@@ -4998,7 +4702,7 @@
     {
       "slug": "salt-creek-tiger-beetle",
       "locale": "ru",
-      "field": "when",
+      "field": "what",
       "rule": "C3",
       "count": 1,
       "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
@@ -5036,22 +4740,6 @@
       "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
     },
     {
-      "slug": "sumatran-rhinoceros",
-      "locale": "ru",
-      "field": "hook",
-      "rule": "C3",
-      "count": 1,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "sumatran-rhinoceros",
-      "locale": "ru",
-      "field": "what",
-      "rule": "C3",
-      "count": 1,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
       "slug": "sumatran-tiger",
       "locale": "ru",
       "field": "what",
@@ -5084,14 +4772,6 @@
       "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
     },
     {
-      "slug": "vaquita",
-      "locale": "ru",
-      "field": "what",
-      "rule": "C3",
-      "count": 1,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
       "slug": "western-black-rhinoceros",
       "locale": "ru",
       "field": "humanRole",
@@ -5113,38 +4793,6 @@
       "field": "story",
       "rule": "C3",
       "count": 1,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "wetapunga",
-      "locale": "ru",
-      "field": "hook",
-      "rule": "C3",
-      "count": 8,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "wetapunga",
-      "locale": "ru",
-      "field": "humanRole",
-      "rule": "C3",
-      "count": 2,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "wetapunga",
-      "locale": "ru",
-      "field": "story",
-      "rule": "C3",
-      "count": 2,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "wetapunga",
-      "locale": "ru",
-      "field": "when",
-      "rule": "C3",
-      "count": 6,
       "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
     },
     {
@@ -5156,78 +4804,6 @@
       "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
     },
     {
-      "slug": "white-rhinoceros",
-      "locale": "ru",
-      "field": "when",
-      "rule": "C3",
-      "count": 6,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "yangtze-giant-softshell-turtle",
-      "locale": "ru",
-      "field": "what",
-      "rule": "C3",
-      "count": 1,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "arabian-oryx",
-      "locale": "lv",
-      "field": "story",
-      "rule": "C4",
-      "count": 1,
-      "reason": "legacy English word in RU / PL / LV prose; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "arabian-oryx",
-      "locale": "lv",
-      "field": "when",
-      "rule": "C4",
-      "count": 1,
-      "reason": "legacy English word in RU / PL / LV prose; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "arabian-oryx",
-      "locale": "pl",
-      "field": "story",
-      "rule": "C4",
-      "count": 1,
-      "reason": "legacy English word in RU / PL / LV prose; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "arabian-oryx",
-      "locale": "pl",
-      "field": "when",
-      "rule": "C4",
-      "count": 1,
-      "reason": "legacy English word in RU / PL / LV prose; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "arabian-oryx",
-      "locale": "ru",
-      "field": "hook",
-      "rule": "C4",
-      "count": 1,
-      "reason": "legacy English word in RU / PL / LV prose; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "arabian-oryx",
-      "locale": "ru",
-      "field": "story",
-      "rule": "C4",
-      "count": 1,
-      "reason": "legacy English word in RU / PL / LV prose; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "arabian-oryx",
-      "locale": "ru",
-      "field": "when",
-      "rule": "C4",
-      "count": 1,
-      "reason": "legacy English word in RU / PL / LV prose; removed in the per-shelf copy cleanup"
-    },
-    {
       "slug": "goat",
       "locale": "lv",
       "field": "story",
@@ -5247,126 +4823,6 @@
       "slug": "goat",
       "locale": "ru",
       "field": "story",
-      "rule": "C4",
-      "count": 1,
-      "reason": "legacy English word in RU / PL / LV prose; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "kauai-oo",
-      "locale": "pl",
-      "field": "story",
-      "rule": "C4",
-      "count": 1,
-      "reason": "legacy English word in RU / PL / LV prose; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "monarch",
-      "locale": "pl",
-      "field": "what",
-      "rule": "C4",
-      "count": 1,
-      "reason": "legacy English word in RU / PL / LV prose; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "rusty-patched-bumble-bee",
-      "locale": "pl",
-      "field": "range",
-      "rule": "C4",
-      "count": 1,
-      "reason": "legacy English word in RU / PL / LV prose; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "rusty-patched-bumble-bee",
-      "locale": "pl",
-      "field": "when",
-      "rule": "C4",
-      "count": 1,
-      "reason": "legacy English word in RU / PL / LV prose; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "salt-creek-tiger-beetle",
-      "locale": "lv",
-      "field": "story",
-      "rule": "C4",
-      "count": 1,
-      "reason": "legacy English word in RU / PL / LV prose; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "salt-creek-tiger-beetle",
-      "locale": "pl",
-      "field": "story",
-      "rule": "C4",
-      "count": 1,
-      "reason": "legacy English word in RU / PL / LV prose; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "salt-creek-tiger-beetle",
-      "locale": "pl",
-      "field": "what",
-      "rule": "C4",
-      "count": 1,
-      "reason": "legacy English word in RU / PL / LV prose; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "salt-creek-tiger-beetle",
-      "locale": "ru",
-      "field": "story",
-      "rule": "C4",
-      "count": 1,
-      "reason": "legacy English word in RU / PL / LV prose; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "wetapunga",
-      "locale": "lv",
-      "field": "range",
-      "rule": "C4",
-      "count": 1,
-      "reason": "legacy English word in RU / PL / LV prose; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "wetapunga",
-      "locale": "lv",
-      "field": "story",
-      "rule": "C4",
-      "count": 1,
-      "reason": "legacy English word in RU / PL / LV prose; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "wetapunga",
-      "locale": "lv",
-      "field": "when",
-      "rule": "C4",
-      "count": 1,
-      "reason": "legacy English word in RU / PL / LV prose; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "wetapunga",
-      "locale": "pl",
-      "field": "humanRole",
-      "rule": "C4",
-      "count": 1,
-      "reason": "legacy English word in RU / PL / LV prose; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "wetapunga",
-      "locale": "pl",
-      "field": "range",
-      "rule": "C4",
-      "count": 1,
-      "reason": "legacy English word in RU / PL / LV prose; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "wetapunga",
-      "locale": "pl",
-      "field": "story",
-      "rule": "C4",
-      "count": 1,
-      "reason": "legacy English word in RU / PL / LV prose; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "wetapunga",
-      "locale": "pl",
-      "field": "when",
       "rule": "C4",
       "count": 1,
       "reason": "legacy English word in RU / PL / LV prose; removed in the per-shelf copy cleanup"
@@ -5842,6 +5298,62 @@
       "rule": "C5",
       "count": 1,
       "reason": "legacy number wording differs by locale; removed in the per-shelf copy cleanup"
+    },
+    {
+      "slug": "arabian-oryx",
+      "locale": "ru",
+      "field": "when",
+      "rule": "C3",
+      "count": 4,
+      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
+    },
+    {
+      "slug": "european-bison",
+      "locale": "ru",
+      "field": "hook",
+      "rule": "C3",
+      "count": 1,
+      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
+    },
+    {
+      "slug": "european-bison",
+      "locale": "ru",
+      "field": "when",
+      "rule": "C3",
+      "count": 1,
+      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
+    },
+    {
+      "slug": "european-stag-beetle",
+      "locale": "ru",
+      "field": "when",
+      "rule": "C3",
+      "count": 4,
+      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
+    },
+    {
+      "slug": "hermit-beetle",
+      "locale": "ru",
+      "field": "when",
+      "rule": "C3",
+      "count": 5,
+      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
+    },
+    {
+      "slug": "lord-howe-island-stick-insect",
+      "locale": "ru",
+      "field": "range",
+      "rule": "C3",
+      "count": 2,
+      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
+    },
+    {
+      "slug": "monarch",
+      "locale": "ru",
+      "field": "story",
+      "rule": "C3",
+      "count": 2,
+      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
     }
   ]
 }

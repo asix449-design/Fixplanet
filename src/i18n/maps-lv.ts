@@ -6,74 +6,74 @@ export const lv: Record<string, MapCopy> = {
     title: 'Politiskās vardarbības notikumi',
     hook: 'Kur reģistrēti bruņoti sadursmes un protesti, ne spriedums par to, kam ir taisnība.',
     description:
-      'ACLED apkopo ģeolocētus ziņojumus par kaujām, sprādzieniem, vardarbību pret civiliedzīvotājiem, nemieriem un protestiem. Publiskais panelis un Conflict Watchlist rāda nesenās ainavas. Šī kartīte ir ieeja dzīvajā datu kopā, ne katra punkta kopija.',
+      'Bruņoto konfliktu notikumu datubāze apkopo ģeolocētus ziņojumus par kaujām, sprādzieniem, vardarbību pret civiliedzīvotājiem, nemieriem un protestiem. Publiskais panelis un konfliktu novērošanas saraksts rāda nesenās ainavas. Šī kartīte ir ieeja dzīvajā datu kopā, ne katra punkta kopija.',
     howToRead:
       'Lasi kā reģistrētu notikumu karti. Blīvi saišķi nozīmē vairāk fiksētu incidentu, ne automātiski „sliktāko valsti” un ne morālu rangu. Laika logs ir svarīgs: pēdējais mēnesis nav pēdējā desmitgade.',
     caveats:
-      'Pārklājums atkarīgs no vietējām ziņām, valodas un piekļuves. Daži kari ir par maz saskaitīti; daži protesti ir pārāk redzami. ACLED neizlemj, kura puse ir likumīga. Piespraude nav visu nāvju skaitīšana.',
+      'Pārklājums atkarīgs no vietējām ziņām, valodas un piekļuves. Daži kari ir par maz saskaitīti; daži protesti ir pārāk redzami. Šī datubāze neizlemj, kura puse ir likumīga. Piespraude nav visu nāvju skaitīšana.',
     licenseNote:
-      'ACLED datus var lietot ar atsauci pēc viņu noteikumiem; mēs neuzturam viņu notikumu datubāzi. Atver viņu karti. Nenokasiet un nepārpublicējiet viņu pilno plūsmu no šīs vietnes.',
+      'Bruņoto konfliktu notikumu datubāzes datus var lietot ar atsauci pēc viņu noteikumiem; mēs neuzturam viņu notikumu datubāzi. Atver viņu karti. Nenokasiet un nepārpublicējiet viņu pilno plūsmu no šīs vietnes.',
     imageAlt:
       'Tumša pasaules karte ar sarkaniem un oranžiem punktiem zināmos konfliktu ziņošanas reģionos, marķēta kā Fix Planet pārskats',
   },
   'battle-related-deaths': {
     title: 'Kaujās bojāgājušie',
-    hook: 'UCDP aplēses par cilvēkiem, kas nogalināti organizētā bruņotā konfliktā, salīdzinājumam laikā.',
+    hook: 'Upsalas konfliktu datu programmas aplēses par cilvēkiem, kas nogalināti organizētā bruņotā konfliktā, salīdzinājumam laikā.',
     description:
       'Uppsala konfliktu datu programma reģistrē konfliktus ar valsts dalību, bez tās un vienpusēju vardarbību, tad aplēš ar kaujām saistītās nāves. Our World in Data publicē rindas kā grafikus un kartes ar dokumentāciju.',
     howToRead:
-      'Valsts gads ir nāvju aplēse pēc UCDP definīcijām, ne „visi, ko karš skāris”. Salīdzini tendences, ne viena gada rangus. OWID lapa par karu un mieru ir saprotamā ieeja.',
+      'Valsts gads ir nāvju aplēse pēc Upsalas konfliktu datu programmas definīcijām, ne „visi, ko karš skāris”. Salīdzini tendences, ne viena gada rangus. Our World in Data lapa par karu un mieru ir saprotamā ieeja.',
     caveats:
       'Definīcijas izlaiž daudz civilā kaitējuma (pārvietošana, bads, slimības). Agrīnie gadi un slēgtas vides ir nenoteiktas. Skaitļus pārskata. Šī nav karte par to, kurš karu sāka.',
     licenseNote:
-      'UCDP ļauj nekomerciālu lietojumu ar citātu. OWID grafiki parasti ir CC BY. Mēs dodam saiti, nevis pārzīmējam viņu horoplētu.',
+      'Upsalas konfliktu datu programma ļauj nekomerciālu lietojumu ar citātu. Our World in Data grafiki parasti ir CC BY. Mēs dodam saiti, nevis pārzīmējam viņu horoplētu.',
     imageAlt:
       'Our World in Data karte par nāvēm bruņotos konfliktos: bāla zeme, Ukraina un vairākas Āfrikas un Āzijas valstis oranžā un sarkanā',
   },
   'global-peace-index': {
-    title: 'Globālais miera indekss (GPI)',
-    hook: 'Valstu miera rangs no Institute for Economics & Peace: saliktais rādītājs, ne ACLED notikumu punkti un ne verdikts «kuram taisnība».',
-    description: 'GPI (IEP / Vision of Humanity) salīdzina valstis ar salikto miera indeksu.',
-    whyOnShelf: 'Cits objekts nekā ACLED (notikumi) un UCDP (kaujas zaudējumi).',
-    howToRead: 'Krāsa: ranga josla, ne tiesas spriedums. Atvērt GPI karti un ziņojumu.',
-    caveats: 'Saliktais rādītājs, ne ACLED notikumu punkti un ne verdikts «kuram taisnība».',
+    title: 'Globālais miera indekss',
+    hook: 'Valstu miera rangs no Ekonomikas un miera institūta: saliktais rādītājs, ne bruņoto konfliktu notikumu datubāzes punkti un ne verdikts «kuram taisnība».',
+    description: 'Globālais miera indekss (Ekonomikas un miera institūts, vietne Vision of Humanity) salīdzina valstis ar salikto miera indeksu.',
+    whyOnShelf: 'Cits objekts nekā bruņoto konfliktu notikumu datubāze un Upsalas konfliktu datu programma (kaujas zaudējumi).',
+    howToRead: 'Krāsa: ranga josla, ne tiesas spriedums. Atvērt indeksa karti un ziņojumu.',
+    caveats: 'Saliktais rādītājs, ne bruņoto konfliktu notikumu datubāzes punkti un ne verdikts «kuram taisnība».',
     licenseNote: 'Priekšskatījums: Fix Planet pārskats, ne izdevēja oficiālā grafika.',
     imageAlt:
-      'Fix Planet pārskats: zaļš: mierīgāka josla, sarkans, mazāk mierīga, pelēka zeme bez klases. Tā nav Vision of Humanity grafika un ne GPI balles.',
+      'Fix Planet pārskats: zaļš: mierīgāka josla, sarkans, mazāk mierīga, pelēka zeme bez klases. Tā nav Vision of Humanity grafika un ne indeksa balles.',
   },
   'fragile-states-index': {
-    title: 'Trauslo valstu indekss (FSI)',
+    title: 'Trauslo valstu indekss',
     hook: 'Valstu trausluma vērtējumi pēc spiediena un kohēzijas, trausluma risks, ne kaujas zaudējumi un ne miera rangs.',
-    description: 'FSI (Fund for Peace): salīdzinoša skala par spiedienu uz valsti un kohēziju.',
-    whyOnShelf: 'Ne ACLED notikumu karte un ne GPI.',
+    description: 'Trauslo valstu indekss (Miera fonds): salīdzinoša skala par spiedienu uz valsti un kohēziju.',
+    whyOnShelf: 'Ne bruņoto konfliktu notikumu datubāzes karte un ne Globālais miera indekss.',
     howToRead: 'Skatīt methodology un global data.',
-    caveats: 'Augsts rezultāts ≠ spriedums un ≠ kara prognoze uz rītdienu.',
+    caveats: 'Augsts rezultāts nav spriedums un nav kara prognoze uz rītdienu.',
     licenseNote: 'Priekšskatījums: Fix Planet pārskats, ne izdevēja oficiālā grafika.',
     imageAlt:
-      'Fix Planet pārskats: tumšāk: augstāks trauslums šajā shēmā, gaišāk, zemāks, vidējs tonis bez klases. Tā nav Fund for Peace karte un ne FSI balles.',
+      'Fix Planet pārskats: tumšāk: augstāks trauslums šajā shēmā, gaišāk, zemāks, vidējs tonis bez klases. Tā nav Miera fonda karte un ne indeksa balles.',
   },
   'military-expenditure-sipri': {
-    title: 'Militārie izdevumi (SIPRI)',
-    hook: 'Salīdzināmas valstu militāro izdevumu sērijas no SIPRI, budžeti un slodze, ne notikumu punkti un ne ieroču katalogs.',
-    description: 'Milex (SIPRI): izdevumi, ne «kurš sāka karu» un ne UCDP zaudējumu skaits.',
-    whyOnShelf: 'Nejauc ar SIPRI ieroču piegāžu bāzi.',
+    title: 'Militārie izdevumi (Stokholmas Starptautiskais miera pētījumu institūts)',
+    hook: 'Salīdzināmas valstu militāro izdevumu sērijas no Stokholmas Starptautiskā miera pētījumu institūta, budžeti un slodze, ne notikumu punkti un ne ieroču katalogs.',
+    description: 'Milex (Stokholmas Starptautiskais miera pētījumu institūts): izdevumi, ne «kurš sāka karu» un ne Upsalas konfliktu datu programmas zaudējumu skaits.',
+    whyOnShelf: 'Nejauc ar Stokholmas Starptautiskā miera pētījumu institūta ieroču piegāžu bāzi.',
     howToRead:
-      'Interaktīvais milex.sipri.org pārbaudē neatbildēja, balstīties uz sipri.org/databases/milex un fact sheet.',
-    caveats: 'Augsti tēriņi ≠ agresors.',
+      'Interaktīvais milex.sipri.org pārbaudē neatbildēja, balstīties uz sipri.org/databases/milex un faktu lapu.',
+    caveats: 'Augsti tēriņi nenozīmē agresoru.',
     licenseNote: 'Priekšskatījums: Fix Planet pārskats, ne izdevēja oficiālā grafika.',
     imageAlt:
-      'Fix Planet pārskats: tumšāks zils, augstāks militāro izdevumu līmenis, gaišāka zeme bez klases. Tā nav SIPRI gadagrāmatas vāks un ne Milex skaitļi.',
+      'Fix Planet pārskats: tumšāks zils, augstāks militāro izdevumu līmenis, gaišāka zeme bez klases. Tā nav Stokholmas Starptautiskā miera pētījumu institūta gadagrāmatas vāks un ne Milex skaitļi.',
   },
   'conflict-barometer-hiik': {
-    title: 'Konfliktu barometrs (HIIK)',
-    hook: 'Ikgadēja konfliktu intensitāte pa valstīm un reģioniem no HIIK, intensitātes klases, ne notikumu punkti un ne zaudējumu summas.',
-    description: 'Conflict Barometer (HIIK) kodē politisko konfliktu intensitāti gada griezumā.',
-    whyOnShelf: 'Cits objekts nekā ACLED un UCDP.',
-    howToRead: 'Atvērt aktuālo PDF un HIIK kartes.',
-    caveats: 'Intensitātes klase ≠ ANO rezolūcija. ANO miera uzturēšanas karte nav vajadzīga: HIIK atbild 200.',
+    title: 'Konfliktu barometrs (Heidelbergas Starptautisko konfliktu pētījumu institūts)',
+    hook: 'Ikgadēja konfliktu intensitāte pa valstīm un reģioniem no Heidelbergas Starptautisko konfliktu pētījumu institūta, intensitātes klases, ne notikumu punkti un ne zaudējumu summas.',
+    description: 'Heidelbergas Starptautisko konfliktu pētījumu institūta Konfliktu barometrs kodē politisko konfliktu intensitāti gada griezumā.',
+    whyOnShelf: 'Cits objekts nekā bruņoto konfliktu notikumu datubāze un Upsalas konfliktu datu programma.',
+    howToRead: 'Atvērt aktuālo PDF un institūta kartes.',
+    caveats: 'Intensitātes klase nav ANO rezolūcija. ANO miera uzturēšanas karte nav vajadzīga: institūta lapa atbild ar kodu 200.',
     licenseNote: 'Priekšskatījums: Fix Planet pārskats, ne izdevēja oficiālā grafika.',
     imageAlt:
-      'Fix Planet pārskats: dziļi sarkans: kara intensitātes orientācija, oranžs, cita vardarbība, pelēka zeme bez klases. Tā nav HIIK vāks un ne ACLED punkti.',
+      'Fix Planet pārskats: dziļi sarkans: kara intensitātes orientācija, oranžs, cita vardarbība, pelēka zeme bez klases. Tā nav konfliktu barometra vāks un ne bruņoto konfliktu notikumu datubāzes punkti.',
   },
   'language-families': {
     title: 'Pasaules valodu saimes',
@@ -93,7 +93,7 @@ export const lv: Record<string, MapCopy> = {
     title: 'Reliģiskais sastāvs pa valstīm',
     hook: 'Pew aplēses, kā cilvēki nosauc savu reliģiju: piederība, ne dievbijība un ne „civilizāciju” karte.',
     description:
-      'Pew Research Center publicē valstu reliģiskā sastāva aplēses (kristieši, musulmaņi, hinduisti, budisti, ebreji, tautas reliģijas, nepiesaistītie un citi), tostarp pārskatu 2010-2050. Tās ir aptauju un tautas skaitīšanu identifikācijas aplēses.',
+      'Pew pētniecības centrs publicē valstu reliģiskā sastāva aplēses (kristieši, musulmaņi, hinduisti, budisti, ebreji, tautas reliģijas, nepiesaistītie un citi), tostarp pārskatu 2010-2050. Tās ir aptauju un tautas skaitīšanu identifikācijas aplēses.',
     howToRead:
       'Valsts vairākuma etiķete ir statistiska aplēse. Minoritātes tur tik un tā dzīvo. „Nepiesaistītie” nav viena kultūra. Valstu robežas slikti tur ticību. Lieto Pew tabulas, ne saukli.',
     caveats:
@@ -124,7 +124,7 @@ export const lv: Record<string, MapCopy> = {
     sources: [
       {
         label:
-          'Apvienoto Nāciju Organizācijas Narkotiku un noziedzības birojs: pētījums par tīšām slepkavībām (Global Study on Homicide)',
+          'Apvienoto Nāciju Organizācijas Narkotiku un noziedzības birojs: pētījums par tīšām slepkavībām',
         url: 'https://www.unodc.org/unodc/en/data-and-analysis/global-study-on-homicide.html',
       },
       {
@@ -202,13 +202,13 @@ export const lv: Record<string, MapCopy> = {
     title: 'Sīko daļiņu gaisa piesārņojums (PM2.5)',
     hook: 'Ārtelpas sīkās daļiņas, kas kaitē plaušām un sirdij: no satelītiem, modeļiem un stacijām, ne „pēc smaržas”.',
     description:
-      'PVO publicē gaisa kvalitātes vadlīnijas un iedarbības datubāzi. Our World in Data kartē iedzīvotāju svērto PM2.5. NASA instrumenti (MODIS, VIIRS un radniecīgi) vēro aerosolus, no kuriem šīs aplēses būvē. Kartīte ved uz šiem atklātajiem slāņiem.',
+      'PVO publicē gaisa kvalitātes vadlīnijas un iedarbības datubāzi. Our World in Data kartē iedzīvotāju svērto PM2.5. ASV kosmosa aģentūras instrumenti (MODIS, VIIRS un radniecīgi) vēro aerosolus, no kuriem šīs aplēses būvē. Kartīte ved uz šiem atklātajiem slāņiem.',
     howToRead:
       'Tumšākas vai augstākas vērtības parasti nozīmē lielāku gada vidējo PM2.5. Pilsētas var būt krietni sliktākas par valsts vidējo. Iekštelpu dūmi un ozons ir atsevišķas problēmas. PVO orientieris (5 µg/m³ gadā) ir veselības mērs, ne visur juridisks limits.',
     caveats:
       'Satelīta-modeļa maisījumi nogludina vietējos maksimumus. Zemestrādes stacijas ir nevienmērīgas. Putekļu vētras un ugunssezonas dod īsus lēcienus. Šajā lapā valstu rangu neizdomājam.',
     licenseNote:
-      'NASA attēli ir sabiedriskais īpašums. PVO un OWID materiālus var citēt; OWID parasti CC BY. Interaktīvo slāni atver OWID gaisa piesārņojuma kartē.',
+      'ASV kosmosa aģentūras attēli ir sabiedriskais īpašums. PVO un Our World in Data materiālus var citēt; Our World in Data parasti CC BY. Interaktīvo slāni atver Our World in Data gaisa piesārņojuma kartē.',
     imageAlt:
       'Our World in Data horoplēts par PM2.5: bālas valstis un tumši brūna josla pāri Ziemeļāfrikai, Tuvajiem Austrumiem, Dienvid- un Austrumāzijai',
   },
@@ -222,73 +222,73 @@ export const lv: Record<string, MapCopy> = {
     caveats:
       'Teritoriālie inventāri neredz importā iegultās emisijas. Gada lēcieni var būt metodika vai recesija, ne tikums. Šī nav pilsētas smoga karte.',
     licenseNote:
-      'GCP datus publicē atkārtotai lietošanai ar atsauci. OWID grafiki parasti ir CC BY. Mēs saistām uz viņu emisiju karti, nevis to pārzīmējam.',
+      'Globālā oglekļa projekta datus publicē atkārtotai lietošanai ar atsauci. Our World in Data grafiki parasti ir CC BY. Mēs saistām uz viņu emisiju karti, nevis to pārzīmējam.',
     imageAlt:
       'Our World in Data horoplēts par teritoriālo CO₂: Ķīna un ASV tumšākajā sarkanajā, citas lielās ekonomikas vidēji sarkanā',
   },
   'consumption-co2-emissions': {
     title: 'Patēriņa CO₂ emisijas',
-    cardMeta: 'Global Carbon Project · OWID · ar tirdzniecības korekciju',
+    cardMeta: 'Globālais oglekļa projekts, Our World in Data, ar tirdzniecības korekciju',
     hook: 'Oglekļa dioksīds, attiecināts uz preču un pakalpojumu patēriņa valsti, teritoriālais uzskaitījums ar tirdzniecības korekciju, ne otra ražošanas karte.',
     description:
-      'Patēriņa (trade-adjusted) CO₂ emisijas no GCP / OWID. Cits objekts nekā dzīvā teritoriālo emisiju karte.',
+      'Patēriņa CO₂ emisijas (ar tirdzniecības korekciju) no Globālā oglekļa projekta un Our World in Data. Cits objekts nekā dzīvā teritoriālo emisiju karte.',
     whyOnShelf: 'Cits objekts nekā dzīvā teritoriālo emisiju karte. Ne otra ražošanas karte.',
     howToRead:
-      'Augsts rezultāts ≠ morāls verdikts un ≠ PM2.5. Atvērt OWID karti; priekšskatījums: Fix Planet pārskats.',
-    caveats: 'Augsts rezultāts ≠ morāls verdikts un ≠ PM2.5. Tā nav ražošanas karte un nav PM2.5 karte.',
+      'Augsts rezultāts nav morāls verdikts un nav PM2.5. Atvērt Our World in Data karti; priekšskatījums: Fix Planet pārskats.',
+    caveats: 'Augsts rezultāts nav morāls verdikts un nav PM2.5. Tā nav ražošanas karte un nav PM2.5 karte.',
     licenseNote:
-      'Priekšskats ir Fix Planet pārskats, ne OWID oficiālā grafika. Atribūcija: Global Carbon Project / Our World in Data (CC BY). Atvērt OWID karti.',
+      'Priekšskats ir Fix Planet pārskats, ne Our World in Data oficiālā grafika. Atribūcija: Globālais oglekļa projekts / Our World in Data (CC BY). Atvērt Our World in Data karti.',
     imageAlt:
-      'Fix Planet pārskats: patēriņa CO₂ emisiju horoplēts, ne teritoriālā ražošanas karte un ne OWID eksports',
+      'Fix Planet pārskats: patēriņa CO₂ emisiju horoplēts, ne teritoriālā ražošanas karte un ne Our World in Data eksports',
   },
   'nitrogen-dioxide-no2': {
     title: 'Slāpekļa dioksīds (NO₂)',
-    cardMeta: 'Copernicus Sentinel-5P · TROPOMI · 2024. gada vidējais',
+    cardMeta: 'Copernicus Sentinel-5P, TROPOMI, 2024. gada vidējais',
     hook: 'Satelīta slāpekļa dioksīda kolonna virs pilsētām, rūpniecības un kuģniecības: degšanas piesārņojums, ne tas pats, kas PM2.5 masa.',
     description:
-      'Troposfēras NO₂ no TROPOMI / Sentinel-5P. Plate ir 2024. gada vidējais: divpadsmit KNMI/TEMIS mēneša režģu vidējais. Cits objekts nekā dzīvā PM2.5 karte.',
+      'Troposfēras NO₂ no TROPOMI / Sentinel-5P. Plate ir 2024. gada vidējais: divpadsmit Nīderlandes Karaliskā meteoroloģijas institūta vietnes TEMIS mēneša režģu vidējais. Cits objekts nekā dzīvā PM2.5 karte.',
     whyOnShelf: 'Cits objekts nekā dzīvā PM2.5 karte. Degšanas piesārņojums, ne daļiņu masa.',
     howToRead:
       'Krāsa ir 2024. gada kolonnas logaritmiskā skala. Tīrs fons paliek pamatkarte; oranžs un tumši sarkans ir pilsētu un rūpniecības perēkļi. Tas nav gada limits un nav PM2.5 karte.',
-    caveats: 'Mākoņi slēpj virsmu. Spilgta kolonna ≠ gada limits. Tā nav PM2.5 karte.',
+    caveats: 'Mākoņi slēpj virsmu. Spilgta kolonna nav gada limits. Tā nav PM2.5 karte.',
     licenseNote:
-      'Priekšskats ir Fix Planet pārskats par 2024. gada vidējo NO₂ kolonnu, ne ESA vai TEMIS mārketinga kadrs. Atribūcija: Copernicus Sentinel-5P / TROPOMI un KNMI/TEMIS.',
+      'Priekšskats ir Fix Planet pārskats par 2024. gada vidējo NO₂ kolonnu, ne Eiropas Kosmosa aģentūras vai vietnes TEMIS mārketinga kadrs. Atribūcija: Copernicus Sentinel-5P / TROPOMI un Nīderlandes Karaliskā meteoroloģijas institūta vietne TEMIS.',
     imageAlt:
-      'Fix Planet pārskats: dzintara slāpekļa dioksīda kolonnas virs pilsētām, rūpniecības un kuģniecības, ne PM2.5 horoplēts un ne ESA kadrs',
+      'Fix Planet pārskats: dzintara slāpekļa dioksīda kolonnas virs pilsētām, rūpniecības un kuģniecības, ne PM2.5 horoplēts un ne Eiropas Kosmosa aģentūras kadrs',
   },
   'mismanaged-plastic-waste': {
     title: 'Nekontrolēti plastmasas atkritumi',
-    cardMeta: 'OWID · Meijer et al. 2021',
+    cardMeta: 'Our World in Data, Meijer et al. 2021',
     hook: 'Plastmasa, kas nav pārstrādāta, sadedzināta vai hermētiski apglabāta: noplūdes risks upēs un piekrastē, ne pludmales atkritumu foto.',
     description:
-      'Mismanaged plastic waste pēc OWID (Meijer et al. 2021, teksts PMC). Cits objekts nekā CO₂ un PM2.5.',
+      'Nepareizi apsaimniekoti plastmasas atkritumi pēc Our World in Data (Meijer et al. 2021, teksts repozitorijā PubMed Central). Cits objekts nekā CO₂ un PM2.5.',
     whyOnShelf: 'Cits objekts nekā CO₂ un PM2.5. Tie ir atkritumi, ne emisijas un ne daļiņu masa.',
     howToRead:
-      'Liela masa bieži saistīta ar iedzīvotājiem un vāju infrastruktūru, ne ar «valsts raksturu». Atvērt OWID karti; priekšskatījums: Fix Planet pārskats.',
+      'Liela masa bieži saistīta ar iedzīvotājiem un vāju infrastruktūru, ne ar «valsts raksturu». Atvērt Our World in Data karti; priekšskatījums: Fix Planet pārskats.',
     caveats:
       'Liela masa bieži saistīta ar iedzīvotājiem un vāju infrastruktūru, ne ar «valsts raksturu». Ne pludmales atkritumu foto.',
     licenseNote:
-      'Priekšskats ir Fix Planet pārskats, ne okeāna plastmasas foto un ne OWID oficiālais kadrs. Atribūcija: Our World in Data (CC BY) pēc Meijer et al. 2021; raksta teksts ir PMC.',
+      'Priekšskats ir Fix Planet pārskats, ne okeāna plastmasas foto un ne Our World in Data oficiālais kadrs. Atribūcija: Our World in Data (CC BY) pēc Meijer et al. 2021; raksta teksts ir repozitorijā PubMed Central.',
     imageAlt:
-      'Fix Planet pārskats: nekontrolētu plastmasas atkritumu horoplēts, ne pludmales foto un ne OWID eksports',
+      'Fix Planet pārskats: nekontrolētu plastmasas atkritumu horoplēts, ne pludmales foto un ne Our World in Data eksports',
   },
   'methane-emissions': {
     title: 'Metāna emisijas (CH₄)',
-    cardMeta: 'EDGAR JRC · OWID · CH₄',
+    cardMeta: 'EDGAR, Kopīgais pētniecības centrs, Our World in Data, CH₄',
     hook: 'Valstu un režģa metāna kartes no fosilā kurināmā, lauksaimniecības un atkritumiem: cits siltumnīcefekta gāze nekā dzīvās CO₂ kartes.',
-    description: 'CH₄ pēc EDGAR / OWID (+ IMEO izmērītiem strūklām). Ne CO₂ un ne PM2.5.',
+    description: 'CH₄ pēc EDGAR / Our World in Data (un Starptautiskā metāna emisiju observatorija izmērītām strūklām). Ne CO₂ un ne PM2.5.',
     whyOnShelf:
       'Ne CO₂ un ne PM2.5. Cits siltumnīcefekta gāze nekā oglekļa dioksīda kartes. Tā nav Climate TRACE kartīte Innovations plauktā.',
     howToRead:
-      'Inventārs ≠ satelīta spraudīte. Atvērt OWID karti un EDGAR_2025_GHG; priekšskatījums: Fix Planet pārskats.',
-    caveats: 'Inventārs ≠ satelīta spraudīte. Ne teritoriālās un ne patēriņa CO₂.',
+      'Inventārs nav satelīta spraudīte. Atvērt Our World in Data karti un EDGAR_2025_GHG; priekšskatījums: Fix Planet pārskats.',
+    caveats: 'Inventārs nav satelīta spraudīte. Ne teritoriālās un ne patēriņa CO₂.',
     licenseNote:
-      'Priekšskats ir Fix Planet pārskats, ne lāpas foto un ne EDGAR vai OWID oficiālais kadrs. Atribūcija: EDGAR (JRC) / Our World in Data. IMEO Eye on Methane ir izmērītas strūklas, ne inventāra aizstājējs.',
+      'Priekšskats ir Fix Planet pārskats, ne lāpas foto un ne EDGAR vai Our World in Data oficiālais kadrs. Atribūcija: EDGAR (Eiropas Komisijas Kopīgais pētniecības centrs) / Our World in Data. Starptautiskās metāna emisiju observatorijas vietne „Acs uz metānu” ir izmērītas strūklas, ne inventāra aizstājējs.',
     imageAlt: 'Fix Planet pārskats: metāna emisiju horoplēts, ne CO₂ karte un ne lāpas foto',
   },
   'oil-gas-reserves': {
     title: 'Nafta un gāze pasaulē',
-    cardMeta: 'Amerikas Savienoto Valstu Enerģētikas informācijas pārvalde · nafta un dabasgāze · 2023-2024',
+    cardMeta: 'Amerikas Savienoto Valstu Enerģētikas informācijas pārvalde, nafta un dabasgāze, 2023-2024',
     hook: 'Naftas un dabasgāzes atradnes, rezerves un tirdzniecība pēc Amerikas Savienoto Valstu Enerģētikas informācijas pārvaldes datiem.',
     description:
       'Amerikas Savienoto Valstu Enerģētikas informācijas pārvalde publicē starptautisku statistiku, valstu analīzes un naftas un gāzes kartes. Amerikas Savienoto Valstu Ģeoloģijas dienesta pasaules naftas novērtējumi aplēš neatklātos resursus, ko tehniski var iegūt. Datu rindas aptver atradnes, rezerves un tirdzniecības plūsmas.',
@@ -318,7 +318,7 @@ export const lv: Record<string, MapCopy> = {
     ),
     sources: [
       cite(
-        'Amerikas Savienoto Valstu Enerģētikas informācijas pārvalde: starptautiskais pārskats (International overview)',
+        'Amerikas Savienoto Valstu Enerģētikas informācijas pārvalde: starptautiskais pārskats',
         'https://www.eia.gov/international/overview/world.php',
       ),
       cite(
@@ -329,7 +329,7 @@ export const lv: Record<string, MapCopy> = {
   },
   'mineral-resources': {
     title: 'Derīgo izrakteņu atradnes',
-    cardMeta: 'Amerikas Savienoto Valstu Ģeoloģijas dienests · atradnes un izejvielas · 2024',
+    cardMeta: 'Amerikas Savienoto Valstu Ģeoloģijas dienests, atradnes un izejvielas, 2024',
     hook: 'Zināmās metālu un rūpniecisko minerālu atradnes, tostarp zelts, pēc Amerikas Savienoto Valstu Ģeoloģijas dienesta datiem.',
     description:
       'Amerikas Savienoto Valstu Ģeoloģijas dienesta minerālresursu programma un tās minerālresursu datu sistēma apkopo atradnes, izpausmes un izejvielu kopsavilkumus: zelts, varš, dzelzs, litijs un citi. „Minerālo izejvielu pārskats” ir atklātais gada reģistrs par ieguvi un rezervēm.',
@@ -373,13 +373,13 @@ export const lv: Record<string, MapCopy> = {
     title: 'Koku seguma zudums',
     hook: 'Hansen / Global Forest Watch: kur izzudis vainags, izciršana, uguns un cirte, ne tikai „pirmatnējā meža iznīcināšana”.',
     description:
-      'Hansens un kolēģi Merilendas universitātē kartē ikgadējo koku seguma zudumu no Landsat. Global Forest Watch (WRI) pasniedz slāni. NASA novērojumi stāv aiz tiem pašiem satelītiem. Zudums ir vainaga maiņa, ne automātiski primārā meža pārvēršana.',
+      'Hansens un kolēģi Merilendas universitātē kartē ikgadējo koku seguma zudumu no Landsat. Global Forest Watch (Pasaules resursu institūts) pasniedz slāni. ASV kosmosa aģentūras novērojumi stāv aiz tiem pašiem satelītiem. Zudums ir vainaga maiņa, ne automātiski primārā meža pārvēršana.',
     howToRead:
       'Krāsa ir to 30 m pikseļu daļa šūnā, kur koku segums izzuda no 2001. līdz 2024. gadam. Plantācijas, uguns un vējgāzes arī skaitās zudums. Valsts kopsumma slēpj izciršanas robežu. Interaktīvo slāni pasniedz Global Forest Watch.',
     caveats:
       'Koku segums nav primārais mežs. Daļa zuduma ir likumīga cirte. Daļa neskarta meža jau ir degradēta. Global Forest Watch dokumentē definīcijas.',
     licenseNote:
-      'Hansen Global Forest Change ir CC BY 4.0 (Hansen / UMD / Google / USGS / NASA). Karte skaita lossyear pikseļus no 2001. līdz 2024. gadam uz 0,02° režģa. Interaktīvo slāni atver GFW kartē.',
+      'Hansena globālo meža izmaiņu karte ir CC BY 4.0 (Hansens, Merilendas Universitāte, Google, ASV Ģeoloģijas dienests, ASV kosmosa aģentūra). Karte skaita lossyear pikseļus no 2001. līdz 2024. gadam uz 0,02° režģa. Interaktīvo slāni atver Global Forest Watch kartē.',
     imageAlt:
       'Pasaules karte ar koku seguma zuduma pikseļu daļu no 2001. līdz 2024. gadam: tumšāk tur, kur zaudēta lielāka šūnas daļa',
   },
@@ -387,11 +387,11 @@ export const lv: Record<string, MapCopy> = {
     title: 'Aizsargājamās teritorijas',
     hook: 'WDPA / Protected Planet: parki, rezervāti un citi daudzstūri: pārklājums uz papīra, ne vienmēr aizsardzība uz zemes.',
     description:
-      'Pasaules aizsargājamo teritoriju datubāze, ko uztur UNEP-WCMC un Starptautiskā dabas aizsardzības savienība un rāda vietne Protected Planet, ir globālais sauszemes un jūras aizsargājamo teritoriju saraksts. Tas ir standarta slānis, uz ko atsaucas valdības un pētnieki.',
+      'Pasaules aizsargājamo teritoriju datubāze, ko uztur ANO Vides programmas Pasaules dabas aizsardzības monitoringa centrs un Starptautiskā dabas aizsardzības savienība un rāda vietne Protected Planet, ir globālais sauszemes un jūras aizsargājamo teritoriju saraksts. Tas ir standarta slānis, uz ko atsaucas valdības un pētnieki.',
     howToRead:
       'Zaļš daudzstūris ir ziņots statuss (Starptautiskās dabas aizsardzības savienības kategorijas I-VI un citi pasākumi). Pārklāšanās, „papīra parki” un iztrūkstošas pirmiedzīvotāju teritorijas ir bieži. Aizsargātā platība nav tas pats, kas neskarta dzīvotne.',
     caveats:
-      'Ziņošana atpaliek. Dažas valstis ieraksta gandrīz visu, citas: maz. Medības, ceļi un ieguve notiek arī līniju iekšpusē. Papildu slāņi (OECM, pirmiedzīvotāju zemes) ir nepilnīgi.',
+      'Ziņošana atpaliek. Dažas valstis ieraksta gandrīz visu, citas: maz. Medības, ceļi un ieguve notiek arī līniju iekšpusē. Papildu slāņi (citi efektīvi teritoriāli aizsardzības pasākumi, pirmiedzīvotāju zemes) ir nepilnīgi.',
     licenseNote:
       'WDPA ir īpaši noteikumi: var skatīt un citēt; pilnīga datubāzes izplatīšana ir ierobežota. Mēs saistām uz Protected Planet, nevis sūtām viņu daudzstūrus.',
     imageAlt:
@@ -399,7 +399,7 @@ export const lv: Record<string, MapCopy> = {
   },
   'water-stress': {
     title: 'Ūdens stress',
-    hook: 'WRI Aqueduct: kur pieprasījums pēc ūdens ir augsts pret pieejamo noteci, modelis, ne akas žurnāls.',
+    hook: 'Pasaules resursu institūta Aqueduct: kur pieprasījums pēc ūdens ir augsts pret pieejamo noteci, modelis, ne akas žurnāls.',
     description:
       'Pasaules resursu institūta Aqueduct ūdens riska atlants modelē bāzes ūdens stresu un radniecīgus riskus (izsīkums, plūdi, sausums) baseina mērogā. 4. versija (2023) ir aktuālais atklātais atlants.',
     howToRead:
@@ -407,27 +407,27 @@ export const lv: Record<string, MapCopy> = {
     caveats:
       'Modeļi nogludina vietējās tiesības, nelegālās akas un sezonu pulsāciju. Upju politiskā kontrole nav tikai hidroloģija. Sarkans baseins nav kara pravietojums.',
     licenseNote:
-      'Aqueduct dati parasti ir CC BY ar atsauci uz WRI. Interaktīvos baseinus atver Water Risk Atlas.',
+      'Aqueduct dati parasti ir CC BY ar atsauci uz Pasaules resursu institūtu. Interaktīvos baseinus atver Water Risk Atlas.',
     imageAlt:
       'Pasaules karte no tirkīza ūdeņiem bagātiem reģioniem līdz sarkanām sausuma joslām Ziemeļāfrikā, Tuvajos Austrumos un citās sausajās zemēs',
   },
   'population-density': {
     title: 'Iedzīvotāju blīvums',
-    hook: 'Kur cilvēki dzīvo, uz režģa: NASA SEDAC GPW un WorldPop, modeļi pēc tautas skaitīšanām, ne katras ielas skaitīšana.',
+    hook: 'Kur cilvēki dzīvo, uz režģa: ASV kosmosa aģentūras sociālekonomisko datu centra pasaules iedzīvotāju režģis un WorldPop, modeļi pēc tautas skaitīšanām, ne katras ielas skaitīšana.',
     description:
-      'Gridded Population of the World (SEDAC / CIESIN) un WorldPop izklāj tautas skaitīšanu skaitļus uz režģa ar satelītu kovariātēm. ANO iedzīvotāju perspektīvas dod nacionālos kopsummas, pie kurām režģus bieži pieskaņo. Nakts gaismas (sk. Zemi naktī) ir spožums, ne tautas skaitīšana.',
+      'Pasaules iedzīvotāju režģis (ASV kosmosa aģentūras sociālekonomisko datu centrs un Starptautiskais Zemes zinātņu informācijas tīkls) un WorldPop izklāj tautas skaitīšanu skaitļus uz režģa ar satelītu kovariātēm. ANO iedzīvotāju perspektīvas dod nacionālos kopsummas, pie kurām režģus bieži pieskaņo. Nakts gaismas (sk. Zemi naktī) ir spožums, ne tautas skaitīšana.',
     howToRead:
       'Gaišas vai tumšas šūnas ir aplēse par cilvēkiem uz kvadrātkilometru. Lauku retums var slēpt lielus absolūtos skaitļus. Pilsētu centri piesātina jebkuru krāsu skalu.',
     caveats:
-      'Tautas skaitīšanas ir nevienmērīgas un dažkārt vecas. Konfliktu zonas un neformālās apmetnes ir grūti saskaitīt. Režģis ir aplēse. Priekšskats ir NASA nakts gaismas: elektrificēta apdzīvotība, ne paši iedzīvotāji.',
+      'Tautas skaitīšanas ir nevienmērīgas un dažkārt vecas. Konfliktu zonas un neformālās apmetnes ir grūti saskaitīt. Režģis ir aplēse. Priekšskats ir ASV kosmosa aģentūras nakts gaismas: elektrificēta apdzīvotība, ne paši iedzīvotāji.',
     licenseNote:
-      'SEDAC GPW ir akadēmiskas lietošanas noteikumi; WorldPop parasti CC BY. NASA nakts gaismu attēli ir sabiedriskais īpašums. Iedzīvotāju režģi atver SEDAC kartes skatītājā.',
+      'Pasaules iedzīvotāju režģim ir akadēmiskas lietošanas noteikumi; WorldPop parasti CC BY. ASV kosmosa aģentūras nakts gaismu attēli ir sabiedriskais īpašums. Iedzīvotāju režģi atver sociālekonomisko datu centra kartes skatītājā.',
     imageAlt:
       'Brūns horoplēts par iedzīvotāju blīvumu pēc valstīm un izraudzītiem reģioniem, tumšākais Dienvid- un Austrumāzijā un daļā Eiropas',
   },
   'earth-at-night': {
     title: 'Zeme naktī',
-    hook: 'NASA Black Marble: pilsētu gaismas un lāpas no orbītas, elektrificētas apdzīvotības attēls.',
+    hook: 'ASV kosmosa aģentūras „Melnā bumbiņa”: pilsētu gaismas un lāpas no orbītas, elektrificētas apdzīvotības attēls.',
     description:
       '2012. gada VIIRS nakts gaismu plakanā karte saliek mākoņbrīvus Suomi NPP novērojumus. Vēlākie Black Marble produkti skatu precizē. Gaismas iezīmē pilsētas, ceļus un daļu rūpniecisko lāpu; tumša sauszeme tik un tā var būt apdzīvota.',
     howToRead:
@@ -435,15 +435,15 @@ export const lv: Record<string, MapCopy> = {
     caveats:
       'LED ielu laternas, mēness gaismas algoritmi un gāzes lāpas maina ainu. Tumšs pikselis nav „tukšums”. 2012. gada mozaīka ir vintāža, ne šīsdienas Zeme.',
     licenseNote:
-      'NASA Earth Observatory attēli ir sabiedriskais īpašums. Mēs izvietojam 2012. gada plakanās kartes JPEG. Vēlākie ikgadējie Black Marble ir NASA Visible Earth.',
+      'ASV kosmosa aģentūras Zemes observatorijas attēli ir sabiedriskais īpašums. Mēs izvietojam 2012. gada plakanās kartes JPEG. Vēlākie ikgadējie „Melnās bumbiņas” izdevumi ir ASV kosmosa aģentūras vietnē „Redzamā Zeme”.',
     imageAlt:
-      'NASA 2012. gada nakts gaismu karte: pilsētu gaismas uz tumšas sauszemes un melniem okeāniem, bez robežām un uzrakstiem',
+      'ASV kosmosa aģentūras 2012. gada nakts gaismu karte: pilsētu gaismas uz tumšas sauszemes un melniem okeāniem, bez robežām un uzrakstiem',
   },
   'global-river-basins': {
     title: 'Globālie upju baseini',
     hook: 'Iekļauti apakšbaseinu daudzstūri visai planētai (Pfafstettera līmeņi), hidrografiska pamatkarte, ne stresa indekss.',
     description:
-      'HydroBASINS no HydroSHEDS ir globāls hierarchiski iekļautu sateces baseinu kopums, izvilkts no HydroSHEDS augstumu hidrografijas 15 loka sekundēs. Divpadsmit Pfafstettera līmeņi iet no kontinentu mēroga baseiniem līdz sīkiem apakšbaseiniem (ap miljonu daudzstūru vissīkākajā sadalījumā). Tas ir slānis «kas kur tek», ne pieprasījuma un piedāvājuma modelis. WRI Aqueduct (kartīte Ūdens stress) ir riska atlants. HydroSHEDS hubs ir hydrosheds.org.',
+      'HydroBASINS no HydroSHEDS ir globāls hierarchiski iekļautu sateces baseinu kopums, izvilkts no HydroSHEDS augstumu hidrografijas 15 loka sekundēs. Divpadsmit Pfafstettera līmeņi iet no kontinentu mēroga baseiniem līdz sīkiem apakšbaseiniem (ap miljonu daudzstūru vissīkākajā sadalījumā). Tas ir slānis «kas kur tek», ne pieprasījuma un piedāvājuma modelis. Pasaules resursu institūta Aqueduct (kartīte Ūdens stress) ir riska atlants. HydroSHEDS hubs ir hydrosheds.org.',
     howToRead:
       'Krāsains daudzstūris ir notece, ne valsts un ne sausuma balles. Iekļautie līmeņi ļauj tuvināt. Beznoteces baseini nesasniedz okeānu. Lejupielādes daudzstūri ir HydroBASINS. Priekšskats ir Commons pasaules sateces baseinu izlase, ne HydroBASINS shapefile.',
     caveats:
@@ -455,29 +455,29 @@ export const lv: Record<string, MapCopy> = {
   },
   'freshwater-aquastat': {
     title: 'Saldūdens resursi (AQUASTAT)',
-    hook: 'Valstu atjaunojamais ūdens un izņemšana no FAO globālās ūdens informācijas sistēmas, statistika un valstu profili, ne viens stresa rastrs.',
+    hook: 'Valstu atjaunojamais ūdens un izņemšana no ANO Pārtikas un lauksaimniecības organizācijas globālās ūdens informācijas sistēmas, statistika un valstu profili, ne viens stresa rastrs.',
     description:
-      'FAO AQUASTAT vāc atjaunojamos ūdens resursus, izņemšanu un apūdeņošanas statistiku, plus valstu un baseinu profilus. Tā ir nacionālo ūdens rēķinu grāmata, ne baseina mēroga riska modelis un ne aku žurnāls. Nesajauc ar WRI Aqueduct (kartīte Ūdens stress) un ne ar gruntsūdens līmeņa karti. IGRAC ir cits produkts, ne šī kartīte.',
+      'ANO Pārtikas un lauksaimniecības organizācijas datubāze AQUASTAT vāc atjaunojamos ūdens resursus, izņemšanu un apūdeņošanas statistiku, plus valstu un baseinu profilus. Tā ir nacionālo ūdens rēķinu grāmata, ne baseina mēroga riska modelis un ne aku žurnāls. Nesajauc ar Pasaules resursu institūta Aqueduct (kartīte Ūdens stress) un ne ar gruntsūdens līmeņa karti. Starptautiskais gruntsūdeņu resursu novērtēšanas centrs ir cits produkts, ne šī kartīte.',
     howToRead:
       'Valsts vidējais slēpj pilsētas, kas ved ūdeni, un saimniecības, kas izžūst. Pārrobežu upes ir kopīgas; AQUASTAT raksta nacionālos rēķinus. Tabulas un profili ir AQUASTAT portālā. Priekšskats ir Our World in Data valstu karte par atjaunojamo saldūdeni uz cilvēku (AQUASTAT caur Pasaules Banku), ne Aqueduct baseini.',
     caveats:
       'Nacionālā statistika kavējas, definīcijas atšķiras. «Atjaunojams» nav tas pats, kas pieejams vai tīrs. Neizgudro slāpstošu valstu rangu no sīktēla.',
     licenseNote:
-      'AQUASTAT ir FAO sistēma; citējiet FAO. Mēs izvietojam apgrieztu Our World in Data kartes eksportu (CC BY) par atjaunojamo saldūdeni uz iedzīvotāju, no AQUASTAT caur Pasaules Banku. Aktuālās tabulas ir FAO AQUASTAT.',
+      'AQUASTAT ir ANO Pārtikas un lauksaimniecības organizācijas sistēma; citējiet šo organizāciju. Mēs izvietojam apgrieztu Our World in Data kartes eksportu (CC BY) par atjaunojamo saldūdeni uz iedzīvotāju, no AQUASTAT caur Pasaules Banku. Aktuālās tabulas ir datubāzē AQUASTAT.',
     imageAlt:
       'Our World in Data horoplēts par atjaunojamo saldūdeni uz cilvēku: blāvas sausās zemes un tumšāks tirkīzs ūdeņiem bagātām valstīm',
   },
   'exclusive-economic-zones': {
     title: 'Ekskluzīvās ekonomiskās zonas',
-    hook: 'Jūras EEZ daudzstūri: kas piesaka kuru okeāna joslu. Papildina sauszemes robežas; ne otrs valstu slānis.',
+    hook: 'Jūras IEZ daudzstūri: kas piesaka kuru okeāna joslu. Papildina sauszemes robežas; ne otrs valstu slānis.',
     description:
-      'Ekskluzīvā ekonomiskā zona parasti ir josla līdz 200 jūras jūdzēm no sākuma līnijas, kur valstij ir suverēnas tiesības uz resursiem ūdenī un gultnē. Marine Regions (Flandrijas jūras institūts) publicē globālu EEZ ģeodatubāzi, parasto publisko atsauci. Tā ir jūras jurisdikcija, ne otra Natural Earth admin-0 valstu karte. Marine Regions hubs ir marineregions.org.',
+      'Ekskluzīvā ekonomiskā zona parasti ir josla līdz 200 jūras jūdzēm no sākuma līnijas, kur valstij ir suverēnas tiesības uz resursiem ūdenī un gultnē. Vietne Marine Regions (Flandrijas jūras institūts) publicē globālu IEZ ģeodatubāzi, parasto publisko atsauci. Tā ir jūras jurisdikcija, ne otra Natural Earth admin-0 valstu karte. Vietne Marine Regions ir marineregions.org.',
     howToRead:
-      'Zila okeāna josla ir pretenzija vai līguma līnija, dažkārt ar pārklāšanos. Atklātā jūra ir tālāk. Strīdīgās EEZ zīmē vienā veidā, lai karti vispār varētu uzzīmēt. Aktuālie daudzstūri ir Marine Regions. Priekšskats ir Commons pasaules EEZ shēma, ne viņu datubāzes izgāšana.',
+      'Zila okeāna josla ir pretenzija vai līguma līnija, dažkārt ar pārklāšanos. Atklātā jūra ir tālāk. Strīdīgās IEZ zīmē vienā veidā, lai karti vispār varētu uzzīmēt. Aktuālie daudzstūri ir vietnē Marine Regions. Priekšskats ir Commons pasaules IEZ shēma, ne viņu datubāzes izgāšana.',
     caveats:
-      'Līgumi, viduslīnijas un kopīgi režīmi mainās. Sīktēls nav UNCLOS tiesvedība. Zvejas un naftas tiesības nav suverenitāte pār katru ūdens staba lietošanu.',
+      'Līgumi, viduslīnijas un kopīgi režīmi mainās. Sīktēls nav tiesvedība pēc ANO Jūras tiesību konvencijas. Zvejas un naftas tiesības nav suverenitāte pār katru ūdens staba lietošanu.',
     licenseNote:
-      'Marine Regions EEZ dati parasti ir CC BY 4.0 (citējiet Flanders Marine Institute). Priekšskats ir B1mbo Commons pasaules EEZ / teritoriālo ūdeņu shēma (CC BY-SA 3.0 CL) pēc VLIZ jūras robežām.',
+      'Vietnes Marine Regions IEZ dati parasti ir CC BY 4.0 (citējiet Flandrijas jūras institūtu). Priekšskats ir B1mbo Commons pasaules IEZ / teritoriālo ūdeņu shēma (CC BY-SA 3.0 CL) pēc Flandrijas jūras institūta jūras robežām.',
     imageAlt:
       'Pasaules kontūra ar tumši zilu jūras joslu ap krastiem un salām, ekskluzīvās ekonomiskās zonas, ne sauszemes robežas',
   },
@@ -499,12 +499,12 @@ export const lv: Record<string, MapCopy> = {
     title: 'Strīdīgās un atdalījušās teritorijas',
     hook: 'Poligoni, ko Natural Earth atzīmē kā atdalījušās vai strīdīgas, kartogrāfa darba kopa strīdīgai sauszemei, nevis tiesas spriedums un ne otrs pasaules valstu slānis.',
     description:
-      'Slānis Admin 0: Breakaway, disputed areas. Tā pati public domain ģimene kā valstu kartīte, bet cits objekts: strīdīgi / īpaši poligoni, ne parastā admin-0 aizpilde. Nelasīt kā valsts atzīšanu. IEZ paliek jūra; šeit sauszeme.',
+      'Slānis „0. līmenis: atdalījušās un strīdīgas teritorijas”. Tā pati public domain ģimene kā valstu kartīte, bet cits objekts: strīdīgi / īpaši poligoni, ne parastā admin-0 aizpilde. Nelasīt kā valsts atzīšanu. IEZ paliek jūra; šeit sauszeme.',
     howToRead: 'Nelasīt kā valsts atzīšanu. IEZ paliek jūra; šeit sauszeme.',
     caveats:
       'Natural Earth atzīmē šos poligonus kā atdalījušās vai strīdīgas, lai karti vispār varētu uzzīmēt. Tas ir kartogrāfisks kodējums, ne valsts atzīšana un ne tiesas spriedums. Nesajauc šo slāni ar valstu kartīti kā otru admin-0 aizpildi.',
     licenseNote:
-      'Natural Earth ir sabiedriskais īpašums. Sīktēls pārkrāso tikai Admin 0: Breakaway, disputed areas poligonus. Sīktēls ir kartogrāfija, ne tiesas spriedums.',
+      'Natural Earth ir sabiedriskais īpašums. Sīktēls pārkrāso tikai slāņa „0. līmenis: atdalījušās un strīdīgas teritorijas” poligonus. Sīktēls ir kartogrāfija, ne tiesas spriedums.',
     imageAlt:
       'Pasaules karte ar krēmīgu sauszemi un gaiši zilu okeānu; koraļļu poligoni atzīmē tikai Natural Earth strīdīgās un atdalījušās teritorijas, ne otra valstu aizpilde un ne tiesas spriedums',
   },
@@ -537,70 +537,70 @@ export const lv: Record<string, MapCopy> = {
       'Pasaules karte ar starptautiskām sauszemes robežām kā tumšām līnijām uz gaišas sauszemes, līniju ģeometrija, ne valstu aizpilde un ne jūras robežas',
   },
   'endangered-languages-unesco': {
-    title: 'Apdraudētās valodas (UNESCO atlants)',
-    hook: 'Valodas, ko UNESCO klasificēja kā apdraudētas vai izzūdošas, apdraudējuma atlants, ne tautu skaitīšana un ne otra ģimeņu karte.',
+    title: 'Apdraudētās valodas (ANO Izglītības, zinātnes un kultūras organizācijas atlants)',
+    hook: 'Valodas, ko ANO Izglītības, zinātnes un kultūras organizācija klasificēja kā apdraudētas vai izzūdošas, apdraudējuma atlants, ne tautu skaitīšana un ne otra ģimeņu karte.',
     description:
-      'Moseley 2010 izdevums (~2500 valodas, apdraudējuma pakāpes pēc paaudžu pārmantošanas). Blakus Glottolog (radniecība) un Ethnologue (dzīvo skaits), cits jautājums: ko UNESCO uzskatīja par apdraudētu. Nelasīt kā etnisko karti vai tiesas spriedumu.',
+      'Moseley 2010 izdevums (~2500 valodas, apdraudējuma pakāpes pēc paaudžu pārmantošanas). Blakus Glottolog (radniecība) un Ethnologue (dzīvo skaits), cits jautājums: ko ANO Izglītības, zinātnes un kultūras organizācija uzskatīja par apdraudētu. Nelasīt kā etnisko karti vai tiesas spriedumu.',
     whyOnShelf:
-      'Blakus Glottolog (radniecība) un Ethnologue (dzīvo skaits), cits jautājums: ko UNESCO uzskatīja par apdraudētu.',
+      'Blakus Glottolog (radniecība) un Ethnologue (dzīvo skaits), cits jautājums: ko ANO Izglītības, zinātnes un kultūras organizācija uzskatīja par apdraudētu.',
     howToRead: 'Nelasīt kā etnisko karti vai tiesas spriedumu.',
-    caveats: 'Valodas ≠ tautas ≠ valstis. Nelasīt kā etnisko karti vai tiesas spriedumu.',
+    caveats: 'Valodas nav tautas, un tautas nav valstis. Nelasīt kā etnisko karti vai tiesas spriedumu.',
     licenseNote:
-      'UNESCO / Moseley (red.) 2010. Priekšskats ir atlanta apdraudējuma pakāpju shēma (ievainojama → izzudusi) uz sabiedriskā īpašuma pasaules kontūra, ne etnisks horoplēts un ne otrs Glottolog ģimeņu koks. Citējiet UNESDOC izdevumu.',
+      'ANO Izglītības, zinātnes un kultūras organizācija / Moseley (red.) 2010. Priekšskats ir atlanta apdraudējuma pakāpju shēma (no ievainojamas līdz izzudušai) uz sabiedriskā īpašuma pasaules kontūra, ne etnisks horoplēts un ne otrs Glottolog ģimeņu koks. Citējiet UNESDOC izdevumu.',
     imageAlt:
-      'Shēmatiska pasaules karte ar UNESCO atlanta apdraudējuma pakāpju punktiem no ievainojamas (dzeltena) līdz izzudušai (melna), ne tautu skaitīšana un ne valodu saimju karte',
+      'Shēmatiska pasaules karte ar ANO Izglītības, zinātnes un kultūras organizācijas atlanta apdraudējuma pakāpju punktiem no ievainojamas (dzeltena) līdz izzudušai (melna), ne tautu skaitīšana un ne valodu saimju karte',
   },
   'wals-language-structures': {
     title: 'Pasaules valodu struktūru atlants (WALS)',
     hook: 'Valodu strukturālās iezīmes: fonētika, vārdu kārtība, gramatika, no aprakstošām gramatikām. Tipoloģija, ne etniskums un ne ģimeņu koks.',
     description:
-      'WALS Online datubāze (MPI EVA). Glottolog = radniecība; WALS = kuras strukturālās iezīmes kur sastopamas. Krāsa iezīmes kartē: kods izlasē, ne «tauta» un ne valsts.',
-    whyOnShelf: 'Glottolog = radniecība; WALS = kuras strukturālās iezīmes kur sastopamas.',
+      'WALS Online datubāze (Maksa Planka Evolucionārās antropoloģijas institūts). Glottolog rāda radniecību; WALS rāda, kuras strukturālās iezīmes kur sastopamas. Krāsa iezīmes kartē: kods izlasē, ne «tauta» un ne valsts.',
+    whyOnShelf: 'Glottolog rāda radniecību; WALS rāda, kuras strukturālās iezīmes kur sastopamas.',
     howToRead: 'Krāsa iezīmes kartē: kods izlasē, ne «tauta» un ne valsts.',
-    caveats: 'Valodas ≠ tautas ≠ valstis. Krāsa: kods izlasē, ne «tauta» un ne valsts.',
+    caveats: 'Valodas nav tautas, un tautas nav valstis. Krāsa: kods izlasē, ne «tauta» un ne valsts.',
     licenseNote:
-      'WALS Online dati ir CC BY 4.0 (Dryer & Haspelmath / Maksa Planka evolūcijas antropoloģijas institūts). Priekšskats pārzīmē iezīmi 1A, līdzskaņu inventāra lielumu (Maddieson), no CLDF laidiena: strukturālās tipoloģijas karte, ne Glottolog saimes un ne UNESCO apdraudējuma punkti.',
+      'WALS Online dati ir CC BY 4.0 (Dryer & Haspelmath / Maksa Planka evolūcijas antropoloģijas institūts). Priekšskats pārzīmē iezīmi 1A, līdzskaņu inventāra lielumu (Maddieson), no CLDF laidiena: strukturālās tipoloģijas karte, ne Glottolog saimes un ne ANO Izglītības, zinātnes un kultūras organizācijas apdraudējuma punkti.',
     imageAlt:
       'WALS Online karte par līdzskaņu inventāra lielumu: krāsaini punkti valodu atsauces vietās no maza (zils) līdz lielam (sarkans), tipoloģija, ne etniskums un ne ģimeņu koks',
   },
   'language-areas-asher-moseley': {
     title: 'Valodu areāli (Asher & Moseley)',
     hook: 'Atvērti areālu poligoni no Asher & Moseley atlanta, piesaistīti Glottocode: laukumi, ne Glottolog punkti, un joprojām ne tautu skaitīšana.',
-    description: '~6992 poligoni; Glottolog punkti ≠ areāli. Lasīt kā atlanta vispārinājumu, ne suverenitāti un ne «asinis».',
-    whyOnShelf: 'Glottolog punkti ≠ areāli.',
+    description: '~6992 poligoni; Glottolog punkti nav areāli. Lasīt kā atlanta vispārinājumu, ne suverenitāti un ne «asinis».',
+    whyOnShelf: 'Glottolog punkti nav areāli.',
     howToRead: 'Lasīt kā atlanta vispārinājumu, ne suverenitāti un ne «asinis».',
-    caveats: 'Valodas ≠ tautas ≠ valstis. Lasīt kā atlanta vispārinājumu, ne suverenitāti un ne «asinis».',
+    caveats: 'Valodas nav tautas, un tautas nav valstis. Lasīt kā atlanta vispārinājumu, ne suverenitāti un ne «asinis».',
     licenseNote:
       'Areālu poligoni no Glottography/asher2007world (CC BY 4.0), digitalizēti no Asher & Moseley un piesaistīti Glottocode; citējiet Ranacher et al., Scientific Data 2025. Priekšskats ir laukumu izlase no tradicionālajām / kontakta laika lapām, ne Glottolog saimju horoplēts un ne tautu skaitīšana.',
     imageAlt:
       'Valodu areālu poligonu izlase, digitalizēta no Asher & Moseley atlanta un piesaistīta Glottocode, laukumi, ne Glottolog punkti un ne tautu skaitīšana',
   },
   'endangered-languages-project': {
-    title: 'Endangered Languages Project katalogs',
-    hook: 'Dzīvs katalogs un karte apdraudētajām valodām ar resursiem kopienām, cits skats uz apdraudējumu blakus UNESCO 2010 atlantam, ne otrs Glottolog.',
+    title: 'Apdraudēto valodu projekta katalogs',
+    hook: 'Dzīvs katalogs un karte apdraudētajām valodām ar resursiem kopienām, cits skats uz apdraudējumu blakus ANO Izglītības, zinātnes un kultūras organizācijas 2010 atlantam, ne otrs Glottolog.',
     description:
-      'Nepeļņas ELP: katalogs, karte, vitalitāte, resursu bibliotēka. Nejauc ar UNESCO 2010 izdevumu un nelasīt kā etnisko/politisko karti.',
-    whyOnShelf: 'Nejauc ar UNESCO 2010 izdevumu.',
-    howToRead: 'Nejauc ar UNESCO 2010 izdevumu un nelasīt kā etnisko/politisko karti.',
-    caveats: 'Valodas ≠ tautas ≠ valstis. Nelasīt kā etnisko/politisko karti.',
+      'Bezpeļņas Apdraudēto valodu projekts: katalogs, karte, vitalitāte, resursu bibliotēka. Nejauc ar ANO Izglītības, zinātnes un kultūras organizācijas 2010 izdevumu un nelasīt kā etnisko/politisko karti.',
+    whyOnShelf: 'Nejauc ar ANO Izglītības, zinātnes un kultūras organizācijas 2010 izdevumu.',
+    howToRead: 'Nejauc ar ANO Izglītības, zinātnes un kultūras organizācijas 2010 izdevumu un nelasīt kā etnisko/politisko karti.',
+    caveats: 'Valodas nav tautas, un tautas nav valstis. Nelasīt kā etnisko/politisko karti.',
     licenseNote:
-      'Endangered Languages Project. Priekšskats ir dzīva kataloga shēma: atšķirīga no UNESCO atlanta pakāpēm un Ethnologue EGIDS punktiem, un ne politiska karte.',
+      'Apdraudēto valodu projekts. Priekšskats ir dzīva kataloga shēma: atšķirīga no ANO Izglītības, zinātnes un kultūras organizācijas atlanta pakāpēm un Ethnologue EGIDS punktiem, un ne politiska karte.',
     imageAlt:
-      'Shēmatiska apdraudēto valodu kataloga karte Endangered Languages Project krāsās, vitalitātes punkti, ne UNESCO 2010 atlants un ne otrs Glottolog',
+      'Shēmatiska apdraudēto valodu kataloga karte Apdraudēto valodu projekta krāsās, vitalitātes punkti, ne ANO Izglītības, zinātnes un kultūras organizācijas 2010 atlants un ne otrs Glottolog',
   },
   'groundwater-whymap': {
     title: 'Gruntsūdens līmeņa pazemināšanās',
     hook: 'Kur Aqueduct 4.0 vērtē krītošu gruntsūdens līmeni, baseina riska vērtējums, ne WHYMAP ūdensnesēju karte un ne akas žurnāls.',
     description:
-      'WRI Aqueduct 4.0 publicē bāzes rādītāju gruntsūdens līmeņa pazemināšanai apakšbaseinos, vērtējumā no 0 līdz 5. Tas ir modelēts kritums, ne WHYMAP vides karte un ne ūdens stresa vērtējums blakus kartē.',
+      'Pasaules resursu institūta Aqueduct 4.0 publicē bāzes rādītāju gruntsūdens līmeņa pazemināšanai apakšbaseinos, vērtējumā no 0 līdz 5. Tas ir modelēts kritums, ne WHYMAP vides karte un ne ūdens stresa vērtējums blakus kartē.',
     whyOnShelf:
       'Ūdens stress salīdzina pieprasījumu ar pieejamo ūdeni. Šī karte ir atsevišķs Aqueduct rādītājs par krītošu gruntsūdens līmeni.',
     howToRead:
       'Krāsa ir Aqueduct vērtējums no 0 līdz 5. Pelēka zeme nozīmē, ka bāzes slānī vērtējuma nav. Augsts vērtējums ir modelēts kritums, ne izmērīta aka.',
     caveats:
-      'Daudziem baseiniem vērtējuma nav: pelēks ir iztrūkums, ne „ūdens nav”. Tas ir modelis, ne WHYMAP karte un ne IGRAC GGIS.',
+      'Daudziem baseiniem vērtējuma nav: pelēks ir iztrūkums, ne „ūdens nav”. Tas ir modelis, ne WHYMAP karte un ne Starptautiskā gruntsūdeņu resursu novērtēšanas centra sistēma GGIS.',
     licenseNote:
-      'Aqueduct 4.0 ir CC BY 4.0 (World Resources Institute). Karte ir bāzes gruntsūdens līmeņa pazemināšanās vērtējums. Citējiet Kuzma et al. 2023. Šī nav WHYMAP karte.',
+      'Aqueduct 4.0 ir CC BY 4.0 (Pasaules resursu institūts). Karte ir bāzes gruntsūdens līmeņa pazemināšanās vērtējums. Citējiet Kuzma et al. 2023. Šī nav WHYMAP karte.',
     imageAlt:
       'Pasaules karte ar Aqueduct 4.0 gruntsūdens līmeņa pazemināšanās vērtējumiem: tumšāk tur, kur modelis rāda kritumu, pelēki tur, kur vērtējuma nav',
   },
@@ -608,8 +608,8 @@ export const lv: Record<string, MapCopy> = {
     title: 'Globālie ezeri (HydroLAKES)',
     hook: 'Krasta poligoni ~1,4 milj. ezeriem un ūdenskrātuvēm ≥10 ha: ezeru inventārs, ne baseini un ne stresa indekss.',
     description:
-      'Tā pati HydroSHEDS saime kā HydroBASINS, bet objekts = ezera/ūdenskrātuves krasts. Ne mitrāju karte (GLWD) un ne ūdens kvalitāte.',
-    whyOnShelf: 'Tā pati HydroSHEDS saime kā HydroBASINS, bet objekts = ezera/ūdenskrātuves krasts.',
+      'Tā pati HydroSHEDS saime kā HydroBASINS, bet objekts ir ezera/ūdenskrātuves krasts. Ne mitrāju karte (GLWD) un ne ūdens kvalitāte.',
+    whyOnShelf: 'Tā pati HydroSHEDS saime kā HydroBASINS, bet objekts ir ezera/ūdenskrātuves krasts.',
     howToRead: 'Ne mitrāju karte (GLWD) un ne ūdens kvalitāte.',
     caveats:
       'Ne mitrāju karte (GLWD) un ne ūdens kvalitāte. Tilpums un dziļums lielākajai daļai ir modeļa aplēses.',
@@ -622,8 +622,8 @@ export const lv: Record<string, MapCopy> = {
     title: 'Ezeri un mitrāji (GLWD v2)',
     hook: 'Pasaules iekšzemes ūdeņi 33 ūdenstilpju un mitrāju klasēs, purvi, kūdrāji, periodiski ūdeņi u.c., ne otrs HydroLAKES krastu slānis.',
     description:
-      'GLWD v2 (~15″, līdz ~18,2 milj. km²). HydroLAKES = krasti ≥10 ha; GLWD = plašākas mitrāju klases. Ne Ramsar saraksts un ne ūdens stress.',
-    whyOnShelf: 'HydroLAKES = krasti ≥10 ha; GLWD = plašākas mitrāju klases.',
+      'GLWD v2 (~15″, līdz ~18,2 milj. km²). HydroLAKES ir krasti ≥10 ha; GLWD ir plašākas mitrāju klases. Ne Ramsar saraksts un ne ūdens stress.',
+    whyOnShelf: 'HydroLAKES ir krasti ≥10 ha; GLWD ir plašākas mitrāju klases.',
     howToRead: 'Ne Ramsar saraksts un ne ūdens stress.',
     caveats: 'Ne Ramsar saraksts un ne ūdens stress. HydroLAKES paliek krastu inventārs.',
     licenseNote:
@@ -635,14 +635,14 @@ export const lv: Record<string, MapCopy> = {
     title: 'Upju plūdu risks',
     hook: 'Aqueduct 4.0 bāzes upju plūdu risks: vērtējums no 0 līdz 5, ne ūdens stresa karte un ne applūšanas dziļuma karte.',
     description:
-      'Karte ir WRI Aqueduct 4.0 bāzes upju plūdu riska vērtējums apakšbaseinos, no 0 līdz 5. Tas ir modeļa vērtējums, ne ūdens dziļums. Rīks Aqueduct Floods publicē applūšanas dziļumu pēc atkārtošanās perioda upēm un piekrastei; šie rastri šeit nav uzzīmēti.',
+      'Karte ir Pasaules resursu institūta Aqueduct 4.0 bāzes upju plūdu riska vērtējums apakšbaseinos, no 0 līdz 5. Tas ir modeļa vērtējums, ne ūdens dziļums. Rīks Aqueduct Floods publicē applūšanas dziļumu pēc atkārtošanās perioda upēm un piekrastei; šie rastri šeit nav uzzīmēti.',
     whyOnShelf: 'Ūdens stress salīdzina pieprasījumu ar noteci. Šī kartīte ir atsevišķs Aqueduct vērtējums upju plūdu riskam.',
     howToRead:
       'Krāsa ir vērtējums no 0 līdz 5. Augstāks vērtējums ir augstāks modelētais upju plūdu risks, ne ūdens dziļums un ne prognoze, ka pilsēta applūdīs rīt.',
     caveats:
       'Vērtējums ir modelis. Tā nav applūšanas dziļuma karte un ne ūdens stresa vērtējums. Dziļuma kartes un piekrastes risks paliek Aqueduct Floods.',
     licenseNote:
-      'Aqueduct 4.0 ir CC BY 4.0 (World Resources Institute). Karte ir bāzes upju plūdu riska vērtējums, ne Aqueduct Floods dziļuma rastrs un ne ūdens stresa vērtējums. Citējiet Kuzma et al. 2023.',
+      'Aqueduct 4.0 ir CC BY 4.0 (Pasaules resursu institūts). Karte ir bāzes upju plūdu riska vērtējums, ne Aqueduct Floods dziļuma rastrs un ne ūdens stresa vērtējums. Citējiet Kuzma et al. 2023.',
     imageAlt:
       'Pasaules karte ar Aqueduct 4.0 upju plūdu riska vērtējumiem: tumšāk tur, kur vērtējums ir augstāks',
   },
@@ -650,7 +650,7 @@ export const lv: Record<string, MapCopy> = {
     title: 'Neskartie meža ainavu kompleksi (IFL)',
     hook: 'Neskartie meža ainavu kompleksi 2020. gadā: IFL komandas savvaļas meža mozaīka, nevis Hansen ikgadējie pikseļi un nevis parku robežas.',
     description:
-      'Neskartie meža ainavu kompleksi (IFL) ir lielas meža mozaīkas bez konstatētas rūpnieciskas infrastruktūras. Šī plate ir 2020. gada izplatība no IFL komandas (UMD GLAD un partneri), CC BY 4.0. Tā pati komanda publicē arī 2000., 2013., 2016. un 2025. gadu. Metode: Potapov et al., Science Advances 2017.',
+      'Neskartie meža ainavu kompleksi (IFL) ir lielas meža mozaīkas bez konstatētas rūpnieciskas infrastruktūras. Šī plate ir 2020. gada izplatība no IFL komandas (Merilendas Universitātes Globālās zemes analīzes laboratorija un partneri), CC BY 4.0. Tā pati komanda publicē arī 2000., 2013., 2016. un 2025. gadu. Metode: Potapov et al., Science Advances 2017.',
     howToRead:
       'Zaļš laukums ir IFL poligons 2020. gada slānī, ne plantācija un ne parka robeža. Starpība starp publicētajiem gadiem ir fragmentācija vai rūpnieciska ielaušanās; tā var atšķirties no Hansen vainagu zuduma kopsummām.',
     caveats:
@@ -664,7 +664,7 @@ export const lv: Record<string, MapCopy> = {
     title: 'Mangrovju platība',
     hook: 'Global Mangrove Watch, 3. versija, 2020. gada platība: paisuma mežs, nevis iekšzemes Hansen un nevis WDPA parki.',
     description:
-      'Karte ir Global Mangrove Watch 3. versijas 2020. gada izplatība: mangrovju pikseļu daļa uz 0,02° režģa (Bunting et al., CC BY 4.0). Vēlākās versijas, tostarp v4.1 gada rinda no 1985. līdz 2025. gadam, publicē JAXA un Zenodo. Šī plate ir 2020. gada v3 izplatība, ne šī vēlākā rinda.',
+      'Karte ir Global Mangrove Watch 3. versijas 2020. gada izplatība: mangrovju pikseļu daļa uz 0,02° režģa (Bunting et al., CC BY 4.0). Vēlākās versijas, tostarp v4.1 gada rinda no 1985. līdz 2025. gadam, publicē Japānas Aerokosmosa izpētes aģentūra un Zenodo. Šī plate ir 2020. gada v3 izplatība, ne šī vēlākā rinda.',
     howToRead:
       'Tumšāks zaļš ir lielāka mangrovju pikseļu daļa 2020. gadā. Tas ir GMW klasifikatora paisuma mežs, ne koraļļu rifs, ne sāls purvs un ne aizsardzības statuss. Nejaukt šo platību ar Hansen kopsummām.',
     caveats:
@@ -676,15 +676,15 @@ export const lv: Record<string, MapCopy> = {
   },
   'primary-humid-tropical-forests': {
     title: 'Primārie mitrie tropu meži',
-    hook: 'UMD GLAD 30 m karte: primāro mitro tropu mežu platība 2001. (Turubanova et al.): primaritātes bāze, nevis Hansen ikgadējie zudumi un nevis IFL izmēra noteikumi.',
+    hook: 'Merilendas Universitātes Globālās zemes analīzes laboratorijas 30 m karte: primāro mitro tropu mežu platība 2001. (Turubanova et al.): primaritātes bāze, nevis Hansen ikgadējie zudumi un nevis IFL izmēra noteikumi.',
     description:
-      '2001. bāzes slānis. UMD GLAD kartēja primāros mitros tropu mežus 30 m no Landsat: mežs, kas nebija pilnībā nocirsts ierakstā, ko izmantoja šai bāzei. Kontinentālie GeoTIFF un Earth Engine kolekcija ir publiski. Metode: Turubanova et al., Environmental Research Letters 2018 (DOI 10.1088/1748-9326/aacd1c). Tikai mitrie tropi.',
+      '2001. bāzes slānis. Merilendas Universitātes Globālās zemes analīzes laboratorija kartēja primāros mitros tropu mežus 30 m no Landsat: mežs, kas nebija pilnībā nocirsts ierakstā, ko izmantoja šai bāzei. Kontinentālie GeoTIFF un Earth Engine kolekcija ir publiski. Metode: Turubanova et al., Environmental Research Letters 2018 (DOI 10.1088/1748-9326/aacd1c). Tikai mitrie tropi.',
     howToRead:
       'Pikselis 1 ir primārais mitrais tropu mežs 2001. kartē; 0 ir cita zeme vai ūdens. Zudumus pēc 2001. parasti lasa ar Hansen / Global Forest Watch. 2001. slānis pats nav 2025. platības karte.',
     caveats:
-      'Tikai mitrie tropi, ne boreālais primārais mežs un ne sausais mežs. Sekundārais mežs pēc nociršanas ir ārpus 2001. primārās klases. Klasifikācijas kļūdas ir malās un sarežģītās mozaīkās. Plantācijas, kas ierīkotas pirms bāzes loģikas, var jaukt vietējo lasījumu: lasi GLAD piezīmes.',
+      'Tikai mitrie tropi, ne boreālais primārais mežs un ne sausais mežs. Sekundārais mežs pēc nociršanas ir ārpus 2001. primārās klases. Klasifikācijas kļūdas ir malās un sarežģītās mozaīkās. Plantācijas, kas ierīkotas pirms bāzes loģikas, var jaukt vietējo lasījumu: lasi laboratorijas piezīmes.',
     licenseNote:
-      'Slāņi ir GLAD datu kopas lapā un Google Earth Engine katalogā. Priekšskats ir Fix Planet mitro tropu joslas shēma, ne 30 m GeoTIFF. Citē Turubanova et al. 2018 un UMD GLAD.',
+      'Slāņi ir laboratorijas datu kopas lapā un Google Earth Engine katalogā. Priekšskats ir Fix Planet mitro tropu joslas shēma, ne 30 m GeoTIFF. Citē Turubanova et al. 2018 un Merilendas Universitātes Globālās zemes analīzes laboratoriju.',
     imageAlt:
       'Pasaules karte ar piesātināti zaļu primāro mitro tropu mežu joslu Amazōnijā, Kongo un Dienvidaustrumāzijā 2001. bāzē, ne boreālais mežs un ne ikgadējais vainagu zudums',
   },
@@ -704,10 +704,10 @@ export const lv: Record<string, MapCopy> = {
   },
   'world-population': {
     title: 'Pasaules iedzīvotāju skaits',
-    cardMeta: 'ANO WPP 2024 · 8,16 miljardi (2024. gada 1. jūlijs)',
+    cardMeta: 'ANO „Pasaules iedzīvotāju perspektīvas 2024”: 8,16 miljardi (2024. gada 1. jūlijs)',
     hook: 'Cik cilvēku dzīvo katrā valstī 2024. gada 1. jūlijā, pēc ANO vidējā varianta aplēsēm.',
     description:
-      'Katra valsts ir krāsota pēc iedzīvotāju skaita 2024. gada 1. jūlijā ANO World Population Prospects 2024 vidējā variantā. Tās pašas tabulas pasaules kopskaits ir 8,16 miljardi. Lielākā valsts kopsumma ir Indijai, tad Ķīnai. Krāsa ir cilvēku skaita logaritmiskā skala: no aptuveni 16 tūkstošiem (zīmēto valstu 5. procentile) līdz 1,45 miljardiem Indijā.',
+      'Katra valsts ir krāsota pēc iedzīvotāju skaita 2024. gada 1. jūlijā ANO „Pasaules iedzīvotāju perspektīvu 2024” vidējā variantā. Tās pašas tabulas pasaules kopskaits ir 8,16 miljardi. Lielākā valsts kopsumma ir Indijai, tad Ķīnai. Krāsa ir cilvēku skaita logaritmiskā skala: no aptuveni 16 tūkstošiem (zīmēto valstu 5. procentile) līdz 1,45 miljardiem Indijā.',
     whyOnShelf:
       'Viens ANO pārskatījums liek katras valsts kopsummu uz vienu datumu. Krāsa ir cilvēku skaits, nevis skaits uz kvadrātkilometru un ne nakts gaismas.',
     howToRead:
@@ -715,13 +715,13 @@ export const lv: Record<string, MapCopy> = {
     caveats:
       'Valsts kopsumma nav blīvuma režģis. Franču Gviāna, Gvadelupa, Martinika, Majota, Reinjona, Gibraltārs, Bonaire, Sinteistatiusa un Saba, kā arī Tokelau ir tabulā, bet šajā Natural Earth 1:50m krasta līnijā tiem nav atsevišķa daudzstūra. 8,16 miljardi ir tabulas rindas „pasaule” kopskaits, nevis krāsoto valstu summa.',
     licenseNote:
-      'ANO DESA, World Population Prospects 2024, demogrāfiskie rādītāji, vidējais variants, iedzīvotāju skaits 2024. gada 1. jūlijā. Robežas: Natural Earth 1:50m, publiskais īpašums.',
+      'ANO Ekonomikas un sociālo lietu departaments, „Pasaules iedzīvotāju perspektīvas 2024”, demogrāfiskie rādītāji, vidējais variants, iedzīvotāju skaits 2024. gada 1. jūlijā. Robežas: Natural Earth 1:50m, publiskais īpašums.',
     imageAlt:
-      'Equal Earth karte ar ANO WPP 2024 valstu iedzīvotāju skaitu 2024. gada 1. jūlijā: tumšāks brūns ir lielāka kopsumma, ar skaitļu skalu',
+      'Equal Earth karte ar ANO „Pasaules iedzīvotāju perspektīvu 2024” valstu iedzīvotāju skaitu 2024. gada 1. jūlijā: tumšāks brūns ir lielāka kopsumma, ar skaitļu skalu',
   },
   'cities-and-towns': {
     title: 'Pilsētas un pilsētciemati',
-    cardMeta: 'GHS-SMOD R2023A · 2020. gada epoha · 0,02° tīkls',
+    cardMeta: 'GHS-SMOD R2023A, 2020. gada epoha, 0,02° tīkls',
     hook: 'Pilsētu centri, pilsētciemati un lauku zeme GHSL apdzīvojuma tīklā 2020. gadam.',
     description:
       'Plate ir GHS-SMOD R2023A 2020. gada epoha, Global Human Settlement Layer apdzīvojuma klasifikācija: pēdējā šī izdevuma epoha, kas veidota no satelītu novērojumiem. 30 loka sekunžu klases ir saskaitītas ar vairākumu 0,02° šūnā. Sarkans ir pilsētas centrs (30. klase). Oranžs ir pilsētciemats vai pusblīvs sakopojums (21., 22. un 23. klase). Olīvzaļš ir lauku šūnas (11., 12. un 13. klase). Lielākā daļa sauszemes platības ir lauku klase.',
@@ -738,7 +738,7 @@ export const lv: Record<string, MapCopy> = {
   },
   'built-up-surface': {
     title: 'Apbūvētā virsma',
-    cardMeta: 'GHS-BUILT-S R2023A · 2020. gada epoha · šūnas procents',
+    cardMeta: 'GHS-BUILT-S R2023A, 2020. gada epoha, šūnas procents',
     hook: 'Cik lielu daļu no katras šūnas veido apbūvētā virsma 2020. gada GHSL tīklā.',
     description:
       'Plate summē GHS-BUILT-S R2023A apbūvēto virsmu 2020. gada epohai, pēdējai šī izdevuma epohai, kas veidota no satelītu novērojumiem. Kvadrātmetri no 30 loka sekunžu tīkla ir saskaitīti katrā 0,02° šūnā un dalīti ar šīs šūnas laukumu. Krāsa ir šis procents logaritmiskā skalā no 0,1 līdz aptuveni 24. Šūnas zem 0,1 procenta paliek zemes krāsā. Skalas augša ir 99,5. procentile šūnām, kurās ir kaut kāda apbūve.',
@@ -755,10 +755,10 @@ export const lv: Record<string, MapCopy> = {
   },
   'population-growth': {
     title: 'Iedzīvotāju skaita pieaugums',
-    cardMeta: 'ANO WPP 2024 · 2024. gada temps · procents gadā',
+    cardMeta: 'ANO „Pasaules iedzīvotāju perspektīvas 2024”: 2024. gada temps, procents gadā',
     hook: 'Katras valsts iedzīvotāju skaita gada izmaiņu temps 2024. gadā, no tā paša ANO vidējā varianta.',
     description:
-      'Katra valsts ir krāsota pēc 2024. gada iedzīvotāju skaita pieauguma tempa ANO World Population Prospects 2024 vidējā variantā, procentos gadā. Skala iet no aptuveni −1,7 līdz 3,4 un ir centrēta uz nulli. No zīmētajām valstīm 60 temps ir negatīvs. Temps virs 3 procentiem šajā tabulā ir arī Angolai (3,0), Kongo Demokrātiskajai Republikai (3,2), Nigērai (3,3), Centrālāfrikas Republikai (3,4) un Somālijai (3,4).',
+      'Katra valsts ir krāsota pēc 2024. gada iedzīvotāju skaita pieauguma tempa ANO „Pasaules iedzīvotāju perspektīvu 2024” vidējā variantā, procentos gadā. Skala iet no aptuveni −1,7 līdz 3,4 un ir centrēta uz nulli. No zīmētajām valstīm 60 temps ir negatīvs. Temps virs 3 procentiem šajā tabulā ir arī Angolai (3,0), Kongo Demokrātiskajai Republikai (3,2), Nigērai (3,3), Centrālāfrikas Republikai (3,4) un Somālijai (3,4).',
     whyOnShelf:
       'Liels iedzīvotāju skaits var mainīties lēni. Šajā tabulā Ķīnas 2024. gada temps ir −0,2 procenti, bet vairākām mazākām valstīm tas ir virs 3 procentiem. Plate rāda tempu, nevis cilvēku skaitu.',
     howToRead:
@@ -766,7 +766,7 @@ export const lv: Record<string, MapCopy> = {
     caveats:
       'Skalas gali ir zīmēto valstu 2. un 98. procentile, tāpēc dažas ātrākas un lēnākas teritorijas dala galu krāsas. Tās pašas mazās teritorijas, kuru nav iedzīvotāju skaita platē, nav arī šeit. Šī nav karte gadam, kurā iedzīvotāju skaits sasniedza maksimumu.',
     licenseNote:
-      'ANO DESA, World Population Prospects 2024, demogrāfiskie rādītāji, vidējais variants, 2024. gada iedzīvotāju skaita pieauguma temps. Robežas: Natural Earth 1:50m, publiskais īpašums.',
+      'ANO Ekonomikas un sociālo lietu departaments, „Pasaules iedzīvotāju perspektīvas 2024”, demogrāfiskie rādītāji, vidējais variants, 2024. gada iedzīvotāju skaita pieauguma temps. Robežas: Natural Earth 1:50m, publiskais īpašums.',
     imageAlt:
       'Equal Earth karte ar ANO 2024. gada iedzīvotāju skaita pieauguma tempu: zils ir samazinājums, sarkans ir pieaugums, ar skaitļu skalu',
   },

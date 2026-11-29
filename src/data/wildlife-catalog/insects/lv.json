@@ -32,16 +32,16 @@
       "imageAlt": "Monarhs ar oranži-melniem spārniem uz zieda",
       "what": "Monarhs (Danaus plexippus) ir tauriņš, kas saistīts ar asklēpiju. Ziemeļamerikas migrējošā pasuga plexippus ir slavenais daudzpaaudžu migrants. Novērtējumā 2023-1 Starptautiskā dabas aizsardzības savienība šo pasugu pārcēla no apdraudētas uz ievainojamu. Pārbīde ir novērtējuma modeļa maiņa, ne pierādījums, ka migrācija ir atveseļojusies. ASV Zivju un savvaļas dienesta iekļaušanas process joprojām iet.",
       "range": "Migrējošā pasuga vairojas lielā daļā Ziemeļamerikas un ziemo Meksikā un Kalifornijā. Citas, galvenokārt nemigrējošas, populācijas dzīvo salās un Amerikas tropos. Šī kartīte ir par migrentu.",
-      "story": "Ziemošanas kopas Meksikā un Kalifornijā sašaurinājās 20. gadsimta beigās un 21. sākumā, kad zuda asklēpija un ziemas mežs un ekstrēmi laikapstākļi sita naktsvietas. Statusa pazemināšana Sarkanajā sarakstā 2023. gadā neapgalvoja, ka ceļš ir vesels. Tā mainīja, kā skaita mazu, svārstīgu skaitu. USFWS savu lēmumu vēl nav beidzis.",
-      "when": "Migrējošā pasuga: Sarkanajā sarakstā ievainojama (2023-1), iepriekš apdraudēta. USFWS iekļaušana joprojām atvērta.",
+      "story": "Ziemošanas kopas Meksikā un Kalifornijā sašaurinājās 20. gadsimta beigās un 21. sākumā, kad zuda asklēpija un ziemas mežs un ekstrēmi laikapstākļi sita naktsvietas. Statusa pazemināšana Sarkanajā sarakstā 2023. gadā neapgalvoja, ka ceļš ir vesels. Tā mainīja, kā skaita mazu, svārstīgu skaitu. ASV Zivju un savvaļas dzīvnieku dienests savu lēmumu vēl nav beidzis.",
+      "when": "Migrējošā pasuga: Sarkanajā sarakstā ievainojama (2023-1), iepriekš apdraudēta. ASV Zivju un savvaļas dzīvnieku dienesta lēmums par iekļaušanu sarakstā joprojām nav pieņemts.",
       "humanRole": "Dzīvotņu zudums, pesticīdi un mainīts klimats migrācijā, kas jau bija atkarīga no dažiem ziemas birzīm.",
       "sources": [],
-      "sourcesNote": "Starptautiskās dabas aizsardzības savienības Sarkanais saraksts (Danaus plexippus plexippus, VU 2023-1; sugas lapa); USFWS monarha lapa."
+      "sourcesNote": "Starptautiskās dabas aizsardzības savienības Sarkanais saraksts (Danaus plexippus plexippus, VU 2023-1; sugas lapa); ASV Zivju un savvaļas dzīvnieku dienesta monarha lapa."
     },
     "franklins-bumble-bee": {
       "commonName": "Franklina kamene",
       "hook": "Kamene ar sīku Oregonas-Kalifornijas areālu, kas sabruka 1990.-2000. gados.",
-      "imageAlt": "Franklina kamene uz zieda, dzeltenmelna: USDA foto",
+      "imageAlt": "Franklina kamene uz zieda, dzeltenmelna: ASV Lauksaimniecības departamenta foto",
       "what": "Franklina kamene (Bombus franklini) ir kamene ar vienu no mazākajiem areāliem ģintī Bombus: sloksne dienvidu Oregonā un ziemeļu Kalifornijā. Statuss Sarkanajā sarakstā: kritiski apdraudēta. Uzskaites no 1990. gadiem līdz 2000. gadiem dokumentēja sabrukumu.",
       "range": "Īss Klamatas-Siskijū posms, vēsturiski no dienvidu Oregonas uz ziemeļu Kaliforniju. Tā nekad nebija kontinenta bite.",
       "story": "Speciālistiem tā bija vietēji pazīstama, tad ap desmit gadiem kļuva izzūdoši reta. Parastie aizdomās turamie ir slimību pārnese no turētām bitēm, dzīvotņu zudums un mazais areāls; pēdējo plaši pieņemto novērojumu ir maz. Areāls vienmēr bija īsa Oregonas-Kalifornijas sloksne: ne aizstājēja visām krītošajām Bombus.",
@@ -52,11 +52,11 @@
     },
     "american-burying-beetle": {
       "commonName": "Amerikas kapsētājvabole",
-      "hook": "Maitas speciālists ar ASV atlieku populācijām, iekļauts Endangered Species Act sarakstā.",
+      "hook": "Maitas speciālists ar ASV atlieku populācijām, iekļauts ASV Apdraudēto sugu likuma sarakstā.",
       "imageAlt": "Amerikas kapsētājvabole, oranžmelna, uz gaišas zemes",
-      "what": "Amerikas kapsētājvabole (Nicrophorus americanus) ir maitas speciālists: pieaugušie aprok sīkus mugurkaulnieku liemeņus kā barību kāpuriem. Tā ir ASV Endangered Species Act sarakstā. Atlieku populācijas turas dažos štatos. Šī kartīte nenorāda aktuālu Starptautiskās dabas aizsardzības savienības globālo vērtējumu.",
+      "what": "Amerikas kapsētājvabole (Nicrophorus americanus) ir maitas speciālists: pieaugušie aprok sīkus mugurkaulnieku liemeņus kā barību kāpuriem. Tā ir ASV Apdraudēto sugu likuma sarakstā. Atlieku populācijas turas dažos štatos. Šī kartīte nenorāda aktuālu Starptautiskās dabas aizsardzības savienības globālo vērtējumu.",
       "range": "Kādreiz liela daļa austrumu un vidējo ASV. Šodien izklaidus atliekas (tostarp Lielajos līdzenumos un Jaunanglijā) un reintrodukcijas vietas. Tā nav Eirāzijas kapsētājvabole.",
-      "story": "Kad mežus un prērijas pārvērta un maitas kļuva mazāk vai toksiskas, vabole izzuda no lielākās daļas kādreizējās kartes. ESA iekļaušana, audzēšana un izlaišana uzturēja dažas populācijas uzskaites grāmatās. Atjaunošanās ir vietēja, ne atgriezts kontinents.",
+      "story": "Kad mežus un prērijas pārvērta un maitas kļuva mazāk vai toksiskas, vabole izzuda no lielākās daļas kādreizējās kartes. Iekļaušana ASV Apdraudēto sugu likuma sarakstā, audzēšana un izlaišana uzturēja dažas populācijas uzskaites grāmatās. Atjaunošanās ir vietēja, ne atgriezts kontinents.",
       "when": "Federālais saraksts ASV. Tikai atlieku un pārvaldītas populācijas.",
       "humanRole": "Zemes pārvēršana un retināts maitas krājums; vēlāk likums un izlaišanas uzturēja atlikumu.",
       "sources": [],
@@ -66,23 +66,23 @@
       "commonName": "Haina smaragdspāre",
       "hook": "Kaļķaino avoksnāju spāre ASV Vidējos Rietumos: federāli iekļauta, atkarīga no gruntsūdeņiem.",
       "imageAlt": "Haina smaragdspāre ar metāliski zaļu krūti, sēž",
-      "what": "Haina smaragdspāre (Somatochlora hineana) ir kaļķaino fen spāre: gruntsūdeņu baroti mitrāji uz kaļķakmens vai dolomīta: ASV Vidējos Rietumos. Tā ir federāli iekļauta Endangered Species Act. Kartīte nenorāda Starptautiskās dabas aizsardzības savienības globālo vērtējumu.",
-      "range": "Izklaidus fen Vidējos Rietumos, vēsturiski daļas Ilinoisas, Viskonsinas, Mičiganas, Misūri un kaimiņu štatu. Kāpuriem vajag šo avoksnāju vēso, minerālbagāto ūdeni.",
-      "story": "Fen nosusināja, raka karjeros vai nogrieza no gruntsūdeņiem. Spāre, kas neizmanto saimniecības dīķi, izzūd kopā ar fen. Iekļaušana un avoksnāju aizsardzība ir atlikušie rīki. Tā nav katra apgabala dīķa spāre.",
+      "what": "Haina smaragdspāre (Somatochlora hineana) ir kaļķaino avoksnāju spāre: gruntsūdeņu baroti mitrāji uz kaļķakmens vai dolomīta: ASV Vidējos Rietumos. Tā ir federāli iekļauta ASV Apdraudēto sugu likuma sarakstā. Kartīte nenorāda Starptautiskās dabas aizsardzības savienības globālo vērtējumu.",
+      "range": "Izklaidus avoksnāji Vidējos Rietumos, vēsturiski daļas Ilinoisas, Viskonsinas, Mičiganas, Misūri un kaimiņu štatu. Kāpuriem vajag šo avoksnāju vēso, minerālbagāto ūdeni.",
+      "story": "Avoksnājus nosusināja, raka karjeros vai nogrieza no gruntsūdeņiem. Spāre, kas neizmanto saimniecības dīķi, izzūd kopā ar avoksnājiem. Iekļaušana un avoksnāju aizsardzība ir atlikušie rīki. Tā nav katra apgabala dīķa spāre.",
       "when": "Federālais saraksts ASV. Piesaistīta retam mitrāja veidam.",
-      "humanRole": "Kaļķaino fen nosusināšana, karjeri un apbūve: vienīgā sugas dzīvotne.",
+      "humanRole": "Kaļķaino avoksnāju nosusināšana, karjeri un apbūve: vienīgā sugas dzīvotne.",
       "sources": [],
       "sourcesNote": "ASV Zivju un savvaļas dienesta sugas lapa (Somatochlora hineana)."
     },
     "rusty-patched-bumble-bee": {
       "commonName": "Rūsganā plankuma kamene",
-      "hook": "Kādreiz parasta ASV austrumos un Kanādas dienvidos; pēc strauja sabrukuma 2000. gadu sākumā iekļauta Endangered Species Act 2017. gadā, un jaunākie atradumi aptver tikai aptuveni 13 ASV štatus un vienu Kanādas provinci.",
+      "hook": "Kādreiz parasta ASV austrumos un Kanādas dienvidos; pēc strauja sabrukuma 2000. gadu sākumā iekļauta ASV Apdraudēto sugu likuma sarakstā 2017. gadā, un jaunākie atradumi aptver tikai aptuveni 13 ASV štatus un vienu Kanādas provinci.",
       "imageAlt": "Rūsganā plankuma kamene uz violetas bergamotes, ar rūsganu plankumu uz vēdera",
       "what": "Viena no aptuveni 21 ASV austrumu kameņu sugām: putekšņus uzkrājoša sociāla bite, kuras darba bitēm uz vēdera ir raksturīgs rūsganais plankums (no tā nosaukums). Tā ir Bombus affinis, ne Franklina kamene (Bombus franklini).",
       "range": "Vēsturiskais areāls no Džordžijas ziemeļos līdz dienvidu Kvebekai un Ontārio un rietumos uz Dakotām. Kopš aptuveni 2000. gada ASV Zivju un savvaļas dienesta pārskats to apstiprina daudz mazākā skaitā vienību: aptuveni 13 ASV štatos un vienā Kanādas provincē.",
       "story": "Patogēni, pesticīdi, dzīvotņu zudums, konkurence ar turētām bitēm un klimata stress sakrājās areāla sabrukumā. Franklina kamene ir cita suga ar sīku Oregonas-Kalifornijas areālu. Šī kamene kādreiz bija parasta kontinenta austrumu pusē.",
-      "when": "ASV Zivju un savvaļas dienests: federāli Endangered (2017); atjaunošanas plāns pabeigts 2021. gadā. Jaunākie atradumi aptver aptuveni 13 ASV štatus un vienu Kanādas provinci.",
-      "humanRole": "Pesticīdi, patogēni no turētām bitēm, zaudētas dzīvotnes un mainīts klimats samazināja kādreiz parasto austrumu kameni līdz daļai no kartes. 2017. gada Endangered Species Act iekļaušana un 2021. gada atjaunošanas plāns ir federālā atbilde.",
+      "when": "ASV Zivju un savvaļas dienests: federāli apdraudēta (2017); atjaunošanas plāns pabeigts 2021. gadā. Jaunākie atradumi aptver aptuveni 13 ASV štatus un vienu Kanādas provinci.",
+      "humanRole": "Pesticīdi, patogēni no turētām bitēm, zaudētas dzīvotnes un mainīts klimats samazināja kādreiz parasto austrumu kameni līdz daļai no kartes. 2017. gada iekļaušana ASV Apdraudēto sugu likuma sarakstā un 2021. gada atjaunošanas plāns ir federālā atbilde.",
       "sources": [],
       "sourcesNote": "ASV Zivju un savvaļas dienests: rūsganā plankuma kamene (Bombus affinis)."
     },
@@ -96,14 +96,14 @@
       "when": "Starptautiskās dabas aizsardzības savienības vērtējums Eiropai un 27 Eiropas Savienības valstīm (2023): gandrīz apdraudēta pēc kritērija B2b(ii,iii). Kāpuru attīstība parasti ilgst 4-5 gadus, tāpēc robs mirušajā koksnē kož ilgāk nekā desmitgadi.",
       "humanRole": "Cilvēki izvāc celmus, nozāģē vecos platlapjus un pārrauj trūdošās koksnes nepārtrauktību, kas kāpuriem vajadzīga. Vabole ir Dzīvotņu direktīvas karogs šai koksnei.",
       "sources": [],
-      "sourcesNote": "Starptautiskās dabas aizsardzības savienības Sarkanais saraksts (Lucanus cervus, Eiropa un 27 Eiropas Savienības valstis, gandrīz apdraudēta, 2023); EUNIS; JNCC, Apvienotās Karalistes Dzīvotņu direktīvas 17. pants, S1083 (2019)."
+      "sourcesNote": "Starptautiskās dabas aizsardzības savienības Sarkanais saraksts (Lucanus cervus, Eiropa un 27 Eiropas Savienības valstis, gandrīz apdraudēta, 2023); Eiropas dabas informācijas sistēma; Apvienotās Karalistes Apvienotā dabas aizsardzības komiteja, Dzīvotņu direktīvas 17. pants, S1083 (2019)."
     },
     "hermit-beetle": {
       "commonName": "Eremītvabole",
       "hook": "Skarabejs, kas gandrīz visu mūžu dzīvo vecu dobumainu koku trūdē Eiropā: Starptautiskā dabas aizsardzības savienība (2023) to vērtē kā gandrīz apdraudētu, jo vecie koki joprojām zūd un nākamā dobumu paaudze atpaliek par gadu desmitiem.",
       "imageAlt": "Tumši brūna eremītvabole uz veca koka raupjās mizas",
       "what": "Obligāta saproksilā skarabeju vabole (Osmoderma eremita) dobumainos platlapju kokos. Pieaugušie reti lido tālu; populācijas paaudzēm sēž vienā kokā vai sīkā koku grupā.",
-      "range": "Eiropa un EU27. Izplatības apmērs ir liels, bet vairošanās vietu aizņemtā platība lēsta tikai aptuveni 2000-2500 km², un šīs vietas ir stipri sadrumstalotas.",
+      "range": "Eiropa un 27 Eiropas Savienības valstis. Izplatības apmērs ir liels, bet vairošanās vietu aizņemtā platība lēsta tikai aptuveni 2000-2500 km², un šīs vietas ir stipri sadrumstalotas.",
       "story": "Briežvaboles kāpuriem vajag mitras mirušās koksnes apjomu. Eremītvabolei vajag dobumu ar trūdi, un nākamā dobumu paaudze atpaliek par gadu desmitiem no kokiem, ko zaudē tagad. Tā kā pieaugušie reti lido tālu, robs starp vecajiem kokiem var izolēt populāciju paaudzēm.",
       "when": "Sarkanajā sarakstā (2023): gandrīz apdraudēts, B2ab(ii,iii,v). Vecie dobumainie koki nepārtraukti samazinās, un dobumu atjaunošanās ilgst ilgi.",
       "humanRole": "Veco dobumaino koku nociršana un nākamās dobumu paaudzes trūkums atņem vienīgās vietas, kur šī vabole var vairoties.",
@@ -116,23 +116,23 @@
       "imageAlt": "Solnāja smilšvabole, metāliski zaļi bronzas krāsā, uz gaišām sāļām dūņām",
       "what": "Maza, ātra plēsīga vabole kailās sāļās dūņās gar Salt Creek un Little Salt Creek. Kāpuri rok alas sāls garozā; pieaugušie medī atklātos līdzenumos. Taksonomija dažkārt lieto Ellipsoptera nevadica lincolniana; ASV Zivju un savvaļas dienesta lapa joprojām ved ar Cicindela nevadica lincolniana.",
       "range": "Austrumnebraskas sāļie mitrāji, atlieku sālslīdzenumos gar Salt Creek un Little Salt Creek uz ziemeļiem no Linkolnas. Tā nav maitas vabole un nav plaši izplatīta smilšvabole.",
-      "story": "Dambji, gultnes regulēšana un Linkolnas augšana izdzēsa lielāko daļu sāļā mitrāja, atstājot vienu trauslu metapopulāciju. Nebraska Game and Parks uzskaišu kopsavilkums: sešas populācijas 1991. gadā, un trīs no tām vēlāk zaudētas. Katrs nesenais skaits nāk no saujiņas atlieku vietu.",
-      "when": "Endangered ASV Endangered Species Act. Intensīvas uzskaites kopš 1991. gada ietver maksimumu 777 pieaugušos (2002), minimumu 153 (2005) un 374 saskaitītus 2012. gadā. Dienesta sugas lapa un parakstītais atjaunošanas plāns dokumentē iekļaušanu un atjaunošanas aprises.",
+      "story": "Dambji, gultnes regulēšana un Linkolnas augšana izdzēsa lielāko daļu sāļā mitrāja, atstājot vienu trauslu metapopulāciju. Nebraskas Medību un parku komisijas uzskaišu kopsavilkums: sešas populācijas 1991. gadā, un trīs no tām vēlāk zaudētas. Katrs nesenais skaits nāk no saujiņas atlieku vietu.",
+      "when": "Apdraudēta saskaņā ar ASV Apdraudēto sugu likumu. Intensīvas uzskaites kopš 1991. gada ietver maksimumu 777 pieaugušos (2002), minimumu 153 (2005) un 374 saskaitītus 2012. gadā. Dienesta sugas lapa un parakstītais atjaunošanas plāns dokumentē iekļaušanu un atjaunošanas aprises.",
       "humanRole": "Nosusināšana, dambji, gultnes regulēšana un pilsētas augšana ap Linkolnu atņēma lielāko daļu sāļo līdzenumu, kur vabole medī un rok alas.",
       "sources": [],
-      "sourcesNote": "ASV Zivju un savvaļas dienesta sugas lapa; Nebraska Game and Parks; USFWS solnāja smilšvaboles atjaunošanas plāns; Nebraskas-Linkolnas universitātes vizuālie populācijas novērtējumi."
+      "sourcesNote": "ASV Zivju un savvaļas dzīvnieku dienesta sugas lapa; Nebraskas Medību un parku komisija; ASV Zivju un savvaļas dzīvnieku dienesta solnāja smilšvaboles atjaunošanas plāns; Nebraskas-Linkolnas universitātes vizuālie populācijas novērtējumi."
     },
     "wetapunga": {
       "commonName": "Vetapunga",
-      "hook": "Jaunzēlandes lielākā veta: kādreiz sarukusi līdz Hauturu-o-Toi / Little Barrier, tad audzēta un pārvietota: Auckland Zoo un partneri izlaiduši vairāk nekā 5000 dzīvnieku plēsēju brīvās salās, un NZTCS sugu vērtē kā Nationally Increasing (joprojām Threatened / atkarīga no aizsardzības).",
+      "hook": "Jaunzēlandes lielākā veta: kādreiz sarukusi līdz Hauturu-o-Toi, tad audzēta un pārvietota: Oklendas zoodārzs un partneri izlaiduši vairāk nekā 5000 dzīvnieku plēsēju brīvās salās, un Jaunzēlandes apdraudējuma klasifikācijas sistēma sugu vērtē kā valstī pieaugošu (joprojām apdraudēta un atkarīga no aizsardzības).",
       "imageAlt": "Vetapunga, liela nelidojoša veta, uz zaļas lapas",
       "what": "Deinacrida heteracantha: milzu nelidojošs taisnspārnis, wētāpunga. Pieaugušās mātītes vidēji sver aptuveni 40 g; smagākā reģistrētā grūsna mātīte sasniegusi aptuveni 71 g. Naktī ēd lapas un pārnēsā arī sēklas barības vielām bagātos ekskrementos.",
-      "range": "Kādreiz sarukusi līdz Hauturu-o-Toi / Little Barrier salai. Nebrīvē audzēti dzīvnieki tagad dzīvo arī citās plēsēju brīvās salās, tostarp Motuora, Tiritiri Matangi un vietās Bay of Islands.",
-      "story": "Pēc Klusā okeāna žurku izskaušanas no Little Barrier Dabas aizsardzības departaments un Auckland Zoo izveidoja nebrīves līnijas un pārvietoja dzīvniekus uz Motuora, Tiritiri Matangi, Bay of Islands vietām un citām kaitēkļu brīvām salām. Tā ir pārvaldīta atgriešanās, kas joprojām ir piesaistīta plēsēju brīvai dzīvotnei.",
-      "when": "Jaunzēlandes apdraudējuma klasifikācijas sistēma (NZTCS): Nationally Increasing, joprojām zem Threatened lietussarga un joprojām atkarīga no aizsardzības. Populācija 1000-5000 pieaugušo kārtā, vairākās plēsēju brīvās salās; novērtējums lasa tendenci kā pieaugumu vairāk nekā par 10 procentiem, un piezīmes min arī vairāk nekā 30 procentus. Auckland Zoo (2020): vairāk nekā 5000 izlaisti; Bay of Islands izlaišana atvēra salas 6-8 to salu kopā.",
-      "humanRole": "Ievazāti plēsēji samazināja vetu līdz vienai salai. Žurku izskaušana, audzēšana nebrīvē un salu izlaišanas, ko veica Dabas aizsardzības departaments un Auckland Zoo, dzīvniekus atgrieza: tikai tur, kur plēsēji paliek ārpusē.",
+      "range": "Kādreiz sarukusi līdz Hauturu-o-Toi salai. Nebrīvē audzēti dzīvnieki tagad dzīvo arī citās plēsēju brīvās salās, tostarp Motuora, Tiritiri Matangi un vietās Salu līcī.",
+      "story": "Pēc Klusā okeāna žurku izskaušanas no Hauturu-o-Toi Dabas aizsardzības departaments un Oklendas zoodārzs izveidoja nebrīves līnijas un pārvietoja dzīvniekus uz Motuora, Tiritiri Matangi, Salu līča vietām un citām kaitēkļu brīvām salām. Tā ir pārvaldīta atgriešanās, kas joprojām ir piesaistīta plēsēju brīvai dzīvotnei.",
+      "when": "Jaunzēlandes apdraudējuma klasifikācijas sistēma: valstī pieaugoša, joprojām apdraudēto grupā un joprojām atkarīga no aizsardzības. Populācija 1000-5000 pieaugušo kārtā, vairākās plēsēju brīvās salās; novērtējums lasa tendenci kā pieaugumu vairāk nekā par 10 procentiem, un piezīmes min arī vairāk nekā 30 procentus. Oklendas zoodārzs (2020): vairāk nekā 5000 izlaisti; Salu līča izlaišana atvēra salas 6-8 to salu kopā.",
+      "humanRole": "Ievazāti plēsēji samazināja vetu līdz vienai salai. Žurku izskaušana, audzēšana nebrīvē un salu izlaišanas, ko veica Dabas aizsardzības departaments un Oklendas zoodārzs, dzīvniekus atgrieza: tikai tur, kur plēsēji paliek ārpusē.",
       "sources": [],
-      "sourcesNote": "NZTCS novērtējums (Deinacrida heteracantha); DOC Vetapunga lapa un milzu vetu pārvietošanas vadlīnijas; Auckland Zoo, 2020."
+      "sourcesNote": "Jaunzēlandes apdraudētības klasifikācijas sistēmas novērtējums (Deinacrida heteracantha); Jaunzēlandes Dabas aizsardzības departamenta vetapungas lapa un milzu vetu pārvietošanas vadlīnijas; Oklendas zoodārzs, 2020."
     }
   }
 }

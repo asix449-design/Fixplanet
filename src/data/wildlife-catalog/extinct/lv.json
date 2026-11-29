@@ -8,7 +8,7 @@
       "imageAlt": "Divas zilas Spiksa aras sēž voljēra sietā aizsardzības iestādē",
       "what": "Spiksa ara ir mazs zils papagailis, endēms galeriju mežam gar Sanfrancisko sateci Baijā, Brazīlijā. BirdLife un Starptautiskā dabas aizsardzības savienība to uzskata par izmirušu savvaļā. Pēdējais pieņemtais savvaļas putns izzuda ap 2000. gadu. Nebrīves bari Vācijā, Brazīlijā un citur sugu noturēja pie dzīvības. Izlaišana pie Kurasā sākās 2022. gadā; daži cāļi izšķīlās savvaļā. Brīvi lidojošā grupa skaitījusies zemajos desmitos un joprojām atkarīga no papildbarības: tādēļ Sarkanajā sarakstā joprojām spēkā statuss „izmirusi savvaļā”.",
       "range": "Vēsturiski šaurs Kaatingas koridors Baijā. Šodien: vairošanas centri plus apstrīdēta reintrodukcijas vieta Kurasā.",
-      "story": "Ķeršana būru putnu tirdzniecībai un caraiba meža ciršana iztukšoja savvaļu. 2022.-24. gada izlaišana parādīja, ka suga atkal var lidot un ligzdot. 2025. gadā cirkovīrusa uzliesmojums un plīsums starp ICMBio un vairošanas partneriem apdraudēja sīko savvaļas grupu. Nesauciet to par atgūtu savvaļas populāciju.",
+      "story": "Ķeršana būru putnu tirdzniecībai un caraiba meža ciršana iztukšoja savvaļu. 2022.-24. gada izlaišana parādīja, ka suga atkal var lidot un ligzdot. 2025. gadā cirkovīrusa uzliesmojums un plīsums starp Brazīlijas Čiko Mendesa Bioloģiskās daudzveidības aizsardzības institūtu un vairošanas partneriem apdraudēja sīko savvaļas grupu. Nesauciet to par atgūtu savvaļas populāciju.",
       "when": "Statuss Sarkanajā sarakstā: izmirusi savvaļā. Saujiņa izlaistu putnu, ne atjaunota suga.",
       "humanRole": "Mājdzīvnieku tirdzniecība un dzīvotņu zudums to izņēma; nebrīve saglabāja gēnu fondu; reintrodukcija ir nepabeigta un trausla.",
       "sources": [],
@@ -35,23 +35,23 @@
         "captionExtra": "Pēdējie vilnainie mamuti Vrangeļa salā Ziemeļu Ledus okeānā dzīvoja vēl apmēram pirms 4000 gadiem.",
         "sources": [
           {
-            "label": "Vikipēdija: vilnainais mamuts (Wikipedia: Woolly mammoth)",
+            "label": "Vikipēdija: vilnainais mamuts",
             "url": "https://en.wikipedia.org/wiki/Woolly_mammoth"
           },
           {
-            "label": "Izmēru katalogs: vilnainais mamuts, izmēri un rasējumi (Dimensions.com: Woolly Mammoth, Mammuthus primigenius, Dimensions and Drawings)",
+            "label": "Izmēru katalogs: vilnainais mamuts, izmēri un rasējumi",
             "url": "https://www.dimensions.com/element/woolly-mammoth-mammuthus-primigenius"
           },
           {
-            "label": "Žurnāls Current Biology, Palkopulu un līdzautori, 2015: pilni genomi atklāj vilnainā mamuta skaita un ģenētiskās daudzveidības samazināšanās pazīmes (Current Biology, Palkopoulou and others 2015: Complete genomes reveal signatures of demographic and genetic declines in the woolly mammoth)",
+            "label": "Žurnāls Current Biology, Palkopulu un līdzautori, 2015: pilni genomi atklāj vilnainā mamuta skaita un ģenētiskās daudzveidības samazināšanās pazīmes",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4439331/"
           },
           {
-            "label": "Emuārs Tetrapodu zooloģija, Darrens Neišs, 2025: ievads par vilnaino mamutu (Tetrapod Zoology, Darren Naish 2025: A Woolly Mammoth Primer)",
+            "label": "Emuārs Tetrapodu zooloģija, Darrens Neišs, 2025: ievads par vilnaino mamutu",
             "url": "https://tetzoo.com/blog/2025/11/5/a-woolly-mammoth-primer"
           },
           {
-            "label": "Žurnāls Arktikas un Subarktikas dabas resursi, Boeskorovs, 2021: vilnainā mamuta ķermeņa izmēri vēlā pleistocēna otrajā pusē Austrumsibīrijas ziemeļos (Arctic and Subarctic Natural Resources, Boeskorov 2021: Body size of the woolly mammoth Mammuthus primigenius of the second half of the Late Pleistocene in the north of Eastern Siberia)",
+            "label": "Žurnāls Arktikas un Subarktikas dabas resursi, Boeskorovs, 2021: vilnainā mamuta ķermeņa izmēri vēlā pleistocēna otrajā pusē Austrumsibīrijas ziemeļos",
             "url": "https://cyberleninka.ru/article/n/razmery-tela-sherstistogo-mamonta-mammuthus-primigenius-blumenbach-vtoroy-poloviny-pozdnego-pleystotsena-severa-vostochnoy-sibiri"
           }
         ]
@@ -75,19 +75,19 @@
         "captionExtra": "Pēdējo reizi dodo droši novēroja Maurīcijā 1662. gadā, un līdz 1690. gadam suga, visticamāk, bija izmirusi.",
         "sources": [
           {
-            "label": "Vikipēdija: dodo (Wikipedia: Dodo)",
+            "label": "Vikipēdija: dodo",
             "url": "https://en.wikipedia.org/wiki/Dodo"
           },
           {
-            "label": "Londonas Dabas vēstures muzejs: dodo, patiesie fakti par izmiršanas simbolu (Natural History Museum, London: The dodo bird, the real facts about this icon of extinction)",
+            "label": "Londonas Dabas vēstures muzejs: dodo, patiesie fakti par izmiršanas simbolu",
             "url": "https://www.nhm.ac.uk/discover/the-dodo-bird-the-real-facts-about-this-icon-of-extinction.html"
           },
           {
-            "label": "Emuārs „Četrkājaino zooloģija”, Darens Neišs: dodo dzīvē (Tetrapod Zoology, Darren Naish: The Dodo in Life)",
+            "label": "Emuārs „Četrkājaino zooloģija”, Darens Neišs: dodo dzīvē",
             "url": "https://tetzoo.com/blog/2020/7/11/dodo-in-life"
           },
           {
-            "label": "Žurnāls Nature, Robertss un Solovs, 2003: kad izmira dodo? (Nature, Roberts and Solow 2003: When did the dodo become extinct?)",
+            "label": "Žurnāls Nature, Robertss un Solovs, 2003: kad izmira dodo?",
             "url": "https://www.nature.com/articles/426245a"
           }
         ]
@@ -123,15 +123,15 @@
         "captionExtra": "Pēdējais zināmais tilacīns nomira Hobārtas zoodārzā Tasmānijā 1936. gadā, bet 1982. gadā sugu atzina par izmirušu.",
         "sources": [
           {
-            "label": "Vikipēdija: tilacīns (Wikipedia: Thylacine)",
+            "label": "Vikipēdija: tilacīns",
             "url": "https://en.wikipedia.org/wiki/Thylacine"
           },
           {
-            "label": "„Austrālijas fauna”, Diksons, 1989: vilksomaiņu dzimta (Fauna of Australia, Dixon 1989: Thylacinidae)",
+            "label": "„Austrālijas fauna”, Diksons, 1989: vilksomaiņu dzimta",
             "url": "https://media.longnow.org/files/2/REVIVE/Thylacinidae_Fauna_of_Australia_Dixon_1989.pdf"
           },
           {
-            "label": "Mičiganas universitātes Zooloģijas muzejs, tīmekļa katalogs par dzīvnieku daudzveidību: tilacīns (University of Michigan Museum of Zoology, Animal Diversity Web: Thylacinus cynocephalus, Tasmanian wolf)",
+            "label": "Mičiganas universitātes Zooloģijas muzejs, tīmekļa katalogs par dzīvnieku daudzveidību: tilacīns",
             "url": "https://animaldiversity.org/accounts/Thylacinus_cynocephalus/"
           }
         ]
@@ -155,23 +155,23 @@
         "captionExtra": "To atklāja 1741. gadā, un līdz 1768. gadam to pilnībā iznīdēja.",
         "sources": [
           {
-            "label": "Izmēru katalogs: Stellera jūrasgovs, izmēri un rasējumi (Dimensions.com: Steller's Sea Cow, Hydrodamalis gigas, Dimensions and Drawings)",
+            "label": "Izmēru katalogs: Stellera jūrasgovs, izmēri un rasējumi",
             "url": "https://www.dimensions.com/element/stellers-sea-cow-hydrodamalis-gigas"
           },
           {
-            "label": "Vikipēdija: Stellera jūrasgovs (Wikipedia: Steller's sea cow)",
+            "label": "Vikipēdija: Stellera jūrasgovs",
             "url": "https://en.wikipedia.org/wiki/Steller%27s_sea_cow"
           },
           {
-            "label": "Mičiganas universitātes Zooloģijas muzejs, tīmekļa katalogs par dzīvnieku daudzveidību: Stellera jūrasgovs (University of Michigan Museum of Zoology, Animal Diversity Web: Hydrodamalis gigas, Steller's sea cow)",
+            "label": "Mičiganas universitātes Zooloģijas muzejs, tīmekļa katalogs par dzīvnieku daudzveidību: Stellera jūrasgovs",
             "url": "https://animaldiversity.org/accounts/Hydrodamalis_gigas/"
           },
           {
-            "label": "Žurnāls Biology Letters, Tērvijs un Rislijs, 2006: Stellera jūrasgovs izmiršanas modelēšana (Biology Letters, Turvey and Risley 2006: Modelling the extinction of Steller's sea cow)",
+            "label": "Žurnāls Biology Letters, Tērvijs un Rislijs, 2006: Stellera jūrasgovs izmiršanas modelēšana",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617197/"
           },
           {
-            "label": "Londonas Dabas vēstures muzejs: Stellera jūrasgovs, pirmā vēsturē zināmā jūras zīdītāja izmiršana cilvēka dēļ (Natural History Museum, London: Steller's sea cow, the first historical extinction of marine mammal at human hands)",
+            "label": "Londonas Dabas vēstures muzejs: Stellera jūrasgovs, pirmā vēsturē zināmā jūras zīdītāja izmiršana cilvēka dēļ",
             "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html"
           }
         ]
@@ -195,15 +195,15 @@
         "captionExtra": "Pēdējais zināmais taurs, govs, nobeidzās Jaktorovas mežā Polijā 1627. gadā.",
         "sources": [
           {
-            "label": "Vietne par izmirušiem dzīvniekiem: taurs (The Extinctions: The Aurochs)",
+            "label": "Vietne par izmirušiem dzīvniekiem: taurs",
             "url": "https://www.theextinctions.com/articles-1/ns0atubs8qd60o16itraa69zhw7e0w"
           },
           {
-            "label": "Izmēru katalogs: taurs, izmēri un rasējumi (Dimensions.com: Auroch, Bos primigenius, Dimensions and Drawings)",
+            "label": "Izmēru katalogs: taurs, izmēri un rasējumi",
             "url": "https://www.dimensions.com/element/auroch-bos-primigenius"
           },
           {
-            "label": "Vikipēdija: taurs (Wikipedia: Aurochs)",
+            "label": "Vikipēdija: taurs",
             "url": "https://en.wikipedia.org/wiki/Aurochs"
           }
         ]
@@ -227,11 +227,11 @@
       "imageAlt": "Vēsturiska gravīra: Karību mūku ronis tropiskā pludmalē",
       "what": "Karību mūku ronis bija tropisks ausu bez ronis pludmalēs, sēkļos un rifos. Statuss Sarkanajā sarakstā: izmiris. Tā ir cita suga nekā dzīvie Havaju un Vidusjūras mūku roņi.",
       "range": "Karību jūra un Meksikas līcis, tostarp Bahamas, Lielie Antiļi, Jukatāna un Floridas Kīsi.",
-      "story": "No 17. gadsimta mednieki roņus kausēja eļļai. Vēlāk zvejnieki atlikušos nogalināja kā konkurentus. Pēdējā apstiprinātā sastapšana: 1952. gads, Seraniljas sēklis. NOAA sugu par izmirušu atzina 2008. gadā; Starptautiskā dabas aizsardzības savienība 2013. gadā. Meklējumi vairojošos populāciju neatradā.",
-      "when": "Izmiris. Pēdējā apstiprinātā sastapšana 1952.; formālie statusi 2008. (NOAA) un 2013. (Starptautiskā dabas aizsardzības savienība).",
+      "story": "No 17. gadsimta mednieki roņus kausēja eļļai. Vēlāk zvejnieki atlikušos nogalināja kā konkurentus. Pēdējā apstiprinātā sastapšana: 1952. gads, Seraniljas sēklis. ASV Nacionālā okeāna un atmosfēras pārvalde sugu par izmirušu atzina 2008. gadā; Starptautiskā dabas aizsardzības savienība 2013. gadā. Meklējumi vairojošos populāciju neatradā.",
+      "when": "Izmiris. Pēdējā apstiprinātā sastapšana 1952.; formālie statusi 2008. (ASV Nacionālā okeāna un atmosfēras pārvalde) un 2013. (Starptautiskā dabas aizsardzības savienība).",
       "humanRole": "Eļļas medības un vēlāka nogalināšana pie zvejnieku nometnēm: cilvēku izraisīta izzušana vēsturiskā laikā.",
       "sources": [],
-      "sourcesNote": "Starptautiskās dabas aizsardzības savienības Sarkanais saraksts (Neomonachus tropicalis, EX, 2013); NOAA slēdziens, 2008."
+      "sourcesNote": "Starptautiskās dabas aizsardzības savienības Sarkanais saraksts (Neomonachus tropicalis, EX, 2013); ASV Nacionālās okeāna un atmosfēras pārvaldes slēdziens, 2008."
     },
     "quagga": {
       "commonName": "Kvaga",
@@ -285,16 +285,16 @@
         "lengthLabel": "No knābja līdz astes galam",
         "captionExtra": "Šo putnu iznīdēja Jaunzēlandes pirmo iedzīvotāju medības.",
         "estimate": {
-          "label": "Skots Hārtmens, Dienvidu salas milzu moa skeleta rekonstrukcija (Scott Hartman, Skeletal Drawing: Dinornis robustus)",
+          "label": "Skots Hārtmens, Dienvidu salas milzu moa skeleta rekonstrukcija",
           "url": "https://www.skeletaldrawing.com/theropods/dinornis-robustus/"
         },
         "sources": [
           {
-            "label": "Jaunzēlandes putni tīmeklī: Dienvidu salas milzu moa (New Zealand Birds Online: South Island giant moa)",
+            "label": "Jaunzēlandes putni tīmeklī: Dienvidu salas milzu moa",
             "url": "https://www.nzbirdsonline.org.nz/species/south-island-giant-moa"
           },
           {
-            "label": "Skots Hārtmens, Dienvidu salas milzu moa skeleta rekonstrukcija (Scott Hartman, Skeletal Drawing: Dinornis robustus)",
+            "label": "Skots Hārtmens, Dienvidu salas milzu moa skeleta rekonstrukcija",
             "url": "https://www.skeletaldrawing.com/theropods/dinornis-robustus/"
           }
         ]
@@ -370,7 +370,7 @@
       "when": "Izmira ap 1400. gadiem kopā ar moa.",
       "humanRole": "Upura izzušana pēc cilvēku medībām plus zināma tieša nogalināšana: skaidra salas ķēde, ne klimatisks notikums.",
       "sources": [],
-      "sourcesNote": "Holdaway un vēlākās moa izzušanas hronoloģijas; Bunce et al. 2005 (senā DNS); NZ Birds Online."
+      "sourcesNote": "Holdaway un vēlākās moa izzušanas hronoloģijas; Bunce et al. 2005 (senā DNS); vietne „Jaunzēlandes putni tiešsaistē”."
     },
     "elephant-bird": {
       "commonName": "Ziloņputns",
@@ -454,7 +454,7 @@
       "when": "Izmira. Pēdējais ieraksts 1987; Sarkanajā sarakstā izmiris; 2023. gadā izslēgts no ASV Apdraudēto sugu likuma saraksta.",
       "humanRole": "Ieviesie plēsēji un odu pārnestas slimības jau sagrieztā mežā.",
       "sources": [],
-      "sourcesNote": "Starptautiskās dabas aizsardzības savienības Sarkanais saraksts (Moho braccatus, EX); USFWS izslēgšana no ASV Apdraudēto sugu likuma saraksta, 2023; Alakai uzskaites ieraksts, 1987."
+      "sourcesNote": "Starptautiskās dabas aizsardzības savienības Sarkanais saraksts (Moho braccatus, EX); ASV Zivju un savvaļas dzīvnieku dienesta veikta izslēgšana no ASV Apdraudēto sugu likuma saraksta, 2023; Alakai uzskaites ieraksts, 1987."
     },
     "bramble-cay-melomys": {
       "commonName": "Bramblkejas melomiss",
@@ -466,7 +466,7 @@
       "when": "Izmira. Pēdējoreiz redzēts 2009; formālie statusi 2016 (Kvīnslenda) un izmiris Sarkanajā sarakstā.",
       "humanRole": "Klimatisks sīkas salas dzīvotnes zudums: ne medības. Mazais areāls padarīja klimata triecienu nāvējošu.",
       "sources": [],
-      "sourcesNote": "Starptautiskās dabas aizsardzības savienības Sarkanais saraksts (Melomys rubicola, EX); GBRMPA/Kvīnslendas 2016. gada ziņojums; Woinarski un Waller analīzes."
+      "sourcesNote": "Starptautiskās dabas aizsardzības savienības Sarkanais saraksts (Melomys rubicola, EX); Lielā Barjerrifa jūras parka pārvaldes un Kvīnslendas 2016. gada ziņojums; Woinarski un Waller analīzes."
     },
     "huia": {
       "commonName": "Heteralocha acutirostris",
@@ -479,11 +479,11 @@
       "humanRole": "To izskauda ievestie plēsēji un mazākā mērā medības ādu un spalvu dēļ.",
       "sources": [
         {
-          "label": "Vietne «Jaunzēlandes putni tiešsaistē»: Huija (New Zealand Birds Online: Huia)",
+          "label": "Vietne «Jaunzēlandes putni tiešsaistē»: Huija",
           "url": "https://www.nzbirdsonline.org.nz/species/huia"
         },
         {
-          "label": "Vikipēdija: Huija (Wikipedia: Huia)",
+          "label": "Vikipēdija: Huija",
           "url": "https://en.wikipedia.org/wiki/Huia"
         }
       ]
@@ -499,7 +499,7 @@
       "humanRole": "To izskauda eksemplāru vākšana, zemes izmantošanas pārmaiņas un ievestie kaķi un sermuļi.",
       "sources": [
         {
-          "label": "Vikipēdija: Smejošā pūce (Wikipedia: Laughing owl)",
+          "label": "Vikipēdija: Smejošā pūce",
           "url": "https://en.wikipedia.org/wiki/Laughing_owl"
         }
       ]
@@ -515,7 +515,7 @@
       "humanRole": "To izskauda cilvēki un dzīvnieki, ko viņi atveda uz salu.",
       "sources": [
         {
-          "label": "Vikipēdija: Rodrigesas dronts (Wikipedia: Rodrigues solitaire)",
+          "label": "Vikipēdija: Rodrigesas dronts",
           "url": "https://en.wikipedia.org/wiki/Rodrigues_solitaire"
         }
       ]
@@ -531,7 +531,7 @@
       "humanRole": "To izskauda medības, putnu tirdzniecība un mežu iznīcināšana.",
       "sources": [
         {
-          "label": "Vikipēdija: Kubas ara (Wikipedia: Cuban macaw)",
+          "label": "Vikipēdija: Kubas ara",
           "url": "https://en.wikipedia.org/wiki/Cuban_macaw"
         }
       ]
@@ -547,7 +547,7 @@
       "humanRole": "To izskauda cilvēku medības un ievestie dzīvnieki.",
       "sources": [
         {
-          "label": "Vikipēdija: Maurīcijas sarkanais dumbrcālis (Wikipedia: Red rail)",
+          "label": "Vikipēdija: Maurīcijas sarkanais dumbrcālis",
           "url": "https://en.wikipedia.org/wiki/Red_rail"
         }
       ]
@@ -563,7 +563,7 @@
       "humanRole": "To izskauda mežu zudums, ievestie odi un plēsēji un pastiprinātas medības spalvu dēļ.",
       "sources": [
         {
-          "label": "Vikipēdija: Havaju mamo (Wikipedia: Hawaii mamo)",
+          "label": "Vikipēdija: Havaju mamo",
           "url": "https://en.wikipedia.org/wiki/Hawaii_mamo"
         }
       ]
@@ -579,7 +579,7 @@
       "humanRole": "To izskauda dzīvotņu iznīcināšana, medības izklaidei un kažokādas dēļ un ievestās lapsas.",
       "sources": [
         {
-          "label": "Vikipēdija: Greja valabija (Wikipedia: Toolache wallaby)",
+          "label": "Vikipēdija: Greja valabija",
           "url": "https://en.wikipedia.org/wiki/Toolache_wallaby"
         }
       ]
@@ -595,7 +595,7 @@
       "humanRole": "To izskauda aizsprosts, kas aizšķērsoja ceļu uz nārstu, un pārzveja.",
       "sources": [
         {
-          "label": "Vikipēdija: Ķīnas airdegunis (Wikipedia: Chinese paddlefish)",
+          "label": "Vikipēdija: Ķīnas airdegunis",
           "url": "https://en.wikipedia.org/wiki/Chinese_paddlefish"
         }
       ]
@@ -611,7 +611,7 @@
       "humanRole": "To izskauda makšķerēšanai ielaistās zivis, niedru pļaušana un krastu apbūve.",
       "sources": [
         {
-          "label": "Vikipēdija: Atitlanas dūkuris (Wikipedia: Atitlán grebe)",
+          "label": "Vikipēdija: Atitlanas dūkuris",
           "url": "https://en.wikipedia.org/wiki/Atitl%C3%A1n_grebe"
         }
       ]
@@ -627,7 +627,7 @@
       "humanRole": "To izskauda cilvēku ievestie kaķi.",
       "sources": [
         {
-          "label": "Vikipēdija: Šuazelas cekulainais balodis (Wikipedia: Choiseul pigeon)",
+          "label": "Vikipēdija: Šuazelas cekulainais balodis",
           "url": "https://en.wikipedia.org/wiki/Choiseul_pigeon"
         }
       ]
@@ -643,7 +643,7 @@
       "humanRole": "To droši vien izskauda salā piestājušo jūrnieku medības.",
       "sources": [
         {
-          "label": "Vikipēdija: Lorda Hava baltā sultānvistiņa (Wikipedia: White swamphen)",
+          "label": "Vikipēdija: Lorda Hava baltā sultānvistiņa",
           "url": "https://en.wikipedia.org/wiki/White_swamphen"
         }
       ]
@@ -659,7 +659,7 @@
       "humanRole": "To izskauda purvu iznīcināšana, zvejas tīkli un ievesta zivs.",
       "sources": [
         {
-          "label": "Vikipēdija: Alaotras dūkuris (Wikipedia: Alaotra grebe)",
+          "label": "Vikipēdija: Alaotras dūkuris",
           "url": "https://en.wikipedia.org/wiki/Alaotra_grebe"
         }
       ]
@@ -675,7 +675,7 @@
       "humanRole": "To iznīcināja ievestās lapsas un kaķi un ievesto mājlopu nodarītie postījumi.",
       "sources": [
         {
-          "label": "Vikipēdija: Chaeropus ecaudatus (Wikipedia: Southern pig-footed bandicoot)",
+          "label": "Vikipēdija: Chaeropus ecaudatus",
           "url": "https://en.wikipedia.org/wiki/Southern_pig-footed_bandicoot"
         }
       ]
@@ -691,7 +691,7 @@
       "humanRole": "Tā panīkumu saista ar mainītu krūmāju ugunsgrēku režīmu un ievestajiem kaķiem.",
       "sources": [
         {
-          "label": "Vikipēdija: Potorous platyops (Wikipedia: Broad-faced potoroo)",
+          "label": "Vikipēdija: Potorous platyops",
           "url": "https://en.wikipedia.org/wiki/Broad-faced_potoroo"
         }
       ]
@@ -707,7 +707,7 @@
       "humanRole": "To iznīcināja ievestās foreles, kas to ēda un atņēma barību, kā arī zveja un sabojātas upes.",
       "sources": [
         {
-          "label": "Vikipēdija: Prototroctes oxyrhynchus (Wikipedia: New Zealand grayling)",
+          "label": "Vikipēdija: Prototroctes oxyrhynchus",
           "url": "https://en.wikipedia.org/wiki/New_Zealand_grayling"
         }
       ]
@@ -723,7 +723,7 @@
       "humanRole": "Aršana, apūdeņošana un lopu mīdīšana vairošanās ielejās iznīcināja tās olas.",
       "sources": [
         {
-          "label": "Vikipēdija: Melanoplus spretus (Wikipedia: Rocky Mountain locust)",
+          "label": "Vikipēdija: Melanoplus spretus",
           "url": "https://en.wikipedia.org/wiki/Rocky_Mountain_locust"
         }
       ]
@@ -739,7 +739,7 @@
       "humanRole": "To iznīcināja mežu izciršana, medības un ievestie makaki.",
       "sources": [
         {
-          "label": "Vikipēdija: Alectroenas nitidissimus (Wikipedia: Mauritius blue pigeon)",
+          "label": "Vikipēdija: Alectroenas nitidissimus",
           "url": "https://en.wikipedia.org/wiki/Mauritius_blue_pigeon"
         }
       ]
@@ -755,7 +755,7 @@
       "humanRole": "Tā izmiršanā vaino cilvēku medības, ko atviegloja tā lēnums un lēnā vairošanās.",
       "sources": [
         {
-          "label": "Vikipēdija: Palaeopropithecus ingens (Wikipedia: Palaeopropithecus)",
+          "label": "Vikipēdija: Palaeopropithecus ingens",
           "url": "https://en.wikipedia.org/wiki/Palaeopropithecus"
         }
       ]
@@ -771,11 +771,11 @@
       "humanRole": "Tā izmiršanu saista ar pirmo amerikāņu medībām līdztekus klimata pārmaiņām ledus laikmeta beigās.",
       "sources": [
         {
-          "label": "Vikipēdija: Mammut americanum (Wikipedia: Mastodon)",
+          "label": "Vikipēdija: Mammut americanum",
           "url": "https://en.wikipedia.org/wiki/Mastodon"
         },
         {
-          "label": "Feita un Surovels, 2009, Amerikas Savienoto Valstu Nacionālās zinātņu akadēmijas raksti: Mammut americanum (Faith and Surovell 2009, Proceedings of the National Academy of Sciences)",
+          "label": "Feita un Surovels, 2009, Amerikas Savienoto Valstu Nacionālās zinātņu akadēmijas raksti: Mammut americanum",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2791611/"
         }
       ]
@@ -791,7 +791,7 @@
       "humanRole": "Uzskata, ka medībām un sāncensībai ar cilvēkiem par alām bija galvenā loma tā izmiršanā.",
       "sources": [
         {
-          "label": "Vikipēdija: Eiropas alu lācis (Wikipedia: Cave bear)",
+          "label": "Vikipēdija: Eiropas alu lācis",
           "url": "https://en.wikipedia.org/wiki/Cave_bear"
         }
       ]

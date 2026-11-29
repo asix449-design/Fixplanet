@@ -14,8 +14,8 @@ export const page: MigrationPage = {
   ],
   chooseShelf: 'Izvēlies plauktu',
   filterAria: 'Migrācijas sadaļas',
-  back: '← Migrācija',
-  cardCta: 'Lasīt kartīti →',
+  back: 'Atpakaļ uz migrāciju',
+  cardCta: 'Lasīt kartīti',
   primarySource: 'Avots',
   imageCredit: 'Attēls',
   sourcesLabel: 'Avoti',
@@ -24,7 +24,7 @@ export const page: MigrationPage = {
   drivers: 'Kāpēc: dzinējspēki',
   timing: 'Kad',
   pressure: 'Kas mainās',
-  wildlifeLink: 'Savvaļas sugas lapa →',
+  wildlifeLink: 'Savvaļas sugas lapa',
   tiles: {
     humans: 'Vispirms notikumu kartes: no Āfrikas, Sahula, zemkopība, bantu, austronēzieši, tautu staigāšana, vergu tirdzniecība. Nosauktas kustības, ne ikgadēja tautas skaitīšana.',
     'great-migrations':
@@ -69,45 +69,45 @@ export const page: MigrationPage = {
       'Ap 300 000 gadiem Āfrikā. Fosīlijas no Džebel Irhūdas Marokā datē ap 315 000 gadiem (Hublin et al. 2017). Ģenētika un fosiliju rinda Homo sapiens izcelsmi liek šajā kontinentā. Agrākās Homo sugas jau bija atstājušas Āfriku; šī lapa ir mūsu sugas vēlākā, globālā izplatīšanās.',
     populationLabel: 'Skaits šodien',
     population:
-      'Ap 8,2 miljardiem cilvēku 2025. gadā (ANO, World Population Prospects 2024, vidējais variants). Šis skaitlis ir zemākā ceļojuma iznākums, ne cēlonis.',
+      'Ap 8,2 miljardiem cilvēku 2025. gadā (ANO, „Pasaules iedzīvotāju perspektīvas 2024”, vidējais variants). Šis skaitlis ir zemākā ceļojuma iznākums, ne cēlonis.',
     framing: [
       'Parastais zinātnes ietvars šajā vietnē: izcelsme Āfrikā ~300 tūkstošus gadu atpakaļ; Austrālija / Sahula ap 65-50 tūkstošiem; noturīga klātbūtne Eiropā ap 45-40 tūkstošiem; Amerika ap 15-10 tūkstošiem, ar vecākām pretendētām vietām joprojām debatētām. Tie ir ierašanās logi, ne soļu gadi.',
       'Dzinējspēki mainās pa soļiem. Mitras un sausas fāzes Ziemeļāfrikā un Levantē atvēra vai aizvēra tuksneša koridorus. Krītošs jūras līmenis ledāja maksimumos atsedza Sundu un sašaurināja ūdens spraugas līdz Sahulai. Ledāju vaiņagi bloķēja, tad vēlāk piedāvāja, iekšzemes ceļus Amerikā. Krasti, upes un medījums bija resursi. Vēlākām salām vajadzēja laivas.',
     ],
     wildlifePointer:
       'Savvaļa tur sugas ietvaru: izcelsmi, skaitļus un lielo zīdītāju ģintis, kas izzuda pēc pirmās ierašanās. Šis plaukts pieder dziļās vēstures ceļojumam.',
-    wildlifeCta: 'Savvaļa · Homo sapiens →',
-    greatMigrationsCta: 'Lielās migrācijas →',
+    wildlifeCta: 'Savvaļa: Homo sapiens',
+    greatMigrationsCta: 'Lielās migrācijas',
     greatMigrationsNote:
       'Dzīvas masu kustības: gnu, tauriņi, Arktikas putni: ir atsevišķā plauktā. Tautu staigāšanas kartīte augstāk ir Atilas laikmeta kartīte; tur to nedublē.',
     mapTitle: 'Kur gājām un kad',
     mapAria: 'Homo sapiens izplatības pasaules karte ar datētiem ierašanās soļiem',
     mapLead:
-      'Numurētie soļi ir publicēti ierašanās logi. Līnijas ir mācību shēma uz NASA Blue Marble: ne katras grupas rekonstrukcija un ne apgalvojums, ka cilvēki gāja tikai pa šīm bultām.',
-    mapAfrica: 'Āfrika · izcelsme ~300 000 gadu',
-    mapOut: 'No Āfrikas · ~70 000-50 000',
-    mapAustralia: 'Austrālija / Sahula · ~65 000-50 000',
-    mapEurasia: 'Eirāzija · ~45 000-40 000',
-    mapAmericas: 'Amerika · ~15 000-10 000',
-    mapIslands: 'Vēlāk salas · pēdējie daži tūkstoši gadu (Jaunzēlande ~700)',
+      'Numurētie soļi ir publicēti ierašanās logi. Līnijas ir mācību shēma uz ASV kosmosa aģentūras attēla „Zilā bumbiņa”: ne katras grupas rekonstrukcija un ne apgalvojums, ka cilvēki gāja tikai pa šīm bultām.',
+    mapAfrica: 'Āfrika: izcelsme pirms aptuveni 300 000 gadu',
+    mapOut: 'No Āfrikas: aptuveni 70 000-50 000',
+    mapAustralia: 'Austrālija / Sahula: aptuveni 65 000-50 000',
+    mapEurasia: 'Eirāzija: aptuveni 45 000-40 000',
+    mapAmericas: 'Amerika: aptuveni 15 000-10 000',
+    mapIslands: 'Vēlāk salas: pēdējie daži tūkstoši gadu (Jaunzēlande aptuveni 700)',
     mapLegend: 'Numurēti ierašanās soļi',
     mapPinAfrica: '~300 000 gadu',
     mapPinOut: '~70-50 tūkstoši',
     mapPinAustralia: '~65-50 tūkstoši',
     mapPinEurasia: '~45-40 tūkstoši',
     mapPinAmericas: '~15-10 tūkstoši',
-    mapPinIslands: 'salas · JZ ~700 gadi',
+    mapPinIslands: 'salas: Jaunzēlande, aptuveni 700 gadu',
     mapSources:
-      'Ierašanās diapazoni, ne precīzi gadi. Džebel Irhūda, Hublin et al. 2017; vēlā pleistocēna izplešanās, kas atstāja lielāko daļu dzīvā ārpusāfrikas senču fonda, Bergström et al. 2020; Madjedbebe, Clarkson et al. 2017 (daži pētnieki dod priekšroku vēlākam Sahulas datumam 65-50 tūkstošu logā). Bezledus koridora laiks, Pedersen et al. 2016. Ledāja klimats un jūras līmenis: IPCC AR6. Agrākās Levantes fosīlijas (Skhul/Qafzeh) fiksē klātbūtni bez noturīgas vispasaules nomaiņas.',
+      'Ierašanās diapazoni, ne precīzi gadi. Džebel Irhūda, Hublin et al. 2017; vēlā pleistocēna izplešanās, kas atstāja lielāko daļu dzīvā ārpusāfrikas senču fonda, Bergström et al. 2020; Madjedbebe, Clarkson et al. 2017 (daži pētnieki dod priekšroku vēlākam Sahulas datumam 65-50 tūkstošu logā). Bezledus koridora laiks, Pedersen et al. 2016. Ledāja klimats un jūras līmenis: Starpvaldību klimata pārmaiņu ekspertu padomes sestais novērtējuma ziņojums. Agrākās Levantes fosīlijas (Skhul/Qafzeh) fiksē klātbūtni bez noturīgas vispasaules nomaiņas.',
     mapBaseCredit:
-      'Sauszemes pamats: NASA Blue Marble Next Generation (2004. gada decembris, sabiedriskais īpašums): bez mākoņiem fiziskā Zeme, ne politiskā karte.',
+      'Sauszemes pamats: ASV kosmosa aģentūras attēls „Zilā bumbiņa: nākamā paaudze” (2004. gada decembris, sabiedriskais īpašums): bez mākoņiem fiziskā Zeme, ne politiskā karte.',
     honesty:
-      'Shēma ar datētiem logiem uz fiziskas Zemes attēla. Tā nav GPS trase, nav ģenētiskais koks un nav apgalvojums, ka klimats vien pārvietoja cilvēkus.',
+      'Shēma ar datētiem logiem uz fiziskas Zemes attēla. Tā nav satelītnavigācijas trase, nav ģenētiskais koks un nav apgalvojums, ka klimats vien pārvietoja cilvēkus.',
     mapLinks: {
       title: 'Agrīno migrāciju kartes',
       lead:
-        'Publiskas mācību kartes: atveramas to pašu vietnēs. Datumi paliek pie nosauktā avota. Tā nav katras grupas GPS.',
-      openMap: 'Atvērt karti →',
+        'Publiskas mācību kartes: atveramas to pašu vietnēs. Datumi paliek pie nosauktā avota. Tā nav katras grupas satelītnavigācijas trase.',
+      openMap: 'Atvērt karti',
       listedBy: 'Minēts',
       extraLabels: {
         'odyssey-exhibit': 'Ekspozīcijas lapa',
@@ -118,7 +118,7 @@ export const page: MigrationPage = {
       },
       cards: {
         'human-odyssey': {
-          title: 'Human Odyssey Map',
+          title: 'Karte „Cilvēces odiseja”',
           hook:
             'Kalifornijas Zinātņu akadēmijas interaktīvs: arheoloģisks, ģenētisks un klimata ieskicējums Homo sapiens izplatībai no Āfrikas, ar klimata laika skalu. Akadēmijas galddatora karte; viņi atzīmē, ka tā nav veidota tālruņiem.',
         },
@@ -130,7 +130,7 @@ export const page: MigrationPage = {
         'hominid-evolution': {
           title: 'Hominīdu evolūcijas kartes (~7 miljoni gadu)',
           hook:
-            'Atlas of Human Evolution: trīs laikmetu kartes: australopitēki, Homo erectus un Homo sapiens: ar atlanta paša periodu etiķetēm.',
+            '„Cilvēka evolūcijas atlants”: trīs laikmetu kartes: australopitēki, Homo erectus un Homo sapiens: ar atlanta paša periodu etiķetēm.',
         },
       },
     },
@@ -179,7 +179,7 @@ export const entries: Record<string, MigrationEntryCopy> = {
       'Auksta sausa steppe krēslā ar tālu mamutu un zirgu: zudušās mamutu stepes zīme, ne nosaukta kaulu vieta',
     what: 'Apmēram no 20 000 līdz 8 000 gadiem mamutu steppe: Guthrie nosaukums aukstajai, sausajai, augstražīgajai zāles joslai no Rietumeiropas caur Sibīriju līdz Aļaskai: nomainījās ar mitrāku meža, purvu un tundras mozaīku. Zirgi, stepes bizoni, vilnainie degunradži un mamuti ne tikai izmira uz vietas. Datētie pēdējie ieraksti rāda areālu sašaurināšanos un nobīdi. Ziemeļeirāzijā pēdējās sauszemes kabatas ir iekšējos austrumos: Rietumsibīrija, Aizurālija, tad salu refūgiji:, ne vienkāršs gājiens «uz ziemeļiem Arktikā». Šī ir areāla nobīdes kartīte. Sugu lapas ir Savvaļas izmirušo plauktā.',
     route:
-      'Pleistocēna apvalks gāja no rietumiem uz austrumiem, ne polāra šoseja. Kad Eiropa apmežojās, datētie pēdējie milzu brieži (Megaloceros) agrāk izzūd rietumos un turas Rietumsibīrijā ap 7700 gadiem (Stuart, Kosintsev, Higham un Lister 2004). Mamuti izzūd no lielākās daļas kontinenta pie pleistocēna-holocēna robežas, tad dzīvo Vrangelas salā ap 4000 gadiem: vienlaikus ar agrīnajām bronzas valstīm, ne pēdējo ledus impulsu (Vartanyan, Garutt un Sher 1993). Altaja-Sajanu un Kazahstānas stepju-kalnu joslas ir tuvākas pleistocēna sajaukumam nekā Rietumeiropa; tā ir biogeogrāfiska atlieka, ne katra bara GPS uz austrumiem.',
+      'Pleistocēna apvalks gāja no rietumiem uz austrumiem, ne polāra šoseja. Kad Eiropa apmežojās, datētie pēdējie milzu brieži (Megaloceros) agrāk izzūd rietumos un turas Rietumsibīrijā ap 7700 gadiem (Stuart, Kosintsev, Higham un Lister 2004). Mamuti izzūd no lielākās daļas kontinenta pie pleistocēna-holocēna robežas, tad dzīvo Vrangelas salā ap 4000 gadiem: vienlaikus ar agrīnajām bronzas valstīm, ne pēdējo ledus impulsu (Vartanyan, Garutt un Sher 1993). Altaja-Sajanu un Kazahstānas stepju-kalnu joslas ir tuvākas pleistocēna sajaukumam nekā Rietumeiropa; tā ir biogeogrāfiska atlieka, ne katra bara satelītnavigācijas trase uz austrumiem.',
     drivers:
       'Klimats un veģetācija ir nosauktie pirmās kārtas dzinējspēki: sasilšana, mitrākas augsnes, pārpurvošanās un slēgts mežs noņem sauso zāli, kas vajadzīga stepes ģildei (Guthrie 2001; Stuart et al. 2004 kontrasts). Cilvēku medības ir reālas tur, kur datumi un arheoloģija pārklājas; tas nav viena cēloņa sauklis. Salu izolācija (Vrangelis) ir vēlāks, mazāks pulkstenis.',
     timing:
@@ -213,11 +213,11 @@ export const entries: Record<string, MigrationEntryCopy> = {
       'Agrā holocēna meža mala ar staltbriedi pie koku līnijas: atgriešanās pēc ledus zīme, ne nosaukts putekšņu urbums',
     what: 'Pēc pēdējā ledāja maksimuma (~26-19 tūkstoši gadu) milzīgas Eiropas un Ziemeļamerikas platības atkal kļuva apdzīvojamas. Tā ir vislabāk dokumentētā holocēna «lielā migrācija» biotai: ne viena suga un ne viens gads. Hjūita ģenētiskās kartes (1999, 2000) ir Eiropas ietvars: mērenās sugas gaidīja Ibērijā, Itālijā, Balkānos un dažās ziemeļu kabatās (Karpati u. c.), tad izpletās. Dažādas sugas lietoja dažādus pussalas: viņa sienāža, eža un lāča paradigmas. Ziemeļamerikai ir savi dienvidu / austrumu / Beringijas avoti. Divi publicēti koku ātrumi ir nosauktajiem Ziemeļamerikas austrumu skuju kokiem (Payette et al. 2022). Tie nav sauklis katram kokam.',
     route:
-      'Staltbriedis un stirna: dienvidu refūgiji aukstuma virsotnē (LGM un agrā vēlā leduslaikmeta daļa), tad pēkšņs areāls Centrāleiropā Grenlandes interstadiāla 1 / Bēlinga-Allerēda sākumā (~14,7 tūkstoši gadu) un ziemeļu Eiropas zemienēs agrā holocēnā (Sommer & Zachos 2009). Brūnais lācis, ezis un meža pele seko Hjūita šuvju joslām, kur sastapās izplešošies genomi. Pelēkais vilks ir cita ģeometrija: Loog et al. (2020) modelē dzīvo mitohondriālo daudzveidību kā ekspansiju no Beringijas, vai tuvās Ziemeļaustrumāzijas: pēdējā ledāja maksimuma beigās, ne kā vienkāršu Ibērijas pastaigu. Ziemeļamerikā bezledus koridors (Heintzman et al. 2016) ir vēlas durvis, ne pirmais cilvēku ceļš. Koki vilka faunu. Payette et al. (2022) pēc datētiem makrofosiliem dod melnajai eglei vidēji 25 km gadsimtā no Bēlinga-Allerēda ledus malas un Benska priedei 19 km gadsimtā no neaizledotajiem Ziemeļamerikas austrumiem līdz subarktiskajai robežai, kur šis gājiens apstājās ap 3000 gadiem. Fennoskandijas augu ekosistēmas salikās gadu tūkstošiem; Alsos et al. (2022) atrod pazīmju un funkcionālās daudzveidības stabilizāciju ap 8000 gadiem, pat kad sugas vēl ieradās.',
+      'Staltbriedis un stirna: dienvidu refūgiji aukstuma virsotnē (pēdējais leduslaikmeta maksimums un agrā vēlā leduslaikmeta daļa), tad pēkšņs areāls Centrāleiropā Grenlandes interstadiāla 1 / Bēlinga-Allerēda sākumā (aptuveni 14,7 tūkstoši gadu) un ziemeļu Eiropas zemienēs agrā holocēnā (Sommer & Zachos 2009). Brūnais lācis, ezis un meža pele seko Hjūita šuvju joslām, kur sastapās izplešošies genomi. Pelēkais vilks ir cita ģeometrija: Loog et al. (2020) modelē dzīvo mitohondriālo daudzveidību kā ekspansiju no Beringijas, vai tuvās Ziemeļaustrumāzijas: pēdējā ledāja maksimuma beigās, ne kā vienkāršu Ibērijas pastaigu. Ziemeļamerikā bezledus koridors (Heintzman et al. 2016) ir vēlas durvis, ne pirmais cilvēku ceļš. Koki vilka faunu. Payette et al. (2022) pēc datētiem makrofosiliem dod melnajai eglei vidēji 25 km gadsimtā no Bēlinga-Allerēda ledus malas un Benska priedei 19 km gadsimtā no neaizledotajiem Ziemeļamerikas austrumiem līdz subarktiskajai robežai, kur šis gājiens apstājās ap 3000 gadiem. Fennoskandijas augu ekosistēmas salikās gadu tūkstošiem; Alsos et al. (2022) atrod pazīmju un funkcionālās daudzveidības stabilizāciju ap 8000 gadiem, pat kad sugas vēl ieradās.',
     drivers:
       'Vispirms klimats: ledus atkāpšanās, garākas sezonas, augsnes, kas tur kokus. Tad biotops. Briedis neieņems līdzenumu, kas vēl ir ledus vai vēl sausa steppe. Cilvēki ieiet jau kustīgā laukā; viņi nav nosauktais pirmās holocēna meža līnijas cēlonis.',
     timing:
-      'LGM ~26-19 ka; Bēlings-Allerēds ~14,7 ka; agrā holocēna ziemeļu Eiropas aizpildīšana. Viena Arktikas Norvēģijas ala: Nygrotta (Boilard et al. 2024): jau dod saldūdens zivis, brūno lāci, norvēģu lemmingu un balto zaķi slānī ap 9500 gadiem: kolonizācija tūlīt aiz vietējā ledus. Ap 5800 gadiem vēlākais slānis tajā pašā alā fiksē aukstumam piemērotu sugu aiziešanu no šī griezuma. Tie ir datēti horizoni vienā alā, ne Eiropas tautas skaitīšana.',
+      'Pēdējais leduslaikmeta maksimums aptuveni pirms 26-19 tūkstošiem gadu; Bēlings-Allerēds aptuveni pirms 14,7 tūkstošiem gadu; agrā holocēna ziemeļu Eiropas aizpildīšana. Viena Arktikas Norvēģijas ala: Nygrotta (Boilard et al. 2024): jau dod saldūdens zivis, brūno lāci, norvēģu lemmingu un balto zaķi slānī ap 9500 gadiem: kolonizācija tūlīt aiz vietējā ledus. Ap 5800 gadiem vēlākais slānis tajā pašā alā fiksē aukstumam piemērotu sugu aiziešanu no šī griezuma. Tie ir datēti horizoni vienā alā, ne Eiropas tautas skaitīšana.',
     pressure:
       'Holocēna mežs pats tagad ir cirsts, sildīts un nožogots. Šī kartīte ir migrācija pēc ledus. Vēlākā cilvēku ainavas maiņa pieder citiem plauktiem. Nesalieciet pleistocēna Cilvēkus (no Āfrikas) šajā biotas atgriešanā.',
     sourcesNote:
@@ -245,7 +245,7 @@ export const entries: Record<string, MigrationEntryCopy> = {
     imageAlt: 'Polārie zīriņi virs auksta ziemeļu krasta: zīme augsto platuma grādu putnu migrācijai, ne nosaukta kolonija',
     what: 'Daudzi putni, kas ligzdo Arktikas un subarktiskajā tundrā, aiziet, kad gaisma un kukaiņi beidzas. Polārie zīriņi iet no pola līdz polam (Egevang un līdzautori, 2010). Lielie piekūni seko medījumam gar krastiem un lidojumu ceļiem. Tārtiņveidīgie apstājas dažos dūņu līdzenumos. Zosis seko zālei un atkusnim. Starptautiskā putnu aizsardzības organizācija un Konvencija par migrējošo savvaļas dzīvnieku sugu saglabāšanu apraksta lidojumu ceļu ģimenes. Reģionālais kopsavilkums ir Arktikas padomes darba grupa Arktikas floras un faunas saglabāšanai. Sezonālā migrācija jau bija leduslaikmetā (modeļi uz desmitiem tūkstošu gadu). Pēc ledus mainījās ģeogrāfija: ligzdošana saspiedās uz dienvidiem, īpaši Ziemeļamerikā zem Laurentiā vaiņaga, tad holocēns atkal atvēra Arktikas vasaru. Thorup un līdzautori ASV Nacionālās zinātņu akadēmijas žurnālā 2021. gadā modelē sarkanmuguras čakstes afro-palearktiskās cilpas pagātni 120 000 gadu garumā: sezonālā migrācija, visticamāk, turējās leduslaikmetā, bieži Āfrikas iekšienē. Piemērotā Eiropas vasaras dzīvotne pēc pēdējā leduslaikmeta maksimuma atkal izpletās. Tas ir modelēts klases piemērs.',
     route:
-      'Ligzdošana garajā Arktikas dienā; ziemošanas vietas mērenajos vai tropiskajos mitrājos, krastos vai: zīriņiem: pie Antarktīdas pakledus. Austrumatlantijas, Austrumāzijas-Australāzijas, Misisipi un Klusā okeāna Amerikas ceļi nes Arktikas ligzdotājus. Gu et al. (Nature, 2021) izsekoja Eirāzijas Arktikas lielos piekūnus piecos mūsdienu ceļos un saista tos ar ligzdošanas vietu nobīdi no LGM uz holocēnu. Thorupa čakstes modelis ir afro-palearktiskais pretstats: cilpa pārdzīvoja apledojumu, pārbīdot ligzdošanas platumu, neizgudrojot migrāciju no jauna. Līnijas ir apvalki, ne katra bara GPS. Kuitalas Aļaska-Jaunzēlande ir Klusā okeāna saīsinājums, ne vidējais.',
+      'Ligzdošana garajā Arktikas dienā; ziemošanas vietas mērenajos vai tropiskajos mitrājos, krastos vai: zīriņiem: pie Antarktīdas pakledus. Austrumatlantijas, Austrumāzijas-Australāzijas, Misisipi un Klusā okeāna Amerikas ceļi nes Arktikas ligzdotājus. Gu et al. (Nature, 2021) izsekoja Eirāzijas Arktikas lielos piekūnus piecos mūsdienu ceļos un saista tos ar ligzdošanas vietu nobīdi no pēdējā leduslaikmeta maksimuma uz holocēnu. Thorupa čakstes modelis ir afro-palearktiskais pretstats: cilpa pārdzīvoja apledojumu, pārbīdot ligzdošanas platumu, neizgudrojot migrāciju no jauna. Līnijas ir apvalki, ne katra bara raidītāju dati. Kuitalas Aļaska-Jaunzēlande ir Klusā okeāna saīsinājums, ne vidējais.',
     drivers:
       'Sezonālā produkcija. Augsto platuma grādu vasaras dod garu dienu un kukaiņu, zivju un jaunas zāles uzliesmojumu. Polārās ziemas: nē. Vējš un krasti vada lēto ceļu. Tas ir barības un vairošanās pulkstenis, ne bēgļu stāsts.',
     timing:
@@ -253,7 +253,7 @@ export const entries: Record<string, MigrationEntryCopy> = {
     pressure:
       'Klimats kustina ledus malu, atkušņa datumus un medījumu. Dzeltenās jūras un citu pieturvietu nosusināšana noņem degvielas stacijas. Medības, traucējums un zveja pievieno vietējus zudumus. Arktikas padomes darba grupa Arktikas floras un faunas saglabāšanai un Starptautiskā putnu aizsardzības organizācija kopā aizsargā Arktikas migrantus to ceļā.',
     sourcesNote:
-      'Egevang et al. 2010 par zīriņiem; Gu et al. 2021 par lielā piekūna ceļu salikšanu pēc ledus; Thorup et al. 2021 par čakstes cilpu 120 000 gadu; BirdLife; CAFF; CMS.',
+      'Egevang et al. 2010 par zīriņiem; Gu et al. 2021 par lielā piekūna ceļu salikšanu pēc ledus; Thorup et al. 2021 par čakstes cilpu 120 000 gadu; BirdLife; Arktikas padomes Arktikas floras un faunas aizsardzības darba grupa; Bonnas konvencija par migrējošo sugu aizsardzību.',
   },
   'hunnic-invasion': {
     title: 'Huņu spiediens uz Romu',
@@ -276,7 +276,7 @@ export const entries: Record<string, MigrationEntryCopy> = {
     title: 'Zilā gnu',
     hook: 'Lietus raksta karti: vairāk nekā miljons dzīvnieku joprojām seko jaunai zālei ap Serengeti-Mara.',
     imageAlt: 'Zilās gnu teļš stāv pie mātes atklātā zālājā',
-    what: 'Zilā gnu ir ganīšanās antilope Āfrikas austrumu un dienvidu savannās, Sarkanajā sarakstā vismazāk apdraudēta suga. Serengeti-Mara populācija ir slavenā migrējošā; citas populācijas pārvietojas mazāk vai nemaz. UNESCO Serengeti nacionālo parku iekļauj daļēji šīs sezonālās kustības dēļ.',
+    what: 'Zilā gnu ir ganīšanās antilope Āfrikas austrumu un dienvidu savannās, Sarkanajā sarakstā vismazāk apdraudēta suga. Serengeti-Mara populācija ir slavenā migrējošā; citas populācijas pārvietojas mazāk vai nemaz. ANO Izglītības, zinātnes un kultūras organizācija Serengeti nacionālo parku Pasaules mantojuma sarakstā iekļauj daļēji šīs sezonālās kustības dēļ.',
     route:
       'Parastajā gadā lielais Serengeti bars teļojas dienvidu īsās zāles līdzenumos mitrajā sezonā, tad iet rietumos un ziemeļos, kad šie līdzenumi žūst, šķērso Kenijas Masaī Marā sausajā sezonā un atgriežas dienvidos, kad lietus atsākas. Upju šķērsojumi Marā ir sašaurinājums šajā cilpā, ne atsevišķa migrācija.',
     drivers:
@@ -286,6 +286,6 @@ export const entries: Record<string, MigrationEntryCopy> = {
     pressure:
       'Žogi, saimniecības un ceļi var pārraut cilpu, kas darbojas tikai tad, ja līdzenumi paliek savienoti. Sausuma gadi jau nogalina teļus. Serengeti-Mara sistēma joprojām ir liela; tā pati suga citur ir samazināta līdz nometnieku fragmentiem. Šis pretstats ir aizsardzības punkts.',
     sourcesNote:
-      'UNESCO Serengeti iekļaušana; Holdo et al. 2009 nokrišņu-zāles mehānismam; Starptautiskās dabas aizsardzības savienības Sarkanajā sarakstā suga ir vismazāk apdraudēta. Bara lielums šajā ekosistēmā ir miljons un vairāk kārtā un ir skaitīts, ne minēts šeit kā sauklis.',
+      'Serengeti iekļaušana ANO Izglītības, zinātnes un kultūras organizācijas Pasaules mantojuma sarakstā; Holdo et al. 2009 nokrišņu-zāles mehānismam; Starptautiskās dabas aizsardzības savienības Sarkanajā sarakstā suga ir vismazāk apdraudēta. Bara lielums šajā ekosistēmā ir miljons un vairāk kārtā un ir skaitīts, ne minēts šeit kā sauklis.',
   },
 };

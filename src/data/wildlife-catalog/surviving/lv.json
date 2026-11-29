@@ -104,11 +104,11 @@
       "imageAlt": "Kuprainais valis nirst, redzamas melnbaltās astes lāpstiņas",
       "what": "Kuprainais valis ir garspuru baleenvalis, kas migrē starp polārajiem barošanās laukiem un tropisko vairošanos. Starptautiskā dabas aizsardzības savienība 2018. gadā piešķīra vismazāk apdraudētā statusu pēc atjaunošanās vairākos okeāna baseinos. Daži reģionālie bari paliek mazi, tostarp Arābu jūrā.",
       "range": "Visi okeāni. Vairošanās un barošanās vietas ir tradicionālas; suga ir kosmopolītiska kā migrētājs, nevis kā katras krasta iemītnieks.",
-      "story": "19. un 20. gadsimta komerciālā vaļu medība līdz 1960. gadiem lielāko daļu populāciju nogrieza par vairāk nekā 90%. Starptautiskais moratorijs (IWC, 1982, pakāpeniski) ļāva daudziem bariem augt. Kuģu triecieni un tīkli joprojām nogalina.",
+      "story": "19. un 20. gadsimta komerciālā vaļu medība līdz 1960. gadiem lielāko daļu populāciju nogrieza par vairāk nekā 90%. Starptautiskais moratorijs (Starptautiskā vaļu medību komisija, 1982, pakāpeniski) ļāva daudziem bariem augt. Kuģu triecieni un tīkli joprojām nogalina.",
       "when": "Joprojām šeit. Globāli LC; atjaunošanās ir īsta un nepilnīga.",
       "humanRole": "Rūpnieciskā medība izraisīja sabrukumu; medību aizliegums, nevis dzīvotnes maiņa, ļāva atlecēt.",
       "sources": [],
-      "sourcesNote": "Starptautiskās dabas aizsardzības savienības Sarkanais saraksts (Megaptera novaeangliae, LC, 2018); IWC vaļu medību vēsture."
+      "sourcesNote": "Starptautiskās dabas aizsardzības savienības Sarkanais saraksts (Megaptera novaeangliae, LC, 2018); Starptautiskās vaļu medību komisijas vēsture."
     },
     "european-bison": {
       "commonName": "Eiropas bizons (zubr)",
@@ -117,7 +117,7 @@
       "what": "Eiropas lielākais sauszemes zīdītājs: savvaļas radinieks Amerikas bizonam, cita suga. Līnijas glābtas zoodārzos, pēc tam izlaistas mežos no 1950. gadiem.",
       "range": "Eiropa. Līdz 2019. gadam brīvi dzīvojošie dzīvnieki atkal bija mežos, 47 apakšpopulācijās. Tikai aptuveni astoņi ganāmpulki ir pietiekami lieli ilgtermiņa ģenētiskai dzīvotspējai; vairums ganāmpulku paliek mazi un pārsvarā izolēti.",
       "story": "Tā ir pārvaldīta atgriešanās pēc tam, kad cilvēki iztukšoja areālu: vairošana nebrīvē, reintrodukcijas un pastāvīga ganāmpulku pārvaldība. Joprojām atkarīgs no aizsardzības (mazi, izolēti ganāmpulki), ne neapdraudēts bums kā mežacūkai: bet atkal ainavā.",
-      "when": "Starptautiskās dabas aizsardzības savienības 2020. gada novērtējums: brīvi dzīvojošā populācija aptuveni 1800 (2003), bet 2019. gadā jau 6244 dzīvnieki 47 ganāmpulkos. Statuss: Near Threatened, pārcelts no Vulnerable. Vēlāka Oryx piezīme minēja aptuveni 6800 brīvi dzīvojošus līdz 2020. gadam, kamēr plānošana turpinājās.",
+      "when": "Starptautiskās dabas aizsardzības savienības 2020. gada novērtējums: brīvi dzīvojošā populācija aptuveni 1800 (2003), bet 2019. gadā jau 6244 dzīvnieki 47 ganāmpulkos. Statuss: gandrīz apdraudēta, pārcelta no ievainojamo kategorijas. Vēlāka Oryx piezīme minēja aptuveni 6800 brīvi dzīvojošus līdz 2020. gadam, kamēr plānošana turpinājās.",
       "humanRole": "Cilvēki nošāva pēdējos savvaļas dzīvniekus. Vairošana nebrīvē, izlaišana mežos no 1950. gadiem un pastāvīga ganāmpulku pārvaldība atgrieza brīvi dzīvojošos ganāmpulkus.",
       "sources": [],
       "sourcesNote": "Starptautiskās dabas aizsardzības savienības Sarkanais saraksts (Bison bonasus, gandrīz apdraudēts, 2020); Starptautiskās dabas aizsardzības savienības ziņa, 2020. gada 10. dec.; Oryx piezīme par areāla mēroga rīcības plānu."
@@ -128,35 +128,35 @@
       "imageAlt": "Ziemeļamerikas bebrs sēž uz baļķa dīķa malā",
       "what": "Jaunās pasaules dambju būvētājs: tā pati ģimene kā dzīvais Eiropas bebrs, cita suga. Pārveido upītes par mitrājiem, kas tur ūdeni, uzkrāj oglekli dīķos un baro citu dzīvnieku.",
       "range": "Atkal kontinentāla atslēgas suga tur, kur palikusi dzīvotne, pēc gandrīz pilnīgas izdzēšanas lielā daļā areāla. Nejauc ar Castor fiber.",
-      "story": "Cilvēki medībās to noveda līdz vietējai izzušanai kažokādas dēļ, pēc tam atveda atpakaļ. Kur daudz: konflikts ar lauksaimniecību un ceļu caurtekām. Klasisks izdzīvojušo stāsts „vēl šeit, tad bums”, ne Endangered retums.",
-      "when": "Ap 1900. gadu bebri bija gandrīz pazuduši no daudzām sākotnējām dzīvotnēm. USDA Forest Service 2. reģiona novērtējums: ieguves noteikumi, mitrāju aizsardzība, pārvietošana un dabiska izplatīšanās atjaunoja populācijas tur, kur dzīvotne palika. Mūsdienu kopsummas bieži vērtē desmitos miljonu (bieži ~10-15 milj.). Stanford kopsavilkums par nesenu kartēšanu min kritumu no aptuveniem pirmskoloniālajiem minējumiem 60-400 milj. līdz aptuveni 10-15 milj. šodien: vēsturisko griestu uzskatīt par nenoteiktu; virziens (sabrukums → atkal miljoni) ir stingrs. Statuss Sarkanajā sarakstā: vismazāk apdraudēts.",
+      "story": "Cilvēki medībās to noveda līdz vietējai izzušanai kažokādas dēļ, pēc tam atveda atpakaļ. Kur daudz: konflikts ar lauksaimniecību un ceļu caurtekām. Klasisks izdzīvojušo stāsts „vēl šeit, tad bums”, ne apdraudētas sugas retums.",
+      "when": "Ap 1900. gadu bebri bija gandrīz pazuduši no daudzām sākotnējām dzīvotnēm. ASV Lauksaimniecības departamenta Meža dienesta 2. reģiona novērtējums: ieguves noteikumi, mitrāju aizsardzība, pārvietošana un dabiska izplatīšanās atjaunoja populācijas tur, kur dzīvotne palika. Mūsdienu kopsummas bieži vērtē desmitos miljonu (bieži aptuveni 10-15 milj.). Stenfordas universitātes kopsavilkums par nesenu kartēšanu min kritumu no aptuveniem pirmskoloniālajiem minējumiem 60-400 milj. līdz aptuveni 10-15 milj. šodien: vēsturisko griestu uzskatīt par nenoteiktu; virziens (no sabrukuma atkal līdz miljoniem) ir stingrs. Statuss Sarkanajā sarakstā: vismazāk apdraudēts.",
       "humanRole": "Kažokādu tirdzniecība filca cepurēm to gandrīz izdzēsa. Regulēta medniecība un gadsimta vidus reintrodukcijas to atjaunoja.",
       "sources": [],
-      "sourcesNote": "Starptautiskās dabas aizsardzības savienības Sarkanais saraksts (Castor canadensis, vismazāk apdraudēts); Animal Diversity Web; USDA Forest Service 2. reģiona novērtējums; Stanford Report, 2025. gada 11. aug.; Communications Earth & Environment (doi:10.1038/s43247-025-02572-y)."
+      "sourcesNote": "Starptautiskās dabas aizsardzības savienības Sarkanais saraksts (Castor canadensis, vismazāk apdraudēts); Animal Diversity Web; ASV Lauksaimniecības departamenta Meža dienesta 2. reģiona novērtējums; Stenfordas universitātes ziņu vietne, 2025. gada 11. aug.; Communications Earth & Environment (doi:10.1038/s43247-025-02572-y)."
     },
     "bald-eagle": {
       "commonName": "Baltgalvas ērglis",
-      "hook": "1963. gadā ASV apakšējos 48 štatos palika 417 zināmu ligzdošanas pāru; pēc DDT aizlieguma un ESA darba USFWS saskaitīja aptuveni 316 700 indivīdu un 71 467 aizņemtas ligzdas 2018.-2019. gadā.",
+      "hook": "1963. gadā ASV apakšējos 48 štatos palika 417 zināmu ligzdošanas pāru; pēc DDT aizlieguma un aizsardzības saskaņā ar ASV Apdraudēto sugu likumu ASV Zivju un savvaļas dzīvnieku dienests saskaitīja aptuveni 316 700 indivīdu un 71 467 aizņemtas ligzdas 2018.-2019. gadā.",
       "imageAlt": "Pieaudzis baltgalvas ērglis lidojumā virs ūdens: balta galva un aste",
       "what": "Ziemeļamerikas zivju ērglis un ASV nacionālais simbols: vienīgais ērglis, kas dzimts tikai šim kontinentam. Pieaugušajiem ir balta galva un aste; jaunāki putni gadiem paliek raibi brūni.",
-      "range": "Ziemeļamerika. Galvenie atjaunošanas skaitļi ir apakšējo 48 štatu stāsts. Aļasku ESA tāpat neiekļāva.",
-      "story": "Šaušana un DDT plānināja olu čaumalas, līdz putns gandrīz pazuda no ASV blakus štatiem. Likuma aizsardzība, darbs pie ligzdām un DDT aizliegums ASV 1972. gadā apgrieza krahu. Noņemts no ESA 2007. gadā; joprojām aizsargāts ar Baltgalvas un zelta ērgļa aizsardzības likumu un gājputnu līguma likumu.",
-      "when": "USFWS: 417 zināmi ligzdošanas pāri apakšējos 48 štatos 1963. gadā → 9789 pāri 2007. gada izņemšanā no saraksta → aptuveni 316 700 indivīdu un 71 467 aizņemtas ligzdas (2018.-2019. gada dati). Statuss Sarkanajā sarakstā: vismazāk apdraudēts.",
-      "humanRole": "Šaušana un DDT izraisīja krahu. 1972. gada DDT aizliegums, ESA darbs un ligzdu aizsardzība to apgrieza.",
+      "range": "Ziemeļamerika. Galvenie atjaunošanas skaitļi ir apakšējo 48 štatu stāsts. Aļasku ASV Apdraudēto sugu likums tāpat neaptvēra.",
+      "story": "Šaušana un DDT plānināja olu čaumalas, līdz putns gandrīz pazuda no ASV blakus štatiem. Likuma aizsardzība, darbs pie ligzdām un DDT aizliegums ASV 1972. gadā apgrieza krahu. Izņemts no ASV Apdraudēto sugu likuma saraksta 2007. gadā; joprojām aizsargāts ar Baltgalvas un zelta ērgļa aizsardzības likumu un gājputnu līguma likumu.",
+      "when": "Pēc ASV Zivju un savvaļas dzīvnieku dienesta datiem: 417 zināmi ligzdošanas pāri apakšējos 48 štatos 1963. gadā, tad 9789 pāri 2007. gada izņemšanā no saraksta, un pēc tam aptuveni 316 700 indivīdu un 71 467 aizņemtas ligzdas (2018.-2019. gada dati). Statuss Sarkanajā sarakstā: vismazāk apdraudēts.",
+      "humanRole": "Šaušana un DDT izraisīja krahu. 1972. gada DDT aizliegums, aizsardzība saskaņā ar ASV Apdraudēto sugu likumu un ligzdu aizsardzība to apgrieza.",
       "sources": [],
-      "sourcesNote": "USFWS sugas lapa; USFWS Bald Eagle Population Size: 2020 Update; izņemšanas noteikums, Federal Register, 2007."
+      "sourcesNote": "ASV Zivju un savvaļas dzīvnieku dienesta sugas lapa; ASV Zivju un savvaļas dzīvnieku dienesta pārskats par baltgalvas jūras ērgļu skaitu, 2020. gada atjauninājums; izņemšanas noteikums, ASV Federālais reģistrs, 2007."
     },
     "white-rhinoceros": {
       "commonName": "Baltais degunradzis",
-      "hook": "Dienvidu baltos degunradžus pirms gadsimta novadīja līdz vienam patvērumam Dienvidāfrikā; Starptautiskā dabas aizsardzības savienība un TRAFFIC 2024. gada beigās novērtē Āfrikas baltos aptuveni 15 752: gandrīz apdraudēta suga, joprojām galvenais dzīvais krājums.",
+      "hook": "Dienvidu baltos degunradžus pirms gadsimta novadīja līdz vienam patvērumam Dienvidāfrikā; Starptautiskā dabas aizsardzības savienība un organizācija TRAFFIC 2024. gada beigās novērtē Āfrikas baltos aptuveni 15 752: gandrīz apdraudēta suga, joprojām galvenais dzīvais krājums.",
       "imageAlt": "Dienvidu baltais degunradzis ar mazuli ganībās; redzama platā kvadrātveida lūpa",
-      "what": "Platiņā degunradža zālēdājs savannā. Divas pasugas: dienvidu (atjaunošana) un ziemeļu (funkcionāli izmirusi savvaļā: jau Endangered plauktā). Gandrīz visi dzīvie baltie degunradži ir dienvidu pasuga (C. s. simum).",
+      "what": "Platiņā degunradža zālēdājs savannā. Divas pasugas: dienvidu (atjaunošana) un ziemeļu (funkcionāli izmirusi savvaļā: jau apdraudēto sugu plauktā). Gandrīz visi dzīvie baltie degunradži ir dienvidu pasuga (C. s. simum).",
       "range": "Āfrikas savanna. Dienvidu baltos pirms gadsimta novadīja līdz vienam patvērumam Dienvidāfrikā. Ziemeļu pasuga nav šīs kartītes varonis.",
       "story": "Aizsardzība un pārvietošana no Hluhluwe-iMfolozi atjaunoja dienvidu skaitu no niecīga atlikuma līdz desmitiem tūkstošu. Tā ir izdzīvojušo atgriešanās. Tas nav tas pats stāsts kā kritiski apdraudētajiem melnajam, Javas vai Sumatras degunradzim, un tā nav ziemeļu baltā atlieka.",
-      "when": "Starptautiskās dabas aizsardzības savienības paziņojums presei (2025. gada 7. aug., atsaukdamies uz AfRSG/TRAFFIC CITES ziņojumu): 15 752 baltie degunradži Āfrikā 2024. gada beigās (mīnus 11,2% pret 2023: sausums, uzskaite un pārvaldības satricinājumi pēc agrākiem pieaugumiem). IRF kopsavilkumi joprojām tur garo loku: „mazāk nekā 100 1900. gadu sākumā → desmitiem tūkstošu”. Starptautiskās dabas aizsardzības savienības Sarkanais saraksts: gandrīz apdraudēta suga.",
+      "when": "Starptautiskās dabas aizsardzības savienības paziņojums presei (2025. gada 7. aug., atsaucoties uz Āfrikas degunradžu speciālistu grupas un organizācijas TRAFFIC ziņojumu Vašingtonas konvencijai): 15 752 baltie degunradži Āfrikā 2024. gada beigās (mīnus 11,2% pret 2023: sausums, uzskaite un pārvaldības satricinājumi pēc agrākiem pieaugumiem). Starptautiskā degunradžu fonda kopsavilkumi joprojām tur garo loku: „no mazāk nekā 100 1900. gadu sākumā līdz desmitiem tūkstošu”. Starptautiskās dabas aizsardzības savienības Sarkanais saraksts: gandrīz apdraudēta suga.",
       "humanRole": "Medības noveda dienvidu pasugu līdz vienam patvērumam. Aizsardzība un pārvietošana atjaunoja dzīvo krājumu.",
       "sources": [],
-      "sourcesNote": "Starptautiskās dabas aizsardzības savienības Sarkanais saraksts (Ceratotherium simum, gandrīz apdraudēta suga); Starptautiskās dabas aizsardzības savienības paziņojums presei, 2025. gada 7. aug.; International Rhino Foundation; AfRSG priekšsēdētāja ziņojums Pachyderm; Dienvidāfrikas bioloģiskās daudzveidības pārvaldības plāns."
+      "sourcesNote": "Starptautiskās dabas aizsardzības savienības Sarkanais saraksts (Ceratotherium simum, gandrīz apdraudēta suga); Starptautiskās dabas aizsardzības savienības paziņojums presei, 2025. gada 7. aug.; Starptautiskais degunradžu fonds; Āfrikas degunradžu speciālistu grupas priekšsēdētāja ziņojums žurnālā Pachyderm; Dienvidāfrikas bioloģiskās daudzveidības pārvaldības plāns."
     },
     "arabian-oryx": {
       "commonName": "Arābijas orikss",
@@ -164,8 +164,8 @@
       "imageAlt": "Arābijas orikss tuksneša krūmājā Uruk Bani Maaridas rezervātā Saūda Arābijā",
       "what": "Balta tuksneša antilope ar gariem, gandrīz taisniem ragiem: mazākais Oryx, dzimts Arābijas pussalas tuksnešiem un stepēm.",
       "range": "Arābijas pussalas tuksneši un stepes. Izlaišanas no 1980. gada atgrieza dzīvniekus Omānā, Saūda Arābijā, Izraēlā, AAE, Jordānijā un radniecīgās vietās.",
-      "story": "Motorizēta medniecība iztukšoja ganāmpulkus. Vairošana nebrīvē un izlaišanas no 1980. gada atgrieza dzīvniekus no zoodārziem. Joprojām apdraudēta (dzīvotne, nelikumīgas medības, mazi savvaļas kopējie): bet dokumentēta atgriešanās no Extinct in the Wild, ne CR bez atjaunošanas ceļa.",
-      "when": "1970. gadu sākumā atzīts par izzudušu savvaļā. Starptautiskās dabas aizsardzības savienības Antilopu speciālistu grupas faktu lapa (2016. gada novērtējums): aptuveni 1220 savvaļā (850 pieaugušie) un 6000-7000 nebrīvē. Statuss: Vulnerable: pirmā suga, kas atgriezās no Extinct in the Wild uz Vulnerable. Starptautiskās dabas aizsardzības savienības ziņa (2011) fiksēja soli uz leju no augstākas apdraudējuma kategorijas. Royal Society Open Science (2021) aplūko Omānas reintrodukcijas ģenētiku.",
+      "story": "Motorizēta medniecība iztukšoja ganāmpulkus. Vairošana nebrīvē un izlaišanas no 1980. gada atgrieza dzīvniekus no zoodārziem. Joprojām apdraudēta (dzīvotne, nelikumīgas medības, mazi savvaļas kopējie): bet dokumentēta atgriešanās no savvaļā izmirušo kategorijas, ne CR bez atjaunošanas ceļa.",
+      "when": "1970. gadu sākumā atzīts par izzudušu savvaļā. Starptautiskās dabas aizsardzības savienības Antilopu speciālistu grupas faktu lapa (2016. gada novērtējums): aptuveni 1220 savvaļā (850 pieaugušie) un 6000-7000 nebrīvē. Statuss: ievainojama: pirmā suga, kas atgriezās no savvaļā izmirušo kategorijas uz ievainojamo. Starptautiskās dabas aizsardzības savienības ziņa (2011) fiksēja soli uz leju no augstākas apdraudējuma kategorijas. Royal Society Open Science (2021) aplūko Omānas reintrodukcijas ģenētiku.",
       "humanRole": "Motorizēta medniecība iztukšoja pēdējos savvaļas ganāmpulkus. Vairošana nebrīvē un izlaišanas no 1980. gada sugu atgrieza.",
       "sources": [],
       "sourcesNote": "Starptautiskās dabas aizsardzības savienības Sarkanais saraksts (Oryx leucoryx, jutīga); Starptautiskās dabas aizsardzības savienības ziņa par oriksa atgriešanos (2011); Starptautiskās dabas aizsardzības savienības Antilopu speciālistu grupas faktu lapa; Royal Society Open Science, 2021."
@@ -185,64 +185,64 @@
           "url": "https://www.iucnredlist.org/species/12520/218695618"
         },
         {
-          "label": "Starptautiskā dabas aizsardzības savienība: Ibērijas lūsis atgūstas, pateicoties dabas aizsardzībai, preses relīze 2024. gada 20. jūnijā (Iberian lynx rebounding thanks to conservation action)",
+          "label": "Starptautiskā dabas aizsardzības savienība: Ibērijas lūsis atgūstas, pateicoties dabas aizsardzībai, preses relīze 2024. gada 20. jūnijā",
           "url": "https://iucn.org/press-release/202406/iberian-lynx-rebounding-thanks-conservation-action-iucn-red-list"
         },
         {
-          "label": "Starptautiskās dabas aizsardzības savienības Sugu izdzīvošanas komisijas Kaķu speciālistu grupa: Ziņas par kaķiem, 17. speciālais izdevums, Ibērijas lūsis, ikoniskas sugas glābšana, 2024 (Cat News Special Issue 17, The Iberian lynx, rescue of an iconic species)",
+          "label": "Starptautiskās dabas aizsardzības savienības Sugu izdzīvošanas komisijas Kaķu speciālistu grupa: Ziņas par kaķiem, 17. speciālais izdevums, Ibērijas lūsis, ikoniskas sugas glābšana, 2024",
           "url": "https://www.catsg.org/_files/ugd/7a07e2_97c4f555118e4f8d9da2b51e649bca32.pdf"
         },
         {
-          "label": "Starptautiskās dabas aizsardzības savienības Sugu izdzīvošanas komisijas Kaķu speciālistu grupa: dzīvās sugas, Ibērijas lūsis (Living Species, Iberian lynx)",
+          "label": "Starptautiskās dabas aizsardzības savienības Sugu izdzīvošanas komisijas Kaķu speciālistu grupa: dzīvās sugas, Ibērijas lūsis",
           "url": "https://www.catsg.org/living-species-iberianlynx"
         },
         {
-          "label": "Spānijas Ekoloģiskās pārejas un demogrāfiskās problēmas ministrija: Ibērijas lūša skaitīšana, Spānija un Portugāle, 2025, dokuments (Censo de lince ibérico, España y Portugal, 2025)",
+          "label": "Spānijas Ekoloģiskās pārejas un demogrāfiskās problēmas ministrija: Ibērijas lūša skaitīšana, Spānija un Portugāle, 2025, dokuments",
           "url": "https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/inventarios-nacionales/lince/censolinceiberico2025.pdf"
         },
         {
-          "label": "Spānijas Ekoloģiskās pārejas un demogrāfiskās problēmas ministrija caur Bioloģiskās daudzveidības fondu: Ibērijas lūšu skaits sasniedza 2663 īpatņus 2025. gadā, preses relīze 2026. gada 5. jūnijā (The Iberian lynx population reached 2,663 specimens in 2025)",
+          "label": "Spānijas Ekoloģiskās pārejas un demogrāfiskās problēmas ministrija caur Bioloģiskās daudzveidības fondu: Ibērijas lūšu skaits sasniedza 2663 īpatņus 2025. gadā, preses relīze 2026. gada 5. jūnijā",
           "url": "https://fundacion-biodiversidad.es/en/notas_de_prensa_mite/the-iberian-lynx-population-reached-2663-specimens-in-2025/"
         },
         {
-          "label": "Spānijas Ekoloģiskās pārejas un demogrāfiskās problēmas ministrija: Spānijas sauszemes sugu uzskaite, Ibērijas lūsis, sugas lapa, dokuments (Inventario Español de Especies Terrestres, Lynx pardinus)",
+          "label": "Spānijas Ekoloģiskās pārejas un demogrāfiskās problēmas ministrija: Spānijas sauszemes sugu uzskaite, Ibērijas lūsis, sugas lapa, dokuments",
           "url": "https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/inventarios-nacionales/ieet_mami_lynx_pardinus_tcm30-99818.pdf"
         },
         {
-          "label": "Eiropas Savienības dabas aizsardzības projekts: ziņojums plašai sabiedrībai, 2018, dokuments (LIFE Iberlince, Layman report 2018)",
+          "label": "Eiropas Savienības dabas aizsardzības projekts: ziņojums plašai sabiedrībai, 2018, dokuments",
           "url": "https://www.iberlince.eu/files/images/docs/layman_eng.pdf"
         },
         {
-          "label": "Eiropas Savienības dabas aizsardzības projekts: vēsture (LIFE Iberlince, History)",
+          "label": "Eiropas Savienības dabas aizsardzības projekts: vēsture",
           "url": "https://www.iberlince.eu/index_php/eng/project"
         },
         {
-          "label": "Eiropas Savienības dabas aizsardzības projekts: Ibērijas lūsis, ekoloģija (LIFE Iberlince, Iberian lynx, Ecology)",
+          "label": "Eiropas Savienības dabas aizsardzības projekts: Ibērijas lūsis, ekoloģija",
           "url": "https://www.iberlince.eu/index_php/eng/lynx/ecology"
         },
         {
-          "label": "Eiropas Klimata, infrastruktūras un vides izpildaģentūra: Kaķa atgriešanās, Ibērijas lūšu skaits 20 gados pieaudzis desmitkārt, 2021. gada 20. jūlijs (The comeback cat: Iberian lynx numbers up tenfold in 20 years)",
+          "label": "Eiropas Klimata, infrastruktūras un vides izpildaģentūra: Kaķa atgriešanās, Ibērijas lūšu skaits 20 gados pieaudzis desmitkārt, 2021. gada 20. jūlijs",
           "url": "https://cinea.ec.europa.eu/news-events/news/comeback-cat-iberian-lynx-numbers-tenfold-20-years-2021-07-20_en"
         },
         {
-          "label": "Eiropas Komisijas dabas un klimata programmas datubāze: projekts Ibērijas lūša saglabāšanai un atgriešanai Andalūzijā (LIFE06 NAT/E/000209, Conservation and reintroduction of the Iberian lynx in Andalucia)",
+          "label": "Eiropas Komisijas dabas un klimata programmas datubāze: projekts Ibērijas lūša saglabāšanai un atgriešanai Andalūzijā",
           "url": "https://webgate.ec.europa.eu/life/publicWebsite/project/LIFE06-NAT-E-000209/conservation-and-reintroduction-of-the-iberian-lynx-in-andalucia"
         },
         {
-          "label": "Andalūzijas valdība (Junta de Andalucía): Andalūzijas Sierra Morena joprojām ir galvenais Ibērijas lūša kodols pussalā, 2026. gada 3. septembris (La Sierra Morena andaluza se mantiene como el principal núcleo de lince ibérico de la Península)",
+          "label": "Andalūzijas valdība: Andalūzijas Sierra Morena joprojām ir galvenais Ibērijas lūša kodols pussalā, 2026. gada 3. septembris",
           "url": "https://www.juntadeandalucia.es/medioambiente/portal/landing-page/-/asset_publisher/4V1kD5gLiJkq/content/la-sierra-morena-andaluza-se-mantiene-como-el-principal-n%C3%BAcleo-de-lince-ib%C3%A9rico-de-la-pen%C3%ADnsula/20151"
         },
         {
-          "label": "Portugāles Dabas un mežu aizsardzības institūts (ICNF): Ibērijas lūsis, jaunumi (Lince-ibérico, Novidades)",
+          "label": "Portugāles Dabas un mežu aizsardzības institūts: Ibērijas lūsis, jaunumi",
           "url": "https://areasprotegidas.icnf.pt/lince/index.php/noticias/novidades"
         },
         {
-          "label": "Mičiganas Universitātes Zooloģijas muzejs, tīmekļa rokasgrāmata par dzīvnieku daudzveidību: Ibērijas lūsis (Lynx pardinus, Spanish lynx)",
+          "label": "Mičiganas Universitātes Zooloģijas muzejs, tīmekļa rokasgrāmata par dzīvnieku daudzveidību: Ibērijas lūsis",
           "url": "https://animaldiversity.org/accounts/Lynx_pardinus/"
         }
       ],
       "gridSource": {
-        "label": "Spānijas Ekoloģiskās pārejas un demogrāfiskās problēmas ministrija: Ibērijas lūša skaitīšana, Spānija un Portugāle, 2025, dokuments (Censo de lince ibérico, España y Portugal, 2025)",
+        "label": "Spānijas Ekoloģiskās pārejas un demogrāfiskās problēmas ministrija: Ibērijas lūša skaitīšana, Spānija un Portugāle, 2025, dokuments",
         "url": "https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/inventarios-nacionales/lince/censolinceiberico2025.pdf"
       },
       "image": {
@@ -260,15 +260,15 @@
       "humanRole": "To apdraud prēriju sunīšu koloniju izzušana, kas tam dod barību un patvērumu, kā arī mēris un suņu mēris.",
       "sources": [
         {
-          "label": "Mičiganas Universitātes vietne Animal Diversity Web: Melnkāju sesks (Animal Diversity Web: Mustela nigripes)",
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: Melnkāju sesks",
           "url": "https://animaldiversity.org/accounts/Mustela_nigripes/"
         },
         {
-          "label": "Smitsona institūta Nacionālais zoodārzs: Melnkāju sesks (Smithsonian's National Zoo and Conservation Biology Institute: Black-footed ferret)",
+          "label": "Smitsona institūta Nacionālais zoodārzs: Melnkāju sesks",
           "url": "https://nationalzoo.si.edu/animals/black-footed-ferret"
         },
         {
-          "label": "Melnkāju seska atjaunošanas grupa: aizsardzības vēsture (Black footed Ferret Recovery Implementation Team: Conservation history)",
+          "label": "Melnkāju seska atjaunošanas grupa: aizsardzības vēsture",
           "url": "https://www.blackfootedferret.org/conservation-history.html"
         }
       ]
@@ -284,15 +284,15 @@
       "humanRole": "Līdz iznīcības robežai to noveda mežu izciršana cukurniedru, kafijas, ganību, mežizstrādes un pilsētu dēļ, kā arī ķeršana pārdošanai.",
       "sources": [
         {
-          "label": "Denveras zoodārzs: Zeltainais lauvpērtiķis (Denver Zoo: Golden lion tamarin fact sheet)",
+          "label": "Denveras zoodārzs: Zeltainais lauvpērtiķis",
           "url": "https://www.denverzoo.org/wp-content/uploads/2018/09/GLT.pdf"
         },
         {
-          "label": "Smitsona institūta Nacionālais zoodārzs: Zeltainais lauvpērtiķis (Smithsonian's National Zoo and Conservation Biology Institute: Golden lion tamarin)",
+          "label": "Smitsona institūta Nacionālais zoodārzs: Zeltainais lauvpērtiķis",
           "url": "https://nationalzoo.si.edu/animals/golden-lion-tamarin"
         },
         {
-          "label": "Zeltainā lauvpērtiķa asociācija (Associação Mico Leão Dourado): 2023. gada pārskats (Golden Lion Tamarin Association (Associação Mico Leão Dourado): Annual Report 2023)",
+          "label": "Zeltainā lauvpērtiķa asociācija: 2023. gada pārskats",
           "url": "https://micoleao.org.br/wp-content/uploads/2024/04/Annual-Report-2023_VFINAL_IG_ID.pdf"
         }
       ]
@@ -308,15 +308,15 @@
       "humanRole": "Medības, sausums un mājlopi, kas noēda tās ganības, to iznīcināja savvaļā.",
       "sources": [
         {
-          "label": "Mičiganas Universitātes vietne Animal Diversity Web: Oryx dammah (Animal Diversity Web: Oryx dammah)",
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: Oryx dammah",
           "url": "https://animaldiversity.org/accounts/Oryx_dammah/"
         },
         {
-          "label": "Sahāras aizsardzības organizācija: Oryx dammah pārcelts no savvaļā izmirušajām uz stipri apdraudētajām sugām (Sahara Conservation: the scimitar horned oryx downlisted from Extinct in the Wild to Endangered)",
+          "label": "Sahāras aizsardzības organizācija: Oryx dammah pārcelts no savvaļā izmirušajām uz stipri apdraudētajām sugām",
           "url": "https://saharaconservation.org/news/milestone-the-scimitar-horned-oryx-downlisted-from-extinct-in-the-wild-to-endangered-by-iucn/"
         },
         {
-          "label": "Smitsona institūta Nacionālais zoodārzs: Oryx dammah (Smithsonian's National Zoo and Conservation Biology Institute: Scimitar oryx)",
+          "label": "Smitsona institūta Nacionālais zoodārzs: Oryx dammah",
           "url": "https://nationalzoo.si.edu/animals/scimitar-horned-oryx"
         }
       ]
@@ -332,11 +332,11 @@
       "humanRole": "No savvaļas to izspieda sāncensība ar cilvēkiem un viņu lopiem un pārmaiņas vidē.",
       "sources": [
         {
-          "label": "Sandjego zoodārza bibliotēka: Prževaļska zirgs (San Diego Zoo Wildlife Alliance Library: Przewalski's horse fact sheet)",
+          "label": "Sandjego zoodārza bibliotēka: Prževaļska zirgs",
           "url": "https://ielc.libguides.com/sdzg/factsheets/przewalskishorse/characteristics"
         },
         {
-          "label": "Smitsona institūta Nacionālais zoodārzs: Prževaļska zirgs (Smithsonian's National Zoo and Conservation Biology Institute: Przewalski's horse)",
+          "label": "Smitsona institūta Nacionālais zoodārzs: Prževaļska zirgs",
           "url": "https://nationalzoo.si.edu/animals/przewalskis-horse"
         }
       ]
@@ -352,11 +352,11 @@
       "humanRole": "To joprojām apdraud malumedniecība, nelegāla tirdzniecība, slimības, klimata pārmaiņas un jauni ceļi, dzelzceļi un žogi.",
       "sources": [
         {
-          "label": "Mičiganas Universitātes vietne Animal Diversity Web: Saiga (Animal Diversity Web: Saiga tatarica)",
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: Saiga",
           "url": "https://animaldiversity.org/accounts/Saiga_tatarica/"
         },
         {
-          "label": "Savvaļas dzīvnieku aizsardzības biedrība: saigu pārceļ no kritiski apdraudētajām uz gandrīz apdraudētajām sugām (Wildlife Conservation Society: Saiga antelope reclassified from Critically Endangered to Near Threatened)",
+          "label": "Savvaļas dzīvnieku aizsardzības biedrība: saigu pārceļ no kritiski apdraudētajām uz gandrīz apdraudētajām sugām",
           "url": "https://newsroom.wcs.org/News-Releases/articleType/ArticleView/articleId/21627/Unprecedented-Conservation-Triumph-Saiga-Antelope-Reclassified-From-Critically-Endangered-to-Near-Threatened-in-the-IUCN-Red-List-of-Threatened-Species.aspx"
         }
       ]
@@ -372,15 +372,15 @@
       "humanRole": "Medības to gandrīz iznīcināja, un visas mūsdienu kazas cēlušās no nelielas grupas, tāpēc to ģenētiskā daudzveidība ir maza.",
       "sources": [
         {
-          "label": "Mičiganas Universitātes vietne Animal Diversity Web: Alpu kalnu kaza (Animal Diversity Web: Capra ibex)",
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: Alpu kalnu kaza",
           "url": "https://animaldiversity.org/accounts/Capra_ibex/"
         },
         {
-          "label": "Gran Paradiso nacionālais parks: Alpu kalnu kaza (Gran Paradiso National Park: Lo stambecco (the Alpine ibex))",
+          "label": "Gran Paradiso nacionālais parks: Alpu kalnu kaza",
           "url": "https://www.pngp.it/natura-e-ricerca/fauna/praterie-e-ambienti-rocciosi/lo-stambecco"
         },
         {
-          "label": "Sanktgallenes kantons: mācību materiāli par Alpu kalnu kazu (Canton of St. Gallen: Unterlagen zur Ausbildung Steinwildjagd (training notes on the Alpine ibex))",
+          "label": "Sanktgallenes kantons: mācību materiāli par Alpu kalnu kazu",
           "url": "https://www.sg.ch/umwelt-natur/jagd-fischerei/jagd/alte-seiten-abteilung-jagd/steinwildkurs-kursunterlagen1/_jcr_content/Par/sgch_downloadlist/DownloadListPar/sgch_download_1704448656.ocFile/Unterlagen%20zur%20Ausbildung%20Steinwildjagd.pdf"
         }
       ]
@@ -396,15 +396,15 @@
       "humanRole": "Medības to gandrīz iznīcināja, un tagad to apdraud sapīšanās zvejas rīkos un sadursmes ar kuģiem.",
       "sources": [
         {
-          "label": "Mičiganas Universitātes vietne Animal Diversity Web: Ziemeļu ziloņronis (Animal Diversity Web: Mirounga angustirostris)",
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: Ziemeļu ziloņronis",
           "url": "https://animaldiversity.org/accounts/Mirounga_angustirostris/"
         },
         {
-          "label": "Amerikas Savienoto Valstu Nacionālā okeāna un atmosfēras pārvalde: Ziemeļu ziloņronis (NOAA Fisheries: Northern elephant seal)",
+          "label": "Amerikas Savienoto Valstu Nacionālā okeāna un atmosfēras pārvalde: Ziemeļu ziloņronis",
           "url": "https://www.fisheries.noaa.gov/species/northern-elephant-seal"
         },
         {
-          "label": "Amerikas Savienoto Valstu Nacionālā okeāna un atmosfēras pārvalde: ziņojums par ziemeļu ziloņroņa Kalifornijas populāciju, 2021 (NOAA Fisheries: Northern elephant seal, California breeding stock, stock assessment report 2021)",
+          "label": "Amerikas Savienoto Valstu Nacionālā okeāna un atmosfēras pārvalde: ziņojums par ziemeļu ziloņroņa Kalifornijas populāciju, 2021",
           "url": "https://media.fisheries.noaa.gov/2022-08/2021-NorthernElephant-California%20Breeding%20Stock.pdf"
         }
       ]
@@ -420,11 +420,11 @@
       "humanRole": "Medības un malumedniecība raga dēļ, kā arī zālāju pārvēršana laukos to reiz noveda līdz izmiršanas robežai.",
       "sources": [
         {
-          "label": "Mičiganas Universitātes vietne Animal Diversity Web: Indijas degunradzis (Animal Diversity Web: Rhinoceros unicornis)",
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: Indijas degunradzis",
           "url": "https://animaldiversity.org/accounts/Rhinoceros_unicornis/"
         },
         {
-          "label": "Starptautiskais degunradžu fonds: degunradžu stāvoklis 2025. gadā (International Rhino Foundation: State of the Rhino 2025)",
+          "label": "Starptautiskais degunradžu fonds: degunradžu stāvoklis 2025. gadā",
           "url": "https://rhinos.org/wp-content/uploads/2025/09/State-of-the-Rhino-2025-v4.pdf"
         }
       ]
@@ -440,11 +440,11 @@
       "humanRole": "To gandrīz iznīcināja medības kažokādu dēļ astoņpadsmitajā un deviņpadsmitajā gadsimtā.",
       "sources": [
         {
-          "label": "Mičiganas Universitātes vietne Animal Diversity Web: Kalāns (Animal Diversity Web: Enhydra lutris)",
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: Kalāns",
           "url": "https://animaldiversity.org/accounts/Enhydra_lutris/"
         },
         {
-          "label": "Amerikas Savienoto Valstu Jūras zīdītāju komisija: Kalifornijas kalāns (Marine Mammal Commission: Southern sea otter)",
+          "label": "Amerikas Savienoto Valstu Jūras zīdītāju komisija: Kalifornijas kalāns",
           "url": "https://www.mmc.gov/priority-topics/species-of-concern/southern-sea-otter/"
         }
       ]
@@ -460,11 +460,11 @@
       "humanRole": "Slikti regulētas medības samazināja tā skaitu, līdz 1967. gadā sākās aizsardzība.",
       "sources": [
         {
-          "label": "Mičiganas Universitātes vietne Animal Diversity Web: Alligator mississippiensis (Animal Diversity Web: Alligator mississippiensis)",
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: Alligator mississippiensis",
           "url": "https://animaldiversity.org/accounts/Alligator_mississippiensis/"
         },
         {
-          "label": "Amerikas Savienoto Valstu Federālais reģistrs, 1987. gada 4. jūnijs: aligatora (Alligator mississippiensis) aizsardzības kategorijas maiņa (Federal Register, 4 June 1987, volume 52, page 21059: reclassification of the American alligator)",
+          "label": "Amerikas Savienoto Valstu Federālais reģistrs, 1987. gada 4. jūnijs: aligatora (Alligator mississippiensis) aizsardzības kategorijas maiņa",
           "url": "https://www.govinfo.gov/content/pkg/FR-1987-06-04/pdf/FR-1987-06-04.pdf"
         }
       ]
@@ -480,11 +480,11 @@
       "humanRole": "Mežu izciršana un sadrumstalošana lauku, ceļu, aizsprostu un pilsētu dēļ sadala daudzas pandas mazās, viena no otras nošķirtās grupās.",
       "sources": [
         {
-          "label": "Sandjego zoodārza bibliotēka: Lielā panda (San Diego Zoo Wildlife Alliance Library: Giant panda fact sheet)",
+          "label": "Sandjego zoodārza bibliotēka: Lielā panda",
           "url": "https://ielc.libguides.com/sdzg/factsheets/giantpanda/characteristics"
         },
         {
-          "label": "Sandjego zoodārza bibliotēka: skaits un aizsardzība, Lielā panda (San Diego Zoo Wildlife Alliance Library: Giant panda population and conservation)",
+          "label": "Sandjego zoodārza bibliotēka: skaits un aizsardzība, Lielā panda",
           "url": "https://ielc.libguides.com/sdzg/factsheets/giantpanda/population"
         }
       ]
@@ -500,15 +500,15 @@
       "humanRole": "Žurkas, kaķi, suņi un mangusti joprojām nogalina Havaju zosis, un daudzas iet bojā zem automašīnām.",
       "sources": [
         {
-          "label": "Mičiganas Universitātes vietne Animal Diversity Web: Havaju zoss (Animal Diversity Web: Branta sandvicensis)",
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: Havaju zoss",
           "url": "https://animaldiversity.org/accounts/Branta_sandvicensis/"
         },
         {
-          "label": "Havaju Zemes un dabas resursu departaments: Havaju zoss (Hawaiʻi Department of Land and Natural Resources: Nēnē)",
+          "label": "Havaju Zemes un dabas resursu departaments: Havaju zoss",
           "url": "https://dlnr.hawaii.gov/wildlife/birds/nene/"
         },
         {
-          "label": "Vietne par Havaju zosi: skaita dati par 2025. gadu (Nēnē.org: Population data (Nēnē Recovery Action Group statewide count, 2025))",
+          "label": "Vietne par Havaju zosi: skaita dati par 2025. gadu",
           "url": "https://nene.org/data/population"
         }
       ]

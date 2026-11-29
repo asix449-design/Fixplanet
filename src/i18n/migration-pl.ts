@@ -14,8 +14,8 @@ export const page: MigrationPage = {
   ],
   chooseShelf: 'Wybierz półkę',
   filterAria: 'Działy migracji',
-  back: '← Migracja',
-  cardCta: 'Czytaj kartę →',
+  back: 'Powrót do migracji',
+  cardCta: 'Czytaj kartę',
   primarySource: 'Źródło',
   imageCredit: 'Zdjęcie',
   sourcesLabel: 'Źródła',
@@ -24,7 +24,7 @@ export const page: MigrationPage = {
   drivers: 'Dlaczego: czynniki',
   timing: 'Kiedy',
   pressure: 'Co się zmienia',
-  wildlifeLink: 'Karta gatunku w Przyrodzie →',
+  wildlifeLink: 'Karta gatunku w Przyrodzie',
   tiles: {
     humans: 'Najpierw mapy zdarzeń: z Afryki, Sahul, rolnictwo, bantu, austronezyjczycy, wędrówki ludów, handel niewolnikami. Nazwane ruchy, nie spis rok po roku.',
     'great-migrations':
@@ -69,45 +69,45 @@ export const page: MigrationPage = {
       'Około 300 000 lat temu w Afryce. Skamieniałości z Dżabal Irhud w Maroku datuje się na około 315 000 lat (Hublin et al. 2017). Genetyka i zapis kopalny umieszczają pochodzenie Homo sapiens na tym kontynencie. Wcześniejsze gatunki Homo już opuściły Afrykę; ta strona to późniejsze, globalne rozprzestrzenienie naszego gatunku.',
     populationLabel: 'Populacja dziś',
     population:
-      'Około 8,2 miliarda ludzi w 2025 roku (ONZ, World Population Prospects 2024, wariant średni). Ta liczba jest wynikiem drogi poniżej, nie jej przyczyną.',
+      'Około 8,2 miliarda ludzi w 2025 roku (ONZ, „Perspektywy ludności świata 2024”, wariant średni). Ta liczba jest wynikiem drogi poniżej, nie jej przyczyną.',
     framing: [
       'Zwykła rama naukowa tej witryny: pochodzenie w Afryce ~300 tysięcy lat temu; Australia / Sahul około 65-50 tysięcy; trwała obecność w Europie około 45-40 tysięcy; Ameryki około 15-10 tysięcy, ze starszymi stanowiskami wciąż spornymi. To okna przybycia, nie lata marszu.',
       'Czynniki zmieniają się krokiem. Mokre i suche fazy w Afryce Północnej i Lewancie otwierały albo zamykały pustynne korytarze. Spadek poziomu morza w maksimach glacjalnych odsłonił Sundę i zwęził przerwy wodne do Sahulu. Lądolody blokowały, potem później oferowały, drogi w głąb Ameryk. Wybrzeża, rzeki i zwierzyna były zasobami. Późniejsze wyspy wymagały łodzi.',
     ],
     wildlifePointer:
       'Przyroda trzyma ramę gatunku: pochodzenie, liczby i rodzaje dużych ssaków, które zniknęły po pierwszym przybyciu. Ta półka ma drogę głębokiej historii.',
-    wildlifeCta: 'Przyroda · Homo sapiens →',
-    greatMigrationsCta: 'Wielkie migracje →',
+    wildlifeCta: 'Przyroda: Homo sapiens',
+    greatMigrationsCta: 'Wielkie migracje',
     greatMigrationsNote:
       'Żywe ruchy masowe: gnu, motyle, ptaki arktyczne: są na osobnej półce. Karta wędrówek ludów powyżej to karta epoki Attyli; tam jej nie powielamy.',
     mapTitle: 'Dokąd poszliśmy i kiedy',
     mapAria: 'Mapa świata rozprzestrzeniania Homo sapiens z datowanymi etapami przybycia',
     mapLead:
-      'Ponumerowane kroki to opublikowane okna przybycia. Linie to schemat dydaktyczny na NASA Blue Marble, nie rekonstrukcja każdej grupy ani twierdzenie, że ludzie szli tylko tymi strzałkami.',
-    mapAfrica: 'Afryka · pochodzenie ~300 000 lat temu',
-    mapOut: 'Z Afryki · ~70 000-50 000',
-    mapAustralia: 'Australia / Sahul · ~65 000-50 000',
-    mapEurasia: 'Eurazja · ~45 000-40 000',
-    mapAmericas: 'Ameryki · ~15 000-10 000',
-    mapIslands: 'Później wyspy · ostatnie kilka tysięcy lat (Nowa Zelandia ~700)',
+      'Ponumerowane kroki to opublikowane okna przybycia. Linie to schemat dydaktyczny na zdjęciu „Błękitna kulka” amerykańskiej agencji kosmicznej, nie rekonstrukcja każdej grupy ani twierdzenie, że ludzie szli tylko tymi strzałkami.',
+    mapAfrica: 'Afryka: pochodzenie około 300 000 lat temu',
+    mapOut: 'Z Afryki: około 70 000-50 000',
+    mapAustralia: 'Australia / Sahul: około 65 000-50 000',
+    mapEurasia: 'Eurazja: około 45 000-40 000',
+    mapAmericas: 'Ameryki: około 15 000-10 000',
+    mapIslands: 'Później wyspy: ostatnie kilka tysięcy lat (Nowa Zelandia około 700)',
     mapLegend: 'Ponumerowane etapy przybycia',
     mapPinAfrica: '~300 000 lat',
     mapPinOut: '~70-50 tysięcy',
     mapPinAustralia: '~65-50 tysięcy',
     mapPinEurasia: '~45-40 tysięcy',
     mapPinAmericas: '~15-10 tysięcy',
-    mapPinIslands: 'wyspy · N. Zelandia ~700 lat',
+    mapPinIslands: 'wyspy: Nowa Zelandia, około 700 lat',
     mapSources:
-      'Zakresy przybycia, nie dokładne lata. Dżabal Irhud, Hublin et al. 2017; ekspansja późnego plejstocenu, która zostawiła większość żyjącego nieafrykańskiego pochodzenia, Bergström et al. 2020; Madjedbebe, Clarkson et al. 2017 (część badaczy woli późniejszą datę Sahulu wewnątrz okna 65-50 tysięcy). Czas korytarza wolnego od lodu, Pedersen et al. 2016. Klimat glacjalny i poziom morza: IPCC AR6. Wcześniejsze skamieniałości Lewantu (Skhul/Qafzeh) zapisują obecność bez trwałego ogólnoświatowego zastąpienia.',
+      'Zakresy przybycia, nie dokładne lata. Dżabal Irhud, Hublin et al. 2017; ekspansja późnego plejstocenu, która zostawiła większość żyjącego nieafrykańskiego pochodzenia, Bergström et al. 2020; Madjedbebe, Clarkson et al. 2017 (część badaczy woli późniejszą datę Sahulu wewnątrz okna 65-50 tysięcy). Czas korytarza wolnego od lodu, Pedersen et al. 2016. Klimat glacjalny i poziom morza: szósty raport oceniający Międzyrządowego Zespołu do spraw Zmian Klimatu. Wcześniejsze skamieniałości Lewantu (Skhul/Qafzeh) zapisują obecność bez trwałego ogólnoświatowego zastąpienia.',
     mapBaseCredit:
-      'Podstawa lądu: NASA Blue Marble Next Generation (grudzień 2004, domena publiczna): bezchmurna fizyczna Ziemia, nie mapa polityczna.',
+      'Podstawa lądu: zdjęcie „Błękitna kulka: następne pokolenie” amerykańskiej agencji kosmicznej (grudzień 2004, domena publiczna): bezchmurna fizyczna Ziemia, nie mapa polityczna.',
     honesty:
-      'Schemat datowanych okien na fizycznym obrazie Ziemi. To nie ślad GPS, nie drzewo genetyczne i nie twierdzenie, że sam klimat ruszył ludzi.',
+      'Schemat datowanych okien na fizycznym obrazie Ziemi. To nie ślad nawigacji satelitarnej, nie drzewo genetyczne i nie twierdzenie, że sam klimat ruszył ludzi.',
     mapLinks: {
       title: 'Mapy wczesnych migracji',
       lead:
-        'Publiczne mapy dydaktyczne: otwierane na ich stronach. Daty zostają przy nazwanym źródle. To nie GPS każdej grupy.',
-      openMap: 'Otwórz mapę →',
+        'Publiczne mapy dydaktyczne: otwierane na ich stronach. Daty zostają przy nazwanym źródle. To nie ślad satelitarny każdej grupy.',
+      openMap: 'Otwórz mapę',
       listedBy: 'Wymienione w',
       extraLabels: {
         'odyssey-exhibit': 'Strona wystawy',
@@ -118,9 +118,9 @@ export const page: MigrationPage = {
       },
       cards: {
         'human-odyssey': {
-          title: 'Human Odyssey Map',
+          title: 'Mapa „Ludzka odyseja”',
           hook:
-            'Interaktywna mapa California Academy of Sciences: zarys archeologiczny, genetyczny i klimatyczny rozprzestrzeniania Homo sapiens z Afryki, z osią klimatu. Mapa pulpitu Akademii; zaznaczają, że nie jest zbudowana na telefony.',
+            'Interaktywna mapa Kalifornijskiej Akademii Nauk: zarys archeologiczny, genetyczny i klimatyczny rozprzestrzeniania Homo sapiens z Afryki, z osią klimatu. Mapa pulpitu Akademii; zaznaczają, że nie jest zbudowana na telefony.',
         },
         'early-fossils': {
           title: 'Wczesne stanowiska skamieniałości Homo sapiens',
@@ -130,7 +130,7 @@ export const page: MigrationPage = {
         'hominid-evolution': {
           title: 'Mapy ewolucji hominidów (~7 mln lat)',
           hook:
-            'Atlas of Human Evolution: trzy mapy epok: australopiteki, Homo erectus i Homo sapiens: z własnymi etykietami atlasu.',
+            '„Atlas ewolucji człowieka”: trzy mapy epok: australopiteki, Homo erectus i Homo sapiens: z własnymi etykietami atlasu.',
         },
       },
     },
@@ -179,7 +179,7 @@ export const entries: Record<string, MigrationEntryCopy> = {
       'Zimny suchy step o zmierzchu z odległym mamutem i koniem: znak utraconego stepu mamutowego, nie nazwane stanowisko kości',
     what: 'Między około 20 000 a 8 000 lat temu step mamutowy: nazwa Guthriego na zimny, suchy, wysoko produktywny pas traw od zachodniej Europy przez Syberię po Alaskę: ustąpił wilgotniejszej mozaice lasu, bagna i tundry. Konie, bizony stepowe, nosorożce włochate i mamuty nie tylko wymierały lokalnie. Datowane ostatnie zapisy pokazują kurczenie i przesuwanie arealów. Dla północnej Eurazji ostatnie kieszenie lądowe leżą we wnętrzu wschodu: Syberia Zachodnia, Zauralie, potem refugia wyspowe: nie prosty marsz „na północ w Arktykę”. To karta przesunięcia arealu. Strony gatunków są na półce wymarłych w Przyrodzie.',
     route:
-      'Plejstoceńska obwiednia szła ze zachodu na wschód, nie polarna autostrada. Gdy Europa zarastała lasem, datowane ostatnie jelenie olbrzymie (Megaloceros) wcześniej znikają na zachodzie i trwają na Syberii Zachodniej do około 7700 lat (Stuart, Kosintsev, Higham i Lister 2004). Mamuty znikają z większej części lądu koło granicy plejstocen-holocen, potem żyją na Wyspie Wrangla do około 4000 lat: równocześnie z wczesnymi państwami brązu, nie z ostatnim pulsem lodu (Vartanyan, Garutt i Sher 1993). Pasy Ałtaju-Sajanu i kazachskich stepów-gór są bliższe plejstoceńskiej mieszance niż Europa Zachodnia; to reszta biogeograficzna, nie GPS każdego stada na wschód.',
+      'Plejstoceńska obwiednia szła ze zachodu na wschód, nie polarna autostrada. Gdy Europa zarastała lasem, datowane ostatnie jelenie olbrzymie (Megaloceros) wcześniej znikają na zachodzie i trwają na Syberii Zachodniej do około 7700 lat (Stuart, Kosintsev, Higham i Lister 2004). Mamuty znikają z większej części lądu koło granicy plejstocen-holocen, potem żyją na Wyspie Wrangla do około 4000 lat: równocześnie z wczesnymi państwami brązu, nie z ostatnim pulsem lodu (Vartanyan, Garutt i Sher 1993). Pasy Ałtaju-Sajanu i kazachskich stepów-gór są bliższe plejstoceńskiej mieszance niż Europa Zachodnia; to reszta biogeograficzna, nie ślad satelitarny każdego stada na wschód.',
     drivers:
       'Klimat i roślinność to nazwane czynniki pierwszego rzędu: ocieplenie, wilgotniejsze gleby, zabagnienie i las zwarty zabierają suchą trawę gildii stepowej (Guthrie 2001; kontrast jelenia olbrzymiego i mamuta u Stuart et al. 2004). Polowanie ludzi jest realne tam, gdzie daty i archeologia się pokrywają; to nie hasło jednej przyczyny. Izolacja wyspowa (Wrangel) to późniejszy, mniejszy zegar.',
     timing:
@@ -213,11 +213,11 @@ export const entries: Record<string, MigrationEntryCopy> = {
       'Skraj wczesnoholoceńskiego lasu z jeleniem szlachetnym przy linii drzew: znak powrotu po lodzie, nie nazwany profil pyłkowy',
     what: 'Po ostatnim maksimum glacjalnym (~26-19 tysięcy lat temu) ogromne obszary Europy i Ameryki Północnej znów stały się zdatne do życia. To najlepiej udokumentowana holoceńska „wielka migracja” bioty: nie jeden gatunek i nie jeden rok. Mapy genetyczne Hewitta (1999, 2000) to rama europejska: gatunki umiarkowane czekały na Iberii, we Włoszech, na Bałkanach i w niektórych północnych kieszeniach (Karpaty i inne), potem się rozszerzały. Różne gatunki używały różnych półwyspów: jego paradygmaty konika polnego, jeża i niedźwiedzia. Ameryka Północna ma własne źródła południowe / wschodnie / beringijskie. Dwie opublikowane prędkości drzew dotyczą nazwanych wschodnioamerykańskich iglaków (Payette et al. 2022). To nie hasło dla każdego drzewa.',
     route:
-      'Jeleń szlachetny i sarna: południowe refugia w szczycie chłodu (LGM i wczesny późny glacjał), potem nagły zasięg w Europie Środkowej na początku interstadiału grenlandzkiego 1 / Bølling-Allerød (~14,7 tysiąca lat) i na północne niziny europejskie we wczesnym holocenie (Sommer & Zachos 2009). Niedźwiedź brunatny, jeż i mysz zaroślowa idą strefami szwu Hewitta, gdzie spotykały się rozszerzające genomy. Wilk szary to inna geometria: Loog et al. (2020) modelują żywą różnorodność mitochondrialną jako ekspansję z Beringii, albo pobliskiej Azji Północno-Wschodniej: pod koniec ostatniego maksimum glacjalnego, nie jako prosty spacer z Iberii. W Ameryce Północnej korytarz bezlodowy (Heintzman et al. 2016) to późne drzwi, nie pierwsza droga ludzi. Drzewa ciągnęły faunę. Payette et al. (2022) z datowanych makroskamieniałości dają świerkowi czarnemu średnio 25 km na wiek od krawędzi lodu Bølling-Allerød i sosnie Banksa 19 km na wiek z niezlodowaciałej wschodniej Ameryki Północnej do jej subarktycznej granicy, gdzie ten pochód zatrzymał się około 3000 lat temu. Fennoskandzkie ekosystemy roślinne składały się przez tysiąclecia; Alsos et al. (2022) znajdują stabilizację różnorodności cech i funkcji około 8000 lat temu, nawet gdy gatunki wciąż napływały.',
+      'Jeleń szlachetny i sarna: południowe refugia w szczycie chłodu (ostatnie maksimum glacjalne i wczesny późny glacjał), potem nagły zasięg w Europie Środkowej na początku interstadiału grenlandzkiego 1 / Bølling-Allerød (około 14,7 tysiąca lat) i na północne niziny europejskie we wczesnym holocenie (Sommer & Zachos 2009). Niedźwiedź brunatny, jeż i mysz zaroślowa idą strefami szwu Hewitta, gdzie spotykały się rozszerzające genomy. Wilk szary to inna geometria: Loog et al. (2020) modelują żywą różnorodność mitochondrialną jako ekspansję z Beringii, albo pobliskiej Azji Północno-Wschodniej: pod koniec ostatniego maksimum glacjalnego, nie jako prosty spacer z Iberii. W Ameryce Północnej korytarz bezlodowy (Heintzman et al. 2016) to późne drzwi, nie pierwsza droga ludzi. Drzewa ciągnęły faunę. Payette et al. (2022) z datowanych makroskamieniałości dają świerkowi czarnemu średnio 25 km na wiek od krawędzi lodu Bølling-Allerød i sosnie Banksa 19 km na wiek z niezlodowaciałej wschodniej Ameryki Północnej do jej subarktycznej granicy, gdzie ten pochód zatrzymał się około 3000 lat temu. Fennoskandzkie ekosystemy roślinne składały się przez tysiąclecia; Alsos et al. (2022) znajdują stabilizację różnorodności cech i funkcji około 8000 lat temu, nawet gdy gatunki wciąż napływały.',
     drivers:
       'Najpierw klimat: odwrót lodu, dłuższe sezony, gleby, które utrzymają drzewa. Potem siedlisko. Jeleń nie zajmie równiny, która jest jeszcze lodem albo jeszcze suchym stepem. Ludzie wchodzą w już ruchome pole; nie są nazwaną przyczyną pierwszej holoceńskiej granicy lasu.',
     timing:
-      'LGM ~26-19 ka; Bølling-Allerød ~14,7 ka; wczesnoholoceńskie wypełnianie północnej Europy. Jedna jaskinia arktyczno-norweska: Nygrotta (Boilard et al. 2024): ma już słodkowodne ryby, niedźwiedzia brunatnego, leminga norweskiego i zająca bielaka w warstwie sprzed około 9500 lat: kolonizacja tuż za lokalnym lodem. Około 5800 lat późniejsza warstwa tej jaskini zapisuje odejście gatunków zimnolubnych z tego profilu. To datowane poziomy jednej jaskini, nie spis Europy.',
+      'Ostatnie maksimum glacjalne około 26-19 tysięcy lat temu; Bølling-Allerød około 14,7 tysiąca lat temu; wczesnoholoceńskie wypełnianie północnej Europy. Jedna jaskinia arktyczno-norweska: Nygrotta (Boilard et al. 2024): ma już słodkowodne ryby, niedźwiedzia brunatnego, leminga norweskiego i zająca bielaka w warstwie sprzed około 9500 lat: kolonizacja tuż za lokalnym lodem. Około 5800 lat późniejsza warstwa tej jaskini zapisuje odejście gatunków zimnolubnych z tego profilu. To datowane poziomy jednej jaskini, nie spis Europy.',
     pressure:
       'Holoceński las sam jest dziś cięty, ogrzewany i ogrodzony. Ta karta to migracja po zejściu lodu. Późniejsza zmiana krajobrazu przez ludzi należy na inne półki. Nie wkładajcie plejstoceńskich Ludzi (z Afryki) w ten powrót bioty.',
     sourcesNote:
@@ -245,7 +245,7 @@ export const entries: Record<string, MigrationEntryCopy> = {
     imageAlt: 'Rybitwy popielate nad zimnym północnym brzegiem: znak wysokiej szerokości, nie nazwana kolonia',
     what: 'Wiele ptaków lęgowych na arktycznej i subarktycznej tundrze odlatuje, gdy gasną światło i owady. Rybitwy popielate lecą od bieguna do bieguna (Egevang i współpracownicy, 2010). Sokoły wędrowne idą za ofiarą wzdłuż wybrzeży i szlaków. Siewkowce zatrzymują się na nielicznych mulistych płyciznach. Gęsi idą za trawą i odwilżą. Międzynarodowa organizacja ochrony ptaków i Konwencja o ochronie wędrownych gatunków dzikich zwierząt opisują rodziny szlaków. Syntezą regionalną jest grupa robocza Rady Arktycznej do ochrony arktycznej flory i fauny. Sezonowa migracja istniała już w zlodowaceniu (modele na dziesiątki tysięcy lat). Po lodzie zmieniła się geografia: lęgi ścisnęły się na południe, zwłaszcza w Ameryce Północnej pod tarczą laurentyjską, potem holocen znów otworzył arktyczne lato. Thorup i współpracownicy w czasopiśmie Narodowej Akademii Nauk Stanów Zjednoczonych w 2021 roku odtwarzają przeszłość afro-palearktycznej pętli gąsiorka przez 120 000 lat: sezonowa migracja prawdopodobnie trwała w zlodowaceniu, często wewnątrz Afryki. Odpowiednie europejskie siedliska letnie znów się rozszerzyły po maksimum ostatniego zlodowacenia. To modelowany przykład klasy.',
     route:
-      'Lęgi w długim arktycznym dniu; zimowiska na umiarkowanych albo tropikalnych mokradłach, wybrzeżach albo: u rybitw: przy antarktycznym lodzie paku. Szlaki wschodnioatlantycki, wschodnioazjatycko-australazjatycki, Missisipi i pacyficzno-amerykański niosą lęgowce arktyczne. Gu et al. (Nature, 2021) śledzili euroazjatyckie arktyczne sokoły wędrowne na pięciu współczesnych szlakach i wiążą je z przesunięciem lęgowisk od LGM do holocenu. Model gąsiorka Thorupa to afro-palearktyczny odpowiednik: pętla przetrwała zlodowacenie, przesuwając szerokość lęgową, nie wymyślając migracji od zera. Linie to obwiednie, nie GPS każdego stada. Przelot szlamnika Alaska-Nowa Zelandia to pacyficzne skrócenie, nie średnia.',
+      'Lęgi w długim arktycznym dniu; zimowiska na umiarkowanych albo tropikalnych mokradłach, wybrzeżach albo: u rybitw: przy antarktycznym lodzie paku. Szlaki wschodnioatlantycki, wschodnioazjatycko-australazjatycki, Missisipi i pacyficzno-amerykański niosą lęgowce arktyczne. Gu et al. (Nature, 2021) śledzili euroazjatyckie arktyczne sokoły wędrowne na pięciu współczesnych szlakach i wiążą je z przesunięciem lęgowisk od ostatniego maksimum glacjalnego do holocenu. Model gąsiorka Thorupa to afro-palearktyczny odpowiednik: pętla przetrwała zlodowacenie, przesuwając szerokość lęgową, nie wymyślając migracji od zera. Linie to obwiednie, nie zapis z nadajników każdego stada. Przelot szlamnika Alaska-Nowa Zelandia to pacyficzne skrócenie, nie średnia.',
     drivers:
       'Sezonowa produkcja. Lata wysokich szerokości dają długi dzień i wybuch owadów, ryb i nowej trawy. Polarne zimy nie. Wiatr i wybrzeża prowadzą tanią trasą. To zegar pokarmu i rozrodu, nie historia uchodźców.',
     timing:
@@ -253,7 +253,7 @@ export const entries: Record<string, MigrationEntryCopy> = {
     pressure:
       'Klimat przesuwa krawędź lodu, daty odwilży i ofiary. Rekultywacja Morza Żółtego i innych przystanków zabiera stacje paliw. Polowania, niepokój i rybołówstwo dokładają lokalne straty. Grupa robocza Rady Arktycznej do ochrony arktycznej flory i fauny i międzynarodowa organizacja ochrony ptaków razem chronią arktycznych migrantów na ich szlakach.',
     sourcesNote:
-      'Egevang et al. 2010 o rybitwach; Gu et al. 2021 o złożeniu szlaków sokoła wędrownego po lodzie; Thorup et al. 2021 o pętli gąsiorka przez 120 000 lat; szlaki BirdLife; CAFF; CMS.',
+      'Egevang et al. 2010 o rybitwach; Gu et al. 2021 o złożeniu szlaków sokoła wędrownego po lodzie; Thorup et al. 2021 o pętli gąsiorka przez 120 000 lat; szlaki BirdLife; grupa robocza Rady Arktycznej do spraw ochrony arktycznej flory i fauny; konwencja bońska o ochronie wędrownych gatunków dzikich zwierząt.',
   },
   'hunnic-invasion': {
     title: 'Hunicka presja na Rzym',
@@ -276,7 +276,7 @@ export const entries: Record<string, MigrationEntryCopy> = {
     title: 'Gnu pręgowane',
     hook: 'Deszcz pisze mapę: ponad milion zwierząt wciąż idzie za nową trawą wokół Serengeti-Mara.',
     imageAlt: 'Cielę gnu pręgowanego stoi obok matki na otwartej łące',
-    what: 'Gnu pręgowane to pasąca się antylopa wschodnich i południowoafrykańskich sawann, na Czerwonej liście gatunek najmniejszej troski. Populacja Serengeti-Mara jest tą sławną wędrowną; inne populacje ruszają się mniej albo wcale. UNESCO wpisuje Park Narodowy Serengeti między innymi za ten sezonowy ruch.',
+    what: 'Gnu pręgowane to pasąca się antylopa wschodnich i południowoafrykańskich sawann, na Czerwonej liście gatunek najmniejszej troski. Populacja Serengeti-Mara jest tą sławną wędrowną; inne populacje ruszają się mniej albo wcale. Organizacja Narodów Zjednoczonych do spraw Oświaty, Nauki i Kultury wpisuje Park Narodowy Serengeti na listę światowego dziedzictwa między innymi za ten sezonowy ruch.',
     route:
       'W zwykłym roku wielkie stado Serengeti cieli się na południowych krótkich trawach w porze deszczowej, potem idzie na zachód i północ, gdy te równiny wysychają, przekracza do kenijskiej Masai Mara w porze suchej i wraca na południe, gdy deszcze wracają. Przeprawy rzeczne na Marze są wąskim gardłem tej pętli, nie osobną migracją.',
     drivers:
@@ -286,6 +286,6 @@ export const entries: Record<string, MigrationEntryCopy> = {
     pressure:
       'Ogrodzenia, farmy i drogi mogą przeciąć pętlę, która działa tylko wtedy, gdy równiny zostają połączone. Lata suszy już zabijają cielęta. System Serengeti-Mara jest wciąż duży; ten sam gatunek gdzie indziej został zredukowany do osiadłych fragmentów. Ten kontrast jest punktem ochrony.',
     sourcesNote:
-      'Wpis UNESCO Serengeti; Holdo et al. 2009 dla mechanizmu deszcz-trawa; Czerwona lista Międzynarodowej Unii Ochrony Przyrody: gatunek najmniejszej troski. Wielkość stada jest rzędu miliona plus w tym ekosystemie i jest liczona, nie zgadywana tu jako slogan.',
+      'Wpis Serengeti na listę światowego dziedzictwa Organizacji Narodów Zjednoczonych do spraw Oświaty, Nauki i Kultury; Holdo et al. 2009 dla mechanizmu deszcz-trawa; Czerwona lista Międzynarodowej Unii Ochrony Przyrody: gatunek najmniejszej troski. Wielkość stada jest rzędu miliona plus w tym ekosystemie i jest liczona, nie zgadywana tu jako slogan.',
   },
 };

@@ -7,8 +7,8 @@
       "hook": "Wciąż liczny na dalekiej północy, choć zniknął z dużej części Europy i Stanów Zjednoczonych.",
       "imageAlt": "Wilk szary stoi na śniegu i patrzy w obiektyw",
       "what": "Wilk szary to duży, stadny psowaty i dziki przodek psa. Watahy polują na kopytne i mniejszą zdobycz. Międzynarodowa Unia Ochrony Przyrody uznaje gatunek za najmniejszej troski, bo duże populacje trwają w Kanadzie, Rosji i Azji Środkowej.",
-      "range": "Historycznie większość półkuli północnej. Dziś ostoją są borealna i stepowa Azja, Kanada i Alaska, z odbudowującymi się fragmentami w Europie i nielicznymi reintrodukcjamii w USA i Meksyku.",
-      "story": "W ostatnich stuleciach ludzi strzelali, truli i łapali wilki jako wrogów bydła. Do początku XX wieku zniknęły z większości Europy Zachodniej i niemal wszystkich stanów kontynentalnych USA. Ochrona i reintrodukcje (Yellowstone, północne Rockies, część Europy) przywróciły niektóre populacje. Holocenny obraz: wilki w lasach i na równinach umiarkowanych: wrócił tylko częściowo.",
+      "range": "Historycznie większość półkuli północnej. Dziś ostoją są borealna i stepowa Azja, Kanada i Alaska, z odbudowującymi się fragmentami w Europie i nielicznymi reintrodukcjami w Stanach Zjednoczonych i Meksyku.",
+      "story": "W ostatnich stuleciach ludzie strzelali, truli i łapali wilki jako wrogów bydła. Do początku XX wieku zniknęły z większości Europy Zachodniej i niemal wszystkich stanów kontynentalnych Stanów Zjednoczonych. Ochrona i reintrodukcje (Yellowstone, północne Góry Skaliste, część Europy) przywróciły niektóre populacje. Holocenny obraz: wilki w lasach i na równinach umiarkowanych: wrócił tylko częściowo.",
       "when": "Wciąż tu jest. Zasięg i liczebność gwałtownie się skurczyły pod presją, potem miejscami wzrosły, gdy ograniczono polowania.",
       "humanRole": "Celowe tępienie i utrata siedlisk usunęły wilka z krajobrazów osadniczych; później prawo i reintrodukcje wróciły go w niektóre z nich.",
       "sources": [],
@@ -32,7 +32,7 @@
       "imageAlt": "Bizon amerykański stoi w suchej trawie",
       "what": "Bizon amerykański to ciężki przeżuwacz prerii. Status na Czerwonej liście: bliski zagrożenia. Większość dzisiejszych zwierząt jest w stadach hodowlanych; stada ochronne są znacznie mniejsze.",
       "range": "Niegdyś od północnego Meksyku przez Wielkie Równiny po Kanadę. Dziś rozproszone parki i rezerwaty; gatunek nie wędruje już kontynentalnie.",
-      "story": "Ludy tubylcze polowały na bizona przez tysiąclecia, nie załamując gatunku. Rynek XIX wieku, koleje i polityka USA zbiły populację prerii z szacunku rzędu dziesiątek milionów do kilkuset około 1880. Rancza i parki potem odbudowały liczebność. Zwierzę przeżyło; wolna ekologia: nie.",
+      "story": "Ludy tubylcze polowały na bizona przez tysiąclecia, nie załamując gatunku. Rynek XIX wieku, koleje i polityka Stanów Zjednoczonych zbiły populację prerii z szacunku rzędu dziesiątek milionów do kilkuset około 1880. Rancza i parki potem odbudowały liczebność. Zwierzę przeżyło; wolna ekologia: nie.",
       "when": "Wciąż tu jest, głównie jako zwierzę zarządzane. Status na Czerwonej liście: bliski zagrożenia.",
       "humanRole": "Przemysłowe polowania i osadnictwo niemal je wymazały; później hodowla i rezerwaty utrzymały resztkę.",
       "sources": [],
@@ -104,11 +104,11 @@
       "imageAlt": "Długopłetwiec nurkuje, widać czarno-białe płetwy ogonowe",
       "what": "Długopłetwiec to fiszbinowiec o długich płetwach piersiowych, wędrujący między polarnym żerowiskiem a tropikalnym rozrodem. Międzynarodowa Unia Ochrony Przyrody uznała go za najmniejszej troski w 2018 po odbudowie w kilku basenach. Niektóre stada regionalne zostają małe, w tym w Morzu Arabskim.",
       "range": "Wszystkie oceany. Miejsca rozrodu i żerowania są tradycyjne; gatunek jest kosmopolityczny jako wędrowiec, nie jako mieszkaniec każdego brzegu.",
-      "story": "Komercyjne wielorybnictwo XIX i XX wieku do lat 60. ścięło większość populacji o ponad 90%. Międzynarodowe moratorium (IWC, 1982, wdrażane etapami) pozwoliło wielu stadom rosnąć. Zderzenia ze statkami i sieci wciąż zabijają.",
+      "story": "Komercyjne wielorybnictwo XIX i XX wieku do lat 60. ścięło większość populacji o ponad 90%. Międzynarodowe moratorium (Międzynarodowa Komisja Wielorybnicza, 1982, wdrażane etapami) pozwoliło wielu stadom rosnąć. Zderzenia ze statkami i sieci wciąż zabijają.",
       "when": "Wciąż tu jest. Globalnie LC; odbudowa jest realna i niepełna.",
       "humanRole": "Przemysłowe polowania spowodowały krach; zakaz polowań, nie zmiana siedliska, pozwolił na odbicie.",
       "sources": [],
-      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Megaptera novaeangliae, LC, 2018); historia IWC."
+      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Megaptera novaeangliae, LC, 2018); historia Międzynarodowej Komisji Wielorybniczej."
     },
     "european-bison": {
       "commonName": "Żubr",
@@ -117,7 +117,7 @@
       "what": "Największy ssak lądowy Europy: dziki krewniak żubra amerykańskiego, inny gatunek. Linie nizinne i górskie uratowano w zoo, potem wypuszczono do lasów od lat 50. XX w.",
       "range": "Europa. Do 2019 wolno żyjące zwierzęta wróciły do lasów, w 47 subpopulacjach. Tylko około ośmiu stad jest dość dużych dla długiej żywotności genetycznej; większość stad zostaje mała i w większości izolowana.",
       "story": "To zarządzany powrót po tym, jak ludzie opróżnili zasięg: hodowla w niewoli, reintrodukcje i stałe prowadzenie stad. Wciąż zależny od ochrony (małe, izolowane stada), nie beztroski boom jak dzik, ale z powrotem w krajobrazie.",
-      "when": "Ocena Międzynarodowej Unii Ochrony Przyrody (2020): populacja wolno żyjąca około 1800 (2003), a w 2019 już 6244 w 47 stadach. Status: Near Threatened, przesunięty z Vulnerable. Późniejsza notka Oryx podawała około 6800 wolno żyjących do 2020, gdy planowanie trwało.",
+      "when": "Ocena Międzynarodowej Unii Ochrony Przyrody (2020): populacja wolno żyjąca około 1800 (2003), a w 2019 już 6244 w 47 stadach. Status: bliski zagrożenia, przesunięty z kategorii narażonych. Późniejsza notka Oryx podawała około 6800 wolno żyjących do 2020, gdy planowanie trwało.",
       "humanRole": "Ludzie odstrzelili ostatnie dzikie zwierzęta. Hodowla w niewoli, wypuszczenia do lasów od lat 50. i stałe prowadzenie stad wróciły wolno żyjące stada.",
       "sources": [],
       "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Bison bonasus, bliski zagrożenia, 2020); wiadomość Międzynarodowej Unii Ochrony Przyrody, 10 gru 2020; notka Oryx o planie działań na cały zasięg."
@@ -128,35 +128,35 @@
       "imageAlt": "Bóbr amerykański siedzi na kłodzie przy brzegu stawu",
       "what": "Budowniczy tam Nowego Świata: ta sama rodzina co żywy bóbr europejski, inny gatunek. Przebudowuje cieki w mokradła, które trzymają wodę, magazynują węgiel w stawach i karmią inną zwierzynę.",
       "range": "Znów kontynentalny gatunek kluczowy tam, gdzie zostało siedlisko, po niemal całkowitym starciu z dużej części zasięgu. Nie mylić z Castor fiber.",
-      "story": "Ludzie doprowadzili go do lokalnego wymarcia dla futra, potem sprowadzili z powrotem. Tam gdzie jest dużo: konflikt z rolnictwem i przepustami. Klasyczna historia półki „wciąż tu, potem boom”, nie rzadkość ze statusu Endangered.",
-      "when": "Około 1900 bobry niemal zniknęły z wielu pierwotnych siedlisk. Ocena USDA Forest Service, region 2: reguły pozyskania, ochrona mokradeł, przesiedlenia i naturalne rozprzestrzenienie odbudowały populacje tam, gdzie siedlisko zostało. Współczesne sumy często szacuje się na dziesiątki milionów (często ~10-15 mln). Streszczenie Stanford niedawnego mapowania podaje spadek od zgrubnych przedkolonialnych zgadywań 60-400 mln do około 10-15 mln dziś: historyczny sufit traktować jako niepewny; kierunek (załamanie → znów miliony) jest solidny. Status na Czerwonej liście: najmniejszej troski.",
+      "story": "Ludzie doprowadzili go do lokalnego wymarcia dla futra, potem sprowadzili z powrotem. Tam gdzie jest dużo: konflikt z rolnictwem i przepustami. Klasyczna historia półki „wciąż tu, potem boom”, nie rzadkość ze statusu zagrożonego.",
+      "when": "Około 1900 bobry niemal zniknęły z wielu pierwotnych siedlisk. Ocena Służby Leśnej Departamentu Rolnictwa Stanów Zjednoczonych, region 2: reguły pozyskania, ochrona mokradeł, przesiedlenia i naturalne rozprzestrzenienie odbudowały populacje tam, gdzie siedlisko zostało. Współczesne sumy często szacuje się na dziesiątki milionów (często około 10-15 mln). Streszczenie Uniwersytetu Stanforda niedawnego mapowania podaje spadek od zgrubnych przedkolonialnych zgadywań 60-400 mln do około 10-15 mln dziś: historyczny sufit traktować jako niepewny; kierunek (od załamania z powrotem do milionów) jest solidny. Status na Czerwonej liście: najmniejszej troski.",
       "humanRole": "Handel futrami na filcowe kapelusze niemal go starł. Regulowane odłowy i reintradukcje w połowie wieku go odbudowały.",
       "sources": [],
-      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Castor canadensis, najmniejszej troski); Animal Diversity Web; ocena USDA Forest Service, region 2; Stanford Report, 11 sie 2025; Communications Earth & Environment (doi:10.1038/s43247-025-02572-y)."
+      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Castor canadensis, najmniejszej troski); Animal Diversity Web; ocena Służby Leśnej Departamentu Rolnictwa Stanów Zjednoczonych, region 2; serwis informacyjny Uniwersytetu Stanforda, 11 sie 2025; Communications Earth & Environment (doi:10.1038/s43247-025-02572-y)."
     },
     "bald-eagle": {
       "commonName": "Bielik amerykański",
-      "hook": "W 1963 w dolnych 48 stanach USA zostało 417 znanych par lęgowych; po zakazie DDT i pracy ESA USFWS naliczył około 316 700 osobników i 71 467 zajętych gniazd w 2018-2019.",
+      "hook": "W 1963 w dolnych 48 stanach Stanów Zjednoczonych zostało 417 znanych par lęgowych; po zakazie DDT i ochronie na mocy amerykańskiej ustawy o zagrożonych gatunkach Służba Ryb i Dzikiej Przyrody Stanów Zjednoczonych naliczyła około 316 700 osobników i 71 467 zajętych gniazd w 2018-2019.",
       "imageAlt": "Dorosły bielik amerykański w locie nad wodą: biała głowa i ogon",
-      "what": "Orzeł rybny Ameryki Północnej i symbol narodowy USA: jedyny orzeł rodzimy wyłącznie dla tego kontynentu. Dorosłe mają białą głowę i ogon; młodsze latami zostają pstrokato brązowe.",
-      "range": "Ameryka Północna. Główne liczby odbudowy to dolne 48 stanów USA. Alaski nie wpisywano do ESA w ten sam sposób.",
-      "story": "Strzelanie i DDT przerzedzały skorupy jaj, aż ptak niemal zniknął ze stanów kontynentalnych USA. Ochrona prawna, praca przy gniazdach i zakaz DDT w USA w 1972 odwróciły krach. Zdjęty z ESA w 2007; nadal chroniony ustawą o bieliku i orle przednim oraz ustawą o traktacie ptaków wędrownych.",
-      "when": "USFWS: 417 znanych par lęgowych w dolnych 48 stanach w 1963 → 9789 par przy zdjęciu z listy w 2007 → około 316 700 osobników i 71 467 zajętych gniazd (dane 2018-2019). Status na Czerwonej liście: najmniejszej troski.",
-      "humanRole": "Strzelanie i DDT spowodowały krach. Zakaz DDT z 1972, praca ESA i ochrona gniazd go odwróciły.",
+      "what": "Orzeł rybny Ameryki Północnej i symbol narodowy Stanów Zjednoczonych: jedyny orzeł rodzimy wyłącznie dla tego kontynentu. Dorosłe mają białą głowę i ogon; młodsze latami zostają pstrokato brązowe.",
+      "range": "Ameryka Północna. Główne liczby odbudowy to dolne 48 stanów Stanów Zjednoczonych. Alaski nie objęto w ten sam sposób ochroną amerykańskiej ustawy o zagrożonych gatunkach.",
+      "story": "Strzelanie i DDT przerzedzały skorupy jaj, aż ptak niemal zniknął ze stanów kontynentalnych Stanów Zjednoczonych. Ochrona prawna, praca przy gniazdach i zakaz DDT w Stanach Zjednoczonych w 1972 odwróciły krach. Skreślony z listy amerykańskiej ustawy o zagrożonych gatunkach w 2007; nadal chroniony ustawą o bieliku i orle przednim oraz ustawą o traktacie ptaków wędrownych.",
+      "when": "Według Służby Ryb i Dzikiej Przyrody Stanów Zjednoczonych: 417 znanych par lęgowych w dolnych 48 stanach w 1963, potem 9789 par przy skreśleniu z listy w 2007, a następnie około 316 700 osobników i 71 467 zajętych gniazd (dane 2018-2019). Status na Czerwonej liście: najmniejszej troski.",
+      "humanRole": "Strzelanie i DDT spowodowały krach. Zakaz DDT z 1972, ochrona na mocy amerykańskiej ustawy o zagrożonych gatunkach i ochrona gniazd go odwróciły.",
       "sources": [],
-      "sourcesNote": "Strona gatunku USFWS; USFWS Bald Eagle Population Size: 2020 Update; zasada zdjęcia z listy, Federal Register, 2007."
+      "sourcesNote": "Strona gatunku Służby Ryb i Dzikiej Przyrody Stanów Zjednoczonych; raport Służby Ryb i Dzikiej Przyrody Stanów Zjednoczonych o liczebności bielika amerykańskiego, aktualizacja 2020; zasada zdjęcia z listy, Dziennik Federalny Stanów Zjednoczonych, 2007."
     },
     "white-rhinoceros": {
       "commonName": "Nosorożec biały",
       "hook": "Południowe białe nosorożce sprowadzono sto lat temu do jednego schronienia w RPA; Międzynarodowa Unia Ochrony Przyrody i TRAFFIC na koniec 2024 szacują afrykańskie białe na około 15 752: gatunek bliski zagrożenia, wciąż główny żywy zasób gatunku.",
       "imageAlt": "Południowy nosorożec biały z cielęciem na pastwisku; widać szeroką kwadratową wargę",
-      "what": "Szerokopyski pasący się nosorożec sawanny. Dwa podgatunki: południowy (odzysk) i północny (funkcjonalnie wymarły na wolności: już na półce Endangered). Niemal wszystkie żywe białe nosorożce to podgatunek południowy (C. s. simum).",
+      "what": "Szerokopyski pasący się nosorożec sawanny. Dwa podgatunki: południowy (odzysk) i północny (funkcjonalnie wymarły na wolności: już na półce zagrożonych). Niemal wszystkie żywe białe nosorożce to podgatunek południowy (C. s. simum).",
       "range": "Sawanna afrykańska. Południowe białe sprowadzono sto lat temu do jednego schronienia w RPA. Podgatunek północny nie jest bohaterem tej karty.",
       "story": "Ochrona i przesiedlenia z Hluhluwe-iMfolozi odbudowały południowe liczby z maleńkiej resztki do dziesiątek tysięcy. To powrót półki Przetrwałe. To nie ta sama historia co krytycznie zagrożone nosorożce czarny, jawajski czy sumatrzański i nie resztka północnego białego.",
-      "when": "Komunikat Międzynarodowej Unii Ochrony Przyrody (7 sie 2025, za raportem AfRSG/TRAFFIC dla CITES): 15 752 białych nosorożców w Afryce na koniec 2024 (spadek o 11,2% wobec 2023: susza, spis i wstrząsy zarządzania po wcześniejszych zyskach). Podsumowania IRF nadal trzymają długi łuk: „mniej niż 100 na początku XX wieku → dziesiątki tysięcy”. Czerwona lista Międzynarodowej Unii Ochrony Przyrody: bliski zagrożenia.",
+      "when": "Komunikat Międzynarodowej Unii Ochrony Przyrody (7 sie 2025, za raportem Grupy Specjalistów od Nosorożców Afrykańskich i organizacji TRAFFIC dla konwencji waszyngtońskiej): 15 752 białych nosorożców w Afryce na koniec 2024 (spadek o 11,2% wobec 2023: susza, spis i wstrząsy zarządzania po wcześniejszych zyskach). Podsumowania Międzynarodowej Fundacji na rzecz Nosorożców nadal trzymają długi łuk: „od mniej niż 100 na początku XX wieku do dziesiątek tysięcy”. Czerwona lista Międzynarodowej Unii Ochrony Przyrody: bliski zagrożenia.",
       "humanRole": "Polowania zbiły podgatunek południowy do jednego schronienia. Ochrona i przesiedlenia odbudowały żywy zasób.",
       "sources": [],
-      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Ceratotherium simum, bliski zagrożenia); komunikat Międzynarodowej Unii Ochrony Przyrody, 7 sie 2025; International Rhino Foundation; raport przewodniczącego AfRSG w Pachyderm; plan zarządzania bioróżnorodnością RPA."
+      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Ceratotherium simum, bliski zagrożenia); komunikat Międzynarodowej Unii Ochrony Przyrody, 7 sie 2025; Międzynarodowa Fundacja na rzecz Nosorożców; raport przewodniczącego Grupy Specjalistów od Nosorożców Afrykańskich w czasopiśmie Pachyderm; plan zarządzania bioróżnorodnością RPA."
     },
     "arabian-oryx": {
       "commonName": "Oryks arabski",
@@ -164,8 +164,8 @@
       "imageAlt": "Oryks arabski w pustynnych zaroślach rezerwatu Uruq Bani Ma’arid w Arabii Saudyjskiej",
       "what": "Biała pustynna antylopa z długimi, niemal prostymi rogami: najmniejszy Oryx, rodzimy dla pustyń i stepów Półwyspu Arabskiego.",
       "range": "Pustynie i stepy Półwyspu Arabskiego. Wypuszczenia od 1980 wróciły zwierzęta do Omanu, Arabii Saudyjskiej, Izraela, ZEA, Jordanii i miejsc pokrewnych.",
-      "story": "Myślistwo zmotoryzowane opróżniło stada. Hodowla w niewoli i wypuszczenia od 1980 wróciły zwierzęta ze stad hodowlanych. Nadal zagrożony (siedlisko, nielegalne polowania, małe dzikie sumy), ale udokumentowany powrót z Extinct in the Wild, nie CR bez ścieżki odzysku.",
-      "when": "Na początku lat 70. uznany za wymarły na wolności. Karta faktów Grupy Specjalistów od Antylop Międzynarodowej Unii Ochrony Przyrody (ocena 2016): około 1220 na wolności (850 dorosłych) i 6000-7000 w niewoli. Status: Vulnerable: pierwszy gatunek, który wrócił z Extinct in the Wild do Vulnerable. Wiadomość Międzynarodowej Unii Ochrony Przyrody (2011) zapisała zejście z wyższej kategorii zagrożenia. Royal Society Open Science (2021) omawia genetykę reintrodukcji w Omanie.",
+      "story": "Myślistwo zmotoryzowane opróżniło stada. Hodowla w niewoli i wypuszczenia od 1980 wróciły zwierzęta ze stad hodowlanych. Nadal zagrożony (siedlisko, nielegalne polowania, małe dzikie sumy), ale udokumentowany powrót z kategorii wymarłych na wolności, nie CR bez ścieżki odzysku.",
+      "when": "Na początku lat 70. uznany za wymarły na wolności. Karta faktów Grupy Specjalistów od Antylop Międzynarodowej Unii Ochrony Przyrody (ocena 2016): około 1220 na wolności (850 dorosłych) i 6000-7000 w niewoli. Status: narażony: pierwszy gatunek, który wrócił z kategorii wymarłych na wolności do narażonych. Wiadomość Międzynarodowej Unii Ochrony Przyrody (2011) zapisała zejście z wyższej kategorii zagrożenia. Royal Society Open Science (2021) omawia genetykę reintrodukcji w Omanie.",
       "humanRole": "Myślistwo zmotoryzowane opróżniło ostatnie dzikie stada. Hodowla w niewoli i wypuszczenia od 1980 wróciły gatunek.",
       "sources": [],
       "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Oryx leucoryx, narażony); wiadomość Międzynarodowej Unii Ochrony Przyrody o powrocie oryksa (2011); karta faktów Grupy Specjalistów od Antylop Międzynarodowej Unii Ochrony Przyrody; Royal Society Open Science, 2021."
@@ -185,64 +185,64 @@
           "url": "https://www.iucnredlist.org/species/12520/218695618"
         },
         {
-          "label": "Międzynarodowa Unia Ochrony Przyrody: Ryś iberyjski odradza się dzięki ochronie przyrody, komunikat prasowy z 20 czerwca 2024 (Iberian lynx rebounding thanks to conservation action)",
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Ryś iberyjski odradza się dzięki ochronie przyrody, komunikat prasowy z 20 czerwca 2024",
           "url": "https://iucn.org/press-release/202406/iberian-lynx-rebounding-thanks-conservation-action-iucn-red-list"
         },
         {
-          "label": "Grupa Specjalistów ds. Kotowatych Komisji Przetrwania Gatunków Międzynarodowej Unii Ochrony Przyrody: Wiadomości o kotowatych, wydanie specjalne 17, Ryś iberyjski, ratowanie symbolicznego gatunku, 2024 (Cat News Special Issue 17, The Iberian lynx, rescue of an iconic species)",
+          "label": "Grupa Specjalistów ds. Kotowatych Komisji Przetrwania Gatunków Międzynarodowej Unii Ochrony Przyrody: Wiadomości o kotowatych, wydanie specjalne 17, Ryś iberyjski, ratowanie symbolicznego gatunku, 2024",
           "url": "https://www.catsg.org/_files/ugd/7a07e2_97c4f555118e4f8d9da2b51e649bca32.pdf"
         },
         {
-          "label": "Grupa Specjalistów ds. Kotowatych Komisji Przetrwania Gatunków Międzynarodowej Unii Ochrony Przyrody: żyjące gatunki, ryś iberyjski (Living Species, Iberian lynx)",
+          "label": "Grupa Specjalistów ds. Kotowatych Komisji Przetrwania Gatunków Międzynarodowej Unii Ochrony Przyrody: żyjące gatunki, ryś iberyjski",
           "url": "https://www.catsg.org/living-species-iberianlynx"
         },
         {
-          "label": "Hiszpańskie Ministerstwo Transformacji Ekologicznej i Wyzwania Demograficznego: spis rysia iberyjskiego, Hiszpania i Portugalia, 2025, dokument (Censo de lince ibérico, España y Portugal, 2025)",
+          "label": "Hiszpańskie Ministerstwo Transformacji Ekologicznej i Wyzwania Demograficznego: spis rysia iberyjskiego, Hiszpania i Portugalia, 2025, dokument",
           "url": "https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/inventarios-nacionales/lince/censolinceiberico2025.pdf"
         },
         {
-          "label": "Hiszpańskie Ministerstwo Transformacji Ekologicznej i Wyzwania Demograficznego za pośrednictwem Fundacji Bioróżnorodności: populacja rysia iberyjskiego osiągnęła 2663 osobniki w 2025 roku, komunikat prasowy z 5 czerwca 2026 (The Iberian lynx population reached 2,663 specimens in 2025)",
+          "label": "Hiszpańskie Ministerstwo Transformacji Ekologicznej i Wyzwania Demograficznego za pośrednictwem Fundacji Bioróżnorodności: populacja rysia iberyjskiego osiągnęła 2663 osobniki w 2025 roku, komunikat prasowy z 5 czerwca 2026",
           "url": "https://fundacion-biodiversidad.es/en/notas_de_prensa_mite/the-iberian-lynx-population-reached-2663-specimens-in-2025/"
         },
         {
-          "label": "Hiszpańskie Ministerstwo Transformacji Ekologicznej i Wyzwania Demograficznego: Hiszpański spis gatunków lądowych, ryś iberyjski, karta gatunku, dokument (Inventario Español de Especies Terrestres, Lynx pardinus)",
+          "label": "Hiszpańskie Ministerstwo Transformacji Ekologicznej i Wyzwania Demograficznego: Hiszpański spis gatunków lądowych, ryś iberyjski, karta gatunku, dokument",
           "url": "https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/inventarios-nacionales/ieet_mami_lynx_pardinus_tcm30-99818.pdf"
         },
         {
-          "label": "Projekt Unii Europejskiej na rzecz ochrony przyrody: raport dla szerokiej publiczności, 2018, dokument (LIFE Iberlince, Layman report 2018)",
+          "label": "Projekt Unii Europejskiej na rzecz ochrony przyrody: raport dla szerokiej publiczności, 2018, dokument",
           "url": "https://www.iberlince.eu/files/images/docs/layman_eng.pdf"
         },
         {
-          "label": "Projekt Unii Europejskiej na rzecz ochrony przyrody: historia (LIFE Iberlince, History)",
+          "label": "Projekt Unii Europejskiej na rzecz ochrony przyrody: historia",
           "url": "https://www.iberlince.eu/index_php/eng/project"
         },
         {
-          "label": "Projekt Unii Europejskiej na rzecz ochrony przyrody: ryś iberyjski, ekologia (LIFE Iberlince, Iberian lynx, Ecology)",
+          "label": "Projekt Unii Europejskiej na rzecz ochrony przyrody: ryś iberyjski, ekologia",
           "url": "https://www.iberlince.eu/index_php/eng/lynx/ecology"
         },
         {
-          "label": "Europejska Agencja Wykonawcza ds. Klimatu, Infrastruktury i Środowiska: Powrót kota, liczba rysi iberyjskich wzrosła dziesięciokrotnie w 20 lat, 20 lipca 2021 (The comeback cat: Iberian lynx numbers up tenfold in 20 years)",
+          "label": "Europejska Agencja Wykonawcza ds. Klimatu, Infrastruktury i Środowiska: Powrót kota, liczba rysi iberyjskich wzrosła dziesięciokrotnie w 20 lat, 20 lipca 2021",
           "url": "https://cinea.ec.europa.eu/news-events/news/comeback-cat-iberian-lynx-numbers-tenfold-20-years-2021-07-20_en"
         },
         {
-          "label": "Baza danych programu Komisji Europejskiej na rzecz przyrody i klimatu: projekt ochrony i reintrodukcji rysia iberyjskiego w Andaluzji (LIFE06 NAT/E/000209, Conservation and reintroduction of the Iberian lynx in Andalucia)",
+          "label": "Baza danych programu Komisji Europejskiej na rzecz przyrody i klimatu: projekt ochrony i reintrodukcji rysia iberyjskiego w Andaluzji",
           "url": "https://webgate.ec.europa.eu/life/publicWebsite/project/LIFE06-NAT-E-000209/conservation-and-reintroduction-of-the-iberian-lynx-in-andalucia"
         },
         {
-          "label": "Rząd Andaluzji (Junta de Andalucía): Andaluzyjska Sierra Morena pozostaje głównym ośrodkiem rysia iberyjskiego na półwyspie, 3 września 2026 (La Sierra Morena andaluza se mantiene como el principal núcleo de lince ibérico de la Península)",
+          "label": "Rząd Andaluzji: Andaluzyjska Sierra Morena pozostaje głównym ośrodkiem rysia iberyjskiego na półwyspie, 3 września 2026",
           "url": "https://www.juntadeandalucia.es/medioambiente/portal/landing-page/-/asset_publisher/4V1kD5gLiJkq/content/la-sierra-morena-andaluza-se-mantiene-como-el-principal-n%C3%BAcleo-de-lince-ib%C3%A9rico-de-la-pen%C3%ADnsula/20151"
         },
         {
-          "label": "Portugalski Instytut Ochrony Przyrody i Lasów (ICNF): ryś iberyjski, aktualności (Lince-ibérico, Novidades)",
+          "label": "Portugalski Instytut Ochrony Przyrody i Lasów: ryś iberyjski, aktualności",
           "url": "https://areasprotegidas.icnf.pt/lince/index.php/noticias/novidades"
         },
         {
-          "label": "Muzeum Zoologiczne Uniwersytetu Michigan, internetowy przewodnik po różnorodności zwierząt: ryś iberyjski (Lynx pardinus, Spanish lynx)",
+          "label": "Muzeum Zoologiczne Uniwersytetu Michigan, internetowy przewodnik po różnorodności zwierząt: ryś iberyjski",
           "url": "https://animaldiversity.org/accounts/Lynx_pardinus/"
         }
       ],
       "gridSource": {
-        "label": "Hiszpańskie Ministerstwo Transformacji Ekologicznej i Wyzwania Demograficznego: spis rysia iberyjskiego, Hiszpania i Portugalia, 2025, dokument (Censo de lince ibérico, España y Portugal, 2025)",
+        "label": "Hiszpańskie Ministerstwo Transformacji Ekologicznej i Wyzwania Demograficznego: spis rysia iberyjskiego, Hiszpania i Portugalia, 2025, dokument",
         "url": "https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/inventarios-nacionales/lince/censolinceiberico2025.pdf"
       },
       "image": {
@@ -260,15 +260,15 @@
       "humanRole": "Zagraża mu zanikanie kolonii piesków preriowych, które dają mu pożywienie i schronienie, oraz dżuma i nosówka.",
       "sources": [
         {
-          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: Tchórz czarnołapy (Animal Diversity Web: Mustela nigripes)",
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: Tchórz czarnołapy",
           "url": "https://animaldiversity.org/accounts/Mustela_nigripes/"
         },
         {
-          "label": "Narodowe Zoo Instytutu Smithsona: Tchórz czarnołapy (Smithsonian's National Zoo and Conservation Biology Institute: Black-footed ferret)",
+          "label": "Narodowe Zoo Instytutu Smithsona: Tchórz czarnołapy",
           "url": "https://nationalzoo.si.edu/animals/black-footed-ferret"
         },
         {
-          "label": "Zespół odbudowy populacji tchórza czarnołapego: historia ochrony (Black footed Ferret Recovery Implementation Team: Conservation history)",
+          "label": "Zespół odbudowy populacji tchórza czarnołapego: historia ochrony",
           "url": "https://www.blackfootedferret.org/conservation-history.html"
         }
       ]
@@ -284,15 +284,15 @@
       "humanRole": "Na skraj zagłady doprowadziły ją wycinka lasów pod trzcinę cukrową, kawę, pastwiska, wyrąb i miasta oraz odłów na sprzedaż.",
       "sources": [
         {
-          "label": "Zoo w Denver: Marmozeta lwia (Denver Zoo: Golden lion tamarin fact sheet)",
+          "label": "Zoo w Denver: Marmozeta lwia",
           "url": "https://www.denverzoo.org/wp-content/uploads/2018/09/GLT.pdf"
         },
         {
-          "label": "Narodowe Zoo Instytutu Smithsona: Marmozeta lwia (Smithsonian's National Zoo and Conservation Biology Institute: Golden lion tamarin)",
+          "label": "Narodowe Zoo Instytutu Smithsona: Marmozeta lwia",
           "url": "https://nationalzoo.si.edu/animals/golden-lion-tamarin"
         },
         {
-          "label": "Stowarzyszenie na rzecz marmozety lwiej (Associação Mico Leão Dourado): raport roczny za 2023 rok (Golden Lion Tamarin Association (Associação Mico Leão Dourado): Annual Report 2023)",
+          "label": "Stowarzyszenie na rzecz marmozety lwiej: raport roczny za 2023 rok",
           "url": "https://micoleao.org.br/wp-content/uploads/2024/04/Annual-Report-2023_VFINAL_IG_ID.pdf"
         }
       ]
@@ -308,15 +308,15 @@
       "humanRole": "Polowania, susza i bydło zjadające jego pastwiska wytępiły go na wolności.",
       "sources": [
         {
-          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: Oryks szablorogi (Animal Diversity Web: Oryx dammah)",
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: Oryks szablorogi",
           "url": "https://animaldiversity.org/accounts/Oryx_dammah/"
         },
         {
-          "label": "Organizacja Ochrony Sahary: oryks szablorogi przeniesiony z wymarłych na wolności do zagrożonych (Sahara Conservation: the scimitar horned oryx downlisted from Extinct in the Wild to Endangered)",
+          "label": "Organizacja Ochrony Sahary: oryks szablorogi przeniesiony z wymarłych na wolności do zagrożonych",
           "url": "https://saharaconservation.org/news/milestone-the-scimitar-horned-oryx-downlisted-from-extinct-in-the-wild-to-endangered-by-iucn/"
         },
         {
-          "label": "Narodowe Zoo Instytutu Smithsona: Oryks szablorogi (Smithsonian's National Zoo and Conservation Biology Institute: Scimitar oryx)",
+          "label": "Narodowe Zoo Instytutu Smithsona: Oryks szablorogi",
           "url": "https://nationalzoo.si.edu/animals/scimitar-horned-oryx"
         }
       ]
@@ -332,11 +332,11 @@
       "humanRole": "Z wolności wyparły go rywalizacja z ludźmi i ich bydłem oraz zmiany w środowisku.",
       "sources": [
         {
-          "label": "Biblioteka zoo w San Diego: Koń Przewalskiego (San Diego Zoo Wildlife Alliance Library: Przewalski's horse fact sheet)",
+          "label": "Biblioteka zoo w San Diego: Koń Przewalskiego",
           "url": "https://ielc.libguides.com/sdzg/factsheets/przewalskishorse/characteristics"
         },
         {
-          "label": "Narodowe Zoo Instytutu Smithsona: Koń Przewalskiego (Smithsonian's National Zoo and Conservation Biology Institute: Przewalski's horse)",
+          "label": "Narodowe Zoo Instytutu Smithsona: Koń Przewalskiego",
           "url": "https://nationalzoo.si.edu/animals/przewalskis-horse"
         }
       ]
@@ -352,11 +352,11 @@
       "humanRole": "Nadal zagrażają mu kłusownictwo, nielegalny handel, choroby, zmiana klimatu oraz nowe drogi, koleje i ogrodzenia.",
       "sources": [
         {
-          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: Suhak stepowy (Animal Diversity Web: Saiga tatarica)",
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: Suhak stepowy",
           "url": "https://animaldiversity.org/accounts/Saiga_tatarica/"
         },
         {
-          "label": "Towarzystwo Ochrony Dzikiej Przyrody: suhak przeniesiony z krytycznie zagrożonych do bliskich zagrożenia (Wildlife Conservation Society: Saiga antelope reclassified from Critically Endangered to Near Threatened)",
+          "label": "Towarzystwo Ochrony Dzikiej Przyrody: suhak przeniesiony z krytycznie zagrożonych do bliskich zagrożenia",
           "url": "https://newsroom.wcs.org/News-Releases/articleType/ArticleView/articleId/21627/Unprecedented-Conservation-Triumph-Saiga-Antelope-Reclassified-From-Critically-Endangered-to-Near-Threatened-in-the-IUCN-Red-List-of-Threatened-Species.aspx"
         }
       ]
@@ -372,15 +372,15 @@
       "humanRole": "Polowania prawie go wytępiły, a wszystkie dzisiejsze koziorożce pochodzą z małej grupy, więc mają niewielką różnorodność genetyczną.",
       "sources": [
         {
-          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: Koziorożec alpejski (Animal Diversity Web: Capra ibex)",
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: Koziorożec alpejski",
           "url": "https://animaldiversity.org/accounts/Capra_ibex/"
         },
         {
-          "label": "Park Narodowy Gran Paradiso: koziorożec alpejski (Gran Paradiso National Park: Lo stambecco (the Alpine ibex))",
+          "label": "Park Narodowy Gran Paradiso: koziorożec alpejski",
           "url": "https://www.pngp.it/natura-e-ricerca/fauna/praterie-e-ambienti-rocciosi/lo-stambecco"
         },
         {
-          "label": "Kanton St. Gallen: materiały szkoleniowe o koziorożcu alpejskim (Canton of St. Gallen: Unterlagen zur Ausbildung Steinwildjagd (training notes on the Alpine ibex))",
+          "label": "Kanton St. Gallen: materiały szkoleniowe o koziorożcu alpejskim",
           "url": "https://www.sg.ch/umwelt-natur/jagd-fischerei/jagd/alte-seiten-abteilung-jagd/steinwildkurs-kursunterlagen1/_jcr_content/Par/sgch_downloadlist/DownloadListPar/sgch_download_1704448656.ocFile/Unterlagen%20zur%20Ausbildung%20Steinwildjagd.pdf"
         }
       ]
@@ -396,15 +396,15 @@
       "humanRole": "Polowania prawie ją wytępiły, a dziś zagrażają jej sieci rybackie, w które się zaplątuje, oraz zderzenia ze statkami.",
       "sources": [
         {
-          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: Mirunga północna (Animal Diversity Web: Mirounga angustirostris)",
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: Mirunga północna",
           "url": "https://animaldiversity.org/accounts/Mirounga_angustirostris/"
         },
         {
-          "label": "Narodowa Służba Oceaniczna i Atmosferyczna Stanów Zjednoczonych: mirunga północna (NOAA Fisheries: Northern elephant seal)",
+          "label": "Narodowa Służba Oceaniczna i Atmosferyczna Stanów Zjednoczonych: mirunga północna",
           "url": "https://www.fisheries.noaa.gov/species/northern-elephant-seal"
         },
         {
-          "label": "Narodowa Służba Oceaniczna i Atmosferyczna Stanów Zjednoczonych: raport o kalifornijskiej populacji mirungi północnej za 2021 rok (NOAA Fisheries: Northern elephant seal, California breeding stock, stock assessment report 2021)",
+          "label": "Narodowa Służba Oceaniczna i Atmosferyczna Stanów Zjednoczonych: raport o kalifornijskiej populacji mirungi północnej za 2021 rok",
           "url": "https://media.fisheries.noaa.gov/2022-08/2021-NorthernElephant-California%20Breeding%20Stock.pdf"
         }
       ]
@@ -420,11 +420,11 @@
       "humanRole": "Polowania i kłusownictwo dla rogu oraz zamiana łąk w pola doprowadziły go kiedyś na skraj wymarcia.",
       "sources": [
         {
-          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: Nosorożec indyjski (Animal Diversity Web: Rhinoceros unicornis)",
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: Nosorożec indyjski",
           "url": "https://animaldiversity.org/accounts/Rhinoceros_unicornis/"
         },
         {
-          "label": "Międzynarodowa Fundacja Nosorożców: stan nosorożców w 2025 roku (International Rhino Foundation: State of the Rhino 2025)",
+          "label": "Międzynarodowa Fundacja Nosorożców: stan nosorożców w 2025 roku",
           "url": "https://rhinos.org/wp-content/uploads/2025/09/State-of-the-Rhino-2025-v4.pdf"
         }
       ]
@@ -440,11 +440,11 @@
       "humanRole": "Prawie wytępiły go polowania dla futra w osiemnastym i dziewiętnastym wieku.",
       "sources": [
         {
-          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: Kałan morski (Animal Diversity Web: Enhydra lutris)",
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: Kałan morski",
           "url": "https://animaldiversity.org/accounts/Enhydra_lutris/"
         },
         {
-          "label": "Komisja Ssaków Morskich Stanów Zjednoczonych: kałan kalifornijski (Marine Mammal Commission: Southern sea otter)",
+          "label": "Komisja Ssaków Morskich Stanów Zjednoczonych: kałan kalifornijski",
           "url": "https://www.mmc.gov/priority-topics/species-of-concern/southern-sea-otter/"
         }
       ]
@@ -460,11 +460,11 @@
       "humanRole": "Słabo uregulowane polowania zmniejszały jego liczebność, aż w 1967 roku objęto go ochroną.",
       "sources": [
         {
-          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: Aligator missisipski (Animal Diversity Web: Alligator mississippiensis)",
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: Aligator missisipski",
           "url": "https://animaldiversity.org/accounts/Alligator_mississippiensis/"
         },
         {
-          "label": "Rejestr Federalny Stanów Zjednoczonych, 4 czerwca 1987: zmiana kategorii ochronnej aligatora missisipskiego (Federal Register, 4 June 1987, volume 52, page 21059: reclassification of the American alligator)",
+          "label": "Rejestr Federalny Stanów Zjednoczonych, 4 czerwca 1987: zmiana kategorii ochronnej aligatora missisipskiego",
           "url": "https://www.govinfo.gov/content/pkg/FR-1987-06-04/pdf/FR-1987-06-04.pdf"
         }
       ]
@@ -480,11 +480,11 @@
       "humanRole": "Wycinka i rozdrobnienie lasów pod pola, drogi, zapory i miasta dzielą wiele pand na małe, odcięte od siebie grupy.",
       "sources": [
         {
-          "label": "Biblioteka zoo w San Diego: Panda wielka (San Diego Zoo Wildlife Alliance Library: Giant panda fact sheet)",
+          "label": "Biblioteka zoo w San Diego: Panda wielka",
           "url": "https://ielc.libguides.com/sdzg/factsheets/giantpanda/characteristics"
         },
         {
-          "label": "Biblioteka zoo w San Diego: liczebność i ochrona, panda wielka (San Diego Zoo Wildlife Alliance Library: Giant panda population and conservation)",
+          "label": "Biblioteka zoo w San Diego: liczebność i ochrona, panda wielka",
           "url": "https://ielc.libguides.com/sdzg/factsheets/giantpanda/population"
         }
       ]
@@ -500,15 +500,15 @@
       "humanRole": "Szczury, koty, psy i mangusty wciąż zabijają bernikle, a wiele ginie pod kołami samochodów.",
       "sources": [
         {
-          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: Bernikla hawajska (Animal Diversity Web: Branta sandvicensis)",
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: Bernikla hawajska",
           "url": "https://animaldiversity.org/accounts/Branta_sandvicensis/"
         },
         {
-          "label": "Departament Ziemi i Zasobów Naturalnych Hawajów: bernikla hawajska (Hawaiʻi Department of Land and Natural Resources: Nēnē)",
+          "label": "Departament Ziemi i Zasobów Naturalnych Hawajów: bernikla hawajska",
           "url": "https://dlnr.hawaii.gov/wildlife/birds/nene/"
         },
         {
-          "label": "Serwis o berniklach hawajskich: dane o liczebności za 2025 rok (Nēnē.org: Population data (Nēnē Recovery Action Group statewide count, 2025))",
+          "label": "Serwis o berniklach hawajskich: dane o liczebności za 2025 rok",
           "url": "https://nene.org/data/population"
         }
       ]
