@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { dedupeWildfires, parseGdacs } from '../src/lib/hazards.mjs';
+import { FIRMS_FEEDS, dedupeWildfires, parseGdacs, selectFirmsFeed, thinFirmsCsv } from '../src/lib/hazards.mjs';
 
 function feature(eventtype, extra = {}) {
   return {
@@ -126,5 +126,85 @@ test('dedupeWildfires drops a nearby GDACS fire when the dates overlap', () => {
   assert.deepEqual(
     kept.map((event) => event.id),
     ['gdacs-far', 'gdacs-later', 'eonet-1'],
+  );
+});
+
+const VIIRS_HEADER =
+  'latitude,longitude,bright_ti4,scan,track,acq_date,acq_time,satellite,confidence,version,bright_ti5,frp,daynight';
+
+function viirsRow(lat, lon, confidence, frp) {
+  return `${lat},${lon},300,0.4,0.37,2026-11-28,0005,N21,${confidence},2.0NRT,270,${frp},N`;
+}
+
+function viirsCsv(rows) {
+  return [VIIRS_HEADER, ...rows, ''].join('\n');
+}
+
+test('NOAA-20 and NOAA-21 CSV columns match thinFirmsCsv', () => {
+  const text = viirsCsv([
+    viirsRow(10, 20, 'nominal', '1.24'),
+    viirsRow(10.04, 20.04, 'low', '80'),
+    viirsRow(-10, 40, 'high', '12.55'),
+  ]);
+  const thinned = thinFirmsCsv(text, '2026-11-29T00:00:00.000Z');
+  assert.equal(thinned.count, 2);
+  assert.deepEqual(thinned.points, [
+    [-10, 40, 12.6],
+    [10, 20, 1.2],
+  ]);
+});
+
+test('selectFirmsFeed uses NOAA-21 and falls back when it has no data rows', () => {
+  assert.deepEqual(
+    FIRMS_FEEDS.map((feed) => feed.satellite),
+    ['NOAA-21', 'NOAA-20', 'Suomi NPP'],
+  );
+  const noaa21 = viirsCsv([viirsRow(1, 2, 'nominal', '2')]);
+  const noaa20 = viirsCsv([viirsRow(3, 4, 'high', '5')]);
+  const suomi = viirsCsv([viirsRow(5, 6, 'nominal', '1.5')]);
+  const headerOnly = `${VIIRS_HEADER}\n`;
+  const at = '2026-11-29T00:00:00.000Z';
+
+  const primary = selectFirmsFeed(
+    [
+      { satellite: 'NOAA-21', text: noaa21, fetchedAt: at },
+      { satellite: 'NOAA-20', text: noaa20, fetchedAt: at },
+      { satellite: 'Suomi NPP', text: suomi, fetchedAt: at },
+    ],
+    at,
+  );
+  assert.equal(primary.satellite, 'NOAA-21');
+  assert.equal(primary.count, 1);
+  assert.deepEqual(primary.points, [[1, 2, 2]]);
+
+  const emptyPrimary = selectFirmsFeed(
+    [
+      { satellite: 'NOAA-21', text: headerOnly, fetchedAt: at },
+      { satellite: 'NOAA-20', text: noaa20, fetchedAt: at },
+      { satellite: 'Suomi NPP', text: suomi, fetchedAt: at },
+    ],
+    at,
+  );
+  assert.equal(emptyPrimary.satellite, 'NOAA-20');
+  assert.deepEqual(emptyPrimary.points, [[3, 4, 5]]);
+
+  const failedPrimary = selectFirmsFeed(
+    [
+      { satellite: 'NOAA-21', text: '' },
+      { satellite: 'NOAA-20', text: viirsCsv([viirsRow(3, 4, 'low', '9')]) },
+      { satellite: 'Suomi NPP', text: suomi, fetchedAt: at },
+    ],
+    at,
+  );
+  assert.equal(failedPrimary.satellite, 'Suomi NPP');
+  assert.equal(failedPrimary.count, 1);
+
+  assert.equal(
+    selectFirmsFeed([
+      { satellite: 'NOAA-21', text: headerOnly },
+      { satellite: 'NOAA-20', text: '' },
+      { satellite: 'Suomi NPP', text: VIIRS_HEADER },
+    ]),
+    null,
   );
 });
