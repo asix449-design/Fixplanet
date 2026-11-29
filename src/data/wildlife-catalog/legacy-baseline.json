@@ -4236,22 +4236,6 @@
       "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
     },
     {
-      "slug": "caribbean-monk-seal",
-      "locale": "ru",
-      "field": "story",
-      "rule": "C3",
-      "count": 2,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "caribbean-monk-seal",
-      "locale": "ru",
-      "field": "when",
-      "rule": "C3",
-      "count": 1,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
       "slug": "carolina-parakeet",
       "locale": "ru",
       "field": "story",
@@ -4564,14 +4548,6 @@
       "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
     },
     {
-      "slug": "kauai-oo",
-      "locale": "ru",
-      "field": "when",
-      "rule": "C3",
-      "count": 2,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
       "slug": "lord-howe-island-stick-insect",
       "locale": "ru",
       "field": "what",
@@ -4713,14 +4689,6 @@
       "field": "what",
       "rule": "C3",
       "count": 2,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "spixs-macaw",
-      "locale": "ru",
-      "field": "story",
-      "rule": "C3",
-      "count": 1,
       "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
     },
     {
@@ -5353,6 +5321,22 @@
       "field": "story",
       "rule": "C3",
       "count": 2,
+      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
+    },
+    {
+      "slug": "caribbean-monk-seal",
+      "locale": "ru",
+      "field": "story",
+      "rule": "C3",
+      "count": 1,
+      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
+    },
+    {
+      "slug": "kauai-oo",
+      "locale": "ru",
+      "field": "when",
+      "rule": "C3",
+      "count": 1,
       "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
     }
   ]

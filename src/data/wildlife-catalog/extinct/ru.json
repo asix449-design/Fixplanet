@@ -8,7 +8,7 @@
       "imageAlt": "Два голубых ара Спикса на сетке вольера в питомнике",
       "what": "Ара Спикса: небольшой голубой попугай галерейных лесов бассейна Сан-Франсиску в Баии, Бразилия. BirdLife / МСОП: исчез в дикой природе. Последняя принятая дикая птица пропала около 2000 года. Вольерные стаи в Германии, Бразилии и других странах сохранили вид. Выпуски у Курасы начались в 2022-м; несколько птенцов вылупились в природе. Свободная группа считалась нижними десятками и всё ещё зависит от подкормки: статус EW поэтому держится.",
       "range": "Исторически узкий коридор каатинги в Баии. Сегодня: питомники плюс спорная площадка выпуска в Курасе.",
-      "story": "Отлов для клеток и рубка караибы опустошили дикую популяцию. Выпуски 2022-24 годов показали, что вид снова может летать и гнездиться. В 2025-м вспышка цирковируса и разрыв между ICMBio и питомниками поставили крошечную группу под удар. Называть это восстановленной дикой популяцией нельзя.",
+      "story": "Отлов для клеток и рубка караибы опустошили дикую популяцию. Выпуски 2022-24 годов показали, что вид снова может летать и гнездиться. В 2025-м вспышка цирковируса и разрыв между бразильским Институтом сохранения биоразнообразия имени Шику Мендеса и питомниками поставили крошечную группу под удар. Называть это восстановленной дикой популяцией нельзя.",
       "when": "МСОП: исчез в дикой природе. Горстка выпущенных птиц, не возвращённый вид.",
       "humanRole": "Птичий рынок и потеря мест убрали его; неволя сохранила генофонд; реинтродукция не закончена и хрупка.",
       "sources": [],
@@ -32,23 +32,23 @@
         "captionExtra": "Последние шерстистые мамонты жили на острове Врангеля в Северном Ледовитом океане ещё около 4000 лет назад.",
         "sources": [
           {
-            "label": "Википедия: шерстистый мамонт (Wikipedia: Woolly mammoth)",
+            "label": "Википедия: шерстистый мамонт",
             "url": "https://en.wikipedia.org/wiki/Woolly_mammoth"
           },
           {
-            "label": "Справочник размеров: шерстистый мамонт, размеры и чертежи (Dimensions.com: Woolly Mammoth, Mammuthus primigenius, Dimensions and Drawings)",
+            "label": "Справочник размеров: шерстистый мамонт, размеры и чертежи",
             "url": "https://www.dimensions.com/element/woolly-mammoth-mammuthus-primigenius"
           },
           {
-            "label": "Журнал «Каррент байолоджи», Палкопулу и соавторы, 2015: полные геномы показывают признаки сокращения численности и генетического упадка шерстистого мамонта (Current Biology, Palkopoulou and others 2015: Complete genomes reveal signatures of demographic and genetic declines in the woolly mammoth)",
+            "label": "Журнал «Каррент байолоджи», Палкопулу и соавторы, 2015: полные геномы показывают признаки сокращения численности и генетического упадка шерстистого мамонта",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4439331/"
           },
           {
-            "label": "Блог «Зоология четвероногих», Даррен Нэйш, 2025: введение в шерстистого мамонта (Tetrapod Zoology, Darren Naish 2025: A Woolly Mammoth Primer)",
+            "label": "Блог «Зоология четвероногих», Даррен Нэйш, 2025: введение в шерстистого мамонта",
             "url": "https://tetzoo.com/blog/2025/11/5/a-woolly-mammoth-primer"
           },
           {
-            "label": "Журнал «Природные ресурсы Арктики и Субарктики», Боескоров, 2021: размеры тела шерстистого мамонта второй половины позднего плейстоцена севера Восточной Сибири (Arctic and Subarctic Natural Resources, Boeskorov 2021: Body size of the woolly mammoth Mammuthus primigenius of the second half of the Late Pleistocene in the north of Eastern Siberia)",
+            "label": "Журнал «Природные ресурсы Арктики и Субарктики», Боескоров, 2021: размеры тела шерстистого мамонта второй половины позднего плейстоцена севера Восточной Сибири",
             "url": "https://cyberleninka.ru/article/n/razmery-tela-sherstistogo-mamonta-mammuthus-primigenius-blumenbach-vtoroy-poloviny-pozdnego-pleystotsena-severa-vostochnoy-sibiri"
           }
         ]
@@ -72,19 +72,19 @@
         "captionExtra": "Последний раз дронта достоверно видели на Маврикии в 1662 году, а к 1690 году вид, вероятно, исчез.",
         "sources": [
           {
-            "label": "Википедия: маврикийский дронт (Wikipedia: Dodo)",
+            "label": "Википедия: маврикийский дронт",
             "url": "https://en.wikipedia.org/wiki/Dodo"
           },
           {
-            "label": "Музей естествознания, Лондон: дронт, настоящие факты о символе вымирания (Natural History Museum, London: The dodo bird, the real facts about this icon of extinction)",
+            "label": "Музей естествознания, Лондон: дронт, настоящие факты о символе вымирания",
             "url": "https://www.nhm.ac.uk/discover/the-dodo-bird-the-real-facts-about-this-icon-of-extinction.html"
           },
           {
-            "label": "Блог «Зоология четвероногих», Даррен Нэйш: дронт при жизни (Tetrapod Zoology, Darren Naish: The Dodo in Life)",
+            "label": "Блог «Зоология четвероногих», Даррен Нэйш: дронт при жизни",
             "url": "https://tetzoo.com/blog/2020/7/11/dodo-in-life"
           },
           {
-            "label": "Журнал «Нейчер», Робертс и Солоу, 2003: когда вымер дронт? (Nature, Roberts and Solow 2003: When did the dodo become extinct?)",
+            "label": "Журнал «Нейчер», Робертс и Солоу, 2003: когда вымер дронт?",
             "url": "https://www.nature.com/articles/426245a"
           }
         ]
@@ -120,15 +120,15 @@
         "captionExtra": "Последний известный тилацин умер в зоопарке Хобарта на Тасмании в 1936 году, а в 1982 году вид признали вымершим.",
         "sources": [
           {
-            "label": "Википедия: сумчатый волк (Wikipedia: Thylacine)",
+            "label": "Википедия: сумчатый волк",
             "url": "https://en.wikipedia.org/wiki/Thylacine"
           },
           {
-            "label": "«Фауна Австралии», Диксон, 1989: семейство сумчатых волков (Fauna of Australia, Dixon 1989: Thylacinidae)",
+            "label": "«Фауна Австралии», Диксон, 1989: семейство сумчатых волков",
             "url": "https://media.longnow.org/files/2/REVIVE/Thylacinidae_Fauna_of_Australia_Dixon_1989.pdf"
           },
           {
-            "label": "Музей зоологии Мичиганского университета, веб-справочник о разнообразии животных: сумчатый волк (University of Michigan Museum of Zoology, Animal Diversity Web: Thylacinus cynocephalus, Tasmanian wolf)",
+            "label": "Музей зоологии Мичиганского университета, веб-справочник о разнообразии животных: сумчатый волк",
             "url": "https://animaldiversity.org/accounts/Thylacinus_cynocephalus/"
           }
         ]
@@ -152,23 +152,23 @@
         "captionExtra": "Её открыли в 1741 году, а к 1768 году полностью истребили.",
         "sources": [
           {
-            "label": "Справочник размеров: стеллерова корова, размеры и чертежи (Dimensions.com: Steller's Sea Cow, Hydrodamalis gigas, Dimensions and Drawings)",
+            "label": "Справочник размеров: стеллерова корова, размеры и чертежи",
             "url": "https://www.dimensions.com/element/stellers-sea-cow-hydrodamalis-gigas"
           },
           {
-            "label": "Википедия: стеллерова корова (Wikipedia: Steller's sea cow)",
+            "label": "Википедия: стеллерова корова",
             "url": "https://en.wikipedia.org/wiki/Steller%27s_sea_cow"
           },
           {
-            "label": "Музей зоологии Мичиганского университета, веб-справочник о разнообразии животных: стеллерова корова (University of Michigan Museum of Zoology, Animal Diversity Web: Hydrodamalis gigas, Steller's sea cow)",
+            "label": "Музей зоологии Мичиганского университета, веб-справочник о разнообразии животных: стеллерова корова",
             "url": "https://animaldiversity.org/accounts/Hydrodamalis_gigas/"
           },
           {
-            "label": "Журнал «Байолоджи леттерс», Терви и Рисли, 2006: моделирование вымирания стеллеровой коровы (Biology Letters, Turvey and Risley 2006: Modelling the extinction of Steller's sea cow)",
+            "label": "Журнал «Байолоджи леттерс», Терви и Рисли, 2006: моделирование вымирания стеллеровой коровы",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617197/"
           },
           {
-            "label": "Музей естествознания, Лондон: стеллерова корова, первое в истории вымирание морского млекопитающего по вине человека (Natural History Museum, London: Steller's sea cow, the first historical extinction of marine mammal at human hands)",
+            "label": "Музей естествознания, Лондон: стеллерова корова, первое в истории вымирание морского млекопитающего по вине человека",
             "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html"
           }
         ]
@@ -192,15 +192,15 @@
         "captionExtra": "Последняя известная особь тура, самка, пала в Якторовской пуще в Польше в 1627 году.",
         "sources": [
           {
-            "label": "Сайт о вымерших животных: тур (The Extinctions: The Aurochs)",
+            "label": "Сайт о вымерших животных: тур",
             "url": "https://www.theextinctions.com/articles-1/ns0atubs8qd60o16itraa69zhw7e0w"
           },
           {
-            "label": "Справочник размеров: тур, размеры и чертежи (Dimensions.com: Auroch, Bos primigenius, Dimensions and Drawings)",
+            "label": "Справочник размеров: тур, размеры и чертежи",
             "url": "https://www.dimensions.com/element/auroch-bos-primigenius"
           },
           {
-            "label": "Википедия: тур (Wikipedia: Aurochs)",
+            "label": "Википедия: тур",
             "url": "https://en.wikipedia.org/wiki/Aurochs"
           }
         ]
@@ -224,11 +224,11 @@
       "imageAlt": "Историческая гравюра: карибский тюлень-монах на тропическом пляже",
       "what": "Карибский тюлень-монах: тропический безухий тюлень пляжей, рифов и ключей. МСОП: исчезнувший. Это другой вид, чем живые гавайский и средиземноморский тюлени-монахи.",
       "range": "Карибское море и Мексиканский залив: Багамы, Большие Антилы, Юкатан, Флорида-Кис.",
-      "story": "С XVII века тюленей били на жир. Позже рыбаки убивали оставшихся как конкурентов. Последняя подтверждённая встреча: 1952 год, банка Серранилья. NOAA признал вид вымершим в 2008-м; МСОП: в 2013-м. Поиски не нашли размножающейся популяции.",
-      "when": "Вымер. Последняя подтверждённая встреча 1952; официальные статусы 2008 (NOAA) и 2013 (МСОП).",
+      "story": "С XVII века тюленей били на жир. Позже рыбаки убивали оставшихся как конкурентов. Последняя подтверждённая встреча: 1952 год, банка Серранилья. Национальное управление океанических и атмосферных исследований США признало вид вымершим в 2008-м; МСОП: в 2013-м. Поиски не нашли размножающейся популяции.",
+      "when": "Вымер. Последняя подтверждённая встреча 1952; официальные статусы 2008 (Национальное управление океанических и атмосферных исследований США) и 2013 (МСОП).",
       "humanRole": "Промысел жира и позднейшие убийства у рыбацких станов: историческое антропогенное вымирание.",
       "sources": [],
-      "sourcesNote": "Красный список МСОП (Neomonachus tropicalis, EX, 2013); заключение NOAA, 2008."
+      "sourcesNote": "Красный список МСОП (Neomonachus tropicalis, EX, 2013); заключение Национального управления океанических и атмосферных исследований США, 2008."
     },
     "quagga": {
       "commonName": "Квагга",
@@ -264,7 +264,7 @@
       "when": "Последнее подтверждение: 2002. Функционально вымер после съёмки 2006 года; МСОП: CR (возможно, вымер).",
       "humanRole": "Промышленное использование Янцзы: прилов, судоходство и плотины: не оставило места речному дельфину.",
       "sources": [],
-      "sourcesNote": "Красный список МСОП (Lipotes vexillifer, CR possibly extinct); съёмка Turvey et al., 2006."
+      "sourcesNote": "Красный список МСОП (Lipotes vexillifer, CR, возможно вымер); съёмка Turvey et al., 2006."
     },
     "moa": {
       "commonName": "Южноостровной гигантский моа",
@@ -282,16 +282,16 @@
         "lengthLabel": "От клюва до кончика хвоста",
         "captionExtra": "Эту птицу истребила охота первых жителей Новой Зеландии.",
         "estimate": {
-          "label": "Скотт Хартман, скелетная реконструкция южноостровного гигантского моа (Scott Hartman, Skeletal Drawing: Dinornis robustus)",
+          "label": "Скотт Хартман, скелетная реконструкция южноостровного гигантского моа",
           "url": "https://www.skeletaldrawing.com/theropods/dinornis-robustus/"
         },
         "sources": [
           {
-            "label": "Птицы Новой Зеландии в интернете: южноостровной гигантский моа (New Zealand Birds Online: South Island giant moa)",
+            "label": "Птицы Новой Зеландии в интернете: южноостровной гигантский моа",
             "url": "https://www.nzbirdsonline.org.nz/species/south-island-giant-moa"
           },
           {
-            "label": "Скотт Хартман, скелетная реконструкция южноостровного гигантского моа (Scott Hartman, Skeletal Drawing: Dinornis robustus)",
+            "label": "Скотт Хартман, скелетная реконструкция южноостровного гигантского моа",
             "url": "https://www.skeletaldrawing.com/theropods/dinornis-robustus/"
           }
         ]
@@ -368,7 +368,7 @@
       "when": "Вымер примерно к 1400-м, вместе с моа.",
       "humanRole": "Исчезновение добычи после охоты людей плюс прямое добывание: ясная островная цепочка, не климатическое событие.",
       "sources": [],
-      "sourcesNote": "Holdaway и позднейшие хронологии вымирания моа; Bunce et al., 2005 (древняя ДНК); NZ Birds Online."
+      "sourcesNote": "Holdaway и позднейшие хронологии вымирания моа; Bunce et al., 2005 (древняя ДНК); сайт «Птицы Новой Зеландии онлайн»."
     },
     "elephant-bird": {
       "commonName": "Птица-слон",
@@ -449,10 +449,10 @@
       "what": "Кауайский оо (Moho braccatus): лесной медосос, эндемик Кауаи и последний вид семейства Mohoidae: исчезло целое семейство певчих. МСОП: исчезнувший. Это не гавайская цветочница.",
       "range": "Только Кауаи: когда-то по всему родному лесу, затем лишь плато Алакаи.",
       "story": "Полинезийские крысы, затем кошки, свиньи и особенно комары с птичьей малярией и оспой, плюс рубка, опустошили низины. Последняя подтверждённая встреча: 1985; последняя запись: самец в 1987-м. Съёмки до 2000 года никого не нашли. Служба охраны рыб и диких животных США признала вид вымершим и сняла с охраны в 2023 году.",
-      "when": "Вымер. Последняя запись 1987; МСОП: EX; снятие с ESA в 2023.",
+      "when": "Вымер. Последняя запись 1987; МСОП: EX; снятие с охраны по Закону США об исчезающих видах в 2023.",
       "humanRole": "Завезённые хищники и болезни от комаров в уже разрезанном лесу.",
       "sources": [],
-      "sourcesNote": "Красный список МСОП (Moho braccatus, EX); снятие с ESA, USFWS, 2023; запись съёмки Алакаи, 1987."
+      "sourcesNote": "Красный список МСОП (Moho braccatus, EX); снятие с охраны по Закону США об исчезающих видах, Служба рыбных ресурсов и дикой природы США, 2023; запись съёмки Алакаи, 1987."
     },
     "bramble-cay-melomys": {
       "commonName": "Мозаичнохвостая крыса Брамбл-Кей",
@@ -464,7 +464,7 @@
       "when": "Вымер. Последняя встреча 2009; официальные статусы 2016 (Квинсленд) и EX в МСОП.",
       "humanRole": "Климатическая потеря крошечного островного места: не охота. Малый ареал сделал климатический удар смертельным.",
       "sources": [],
-      "sourcesNote": "Красный список МСОП (Melomys rubicola, EX); отчёт GBRMPA/Квинсленда, 2016; разборы Войнарски и Уоллера."
+      "sourcesNote": "Красный список МСОП (Melomys rubicola, EX); отчёт Управления морского парка Большого Барьерного рифа и Квинсленда, 2016; разборы Войнарски и Уоллера."
     },
     "huia": {
       "commonName": "Разноклювая гуйя",
@@ -477,11 +477,11 @@
       "humanRole": "Её истребили завезённые хищники и, в меньшей мере, охота ради шкурок и перьев.",
       "sources": [
         {
-          "label": "Сайт «Птицы Новой Зеландии онлайн»: Разноклювая гуйя (New Zealand Birds Online: Huia)",
+          "label": "Сайт «Птицы Новой Зеландии онлайн»: Разноклювая гуйя",
           "url": "https://www.nzbirdsonline.org.nz/species/huia"
         },
         {
-          "label": "Википедия: Разноклювая гуйя (Wikipedia: Huia)",
+          "label": "Википедия: Разноклювая гуйя",
           "url": "https://en.wikipedia.org/wiki/Huia"
         }
       ]
@@ -497,7 +497,7 @@
       "humanRole": "Её истребили сбор для коллекций, перемены в землепользовании и завезённые кошки и горностаи.",
       "sources": [
         {
-          "label": "Википедия: Смеющаяся сова (Wikipedia: Laughing owl)",
+          "label": "Википедия: Смеющаяся сова",
           "url": "https://en.wikipedia.org/wiki/Laughing_owl"
         }
       ]
@@ -513,7 +513,7 @@
       "humanRole": "Его истребили люди и животные, которых они привезли на остров.",
       "sources": [
         {
-          "label": "Википедия: Родригесский дронт (Wikipedia: Rodrigues solitaire)",
+          "label": "Википедия: Родригесский дронт",
           "url": "https://en.wikipedia.org/wiki/Rodrigues_solitaire"
         }
       ]
@@ -529,7 +529,7 @@
       "humanRole": "Его истребили охота, торговля птицами и уничтожение лесов.",
       "sources": [
         {
-          "label": "Википедия: Кубинский ара (Wikipedia: Cuban macaw)",
+          "label": "Википедия: Кубинский ара",
           "url": "https://en.wikipedia.org/wiki/Cuban_macaw"
         }
       ]
@@ -545,7 +545,7 @@
       "humanRole": "Его истребили охота людей и завезённые животные.",
       "sources": [
         {
-          "label": "Википедия: Рыжий маврикийский пастушок (Wikipedia: Red rail)",
+          "label": "Википедия: Рыжий маврикийский пастушок",
           "url": "https://en.wikipedia.org/wiki/Red_rail"
         }
       ]
@@ -561,7 +561,7 @@
       "humanRole": "Её истребили потеря лесов, завезённые комары и хищники и усиленная охота ради перьев.",
       "sources": [
         {
-          "label": "Википедия: Гавайская мамо (Wikipedia: Hawaii mamo)",
+          "label": "Википедия: Гавайская мамо",
           "url": "https://en.wikipedia.org/wiki/Hawaii_mamo"
         }
       ]
@@ -577,7 +577,7 @@
       "humanRole": "Его истребили уничтожение мест обитания, охота ради развлечения и меха и завезённые лисы.",
       "sources": [
         {
-          "label": "Википедия: Кенгуру Грея (Wikipedia: Toolache wallaby)",
+          "label": "Википедия: Кенгуру Грея",
           "url": "https://en.wikipedia.org/wiki/Toolache_wallaby"
         }
       ]
@@ -593,7 +593,7 @@
       "humanRole": "Его истребили плотина, перекрывшая путь на нерест, и перелов.",
       "sources": [
         {
-          "label": "Википедия: Китайский веслонос (Wikipedia: Chinese paddlefish)",
+          "label": "Википедия: Китайский веслонос",
           "url": "https://en.wikipedia.org/wiki/Chinese_paddlefish"
         }
       ]
@@ -609,7 +609,7 @@
       "humanRole": "Её истребили рыбы, выпущенные для рыбалки, срезка тростника и застройка берегов.",
       "sources": [
         {
-          "label": "Википедия: Атитланская поганка (Wikipedia: Atitlán grebe)",
+          "label": "Википедия: Атитланская поганка",
           "url": "https://en.wikipedia.org/wiki/Atitl%C3%A1n_grebe"
         }
       ]
@@ -625,7 +625,7 @@
       "humanRole": "Его истребили кошки, завезённые людьми.",
       "sources": [
         {
-          "label": "Википедия: Хохлатый голубь Шуазеля (Wikipedia: Choiseul pigeon)",
+          "label": "Википедия: Хохлатый голубь Шуазеля",
           "url": "https://en.wikipedia.org/wiki/Choiseul_pigeon"
         }
       ]
@@ -641,7 +641,7 @@
       "humanRole": "Её, вероятно, истребила охота заходивших на остров моряков.",
       "sources": [
         {
-          "label": "Википедия: Белая султанка (Wikipedia: White swamphen)",
+          "label": "Википедия: Белая султанка",
           "url": "https://en.wikipedia.org/wiki/White_swamphen"
         }
       ]
@@ -657,7 +657,7 @@
       "humanRole": "Её истребили уничтожение болот, рыболовные сети и завезённая рыба.",
       "sources": [
         {
-          "label": "Википедия: Алаотрская поганка (Wikipedia: Alaotra grebe)",
+          "label": "Википедия: Алаотрская поганка",
           "url": "https://en.wikipedia.org/wiki/Alaotra_grebe"
         }
       ]
@@ -673,7 +673,7 @@
       "humanRole": "Его истребили завезённые лисы и кошки и вред от завезённого скота.",
       "sources": [
         {
-          "label": "Википедия: Свиноногий бандикут (Wikipedia: Southern pig-footed bandicoot)",
+          "label": "Википедия: Свиноногий бандикут",
           "url": "https://en.wikipedia.org/wiki/Southern_pig-footed_bandicoot"
         }
       ]
@@ -689,7 +689,7 @@
       "humanRole": "Его упадок связывают с изменением режима пожаров и с завезёнными кошками.",
       "sources": [
         {
-          "label": "Википедия: Широкоголовый кенгуру (Wikipedia: Broad-faced potoroo)",
+          "label": "Википедия: Широкоголовый кенгуру",
           "url": "https://en.wikipedia.org/wiki/Broad-faced_potoroo"
         }
       ]
@@ -705,7 +705,7 @@
       "humanRole": "Его истребили завезённые форели, которые поедали его и отнимали корм, а также лов и испорченные реки.",
       "sources": [
         {
-          "label": "Википедия: Новозеландский прототрокт (Wikipedia: New Zealand grayling)",
+          "label": "Википедия: Новозеландский прототрокт",
           "url": "https://en.wikipedia.org/wiki/New_Zealand_grayling"
         }
       ]
@@ -721,7 +721,7 @@
       "humanRole": "Распашка, орошение и вытаптывание скотом в долинах размножения уничтожили её яйца.",
       "sources": [
         {
-          "label": "Википедия: о виде (Melanoplus spretus) (Wikipedia: Rocky Mountain locust)",
+          "label": "Википедия: о виде (Melanoplus spretus)",
           "url": "https://en.wikipedia.org/wiki/Rocky_Mountain_locust"
         }
       ]
@@ -737,7 +737,7 @@
       "humanRole": "Его истребили вырубка лесов, охота и завезённые макаки.",
       "sources": [
         {
-          "label": "Википедия: Маврикийский синий голубь (Wikipedia: Mauritius blue pigeon)",
+          "label": "Википедия: Маврикийский синий голубь",
           "url": "https://en.wikipedia.org/wiki/Mauritius_blue_pigeon"
         }
       ]
@@ -753,7 +753,7 @@
       "humanRole": "В его вымирании винят охоту людей, которой помогали его медлительность и медленное размножение.",
       "sources": [
         {
-          "label": "Википедия: о виде (Palaeopropithecus ingens) (Wikipedia: Palaeopropithecus)",
+          "label": "Википедия: о виде (Palaeopropithecus ingens)",
           "url": "https://en.wikipedia.org/wiki/Palaeopropithecus"
         }
       ]
@@ -769,11 +769,11 @@
       "humanRole": "Его вымирание связывают с охотой первых американцев наряду с изменением климата в конце ледникового периода.",
       "sources": [
         {
-          "label": "Википедия: Американский мастодонт (Wikipedia: Mastodon)",
+          "label": "Википедия: Американский мастодонт",
           "url": "https://en.wikipedia.org/wiki/Mastodon"
         },
         {
-          "label": "Фейт и Суровелл, 2009, Труды Национальной академии наук США: Американский мастодонт (Faith and Surovell 2009, Proceedings of the National Academy of Sciences)",
+          "label": "Фейт и Суровелл, 2009, Труды Национальной академии наук США: Американский мастодонт",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2791611/"
         }
       ]
@@ -789,7 +789,7 @@
       "humanRole": "Считается, что охота и соперничество с людьми за пещеры сыграли главную роль в его вымирании.",
       "sources": [
         {
-          "label": "Википедия: Пещерный медведь (Wikipedia: Cave bear)",
+          "label": "Википедия: Пещерный медведь",
           "url": "https://en.wikipedia.org/wiki/Cave_bear"
         }
       ]
