@@ -6,13 +6,13 @@
       "commonName": "Ara Spixa",
       "hook": "Wymarła na wolności, potem mała reintrodukcja: wciąż nie samowystarczalna populacja Caatingi.",
       "imageAlt": "Dwie niebieskie ary Spixa siedzą na siatce woliery w ośrodku ochrony",
-      "what": "Ara Spixa to mała niebieska papuga endemiczna galeriowego lasu wzdłuż dorzecza São Francisco w Bahii w Brazylii. BirdLife / IUCN uznają ją za wymarłą na wolności. Ostatni przyjęty dziki ptak zniknął około 2000. Stada w niewoli w Niemczech, Brazylii i gdzie indziej utrzymały gatunek przy życiu. Wypuszczenia koło Curaçá zaczęły się w 2022; kilka piskląt wykluło się na wolności. Wolno latająca grupa liczyła niskie dziesiątki i wciąż zależy od dokarmiania: IUCN EW więc nadal obowiązuje.",
+      "what": "Ara Spixa to mała niebieska papuga endemiczna galeriowego lasu wzdłuż dorzecza São Francisco w Bahii w Brazylii. BirdLife i Międzynarodowa Unia Ochrony Przyrody uznają ją za wymarłą na wolności. Ostatni przyjęty dziki ptak zniknął około 2000. Stada w niewoli w Niemczech, Brazylii i gdzie indziej utrzymały gatunek przy życiu. Wypuszczenia koło Curaçá zaczęły się w 2022; kilka piskląt wykluło się na wolności. Wolno latająca grupa liczyła niskie dziesiątki i wciąż zależy od dokarmiania: kategoria wymarłej na wolności na Czerwonej liście więc nadal obowiązuje.",
       "range": "Historycznie wąski korytarz Caatingi w Bahii. Dziś: ośrodki hodowlane plus sporne stanowisko reintrodukcji w Curaçá.",
-      "story": "Odłów do handlu klatkowego i wycinanie lasu caraiba opróżniły dziką populację. Wypuszczenia 2022-24 pokazały, że gatunek znów potrafi latać i gniazdować. W 2025 wybuch cyrkowirusa i rozłam między ICMBio a partnerami hodowlanymi naraża maleńką dziką grupę. Nie nazywaj tego odzyskaną dziką populacją.",
-      "when": "IUCN: wymarła na wolności. Garść wypuszczonych ptaków, nie przywrócony gatunek.",
+      "story": "Odłów do handlu klatkowego i wycinanie lasu caraiba opróżniły dziką populację. Wypuszczenia 2022-24 pokazały, że gatunek znów potrafi latać i gniazdować. W 2025 wybuch cyrkowirusa i rozłam między brazylijskim Instytutem Ochrony Bioróżnorodności imienia Chico Mendesa a partnerami hodowlanymi naraża maleńką dziką grupę. Nie nazywaj tego odzyskaną dziką populacją.",
+      "when": "Status na Czerwonej liście: wymarła na wolności. Garść wypuszczonych ptaków, nie przywrócony gatunek.",
       "humanRole": "Handel zwierzętami domowymi i utrata siedlisk ją usunęły; niewola zachowała pulę genów; reintrodukcja jest niedokończona i krucha.",
       "sources": [],
-      "sourcesNote": "IUCN / BirdLife (Cyanopsitta spixii, EW); Vercillo et al. 2024 (Diversity) o wypuszczeniach w Curaçá; prasa 2025 o kryzysie cyrkowirusa."
+      "sourcesNote": "Międzynarodowa Unia Ochrony Przyrody i BirdLife (Cyanopsitta spixii, EW); Vercillo et al. 2024 (Diversity) o wypuszczeniach w Curaçá; prasa 2025 o kryzysie cyrkowirusa."
     },
     "woolly-mammoth": {
       "commonName": "Mamut włochaty",
@@ -32,23 +32,23 @@
         "captionExtra": "Ostatnie mamuty włochate żyły na Wyspie Wrangla na Oceanie Arktycznym jeszcze około 4000 lat temu.",
         "sources": [
           {
-            "label": "Wikipedia: mamut włochaty (Wikipedia: Woolly mammoth)",
+            "label": "Wikipedia: mamut włochaty",
             "url": "https://en.wikipedia.org/wiki/Woolly_mammoth"
           },
           {
-            "label": "Katalog wymiarów: mamut włochaty, wymiary i rysunki (Dimensions.com: Woolly Mammoth, Mammuthus primigenius, Dimensions and Drawings)",
+            "label": "Katalog wymiarów: mamut włochaty, wymiary i rysunki",
             "url": "https://www.dimensions.com/element/woolly-mammoth-mammuthus-primigenius"
           },
           {
-            "label": "Czasopismo Current Biology, Palkopoulou i współautorzy 2015: pełne genomy ujawniają oznaki spadku liczebności i zubożenia genetycznego mamuta włochatego (Current Biology, Palkopoulou and others 2015: Complete genomes reveal signatures of demographic and genetic declines in the woolly mammoth)",
+            "label": "Czasopismo Current Biology, Palkopoulou i współautorzy 2015: pełne genomy ujawniają oznaki spadku liczebności i zubożenia genetycznego mamuta włochatego",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4439331/"
           },
           {
-            "label": "Blog Zoologia czworonogów, Darren Naish 2025: wprowadzenie do mamuta włochatego (Tetrapod Zoology, Darren Naish 2025: A Woolly Mammoth Primer)",
+            "label": "Blog Zoologia czworonogów, Darren Naish 2025: wprowadzenie do mamuta włochatego",
             "url": "https://tetzoo.com/blog/2025/11/5/a-woolly-mammoth-primer"
           },
           {
-            "label": "Czasopismo Zasoby naturalne Arktyki i Subarktyki, Boeskorow 2021: rozmiary ciała mamuta włochatego z drugiej połowy późnego plejstocenu na północy Syberii Wschodniej (Arctic and Subarctic Natural Resources, Boeskorov 2021: Body size of the woolly mammoth Mammuthus primigenius of the second half of the Late Pleistocene in the north of Eastern Siberia)",
+            "label": "Czasopismo Zasoby naturalne Arktyki i Subarktyki, Boeskorow 2021: rozmiary ciała mamuta włochatego z drugiej połowy późnego plejstocenu na północy Syberii Wschodniej",
             "url": "https://cyberleninka.ru/article/n/razmery-tela-sherstistogo-mamonta-mammuthus-primigenius-blumenbach-vtoroy-poloviny-pozdnego-pleystotsena-severa-vostochnoy-sibiri"
           }
         ]
@@ -59,32 +59,32 @@
       "nameSource": "https://pl.wikipedia.org/wiki/Dront_dodo",
       "hook": "Nielotny gołąb Mauritiusa, znikły w około stulecie stałego osadnictwa europejskiego.",
       "imageAlt": "Oksfordzka gablota: szkielet dodo i pierzasta rekonstrukcja",
-      "what": "Dodo był dużym nielotnym gołębiem endemicznym Mauritiusa. IUCN: wymarły. Nie zachowało się kompletne spreparowane ciało; wiedza pochodzi z kości, nielicznych reliktów i przekazów XVII wieku.",
+      "what": "Dodo był dużym nielotnym gołębiem endemicznym Mauritiusa. Status na Czerwonej liście: wymarły. Nie zachowało się kompletne spreparowane ciało; wiedza pochodzi z kości, nielicznych reliktów i przekazów XVII wieku.",
       "range": "Tylko Mauritius. Nie miał populacji lądowej poza wyspą.",
       "story": "Holendrzy i inni przybysze polowali na dodo. Ważniejsze były świnie, szczury, psy i makaki, które jadły jaja i pisklęta, plus wyrąb lasu. Ostatnia szeroko przyjęta obserwacja to 1662; gatunek zniknął w latach 90. XVII wieku.",
       "when": "Wymarły pod koniec XVII wieku na wyspie, którą ludzie dopiero niedawno zasiedlili na stałe.",
       "humanRole": "Polowania plus ssaki zawleczone na wyspę bez wcześniejszych lądowych drapieżników.",
       "sources": [],
-      "sourcesNote": "Czerwona lista IUCN (Raphus cucullatus, EX); przeglądy dat ostatnich obserwacji.",
+      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Raphus cucullatus, EX); przeglądy dat ostatnich obserwacji.",
       "scale": {
         "heightLabel": "Wysokość na stojąco",
         "lengthLabel": "Od dzioba do końca ogona",
         "captionExtra": "Ostatnią pewną obserwację na Mauritiusie odnotowano w 1662 roku, a do 1690 roku gatunek prawdopodobnie wymarł.",
         "sources": [
           {
-            "label": "Wikipedia: dront dodo (Wikipedia: Dodo)",
+            "label": "Wikipedia: dront dodo",
             "url": "https://en.wikipedia.org/wiki/Dodo"
           },
           {
-            "label": "Muzeum Historii Naturalnej w Londynie: dodo, prawdziwe fakty o symbolu wymierania (Natural History Museum, London: The dodo bird, the real facts about this icon of extinction)",
+            "label": "Muzeum Historii Naturalnej w Londynie: dodo, prawdziwe fakty o symbolu wymierania",
             "url": "https://www.nhm.ac.uk/discover/the-dodo-bird-the-real-facts-about-this-icon-of-extinction.html"
           },
           {
-            "label": "Blog „Zoologia czworonogów”, Darren Naish: dodo za życia (Tetrapod Zoology, Darren Naish: The Dodo in Life)",
+            "label": "Blog „Zoologia czworonogów”, Darren Naish: dodo za życia",
             "url": "https://tetzoo.com/blog/2020/7/11/dodo-in-life"
           },
           {
-            "label": "Czasopismo Nature, Roberts i Solow 2003: kiedy wymarł dodo? (Nature, Roberts and Solow 2003: When did the dodo become extinct?)",
+            "label": "Czasopismo Nature, Roberts i Solow 2003: kiedy wymarł dodo?",
             "url": "https://www.nature.com/articles/426245a"
           }
         ]
@@ -94,41 +94,41 @@
       "commonName": "Gołąb wędrowny",
       "hook": "Być może najliczniejszy ptak Ameryki Północnej; ostatni osobnik w niewoli zmarł w 1914.",
       "imageAlt": "Wypchany gołąb wędrowny w muzealnej gablocie",
-      "what": "Gołąb wędrowny był długoogoniastym gołębiem lasów wschodniej Ameryki Północnej. Stada były tak wielkie, że obserwatorzy XIX wieku opisywali niebo ciemniejące na godziny. IUCN: wymarły.",
-      "range": "Kolonie lęgowe w lasach liściastych wschodnich i środkowych USA oraz południowej Kanady; zimowiska dalej na południe w tym samym regionie.",
+      "what": "Gołąb wędrowny był długoogoniastym gołębiem lasów wschodniej Ameryki Północnej. Stada były tak wielkie, że obserwatorzy XIX wieku opisywali niebo ciemniejące na godziny. Status na Czerwonej liście: wymarły.",
+      "range": "Kolonie lęgowe w lasach liściastych wschodnich i środkowych Stanów Zjednoczonych oraz południowej Kanady; zimowiska dalej na południe w tym samym regionie.",
       "story": "Szacunki rzędu wielkości dają przedzałamaniową liczebność w miliardach (często 3-5 mld; prawdziwa liczba nieznana). Polowania rynkowe i niszczenie kolonii pod koniec XIX wieku złamały gatunek, który najwyraźniej potrzebował ogromnych kolonii. Ostatnie dzikie ptaki zniknęły około 1900. Martha, ostatnia w niewoli, zmarła 1 września 1914 w zoo w Cincinnati.",
       "when": "Wymarły. Śmierć ostatniego osobnika w niewoli datowana co do dnia: 1 września 1914.",
       "humanRole": "Przemysłowe polowania i wyrąb lasu: wymarcie z winy ludzi o wyjątkowo dokładnej dacie końca.",
       "sources": [],
-      "sourcesNote": "Czerwona lista IUCN (Ectopistes migratorius, EX); zapis zoo w Cincinnati o Marcie; szacunki Schorgera i późniejsze."
+      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Ectopistes migratorius, EX); zapis zoo w Cincinnati o Marcie; szacunki Schorgera i późniejsze."
     },
     "thylacine": {
       "commonName": "Wilkowór tasmański",
       "nameSource": "https://pl.wikipedia.org/wiki/Wilkow%C3%B3r_tasma%C5%84ski",
       "hook": "Pręgowany torbacz drapieżny Tasmanii: ostatnie zwierzę w niewoli zmarło w 1936.",
       "imageAlt": "Historyczne zdjęcie dwóch wilkoworów w kamiennej zagrodzie",
-      "what": "Wilkowór, czyli tygrys tasmański, był torbaczem drapieżnym wielkości psa, o sztywnym ogonie i ciemnych pręgach. IUCN: wymarły. To nie wielki kot.",
+      "what": "Wilkowór, czyli tygrys tasmański, był torbaczem drapieżnym wielkości psa, o sztywnym ogonie i ciemnych pręgach. Status na Czerwonej liście: wymarły. To nie wielki kot.",
       "range": "Na końcu Tasmania. Wcześniej w holocenie żył też w kontynentalnej Australii i na Nowej Gwinei; tamte populacje zniknęły przed kolonialnym polowaniem na Tasmanii.",
       "story": "Po osadnictwie brytyjskim Tasmania wprowadziła premię za wilkowory, obwiniając je o straty owiec. Karczunek, zawleczone psy i być może choroba dodały presji. Ostatnie zwierzę w niewoli zmarło 7 września 1936 w zoo Beaumaris w Hobart. Późniejsze doniesienia nie dały potwierdzonego dzikiego osobnika.",
       "when": "Wymarły. Śmierć ostatniego w niewoli: 7 września 1936.",
       "humanRole": "Państwowa premia i prześladowanie jako rzekomego zabójcy owiec na już zmienionej wyspie.",
       "sources": [],
-      "sourcesNote": "Czerwona lista IUCN (Thylacinus cynocephalus, EX); zapis zoo Beaumaris, 1936.",
+      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Thylacinus cynocephalus, EX); zapis zoo Beaumaris, 1936.",
       "scale": {
         "heightLabel": "Wysokość w kłębie",
         "lengthLabel": "Od nosa do końca ogona",
         "captionExtra": "Ostatni znany wilkowór zmarł w zoo w Hobart na Tasmanii w 1936 roku, a w 1982 roku gatunek uznano za wymarły.",
         "sources": [
           {
-            "label": "Wikipedia: wilkowór tasmański (Wikipedia: Thylacine)",
+            "label": "Wikipedia: wilkowór tasmański",
             "url": "https://en.wikipedia.org/wiki/Thylacine"
           },
           {
-            "label": "„Fauna Australii”, Dixon 1989: rodzina wilkoworowatych (Fauna of Australia, Dixon 1989: Thylacinidae)",
+            "label": "„Fauna Australii”, Dixon 1989: rodzina wilkoworowatych",
             "url": "https://media.longnow.org/files/2/REVIVE/Thylacinidae_Fauna_of_Australia_Dixon_1989.pdf"
           },
           {
-            "label": "Muzeum Zoologii Uniwersytetu Michigan, internetowy katalog różnorodności zwierząt: wilkowór tasmański (University of Michigan Museum of Zoology, Animal Diversity Web: Thylacinus cynocephalus, Tasmanian wolf)",
+            "label": "Muzeum Zoologii Uniwersytetu Michigan, internetowy katalog różnorodności zwierząt: wilkowór tasmański",
             "url": "https://animaldiversity.org/accounts/Thylacinus_cynocephalus/"
           }
         ]
@@ -139,36 +139,36 @@
       "nameSource": "https://pl.wikipedia.org/wiki/Syrena_morska",
       "hook": "Opisana w 1741; wytępiona do 1768: około 27 lat po tym, jak Europejczycy ją zastali.",
       "imageAlt": "XIX-wieczna ilustracja naukowa krowy morskiej Stellera z profilu",
-      "what": "Krowa morska Stellera była ogromną, powolną syreną: krewną diugoni i manatów: pasącą się na kelpie. IUCN: wymarła. Georg Wilhelm Steller opisał ją w wyprawie Beringa w 1741.",
+      "what": "Krowa morska Stellera była ogromną, powolną syreną: krewną diugoni i manatów: pasącą się na kelpie. Status na Czerwonej liście: wymarła. Georg Wilhelm Steller opisał ją w wyprawie Beringa w 1741.",
       "range": "W chwili kontaktu z Europejczykami przetrwała tylko koło Wysp Komandorskich. Kości pokazują szerszy zasięg północnego Pacyfiku wcześniej w holocenie.",
       "story": "Ekipy futrzane zabijały zwierzęta dla mięsa, tłuszczu i skóry. Łatwo było do nich podejść. Ostatnie wzięto w 1768. Klimat i wcześniejsze polowania rdzenne mogły już ściąć zasięg; ostateczne znikanie to udokumentowany odstrzał.",
       "when": "Wymarła w 1768: jedno z najszybszych zapisanych wytępień dużego ssaka.",
       "humanRole": "Bezpośrednie polowania ekip futrzanych po 1741 skończyły gatunek już zamknięty na wyspach.",
       "sources": [],
-      "sourcesNote": "Czerwona lista IUCN (Hydrodamalis gigas, EX); opis Stellera z 1741; data ostatniego zabicia 1768.",
+      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Hydrodamalis gigas, EX); opis Stellera z 1741; data ostatniego zabicia 1768.",
       "scale": {
         "heightLabel": "Wysokość ciała",
         "lengthLabel": "Od pyska do końca ogona",
         "captionExtra": "Odkryto ją w 1741 roku, a do 1768 roku została całkowicie wytępiona.",
         "sources": [
           {
-            "label": "Katalog wymiarów: krowa morska Stellera, wymiary i rysunki (Dimensions.com: Steller's Sea Cow, Hydrodamalis gigas, Dimensions and Drawings)",
+            "label": "Katalog wymiarów: krowa morska Stellera, wymiary i rysunki",
             "url": "https://www.dimensions.com/element/stellers-sea-cow-hydrodamalis-gigas"
           },
           {
-            "label": "Wikipedia: krowa morska Stellera (Wikipedia: Steller's sea cow)",
+            "label": "Wikipedia: krowa morska Stellera",
             "url": "https://en.wikipedia.org/wiki/Steller%27s_sea_cow"
           },
           {
-            "label": "Muzeum Zoologii Uniwersytetu Michigan, internetowy katalog różnorodności zwierząt: krowa morska Stellera (University of Michigan Museum of Zoology, Animal Diversity Web: Hydrodamalis gigas, Steller's sea cow)",
+            "label": "Muzeum Zoologii Uniwersytetu Michigan, internetowy katalog różnorodności zwierząt: krowa morska Stellera",
             "url": "https://animaldiversity.org/accounts/Hydrodamalis_gigas/"
           },
           {
-            "label": "Czasopismo Biology Letters, Turvey i Risley 2006: modelowanie wymierania krowy morskiej Stellera (Biology Letters, Turvey and Risley 2006: Modelling the extinction of Steller's sea cow)",
+            "label": "Czasopismo Biology Letters, Turvey i Risley 2006: modelowanie wymierania krowy morskiej Stellera",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617197/"
           },
           {
-            "label": "Muzeum Historii Naturalnej w Londynie: krowa morska Stellera, pierwsze w historii wymarcie ssaka morskiego z rąk człowieka (Natural History Museum, London: Steller's sea cow, the first historical extinction of marine mammal at human hands)",
+            "label": "Muzeum Historii Naturalnej w Londynie: krowa morska Stellera, pierwsze w historii wymarcie ssaka morskiego z rąk człowieka",
             "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html"
           }
         ]
@@ -179,28 +179,28 @@
       "nameSource": "https://pl.wikipedia.org/wiki/Tur_le%C5%9Bny",
       "hook": "Dziki przodek bydła; ostatnie zapisane zwierzę padło w Polsce w 1627.",
       "imageAlt": "Rekonstrukcja czarnego tura z rogami zagiętymi do przodu",
-      "what": "Tur był dużym dzikim wołem i głównym przodkiem bydła domowego. IUCN: wymarły. Jego geny trwają w krowach; dzika forma nie.",
+      "what": "Tur był dużym dzikim wołem i głównym przodkiem bydła domowego. Status na Czerwonej liście: wymarły. Jego geny trwają w krowach; dzika forma nie.",
       "range": "Europa, spora część Azji i Afryka Północna w holocenie, po wejściu na ziemie wolne od lodu. W średniowieczu w Europie był już leśną i bagienną resztką.",
       "story": "Polowania i zamiana lasów i mokradeł w pola stopniowo usuwały dzikie zwierzę. Polska puszcza królewska w Jaktorowie trzymała ostatnie udokumentowane stado. Ostatnie zwierzę padło tam w 1627. Późniejsze projekty „odtwarzania tura” dają bydło o podobnym wyglądzie; to nie wrócony wymarły gatunek.",
       "when": "Wymarły, 1627, Puszcza Jaktorowska, Polska.",
       "humanRole": "Polowania i rolnictwo starły formę dziką; udomowienie zostawiło tylko genetyczne echo.",
       "sources": [],
-      "sourcesNote": "Czerwona lista IUCN (Bos primigenius, EX); polski zapis śmierci z 1627 w Jaktorowie.",
+      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Bos primigenius, EX); polski zapis śmierci z 1627 w Jaktorowie.",
       "scale": {
         "heightLabel": "Wysokość w kłębie",
         "lengthLabel": "Od nosa do końca ogona",
         "captionExtra": "Ostatnia znana krowa tura padła w Puszczy Jaktorowskiej w 1627 roku.",
         "sources": [
           {
-            "label": "Serwis o wymarłych zwierzętach: tur (The Extinctions: The Aurochs)",
+            "label": "Serwis o wymarłych zwierzętach: tur",
             "url": "https://www.theextinctions.com/articles-1/ns0atubs8qd60o16itraa69zhw7e0w"
           },
           {
-            "label": "Katalog wymiarów: tur, wymiary i rysunki (Dimensions.com: Auroch, Bos primigenius, Dimensions and Drawings)",
+            "label": "Katalog wymiarów: tur, wymiary i rysunki",
             "url": "https://www.dimensions.com/element/auroch-bos-primigenius"
           },
           {
-            "label": "Wikipedia: tur leśny (Wikipedia: Aurochs)",
+            "label": "Wikipedia: tur leśny",
             "url": "https://en.wikipedia.org/wiki/Aurochs"
           }
         ]
@@ -210,25 +210,25 @@
       "commonName": "Alka olbrzymia",
       "hook": "Nielotny ptak morski Północnego Atlantyku; ostatnią potwierdzoną parę zabito w 1844 dla kolekcjonera.",
       "imageAlt": "XIX-wieczny drzeworyt alek olbrzymich na lodowym brzegu",
-      "what": "Alka olbrzymia była dużym nielotnym alką: północnym odpowiednikiem pingwina z trybu życia, nie z pokrewieństwa. IUCN: wymarła. Gniazdowała w gęstych koloniach na nielicznych wyspach bez drapieżników.",
+      "what": "Alka olbrzymia była dużym nielotnym alką: północnym odpowiednikiem pingwina z trybu życia, nie z pokrewieństwa. Status na Czerwonej liście: wymarła. Gniazdowała w gęstych koloniach na nielicznych wyspach bez drapieżników.",
       "range": "Wybrzeża i wyspy Północnego Atlantyku, od Nowej Fundlandii i Grenlandii po Islandię, Wyspy Brytyjskie i Norwegię.",
       "story": "Ludzie brali alki na mięso, jaja i puch przez wieki. Gdy kolonie pustoszały, muzea i kolekcjonerzy płacili za skóry i jaja. Ostatnią potwierdzoną parę zabito 3 czerwca 1844 na Eldey na Islandii. Późniejszego przyjętego zapisu nie ma.",
       "when": "Wymarła. Ostatnie potwierdzone zabicie: 3 czerwca 1844, Eldey.",
       "humanRole": "Polowania na pokarm, potem na okazy, w tym na ostatnią znaną parę.",
       "sources": [],
-      "sourcesNote": "Czerwona lista IUCN (Pinguinus impennis, EX); zestawienia świadków Eldey, 1844."
+      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Pinguinus impennis, EX); zestawienia świadków Eldey, 1844."
     },
     "caribbean-monk-seal": {
       "commonName": "Foka karaibska",
       "hook": "Jedyna foka Karaibów; ostatnia potwierdzona obserwacja 1952, potem uznana za wymarłą.",
       "imageAlt": "Historyczny drzeworyt foki karaibskiej na tropikalnej plaży",
-      "what": "Foka karaibska była tropikalną foką plaż, kluczy i raf. IUCN: wymarła. To inny gatunek niż żyjące foki mniszki hawajska i śródziemnomorska.",
+      "what": "Foka karaibska była tropikalną foką plaż, kluczy i raf. Status na Czerwonej liście: wymarła. To inny gatunek niż żyjące foki mniszki hawajska i śródziemnomorska.",
       "range": "Morze Karaibskie i Zatoka Meksykańska, w tym Bahamy, Wielkie Antyle, Jukatan i Florida Keys.",
-      "story": "Od XVII wieku myśliwi topili foki na olej. Później rybacy zabijali resztę jako konkurencję. Ostatnia potwierdzona obserwacja: 1952, ławica Serranilla. NOAA uznała gatunek za wymarły w 2008; IUCN w 2013. Poszukiwania nie znalazły populacji rozrodczej.",
-      "when": "Wymarła. Ostatnia potwierdzona obserwacja 1952; formalne wpisy 2008 (NOAA) i 2013 (IUCN).",
+      "story": "Od XVII wieku myśliwi topili foki na olej. Później rybacy zabijali resztę jako konkurencję. Ostatnia potwierdzona obserwacja: 1952, ławica Serranilla. Narodowa Służba Oceaniczna i Atmosferyczna Stanów Zjednoczonych uznała gatunek za wymarły w 2008; Międzynarodowa Unia Ochrony Przyrody w 2013. Poszukiwania nie znalazły populacji rozrodczej.",
+      "when": "Wymarła. Ostatnia potwierdzona obserwacja 1952; formalne wpisy 2008 (Narodowa Służba Oceaniczna i Atmosferyczna Stanów Zjednoczonych) i 2013 (Międzynarodowa Unia Ochrony Przyrody).",
       "humanRole": "Polowania na olej i późniejsze zabijanie przy obozach rybackich: wymarcie z winy ludzi w czasach historycznych.",
       "sources": [],
-      "sourcesNote": "Czerwona lista IUCN (Neomonachus tropicalis, EX, 2013); ustalenie NOAA, 2008."
+      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Neomonachus tropicalis, EX, 2013); ustalenie Narodowej Służby Oceanicznej i Atmosferycznej Stanów Zjednoczonych, 2008."
     },
     "quagga": {
       "commonName": "Kwagga",
@@ -240,31 +240,31 @@
       "when": "Wymarła na wolności pod koniec lat 70. XIX w.; śmierć ostatniej w niewoli 12 sierpnia 1883.",
       "humanRole": "Kolonialne polowania i zamiana pastwisk: udokumentowane wymarcie podgatunku z winy ludzi.",
       "sources": [],
-      "sourcesNote": "Czerwona lista IUCN (Equus quagga; podgatunek kwaggi wymarły); zapis Artis, 1883."
+      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Equus quagga; podgatunek kwaggi wymarły); zapis Artis, 1883."
     },
     "western-black-rhinoceros": {
       "commonName": "Nosorożec czarny zachodni",
-      "hook": "Zachodnioafrykański podgatunek nosorożca czarnego, uznany przez IUCN za wymarły w 2011 po kłusownictwie.",
+      "hook": "Zachodnioafrykański podgatunek nosorożca czarnego, uznany przez Międzynarodową Unię Ochrony Przyrody za wymarły w 2011 po kłusownictwie.",
       "imageAlt": "Muzealne zdjęcie czaszki nosorożca czarnego zachodniego z profilu",
-      "what": "Nosorożec czarny zachodni był podgatunkiem Diceros bicornis longipes sawann i lasów Afryki Zachodniej i zachodnio-środkowej. IUCN uznał go za wymarły w 2011. Żyjące nosorożce czarne należą do innych podgatunków.",
+      "what": "Nosorożec czarny zachodni był podgatunkiem Diceros bicornis longipes sawann i lasów Afryki Zachodniej i zachodnio-środkowej. Międzynarodowa Unia Ochrony Przyrody uznała go za wymarły w 2011. Żyjące nosorożce czarne należą do innych podgatunków.",
       "range": "Historycznie od Nigerii i Kamerunu po Czad i Republikę Środkowoafrykańską. Pod koniec XX wieku możliwa resztka została tylko w północnym Kamerunie.",
-      "story": "Kłusownictwo rogu, nie klimat epoki lodowej, skończyło ten podgatunek. Badania z lat 2000. nie znalazły żywych zwierząt; ostatnie przyjęte obserwacje to połowa lat 2000. Ocena IUCN z 2011 to formalny wpis EX. Zdjęć żywych longipes jest mało; muzealne czaszki są jasnym zapisem.",
-      "when": "IUCN: wymarły, 2011. Ostatnie przyjęte zapisy dzikie: połowa lat 2000., północny Kamerun.",
+      "story": "Kłusownictwo rogu, nie klimat epoki lodowej, skończyło ten podgatunek. Badania z lat 2000. nie znalazły żywych zwierząt; ostatnie przyjęte obserwacje to połowa lat 2000. Ocena Międzynarodowej Unii Ochrony Przyrody z 2011 to formalny wpis jako gatunek wymarły. Zdjęć żywych longipes jest mało; muzealne czaszki są jasnym zapisem.",
+      "when": "Status na Czerwonej liście: wymarły, 2011. Ostatnie przyjęte zapisy dzikie: połowa lat 2000., północny Kamerun.",
       "humanRole": "Handel rogiem: wymarcie podgatunku już w XXI wieku.",
       "sources": [],
-      "sourcesNote": "Czerwona lista IUCN (Diceros bicornis longipes, EX, 2011)."
+      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Diceros bicornis longipes, EX, 2011)."
     },
     "baiji": {
       "commonName": "Baiji",
-      "hook": "Delfin Jangcy: brak potwierdzonej obserwacji od 2002; IUCN wciąż pisze „prawdopodobnie wymarły”.",
+      "hook": "Delfin Jangcy: brak potwierdzonej obserwacji od 2002; Międzynarodowa Unia Ochrony Przyrody wciąż pisze „prawdopodobnie wymarły”.",
       "imageAlt": "Ilustracja naukowa baiji, długodziobego delfina rzecznego, na ciemnym tle",
-      "what": "Baiji był długodziobym delfinem słodkowodnym Jangcy. Zasięgowy spis z 2006 nie znalazł nikogo i gatunek jest szeroko traktowany jako funkcjonalnie wymarły. IUCN wciąż daje CR (prawdopodobnie wymarły), nie formalne EX, bo ostatniego osobnika nie da się wykluczyć pewnie.",
+      "what": "Baiji był długodziobym delfinem słodkowodnym Jangcy. Zasięgowy spis z 2006 nie znalazł nikogo i gatunek jest szeroko traktowany jako funkcjonalnie wymarły. Międzynarodowa Unia Ochrony Przyrody wciąż daje CR (prawdopodobnie wymarły), nie formalne EX, bo ostatniego osobnika nie da się wykluczyć pewnie.",
       "range": "Środkowa i dolna Jangcy, Chiny. Nie wychodził w morze.",
-      "story": "Rybołówstwo na haki, zderzenia ze statkami, tamy i zanieczyszczenie zabrały cichą wodę. Ostatnia potwierdzona obserwacja: 2002. Wyprawa 2006 jest główną podstawą, by uznać gatunek za nieobecny. Ta karta jest w Wymarłych, bo zwierzęcia nie ma w rzece; kod IUCN jest ostrożniejszy.",
-      "when": "Ostatnie potwierdzenie 2002. Funkcjonalnie wymarły po spisie 2006; IUCN CR (prawdopodobnie wymarły).",
+      "story": "Rybołówstwo na haki, zderzenia ze statkami, tamy i zanieczyszczenie zabrały cichą wodę. Ostatnia potwierdzona obserwacja: 2002. Wyprawa 2006 jest główną podstawą, by uznać gatunek za nieobecny. Ta karta jest w Wymarłych, bo zwierzęcia nie ma w rzece; kategoria na Czerwonej liście jest ostrożniejsza.",
+      "when": "Ostatnie potwierdzenie 2002. Funkcjonalnie wymarły po spisie 2006; na Czerwonej liście CR (prawdopodobnie wymarły).",
       "humanRole": "Przemysłowe użycie Jangcy: przyłów, ruch i tamy: nie zostawiło miejsca dla delfina rzecznego.",
       "sources": [],
-      "sourcesNote": "Czerwona lista IUCN (Lipotes vexillifer, CR possibly extinct); spis Turvey et al., 2006."
+      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Lipotes vexillifer, CR, prawdopodobnie wymarły); spis Turvey et al., 2006."
     },
     "moa": {
       "commonName": "Moa olbrzymia z Wyspy Południowej",
@@ -282,16 +282,16 @@
         "lengthLabel": "Od dzioba do końca ogona",
         "captionExtra": "Ten ptak został wytępiony przez polowania pierwszych mieszkańców Nowej Zelandii.",
         "estimate": {
-          "label": "Scott Hartman, rekonstrukcja szkieletu moa olbrzymiej z Wyspy Południowej (Scott Hartman, Skeletal Drawing: Dinornis robustus)",
+          "label": "Scott Hartman, rekonstrukcja szkieletu moa olbrzymiej z Wyspy Południowej",
           "url": "https://www.skeletaldrawing.com/theropods/dinornis-robustus/"
         },
         "sources": [
           {
-            "label": "Ptaki Nowej Zelandii w internecie: moa olbrzymia z Wyspy Południowej (New Zealand Birds Online: South Island giant moa)",
+            "label": "Ptaki Nowej Zelandii w internecie: moa olbrzymia z Wyspy Południowej",
             "url": "https://www.nzbirdsonline.org.nz/species/south-island-giant-moa"
           },
           {
-            "label": "Scott Hartman, rekonstrukcja szkieletu moa olbrzymiej z Wyspy Południowej (Scott Hartman, Skeletal Drawing: Dinornis robustus)",
+            "label": "Scott Hartman, rekonstrukcja szkieletu moa olbrzymiej z Wyspy Południowej",
             "url": "https://www.skeletaldrawing.com/theropods/dinornis-robustus/"
           }
         ]
@@ -367,7 +367,7 @@
       "when": "Wymarły około XV wieku, wraz z moa.",
       "humanRole": "Wymarcie ofiary po polowaniach ludzi plus pewne bezpośrednie zabijanie: jasny łańcuch wyspowy, nie zdarzenie klimatyczne.",
       "sources": [],
-      "sourcesNote": "Holdaway i późniejsze chronologie wymarcia moa; Bunce i in. 2005 (stare DNA); NZ Birds Online."
+      "sourcesNote": "Holdaway i późniejsze chronologie wymarcia moa; Bunce i in. 2005 (stare DNA); serwis „Ptaki Nowej Zelandii online”."
     },
     "elephant-bird": {
       "commonName": "Ptak słoniowy",
@@ -379,92 +379,92 @@
       "when": "Wymarłe około 1000-1200 n.e., po zasiedleniu przez ludzi: nie głęboka starożytność.",
       "humanRole": "Polowania i zbieranie jaj na wyspie, której olbrzymie ptaki nie znały ludzkich drapieżników.",
       "sources": [],
-      "sourcesNote": "Czerwona lista IUCN (Aepyornis maximus, EX); syntezy datowań skorup i kości (Hansford, Crowley i później)."
+      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Aepyornis maximus, EX); syntezy datowań skorup i kości (Hansford, Crowley i później)."
     },
     "carolina-parakeet": {
       "commonName": "Konura karolińska",
       "hook": "Jedyna papuga wschodnich Stanów Zjednoczonych; ostatni ptak w niewoli umarł w 1918 w tym samym zoo co ostatni gołąb wędrowny.",
       "imageAlt": "Wypchana konura karolińska: zielone ciało i pomarańczowo-żółta głowa",
-      "what": "Konura karolińska była małą, stadną papugą lasów i łęgów wschodniej Ameryki Północnej. IUCN: wymarła. Jadła nasiona i owoce sadów, gniazdowała w dziuplach.",
-      "range": "Od dolin Ohio i Missisipi po Florydę i Zatokę Meksykańską. Najbardziej na północ wysunięta dzika papuga USA.",
+      "what": "Konura karolińska była małą, stadną papugą lasów i łęgów wschodniej Ameryki Północnej. Status na Czerwonej liście: wymarła. Jadła nasiona i owoce sadów, gniazdowała w dziuplach.",
+      "range": "Od dolin Ohio i Missisipi po Florydę i Zatokę Meksykańską. Najbardziej na północ wysunięta dzika papuga Stanów Zjednoczonych.",
       "story": "Karczunek lasu i odstrzał jako szkodnika sadów zniszczyły stada w XIX wieku. Ostatnie szeroko przyjęte dzikie ptaki zniknęły na początku XX wieku. Incas, ostatni w niewoli, umarł 21 lutego 1918 w zoo w Cincinnati: cztery lata po Marcie, ostatnim gołębiu wędrownym, w tym samym budynku. Choroba od drobiu bywa wskazywana jako przyczyna dodatkowa.",
       "when": "Wymarła. Śmierć ostatniego w niewoli: 21 lutego 1918.",
       "humanRole": "Utrata siedlisk i prześladowanie jako szkodnika: udokumentowane historyczne wymarcie.",
       "sources": [],
-      "sourcesNote": "Czerwona lista IUCN (Conuropsis carolinensis, EX); zapis zoo w Cincinnati o Incasie."
+      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Conuropsis carolinensis, EX); zapis zoo w Cincinnati o Incasie."
     },
     "falkland-islands-wolf": {
       "commonName": "Wilk falklandzki",
       "hook": "Jedyny rodzimy lądowy ssak Falklandów; widział go Darwin, osadnicy dobili go w 1876.",
       "imageAlt": "Wypchany wilk falklandzki, lisowaty psowaty z gęstą brązową sierścią",
-      "what": "Wilk falklandzki, warrah (Dusicyon australis), był psowatym wielkości lisa, unikatowym dla Falklandów. IUCN: wymarły. To nie prawdziwy wilk; najbliżsi krewni to lisy południowoamerykańskie. Jedyny znany rodzimy lądowy ssak wysp.",
+      "what": "Wilk falklandzki, warrah (Dusicyon australis), był psowatym wielkości lisa, unikatowym dla Falklandów. Status na Czerwonej liście: wymarły. To nie prawdziwy wilk; najbliżsi krewni to lisy południowoamerykańskie. Jedyny znany rodzimy lądowy ssak wysp.",
       "range": "Tylko Falkland Wschodni i Zachodni. Na kontynencie Ameryki Południowej w czasach historycznych nie występował.",
       "story": "Karol Darwin, odwiedzając w 1834, napisał, że ufność zwierzęcia spowoduje jego zagładę. Osadnicy strzelali i truli je dla futra i jako rzekome zagrożenie dla owiec. Ostatnie zapisane zwierzę zabito w 1876 w Shallow Bay na Falklandzie Zachodnim. Introdukowany zamiennik niszy nie istnieje.",
       "when": "Wymarły w 1876.",
       "humanRole": "Kolonialne polowania i trucie: jasne, datowane wymarcie wyspowe.",
       "sources": [],
-      "sourcesNote": "Czerwona lista IUCN (Dusicyon australis, EX); relacja Darwina z 1834; zapis ostatniego zabicia 1876."
+      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Dusicyon australis, EX); relacja Darwina z 1834; zapis ostatniego zabicia 1876."
     },
     "bluebuck": {
       "commonName": "Antylopowiec modry",
       "nameSource": "https://pl.wikipedia.org/wiki/Antylopowiec_modry",
       "hook": "Pierwszy duży afrykański ssak wytępiony w czasach historycznych: zniknął z Przylądka około 1800.",
       "imageAlt": "Wypchana antylopa błękitna, szarobrązowa, z długimi żebrowanymi rogami, w muzeum",
-      "what": "Antylopa błękitna, blaubok (Hippotragus leucophaeus), była krewną antylopy końskiej i czarnej, ograniczoną do południowo-zachodniego Przylądka. IUCN: wymarła. Niebieskawy połysk sierści dał nazwę; zachowało się niewiele skór.",
+      "what": "Antylopa błękitna, blaubok (Hippotragus leucophaeus), była krewną antylopy końskiej i czarnej, ograniczoną do południowo-zachodniego Przylądka. Status na Czerwonej liście: wymarła. Niebieskawy połysk sierści dał nazwę; zachowało się niewiele skór.",
       "range": "Wąski pas Regionu Kwitnącego Przylądka, RPA. Już przy kontakcie z Europejczykami zasięg był mały.",
       "story": "Holenderscy i późniejsi osadnicy polowali na nią i zamieniali pastwiska na bydło. Ostatnie zwierzęta wzięto około 1799-1800. Zwykle nazywa się ją pierwszym dużym afrykańskim ssakiem doprowadzonym do wymarcia przez kolonialne polowania. Polowania przedkolonialne i z natury mały zasięg pewnie przyspieszyły koniec; udokumentowany ostatni krok to nadmierne polowania osadników.",
       "when": "Wymarła około 1800.",
       "humanRole": "Kolonialne polowania i zamiana pastwisk u gatunku już ściśniętego do małego zasięgu na Przylądku.",
       "sources": [],
-      "sourcesNote": "Czerwona lista IUCN (Hippotragus leucophaeus, EX); Lichtenstein i późniejsze zestawienia; południowoafrykańskie oceny ssaków."
+      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Hippotragus leucophaeus, EX); Lichtenstein i późniejsze zestawienia; południowoafrykańskie oceny ssaków."
     },
     "pyrenean-ibex": {
       "commonName": "Koziorożec pirenejski",
       "hook": "Pirenejski podgatunek koziorożca iberyjskiego; ostatnia dzika samica padła w 2000. Klon z 2003 przeżył minuty.",
       "imageAlt": "Wypchany koziorożec pirenejski w profilu na białym tle",
-      "what": "Koziorożec pirenejski, bucardo (Capra pyrenaica pyrenaica), był podgatunkiem koziorożca iberyjskiego. IUCN traktuje podgatunek jako wymarły. Inne podgatunki żyją w Hiszpanii. To nie koziorożec alpejski (Capra ibex).",
+      "what": "Koziorożec pirenejski, bucardo (Capra pyrenaica pyrenaica), był podgatunkiem koziorożca iberyjskiego. Międzynarodowa Unia Ochrony Przyrody traktuje podgatunek jako wymarły. Inne podgatunki żyją w Hiszpanii. To nie koziorożec alpejski (Capra ibex).",
       "range": "Pireneje Hiszpanii i Francji, historycznie także sąsiednie pasma. Pod koniec XX wieku garstka zostawała w Ordesie, Hiszpania.",
       "story": "Wieki polowań zbiły bucardo do maleńkiej izolowanej grupy. Ostatniego dzikiego osobnika, samicę Celię, znaleziono martwą 6 stycznia 2000. W 2003 urodził się sklonowany koźlę i padł w ciągu minut: pierwszy wymarły takson krótko przywrócony, potem znów stracony. Żyjący koziorożec iberyjski to inny podgatunek, nie wskrzeszenie.",
       "when": "Wymarły na wolności w 2000. Klon z 2003 nie przeżył.",
       "humanRole": "Długa presja łowiecka, potem populacja zbyt mała, by się odbudować: datowane wymarcie podgatunku.",
       "sources": [],
-      "sourcesNote": "Czerwona lista IUCN (Capra pyrenaica pyrenaica, EX, 2008); zapis Ordesy o Celii, 2000; Folch i in. 2009 o klonowaniu."
+      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Capra pyrenaica pyrenaica, EX, 2008); zapis Ordesy o Celii, 2000; Folch i in. 2009 o klonowaniu."
     },
     "japanese-sea-lion": {
       "commonName": "Lew morski japoński",
       "hook": "Wytępiony w Morzu Japońskim; ostatnią wiarygodną kolonię policzono w latach 50. XX wieku.",
       "imageAlt": "Fotografia z 1934: lwy morskie japońskie na skale przy Takeshimie",
-      "what": "Lew morski japoński (Zalophus japonicus) był uszatym płetwonogiem północno-zachodniego Pacyfiku, niegdyś traktowanym jako podgatunek kalifornijskiego. IUCN: wymarły. Dorosłe samce to duże, ciemne zwierzęta skalistych legowisk.",
+      "what": "Lew morski japoński (Zalophus japonicus) był uszatym płetwonogiem północno-zachodniego Pacyfiku, niegdyś traktowanym jako podgatunek kalifornijskiego. Status na Czerwonej liście: wymarły. Dorosłe samce to duże, ciemne zwierzęta skalistych legowisk.",
       "range": "Wybrzeża archipelagu japońskiego, Półwyspu Koreańskiego i pobliskich wysp, w tym Takeshimy/Dokdo (Skały Liancourt).",
-      "story": "Komercyjne polowania na olej, skóry i wąsy ścięły odłowy z tysięcy rocznie około 1900 do kilkudziesięciu w latach 30. Zwiad w latach 50. znalazł tylko około 50-60 zwierząt na Takeshimie. Schwytanie z 1974 u Hokkaido często podaje się jako ostatni zapis i bywa kwestionowane (możliwa pomyłka oznaczenia). Późniejszych niepotwierdzonych obserwacji nie przyjęto. IUCN ocenia gatunek jako wymarły.",
+      "story": "Komercyjne polowania na olej, skóry i wąsy ścięły odłowy z tysięcy rocznie około 1900 do kilkudziesięciu w latach 30. Zwiad w latach 50. znalazł tylko około 50-60 zwierząt na Takeshimie. Schwytanie z 1974 u Hokkaido często podaje się jako ostatni zapis i bywa kwestionowane (możliwa pomyłka oznaczenia). Późniejszych niepotwierdzonych obserwacji nie przyjęto. Międzynarodowa Unia Ochrony Przyrody ocenia gatunek jako wymarły.",
       "when": "Wymarły. Ostatnia szeroko przyjęta kolonia: lata 50. Możliwy ostatni zapis: 1974.",
       "humanRole": "Przemysłowe polowania: wymarcie ssaka morskiego już w XX wieku.",
       "sources": [],
-      "sourcesNote": "Czerwona lista IUCN (Zalophus japonicus, EX); japońska statystyka odłowów; liczenia Takeshimy z lat 50."
+      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Zalophus japonicus, EX); japońska statystyka odłowów; liczenia Takeshimy z lat 50."
     },
     "kauai-oo": {
       "commonName": "Oo z Kauaʻi",
       "hook": "Ostatni hawajski miodojad; samotnego samca nagrano śpiewającego w 1987: odpowiedzi nie było.",
       "imageAlt": "Okaz muzealny oo z Kauaʻi, ciemnego miodojada z żółtymi „spodniami”",
-      "what": "Oo z Kauaʻi (Moho braccatus) był leśnym miodojadem endemicznym dla Kauaʻi i ostatnim gatunkiem rodziny Mohoidae: zniknęła cała rodzina śpiewających. IUCN: wymarły. To nie hawajska kwiatówka.",
+      "what": "Oo z Kauaʻi (Moho braccatus) był leśnym miodojadem endemicznym dla Kauaʻi i ostatnim gatunkiem rodziny Mohoidae: zniknęła cała rodzina śpiewających. Status na Czerwonej liście: wymarły. To nie hawajska kwiatówka.",
       "range": "Tylko Kauaʻi: niegdyś w całym rodzimym lesie, potem tylko płaskowyż Alakaʻi.",
-      "story": "Szczury polinezyjskie, potem koty, świnie i zwłaszcza komary z malarią i ospą ptasią plus wyrąb opróżniły niziny. Ostatnia potwierdzona obserwacja: 1985; ostatnie nagranie: samiec w 1987. Zwiady do 2000 nie znalazły nikogo. U.S. Fish and Wildlife Service uznała gatunek za wymarły i zdjęła z ochrony w 2023.",
-      "when": "Wymarły. Ostatnie nagranie 1987; IUCN EX; zdjęcie z ESA w 2023.",
+      "story": "Szczury polinezyjskie, potem koty, świnie i zwłaszcza komary z malarią i ospą ptasią plus wyrąb opróżniły niziny. Ostatnia potwierdzona obserwacja: 1985; ostatnie nagranie: samiec w 1987. Zwiady do 2000 nie znalazły nikogo. Służba Ryb i Dzikiej Przyrody Stanów Zjednoczonych uznała gatunek za wymarły i zdjęła z ochrony w 2023.",
+      "when": "Wymarły. Ostatnie nagranie 1987; na Czerwonej liście wymarły; w 2023 skreślony z wykazu według amerykańskiej ustawy o zagrożonych gatunkach.",
       "humanRole": "Wprowadzeni drapieżnicy i choroby przenoszone przez komary w już pociętym lesie.",
       "sources": [],
-      "sourcesNote": "Czerwona lista IUCN (Moho braccatus, EX); zdjęcie z ESA, USFWS, 2023; zapis zwiadu Alakaʻi, 1987."
+      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Moho braccatus, EX); skreślenie z wykazu według amerykańskiej ustawy o zagrożonych gatunkach, Służba Ryb i Dzikiej Przyrody Stanów Zjednoczonych, 2023; zapis zwiadu Alakaʻi, 1987."
     },
     "bramble-cay-melomys": {
       "commonName": "Melomys z Bramble Cay",
       "hook": "Gryzoń jednej maleńkiej koralowej wysepki: pierwsze wymarcie ssaka szeroko przypisane klimatowi zmienionemu przez ludzi.",
       "imageAlt": "Melomys z Bramble Cay na sukulentach i koralowym piasku",
-      "what": "Melomys rubicola żył tylko na Bramble Cay, koralowej wysepce około czterech hektarów w Cieśninie Torresa, Australia. IUCN: wymarły. Jadł rośliny zielne na wysepce kilka metrów nad morzem.",
+      "what": "Melomys rubicola żył tylko na Bramble Cay, koralowej wysepce około czterech hektarów w Cieśninie Torresa, Australia. Status na Czerwonej liście: wymarły. Jadł rośliny zielne na wysepce kilka metrów nad morzem.",
       "range": "Tylko Bramble Cay. Na innych wyspach populacji nie było.",
       "story": "Ostatnie potwierdzone zwierzę widziano w 2009. Dokładne poszukiwania w 2014 nie znalazły nikogo; Queensland uznał gatunek za wymarły w 2016. Powtarzające się zalewy i wezbrania sztormowe zdarły roślinność: pokarm i osłonę. Badacze (Woinarski, Waller i inni) wskazali antropogeniczny wzrost poziomu morza jako główną przyczynę: pierwsze wymarcie ssaka szeroko przypisane zmianie klimatu. Uczciwość wymaga też drugiego faktu: gatunek zamknięty na jednej zalewanej wysepce był już skrajnie wrażliwy.",
-      "when": "Wymarły. Ostatnie widzenie 2009; formalne statusy 2016 (Queensland) i EX w IUCN.",
+      "when": "Wymarły. Ostatnie widzenie 2009; formalne statusy 2016 (Queensland) i wymarły na Czerwonej liście.",
       "humanRole": "Klimatyczna utrata maleńkiego wyspowego siedliska: nie polowania. Mały zasięg uczynił cios klimatyczny śmiertelnym.",
       "sources": [],
-      "sourcesNote": "Czerwona lista IUCN (Melomys rubicola, EX); raport GBRMPA/Queensland 2016; analizy Woinarskiego i Wallera."
+      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Melomys rubicola, EX); raport Zarządu Parku Morskiego Wielkiej Rafy Koralowej i stanu Queensland 2016; analizy Woinarskiego i Wallera."
     },
     "huia": {
       "commonName": "Kurobród różnodzioby",
@@ -477,11 +477,11 @@
       "humanRole": "Wytępiły ją zawleczone drapieżniki, a w mniejszym stopniu polowania dla skórek i piór.",
       "sources": [
         {
-          "label": "Serwis «Ptaki Nowej Zelandii online»: Huja (New Zealand Birds Online: Huia)",
+          "label": "Serwis «Ptaki Nowej Zelandii online»: Huja",
           "url": "https://www.nzbirdsonline.org.nz/species/huia"
         },
         {
-          "label": "Wikipedia: Huja (Wikipedia: Huia)",
+          "label": "Wikipedia: Huja",
           "url": "https://en.wikipedia.org/wiki/Huia"
         }
       ]
@@ -497,7 +497,7 @@
       "humanRole": "Wytępiły ją zbieractwo okazów, zmiany w użytkowaniu ziemi oraz zawleczone koty i gronostaje.",
       "sources": [
         {
-          "label": "Wikipedia: Sowa śmieszka (Wikipedia: Laughing owl)",
+          "label": "Wikipedia: Sowa śmieszka",
           "url": "https://en.wikipedia.org/wiki/Laughing_owl"
         }
       ]
@@ -513,7 +513,7 @@
       "humanRole": "Wytępili go ludzie oraz zwierzęta, które przywieźli na wyspę.",
       "sources": [
         {
-          "label": "Wikipedia: Dront samotny (Wikipedia: Rodrigues solitaire)",
+          "label": "Wikipedia: Dront samotny",
           "url": "https://en.wikipedia.org/wiki/Rodrigues_solitaire"
         }
       ]
@@ -529,7 +529,7 @@
       "humanRole": "Wytępiły ją polowania, handel ptakami i niszczenie lasów.",
       "sources": [
         {
-          "label": "Wikipedia: Ara kubańska (Wikipedia: Cuban macaw)",
+          "label": "Wikipedia: Ara kubańska",
           "url": "https://en.wikipedia.org/wiki/Cuban_macaw"
         }
       ]
@@ -545,7 +545,7 @@
       "humanRole": "Wytępiły go polowania ludzi i zawleczone zwierzęta.",
       "sources": [
         {
-          "label": "Wikipedia: Chruściel maurytyjski (Wikipedia: Red rail)",
+          "label": "Wikipedia: Chruściel maurytyjski",
           "url": "https://en.wikipedia.org/wiki/Red_rail"
         }
       ]
@@ -561,7 +561,7 @@
       "humanRole": "Wytępiły ją utrata lasów, zawleczone komary i drapieżniki oraz masowe polowania dla piór.",
       "sources": [
         {
-          "label": "Wikipedia: Mamo hawajska (Wikipedia: Hawaii mamo)",
+          "label": "Wikipedia: Mamo hawajska",
           "url": "https://en.wikipedia.org/wiki/Hawaii_mamo"
         }
       ]
@@ -577,7 +577,7 @@
       "humanRole": "Wytępiły ją niszczenie siedlisk, polowania dla sportu i futra oraz zawleczone lisy.",
       "sources": [
         {
-          "label": "Wikipedia: Walabia Greya (Wikipedia: Toolache wallaby)",
+          "label": "Wikipedia: Walabia Greya",
           "url": "https://en.wikipedia.org/wiki/Toolache_wallaby"
         }
       ]
@@ -593,7 +593,7 @@
       "humanRole": "Wytępiły go zapora, która zablokowała wędrówkę na tarło, oraz przełowienie.",
       "sources": [
         {
-          "label": "Wikipedia: Wiosłonos chiński (Wikipedia: Chinese paddlefish)",
+          "label": "Wikipedia: Wiosłonos chiński",
           "url": "https://en.wikipedia.org/wiki/Chinese_paddlefish"
         }
       ]
@@ -609,7 +609,7 @@
       "humanRole": "Wytępiły go ryby wpuszczone dla wędkarzy, wycinanie trzcin i zabudowa brzegów.",
       "sources": [
         {
-          "label": "Wikipedia: Perkoz olbrzymi (Wikipedia: Atitlán grebe)",
+          "label": "Wikipedia: Perkoz olbrzymi",
           "url": "https://en.wikipedia.org/wiki/Atitl%C3%A1n_grebe"
         }
       ]
@@ -625,7 +625,7 @@
       "humanRole": "Wytępiły go koty sprowadzone przez ludzi.",
       "sources": [
         {
-          "label": "Wikipedia: Gołąb czubaty z Choiseul (Wikipedia: Choiseul pigeon)",
+          "label": "Wikipedia: Gołąb czubaty z Choiseul",
           "url": "https://en.wikipedia.org/wiki/Choiseul_pigeon"
         }
       ]
@@ -641,7 +641,7 @@
       "humanRole": "Wytępiły go prawdopodobnie polowania żeglarzy odwiedzających wyspę.",
       "sources": [
         {
-          "label": "Wikipedia: Modrzyk biały (Wikipedia: White swamphen)",
+          "label": "Wikipedia: Modrzyk biały",
           "url": "https://en.wikipedia.org/wiki/White_swamphen"
         }
       ]
@@ -657,7 +657,7 @@
       "humanRole": "Wytępiły go niszczenie bagien, sieci rybackie i zawleczona ryba.",
       "sources": [
         {
-          "label": "Wikipedia: Perkozek madagaskarski (Wikipedia: Alaotra grebe)",
+          "label": "Wikipedia: Perkozek madagaskarski",
           "url": "https://en.wikipedia.org/wiki/Alaotra_grebe"
         }
       ]
@@ -673,7 +673,7 @@
       "humanRole": "Wytępiły go zawleczone lisy i koty oraz szkody wyrządzone przez sprowadzony inwentarz.",
       "sources": [
         {
-          "label": "Wikipedia: Bandik świnionogi (Wikipedia: Southern pig-footed bandicoot)",
+          "label": "Wikipedia: Bandik świnionogi",
           "url": "https://en.wikipedia.org/wiki/Southern_pig-footed_bandicoot"
         }
       ]
@@ -689,7 +689,7 @@
       "humanRole": "Jego upadek wiąże się ze zmianą pożarów buszu i z zawleczonymi kotami.",
       "sources": [
         {
-          "label": "Wikipedia: Kanguroszczur szerokolicy (Wikipedia: Broad-faced potoroo)",
+          "label": "Wikipedia: Kanguroszczur szerokolicy",
           "url": "https://en.wikipedia.org/wiki/Broad-faced_potoroo"
         }
       ]
@@ -705,7 +705,7 @@
       "humanRole": "Wytępiły ją zawleczone pstrągi, które ją zjadały i zabierały jej pokarm, a także połowy i zniszczone rzeki.",
       "sources": [
         {
-          "label": "Wikipedia: Prototroctes oxyrhynchus (Wikipedia: New Zealand grayling)",
+          "label": "Wikipedia: Prototroctes oxyrhynchus",
           "url": "https://en.wikipedia.org/wiki/New_Zealand_grayling"
         }
       ]
@@ -721,7 +721,7 @@
       "humanRole": "Orka, nawadnianie i deptanie przez bydło w dolinach lęgowych zniszczyły jej jaja.",
       "sources": [
         {
-          "label": "Wikipedia: Melanoplus spretus (Wikipedia: Rocky Mountain locust)",
+          "label": "Wikipedia: Melanoplus spretus",
           "url": "https://en.wikipedia.org/wiki/Rocky_Mountain_locust"
         }
       ]
@@ -737,7 +737,7 @@
       "humanRole": "Wytępiły go wycinka lasów, polowania i zawleczone makaki.",
       "sources": [
         {
-          "label": "Wikipedia: Koralczyk maurytyjski (Wikipedia: Mauritius blue pigeon)",
+          "label": "Wikipedia: Koralczyk maurytyjski",
           "url": "https://en.wikipedia.org/wiki/Mauritius_blue_pigeon"
         }
       ]
@@ -753,7 +753,7 @@
       "humanRole": "Jego wymarcie przypisuje się polowaniom ludzi, którym sprzyjały jego powolność i wolne rozmnażanie.",
       "sources": [
         {
-          "label": "Wikipedia: Palaeopropithecus ingens (Wikipedia: Palaeopropithecus)",
+          "label": "Wikipedia: Palaeopropithecus ingens",
           "url": "https://en.wikipedia.org/wiki/Palaeopropithecus"
         }
       ]
@@ -769,11 +769,11 @@
       "humanRole": "Jego wymarcie wiąże się z polowaniami pierwszych Amerykanów obok zmiany klimatu pod koniec epoki lodowej.",
       "sources": [
         {
-          "label": "Wikipedia: Mastodont amerykański (Wikipedia: Mastodon)",
+          "label": "Wikipedia: Mastodont amerykański",
           "url": "https://en.wikipedia.org/wiki/Mastodon"
         },
         {
-          "label": "Faith i Surovell, 2009, Materiały Narodowej Akademii Nauk Stanów Zjednoczonych: Mastodont amerykański (Faith and Surovell 2009, Proceedings of the National Academy of Sciences)",
+          "label": "Faith i Surovell, 2009, Materiały Narodowej Akademii Nauk Stanów Zjednoczonych: Mastodont amerykański",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2791611/"
         }
       ]
@@ -789,7 +789,7 @@
       "humanRole": "Uważa się, że polowania i rywalizacja z ludźmi o jaskinie odegrały główną rolę w jego wymarciu.",
       "sources": [
         {
-          "label": "Wikipedia: Niedźwiedź jaskiniowy (Wikipedia: Cave bear)",
+          "label": "Wikipedia: Niedźwiedź jaskiniowy",
           "url": "https://en.wikipedia.org/wiki/Cave_bear"
         }
       ]

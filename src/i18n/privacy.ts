@@ -18,9 +18,9 @@ export type PrivacyPage = {
 const pages: Record<Locale, PrivacyPage> = {
   "en": {
     "metaTitle": "Privacy: Fix Planet",
-    "metaDescription": "Fix Planet has no accounts, forms, comments or newsletter. It sets no advertising or tracking cookies. To show you the pages, some services see your device's IP address: Cloudflare, which hosts the site, Google, which supplies the fonts, and on map pages the map and data services listed below. Content from other services, such as videos, loads only after you press its button.",
+    "metaDescription": "Fix Planet has no accounts, forms, comments or newsletter. It sets no advertising or tracking cookies. To show you the pages, some services see your device's IP address: Cloudflare, which hosts the site, and on map pages the map and data services listed below. Content from other services, such as videos, loads only after you press its button.",
     "title": "Privacy",
-    "updated": "Last updated: 11 October 2026",
+    "updated": "Last updated: 29 November 2026",
     "sections": [
       {
         "heading": "Who runs this site",
@@ -39,7 +39,7 @@ const pages: Record<Locale, PrivacyPage> = {
         "heading": "In short",
         "paragraphs": [
           [
-            "Fix Planet has no accounts, forms, comments or newsletter. It sets no advertising or tracking cookies. To show you the pages, some services see your device's IP address: Cloudflare, which hosts the site, Google, which supplies the fonts, and on map pages the map and data services listed below. Content from other services, such as videos, loads only after you press its button."
+            "Fix Planet has no accounts, forms, comments or newsletter. It sets no advertising or tracking cookies. To show you the pages, some services see your device's IP address: Cloudflare, which hosts the site, and on map pages the map and data services listed below. Content from other services, such as videos, loads only after you press its button."
           ]
         ]
       },
@@ -89,12 +89,7 @@ const pages: Record<Locale, PrivacyPage> = {
         "heading": "Fonts",
         "paragraphs": [
           [
-            "The site's fonts come from Google's font service. To show them, your browser contacts Google's font servers, which receive your device's IP address, the address of the requested font, details of your browser and the address of this site. Google states that its font service sets no cookies and does not use this information to build profiles or for advertising. The details are in the ",
-            {
-              "text": "Google privacy policy",
-              "href": "https://policies.google.com/privacy"
-            },
-            "."
+            "The site's fonts, Inter and Oswald, are stored on this site. Your browser loads them from the same servers as the pages, not from Google or any other font service, so no font service receives your device's IP address."
           ]
         ]
       },
@@ -191,9 +186,9 @@ const pages: Record<Locale, PrivacyPage> = {
   },
   "ru": {
     "metaTitle": "Конфиденциальность: Fix Planet",
-    "metaDescription": "На Fix Planet нет учётных записей, форм, комментариев и рассылки. Сайт не ставит рекламных и отслеживающих файлов куки. Чтобы показать страницы, некоторые службы видят сетевой адрес вашего устройства: Cloudflare, где размещён сайт, Google, который отдаёт шрифты, а на страницах с картами ещё картографические службы и источники данных, перечисленные ниже. Материалы других сервисов, например видео, загружаются только после нажатия на их кнопку.",
+    "metaDescription": "На Fix Planet нет учётных записей, форм, комментариев и рассылки. Сайт не ставит рекламных и отслеживающих файлов куки. Чтобы показать страницы, некоторые службы видят сетевой адрес вашего устройства: Cloudflare, где размещён сайт, а на страницах с картами ещё картографические службы и источники данных, перечисленные ниже. Материалы других сервисов, например видео, загружаются только после нажатия на их кнопку.",
     "title": "Конфиденциальность",
-    "updated": "Последнее обновление: 11 октября 2026 года",
+    "updated": "Последнее обновление: 29 ноября 2026 года",
     "sections": [
       {
         "heading": "Кто ведёт сайт",
@@ -212,7 +207,7 @@ const pages: Record<Locale, PrivacyPage> = {
         "heading": "Коротко",
         "paragraphs": [
           [
-            "На Fix Planet нет учётных записей, форм, комментариев и рассылки. Сайт не ставит рекламных и отслеживающих файлов куки. Чтобы показать страницы, некоторые службы видят сетевой адрес вашего устройства: Cloudflare, где размещён сайт, Google, который отдаёт шрифты, а на страницах с картами ещё картографические службы и источники данных, перечисленные ниже. Материалы других сервисов, например видео, загружаются только после нажатия на их кнопку."
+            "На Fix Planet нет учётных записей, форм, комментариев и рассылки. Сайт не ставит рекламных и отслеживающих файлов куки. Чтобы показать страницы, некоторые службы видят сетевой адрес вашего устройства: Cloudflare, где размещён сайт, а на страницах с картами ещё картографические службы и источники данных, перечисленные ниже. Материалы других сервисов, например видео, загружаются только после нажатия на их кнопку."
           ]
         ]
       },
@@ -262,12 +257,7 @@ const pages: Record<Locale, PrivacyPage> = {
         "heading": "Шрифты",
         "paragraphs": [
           [
-            "Шрифты сайта загружаются из шрифтового сервиса Google. Для этого браузер обращается к серверам шрифтов Google, и они получают сетевой адрес вашего устройства, адрес запрошенного шрифта, сведения о браузере и адрес этого сайта. Google заявляет, что его шрифтовой сервис не ставит файлов куки и не использует эти сведения для профилей пользователей и рекламы. Подробности в ",
-            {
-              "text": "политике конфиденциальности Google",
-              "href": "https://policies.google.com/privacy"
-            },
-            "."
+            "Шрифты сайта, Inter и Oswald, хранятся на самом сайте. Браузер загружает их с тех же серверов, что и страницы, а не из Google или другого шрифтового сервиса, поэтому ни один шрифтовой сервис не получает сетевой адрес вашего устройства."
           ]
         ]
       },
@@ -364,9 +354,9 @@ const pages: Record<Locale, PrivacyPage> = {
   },
   "pl": {
     "metaTitle": "Prywatność: Fix Planet",
-    "metaDescription": "Fix Planet nie ma kont, formularzy, komentarzy ani biuletynu. Strona nie zapisuje reklamowych ani śledzących ciasteczek. Aby pokazać strony, niektóre usługi widzą adres sieciowy Twojego urządzenia: Cloudflare, na którego serwerach działa strona, Google, który dostarcza czcionki, a na stronach z mapami także wymienione niżej usługi map i źródła danych. Treści z innych serwisów, na przykład filmy, wczytują się dopiero po naciśnięciu ich przycisku.",
+    "metaDescription": "Fix Planet nie ma kont, formularzy, komentarzy ani biuletynu. Strona nie zapisuje reklamowych ani śledzących ciasteczek. Aby pokazać strony, niektóre usługi widzą adres sieciowy Twojego urządzenia: Cloudflare, na którego serwerach działa strona, a na stronach z mapami także wymienione niżej usługi map i źródła danych. Treści z innych serwisów, na przykład filmy, wczytują się dopiero po naciśnięciu ich przycisku.",
     "title": "Prywatność",
-    "updated": "Ostatnia aktualizacja: 11 października 2026",
+    "updated": "Ostatnia aktualizacja: 29 listopada 2026",
     "sections": [
       {
         "heading": "Kto prowadzi tę stronę",
@@ -385,7 +375,7 @@ const pages: Record<Locale, PrivacyPage> = {
         "heading": "W skrócie",
         "paragraphs": [
           [
-            "Fix Planet nie ma kont, formularzy, komentarzy ani biuletynu. Strona nie zapisuje reklamowych ani śledzących ciasteczek. Aby pokazać strony, niektóre usługi widzą adres sieciowy Twojego urządzenia: Cloudflare, na którego serwerach działa strona, Google, który dostarcza czcionki, a na stronach z mapami także wymienione niżej usługi map i źródła danych. Treści z innych serwisów, na przykład filmy, wczytują się dopiero po naciśnięciu ich przycisku."
+            "Fix Planet nie ma kont, formularzy, komentarzy ani biuletynu. Strona nie zapisuje reklamowych ani śledzących ciasteczek. Aby pokazać strony, niektóre usługi widzą adres sieciowy Twojego urządzenia: Cloudflare, na którego serwerach działa strona, a na stronach z mapami także wymienione niżej usługi map i źródła danych. Treści z innych serwisów, na przykład filmy, wczytują się dopiero po naciśnięciu ich przycisku."
           ]
         ]
       },
@@ -435,12 +425,7 @@ const pages: Record<Locale, PrivacyPage> = {
         "heading": "Czcionki",
         "paragraphs": [
           [
-            "Czcionki strony pochodzą z usługi czcionek Google. Aby je pokazać, przeglądarka łączy się z serwerami czcionek Google, które otrzymują adres sieciowy Twojego urządzenia, adres pobieranej czcionki, dane przeglądarki i adres tej strony. Google deklaruje, że jego usługa czcionek nie zapisuje ciasteczek i nie używa tych danych do tworzenia profili ani do reklam. Szczegóły są w ",
-            {
-              "text": "polityce prywatności Google",
-              "href": "https://policies.google.com/privacy"
-            },
-            "."
+            "Czcionki strony, Inter i Oswald, są przechowywane na samej stronie. Przeglądarka pobiera je z tych samych serwerów co strony, a nie od Google ani z innej usługi czcionek, więc żadna usługa czcionek nie otrzymuje adresu sieciowego Twojego urządzenia."
           ]
         ]
       },
@@ -537,9 +522,9 @@ const pages: Record<Locale, PrivacyPage> = {
   },
   "lv": {
     "metaTitle": "Privātums: Fix Planet",
-    "metaDescription": "Fix Planet nav kontu, veidlapu, komentāru un jaunumu vēstules. Vietne neizmanto reklāmas vai izsekošanas sīkdatnes. Lai parādītu lapas, dažiem pakalpojumiem ir redzama jūsu ierīces tīkla adrese: Cloudflare, kura tīklā vietne izvietota, Google, kas piegādā fontus, un lapās ar kartēm arī tālāk minētie karšu pakalpojumi un datu avoti. Citu pakalpojumu saturs, piemēram, video, ielādējas tikai pēc tā pogas nospiešanas.",
+    "metaDescription": "Fix Planet nav kontu, veidlapu, komentāru un jaunumu vēstules. Vietne neizmanto reklāmas vai izsekošanas sīkdatnes. Lai parādītu lapas, dažiem pakalpojumiem ir redzama jūsu ierīces tīkla adrese: Cloudflare, kura tīklā vietne izvietota, un lapās ar kartēm arī tālāk minētie karšu pakalpojumi un datu avoti. Citu pakalpojumu saturs, piemēram, video, ielādējas tikai pēc tā pogas nospiešanas.",
     "title": "Privātums",
-    "updated": "Pēdējo reizi atjaunināts: 2026. gada 11. oktobrī",
+    "updated": "Pēdējo reizi atjaunināts: 2026. gada 29. novembrī",
     "sections": [
       {
         "heading": "Kas uztur šo vietni",
@@ -558,7 +543,7 @@ const pages: Record<Locale, PrivacyPage> = {
         "heading": "Īsumā",
         "paragraphs": [
           [
-            "Fix Planet nav kontu, veidlapu, komentāru un jaunumu vēstules. Vietne neizmanto reklāmas vai izsekošanas sīkdatnes. Lai parādītu lapas, dažiem pakalpojumiem ir redzama jūsu ierīces tīkla adrese: Cloudflare, kura tīklā vietne izvietota, Google, kas piegādā fontus, un lapās ar kartēm arī tālāk minētie karšu pakalpojumi un datu avoti. Citu pakalpojumu saturs, piemēram, video, ielādējas tikai pēc tā pogas nospiešanas."
+            "Fix Planet nav kontu, veidlapu, komentāru un jaunumu vēstules. Vietne neizmanto reklāmas vai izsekošanas sīkdatnes. Lai parādītu lapas, dažiem pakalpojumiem ir redzama jūsu ierīces tīkla adrese: Cloudflare, kura tīklā vietne izvietota, un lapās ar kartēm arī tālāk minētie karšu pakalpojumi un datu avoti. Citu pakalpojumu saturs, piemēram, video, ielādējas tikai pēc tā pogas nospiešanas."
           ]
         ]
       },
@@ -608,12 +593,7 @@ const pages: Record<Locale, PrivacyPage> = {
         "heading": "Fonti",
         "paragraphs": [
           [
-            "Vietnes fonti nāk no Google fontu pakalpojuma. Lai tos parādītu, pārlūks sazinās ar Google fontu serveriem, kas saņem jūsu ierīces tīkla adresi, pieprasītā fonta adresi, ziņas par pārlūku un šīs vietnes adresi. Google apgalvo, ka tā fontu pakalpojums nesaglabā sīkdatnes un neizmanto šīs ziņas profilu veidošanai vai reklāmai. Sīkāk ",
-            {
-              "text": "Google privātuma politikā",
-              "href": "https://policies.google.com/privacy"
-            },
-            "."
+            "Vietnes fonti Inter un Oswald glabājas pašā vietnē. Pārlūks tos ielādē no tiem pašiem serveriem, no kuriem nāk lapas, nevis no Google vai cita fontu pakalpojuma, tāpēc neviens fontu pakalpojums nesaņem jūsu ierīces tīkla adresi."
           ]
         ]
       },

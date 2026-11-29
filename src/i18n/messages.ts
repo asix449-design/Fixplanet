@@ -372,11 +372,11 @@ const ru: typeof en = {
     choosePath: 'Выберите направление',
     tagline: 'Анализ. Действия. Результат.',
     globeLabel: 'Интерактивная Земля: перетащите, чтобы вращать',
-    globeCredit: 'Текстура Земли: NASA Visible Earth / Blue Marble (общественное достояние).',
+    globeCredit: 'Текстура Земли: снимки «Голубой мрамор» НАСА (общественное достояние).',
     heroAlt: 'Фотография звёздного неба: фон главной страницы',
     latest: 'Новые решения',
     latestHeading: 'Карточки «проблема: решение», уже в работе.',
-    viewAll: 'Все решения →',
+    viewAll: 'Все решения',
     featuresAria: 'О чём Fix Planet',
     tiles: {
       solutions: 'Технологии, которые уже используют: вода, леса, отходы, города, материалы, океаны, энергия.',
@@ -417,8 +417,8 @@ const ru: typeof en = {
   solutionsPage: {
     metaTitle: 'Решения: Fix Planet',
     metaDescription:
-      'Карточки «проблема → технология»: вода, леса, отходы, города, материалы, океаны и энергия.',
-    eyebrow: 'Проблема → Решение',
+      'Карточки «от проблемы к технологии»: вода, леса, отходы, города, материалы, океаны и энергия.',
+    eyebrow: 'От проблемы к решению',
     title: 'Решения',
     lead: 'На каждой карточке: планетарная проблема и технология, которую уже используют. Отфильтруйте по теме и перейдите к источникам.',
     filterAria: 'Фильтр решений по теме',
@@ -430,8 +430,8 @@ const ru: typeof en = {
     photoCredit: 'Фото: снимок основателя: лабораторные колбы с реактивами.',
     problem: 'Проблема',
     fix: 'Решение',
-    explore: 'Подробнее →',
-    read: 'Читать →',
+    explore: 'Подробнее',
+    read: 'Читать',
     readPlain: 'Читать',
     what: 'Что это',
     how: 'Как это работает',
@@ -441,7 +441,7 @@ const ru: typeof en = {
     sourcesVerify: 'Ссылки для проверки. Статья остаётся на Fix Planet.',
     imageCredit: 'Изображение',
     primarySource: 'Источник',
-    back: '← Решения',
+    back: 'Назад к решениям',
     backPlain: 'Решения',
     tags: {
       water: 'Вода',
@@ -453,7 +453,7 @@ const ru: typeof en = {
       energy: 'Энергия',
     },
     tileLeads: {
-      all: 'Все карточки «проблема → решение» на одной полке.',
+      all: 'Все карточки «от проблемы к решению» на одной полке.',
       water:
         'Сбор, повторное использование, опреснение, борьба с утечками, обеззараживание, подпитка и живые фильтры: уже в деле.',
       forests:
@@ -481,7 +481,7 @@ const ru: typeof en = {
       'Около 300 000 лет назад в Африке. Находки из Джебель-Ирхуда в Марокко датируют примерно 315 000 лет; генетика и палеонтология помещают происхождение Homo sapiens на этот континент около 300 000 лет. Позже Африка потеряла сравнительно малую долю родов крупных млекопитающих (обычно приводят около 18-21 процента): многие из этих животных уже жили рядом с гомининами.',
     populationLabel: 'Численность сегодня',
     population:
-      'Около 8,2 миллиарда человек в 2025 году (ООН, World Population Prospects 2024, средний вариант). Та же ревизия давала 8,2 миллиарда на середину 2024-го. Это официальная оценка, а не перепись каждого человека.',
+      'Около 8,2 миллиарда человек в 2025 году (ООН, «Мировые демографические перспективы 2024», средний вариант). Та же ревизия давала 8,2 миллиарда на середину 2024-го. Это официальная оценка, а не перепись каждого человека.',
     framing:
       'Там, где люди пришли как новый хищник, большая часть самых крупных животных исчезла за несколько тысяч лет. Волна: не одна дата: она идёт за нами. Австралия около 50-40 тысяч лет назад, Америка около 15-10 тысяч, острова за последние несколько тысяч, и она не остановилась. На континентах, куда люди вошли впервые, исчезло около 70-90 процентов родов крупных животных (обычно от 44 кг). Это не 90 процентов всех животных Земли. Около 20 000-15 000 лет: когда люди дошли до Америки, а не когда возник наш вид и не когда люди дошли до Австралии.',
     imageAlt:
@@ -499,7 +499,7 @@ const ru: typeof en = {
     insects: 'Насекомые',
     domesticates: 'Доместикаты',
     birds: 'Птицы',
-    journeyCta: 'Миграция · Люди →',
+    journeyCta: 'Миграция людей',
     journeyNote:
       'Путь: маршруты, даты и причины: рассказан в разделе «Миграция». Эта полка остаётся рамкой вида: происхождение, численность и то, что исчезло после первого прихода.',
     tiles: {
@@ -538,19 +538,19 @@ const ru: typeof en = {
     mapAria: 'Карта расселения Homo sapiens с датированными шагами',
     mapLead:
       'Исчезновение крупных животных идёт по этому пути. Доли ниже: роды крупных млекопитающих, а не все виды животных.',
-    mapAfrica: 'Африка · происхождение ~300 000 лет назад',
-    mapOut: 'Из Африки · ~70 000-50 000',
-    mapAustralia: 'Австралия / Сахул · ~65 000-50 000',
-    mapEurasia: 'Евразия · ~45 000-40 000',
-    mapAmericas: 'Америка · ~20 000-15 000',
-    mapIslands: 'Позднее острова · последние несколько тысяч лет (Новая Зеландия ~700)',
+    mapAfrica: 'Африка: происхождение около 300 000 лет назад',
+    mapOut: 'Из Африки: около 70 000-50 000',
+    mapAustralia: 'Австралия и Сахул: около 65 000-50 000',
+    mapEurasia: 'Евразия: около 45 000-40 000',
+    mapAmericas: 'Америка: около 20 000-15 000',
+    mapIslands: 'Позднее острова: последние несколько тысяч лет (Новая Зеландия около 700)',
     mapLegend: 'Нумерованные шаги расселения',
     mapPinAfrica: '~300 000 лет',
     mapPinOut: '~70-50 тысяч',
     mapPinAustralia: '~65-50 тысяч',
     mapPinEurasia: '~45-40 тысяч',
     mapPinAmericas: '~20-15 тысяч',
-    mapPinIslands: 'острова · Н. Зеландия ~700 лет',
+    mapPinIslands: 'острова: Новая Зеландия, около 700 лет',
     mapLossAfrica: 'потеряно ~18-21% родов крупных млекопитающих',
     mapLossAustralia: '~88%',
     mapLossEurasia: '~35%',
@@ -559,7 +559,7 @@ const ru: typeof en = {
     mapSources:
       'Диапазоны прихода, не точные годы. Более низкая африканская потеря: обычное чтение: животные там эволюционировали рядом с гомининами. Доли по континентам: по Barnosky 2008 (и сводкам вроде Our World in Data; см. также Andermann et al. 2020); ранняя стоянка Маджедбебе, Clarkson et al. 2017. Приход людей лучше объясняет позднечетвертичный рисунок, чем один климат (Sandom et al. 2014); некоторым видам, включая шерстистого мамонта, нужны оба фактора.',
     mapBaseCredit:
-      'Основа суши: NASA Blue Marble Next Generation (декабрь 2004, общественное достояние): безоблачная физическая Земля, не политическая карта.',
+      'Основа суши: снимок НАСА «Голубой мрамор: новое поколение» (декабрь 2004, общественное достояние): безоблачная физическая Земля, не политическая карта.',
     cardCta: 'Читать карточку',
     back: 'Природа',
     what: 'Что это',
@@ -608,8 +608,8 @@ const ru: typeof en = {
     curator: 'Куратор',
     curatorBlurb:
       'Инвестор и автор, который занимается зелёными технологиями и будущим, в котором можно жить.',
-    follow: 'Подписаться на {handle} →',
-    supportCta: 'Поддержать Fix Planet →',
+    follow: 'Подписаться на {handle}',
+    supportCta: 'Поддержать Fix Planet',
     supportNote:
       'Открывает оплату Stripe в новой вкладке. Поддержка атласа: не благотворительный взнос с налоговым вычетом.',
   },
@@ -702,11 +702,11 @@ const pl: typeof en = {
     choosePath: 'Wybierz kierunek',
     tagline: 'Analiza. Działanie. Wynik.',
     globeLabel: 'Interaktywna Ziemia: przeciągnij, aby obrócić',
-    globeCredit: 'Tekstura Ziemi: NASA Visible Earth / Blue Marble (domena publiczna).',
+    globeCredit: 'Tekstura Ziemi: zdjęcia „Błękitna kulka” amerykańskiej agencji kosmicznej (domena publiczna).',
     heroAlt: 'Zdjęcie gęstego nieba gwiazd jako tło strony głównej',
     latest: 'Najnowsze rozwiązania',
     latestHeading: 'Karty problem-rozwiązanie, już w użyciu.',
-    viewAll: 'Wszystkie rozwiązania →',
+    viewAll: 'Wszystkie rozwiązania',
     featuresAria: 'Co obejmuje Fix Planet',
     tiles: {
       solutions: 'Technologie już w użyciu: woda, lasy, odpady, miasta, materiały, oceany, energia.',
@@ -747,8 +747,8 @@ const pl: typeof en = {
   solutionsPage: {
     metaTitle: 'Rozwiązania: Fix Planet',
     metaDescription:
-      'Karty problem → technologia: woda, lasy, odpady, miasta, materiały, oceany i energia.',
-    eyebrow: 'Problem → Rozwiązanie',
+      'Karty od problemu do technologii: woda, lasy, odpady, miasta, materiały, oceany i energia.',
+    eyebrow: 'Od problemu do rozwiązania',
     title: 'Rozwiązania',
     lead: 'Każda karta łączy planetarny problem z technologią, która już jest w użyciu. Filtruj według tematu, potem sprawdź źródła.',
     filterAria: 'Filtruj rozwiązania według tematu',
@@ -760,8 +760,8 @@ const pl: typeof en = {
     photoCredit: 'Zdjęcie: zdjęcie założyciela: laboratoryjne kolby z odczynnikami.',
     problem: 'Problem',
     fix: 'Rozwiązanie',
-    explore: 'Zobacz rozwiązanie →',
-    read: 'Czytaj →',
+    explore: 'Zobacz rozwiązanie',
+    read: 'Czytaj',
     readPlain: 'Czytaj',
     what: 'Czym jest',
     how: 'Jak to działa',
@@ -771,7 +771,7 @@ const pl: typeof en = {
     sourcesVerify: 'Linki służą weryfikacji. Artykuł zostaje na Fix Planet.',
     imageCredit: 'Zdjęcie',
     primarySource: 'Źródło',
-    back: '← Rozwiązania',
+    back: 'Powrót do rozwiązań',
     backPlain: 'Rozwiązania',
     tags: {
       water: 'Woda',
@@ -783,7 +783,7 @@ const pl: typeof en = {
       energy: 'Energia',
     },
     tileLeads: {
-      all: 'Wszystkie karty problem → rozwiązanie na jednej półce.',
+      all: 'Wszystkie karty od problemu do rozwiązania na jednej półce.',
       water:
         'Zbieranie, ponowne użycie, odsalanie, walka z przeciekami, dezynfekcja, zasilanie i żywe filtry: już w użyciu.',
       forests:
@@ -811,7 +811,7 @@ const pl: typeof en = {
       'Około 300 000 lat temu w Afryce. Skamieniałości z Dżabal Irhud w Maroku datuje się na około 315 000 lat; genetyka i paleontologia umieszczają pochodzenie Homo sapiens na tym kontynencie około 300 000 lat. Afryka później straciła stosunkowo małą część rodzajów dużych ssaków (zwykle ok. 18-21 procent): wiele z tych zwierząt żyło już obok homininów.',
     populationLabel: 'Populacja dziś',
     population:
-      'Około 8,2 miliarda ludzi w 2025 roku (ONZ, World Population Prospects 2024, wariant średni). Ta sama rewizja podała 8,2 miliarda w połowie 2024. To oficjalny szacunek, nie spis każdej osoby.',
+      'Około 8,2 miliarda ludzi w 2025 roku (ONZ, „Perspektywy ludności świata 2024”, wariant średni). Ta sama rewizja podała 8,2 miliarda w połowie 2024. To oficjalny szacunek, nie spis każdej osoby.',
     framing:
       'Gdzie ludzie przyszli jako nowy drapieżnik, większość największych zwierząt zniknęła w ciągu kilku tysięcy lat. Fala nie ma jednej daty: idzie za nami: Australia ok. 50-40 tysięcy lat temu, Ameryki ok. 15-10 tysięcy, wyspy w ostatnich kilku tysiącach, i nie ustała. Na kontynentach, na które ludzie weszli po raz pierwszy, zniknęło ok. 70-90 procent rodzajów dużych zwierząt (zazwyczaj od 44 kg). To nie 90 procent wszystkich zwierząt na Ziemi. Ok. 20 000-15 000 lat to moment, gdy ludzie dotarli do Ameryk: nie początek naszego gatunku i nie przybycie do Australii.',
     imageAlt:
@@ -829,7 +829,7 @@ const pl: typeof en = {
     insects: 'Owady',
     domesticates: 'Udomowione',
     birds: 'Ptaki',
-    journeyCta: 'Migracja · Ludzie →',
+    journeyCta: 'Migracja ludzi',
     journeyNote:
       'Droga: trasy, daty i przyczyny: jest w dziale Migracja. Ta półka zostaje ramą gatunku: pochodzenie, liczebność i to, co zniknęło po pierwszym przybyciu.',
     tiles: {
@@ -868,19 +868,19 @@ const pl: typeof en = {
     mapAria: 'Mapa świata rozprzestrzeniania Homo sapiens z datowanymi krokami',
     mapLead:
       'Ubytek wielkich zwierząt idzie tą drogą. Odsetki poniżej to rodzaje dużych ssaków, nie wszystkie gatunki zwierząt.',
-    mapAfrica: 'Afryka · pochodzenie ~300 000 lat temu',
-    mapOut: 'Z Afryki · ~70 000-50 000',
-    mapAustralia: 'Australia / Sahul · ~65 000-50 000',
-    mapEurasia: 'Eurazja · ~45 000-40 000',
-    mapAmericas: 'Ameryki · ~20 000-15 000',
-    mapIslands: 'Później wyspy · ostatnie kilka tysięcy lat (Nowa Zelandia ~700)',
+    mapAfrica: 'Afryka: pochodzenie około 300 000 lat temu',
+    mapOut: 'Z Afryki: około 70 000-50 000',
+    mapAustralia: 'Australia i Sahul: około 65 000-50 000',
+    mapEurasia: 'Eurazja: około 45 000-40 000',
+    mapAmericas: 'Ameryki: około 20 000-15 000',
+    mapIslands: 'Później wyspy: ostatnie kilka tysięcy lat (Nowa Zelandia około 700)',
     mapLegend: 'Ponumerowane etapy przybycia',
     mapPinAfrica: '~300 000 lat',
     mapPinOut: '~70-50 tysięcy',
     mapPinAustralia: '~65-50 tysięcy',
     mapPinEurasia: '~45-40 tysięcy',
     mapPinAmericas: '~20-15 tysięcy',
-    mapPinIslands: 'wyspy · N. Zelandia ~700 lat',
+    mapPinIslands: 'wyspy: Nowa Zelandia, około 700 lat',
     mapLossAfrica: '~18-21% rodzajów dużych ssaków utraconych',
     mapLossAustralia: '~88%',
     mapLossEurasia: '~35%',
@@ -889,7 +889,7 @@ const pl: typeof en = {
     mapSources:
       'Zakresy przybycia, nie dokładne lata. Niższa strata Afryki to zwykły odczyt: zwierzęta ewoluowały tam obok homininów. Odsetki kontynentów za Barnosky 2008 (i streszczenia jak Our World in Data; zob. też Andermann et al. 2020); wczesne stanowisko Madjedbebe, Clarkson et al. 2017. Przybycie ludzi lepiej tłumaczy późnoczwartorzędowy wzór niż sam klimat (Sandom et al. 2014); niektóre gatunki, w tym mamut włochaty, wciąż wymagają obu.',
     mapBaseCredit:
-      'Podstawa lądu: NASA Blue Marble Next Generation (grudzień 2004, domena publiczna): bezchmurna fizyczna Ziemia, nie mapa polityczna.',
+      'Podstawa lądu: zdjęcie „Błękitna kulka: nowa generacja” amerykańskiej agencji kosmicznej (grudzień 2004, domena publiczna): bezchmurna fizyczna Ziemia, nie mapa polityczna.',
     cardCta: 'Czytaj hasło',
     back: 'Przyroda',
     what: 'Czym jest',
@@ -897,7 +897,7 @@ const pl: typeof en = {
     story: 'Co się stało',
     when: 'Kiedy / status',
     humanRole: 'Rola człowieka',
-    iucnLabel: 'IUCN',
+    iucnLabel: 'Czerwona lista',
     sourcesLabel: 'Źródła',
     primarySource: 'Źródło',
     imageCredit: 'Zdjęcie',
@@ -938,8 +938,8 @@ const pl: typeof en = {
     curator: 'Kurator',
     curatorBlurb:
       'Inwestor i autor skupiony na zielonych technologiach i przyszłości, w której da się żyć.',
-    follow: 'Obserwuj {handle} →',
-    supportCta: 'Wesprzyj Fix Planet →',
+    follow: 'Obserwuj {handle}',
+    supportCta: 'Wesprzyj Fix Planet',
     supportNote:
       'Otwiera kasę Stripe w nowej karcie. Wsparcie atlasu: nie darowizna charytatywna z odliczeniem podatkowym.',
   },
@@ -1032,11 +1032,11 @@ const lv: typeof en = {
     choosePath: 'Izvēlies virzienu',
     tagline: 'Analīze. Rīcība. Rezultāts.',
     globeLabel: 'Interaktīva Zeme: velc, lai pagrieztu',
-    globeCredit: 'Zemes tekstūra: NASA Visible Earth / Blue Marble (sabiedriskais īpašums).',
+    globeCredit: 'Zemes tekstūra: ASV kosmosa aģentūras attēli „Zilā bumbiņa” (sabiedriskais īpašums).',
     heroAlt: 'Zvaigžņu lauka fotogrāfija kā sākumlapas fons',
     latest: 'Jaunākie risinājumi',
     latestHeading: 'Kartītes «problēma: risinājums», jau lietošanā.',
-    viewAll: 'Visi risinājumi →',
+    viewAll: 'Visi risinājumi',
     featuresAria: 'Ko aptver Fix Planet',
     tiles: {
       solutions: 'Tehnoloģijas, ko jau lieto: ūdens, meži, atkritumi, pilsētas, materiāli, okeāni, enerģija.',
@@ -1077,8 +1077,8 @@ const lv: typeof en = {
   solutionsPage: {
     metaTitle: 'Risinājumi: Fix Planet',
     metaDescription:
-      'Kartītes «problēma → tehnoloģija»: ūdens, meži, atkritumi, pilsētas, materiāli, okeāni un enerģija.',
-    eyebrow: 'Problēma → Risinājums',
+      'Kartītes «no problēmas līdz tehnoloģijai»: ūdens, meži, atkritumi, pilsētas, materiāli, okeāni un enerģija.',
+    eyebrow: 'No problēmas līdz risinājumam',
     title: 'Risinājumi',
     lead: 'Katra karte savieno planētas problēmu ar tehnoloģiju, ko jau lieto. Filtrē pēc tēmas un dodies pie avotiem.',
     filterAria: 'Filtrēt risinājumus pēc tēmas',
@@ -1090,8 +1090,8 @@ const lv: typeof en = {
     photoCredit: 'Foto: dibinātāja piegādātas laboratorijas reaģentu kolbas.',
     problem: 'Problēma',
     fix: 'Risinājums',
-    explore: 'Skatīt risinājumu →',
-    read: 'Lasīt →',
+    explore: 'Skatīt risinājumu',
+    read: 'Lasīt',
     readPlain: 'Lasīt',
     what: 'Kas tas ir',
     how: 'Kā tas darbojas',
@@ -1101,7 +1101,7 @@ const lv: typeof en = {
     sourcesVerify: 'Saites ir pārbaudei. Raksts paliek Fix Planet.',
     imageCredit: 'Attēls',
     primarySource: 'Avots',
-    back: '← Risinājumi',
+    back: 'Atpakaļ uz risinājumiem',
     backPlain: 'Risinājumi',
     tags: {
       water: 'Ūdens',
@@ -1113,7 +1113,7 @@ const lv: typeof en = {
       energy: 'Enerģija',
     },
     tileLeads: {
-      all: 'Visas «problēma → risinājums» kartītes vienā plauktā.',
+      all: 'Visas kartītes «no problēmas līdz risinājumam» vienā plauktā.',
       water:
         'Savākšana, atkārtota izmantošana, atsāļošana, noplūžu kontrole, dezinfekcija, uzpilde un dzīvie filtri: jau lietošanā.',
       forests:
@@ -1141,7 +1141,7 @@ const lv: typeof en = {
       'Ap 300 000 gadiem Āfrikā. Fosīlijas no Džebel Irhūdas Marokā datē ap 315 000 gadiem; ģenētika un paleontoloģija Homo sapiens izcelsmi liek šajā kontinentā ap 300 000 gadiem. Āfrika vēlāk zaudēja samērā mazu daļu lielo zīdītāju ģinšu (parasti ap 18-21 procentu): daudzi no šiem dzīvniekiem jau dzīvoja līdzās hominīniem.',
     populationLabel: 'Skaits šodien',
     population:
-      'Ap 8,2 miljardiem cilvēku 2025. gadā (ANO, World Population Prospects 2024, vidējais variants). Tā pati revīzija 2024. gada vidum deva 8,2 miljardus. Tas ir oficiāls vērtējums, ne katra cilvēka skaitīšana.',
+      'Ap 8,2 miljardiem cilvēku 2025. gadā (ANO, „Pasaules iedzīvotāju perspektīvas 2024”, vidējais variants). Tā pati revīzija 2024. gada vidum deva 8,2 miljardus. Tas ir oficiāls vērtējums, ne katra cilvēka skaitīšana.',
     framing:
       'Tur, kur cilvēki ienāca kā jauns plēsējs, lielākā daļa lielāko dzīvnieku izzuda dažu tūkstošu gadu laikā. Vilnis nav viens datums: tas iet mums līdzi: Austrālija ap 50-40 tūkstošiem gadu, Amerika ap 15-10 tūkstošiem, salas pēdējos dažos tūkstošos, un tas nav apstājies. Kontinentos, kuros cilvēki ienāca pirmo reizi, izzuda ap 70-90 procentiem lielo dzīvnieku ģinšu (parasti no 44 kg). Tas nav 90 procenti visu dzīvnieku uz Zemes. Ap 20 000-15 000 gadu ir brīdis, kad cilvēki sasniedza Ameriku: ne mūsu sugas sākums un ne ierašanās Austrālijā.',
     imageAlt:
@@ -1159,7 +1159,7 @@ const lv: typeof en = {
     insects: 'Kukaiņi',
     domesticates: 'Pieradinātie',
     birds: 'Putni',
-    journeyCta: 'Migrācija · Cilvēki →',
+    journeyCta: 'Cilvēku migrācija',
     journeyNote:
       'Ceļš: maršruti, datumi un iemesli: ir sadaļā Migrācija. Šis plaukts paliek sugas rāmis: izcelsme, skaits un tas, kas izzuda pēc pirmās ierašanās.',
     tiles: {
@@ -1198,19 +1198,19 @@ const lv: typeof en = {
     mapAria: 'Homo sapiens izplatības pasaules karte ar datētiem soļiem',
     mapLead:
       'Lielo dzīvnieku zudums iet pa šo ceļu. Procenti zemāk ir lielo zīdītāju ģintis, ne visas dzīvnieku sugas.',
-    mapAfrica: 'Āfrika · izcelsme ~300 000 gadu',
-    mapOut: 'No Āfrikas · ~70 000-50 000',
-    mapAustralia: 'Austrālija / Sahula · ~65 000-50 000',
-    mapEurasia: 'Eirāzija · ~45 000-40 000',
-    mapAmericas: 'Amerika · ~20 000-15 000',
-    mapIslands: 'Vēlāk salas · pēdējie daži tūkstoši gadu (Jaunzēlande ~700)',
+    mapAfrica: 'Āfrika: izcelsme ap 300 000 gadu',
+    mapOut: 'No Āfrikas: ap 70 000-50 000',
+    mapAustralia: 'Austrālija un Sahula: ap 65 000-50 000',
+    mapEurasia: 'Eirāzija: ap 45 000-40 000',
+    mapAmericas: 'Amerika: ap 20 000-15 000',
+    mapIslands: 'Vēlāk salas: pēdējie daži tūkstoši gadu (Jaunzēlande ap 700)',
     mapLegend: 'Numurēti ierašanās soļi',
     mapPinAfrica: '~300 000 gadu',
     mapPinOut: '~70-50 tūkstoši',
     mapPinAustralia: '~65-50 tūkstoši',
     mapPinEurasia: '~45-40 tūkstoši',
     mapPinAmericas: '~20-15 tūkstoši',
-    mapPinIslands: 'salas · JZ ~700 gadi',
+    mapPinIslands: 'salas: Jaunzēlande, ap 700 gadu',
     mapLossAfrica: 'zaudētas ~18-21% lielo zīdītāju ģinšu',
     mapLossAustralia: '~88%',
     mapLossEurasia: '~35%',
@@ -1219,7 +1219,7 @@ const lv: typeof en = {
     mapSources:
       'Ierašanās diapazoni, ne precīzi gadi. Āfrikas mazāko zudumu parasti skaidro ar to, ka dzīvnieki tur evolūcijā jau bija līdzās hominīniem. Kontinentu procenti pēc Barnosky 2008 (un kopsavilkumiem kā Our World in Data; skat. arī Andermann et al. 2020); Austrālijas agrā vieta Madjedbebe, Clarkson et al. 2017. Cilvēku ierašanās vēlo kvartāru labāk izskaidro nekā klimats viens (Sandom et al. 2014); dažām sugām, tostarp vilnainajam mamutam, joprojām vajag abus.',
     mapBaseCredit:
-      'Sauszemes pamats: NASA Blue Marble Next Generation (2004. gada decembris, sabiedriskais īpašums): bez mākoņiem fiziskā Zeme, ne politiskā karte.',
+      'Sauszemes pamats: ASV kosmosa aģentūras attēls „Zilā bumbiņa: nākamā paaudze” (2004. gada decembris, sabiedriskais īpašums): bez mākoņiem fiziskā Zeme, ne politiskā karte.',
     cardCta: 'Lasīt šķirkli',
     back: 'Savvaļa',
     what: 'Kas tas ir',
@@ -1227,7 +1227,7 @@ const lv: typeof en = {
     story: 'Kas notika',
     when: 'Kad / statuss',
     humanRole: 'Cilvēka loma',
-    iucnLabel: 'IUCN',
+    iucnLabel: 'Sarkanais saraksts',
     sourcesLabel: 'Avoti',
     primarySource: 'Avots',
     imageCredit: 'Attēls',
@@ -1268,8 +1268,8 @@ const lv: typeof en = {
     curator: 'Kurators',
     curatorBlurb:
       'Investors un autors, kura uzmanības centrā ir zaļās tehnoloģijas un nākotne, kurā var dzīvot.',
-    follow: 'Sekot {handle} →',
-    supportCta: 'Atbalstīt Fix Planet →',
+    follow: 'Sekot {handle}',
+    supportCta: 'Atbalstīt Fix Planet',
     supportNote:
       'Atver Stripe kasi jaunā cilnē. Atbalsts atlantam: ne labdarības ziedojums ar nodokļu atvieglojumu.',
   },
