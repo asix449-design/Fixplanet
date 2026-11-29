@@ -5,7 +5,14 @@ export default defineConfig({
   site: 'https://fixplanet.org',
   integrations: [
     sitemap({
-      filter: (page) => !/\/book\/?$/.test(new URL(page).pathname),
+      filter: (page) => {
+        const path = new URL(page).pathname;
+        if (/\/book\/?$/.test(path)) return false;
+        if (path.includes('/geoengineering')) return false;
+        if (path.includes('/terraforming/desert-greening')) return false;
+        if (/\/404\/?$/.test(path)) return false;
+        return true;
+      },
       i18n: {
         defaultLocale: 'en',
         locales: {

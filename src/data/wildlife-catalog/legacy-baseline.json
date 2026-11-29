@@ -1736,15 +1736,6 @@
     {
       "slug": "spixs-macaw",
       "locale": "pl",
-      "field": "what",
-      "rule": "C17",
-      "pattern": "iucn",
-      "count": 1,
-      "reason": "legacy text with IUCN code (EW); translate to the category name in the RU / PL / LV cleanup"
-    },
-    {
-      "slug": "spixs-macaw",
-      "locale": "pl",
       "field": "sourcesNote",
       "rule": "C17",
       "pattern": "iucn",
@@ -1768,15 +1759,6 @@
       "pattern": "iucn",
       "count": 1,
       "reason": "legacy card tag shows the Latin code (EW / functionally extinct); renderer fix in the cleanup"
-    },
-    {
-      "slug": "spixs-macaw",
-      "locale": "lv",
-      "field": "what",
-      "rule": "C17",
-      "pattern": "iucn",
-      "count": 1,
-      "reason": "legacy text with IUCN code (EW); translate to the category name in the RU / PL / LV cleanup"
     },
     {
       "slug": "spixs-macaw",
@@ -2816,15 +2798,6 @@
     {
       "slug": "western-black-rhinoceros",
       "locale": "pl",
-      "field": "story",
-      "rule": "C17",
-      "pattern": "iucn",
-      "count": 1,
-      "reason": "legacy text with IUCN code (EX); translate to the category name in the RU / PL / LV cleanup"
-    },
-    {
-      "slug": "western-black-rhinoceros",
-      "locale": "pl",
       "field": "sourcesNote",
       "rule": "C17",
       "pattern": "iucn",
@@ -2839,15 +2812,6 @@
       "pattern": "iucn",
       "count": 1,
       "reason": "legacy detail-page IUCN pill shows the Latin code; renderer switches to localized words in the RU / PL / LV cleanup"
-    },
-    {
-      "slug": "western-black-rhinoceros",
-      "locale": "lv",
-      "field": "story",
-      "rule": "C17",
-      "pattern": "iucn",
-      "count": 1,
-      "reason": "legacy text with IUCN code (EX); translate to the category name in the RU / PL / LV cleanup"
     },
     {
       "slug": "western-black-rhinoceros",
@@ -3518,15 +3482,6 @@
     {
       "slug": "kauai-oo",
       "locale": "pl",
-      "field": "when",
-      "rule": "C17",
-      "pattern": "iucn",
-      "count": 1,
-      "reason": "legacy text with IUCN code (EX); translate to the category name in the RU / PL / LV cleanup"
-    },
-    {
-      "slug": "kauai-oo",
-      "locale": "pl",
       "field": "sourcesNote",
       "rule": "C17",
       "pattern": "iucn",
@@ -3541,15 +3496,6 @@
       "pattern": "iucn",
       "count": 1,
       "reason": "legacy detail-page IUCN pill shows the Latin code; renderer switches to localized words in the RU / PL / LV cleanup"
-    },
-    {
-      "slug": "kauai-oo",
-      "locale": "lv",
-      "field": "when",
-      "rule": "C17",
-      "pattern": "iucn",
-      "count": 1,
-      "reason": "legacy text with IUCN code (EX); translate to the category name in the RU / PL / LV cleanup"
     },
     {
       "slug": "kauai-oo",
@@ -3599,15 +3545,6 @@
     {
       "slug": "bramble-cay-melomys",
       "locale": "pl",
-      "field": "when",
-      "rule": "C17",
-      "pattern": "iucn",
-      "count": 1,
-      "reason": "legacy text with IUCN code (EX); translate to the category name in the RU / PL / LV cleanup"
-    },
-    {
-      "slug": "bramble-cay-melomys",
-      "locale": "pl",
       "field": "sourcesNote",
       "rule": "C17",
       "pattern": "iucn",
@@ -3622,15 +3559,6 @@
       "pattern": "iucn",
       "count": 1,
       "reason": "legacy detail-page IUCN pill shows the Latin code; renderer switches to localized words in the RU / PL / LV cleanup"
-    },
-    {
-      "slug": "bramble-cay-melomys",
-      "locale": "lv",
-      "field": "when",
-      "rule": "C17",
-      "pattern": "iucn",
-      "count": 1,
-      "reason": "legacy text with IUCN code (EX); translate to the category name in the RU / PL / LV cleanup"
     },
     {
       "slug": "bramble-cay-melomys",
@@ -4237,14 +4165,6 @@
     },
     {
       "slug": "american-bison",
-      "locale": "ru",
-      "field": "story",
-      "rule": "C3",
-      "count": 1,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "american-burying-beetle",
       "locale": "ru",
       "field": "story",
       "rule": "C3",
@@ -5230,14 +5150,6 @@
     {
       "slug": "white-rhinoceros",
       "locale": "ru",
-      "field": "hook",
-      "rule": "C3",
-      "count": 3,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "white-rhinoceros",
-      "locale": "ru",
       "field": "what",
       "rule": "C3",
       "count": 2,
@@ -5262,14 +5174,6 @@
     {
       "slug": "arabian-oryx",
       "locale": "lv",
-      "field": "hook",
-      "rule": "C4",
-      "count": 1,
-      "reason": "legacy English word in RU / PL / LV prose; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "arabian-oryx",
-      "locale": "lv",
       "field": "story",
       "rule": "C4",
       "count": 1,
@@ -5279,14 +5183,6 @@
       "slug": "arabian-oryx",
       "locale": "lv",
       "field": "when",
-      "rule": "C4",
-      "count": 1,
-      "reason": "legacy English word in RU / PL / LV prose; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "arabian-oryx",
-      "locale": "pl",
-      "field": "hook",
       "rule": "C4",
       "count": 1,
       "reason": "legacy English word in RU / PL / LV prose; removed in the per-shelf copy cleanup"

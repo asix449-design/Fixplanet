@@ -276,7 +276,7 @@ export const entries: Record<string, MigrationEntryCopy> = {
     title: 'Gnu pręgowane',
     hook: 'Deszcz pisze mapę: ponad milion zwierząt wciąż idzie za nową trawą wokół Serengeti-Mara.',
     imageAlt: 'Cielę gnu pręgowanego stoi obok matki na otwartej łące',
-    what: 'Gnu pręgowane to pasąca się antylopa wschodnich i południowoafrykańskich sawann, IUCN: najmniejszej troski. Populacja Serengeti-Mara jest tą sławną wędrowną; inne populacje ruszają się mniej albo wcale. UNESCO wpisuje Park Narodowy Serengeti między innymi za ten sezonowy ruch.',
+    what: 'Gnu pręgowane to pasąca się antylopa wschodnich i południowoafrykańskich sawann, na Czerwonej liście gatunek najmniejszej troski. Populacja Serengeti-Mara jest tą sławną wędrowną; inne populacje ruszają się mniej albo wcale. UNESCO wpisuje Park Narodowy Serengeti między innymi za ten sezonowy ruch.',
     route:
       'W zwykłym roku wielkie stado Serengeti cieli się na południowych krótkich trawach w porze deszczowej, potem idzie na zachód i północ, gdy te równiny wysychają, przekracza do kenijskiej Masai Mara w porze suchej i wraca na południe, gdy deszcze wracają. Przeprawy rzeczne na Marze są wąskim gardłem tej pętli, nie osobną migracją.',
     drivers:
@@ -286,6 +286,6 @@ export const entries: Record<string, MigrationEntryCopy> = {
     pressure:
       'Ogrodzenia, farmy i drogi mogą przeciąć pętlę, która działa tylko wtedy, gdy równiny zostają połączone. Lata suszy już zabijają cielęta. System Serengeti-Mara jest wciąż duży; ten sam gatunek gdzie indziej został zredukowany do osiadłych fragmentów. Ten kontrast jest punktem ochrony.',
     sourcesNote:
-      'Wpis UNESCO Serengeti; Holdo et al. 2009 dla mechanizmu deszcz-trawa; IUCN: najmniejszej troski dla gatunku. Wielkość stada jest rzędu miliona plus w tym ekosystemie i jest liczona, nie zgadywana tu jako slogan.',
+      'Wpis UNESCO Serengeti; Holdo et al. 2009 dla mechanizmu deszcz-trawa; Czerwona lista Międzynarodowej Unii Ochrony Przyrody: gatunek najmniejszej troski. Wielkość stada jest rzędu miliona plus w tym ekosystemie i jest liczona, nie zgadywana tu jako slogan.',
   },
 };

@@ -276,7 +276,7 @@ export const entries: Record<string, MigrationEntryCopy> = {
     title: 'Zilā gnu',
     hook: 'Lietus raksta karti: vairāk nekā miljons dzīvnieku joprojām seko jaunai zālei ap Serengeti-Mara.',
     imageAlt: 'Zilās gnu teļš stāv pie mātes atklātā zālājā',
-    what: 'Zilā gnu ir ganīšanās antilope Āfrikas austrumu un dienvidu savannās, IUCN vismazāk apdraudēta. Serengeti-Mara populācija ir slavenā migrējošā; citas populācijas pārvietojas mazāk vai nemaz. UNESCO Serengeti nacionālo parku iekļauj daļēji šīs sezonālās kustības dēļ.',
+    what: 'Zilā gnu ir ganīšanās antilope Āfrikas austrumu un dienvidu savannās, Sarkanajā sarakstā vismazāk apdraudēta suga. Serengeti-Mara populācija ir slavenā migrējošā; citas populācijas pārvietojas mazāk vai nemaz. UNESCO Serengeti nacionālo parku iekļauj daļēji šīs sezonālās kustības dēļ.',
     route:
       'Parastajā gadā lielais Serengeti bars teļojas dienvidu īsās zāles līdzenumos mitrajā sezonā, tad iet rietumos un ziemeļos, kad šie līdzenumi žūst, šķērso Kenijas Masaī Marā sausajā sezonā un atgriežas dienvidos, kad lietus atsākas. Upju šķērsojumi Marā ir sašaurinājums šajā cilpā, ne atsevišķa migrācija.',
     drivers:
@@ -286,6 +286,6 @@ export const entries: Record<string, MigrationEntryCopy> = {
     pressure:
       'Žogi, saimniecības un ceļi var pārraut cilpu, kas darbojas tikai tad, ja līdzenumi paliek savienoti. Sausuma gadi jau nogalina teļus. Serengeti-Mara sistēma joprojām ir liela; tā pati suga citur ir samazināta līdz nometnieku fragmentiem. Šis pretstats ir aizsardzības punkts.',
     sourcesNote:
-      'UNESCO Serengeti iekļaušana; Holdo et al. 2009 nokrišņu-zāles mehānismam; IUCN vismazāk apdraudēta sugai. Bara lielums šajā ekosistēmā ir miljons un vairāk kārtā un ir skaitīts, ne minēts šeit kā sauklis.',
+      'UNESCO Serengeti iekļaušana; Holdo et al. 2009 nokrišņu-zāles mehānismam; Starptautiskās dabas aizsardzības savienības Sarkanajā sarakstā suga ir vismazāk apdraudēta. Bara lielums šajā ekosistēmā ir miljons un vairāk kārtā un ir skaitīts, ne minēts šeit kā sauklis.',
   },
 };

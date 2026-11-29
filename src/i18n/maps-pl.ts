@@ -389,9 +389,9 @@ export const pl: Record<string, MapCopy> = {
     title: 'Obszary chronione',
     hook: 'WDPA / Protected Planet: parki, rezerwaty i inne wielokąty: pokrycie na papierze, nie zawsze ochrona w terenie.',
     description:
-      'World Database on Protected Areas, prowadzona przez UNEP-WCMC i IUCN i pokazywana na Protected Planet, to globalny spis lądowych i morskich obszarów chronionych. To standardowa warstwa, na którą powołują się rządy i badacze.',
+      'Światowa baza danych obszarów chronionych, prowadzona przez UNEP-WCMC i Międzynarodową Unię Ochrony Przyrody i pokazywana w serwisie Protected Planet, to globalny spis lądowych i morskich obszarów chronionych. To standardowa warstwa, na którą powołują się rządy i badacze.',
     howToRead:
-      'Zielony wielokąt to zgłoszona ranga (kategorie IUCN I-VI i inne środki). Nakładki, papierowe parki i brakujące terytoria rdzenne są częste. Powierzchnia ochrony to nie to samo co nienaruszony habitat.',
+      'Zielony wielokąt to zgłoszona ranga (kategorie I-VI Międzynarodowej Unii Ochrony Przyrody i inne środki). Nakładki, papierowe parki i brakujące terytoria rdzenne są częste. Powierzchnia ochrony to nie to samo co nienaruszony habitat.',
     caveats:
       'Sprawozdawczość się spóźnia. Jedne kraje wpisują prawie wszystko, inne mało. Polowania, drogi i kopalnie bywają wewnątrz linii. Warstwy uzupełniające (OECM, ziemie rdzenne) są niekompletne.',
     licenseNote:

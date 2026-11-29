@@ -387,9 +387,9 @@ export const lv: Record<string, MapCopy> = {
     title: 'Aizsargājamās teritorijas',
     hook: 'WDPA / Protected Planet: parki, rezervāti un citi daudzstūri: pārklājums uz papīra, ne vienmēr aizsardzība uz zemes.',
     description:
-      'Pasaules aizsargājamo teritoriju datubāze, ko uztur UNEP-WCMC un IUCN un rāda Protected Planet, ir globālais sauszemes un jūras aizsargājamo teritoriju saraksts. Tas ir standarta slānis, uz ko atsaucas valdības un pētnieki.',
+      'Pasaules aizsargājamo teritoriju datubāze, ko uztur UNEP-WCMC un Starptautiskā dabas aizsardzības savienība un rāda vietne Protected Planet, ir globālais sauszemes un jūras aizsargājamo teritoriju saraksts. Tas ir standarta slānis, uz ko atsaucas valdības un pētnieki.',
     howToRead:
-      'Zaļš daudzstūris ir ziņots statuss (IUCN kategorijas I-VI un citi pasākumi). Pārklāšanās, „papīra parki” un iztrūkstošas pirmiedzīvotāju teritorijas ir bieži. Aizsargātā platība nav tas pats, kas neskarta dzīvotne.',
+      'Zaļš daudzstūris ir ziņots statuss (Starptautiskās dabas aizsardzības savienības kategorijas I-VI un citi pasākumi). Pārklāšanās, „papīra parki” un iztrūkstošas pirmiedzīvotāju teritorijas ir bieži. Aizsargātā platība nav tas pats, kas neskarta dzīvotne.',
     caveats:
       'Ziņošana atpaliek. Dažas valstis ieraksta gandrīz visu, citas: maz. Medības, ceļi un ieguve notiek arī līniju iekšpusē. Papildu slāņi (OECM, pirmiedzīvotāju zemes) ir nepilnīgi.',
     licenseNote:
