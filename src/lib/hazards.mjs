@@ -18,9 +18,29 @@ export function gdacsTypedUrl(eventlist, fromdate, todate) {
   return url.href;
 }
 export const EONET_EVENTS_URL = 'https://eonet.gsfc.nasa.gov/api/v3/events';
-/** Public VIIRS 24h file. No key. No CORS, so only the fetch script reads it. */
-export const FIRMS_URL =
-  'https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_24h.csv';
+/**
+ * Public VIIRS 24h files. No key. No CORS, so only the fetch script reads them.
+ * NOAA-21 is primary. NOAA-20 is the fallback. Suomi NPP is last, because that
+ * file can return a header and no fire rows.
+ * NOAA-20 (J1) and NOAA-21 (J2) use the same columns as the Suomi file:
+ * latitude, longitude, confidence, frp. Confidence is a word: low, nominal, high.
+ */
+export const FIRMS_FEEDS = [
+  {
+    satellite: 'NOAA-21',
+    url: 'https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_Global_24h.csv',
+  },
+  {
+    satellite: 'NOAA-20',
+    url: 'https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_Global_24h.csv',
+  },
+  {
+    satellite: 'Suomi NPP',
+    url: 'https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_24h.csv',
+  },
+];
+/** Primary public VIIRS 24h file. */
+export const FIRMS_URL = FIRMS_FEEDS[0].url;
 export const NHC_MAPSERVER =
   'https://mapservices.weather.noaa.gov/tropical/rest/services/tropical/NHC_tropical_weather/MapServer';
 export const USGS_VOLCANO_URL =
@@ -377,6 +397,19 @@ export function thinFirmsCsv(text, fetchedAt = new Date().toISOString()) {
   }
   points.sort((a, b) => a[0] - b[0] || a[1] - b[1] || a[2] - b[2]);
   return { fetchedAt, count: points.length, points, bytes: encoded.length };
+}
+
+/**
+ * First candidate whose CSV keeps at least one hot spot.
+ * Candidates are already in priority order. A failed download, a header-only
+ * file, or a file with no nominal or high confidence rows is skipped.
+ */
+export function selectFirmsFeed(candidates, fetchedAt = new Date().toISOString()) {
+  for (const candidate of candidates || []) {
+    const thinned = thinFirmsCsv(candidate?.text, candidate?.fetchedAt || fetchedAt);
+    if (thinned.count > 0) return { satellite: String(candidate.satellite || ''), ...thinned };
+  }
+  return null;
 }
 
 /** Map compact fire cells, or an older event list, into globe events. */
