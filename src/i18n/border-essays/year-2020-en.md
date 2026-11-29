@@ -1,4 +1,4 @@
-Year 2020. It begins like any other year: fireworks, plans, tickets bought for the summer. Within three months the plans are cancelled almost everywhere at once. A virus that no one had heard of in December closes borders that had stood open for decades. The map of states does not change. The map of who may cross where changes every week.
+Year **2020**. It begins like any other year: fireworks, plans, tickets bought for the summer. Within three months the plans are cancelled almost everywhere at once. A virus that no one had heard of in December closes borders that had stood open for decades. The map of states does not change. The map of who may cross where changes every week.
 
 ### A new virus
 On 31 December 2019 the World Health Organization office in China is told about cases of pneumonia of unknown cause in the city of Wuhan. In January the cause has a name: a new coronavirus. The disease will be called COVID-19.

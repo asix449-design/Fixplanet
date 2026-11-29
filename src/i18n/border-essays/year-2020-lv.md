@@ -1,4 +1,4 @@
-Gads 2020. Tas sākas kā jebkurš cits: salūts, plāni, vasarai nopirktas biļetes. Pēc trim mēnešiem plāni ir atcelti gandrīz visur vienlaikus. Vīruss, par kuru decembrī neviens nebija dzirdējis, aizver robežas, kas gadu desmitiem bija atvērtas. Valstu karte nemainās. Mainās karte tam, kas un kur drīkst šķērsot robežu, un tā mainās katru nedēļu.
+Gads **2020**. Tas sākas kā jebkurš cits: salūts, plāni, vasarai nopirktas biļetes. Pēc trim mēnešiem plāni ir atcelti gandrīz visur vienlaikus. Vīruss, par kuru decembrī neviens nebija dzirdējis, aizver robežas, kas gadu desmitiem bija atvērtas. Valstu karte nemainās. Mainās karte tam, kas un kur drīkst šķērsot robežu, un tā mainās katru nedēļu.
 
 ### Jauns vīruss
 2019. gada 31. decembrī Pasaules Veselības organizācijas birojs Ķīnā saņem ziņas par nezināma cēloņa pneimonijas gadījumiem Uhaņas pilsētā. Janvārī cēlonim jau ir vārds: jauns koronavīruss.
