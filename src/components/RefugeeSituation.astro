@@ -16,19 +16,20 @@ const ui = page.today;
 const numberLocale = locale === 'en' ? 'en-GB' : locale;
 
 const cardOrder: TodayRefugeeCardId[] = [
-  'refugees-unhcr-stock-2025',
-  'refugees-top-hosts-2025',
-  'refugees-top-origins-2025',
-  'refugees-neighbouring-hosts-2025',
-  'refugees-returns-2025',
+  'refugees-unhcr-stock-mid-2026',
+  'refugees-top-hosts-mid-2026',
+  'refugees-top-origins-mid-2026',
+  'refugees-neighbouring-hosts-mid-2026',
+  'refugees-returns-mid-2026',
 ];
 
 const refugeeSources = [
   cite(ui.refugeesSourceTrends, refugeeSourceUrls.trends),
   cite(ui.refugeesSourcePdf, refugeeSourceUrls.pdf),
+  cite(ui.refugeesSourcePortal, refugeeSourceUrls.portal),
   cite(ui.refugeesSourceFinder, refugeeSourceUrls.finder),
-  cite(ui.refugeesSourcePress, refugeeSourceUrls.press),
   cite(ui.refugeesSourceHosting, refugeeSourceUrls.hosting),
+  cite(ui.refugeesSourceGlobalTrends, refugeeSourceUrls.globalTrends),
 ];
 
 const camps = todayDataset.camps.sites.map((site) => {

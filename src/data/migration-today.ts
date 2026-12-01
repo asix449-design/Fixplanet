@@ -79,13 +79,13 @@ export type TodayDataset = {
 export const todayDataset = todayJson as TodayDataset;
 
 export const refugeeSourceUrls = {
-  trends: 'https://www.unhcr.org/global-trends',
-  pdf: 'https://www.unhcr.org/sites/default/files/2026-06/global-trends-report-2025.pdf',
+  trends: 'https://www.unhcr.org/mid-year-trends',
+  pdf: 'https://www.unhcr.org/sites/default/files/docs/default/2026-11/mid-year-trends-report-2026.pdf',
+  portal: 'https://refugeedata.unhcr.org/en/',
   finder: 'https://www.unhcr.org/refugee-statistics',
-  press:
-    'https://www.unhcr.org/news/press-releases/7-10-refugees-living-long-term-displacement-unhcr-chief-calls-renewed-push',
   hosting:
     'https://www.unhcr.org/refugee-statistics/insights/explainers/refugee-hosting-metrics.html',
+  globalTrends: 'https://www.unhcr.org/global-trends',
 } as const;
 
 export function formatStockCount(value: number, locale: string): string {

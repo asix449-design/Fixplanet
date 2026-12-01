@@ -38,7 +38,7 @@ export const page: MigrationPage = {
     aria: 'Related pages',
     refugees: {
       title: 'Refugees and border detections',
-      text: 'Five large camps on 31 October 2026, five cards from the 2025 refugee trends, and European Union border detections for 2024 and 2025, with preliminary 2026 figures.',
+      text: 'Five large camps on 31 October 2026, five cards from the mid-2026 refugee trends, and European Union border detections for 2024 and 2025, with preliminary 2026 figures.',
     },
     remittances: {
       title: 'Remittances',

@@ -158,11 +158,11 @@ export type MigrationPage = {
 };
 
 export type TodayRefugeeCardId =
-  | 'refugees-unhcr-stock-2025'
-  | 'refugees-top-hosts-2025'
-  | 'refugees-top-origins-2025'
-  | 'refugees-neighbouring-hosts-2025'
-  | 'refugees-returns-2025';
+  | 'refugees-unhcr-stock-mid-2026'
+  | 'refugees-top-hosts-mid-2026'
+  | 'refugees-top-origins-mid-2026'
+  | 'refugees-neighbouring-hosts-mid-2026'
+  | 'refugees-returns-mid-2026';
 
 export type TodayRefugeeCardCopy = {
   tag: string;
@@ -220,9 +220,10 @@ export type TodayShelfCopy = {
   refugeesHonesty: string;
   refugeesSourceTrends: string;
   refugeesSourcePdf: string;
+  refugeesSourcePortal: string;
   refugeesSourceFinder: string;
-  refugeesSourcePress: string;
   refugeesSourceHosting: string;
+  refugeesSourceGlobalTrends: string;
   refugeesCards: Record<TodayRefugeeCardId, TodayRefugeeCardCopy>;
   campsTitle: string;
   campsLead: string;
