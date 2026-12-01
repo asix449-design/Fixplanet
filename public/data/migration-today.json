@@ -3,39 +3,40 @@
     "sites": [
       {
         "id": "coxs-bazar",
-        "population": 1170978,
-        "asOf": "2026-08-31",
-        "sourceUrl": "https://data.unhcr.org/en/country/bgd"
+        "population": 1174975,
+        "asOf": "2026-10-31",
+        "sourceUrl": "https://data.unhcr.org/en/documents/details/124818"
       },
       {
         "id": "dadaab",
-        "population": 429352,
-        "asOf": "2026-08-31",
-        "sourceUrl": "https://data.unhcr.org/en/documents/details/124047"
+        "population": 438964,
+        "asOf": "2026-10-31",
+        "sourceUrl": "https://data.unhcr.org/en/documents/details/124859"
       },
       {
         "id": "kakuma-kalobeyei",
-        "population": 323662,
-        "asOf": "2026-08-31",
-        "sourceUrl": "https://data.unhcr.org/en/documents/details/124047"
+        "population": 329652,
+        "asOf": "2026-10-31",
+        "sourceUrl": "https://data.unhcr.org/en/documents/details/124859"
       },
       {
         "id": "bidibidi",
-        "population": 210568,
-        "asOf": "2026-08-31",
-        "sourceUrl": "https://data.unhcr.org/en/documents/details/123935"
+        "population": 211130,
+        "asOf": "2026-10-31",
+        "sourceUrl": "https://data.unhcr.org/en/documents/details/124732"
       },
       {
         "id": "zaatari",
-        "population": 45364,
-        "asOf": "2026-08-31",
-        "sourceUrl": "https://data.unhcr.org/en/documents/details/123941"
+        "population": 43067,
+        "asOf": "2026-10-31",
+        "sourceUrl": "https://data.unhcr.org/en/documents/details/124758"
       }
     ]
   },
   "borderDetections": {
     "source2024Url": "https://www.frontex.europa.eu/media-centre/news/news-release/irregular-border-crossings-into-eu-drop-sharply-in-2024-oqpweX",
     "source2025Url": "https://www.frontex.europa.eu/media-centre/news/news-release/frontex-irregular-border-crossings-down-26-in-2025-europe-must-stay-prepared-lyKpVb",
+    "sourceLatestUrl": "https://www.frontex.europa.eu/media-centre/news/news-release/frontex-irregular-border-crossings-into-the-eu-down-29-in-the-first-ten-months-of-2026-Yj3qp4",
     "years": [
       {
         "year": 2024,

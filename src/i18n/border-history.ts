@@ -88,6 +88,10 @@ import year2000En from './border-essays/year-2000-en.md?raw';
 import year2000Lv from './border-essays/year-2000-lv.md?raw';
 import year2000Pl from './border-essays/year-2000-pl.md?raw';
 import year2000Ru from './border-essays/year-2000-ru.md?raw';
+import year2020En from './border-essays/year-2020-en.md?raw';
+import year2020Lv from './border-essays/year-2020-lv.md?raw';
+import year2020Pl from './border-essays/year-2020-pl.md?raw';
+import year2020Ru from './border-essays/year-2020-ru.md?raw';
 
 export type BorderHistoryPage = {
   metaTitle: string;
@@ -458,7 +462,8 @@ const captionsEn: Record<number, BorderFrameCopy> = {
   2020: {
     title: '2020s: present outlines',
     caption:
-      'Public-domain country polygons (BlankMap-World / Natural Earth), 4-colored in the same tan-land / soft-blue-sea atlas language as the early centuries. A small-scale present-day base, not a live border service. Disputed lines are drawn one way so the map can exist.',
+      'Year 2020: a new coronavirus becomes a pandemic; by April every destination has travel restrictions; Britain leaves the European Union; war and a ceasefire in Karabakh; the first vaccine approved in December.',
+    essay: year2020En,
     imageAlt: 'Present-day public-domain country map with atlas-style region colors',
   },
 };
@@ -638,7 +643,8 @@ const captionsRu: Record<number, BorderFrameCopy> = {
   2020: {
     title: '2020-е: современные контуры',
     caption:
-      'Полигоны стран в общественном достоянии (BlankMap-World / Natural Earth), раскрашенные в том же языке атласа: бежевая суша, мягкое море. Мелкомасштабная современная основа, не живой сервис границ. Спорные линии нарисованы одним способом, чтобы карту вообще можно было нарисовать.',
+      'Год 2020: новый коронавирус становится пандемией; к апрелю ограничения на поездки есть во всех странах и территориях мира; Британия выходит из Евросоюза; война и перемирие в Карабахе; в декабре первая одобренная вакцина.',
+    essay: year2020Ru,
     imageAlt: 'Современная карта стран в общественном достоянии с цветами регионов в стиле атласа',
   },
 };
@@ -818,7 +824,8 @@ const captionsPl: Record<number, BorderFrameCopy> = {
   2020: {
     title: 'Lata 2020, współczesne kontury',
     caption:
-      'Poligony państw w domenie publicznej (BlankMap-World / Natural Earth), pokolorowane w tym samym języku atlasu: płowa ziemia, miękkie morze. Współczesna podstawa w małej skali, nie żywy serwis granic. Sporne linie narysowano jednym sposobem, żeby mapę w ogóle dało się narysować.',
+      'Rok 2020: nowy koronawirus staje się pandemią; w kwietniu ograniczenia podróży mają wszystkie kraje i terytoria; Wielka Brytania wychodzi z Unii Europejskiej; wojna i rozejm w Karabachu; w grudniu pierwsza dopuszczona szczepionka.',
+    essay: year2020Pl,
     imageAlt: 'Współczesna mapa państw w domenie publicznej z kolorami regionów w stylu atlasu',
   },
 };
@@ -998,7 +1005,8 @@ const captionsLv: Record<number, BorderFrameCopy> = {
   2020: {
     title: '2020. gadi: mūsdienu kontūras',
     caption:
-      'Valstu daudzstūri sabiedriskajā īpašumā (BlankMap-World / Natural Earth), iekrāsoti tajā pašā atlanta valodā: dzeltenīgi brūna sauszeme, maiga jūra. Maza mēroga mūsdienu pamats, ne dzīvs robežu serviss. Strīdīgās līnijas uzzīmētas vienā veidā, lai karti vispār varētu uzzīmēt.',
+      'Gads 2020: jauns koronavīruss kļūst par pandēmiju; aprīlī ceļošanas ierobežojumi ir visās valstīs un teritorijās; Lielbritānija izstājas no Eiropas Savienības; karš un pamiers Karabahā; decembrī pirmā apstiprinātā vakcīna.',
+    essay: year2020Lv,
     imageAlt: 'Mūsdienu sabiedriskā īpašuma valstu karte ar atlanta stila reģionu krāsām',
   },
 };

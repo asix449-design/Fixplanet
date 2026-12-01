@@ -178,7 +178,7 @@ export const plToday: TodayShelfCopy = {
   },
   campsTitle: 'Największe obozy i osiedla',
   campsLead:
-    'Pięć nazwanych osiedli z opublikowaną liczbą mieszkańców. Data na każdej karcie jest datą tej liczby: 31 sierpnia 2026 roku.',
+    'Pięć nazwanych osiedli z opublikowaną liczbą mieszkańców. Data na każdej karcie jest datą tej liczby: 31 października 2026 roku.',
   campsHonesty:
     'Rozmiary to liczby operacyjne na datę karty. Lista obejmuje te pięć dużych nazwanych osiedli.',
   campsRegister:
@@ -189,32 +189,32 @@ export const plToday: TodayShelfCopy = {
     'coxs-bazar': {
       name: 'Obozy Koks Badźar',
       country: 'Bangladesz',
-      note: 'Rząd Bangladeszu i urząd do spraw uchodźców: 33 obozy w dystrykcie Koks Badźar, w tym Kutupalong. Uchodźcy rohingja z Mjanmy. Dalsze 33 514 osób na Bhasan Czar jest opublikowane jako osobna liczba.',
-      source: 'Dane o ludności Bangladeszu, 31 sierpnia 2026',
+      note: 'Rząd Bangladeszu i urząd do spraw uchodźców: 33 obozy w dystrykcie Koks Badźar, w tym Kutupalong. Uchodźcy rohingja z Mjanmy. Dalsze 33 043 osoby na Bhasan Czar jest opublikowane jako osobna liczba.',
+      source: 'Dane o ludności Bangladeszu, 31 października 2026',
     },
     dadaab: {
       name: 'Dadaab',
       country: 'Kenia',
-      note: 'Zespół obozów Dadaab we wschodniej Kenii, z pakietu statystycznego Kenii na 31 sierpnia 2026 roku. Kilka obozów w jednej operacji.',
-      source: 'Pakiet statystyczny Kenii, 31 sierpnia 2026',
+      note: 'Zespół obozów Dadaab we wschodniej Kenii, z pakietu statystycznego Kenii na 31 października 2026 roku. Kilka obozów w jednej operacji.',
+      source: 'Pakiet statystyczny Kenii, 31 października 2026',
     },
     'kakuma-kalobeyei': {
       name: 'Kakuma i Kalobeyei',
       country: 'Kenia',
-      note: 'Kakuma 234 542, Kalobeyei 86 547 i Eldoret 2 573, zebrane jako jedna operacja obszaru Kakumy w pakiecie statystycznym Kenii, 31 sierpnia 2026 roku.',
-      source: 'Pakiet statystyczny Kenii, 31 sierpnia 2026',
+      note: 'Kakuma 237 939, Kalobeyei 89 101 i Eldoret 2 612, zebrane jako jedna operacja obszaru Kakumy w pakiecie statystycznym Kenii, 31 października 2026 roku.',
+      source: 'Pakiet statystyczny Kenii, 31 października 2026',
     },
     bidibidi: {
       name: 'Bidibidi',
       country: 'Uganda',
       note: 'Osiedle Bidibidi, dystrykt Yumbe. Większość mieszkańców została przesiedlona z Sudanu Południowego.',
-      source: 'Dane o osiedlach Ugandy, 31 sierpnia 2026',
+      source: 'Dane o osiedlach Ugandy, 31 października 2026',
     },
     zaatari: {
       name: 'Zaatari',
       country: 'Jordania',
-      note: 'Obóz Zaatari. Większość mieszkańców została przesiedlona z Syrii. Dane o ludności Jordanii, 31 sierpnia 2026 roku.',
-      source: 'Dane o ludności Jordanii, 31 sierpnia 2026',
+      note: 'Obóz Zaatari. Większość mieszkańców została przesiedlona z Syrii. Dane o ludności Jordanii, 31 października 2026 roku.',
+      source: 'Dane o ludności Jordanii, 31 października 2026',
     },
   },
   detectionsTitle: 'Wykrycia na granicach Unii Europejskiej, 2024 i 2025',
@@ -236,6 +236,10 @@ export const plToday: TodayShelfCopy = {
     'Europejska Agencja Straży Granicznej i Przybrzeżnej, nieuregulowane przekroczenia granicy do Unii Europejskiej w 2024 roku',
   detectionsSource2025:
     'Europejska Agencja Straży Granicznej i Przybrzeżnej, nieuregulowane przekroczenia granicy w 2025 roku',
+  detectionsLatest:
+    'Dane wstępne od stycznia do października 2026 roku: prawie 110 000 wykryć, 29 procent mniej niż w tych samych miesiącach 2025 roku. Wschodni obszar Morza Śródziemnego: około 38 200 (12 procent mniej), środkowy obszar Morza Śródziemnego: około 26 600 (55 procent mniej), zachodni obszar Morza Śródziemnego: około 19 700 (21 procent więcej, jedyny duży szlak ze wzrostem), Afryka Zachodnia: około 12 300 (13 procent mniej). W październiku na szlaku zachodnioafrykańskim wykryć było cztery razy więcej niż rok wcześniej.',
+  detectionsSourceLatest:
+    'Europejska Agencja Straży Granicznej i Przybrzeżnej, nieuregulowane przekroczenia granicy od stycznia do października 2026 roku (dane wstępne, 13 listopada 2026)',
   yearCopy: {
     '2024': {
       note: 'Nieco ponad 239 000 wykryć, 38 procent poniżej 2023 roku. Najmniej od 2021 roku w chwili publikacji danych za 2024 rok.',

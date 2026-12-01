@@ -178,7 +178,7 @@ export const lvToday: TodayShelfCopy = {
   },
   campsTitle: 'Lielākās nometnes un apmetnes',
   campsLead:
-    'Piecas nosauktas apmetnes ar publicētu cilvēku skaitu. Datums katrā kartītē ir šī skaitļa datums: 2026. gada 31. augusts.',
+    'Piecas nosauktas apmetnes ar publicētu cilvēku skaitu. Datums katrā kartītē ir šī skaitļa datums: 2026. gada 31. oktobris.',
   campsHonesty:
     'Izmēri ir operatīvie skaitļi kartītes datumā. Sarakstā ir šīs piecas lielās nosauktās apmetnes.',
   campsRegister:
@@ -189,32 +189,32 @@ export const lvToday: TodayShelfCopy = {
     'coxs-bazar': {
       name: 'Koksbazāras nometnes',
       country: 'Bangladeša',
-      note: 'Bangladešas valdība un bēgļu birojs: 33 nometnes Koksbazāras apgabalā, tostarp Kutupalonga. Rohindžu bēgļi no Mjanmas. Vēl 33 514 cilvēki Bhasančārā ir publicēti kā atsevišķs skaitlis.',
-      source: 'Bangladešas iedzīvotāju dati, 2026. gada 31. augusts',
+      note: 'Bangladešas valdība un bēgļu birojs: 33 nometnes Koksbazāras apgabalā, tostarp Kutupalonga. Rohindžu bēgļi no Mjanmas. Vēl 33 043 cilvēki Bhasančārā ir publicēti kā atsevišķs skaitlis.',
+      source: 'Bangladešas iedzīvotāju dati, 2026. gada 31. oktobris',
     },
     dadaab: {
       name: 'Dādāba',
       country: 'Kenija',
-      note: 'Dādābas nometņu komplekss Kenijas austrumos, pēc Kenijas statistikas paketes 2026. gada 31. augustā. Vairākas nometnes vienā operācijā.',
-      source: 'Kenijas statistikas pakete, 2026. gada 31. augusts',
+      note: 'Dādābas nometņu komplekss Kenijas austrumos, pēc Kenijas statistikas paketes 2026. gada 31. oktobrī. Vairākas nometnes vienā operācijā.',
+      source: 'Kenijas statistikas pakete, 2026. gada 31. oktobris',
     },
     'kakuma-kalobeyei': {
       name: 'Kakuma un Kalobejeji',
       country: 'Kenija',
-      note: 'Kakuma 234 542, Kalobejeji 86 547 un Eldoreta 2 573, apvienotas vienā Kakumas apgabala operācijā Kenijas statistikas paketē, 2026. gada 31. augustā.',
-      source: 'Kenijas statistikas pakete, 2026. gada 31. augusts',
+      note: 'Kakuma 237 939, Kalobejeji 89 101 un Eldoreta 2 612, apvienotas vienā Kakumas apgabala operācijā Kenijas statistikas paketē, 2026. gada 31. oktobrī.',
+      source: 'Kenijas statistikas pakete, 2026. gada 31. oktobris',
     },
     bidibidi: {
       name: 'Bidibidi',
       country: 'Uganda',
       note: 'Bidibidi apmetne Jumbes apgabalā. Lielākā daļa iedzīvotāju bija pārvietoti no Dienvidsudānas.',
-      source: 'Ugandas apmetņu dati, 2026. gada 31. augusts',
+      source: 'Ugandas apmetņu dati, 2026. gada 31. oktobris',
     },
     zaatari: {
       name: 'Zātari',
       country: 'Jordānija',
-      note: 'Zātari nometne. Lielākā daļa iedzīvotāju bija pārvietoti no Sīrijas. Jordānijas iedzīvotāju dati, 2026. gada 31. augustā.',
-      source: 'Jordānijas iedzīvotāju dati, 2026. gada 31. augusts',
+      note: 'Zātari nometne. Lielākā daļa iedzīvotāju bija pārvietoti no Sīrijas. Jordānijas iedzīvotāju dati, 2026. gada 31. oktobrī.',
+      source: 'Jordānijas iedzīvotāju dati, 2026. gada 31. oktobris',
     },
   },
   detectionsTitle: 'Atklājumi Eiropas Savienības robežās, 2024. un 2025. gads',
@@ -236,6 +236,10 @@ export const lvToday: TodayShelfCopy = {
     'Eiropas Robežu un krasta apsardzes aģentūra, neregulāri robežšķērsojumi Eiropas Savienībā 2024. gadā',
   detectionsSource2025:
     'Eiropas Robežu un krasta apsardzes aģentūra, neregulāri robežšķērsojumi 2025. gadā',
+  detectionsLatest:
+    'Provizoriskie dati no 2026. gada janvāra līdz oktobrim: gandrīz 110 000 atklājumu, par 29 procentiem mazāk nekā tajos pašos 2025. gada mēnešos. Vidusjūras austrumu daļa: ap 38 200 (par 12 procentiem mazāk), Vidusjūras centrālā daļa: ap 26 600 (par 55 procentiem mazāk), Vidusjūras rietumu daļa: ap 19 700 (par 21 procentu vairāk, vienīgais lielais maršruts ar pieaugumu), Rietumāfrika: ap 12 300 (par 13 procentiem mazāk). Oktobrī Rietumāfrikas maršrutā atklājumu bija četras reizes vairāk nekā gadu iepriekš.',
+  detectionsSourceLatest:
+    'Eiropas Robežu un krasta apsardzes aģentūra, neregulāri robežšķērsojumi no 2026. gada janvāra līdz oktobrim (provizoriskie dati, 2026. gada 13. novembris)',
   yearCopy: {
     '2024': {
       note: 'Nedaudz vairāk nekā 239 000 atklājumu, par 38 procentiem zem 2023. gada. Zemākais kopš 2021. gada 2024. gada datu publicēšanas brīdī.',

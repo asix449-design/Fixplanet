@@ -179,7 +179,7 @@ export const enToday: TodayShelfCopy = {
   },
   campsTitle: 'Largest camps and settlements',
   campsLead:
-    'Five named settlements with a published headcount. The date on each card is the date of that figure: 31 August 2026.',
+    'Five named settlements with a published headcount. The date on each card is the date of that figure: 31 October 2026.',
   campsHonesty:
     'Sizes are operational figures for the date on each card. The list is these five large named settlements.',
   campsRegister:
@@ -190,32 +190,32 @@ export const enToday: TodayShelfCopy = {
     'coxs-bazar': {
       name: 'Cox’s Bazar camps',
       country: 'Bangladesh',
-      note: 'Government of Bangladesh and UNHCR: 33 camps in Cox’s Bazar district, including Kutupalong. Rohingya refugees from Myanmar. A further 33,514 people on Bhasan Char are published as their own figure.',
-      source: 'Bangladesh population figures, 31 August 2026',
+      note: 'Government of Bangladesh and UNHCR: 33 camps in Cox’s Bazar district, including Kutupalong. Rohingya refugees from Myanmar. A further 33,043 people on Bhasan Char are published as their own figure.',
+      source: 'Bangladesh population breakdown, 31 October 2026',
     },
     dadaab: {
       name: 'Dadaab',
       country: 'Kenya',
-      note: 'Dadaab camp complex in eastern Kenya, from the Kenya statistics package as of 31 August 2026. Several camps in one operation.',
-      source: 'Kenya statistics package, 31 August 2026',
+      note: 'Dadaab camp complex in eastern Kenya, from the Kenya statistics package as of 31 October 2026. Several camps in one operation.',
+      source: 'Kenya statistics package, 31 October 2026',
     },
     'kakuma-kalobeyei': {
       name: 'Kakuma and Kalobeyei',
       country: 'Kenya',
-      note: 'Kakuma 234,542, Kalobeyei 86,547, and Eldoret 2,573, grouped as one Kakuma area operation in the Kenya statistics package, 31 August 2026.',
-      source: 'Kenya statistics package, 31 August 2026',
+      note: 'Kakuma 237,939, Kalobeyei 89,101, and Eldoret 2,612, grouped as one Kakuma area operation in the Kenya statistics package, 31 October 2026.',
+      source: 'Kenya statistics package, 31 October 2026',
     },
     bidibidi: {
       name: 'Bidibidi',
       country: 'Uganda',
       note: 'Bidibidi settlement, Yumbe District. Most residents were displaced from South Sudan.',
-      source: 'Uganda settlement figures, 31 August 2026',
+      source: 'Uganda settlement figures, 31 October 2026',
     },
     zaatari: {
       name: 'Zaatari',
       country: 'Jordan',
-      note: 'Zaatari camp. Most residents were displaced from Syria. Jordan population figures, 31 August 2026.',
-      source: 'Jordan population figures, 31 August 2026',
+      note: 'Zaatari camp. Most residents were displaced from Syria. Jordan population figures, 31 October 2026.',
+      source: 'Jordan population figures, 31 October 2026',
     },
   },
   detectionsTitle: 'European Union border detections, 2024 and 2025',
@@ -235,6 +235,10 @@ export const enToday: TodayShelfCopy = {
     'The nationalities detected most often in 2025 were Bangladeshi, Egyptian, and Afghan.',
   detectionsSource2024: 'Frontex, irregular border crossings into the European Union in 2024',
   detectionsSource2025: 'Frontex, irregular border crossings in 2025',
+  detectionsLatest:
+    'Preliminary figures for January to October 2026: almost 110,000 detections, 29 percent fewer than in the same months of 2025. Eastern Mediterranean about 38,200 (12 percent fewer), Central Mediterranean about 26,600 (55 percent fewer), Western Mediterranean about 19,700 (21 percent more, the only major route with an increase), Western Africa about 12,300 (13 percent fewer). In October, detections on the Western African route were four times higher than a year earlier.',
+  detectionsSourceLatest:
+    'Frontex, irregular border crossings in January to October 2026 (preliminary, 13 November 2026)',
   yearCopy: {
     '2024': {
       note: 'Just over 239,000 detections, 38 percent below 2023. Lowest since 2021 at the time of the 2024 release.',

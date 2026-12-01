@@ -244,6 +244,8 @@ export type TodayShelfCopy = {
   detectionsNationalities: string;
   detectionsSource2024: string;
   detectionsSource2025: string;
+  detectionsLatest: string;
+  detectionsSourceLatest: string;
   yearCopy: Record<'2024' | '2025', { note: string }>;
   routeCopy: Record<TodayRouteId, { name: string; note: string }>;
 };

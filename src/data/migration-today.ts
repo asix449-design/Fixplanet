@@ -69,6 +69,7 @@ export type TodayDataset = {
   borderDetections: {
     source2024Url: string;
     source2025Url: string;
+    sourceLatestUrl: string;
     years: TodayDetectionYear[];
     routes: TodayDetectionRoute[];
   };
