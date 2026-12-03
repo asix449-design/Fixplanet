@@ -6,9 +6,24 @@ export const citiesEncyclopediaSlugs = [
   'congestion-charging',
   'low-emission-zones',
   'electric-buses',
+  'cool-and-green-roofs',
+  'cool-and-permeable-pavements',
+  'street-trees',
+  'rain-gardens',
 ] as const;
 
 export type CitiesEncyclopediaSlug = (typeof citiesEncyclopediaSlugs)[number];
+
+/** Articles reached from existing cards and the city scales; they have no grid card of their own. */
+export const citiesScaleArticleSlugs = [
+  'cool-and-green-roofs',
+  'cool-and-permeable-pavements',
+  'street-trees',
+  'rain-gardens',
+] as const satisfies readonly CitiesEncyclopediaSlug[];
+
+/** Slugs that also have their own card in the grid. */
+export type CitiesGridSlug = Exclude<CitiesEncyclopediaSlug, (typeof citiesScaleArticleSlugs)[number]>;
 
 export type CitiesImage = {
   file: string;
@@ -33,6 +48,8 @@ export type CitiesDetailCopy = {
   /** Numbered groups on a chart, same order as the axis numbers. */
   categories?: string[];
   findZone?: PrimarySource;
+  /** Licence written out in words in the page language; falls back to image.license. */
+  licenseLabel?: string;
 };
 
 export type CitiesEncyclopedia = {
@@ -98,6 +115,42 @@ export const citiesEncyclopediaMeta: { slug: CitiesEncyclopediaSlug; image: Citi
       'CC BY 4.0',
       'https://creativecommons.org/licenses/by/4.0/',
       'https://www.iea.org/data-and-statistics/charts/electric-bus-sales-by-region-2020-2025',
+    ),
+  },
+  {
+    slug: 'cool-and-green-roofs',
+    image: img(
+      'cool-and-green-roofs.webp',
+      'CC BY-SA 3.0',
+      'https://creativecommons.org/licenses/by-sa/3.0/',
+      'https://commons.wikimedia.org/wiki/File:Toronto_City_Hall_Podium_green_roof_by_LiveRoof,_July_2010.jpg',
+    ),
+  },
+  {
+    slug: 'cool-and-permeable-pavements',
+    image: img(
+      'cool-and-permeable-pavements.webp',
+      'Public domain',
+      'https://commons.wikimedia.org/wiki/Template:PD-USGov-EPA',
+      'https://commons.wikimedia.org/wiki/File:Permeable_pavers_alley_Chicago.jpg',
+    ),
+  },
+  {
+    slug: 'street-trees',
+    image: img(
+      'street-trees.webp',
+      'CC BY 4.0',
+      'https://creativecommons.org/licenses/by/4.0/',
+      'https://commons.wikimedia.org/wiki/File:AUS_Melbourne,_Central_Business_District,_Collins_Street_031.jpg',
+    ),
+  },
+  {
+    slug: 'rain-gardens',
+    image: img(
+      'rain-gardens.webp',
+      'CC0 1.0',
+      'https://creativecommons.org/publicdomain/zero/1.0/',
+      'https://commons.wikimedia.org/wiki/File:Rain_garden,_Sheffield.jpg',
     ),
   },
 ];

@@ -1,4 +1,8 @@
-import type { CitiesDetailCopy, CitiesEncyclopediaSlug } from '../data/solutions-cities';
+import type {
+  CitiesDetailCopy,
+  CitiesEncyclopediaSlug,
+  CitiesGridSlug,
+} from '../data/solutions-cities';
 import type { SolutionCopy } from '../data/solutions';
 
 const brtPdf =
@@ -12,7 +16,7 @@ const findZone = {
   url: 'https://urbanaccessregulations.eu/low-emission-zones-main',
 };
 
-export const grid: Record<CitiesEncyclopediaSlug, SolutionCopy> = {
+export const grid: Record<CitiesGridSlug, SolutionCopy> = {
   'bus-rapid-transit': {
     problemTitle: 'Buses stuck in the same traffic as cars',
     fixTitle: 'Bus rapid transit',
@@ -235,6 +239,236 @@ export const detail: Record<CitiesEncyclopediaSlug, CitiesDetailCopy> = {
       {
         label: 'International Energy Agency (IEA): Global EV Outlook 2026',
         url: 'https://www.iea.org/reports/global-ev-outlook-2026',
+      },
+    ],
+  },
+  'cool-and-green-roofs': {
+    title: 'Cool and green roofs',
+    hook: 'A roof can be made to reflect sunlight with a light coating, or covered with soil and plants. In New York a white roof stayed about 24 °C cooler than a black one at the hottest time of day through the summer of 2011, and Toronto counts more than 1,200 green roofs built under its bylaw between 2010 and 2025.',
+    imageAlt: 'Planted roof on the podium of Toronto City Hall, with tall grasses, purple coneflowers and a white path beside a high concrete tower',
+    caption: 'The planted podium roof of Toronto City Hall in July 2010. It was finished in 2009 as part of a renovation and was then the largest green roof in the city open to the public.',
+    credit: 'Photo: GreenRoofGardener, Wikimedia Commons, resized by Fix Planet',
+    licenseLabel: 'Creative Commons Attribution-ShareAlike 3.0 Unported',
+    what: [
+      'Most city roofs are dark. Tar, bitumen and dark shingles soak up sunlight, so on a summer afternoon the roof itself becomes one of the hottest surfaces in the city. There are two ways to change that. A cool roof reflects more of the sun back to the sky, through a white or light coating, a reflective membrane, light tiles or special shingles. A green roof puts a waterproof layer, a drainage layer, growing soil and plants on top of the building, so the roof shades itself and cools as the plants give off water.',
+      'Cool roofs are cheap and quick: a coating can be rolled onto a flat roof in a day. Green roofs cost more and weigh more, but they also hold rain, give insects and birds a place to live and protect the waterproof layer underneath from sun and frost. Light green roofs have a few centimetres of soil and hardy low plants. Deeper ones can carry grass, shrubs and even small trees, and need a stronger structure and regular care.',
+    ],
+    why: [
+      'New York shows what a coating can do. On 22 July 2011, a day of record electricity use during a heat wave, some dark roofs in the city reached about 77 °C. On a test roof, a low-cost white coating promoted by the city was about 23 °C cooler than a traditional black roof, and across that summer it lowered the peak roof temperature by about 24 °C on average, according to a study by Columbia University and scientists from the NASA Goddard Institute for Space Studies. The city programme NYC °CoolRoofs, started in September 2009, had coated more than 10 million square feet of roofs, about 930,000 square metres, by April 2019. It is free for nonprofits, affordable housing and community buildings, and local jobseekers are trained to do the work.',
+      'Ahmedabad in western India prepared its first heat action plan in 2013, after a heat wave in 2010 caused 1,344 extra deaths. In 2017 and 2018 the city painted white lime wash on 3,000 low-income homes, 500 in each of its six zones, almost 2% of its low-income households. The lime paint cost about half a rupee per square foot, about 5.4 rupees per square metre. The plan says that cool roofs can keep homes 2 to 5 °C cooler, depending on the setting. A small study by the Indian Institute of Public Health Gandhinagar measured 16 homes in October 2017 and found a smaller gain: under a tin roof with reflective white paint, the indoor air was on average 1 °C cooler than under bare tin.',
+      'Green roofs cool the roof surface even more. Chicago began planting the roof of its City Hall in April 2000, with 20,000 plants of 156 kinds on about 1,860 square metres. On a hot August afternoon the planted roof measured 33 to 48 °C, while the dark tar roof of the county building next door reached 76 °C, and the air just above the green roof was about 4 °C cooler, according to the United States Environmental Protection Agency.',
+      'Some cities now require planted roofs. Toronto\'s green roof bylaw asked new homes, offices and public buildings to plant 20 to 60% of the available roof space, a larger share for larger buildings, and the city says it led to more than 1,200 green roofs between 2010 and 2025. Since 2010 Copenhagen has written green roofs into most new local plans for roofs with a slope of 30 degrees or less. Under the city\'s guidelines such a roof should do at least two of several jobs, for example soak up 50 to 80% of the rain that falls on it, and the plans approved so far add up to about 200,000 square metres of green roofs.',
+      'The stakes are about health as well as comfort. A modelling study in the United Kingdom, cited by the American agency, found that cool roofs across a whole city could offset 18% of the deaths from heat linked to the heat island effect.',
+    ],
+    read: [
+      'Roof figures measure three different things, and they are easy to mix up. Roof surface temperature changes the most: 23 to 24 °C in New York, 28 to 43 °C in Chicago. Indoor temperature changes much less: 1.2 to 3.3 °C in homes without air conditioning in the agency\'s review, and 1 °C in the Ahmedabad homes that were measured. The air in the street below changes least of all. The agency cites a model for New York in which turning every available roof green would lower the air temperature across the city by only about 0.2 °C on average.',
+      'So a cool or green roof mainly protects the people under it and cuts the power needed for air conditioning: the agency reports that a reflective roof can cut peak cooling demand by 11 to 27% in air-conditioned homes. To change the air of a whole city, roofs have to change on a very large scale, together with trees and lighter streets.',
+    ],
+    limits: [
+      'A white roof works only while it stays white. Dirt and weather dull it, and the New York study found that professionally installed membranes kept their reflectivity better over several years than the cheaper paint. The agency also notes a small heating penalty in cold climates, because a reflective roof takes in less of the winter sun. It says that summer savings usually outweigh it.',
+      'Green roofs need a building that can carry wet soil, a waterproof layer that is checked, and some watering and weeding, especially in the first years. They hold a light shower almost completely but much less of a long storm, so they work best together with other ways of managing rain. Copenhagen allows exceptions where a green roof is technically impossible or would add too much to the cost of a building, and in 2010 it estimated that a green roof costs from 600 Danish kroner more per square metre than a standard roof. Neither kind of roof replaces shade at street level, where most people feel the heat.',
+    ],
+    sources: [
+      {
+        label: 'NASA Goddard Institute for Space Studies: Bright is the new black, New York roofs go cool (7 March 2012)',
+        url: 'https://www.giss.nasa.gov/research/news/20120307/',
+      },
+      {
+        label: 'City of New York, Department of Small Business Services: City announces installation of over 10 million square feet of energy-saving rooftops (22 April 2019)',
+        url: 'https://www.nyc.gov/site/sbs/about/pr20190422_NYCCoolRoofs.page',
+      },
+      {
+        label: 'Ahmedabad Municipal Corporation: Ahmedabad Heat Action Plan, 2019 update, easy read version (PDF)',
+        url: 'https://www.nrdc.org/sites/default/files/ahmedabad-heat-action-plan-2019.pdf',
+      },
+      {
+        label: 'Natural Resources Defense Council: Keeping it cool, models for city cool roof programs (10 May 2018)',
+        url: 'https://www.nrdc.org/bio/anjali-jaiswal/keeping-it-cool-models-city-cool-roof-programs',
+      },
+      {
+        label: 'Vellingiri and others, Indian Institute of Public Health Gandhinagar: Assessing cool roofs and their impact on the indoor temperature of households in the urban slums of Ahmedabad (PubMed Central)',
+        url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7227734/',
+      },
+      {
+        label: 'United States Environmental Protection Agency: Reducing Urban Heat Islands, Compendium of Strategies, Green Roofs (PDF)',
+        url: 'https://www.epa.gov/sites/default/files/2014-06/documents/greenroofscompendium.pdf',
+      },
+      {
+        label: 'United States Environmental Protection Agency: Urban Heat Island Pilot Project, City Profile Chicago (archived, PDF)',
+        url: 'https://www.epa.gov/sites/default/files/2014-08/documents/chicago.pdf',
+      },
+      {
+        label: 'United States Environmental Protection Agency: Using Cool Roofs to Reduce Heat Islands',
+        url: 'https://www.epa.gov/heatislands/using-cool-roofs-reduce-heat-islands',
+      },
+      {
+        label: 'City of Toronto: Green Roof Bylaw',
+        url: 'https://www.toronto.ca/city-government/planning-development/official-plan-guidelines/green-roofs/green-roof-bylaw/',
+      },
+      {
+        label: 'City of Copenhagen: Guidelines for green roofs, case 2010-5899 (in Danish, PDF)',
+        url: 'https://www.kk.dk/sites/default/files/agenda/24e52d13ccd7ce89a01ce15cf07ff6d2840fdc4e/13-bilag-1.PDF',
+      },
+      {
+        label: 'State of Green: Green roofing Copenhagen',
+        url: 'https://stateofgreen.com/en/news/green-roofing-copenhagen/',
+      },
+    ],
+  },
+  'cool-and-permeable-pavements': {
+    title: 'Cool and permeable pavements',
+    hook: 'Streets and car parks can be laid so that they stay cooler in the sun or let rain soak through. In Phoenix a reflective coating kept residential streets 6.7 °C cooler on average at noon, and a porous car park in New Hampshire cut peak storm flows by 90%.',
+    imageAlt: 'A Chicago alley rebuilt with permeable concrete pavers, between garages and rubbish bins',
+    caption: 'An alley in Chicago rebuilt with permeable pavers, in a photograph by the United States Environmental Protection Agency from December 2008. Rain runs into the joints and the stone bed below instead of into the sewer.',
+    credit: 'Photo: United States Environmental Protection Agency, Wikimedia Commons',
+    licenseLabel: 'public domain (work of the United States federal government)',
+    what: [
+      'Two different fixes share this page, because both change the ground under our feet. A cool pavement stays cooler than ordinary dark asphalt, usually because it is lighter and reflects more sunlight, sometimes because it holds water that evaporates. A permeable pavement lets rain pass through it. Porous asphalt, porous concrete and concrete pavers with gravel joints sit on a deep bed of crushed stone, which stores the water until it soaks into the soil or drains away slowly.',
+      'Paved surfaces cover a large part of every city. In Phoenix, roads, pavements and car parks make up about 40% of the urban land. Dark paving stores the heat of the day and gives it back in the evening and at night, and sealed ground sends every shower into the drains, which can overflow and carry dirt, oil and metals into rivers.',
+    ],
+    why: [
+      'In 2020 Phoenix, in the Arizona desert, applied a light reflective coating to 36 miles of residential streets, about 58 kilometres, and to one public car park. Researchers from Arizona State University measured three of the treated neighbourhoods on very hot days in August and September 2020. The coated streets were on average 6.7 °C cooler than ordinary asphalt at noon and 5.8 °C cooler in the afternoon, and up to 8.9 °C cooler in places. The air two metres above the street changed much less: just after sunset it was on average 0.3 °C cooler.',
+      'The same study found a trade-off. In the middle of the day a person walking over a coated street took in more heat, because the lighter surface reflected sunlight back up at them. The mean radiant temperature, a measure of the heat a body receives from the sun and from the surfaces around it, was about 3.1 °C higher at noon and in the afternoon. At sunrise and sunset the difference disappeared.',
+      'Permeable paving also works in cold climates. The University of New Hampshire monitored a porous asphalt car park near the coast of New Hampshire, where freezing weather usually lasts about six months a year, from 2004 to 2008. Compared with ordinary paving, peak flows of water leaving the car park fell by 90%. Frost reached 71 centimetres into the ground without harming the drainage or lifting the surface. According to the United States Environmental Protection Agency, the car park also needed 75% less de-icing material than other car parks, because the water drains away before it can freeze into ice.',
+      'Chicago has about 1,900 miles of public alleys, about 3,060 kilometres, and many of them are not connected to the storm sewers and flood after heavy rain. Since 2007 the city transport department has rebuilt more than 400 of them as green alleys, with permeable paving, underground storage for rainwater, light concrete that reflects the sun and recycled materials. Each city ward now chooses one green alley a year.',
+      'Across many studies, the American agency finds that permeable pavements reduce stormwater by 25 to 100%, depending on the design, the depth of the stone bed and how well the soil below drains.',
+    ],
+    read: [
+      'Pavement figures usually describe the surface, not the air people breathe or the heat they feel. A surface several degrees cooler matters for the heat it gives off at night and for the life of the pavement, but the air above it changes by tenths of a degree, as in Phoenix. When a city reports a cool pavement result, it helps to ask which of the three it measured: the surface, the air or the heat on a person.',
+      'For permeable paving, peak flow and volume are different measures. A 90% cut in peak flow means the water leaves slowly instead of in a rush, which protects sewers and streams during a storm. The share of rain that never leaves the site at all depends on the soil: sandy ground can take almost all of it, clay much less. That is why results range from 25 to 100%.',
+    ],
+    limits: [
+      'Fine dirt clogs permeable paving over time, so it needs vacuum sweeping, and it should not be laid where fuel or chemicals may be spilled or where heavy traffic grinds the surface. Snow piles should not be left on it, because the meltwater carries grit into the joints. Clogging rarely seals it completely, the agency notes, and vacuum sweeping helps to restore it.',
+      'A reflective coating can make a street less comfortable at midday for the people walking on it, as Phoenix found, even while the road surface stays cooler. In hot cities this makes shade from trees and buildings the natural partner of a lighter street, so that the street is cooler both on the ground and for the people using it.',
+    ],
+    sources: [
+      {
+        label: 'Arizona State University and City of Phoenix: Cool Pavement Pilot Program, joint study (September 2021, PDF)',
+        url: 'https://globalfutures.asu.edu/sustainabilitysolutions/wp-content/uploads/sites/37/2025/03/COPE-Report_FULLFINAL.pdf',
+      },
+      {
+        label: 'Roseen and others, University of New Hampshire Stormwater Center: Water quality and hydrologic performance of a porous asphalt pavement as a stormwater treatment strategy in a cold climate (Journal of Environmental Engineering, 2012)',
+        url: 'https://scholars.unh.edu/stormwater/6/',
+      },
+      {
+        label: 'United States Environmental Protection Agency: Stormwater Best Management Practice, Permeable Pavements (December 2021, PDF)',
+        url: 'https://www.epa.gov/system/files/documents/2021-11/bmp-permeable-pavements.pdf',
+      },
+      {
+        label: 'City of Chicago, Department of Transportation: Green Alleys',
+        url: 'https://www.chicago.gov/city/en/depts/cdot/provdrs/street/svcs/green_alleys.html',
+      },
+    ],
+  },
+  'street-trees': {
+    title: 'Street trees',
+    hook: 'Trees shade streets and cool the air by giving off water. Across 93 European cities, raising tree cover to 30% would have prevented an estimated 2,644 early deaths in the summer of 2015, and Melbourne is working to almost double its canopy by 2040.',
+    imageAlt: 'Large trees meeting over Collins Street in central Melbourne, with a tram, cars and people crossing below',
+    caption: 'Collins Street in the centre of Melbourne, Australia, in February 2023. The city plans its street trees as one urban forest and tracks how much of the ground their crowns cover.',
+    credit: 'Photo: -wuppertaler, Wikimedia Commons, resized by Fix Planet',
+    licenseLabel: 'Creative Commons Attribution 4.0 International',
+    what: [
+      'Street trees are the trees planted along roads and squares, in pavements, verges and planting strips. Together with the trees in parks and gardens they form the canopy of a city, the share of the ground that tree crowns cover when seen from above. Trees cool a street in two ways. Their shade keeps the sun off people, pavements and walls, and their leaves give off water, which takes heat from the air as it evaporates.',
+      'Trees also catch rain on their leaves and soak it into the soil around their roots, so less of it runs into the drains, as the rain scale above shows. A tree needs years to reach full size, and it gives the most shade when it is large and healthy, so how long trees live matters as much as how many are planted.',
+    ],
+    why: [
+      'A study of 93 European cities, published in The Lancet in 2023, estimated what the extra heat of cities costs in lives. In the summer of 2015, from June to August, the cities were on average 1.5 °C warmer than the countryside around them, counted where people live, and about 6,700 early deaths could be put down to that extra heat, 4.3% of all summer deaths. Raising tree cover to 30% in every part of each city would have cooled the cities by 0.4 °C on average, and by up to 1.3 °C in some of them, and would have prevented an estimated 2,644 of those deaths, about two in every five.',
+      'Measurements street by street show how much the canopy matters. In Madison, Wisconsin, in the United States, researchers rode bicycles fitted with sensors along ten routes of about seven kilometres each and recorded the air temperature every five metres in summer. Their study appeared in 2019 in the Proceedings of the National Academy of Sciences of the United States of America. During the day the air along a single route varied by 3.5 °C on average. The coolest places were those where tree crowns covered more than 40% of the ground around them, over an area about the size of a city block. In a grassy area, for example, going from no trees to 40% cover cooled the air by about 0.3 °C, while going from 40% to 80% cooled it by about 0.8 °C more.',
+      'Melbourne in Australia was one of the first cities to plan its trees as one urban forest. Its strategy of 2012 aims to raise canopy cover from 22% to 40% by 2040. It also limits any one tree species to 5% of the trees, any one genus to 10% and any one family to 20%, so that a single pest or disease cannot strip the streets. By March 2023 the city had planted more than 47,000 trees in ten years, looked after more than 78,000 public trees and reached a canopy cover of 25.22%.',
+      'European cities start from very different places. The European Environment Agency found that tree crowns covered 30% of the area of cities in the 38 countries it covers on average in 2018, more than half of the city area in Finland and Norway and less than 10% in Cyprus, Iceland and Malta. Among capitals, tree cover ranged from 4% in Nicosia to 72% in Oslo. A rule of thumb that the agency mentions, called 3-30-300, says that everyone should see at least three trees from home, every neighbourhood should have at least 30% tree cover, and everyone should live within 300 metres of a green area of at least one hectare.',
+    ],
+    read: [
+      'Tree cover figures depend on how they are measured. The European Environment Agency counts tree crowns across the whole city area, including woods at the edge. The Lancet study looked at tree cover where people live, in squares of 250 metres, and found an average of only 14.9% across its 93 cities. Both figures are correct, because they answer different questions. For people on hot streets, the cover close to home is what counts.',
+      'Cooling figures also need care. The 1.6 °C on the cooling scale above is an average from a review of 308 studies that compared urban forests with parts of the city without green cover. A single street with young trees will cool much less, and a large park more. Trees cool most during the day. At night their effect is small and the amount of paving matters more, as the Madison study found.',
+    ],
+    limits: [
+      'Many street trees die young. A review of 16 earlier studies, published in 2011, estimated that 3.5 to 5.1% of planted street trees die each year, which gives a planted tree an average life of only 19 to 28 years in the street. Trees need enough soil for their roots, water in dry summers and protection from cars, road salt and digging for cables and pipes.',
+      'Planting targets are easy to announce and slow to reach. Melbourne gained a little over three percentage points of canopy in about ten years and needs almost fifteen more by 2040. Trees also need space that streets often give to parking or traffic. The United States Environmental Protection Agency notes that parts of cities with less greenery are hotter and home to more people on low incomes, so where trees are planted is a question of fairness as well as of climate.',
+    ],
+    sources: [
+      {
+        label: 'Iungman and others: Cooling cities through urban green infrastructure, a health impact assessment of European cities (The Lancet, 2023), London School of Hygiene and Tropical Medicine repository',
+        url: 'https://researchonline.lshtm.ac.uk/id/eprint/4668939/',
+      },
+      {
+        label: 'Ziter and others: Scale-dependent interactions between tree canopy cover and impervious surfaces reduce daytime urban heat during summer (Proceedings of the National Academy of Sciences, 2019, author copy, PDF)',
+        url: 'https://www.carlyziter.com/uploads/5/3/4/6/53462323/ziter_etalpnas2019_urbanheat.pdf',
+      },
+      {
+        label: 'City of Melbourne: Urban Forest Strategy',
+        url: 'https://www.melbourne.vic.gov.au/urban-forest-strategy',
+      },
+      {
+        label: 'City of Melbourne: Our big green city (24 March 2023)',
+        url: 'https://www.melbourne.vic.gov.au/news/our-big-green-city',
+      },
+      {
+        label: 'European Environment Agency: Who benefits from nature in cities? Social inequalities in access to urban green and blue spaces across Europe',
+        url: 'https://www.eea.europa.eu/en/analysis/publications/who-benefits-from-nature-in-cities-social-inequalities-in-access-to-urban-green-and-blue-spaces-across-europe',
+      },
+      {
+        label: 'Roman and Scatena: Street tree survival rates, meta-analysis of previous studies and application to a field survey in Philadelphia (Urban Forestry and Urban Greening, 2011), University of Pennsylvania',
+        url: 'https://earth.sas.upenn.edu/content/street-tree-survival-rates-meta-analysis-previous-studies-and-application-field-survey',
+      },
+      {
+        label: 'United States Environmental Protection Agency: Benefits of Trees and Vegetation',
+        url: 'https://www.epa.gov/heatislands/benefits-trees-and-vegetation',
+      },
+    ],
+  },
+  'rain-gardens': {
+    title: 'Rain gardens',
+    hook: 'Shallow planted beds beside streets and roofs catch rain and let it soak away. In a Minnesota suburb 17 rain gardens cut street runoff by about 90%, and a rebuilt street in Seattle stopped sending stormwater to the drains almost entirely.',
+    imageAlt: 'A small sunken rain garden with gravel, low plants, young trees and a domed overflow grate, framed by stone kerbs beside a city pavement in Sheffield',
+    caption: 'A small rain garden beside a street in Sheffield, England, in March 2024. The domed grate in the middle is an overflow for water the bed cannot hold.',
+    credit: 'Photo: Gbgiinfras, Wikimedia Commons, cropped and resized by Fix Planet',
+    licenseLabel: 'public domain (Creative Commons Zero 1.0 Universal dedication)',
+    what: [
+      'A rain garden is a shallow, planted hollow that collects the rain running off roofs, pavements and streets. The water stands in it for a few hours, then soaks down through soil, sand or gravel, where roots and soil life hold back much of the dirt, oil, metals and nutrients it carries. Where the ground below drains well, the water seeps into it. Where it does not, a perforated pipe at the bottom takes the cleaned water to a drain or a river. Long, narrow versions along roads are called bioswales.',
+      'According to the United States Environmental Protection Agency, a rain garden usually needs a footprint of 5 to 10% of the hard surface that drains into it. Each one is designed for a set amount of rain. The state of Maryland, for example, designs for the runoff from a storm of one inch, about 25 millimetres. Bigger storms are rarer and make up a small share of the rain in a year, the agency notes, and when they come the extra water overflows into the sewer.',
+    ],
+    why: [
+      'In 2004 Burnsville in Minnesota, in the United States, fitted a neighbourhood of 25 homes from the 1980s, on about 2.1 hectares, with 17 rain gardens. Water reached them through cuts in the kerb, and each was sized to take at least the first 23 millimetres of runoff from every storm. Researchers compared the neighbourhood with a similar one next to it. With more than 95% confidence, the gardens cut the volume of runoff by about 90%, and in more than three quarters of storms no water ran off at all. More than 80% of the homeowners with a garden helped to look after it.',
+      'Seattle went further on one street. In spring 2001 the city utility rebuilt 2nd Avenue Northwest, between Northwest 117th and 120th Streets, with planted swales in place of kerbs and gutters, more than 100 evergreen trees and 1,100 shrubs. The street had 11% less hard surface than a conventional one. Over the first two years the volume of stormwater leaving the street fell by 99%. Monitoring by the University of Washington found that water ran off in only 11 of 162 storms, and not at all after 14 December 2002, up to the end of monitoring in June 2007. That included the heaviest 24-hour rain ever recorded at Seattle airport, in October 2003.',
+      'Philadelphia uses rain gardens, tree trenches, planted roofs and porous paving across the city under Green City, Clean Waters, a plan begun in 2011 to cut sewer overflows. In about 60% of the city rain and sewage share the same pipes, which overflow into rivers and creeks in heavy rain. The water department counts its progress in greened acres: an acre of hard surface whose first inch of rain, about 25 millimetres, is now handled by green infrastructure. Its report for the 2026 financial year counts 3,903 greened acres, about 1,580 hectares, from 1,208 projects, ahead of the fifteen-year target of 3,812. Together with storage tanks, sewer upgrades and other work, overflows have fallen by more than 3.08 billion gallons a year on average, about 11.7 million cubic metres.',
+      'In Cardiff, in Wales, the Greener Grangetown project rebuilt 12 Victorian streets with 550 homes. Before, rain from these streets ran into the combined sewer and was pumped about 13 kilometres to be treated. Now 108 rain gardens and 127 new trees take the water from about 4.4 hectares of streets, clean it and send it to the River Taff through four new outlets. The partners, Cardiff Council, the Welsh water company and the environment body Natural Resources Wales, report that this keeps about 40,000 cubic metres of rainwater a year out of the sewer.',
+    ],
+    read: [
+      'Rain garden results are given in different ways. Percent figures, like the 56 to 89% on the rain scale above or the 90% in Burnsville, compare the runoff with and without the gardens over many storms. Gardens with a pipe at the bottom return more water to the drains than those that let it all soak into the ground: the agency reports average cuts of 56% with a pipe and 89% without one. Cities with large programmes count area or volume instead, such as greened acres in Philadelphia or cubic metres a year in Cardiff.',
+      'Not every figure is a direct measurement of rain gardens alone. Burnsville and Seattle measured the water leaving the streets. Philadelphia\'s overflow figure is an annual average reported to its regulator, and it covers large engineering works as well as green infrastructure, so it cannot all be credited to rain gardens. Cardiff\'s 40,000 cubic metres is an annual average reported by the project, not a published series of measurements.',
+    ],
+    limits: [
+      'Rain gardens depend on the ground. Burnsville had sandy soil and gentle slopes, which suited them well. In Grangetown the ground was contaminated and let little water through, so every garden had to be lined and drained by pipe. In heavy clay the water may stand too long, and on steep or narrow streets there may be no room for them.',
+      'They also need care. The agency notes that up to 10% of the plants can die in the first year and that inlets have to be checked and cleared of silt, especially in the rainy season. A garden that fills with sediment or leaves stops working. Rain gardens deal with frequent, ordinary rain. For the rare cloudburst a city still needs sewers, storage and safe paths for floodwater.',
+    ],
+    sources: [
+      {
+        label: 'United States Environmental Protection Agency: Stormwater Best Management Practice, Bioretention (Rain Gardens) (December 2021, PDF)',
+        url: 'https://www.epa.gov/system/files/documents/2021-11/bmp-bioretention-rain-gardens.pdf',
+      },
+      {
+        label: 'United States Environmental Protection Agency: Burnsville Stormwater Retrofit, Burnsville, Minnesota (archived, PDF)',
+        url: 'https://19january2021snapshot.epa.gov/sites/static/files/documents/Burnsville_MN.pdf',
+      },
+      {
+        label: 'Seattle Public Utilities: Street Edge Alternatives Project',
+        url: 'https://www.seattle.gov/utilities/neighborhood-projects/street-edge-alternatives',
+      },
+      {
+        label: 'Horner and Chapman, University of Washington: NW 110th Street natural drainage system performance monitoring, with summary of Viewlands and 2nd Avenue NW monitoring (report for Seattle Public Utilities, September 2007, PDF)',
+        url: 'https://waterboards.ca.gov/losangeles/water_issues/programs/stormwater/municipal/ventura_ms4/CommentLetters/AttachNRC/Chapman%20and%20Horner%20-%20110th%20monitoring%20report.pdf',
+      },
+      {
+        label: 'Philadelphia Water Department: Combined Sewer and Stormwater Annual Report, Fiscal Year 2026 (PDF)',
+        url: 'https://water.phila.gov/wp-content/uploads/files/fy26-npdes-annual-report.pdf',
+      },
+      {
+        label: 'Philadelphia Water Department: 15 Years of Green City, Clean Waters',
+        url: 'https://water.phila.gov/drops/15-years-of-green-city-clean-waters/',
+      },
+      {
+        label: 'Susdrain: Greener Grangetown, Cardiff, case study (PDF)',
+        url: 'https://www.susdrain.org/case-studies/pdfs/greener_grangetown_case_study_lightv2.pdf',
       },
     ],
   },

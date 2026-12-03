@@ -25,7 +25,7 @@
       "sources": [
         "https://www.epa.gov/heatislands/using-cool-roofs-reduce-heat-islands"
       ],
-      "linkTo": null
+      "linkTo": "/solutions/cities/cool-and-green-roofs"
     },
     {
       "slug": "urban-forest-cooling",
@@ -48,7 +48,7 @@
       "sources": [
         "https://www.epa.gov/heatislands/benefits-trees-and-vegetation"
       ],
-      "linkTo": null
+      "linkTo": "/solutions/cities/street-trees"
     },
     {
       "slug": "green-roof-air",
@@ -71,7 +71,7 @@
       "sources": [
         "https://www.epa.gov/heatislands/using-green-roofs-reduce-heat-islands"
       ],
-      "linkTo": null
+      "linkTo": "/solutions/cities/cool-and-green-roofs"
     },
     {
       "slug": "green-roof-surface",
@@ -94,7 +94,7 @@
       "sources": [
         "https://www.epa.gov/heatislands/using-green-roofs-reduce-heat-islands"
       ],
-      "linkTo": null
+      "linkTo": "/solutions/cities/cool-and-green-roofs"
     }
   ]
 }

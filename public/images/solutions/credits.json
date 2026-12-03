@@ -833,5 +833,45 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-DOE",
     "note": "Steel members set aside for reuse in Boulder, Colorado. Delivered crop kept. Light gamma 0.85 brighten (mean luminance about 35 to 44). JPEG quality 80, 1280 px wide."
+  },
+  {
+    "slug": "cool-and-green-roofs",
+    "file": "cool-and-green-roofs.webp",
+    "commonsTitle": "Toronto City Hall Podium green roof by LiveRoof, July 2010.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toronto_City_Hall_Podium_green_roof_by_LiveRoof,_July_2010.jpg",
+    "artist": "GreenRoofGardener",
+    "license": "Creative Commons Attribution-ShareAlike 3.0 Unported",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "note": "Planted podium roof of Toronto City Hall, July 2010. Full frame, resized to 900 px wide, WebP quality 80. PNG master kept in the pack."
+  },
+  {
+    "slug": "cool-and-permeable-pavements",
+    "file": "cool-and-permeable-pavements.webp",
+    "commonsTitle": "Permeable pavers alley Chicago.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Permeable_pavers_alley_Chicago.jpg",
+    "artist": "U.S. Environmental Protection Agency",
+    "license": "Public domain (work of the United States federal government)",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-EPA",
+    "note": "Chicago alley with permeable pavers, December 2008. Original is 524 px wide and is kept at native size, not upscaled, WebP quality 84. PNG master kept in the pack."
+  },
+  {
+    "slug": "street-trees",
+    "file": "street-trees.webp",
+    "commonsTitle": "AUS Melbourne, Central Business District, Collins Street 031.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AUS_Melbourne,_Central_Business_District,_Collins_Street_031.jpg",
+    "artist": "-wuppertaler",
+    "license": "Creative Commons Attribution 4.0 International",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "Collins Street, Melbourne, 21 February 2023. Full frame, resized to 800 px wide, WebP quality 80. PNG master kept in the pack."
+  },
+  {
+    "slug": "rain-gardens",
+    "file": "rain-gardens.webp",
+    "commonsTitle": "Rain garden, Sheffield.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rain_garden,_Sheffield.jpg",
+    "artist": "Gbgiinfras",
+    "license": "Creative Commons Zero 1.0 Universal public domain dedication",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Rain garden beside a street in Sheffield, 6 March 2024. Portrait original cropped to a 4:3 landscape band around the bed, resized to 750 px wide, light softening (Gaussian radius 0.5) so the WebP stays under 120 KB, WebP quality 80. PNG master kept in the pack."
   }
 ]
