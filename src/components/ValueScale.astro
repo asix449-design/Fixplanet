@@ -1,5 +1,5 @@
 ---
-import { resolveLocale } from '../i18n';
+import { localizePath, resolveLocale } from '../i18n';
 import { getValueScale, type ValueScaleItem } from '../lib/value-scale/load';
 
 interface Props {
@@ -8,6 +8,11 @@ interface Props {
 
 const locale = resolveLocale(Astro.currentLocale);
 const scale = getValueScale(Astro.props.id, locale);
+
+function itemHref(linkTo: string | null): string | null {
+  if (!linkTo) return null;
+  return linkTo.startsWith('/') ? localizePath(linkTo, locale) : linkTo;
+}
 const sectionId = `value-scale-${scale.id}`;
 
 function position(pattern: string, n: number, total: number): string {
@@ -77,6 +82,7 @@ function share(part: number): string {
           hook: item.hook,
           detail: item.detail,
           caption: item.caption,
+          linkTo: itemHref(item.linkTo),
           creditBefore: item.creditBefore,
           licenceLabel: item.licenceLabel,
           creditAfter: item.creditAfter,
@@ -242,6 +248,9 @@ function share(part: number): string {
                 <p class="value-scale-line" data-value-line>{first.valueLine}</p>
                 <p class="size-scale-caption" data-hook>{first.hook}</p>
                 <p class="value-scale-detail" data-detail>{first.detail}</p>
+                <p class="value-scale-read-more" data-read-more hidden={!itemHref(first.linkTo)}>
+                  <a href={itemHref(first.linkTo) ?? '#'}>{scale.readMore}</a>
+                </p>
                 <p class="size-scale-caption" data-caption hidden={!first.caption}>{first.caption}</p>
                 <p class="size-scale-credit" data-credit hidden={!first.creditBefore && !first.licenceLabel && !first.creditAfter}>
                   {
@@ -311,6 +320,11 @@ function share(part: number): string {
                     <p>{item.valueLine}</p>
                     <p>{item.hook}</p>
                     <p>{item.detail}</p>
+                    {itemHref(item.linkTo) && (
+                      <p>
+                        <a href={itemHref(item.linkTo)}>{scale.readMore}</a>
+                      </p>
+                    )}
                     {item.caption && <p>{item.caption}</p>}
                     {
                       (item.creditBefore || item.licenceLabel || item.creditAfter) && (

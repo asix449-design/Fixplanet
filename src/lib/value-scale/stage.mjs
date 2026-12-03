@@ -25,6 +25,7 @@ function mount(root) {
   const hookEl = root.querySelector('[data-hook]');
   const detailEl = root.querySelector('[data-detail]');
   const captionEl = root.querySelector('[data-caption]');
+  const readMoreEl = root.querySelector('[data-read-more]');
   const creditEl = root.querySelector('[data-credit]');
   const sourcesEl = root.querySelector('[data-sources]');
   const positionEl = root.querySelector('[data-position]');
@@ -93,6 +94,12 @@ function mount(root) {
     detailEl.textContent = item.detail;
     captionEl.hidden = !item.caption;
     captionEl.textContent = item.caption || '';
+    if (readMoreEl) {
+      const href = item.linkTo || '';
+      readMoreEl.hidden = !href;
+      const link = readMoreEl.querySelector('a');
+      if (link && href) link.href = href;
+    }
     fillCredit(item);
     fillSources(item);
     positionEl.textContent = position;
