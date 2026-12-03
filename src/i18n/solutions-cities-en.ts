@@ -257,7 +257,7 @@ export const detail: Record<CitiesEncyclopediaSlug, CitiesDetailCopy> = {
       'New York shows what a coating can do. On 22 July 2011, a day of record electricity use during a heat wave, some dark roofs in the city reached about 77 °C. On a test roof, a low-cost white coating promoted by the city was about 23 °C cooler than a traditional black roof, and across that summer it lowered the peak roof temperature by about 24 °C on average, according to a study by Columbia University and scientists from the NASA Goddard Institute for Space Studies. The city programme NYC °CoolRoofs, started in September 2009, had coated more than 10 million square feet of roofs, about 930,000 square metres, by April 2019. It is free for nonprofits, affordable housing and community buildings, and local jobseekers are trained to do the work.',
       'Ahmedabad in western India prepared its first heat action plan in 2013, after a heat wave in 2010 caused 1,344 extra deaths. In 2017 and 2018 the city painted white lime wash on 3,000 low-income homes, 500 in each of its six zones, almost 2% of its low-income households. The lime paint cost about half a rupee per square foot, about 5.4 rupees per square metre. The plan says that cool roofs can keep homes 2 to 5 °C cooler, depending on the setting. A small study by the Indian Institute of Public Health Gandhinagar measured 16 homes in October 2017 and found a smaller gain: under a tin roof with reflective white paint, the indoor air was on average 1 °C cooler than under bare tin.',
       'Green roofs cool the roof surface even more. Chicago began planting the roof of its City Hall in April 2000, with 20,000 plants of 156 kinds on about 1,860 square metres. On a hot August afternoon the planted roof measured 33 to 48 °C, while the dark tar roof of the county building next door reached 76 °C, and the air just above the green roof was about 4 °C cooler, according to the United States Environmental Protection Agency.',
-      'Some cities now require planted roofs. Toronto\'s green roof bylaw asked new homes, offices and public buildings to plant 20 to 60% of the available roof space, a larger share for larger buildings, and the city says it led to more than 1,200 green roofs between 2010 and 2025. Since 2010 Copenhagen has written green roofs into most new local plans for roofs with a slope of 30 degrees or less. Under the city\'s guidelines such a roof should do at least two of several jobs, for example soak up 50 to 80% of the rain that falls on it, and the plans approved so far add up to about 200,000 square metres of green roofs.',
+      'Some cities now require planted roofs. Toronto\'s green roof bylaw asked new homes, offices and public buildings to plant 20 to 60% of the available roof space, a larger share for larger buildings, and the city says it led to more than 1,200 green roofs between 2010 and 2025. In 2025 the province of Ontario ended that requirement. By Order in Council 1374/2025, approved on 23 October 2025, it named 3 November 2025 as the day on which section 108 of the City of Toronto Act, 2006, the section that had allowed the city to require green roofs, was repealed. The city says the bylaw is therefore no longer in effect. Since 2010 Copenhagen has written green roofs into most new local plans for roofs with a slope of 30 degrees or less. Under the city\'s guidelines such a roof should do at least two of several jobs, for example soak up 50 to 80% of the rain that falls on it, and the plans approved so far add up to about 200,000 square metres of green roofs.',
       'The stakes are about health as well as comfort. A modelling study in the United Kingdom, cited by the American agency, found that cool roofs across a whole city could offset 18% of the deaths from heat linked to the heat island effect.',
     ],
     read: [
@@ -306,6 +306,22 @@ export const detail: Record<CitiesEncyclopediaSlug, CitiesDetailCopy> = {
         url: 'https://www.toronto.ca/city-government/planning-development/official-plan-guidelines/green-roofs/green-roof-bylaw/',
       },
       {
+        label: 'Government of Ontario: Order in Council 1374/2025',
+        url: 'https://www.ontario.ca/orders-in-council/oc-13742025',
+      },
+      {
+        label: 'Government of Ontario: Schedule to Order in Council 1374/2025',
+        url: 'https://www.ontario.ca/page/schedule-order-council-13742025',
+      },
+      {
+        label: 'City of Toronto: Green Roof on a New or Existing Building',
+        url: 'https://www.toronto.ca/services-payments/building-construction/building-permit/before-you-apply-for-a-building-permit/building-permit-application-guides/guides-for-structures/green-roof-on-a-new-or-existing-building/',
+      },
+      {
+        label: 'City of Toronto: How Ontario\'s Planning Rules Have Changed (PDF)',
+        url: 'https://www.toronto.ca/wp-content/uploads/2026/07/96d1-how-ontarios-planning-rules-have-changed.pdf',
+      },
+      {
         label: 'City of Copenhagen: Guidelines for green roofs, case 2010-5899 (in Danish, PDF)',
         url: 'https://www.kk.dk/sites/default/files/agenda/24e52d13ccd7ce89a01ce15cf07ff6d2840fdc4e/13-bilag-1.PDF',
       },
@@ -318,10 +334,10 @@ export const detail: Record<CitiesEncyclopediaSlug, CitiesDetailCopy> = {
   'cool-and-permeable-pavements': {
     title: 'Cool and permeable pavements',
     hook: 'Streets and car parks can be laid so that they stay cooler in the sun or let rain soak through. In Phoenix a reflective coating kept residential streets 6.7 °C cooler on average at noon, and a porous car park in New Hampshire cut peak storm flows by 90%.',
-    imageAlt: 'A Chicago alley rebuilt with permeable concrete pavers, between garages and rubbish bins',
-    caption: 'An alley in Chicago rebuilt with permeable pavers, in a photograph by the United States Environmental Protection Agency from December 2008. Rain runs into the joints and the stone bed below instead of into the sewer.',
-    credit: 'Photo: United States Environmental Protection Agency, Wikimedia Commons',
-    licenseLabel: 'public domain (work of the United States federal government)',
+    imageAlt: 'A green alley in Milwaukee with a centre strip of permeable pavers between two concrete lanes, and lawns and houses beyond',
+    caption: 'A green alley in the Southlawn housing development in Milwaukee, Wisconsin, in October 2012. It was built in 2011 with a centre strip of permeable pavers so that rain can soak in rather than run to the sewer.',
+    credit: 'Photo: Aaron Volkening, Wikimedia Commons, resized by Fix Planet',
+    licenseLabel: 'Creative Commons Attribution 2.0 Generic',
     what: [
       'Two different fixes share this page, because both change the ground under our feet. A cool pavement stays cooler than ordinary dark asphalt, usually because it is lighter and reflects more sunlight, sometimes because it holds water that evaporates. A permeable pavement lets rain pass through it. Porous asphalt, porous concrete and concrete pavers with gravel joints sit on a deep bed of crushed stone, which stores the water until it soaks into the soil or drains away slowly.',
       'Paved surfaces cover a large part of every city. In Phoenix, roads, pavements and car parks make up about 40% of the urban land. Dark paving stores the heat of the day and gives it back in the evening and at night, and sealed ground sends every shower into the drains, which can overflow and carry dirt, oil and metals into rivers.',

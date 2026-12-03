@@ -266,7 +266,7 @@ export const detail: Record<CitiesEncyclopediaSlug, CitiesDetailCopy> = {
       'Ņujorka rāda, ko spēj pārklājums. 2011. gada 22. jūlijā, rekordlielā elektrības patēriņa dienā karstuma viļņa laikā, daži tumšie jumti pilsētā sakarsa līdz aptuveni 77 °C. Uz izmēģinājuma jumta lēts balts pārklājums, ko popularizē pilsēta, bija par aptuveni 23 °C vēsāks nekā parasts melns jumts, un visu vasaru tas samazināja jumta augstāko temperatūru vidēji par aptuveni 24 °C. To parādīja Kolumbijas Universitātes un Amerikas Savienoto Valstu Nacionālās aeronautikas un kosmosa pārvaldes Godarda Kosmosa pētījumu institūta zinātnieku pētījums. Pilsētas programma „Vēsie jumti” Ņujorkā, kas sākta 2009. gada septembrī, līdz 2019. gada aprīlim bija pārklājusi vairāk nekā 10 miljonus kvadrātpēdu jumtu, aptuveni 930 000 kvadrātmetru. Bezpeļņas organizācijām, pieejamiem mājokļiem un sabiedriskām ēkām tā ir bez maksas, un darbu veic vietējie darba meklētāji, kurus tam apmāca.',
       'Ahmadabāda Indijas rietumos sagatavoja savu pirmo rīcības plānu karstuma gadījumiem 2013. gadā pēc tam, kad 2010. gada karstuma vilnis prasīja 1344 papildu nāves gadījumus. 2017. un 2018. gadā pilsēta ar baltu kaļķu krāsu nokrāsoja 3000 trūcīgu ģimeņu māju jumtus, pa 500 katrā no sešām zonām, gandrīz 2% šādu mājsaimniecību pilsētā. Kaļķu krāsa maksāja aptuveni pusi rūpijas par kvadrātpēdu, aptuveni 5,4 rūpijas par kvadrātmetru. Plānā teikts, ka gaišie jumti var padarīt mājas vēsākas par 2 līdz 5 °C atkarībā no apstākļiem. Neliels Gāndhinagaras Indijas Sabiedrības veselības institūta pētījums 2017. gada oktobrī izmērīja 16 mājas un atrada mazāku ieguvumu: zem skārda jumta ar atstarojošu baltu krāsu gaiss mājā bija vidēji par 1 °C vēsāks nekā zem kaila skārda.',
       'Zaļie jumti jumta virsmu atdzesē vēl vairāk. Čikāga sāka apstādīt sava rātsnama jumtu 2000. gada aprīlī: 20 000 augu no 156 veidiem un šķirnēm aptuveni 1860 kvadrātmetru platībā. Karstā augusta pēcpusdienā apstādītais jumts bija no 33 līdz 48 °C silts, bet kaimiņos esošās apgabala ēkas tumšais darvas jumts sakarsa līdz 76 °C, un gaiss tieši virs zaļā jumta bija par aptuveni 4 °C vēsāks. Tādus datus sniedz Amerikas Savienoto Valstu Vides aizsardzības aģentūra.',
-      'Dažas pilsētas tagad prasa apstādītus jumtus. Toronto noteikumi par zaļajiem jumtiem prasīja jaunām dzīvojamām, biroju un sabiedriskām ēkām apstādīt no 20 līdz 60% pieejamās jumta platības, jo lielāku daļu, jo lielāka ēka, un pēc pilsētas datiem tādējādi no 2010. līdz 2025. gadam tapuši vairāk nekā 1200 zaļo jumtu. Kopš 2010. gada Kopenhāgena iekļauj zaļos jumtus lielākajā daļā jauno vietējo plānojumu jumtiem, kuru slīpums ir 30 grādi vai mazāks. Pēc pilsētas vadlīnijām šādam jumtam jāveic vismaz divi no vairākiem uzdevumiem, piemēram, jāuzsūc 50 līdz 80% uz to nolijušā lietus, un līdz šim apstiprinātie plānojumi kopā paredz aptuveni 200 000 kvadrātmetru zaļo jumtu.',
+      'Dažas pilsētas tagad prasa apstādītus jumtus. Toronto noteikumi par zaļajiem jumtiem prasīja jaunām dzīvojamām, biroju un sabiedriskām ēkām apstādīt no 20 līdz 60% pieejamās jumta platības, jo lielāku daļu, jo lielāka ēka, un pēc pilsētas datiem tādējādi no 2010. līdz 2025. gadam tapuši vairāk nekā 1200 zaļo jumtu. 2025. gadā Ontārio province šo prasību atcēla. Ar Izpildpadomes rīkojumu 1374/2025, kas apstiprināts 2025. gada 23. oktobrī, tā noteica 2025. gada 3. novembri par dienu, kad stājas spēkā 2006. gada Toronto pilsētas likuma 108. panta atcelšana, tas ir, panta, kas ļāva pilsētai prasīt zaļos jumtus. Pilsēta norāda, ka noteikumi par jumtiem tādēļ vairs nav spēkā. Kopš 2010. gada Kopenhāgena iekļauj zaļos jumtus lielākajā daļā jauno vietējo plānojumu jumtiem, kuru slīpums ir 30 grādi vai mazāks. Pēc pilsētas vadlīnijām šādam jumtam jāveic vismaz divi no vairākiem uzdevumiem, piemēram, jāuzsūc 50 līdz 80% uz to nolijušā lietus, un līdz šim apstiprinātie plānojumi kopā paredz aptuveni 200 000 kvadrātmetru zaļo jumtu.',
       'Runa ir ne tikai par ērtībām, bet arī par veselību. Modelēšanas pētījums Lielbritānijā, uz ko atsaucas amerikāņu aģentūra, parādīja, ka gaiši jumti visā pilsētā varētu novērst 18% ar pilsētas siltuma salas efektu saistīto nāves gadījumu karstuma dēļ.',
     ],
     read: [
@@ -315,6 +315,22 @@ export const detail: Record<CitiesEncyclopediaSlug, CitiesDetailCopy> = {
         url: 'https://www.toronto.ca/city-government/planning-development/official-plan-guidelines/green-roofs/green-roof-bylaw/',
       },
       {
+        label: 'Ontārio valdība: Izpildpadomes rīkojums 1374/2025 (angļu valodā)',
+        url: 'https://www.ontario.ca/orders-in-council/oc-13742025',
+      },
+      {
+        label: 'Ontārio valdība: pielikums Izpildpadomes rīkojumam 1374/2025 (angļu valodā)',
+        url: 'https://www.ontario.ca/page/schedule-order-council-13742025',
+      },
+      {
+        label: 'Toronto pilsēta: zaļais jumts uz jaunas vai esošas ēkas (angļu valodā)',
+        url: 'https://www.toronto.ca/services-payments/building-construction/building-permit/before-you-apply-for-a-building-permit/building-permit-application-guides/guides-for-structures/green-roof-on-a-new-or-existing-building/',
+      },
+      {
+        label: 'Toronto pilsēta: kā mainījušies Ontārio plānošanas noteikumi (angļu valodā)',
+        url: 'https://www.toronto.ca/wp-content/uploads/2026/07/96d1-how-ontarios-planning-rules-have-changed.pdf',
+      },
+      {
         label: 'Kopenhāgenas pašvaldība: vadlīnijas zaļajiem jumtiem, lieta 2010-5899 (dāņu valodā)',
         url: 'https://www.kk.dk/sites/default/files/agenda/24e52d13ccd7ce89a01ce15cf07ff6d2840fdc4e/13-bilag-1.PDF',
       },
@@ -327,10 +343,10 @@ export const detail: Record<CitiesEncyclopediaSlug, CitiesDetailCopy> = {
   'cool-and-permeable-pavements': {
     title: 'Vēsie un ūdenscaurlaidīgie segumi',
     hook: 'Ielas un stāvvietas var izbūvēt tā, lai saulē tās paliktu vēsākas vai laistu lietu zemē. Fīniksā atstarojošs pārklājums padarīja dzīvojamo rajonu ielas pusdienlaikā vidēji par 6,7 °C vēsākas, bet poraina stāvvieta Ņūhempšīrā samazināja lietusgāžu maksimālo noteci par 90%.',
-    imageAlt: 'Čikāgas šķērsiela, no jauna noklāta ar ūdenscaurlaidīgiem betona bruģakmeņiem, starp garāžām un atkritumu konteineriem',
-    caption: 'Čikāgas šķērsiela, no jauna noklāta ar ūdenscaurlaidīgu bruģi, Amerikas Savienoto Valstu Vides aizsardzības aģentūras fotogrāfijā no 2008. gada decembra. Lietus iesūcas šuvēs un akmens pamatnē zem tām, nevis kanalizācijā.',
-    credit: 'Foto: Amerikas Savienoto Valstu Vides aizsardzības aģentūra, Wikimedia Commons',
-    licenseLabel: 'publiskais īpašums (Amerikas Savienoto Valstu federālās valdības darbs)',
+    imageAlt: 'Zaļa šķērsiela Milvoki ar ūdenscaurlaidīgu bruģa joslu vidū starp divām betona joslām, tālāk zālāji un mājas',
+    caption: 'Zaļa šķērsiela Sautlonas dzīvojamā rajonā Milvoki, Viskonsinas štatā, 2012. gada oktobrī. To uzbūvēja 2011. gadā ar ūdenscaurlaidīgu bruģa joslu vidū, lai lietus iesūktos zemē, nevis notecētu kanalizācijā.',
+    credit: 'Foto: Aaron Volkening, Wikimedia Commons, samazinājis Fix Planet',
+    licenseLabel: 'Creative Commons „Autorības norāde 2.0 vispārīgā (valsts tiesībām nepielāgotā) versija”',
     what: [
       'Šajā lapā ir divi dažādi risinājumi, jo abi maina zemi zem mūsu kājām. Vēss segums sakarst mazāk nekā parasts tumšs asfalts, visbiežāk tāpēc, ka tas ir gaišāks un atstaro vairāk saules, dažreiz tāpēc, ka tas notur ūdeni, kas iztvaiko. Ūdenscaurlaidīgs segums laiž lietu cauri. Porains asfalts, porains betons un betona bruģis ar grants šuvēm guļ uz bieza šķembu pamata, kas glabā ūdeni, līdz tas iesūcas gruntī vai lēnām aizplūst.',
       'Klātas virsmas aizņem lielu daļu jebkuras pilsētas. Fīniksā ceļi, ietves un stāvvietas veido aptuveni 40% pilsētas zemes. Tumšs segums uzkrāj dienas siltumu un atdod to vakarā un naktī, bet noslēgta zeme novada katru lietusgāzi kanalizācijā, kas var pārplūst un aiznest netīrumus, eļļu un metālus upēs.',

@@ -259,7 +259,7 @@ export const detail: Record<CitiesEncyclopediaSlug, CitiesDetailCopy> = {
       'Nowy Jork pokazuje, co potrafi powłoka. 22 lipca 2011 roku, w dniu rekordowego zużycia prądu podczas fali upałów, niektóre ciemne dachy w mieście nagrzały się do około 77 °C. Na dachu doświadczalnym tania biała powłoka, którą promuje miasto, była o około 23 °C chłodniejsza od tradycyjnego czarnego dachu, a przez całe lato obniżała szczytową temperaturę dachu średnio o około 24 °C. Wykazało to badanie Uniwersytetu Columbia i naukowców z Instytutu Badań Kosmicznych imienia Goddarda amerykańskiej agencji kosmicznej. Miejski program „Chłodne dachy” w Nowym Jorku, rozpoczęty we wrześniu 2009 roku, do kwietnia 2019 roku pokrył ponad 10 milionów stóp kwadratowych dachów, około 930 000 metrów kwadratowych. Dla organizacji pozarządowych, mieszkań przystępnych cenowo i budynków społecznych jest bezpłatny, a pracę wykonują szkoleni do niej miejscowi bezrobotni.',
       'Ahmadabad w zachodnich Indiach przygotował pierwszy plan działania na wypadek upałów w 2013 roku, po tym jak fala upałów w 2010 roku spowodowała 1344 dodatkowe zgony. W latach 2017 i 2018 miasto pomalowało białym mlekiem wapiennym dachy 3000 domów ubogich rodzin, po 500 w każdej z sześciu stref, prawie 2% takich gospodarstw domowych w mieście. Farba wapienna kosztowała około pół rupii za stopę kwadratową, około 5,4 rupii za metr kwadratowy. Plan podaje, że jasne dachy mogą obniżyć temperaturę w domach o 2 do 5 °C, zależnie od warunków. Niewielkie badanie Indyjskiego Instytutu Zdrowia Publicznego w Gandhinagarze objęło w październiku 2017 roku 16 domów i wykazało mniejszy zysk: pod blaszanym dachem z odblaskową białą farbą powietrze w domu było średnio o 1 °C chłodniejsze niż pod gołą blachą.',
       'Zielone dachy chłodzą powierzchnię dachu jeszcze mocniej. Chicago zaczęło obsadzać dach ratusza w kwietniu 2000 roku: 20 000 roślin 156 rodzajów i odmian na około 1860 metrach kwadratowych. W gorące sierpniowe popołudnie obsadzony dach miał od 33 do 48 °C, a ciemny, smołowany dach sąsiedniego budynku władz hrabstwa 76 °C, zaś powietrze tuż nad zielonym dachem było o około 4 °C chłodniejsze. Takie dane podaje Agencja Ochrony Środowiska Stanów Zjednoczonych.',
-      'Niektóre miasta wymagają dziś obsadzonych dachów. Uchwała Toronto o zielonych dachach nakazywała nowym budynkom mieszkalnym, biurowym i publicznym obsadzić od 20 do 60% dostępnej powierzchni dachu, tym więcej, im większy budynek, a według miasta dzięki niej w latach 2010 do 2025 powstało ponad 1200 zielonych dachów. Od 2010 roku Kopenhaga wpisuje zielone dachy do większości nowych miejscowych planów zagospodarowania dla dachów o nachyleniu 30 stopni lub mniejszym. Według miejskich wytycznych taki dach powinien spełniać co najmniej dwa z kilku zadań, na przykład wchłaniać od 50 do 80% padającego na niego deszczu, a zatwierdzone dotąd plany dają razem około 200 000 metrów kwadratowych zielonych dachów.',
+      'Niektóre miasta wymagają dziś obsadzonych dachów. Uchwała Toronto o zielonych dachach nakazywała nowym budynkom mieszkalnym, biurowym i publicznym obsadzić od 20 do 60% dostępnej powierzchni dachu, tym więcej, im większy budynek, a według miasta dzięki niej w latach 2010 do 2025 powstało ponad 1200 zielonych dachów. W 2025 roku prowincja Ontario zniosła ten obowiązek. Dekretem Rady Wykonawczej 1374/2025, zatwierdzonym 23 października 2025 roku, wyznaczyła 3 listopada 2025 roku jako dzień, w którym uchylony zostaje artykuł 108 ustawy o mieście Toronto z 2006 roku, ten, który pozwalał miastu wymagać zielonych dachów. Miasto podaje, że uchwała o dachach dlatego już nie obowiązuje. Od 2010 roku Kopenhaga wpisuje zielone dachy do większości nowych miejscowych planów zagospodarowania dla dachów o nachyleniu 30 stopni lub mniejszym. Według miejskich wytycznych taki dach powinien spełniać co najmniej dwa z kilku zadań, na przykład wchłaniać od 50 do 80% padającego na niego deszczu, a zatwierdzone dotąd plany dają razem około 200 000 metrów kwadratowych zielonych dachów.',
       'Chodzi nie tylko o wygodę, ale i o zdrowie. Badanie modelowe w Wielkiej Brytanii, na które powołuje się amerykańska agencja, wykazało, że jasne dachy w całym mieście mogłyby zapobiec 18% zgonów z powodu upału związanych z miejską wyspą ciepła.',
     ],
     read: [
@@ -308,6 +308,22 @@ export const detail: Record<CitiesEncyclopediaSlug, CitiesDetailCopy> = {
         url: 'https://www.toronto.ca/city-government/planning-development/official-plan-guidelines/green-roofs/green-roof-bylaw/',
       },
       {
+        label: 'Rząd Ontario: dekret Rady Wykonawczej 1374/2025 (po angielsku)',
+        url: 'https://www.ontario.ca/orders-in-council/oc-13742025',
+      },
+      {
+        label: 'Rząd Ontario: załącznik do dekretu Rady Wykonawczej 1374/2025 (po angielsku)',
+        url: 'https://www.ontario.ca/page/schedule-order-council-13742025',
+      },
+      {
+        label: 'Miasto Toronto: zielony dach na nowym lub istniejącym budynku (po angielsku)',
+        url: 'https://www.toronto.ca/services-payments/building-construction/building-permit/before-you-apply-for-a-building-permit/building-permit-application-guides/guides-for-structures/green-roof-on-a-new-or-existing-building/',
+      },
+      {
+        label: 'Miasto Toronto: jak zmieniły się przepisy planistyczne Ontario (po angielsku)',
+        url: 'https://www.toronto.ca/wp-content/uploads/2026/07/96d1-how-ontarios-planning-rules-have-changed.pdf',
+      },
+      {
         label: 'Gmina Kopenhaga: wytyczne dla zielonych dachów, sprawa 2010-5899 (po duńsku)',
         url: 'https://www.kk.dk/sites/default/files/agenda/24e52d13ccd7ce89a01ce15cf07ff6d2840fdc4e/13-bilag-1.PDF',
       },
@@ -320,10 +336,10 @@ export const detail: Record<CitiesEncyclopediaSlug, CitiesDetailCopy> = {
   'cool-and-permeable-pavements': {
     title: 'Chłodne i przepuszczalne nawierzchnie',
     hook: 'Ulice i parkingi można układać tak, by na słońcu pozostawały chłodniejsze albo przepuszczały deszcz w głąb ziemi. W Phoenix odblaskowa powłoka sprawiła, że ulice osiedlowe były w południe średnio o 6,7 °C chłodniejsze, a porowaty parking w New Hampshire zmniejszył szczytowy odpływ podczas ulew o 90%.',
-    imageAlt: 'Uliczka w Chicago na nowo wyłożona przepuszczalną kostką betonową, między garażami i pojemnikami na śmieci',
-    caption: 'Uliczka w Chicago na nowo wyłożona przepuszczalną kostką, na zdjęciu Agencji Ochrony Środowiska Stanów Zjednoczonych z grudnia 2008 roku. Deszcz wsiąka w szczeliny i w kamienną podbudowę, a nie spływa do kanalizacji.',
-    credit: 'Zdjęcie: Agencja Ochrony Środowiska Stanów Zjednoczonych, Wikimedia Commons',
-    licenseLabel: 'domena publiczna (praca rządu federalnego Stanów Zjednoczonych)',
+    imageAlt: 'Zielona uliczka w Milwaukee z pasem przepuszczalnej kostki pośrodku między dwoma pasami betonu, za nimi trawniki i domy',
+    caption: 'Zielona uliczka na osiedlu Southlawn w Milwaukee w stanie Wisconsin w październiku 2012 roku. Zbudowano ją w 2011 roku z pasem przepuszczalnej kostki pośrodku, żeby deszcz wsiąkał w ziemię, a nie spływał do kanalizacji.',
+    credit: 'Zdjęcie: Aaron Volkening, Wikimedia Commons, zmniejszył Fix Planet',
+    licenseLabel: 'Creative Commons Uznanie autorstwa 2.0 Uniwersalna',
     what: [
       'Na tej stronie są dwa różne rozwiązania, bo oba zmieniają grunt pod naszymi stopami. Chłodna nawierzchnia nagrzewa się mniej niż zwykły ciemny asfalt, najczęściej dlatego, że jest jaśniejsza i odbija więcej słońca, czasem dlatego, że zatrzymuje wodę, która paruje. Nawierzchnia przepuszczalna przepuszcza deszcz. Porowaty asfalt, porowaty beton i kostka betonowa ze szczelinami wypełnionymi żwirem leżą na grubej podbudowie z tłucznia, która magazynuje wodę, dopóki nie wsiąknie w grunt albo powoli nie odpłynie.',
       'Utwardzone powierzchnie zajmują dużą część każdego miasta. W Phoenix drogi, chodniki i parkingi stanowią około 40% terenów miejskich. Ciemna nawierzchnia gromadzi ciepło dnia i oddaje je wieczorem i nocą, a uszczelniony grunt kieruje każdą ulewę do kanalizacji, która może się przepełnić i wynieść brud, olej i metale do rzek.',

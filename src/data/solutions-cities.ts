@@ -130,9 +130,9 @@ export const citiesEncyclopediaMeta: { slug: CitiesEncyclopediaSlug; image: Citi
     slug: 'cool-and-permeable-pavements',
     image: img(
       'cool-and-permeable-pavements.webp',
-      'Public domain',
-      'https://commons.wikimedia.org/wiki/Template:PD-USGov-EPA',
-      'https://commons.wikimedia.org/wiki/File:Permeable_pavers_alley_Chicago.jpg',
+      'CC BY 2.0',
+      'https://creativecommons.org/licenses/by/2.0/',
+      'https://commons.wikimedia.org/wiki/File:MKE-GreenAlley_Southlawn_15.jpg',
     ),
   },
   {
