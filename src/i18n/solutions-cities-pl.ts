@@ -1,4 +1,8 @@
-import type { CitiesDetailCopy, CitiesEncyclopediaSlug } from '../data/solutions-cities';
+import type {
+  CitiesDetailCopy,
+  CitiesEncyclopediaSlug,
+  CitiesGridSlug,
+} from '../data/solutions-cities';
 import type { SolutionCopy } from '../data/solutions';
 
 const brtPdf =
@@ -8,7 +12,7 @@ const walkPdf =
 const roadPdf =
   'https://documents1.worldbank.org/curated/en/099031724120560318/pdf/P1766281e0163d01218640121bea8238a86.pdf';
 
-export const grid: Record<CitiesEncyclopediaSlug, SolutionCopy> = {
+export const grid: Record<CitiesGridSlug, SolutionCopy> = {
   'bus-rapid-transit': {
     problemTitle: 'Autobusy stoją w tych samych korkach co samochody',
     fixTitle: 'Szybki transport autobusowy',
@@ -237,6 +241,252 @@ export const detail: Record<CitiesEncyclopediaSlug, CitiesDetailCopy> = {
       {
         label: 'Międzynarodowa Agencja Energetyczna: „Globalne perspektywy pojazdów elektrycznych 2026”',
         url: 'https://www.iea.org/reports/global-ev-outlook-2026',
+      },
+    ],
+  },
+  'cool-and-green-roofs': {
+    title: 'Jasne i zielone dachy',
+    hook: 'Dach można pokryć jasną powłoką, która odbija słońce, albo obsadzić roślinami. W Nowym Jorku biały dach był latem 2011 roku w najgorętszych godzinach średnio o około 24 °C chłodniejszy od czarnego, a Toronto liczy ponad 1200 zielonych dachów zbudowanych na mocy miejskiej uchwały w latach 2010 do 2025.',
+    imageAlt: 'Obsadzony dach podium ratusza w Toronto: wysokie trawy, fioletowe jeżówki i biała ścieżka obok wysokiej betonowej wieży',
+    caption: 'Obsadzony dach podium ratusza w Toronto w lipcu 2010 roku. Ukończono go w 2009 roku podczas przebudowy budynku i był wtedy największym ogólnodostępnym zielonym dachem w mieście.',
+    credit: 'Zdjęcie: GreenRoofGardener, Wikimedia Commons, zmniejszenie: Fix Planet',
+    licenseLabel: 'Creative Commons Uznanie autorstwa, na tych samych warunkach, 3.0 (wersja ogólna, bez dostosowania do prawa krajowego)',
+    what: [
+      'Większość dachów w miastach jest ciemna. Smoła, papa i ciemne gonty pochłaniają światło słoneczne, więc w letnie popołudnie sam dach staje się jedną z najgorętszych powierzchni w mieście. Można to zmienić na dwa sposoby. Jasny, czyli chłodny dach odbija więcej słońca z powrotem w niebo dzięki białej lub jasnej powłoce, odblaskowej membranie, jasnym dachówkom albo specjalnym gontom. Zielony dach to warstwa hydroizolacji, warstwa drenażowa, podłoże i rośliny na budynku, dzięki którym dach sam się ocienia i chłodzi, gdy rośliny parują wodę.',
+      'Jasne dachy są tanie i szybkie: powłokę można nałożyć wałkiem na płaski dach w jeden dzień. Zielone dachy są droższe i cięższe, ale zatrzymują deszcz, dają miejsce owadom i ptakom i chronią hydroizolację pod spodem przed słońcem i mrozem. Lekkie zielone dachy mają kilka centymetrów podłoża i wytrzymałe niskie rośliny. Głębsze mogą unieść trawę, krzewy, a nawet małe drzewa, ale potrzebują mocniejszej konstrukcji i stałej pielęgnacji.',
+    ],
+    why: [
+      'Nowy Jork pokazuje, co potrafi powłoka. 22 lipca 2011 roku, w dniu rekordowego zużycia prądu podczas fali upałów, niektóre ciemne dachy w mieście nagrzały się do około 77 °C. Na dachu doświadczalnym tania biała powłoka, którą promuje miasto, była o około 23 °C chłodniejsza od tradycyjnego czarnego dachu, a przez całe lato obniżała szczytową temperaturę dachu średnio o około 24 °C. Wykazało to badanie Uniwersytetu Columbia i naukowców z Instytutu Badań Kosmicznych imienia Goddarda amerykańskiej agencji kosmicznej. Miejski program „Chłodne dachy” w Nowym Jorku, rozpoczęty we wrześniu 2009 roku, do kwietnia 2019 roku pokrył ponad 10 milionów stóp kwadratowych dachów, około 930 000 metrów kwadratowych. Dla organizacji pozarządowych, mieszkań przystępnych cenowo i budynków społecznych jest bezpłatny, a pracę wykonują szkoleni do niej miejscowi bezrobotni.',
+      'Ahmadabad w zachodnich Indiach przygotował pierwszy plan działania na wypadek upałów w 2013 roku, po tym jak fala upałów w 2010 roku spowodowała 1344 dodatkowe zgony. W latach 2017 i 2018 miasto pomalowało białym mlekiem wapiennym dachy 3000 domów ubogich rodzin, po 500 w każdej z sześciu stref, prawie 2% takich gospodarstw domowych w mieście. Farba wapienna kosztowała około pół rupii za stopę kwadratową, około 5,4 rupii za metr kwadratowy. Plan podaje, że jasne dachy mogą obniżyć temperaturę w domach o 2 do 5 °C, zależnie od warunków. Niewielkie badanie Indyjskiego Instytutu Zdrowia Publicznego w Gandhinagarze objęło w październiku 2017 roku 16 domów i wykazało mniejszy zysk: pod blaszanym dachem z odblaskową białą farbą powietrze w domu było średnio o 1 °C chłodniejsze niż pod gołą blachą.',
+      'Zielone dachy chłodzą powierzchnię dachu jeszcze mocniej. Chicago zaczęło obsadzać dach ratusza w kwietniu 2000 roku: 20 000 roślin 156 rodzajów i odmian na około 1860 metrach kwadratowych. W gorące sierpniowe popołudnie obsadzony dach miał od 33 do 48 °C, a ciemny, smołowany dach sąsiedniego budynku władz hrabstwa 76 °C, zaś powietrze tuż nad zielonym dachem było o około 4 °C chłodniejsze. Takie dane podaje Agencja Ochrony Środowiska Stanów Zjednoczonych.',
+      'Niektóre miasta wymagają dziś obsadzonych dachów. Uchwała Toronto o zielonych dachach nakazywała nowym budynkom mieszkalnym, biurowym i publicznym obsadzić od 20 do 60% dostępnej powierzchni dachu, tym więcej, im większy budynek, a według miasta dzięki niej w latach 2010 do 2025 powstało ponad 1200 zielonych dachów. W 2025 roku prowincja Ontario zniosła ten obowiązek. Dekretem Rady Wykonawczej 1374/2025, zatwierdzonym 23 października 2025 roku, wyznaczyła 3 listopada 2025 roku jako dzień, w którym uchylony zostaje artykuł 108 ustawy o mieście Toronto z 2006 roku, ten, który pozwalał miastu wymagać zielonych dachów. Miasto podaje, że uchwała o dachach dlatego już nie obowiązuje. Od 2010 roku Kopenhaga wpisuje zielone dachy do większości nowych miejscowych planów zagospodarowania dla dachów o nachyleniu 30 stopni lub mniejszym. Według miejskich wytycznych taki dach powinien spełniać co najmniej dwa z kilku zadań, na przykład wchłaniać od 50 do 80% padającego na niego deszczu, a zatwierdzone dotąd plany dają razem około 200 000 metrów kwadratowych zielonych dachów.',
+      'Chodzi nie tylko o wygodę, ale i o zdrowie. Badanie modelowe w Wielkiej Brytanii, na które powołuje się amerykańska agencja, wykazało, że jasne dachy w całym mieście mogłyby zapobiec 18% zgonów z powodu upału związanych z miejską wyspą ciepła.',
+    ],
+    read: [
+      'Dane o dachach mierzą trzy różne rzeczy i łatwo je pomylić. Najbardziej zmienia się temperatura powierzchni dachu: o 23 do 24 °C w Nowym Jorku i o 28 do 43 °C w Chicago. Temperatura w pomieszczeniach zmienia się znacznie mniej: o 1,2 do 3,3 °C w domach bez klimatyzacji według przeglądu agencji i o 1 °C w zmierzonych domach w Ahmadabadzie. Najmniej zmienia się powietrze na ulicy poniżej. Agencja przytacza model dla Nowego Jorku, według którego zazielenienie wszystkich odpowiednich dachów obniżyłoby temperaturę powietrza w mieście średnio tylko o około 0,2 °C.',
+      'Jasny lub zielony dach chroni więc przede wszystkim ludzi pod nim i zmniejsza zużycie prądu na klimatyzację: według agencji odblaskowy dach może obniżyć szczytowe zapotrzebowanie na chłodzenie w domach z klimatyzacją o 11 do 27%. Aby zmienić powietrze całego miasta, dachy musiałyby się zmienić na bardzo dużą skalę, razem z drzewami i jaśniejszymi ulicami.',
+    ],
+    limits: [
+      'Biały dach działa tylko dopóty, dopóki pozostaje biały. Brud i pogoda go matowią, a nowojorskie badanie wykazało, że membrany ułożone przez fachowców przez kilka lat lepiej zachowały zdolność odbijania światła niż tańsza farba. Agencja zwraca też uwagę na niewielki dodatkowy koszt ogrzewania w zimnym klimacie, bo odblaskowy dach zimą przyjmuje mniej słońca. Jak podaje, letnie oszczędności zwykle go przewyższają.',
+      'Zielony dach wymaga budynku, który uniesie mokre podłoże, sprawdzonej hydroizolacji oraz podlewania i pielenia, zwłaszcza w pierwszych latach. Lekki deszcz zatrzymuje niemal w całości, a długą ulewę znacznie słabiej, więc najlepiej działa razem z innymi sposobami gospodarowania deszczówką. Kopenhaga dopuszcza wyjątki, gdy zielony dach jest technicznie niemożliwy albo zbyt mocno podraża budowę, a w 2010 roku miasto szacowało, że zielony dach kosztuje co najmniej 600 koron duńskich za metr kwadratowy więcej niż zwykły. Żaden z tych dachów nie zastąpi cienia na poziomie ulicy, gdzie upał odczuwa większość ludzi.',
+    ],
+    sources: [
+      {
+        label: 'Instytut Badań Kosmicznych imienia Goddarda, amerykańska agencja kosmiczna: „Jasne zamiast czarnego”, dachy Nowego Jorku stają się chłodniejsze (7 marca 2012 roku, po angielsku)',
+        url: 'https://www.giss.nasa.gov/research/news/20120307/',
+      },
+      {
+        label: 'Miasto Nowy Jork, Departament Usług dla Małych Firm: miasto ogłasza pokrycie ponad 10 milionów stóp kwadratowych energooszczędnych dachów (22 kwietnia 2019 roku, po angielsku)',
+        url: 'https://www.nyc.gov/site/sbs/about/pr20190422_NYCCoolRoofs.page',
+      },
+      {
+        label: 'Korporacja Miejska Ahmadabadu: plan działania na wypadek upałów, aktualizacja z 2019 roku, wersja uproszczona (po angielsku)',
+        url: 'https://www.nrdc.org/sites/default/files/ahmedabad-heat-action-plan-2019.pdf',
+      },
+      {
+        label: 'Rada Obrony Zasobów Naturalnych: „Zachować chłód”, modele miejskich programów jasnych dachów (10 maja 2018 roku, po angielsku)',
+        url: 'https://www.nrdc.org/bio/anjali-jaiswal/keeping-it-cool-models-city-cool-roof-programs',
+      },
+      {
+        label: 'Vellingiri i współautorzy, Indyjski Instytut Zdrowia Publicznego w Gandhinagarze: ocena jasnych dachów i ich wpływu na temperaturę w domach w slumsach Ahmadabadu (Centralne Archiwum Publikacji Medycznych, po angielsku)',
+        url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7227734/',
+      },
+      {
+        label: 'Agencja Ochrony Środowiska Stanów Zjednoczonych: „Jak ograniczać miejskie wyspy ciepła”, zbiór strategii, rozdział o zielonych dachach (po angielsku)',
+        url: 'https://www.epa.gov/sites/default/files/2014-06/documents/greenroofscompendium.pdf',
+      },
+      {
+        label: 'Agencja Ochrony Środowiska Stanów Zjednoczonych: pilotażowy projekt o miejskich wyspach ciepła, profil Chicago (archiwum, po angielsku)',
+        url: 'https://www.epa.gov/sites/default/files/2014-08/documents/chicago.pdf',
+      },
+      {
+        label: 'Agencja Ochrony Środowiska Stanów Zjednoczonych: jasne dachy przeciw wyspom ciepła (po angielsku)',
+        url: 'https://www.epa.gov/heatislands/using-cool-roofs-reduce-heat-islands',
+      },
+      {
+        label: 'Miasto Toronto: uchwała o zielonych dachach (po angielsku)',
+        url: 'https://www.toronto.ca/city-government/planning-development/official-plan-guidelines/green-roofs/green-roof-bylaw/',
+      },
+      {
+        label: 'Rząd Ontario: dekret Rady Wykonawczej 1374/2025 (po angielsku)',
+        url: 'https://www.ontario.ca/orders-in-council/oc-13742025',
+      },
+      {
+        label: 'Rząd Ontario: załącznik do dekretu Rady Wykonawczej 1374/2025 (po angielsku)',
+        url: 'https://www.ontario.ca/page/schedule-order-council-13742025',
+      },
+      {
+        label: 'Miasto Toronto: zielony dach na nowym lub istniejącym budynku (po angielsku)',
+        url: 'https://www.toronto.ca/services-payments/building-construction/building-permit/before-you-apply-for-a-building-permit/building-permit-application-guides/guides-for-structures/green-roof-on-a-new-or-existing-building/',
+      },
+      {
+        label: 'Miasto Toronto: jak zmieniły się przepisy planistyczne Ontario (po angielsku)',
+        url: 'https://www.toronto.ca/wp-content/uploads/2026/07/96d1-how-ontarios-planning-rules-have-changed.pdf',
+      },
+      {
+        label: 'Gmina Kopenhaga: wytyczne dla zielonych dachów, sprawa 2010-5899 (po duńsku)',
+        url: 'https://www.kk.dk/sites/default/files/agenda/24e52d13ccd7ce89a01ce15cf07ff6d2840fdc4e/13-bilag-1.PDF',
+      },
+      {
+        label: 'Partnerstwo „Państwo Zieleni”: zielone dachy Kopenhagi (po angielsku)',
+        url: 'https://stateofgreen.com/en/news/green-roofing-copenhagen/',
+      },
+    ],
+  },
+  'cool-and-permeable-pavements': {
+    title: 'Chłodne i przepuszczalne nawierzchnie',
+    hook: 'Ulice i parkingi można układać tak, by na słońcu pozostawały chłodniejsze albo przepuszczały deszcz w głąb ziemi. W Phoenix odblaskowa powłoka sprawiła, że ulice osiedlowe były w południe średnio o 6,7 °C chłodniejsze, a porowaty parking w New Hampshire zmniejszył szczytowy odpływ podczas ulew o 90%.',
+    imageAlt: 'Uliczka w Chicago na nowo wyłożona przepuszczalną kostką betonową, między garażami i pojemnikami na śmieci',
+    caption: 'Uliczka w Chicago na nowo wyłożona przepuszczalną kostką, na zdjęciu Agencji Ochrony Środowiska Stanów Zjednoczonych z grudnia 2008 roku. Deszcz wsiąka w szczeliny i w kamienną podbudowę, a nie spływa do kanalizacji.',
+    credit: 'Zdjęcie: Agencja Ochrony Środowiska Stanów Zjednoczonych, Wikimedia Commons',
+    licenseLabel: 'domena publiczna (praca rządu federalnego Stanów Zjednoczonych)',
+    what: [
+      'Na tej stronie są dwa różne rozwiązania, bo oba zmieniają grunt pod naszymi stopami. Chłodna nawierzchnia nagrzewa się mniej niż zwykły ciemny asfalt, najczęściej dlatego, że jest jaśniejsza i odbija więcej słońca, czasem dlatego, że zatrzymuje wodę, która paruje. Nawierzchnia przepuszczalna przepuszcza deszcz. Porowaty asfalt, porowaty beton i kostka betonowa ze szczelinami wypełnionymi żwirem leżą na grubej podbudowie z tłucznia, która magazynuje wodę, dopóki nie wsiąknie w grunt albo powoli nie odpłynie.',
+      'Utwardzone powierzchnie zajmują dużą część każdego miasta. W Phoenix drogi, chodniki i parkingi stanowią około 40% terenów miejskich. Ciemna nawierzchnia gromadzi ciepło dnia i oddaje je wieczorem i nocą, a uszczelniony grunt kieruje każdą ulewę do kanalizacji, która może się przepełnić i wynieść brud, olej i metale do rzek.',
+    ],
+    why: [
+      'W 2020 roku Phoenix na pustyni w Arizonie pokryło jasną odblaskową powłoką 36 mil ulic osiedlowych, około 58 kilometrów, oraz jeden publiczny parking. Naukowcy z Uniwersytetu Stanowego Arizony zmierzyli trzy pokryte osiedla w bardzo gorące dni sierpnia i września 2020 roku. Ulice z powłoką były w południe średnio o 6,7 °C chłodniejsze od zwykłego asfaltu, po południu o 5,8 °C, a miejscami nawet o 8,9 °C. Powietrze dwa metry nad ulicą zmieniło się znacznie mniej: tuż po zachodzie słońca było średnio o 0,3 °C chłodniejsze.',
+      'To samo badanie wykazało ciemną stronę. W środku dnia człowiek idący po ulicy z powłoką przyjmował więcej ciepła, bo jasna powierzchnia odbijała słońce z powrotem w górę, prosto na niego. Średnia temperatura promieniowania, miara ciepła, które ciało otrzymuje od słońca i otaczających powierzchni, była w południe i po południu wyższa o około 3,1 °C. O wschodzie i zachodzie słońca różnica znikała.',
+      'Nawierzchnie przepuszczalne działają też w zimnym klimacie. Uniwersytet New Hampshire w latach 2004 do 2008 obserwował parking z porowatego asfaltu w pobliżu wybrzeża stanu, gdzie mrozy trwają zwykle około sześciu miesięcy w roku. W porównaniu ze zwykłą nawierzchnią szczytowy odpływ wody z parkingu spadł o 90%. Mróz sięgał 71 centymetrów w głąb gruntu, ale nie pogorszył odwodnienia ani nie wypchnął nawierzchni. Według Agencji Ochrony Środowiska Stanów Zjednoczonych parking potrzebował też o 75% mniej środków przeciwoblodzeniowych niż inne parkingi, bo woda odpływa, zanim zdąży zamarznąć.',
+      'Chicago ma około 1900 mil publicznych uliczek, około 3060 kilometrów, a wiele z nich nie jest podłączonych do kanalizacji deszczowej i zalewa je po ulewach. Od 2007 roku miejski wydział transportu przebudował ponad 400 z nich na zielone uliczki: z nawierzchnią przepuszczalną, podziemnymi zbiornikami na deszczówkę, jasnym betonem odbijającym słońce i materiałami z recyklingu. Każdy okręg miasta wybiera teraz jedną zieloną uliczkę rocznie.',
+      'Na podstawie wielu badań amerykańska agencja stwierdza, że nawierzchnie przepuszczalne zmniejszają odpływ wód opadowych o 25 do 100%, zależnie od konstrukcji, grubości podbudowy z tłucznia i tego, jak dobrze odprowadza wodę grunt pod spodem.',
+    ],
+    read: [
+      'Dane o nawierzchniach zwykle opisują powierzchnię, a nie powietrze, którym oddychamy, ani upał, który czujemy. Powierzchnia chłodniejsza o kilka stopni ma znaczenie dla ciepła oddawanego nocą i dla trwałości nawierzchni, ale powietrze nad nią zmienia się o dziesiąte części stopnia, jak w Phoenix. Gdy miasto podaje wynik chłodnej nawierzchni, warto zapytać, co z trojga zmierzono: powierzchnię, powietrze czy ciepło docierające do człowieka.',
+      'W przypadku nawierzchni przepuszczalnych odpływ szczytowy i objętość odpływu to różne miary. Spadek odpływu szczytowego o 90% oznacza, że woda odpływa powoli, a nie falą, co chroni kanalizację i strumienie podczas ulewy. Natomiast to, jaka część deszczu w ogóle nie opuszcza terenu, zależy od gruntu: piasek może przyjąć prawie całą wodę, glina znacznie mniej. Dlatego wyniki wahają się od 25 do 100%.',
+    ],
+    limits: [
+      'Drobny brud z czasem zatyka nawierzchnię przepuszczalną, więc trzeba ją czyścić odkurzaczami ulicznymi, i nie należy jej układać tam, gdzie może się rozlać paliwo lub chemikalia, ani tam, gdzie ciężki ruch ściera powierzchnię. Nie wolno zostawiać na niej pryzm śniegu, bo woda z topniejącego śniegu niesie piasek w szczeliny. Jak zauważa agencja, zatkanie rzadko uszczelnia nawierzchnię całkowicie, a czyszczenie odkurzaczami pomaga ją przywrócić.',
+      'Odblaskowa powłoka może sprawić, że w południe ulica jest mniej przyjemna dla pieszych, jak przekonało się Phoenix, nawet jeśli sama jezdnia pozostaje chłodniejsza. Dlatego w gorących miastach naturalnym partnerem jaśniejszej ulicy jest cień drzew i budynków, tak by ulica była chłodniejsza i przy ziemi, i dla ludzi, którzy z niej korzystają.',
+    ],
+    sources: [
+      {
+        label: 'Uniwersytet Stanowy Arizony i miasto Phoenix: pilotażowy program chłodnych nawierzchni, wspólne badanie (wrzesień 2021 roku, po angielsku)',
+        url: 'https://globalfutures.asu.edu/sustainabilitysolutions/wp-content/uploads/sites/37/2025/03/COPE-Report_FULLFINAL.pdf',
+      },
+      {
+        label: 'Roseen i współautorzy, Centrum Wód Opadowych Uniwersytetu New Hampshire: jakość wody i działanie hydrologiczne porowatego asfaltu do oczyszczania wód opadowych w zimnym klimacie (czasopismo inżynierii środowiska, 2012 rok, po angielsku)',
+        url: 'https://scholars.unh.edu/stormwater/6/',
+      },
+      {
+        label: 'Agencja Ochrony Środowiska Stanów Zjednoczonych: najlepsze praktyki dla wód opadowych, nawierzchnie przepuszczalne (grudzień 2021 roku, po angielsku)',
+        url: 'https://www.epa.gov/system/files/documents/2021-11/bmp-permeable-pavements.pdf',
+      },
+      {
+        label: 'Miasto Chicago, Wydział Transportu: zielone uliczki (po angielsku)',
+        url: 'https://www.chicago.gov/city/en/depts/cdot/provdrs/street/svcs/green_alleys.html',
+      },
+    ],
+  },
+  'street-trees': {
+    title: 'Drzewa przy ulicach',
+    hook: 'Drzewa ocieniają ulice i chłodzą powietrze, parując wodę. W 93 miastach Europy zwiększenie udziału drzew do 30% zapobiegłoby latem 2015 roku, według szacunków, 2644 przedwczesnym zgonom, a Melbourne do 2040 roku niemal podwaja zasięg koron swoich drzew.',
+    imageAlt: 'Duże drzewa zwierające korony nad ulicą Collinsa w centrum Melbourne, pod nimi tramwaj, samochody i piesi',
+    caption: 'Ulica Collinsa w centrum Melbourne w Australii, luty 2023 roku. Miasto planuje swoje drzewa uliczne jako jeden miejski las i śledzi, jaką część ziemi przykrywają ich korony.',
+    credit: 'Zdjęcie: -wuppertaler, Wikimedia Commons, zmniejszenie: Fix Planet',
+    licenseLabel: 'Creative Commons Uznanie autorstwa 4.0 Międzynarodowa',
+    what: [
+      'Drzewa uliczne rosną wzdłuż dróg i na placach, w chodnikach, na trawnikach i w pasach zieleni. Razem z drzewami w parkach i ogrodach tworzą okap koron miasta, czyli tę część ziemi, którą przykrywają korony, gdy patrzy się z góry. Drzewa chłodzą ulicę na dwa sposoby. Ich cień osłania przed słońcem ludzi, chodniki i ściany, a liście parują wodę, która parując, odbiera ciepło powietrzu.',
+      'Drzewa zatrzymują też deszcz na liściach i wchłaniają go w glebę przy korzeniach, więc mniej wody trafia do kanalizacji, jak pokazuje skala deszczu powyżej. Drzewo potrzebuje lat, by urosnąć, i najwięcej cienia daje duże i zdrowe, dlatego to, jak długo drzewa żyją, jest równie ważne jak to, ile się ich sadzi.',
+    ],
+    why: [
+      'Badanie 93 miast Europy, opublikowane w 2023 roku w czasopiśmie Lancet, oszacowało, ile życia kosztuje dodatkowe ciepło miast. Latem 2015 roku, od czerwca do sierpnia, miasta były średnio o 1,5 °C cieplejsze od otaczających je terenów wiejskich, licząc tam, gdzie mieszkają ludzie, a około 6700 przedwczesnych zgonów można było przypisać temu dodatkowemu ciepłu, 4,3% wszystkich letnich zgonów. Zwiększenie udziału drzew do 30% w każdej części każdego miasta ochłodziłoby miasta średnio o 0,4 °C, a niektóre nawet o 1,3 °C, i według szacunków zapobiegłoby 2644 z tych zgonów, mniej więcej dwóm na każde pięć.',
+      'Pomiary ulica po ulicy pokazują, jak wiele znaczą korony. W Madison w stanie Wisconsin w Stanach Zjednoczonych badacze jeździli rowerami z czujnikami po dziesięciu trasach o długości około siedmiu kilometrów każda i latem zapisywali temperaturę powietrza co pięć metrów. Ich praca ukazała się w 2019 roku w czasopiśmie Narodowej Akademii Nauk Stanów Zjednoczonych. W dzień powietrze na jednej trasie różniło się średnio o 3,5 °C. Najchłodniejsze były miejsca, gdzie korony przykrywały ponad 40% ziemi dookoła, na obszarze mniej więcej wielkości kwartału ulic. Na przykład na terenie trawiastym przejście od braku drzew do 40% pokrycia chłodziło powietrze o około 0,3 °C, a przejście od 40 do 80% o kolejne około 0,8 °C.',
+      'Melbourne w Australii jako jedno z pierwszych miast zaczęło planować swoje drzewa jako jeden miejski las. Jego strategia z 2012 roku zakłada zwiększenie pokrycia koronami z 22 do 40% do 2040 roku. Ogranicza też każdy gatunek drzew do 5% wszystkich drzew, każdy rodzaj do 10% i każdą rodzinę do 20%, aby jeden szkodnik czy jedna choroba nie mogły ogołocić ulic. Do marca 2023 roku miasto posadziło w ciągu dziesięciu lat ponad 47 000 drzew, opiekowało się ponad 78 000 drzew publicznych i osiągnęło pokrycie koronami 25,22%.',
+      'Miasta Europy startują z bardzo różnych pozycji. Europejska Agencja Środowiska ustaliła, że w 2018 roku korony drzew przykrywały średnio 30% powierzchni miast w 38 krajach, które obejmuje, ponad połowę powierzchni miast w Finlandii i Norwegii i mniej niż 10% na Cyprze, w Islandii i na Malcie. Wśród stolic udział drzew wahał się od 4% w Nikozji do 72% w Oslo. Agencja wspomina prostą regułę „3-30-300”: każdy powinien widzieć z domu co najmniej trzy drzewa, każda okolica powinna mieć co najmniej 30% pokrycia drzewami, a każdy powinien mieszkać nie dalej niż 300 metrów od terenu zielonego o powierzchni co najmniej jednego hektara.',
+    ],
+    read: [
+      'Udział drzew zależy od sposobu liczenia. Europejska Agencja Środowiska liczy korony na całej powierzchni miasta, łącznie z lasami na obrzeżach. Badanie w czasopiśmie Lancet patrzyło na drzewa tam, gdzie mieszkają ludzie, w kwadratach po 250 metrów, i znalazło średnio tylko 14,9% w swoich 93 miastach. Obie liczby są prawdziwe, tylko odpowiadają na różne pytania. Dla ludzi na rozgrzanej ulicy liczą się drzewa blisko domu.',
+      'Z danymi o chłodzeniu też trzeba uważać. 1,6 °C na skali chłodzenia powyżej to średnia z przeglądu 308 badań, które porównywały lasy miejskie z częściami miasta bez zieleni. Pojedyncza ulica z młodymi drzewami ochłodzi się znacznie mniej, a duży park bardziej. Drzewa chłodzą najmocniej za dnia. Nocą ich wpływ jest niewielki i więcej znaczy ilość utwardzonej powierzchni, jak wykazało badanie w Madison.',
+    ],
+    limits: [
+      'Wiele drzew ulicznych ginie młodo. Przegląd 16 wcześniejszych badań, opublikowany w 2011 roku, oszacował, że każdego roku ginie od 3,5 do 5,1% posadzonych drzew ulicznych, co daje posadzonemu drzewu średnio tylko od 19 do 28 lat życia przy ulicy. Drzewa potrzebują dość gleby dla korzeni, wody w suche lata i ochrony przed samochodami, solą drogową i rozkopami pod kable i rury.',
+      'Cele sadzenia łatwo ogłosić, a trudno osiągnąć. Melbourne w ciągu mniej więcej dziesięciu lat zyskało nieco ponad trzy punkty procentowe pokrycia koronami, a do 2040 roku potrzebuje jeszcze prawie piętnastu. Drzewa potrzebują też miejsca, które ulice często oddają parkowaniu lub ruchowi. Agencja Ochrony Środowiska Stanów Zjednoczonych zauważa, że części miast z mniejszą ilością zieleni są gorętsze i mieszka w nich więcej ludzi o niskich dochodach, więc to, gdzie sadzi się drzewa, jest kwestią nie tylko klimatu, ale i sprawiedliwości.',
+    ],
+    sources: [
+      {
+        label: 'Iungman i współautorzy: chłodzenie miast dzięki zielonej infrastrukturze, ocena wpływu na zdrowie w miastach Europy (czasopismo Lancet, 2023 rok), repozytorium Londyńskiej Szkoły Higieny i Medycyny Tropikalnej (po angielsku)',
+        url: 'https://researchonline.lshtm.ac.uk/id/eprint/4668939/',
+      },
+      {
+        label: 'Ziter i współautorzy: zależne od skali oddziaływanie koron drzew i powierzchni uszczelnionych zmniejsza dzienne ciepło w mieście latem (czasopismo Narodowej Akademii Nauk Stanów Zjednoczonych, 2019 rok, kopia autorska, po angielsku)',
+        url: 'https://www.carlyziter.com/uploads/5/3/4/6/53462323/ziter_etalpnas2019_urbanheat.pdf',
+      },
+      {
+        label: 'Miasto Melbourne: strategia miejskiego lasu (po angielsku)',
+        url: 'https://www.melbourne.vic.gov.au/urban-forest-strategy',
+      },
+      {
+        label: 'Miasto Melbourne: „Nasze wielkie zielone miasto” (24 marca 2023 roku, po angielsku)',
+        url: 'https://www.melbourne.vic.gov.au/news/our-big-green-city',
+      },
+      {
+        label: 'Europejska Agencja Środowiska: komu służy przyroda w miastach? Nierówności społeczne w dostępie do terenów zielonych i niebieskich w Europie (po angielsku)',
+        url: 'https://www.eea.europa.eu/en/analysis/publications/who-benefits-from-nature-in-cities-social-inequalities-in-access-to-urban-green-and-blue-spaces-across-europe',
+      },
+      {
+        label: 'Roman i Scatena: przeżywalność drzew ulicznych, metaanaliza wcześniejszych badań i badanie terenowe w Filadelfii (czasopismo o leśnictwie i zieleni miejskiej, 2011 rok), Uniwersytet Pensylwanii (po angielsku)',
+        url: 'https://earth.sas.upenn.edu/content/street-tree-survival-rates-meta-analysis-previous-studies-and-application-field-survey',
+      },
+      {
+        label: 'Agencja Ochrony Środowiska Stanów Zjednoczonych: korzyści z drzew i roślinności (po angielsku)',
+        url: 'https://www.epa.gov/heatislands/benefits-trees-and-vegetation',
+      },
+    ],
+  },
+  'rain-gardens': {
+    title: 'Ogrody deszczowe',
+    hook: 'Płytkie obsadzone rabaty przy ulicach i dachach zbierają deszcz i pozwalają mu wsiąknąć. Na przedmieściu w Minnesocie 17 ogrodów deszczowych zmniejszyło odpływ z ulicy o około 90%, a przebudowana ulica w Seattle niemal całkiem przestała odprowadzać deszczówkę do kanalizacji.',
+    imageAlt: 'Mały zagłębiony ogród deszczowy ze żwirem, niskimi roślinami, młodymi drzewkami i kopulastą kratką przelewową w kamiennym obramowaniu przy miejskim chodniku w Sheffield',
+    caption: 'Mały ogród deszczowy przy ulicy w Sheffield w Anglii, marzec 2024 roku. Kopulasta kratka pośrodku to przelew dla wody, której rabata nie może zatrzymać.',
+    credit: 'Zdjęcie: Gbgiinfras, Wikimedia Commons, kadrowanie i zmniejszenie: Fix Planet',
+    licenseLabel: 'domena publiczna (zrzeczenie się praw Creative Commons Zero 1.0 Uniwersalne)',
+    what: [
+      'Ogród deszczowy to płytkie, obsadzone zagłębienie, które zbiera deszczówkę spływającą z dachów, chodników i ulic. Woda stoi w nim kilka godzin, a potem przesiąka w dół przez glebę, piasek lub żwir, gdzie korzenie i życie glebowe zatrzymują większość brudu, oleju, metali i składników odżywczych, które niesie. Tam, gdzie grunt pod spodem dobrze przepuszcza wodę, woda w niego wsiąka. Tam, gdzie nie, perforowana rura na dnie odprowadza oczyszczoną wodę do kanału albo do rzeki. Długie, wąskie odmiany wzdłuż dróg nazywa się niecką bioretencyjną lub rowem chłonnym.',
+      'Według Agencji Ochrony Środowiska Stanów Zjednoczonych ogród deszczowy potrzebuje zwykle powierzchni równej 5 do 10% twardej powierzchni, z której spływa do niego woda. Każdy jest projektowany na określoną ilość deszczu. Stan Maryland projektuje na przykład na odpływ z deszczu o wysokości jednego cala, około 25 milimetrów. Silniejsze ulewy zdarzają się rzadziej i dają niewielką część rocznych opadów, zauważa agencja, a gdy przychodzą, nadmiar wody przelewa się do kanalizacji.',
+    ],
+    why: [
+      'W 2004 roku miasto Burnsville w stanie Minnesota w Stanach Zjednoczonych urządziło na osiedlu z 25 domami z lat osiemdziesiątych, na około 2,1 hektara, 17 ogrodów deszczowych. Woda trafiała do nich przez wycięcia w krawężniku, a każdy był obliczony na przyjęcie co najmniej pierwszych 23 milimetrów odpływu z każdej ulewy. Badacze porównali to osiedle z podobnym sąsiednim. Z pewnością ponad 95% ogrody zmniejszyły objętość odpływu o około 90%, a w ponad trzech czwartych ulew woda w ogóle nie odpływała. Ponad 80% właścicieli domów z ogrodem pomagało go pielęgnować.',
+      'Seattle poszło dalej na jednej ulicy. Wiosną 2001 roku miejskie przedsiębiorstwo komunalne przebudowało 2. Aleję Północno-Zachodnią między 117. a 120. Ulicą Północno-Zachodnią: w miejsce krawężników i rynsztoków pojawiły się obsadzone rowy, ponad 100 zimozielonych drzew i 1100 krzewów. Ulica miała o 11% mniej twardej nawierzchni niż zwykła. W pierwszych dwóch latach objętość deszczówki odpływającej z ulicy spadła o 99%. Pomiary Uniwersytetu Waszyngtońskiego wykazały, że woda odpływała tylko podczas 11 ze 162 ulew, a po 14 grudnia 2002 roku wcale, aż do końca pomiarów w czerwcu 2007 roku. Obejmuje to najsilniejszy dobowy deszcz w historii pomiarów na lotnisku w Seattle w październiku 2003 roku.',
+      'Filadelfia stosuje w całym mieście ogrody deszczowe, rowy z drzewami, obsadzone dachy i porowate nawierzchnie w ramach programu „Zielone miasto, czyste wody”, rozpoczętego w 2011 roku, by ograniczyć przelewy kanalizacji. W około 60% miasta deszczówka i ścieki płyną tymi samymi rurami, które podczas silnego deszczu przelewają się do rzek i potoków. Wydział wodny liczy postępy w „zazielenionych akrach”: to akr twardej powierzchni, z którego pierwszy cal deszczu, około 25 milimetrów, przyjmuje teraz zielona infrastruktura. Jego raport za rok budżetowy 2026 wykazuje 3903 zazielenione akry, około 1580 hektarów, z 1208 projektów, więcej niż piętnastoletni cel 3812. Razem ze zbiornikami retencyjnymi, modernizacją kanalizacji i innymi pracami przelewy zmniejszyły się średnio o ponad 3,08 miliarda galonów rocznie, około 11,7 miliona metrów sześciennych.',
+      'W Cardiff w Walii projekt „Bardziej zielony Grangetown” przebudował 12 wiktoriańskich ulic z 550 domami. Wcześniej deszcz z tych ulic trafiał do kanalizacji ogólnospławnej i był przepompowywany około 13 kilometrów do oczyszczalni. Teraz 108 ogrodów deszczowych i 127 nowych drzew przyjmuje wodę z około 4,4 hektara ulic, oczyszcza ją i kieruje do rzeki Taff czterema nowymi wylotami. Partnerzy, rada miasta Cardiff, walijskie przedsiębiorstwo wodociągowe i agencja Zasoby Naturalne Walii, podają, że dzięki temu do kanalizacji nie trafia około 40 000 metrów sześciennych deszczówki rocznie.',
+    ],
+    read: [
+      'Wyniki ogrodów deszczowych podaje się na różne sposoby. Procenty, takie jak 56 do 89% na skali deszczu powyżej czy 90% w Burnsville, porównują odpływ z ogrodami i bez nich w ciągu wielu ulew. Ogrody z rurą na dnie oddają do kanałów więcej wody niż te, które pozwalają jej całkiem wsiąknąć w ziemię: agencja podaje średnie zmniejszenie o 56% z rurą i o 89% bez niej. Miasta z dużymi programami liczą zamiast tego powierzchnię lub objętość, na przykład zazielenione akry w Filadelfii czy metry sześcienne rocznie w Cardiff.',
+      'Nie każda liczba to bezpośredni pomiar samych ogrodów deszczowych. W Burnsville i Seattle mierzono wodę odpływającą z ulic. Liczba przelewów w Filadelfii to średnia roczna z raportu dla organu nadzoru i obejmuje duże prace inżynieryjne obok zielonej infrastruktury, więc nie można jej w całości przypisać ogrodom deszczowym. 40 000 metrów sześciennych w Cardiff to średnia roczna podana przez projekt, a nie opublikowana seria pomiarów.',
+    ],
+    limits: [
+      'Ogrody deszczowe zależą od gruntu. W Burnsville była piaszczysta gleba i łagodne zbocza, które dobrze im służyły. W Grangetown grunt był skażony i słabo przepuszczał wodę, więc każdy ogród trzeba było uszczelnić od spodu i odwadniać rurą. W ciężkiej glinie woda może stać zbyt długo, a na stromych lub wąskich ulicach może zabraknąć dla nich miejsca.',
+      'Potrzebują też opieki. Agencja zauważa, że w pierwszym roku może obumrzeć do 10% roślin i że wloty trzeba sprawdzać i oczyszczać z mułu, zwłaszcza w porze deszczowej. Ogród wypełniony osadem lub liśćmi przestaje działać. Ogrody deszczowe radzą sobie z częstymi, zwykłymi deszczami. Na rzadką nawałnicę miasto wciąż potrzebuje kanalizacji, zbiorników i bezpiecznych dróg dla wody powodziowej.',
+    ],
+    sources: [
+      {
+        label: 'Agencja Ochrony Środowiska Stanów Zjednoczonych: najlepsze praktyki dla wód opadowych, bioretencja (ogrody deszczowe) (grudzień 2021 roku, po angielsku)',
+        url: 'https://www.epa.gov/system/files/documents/2021-11/bmp-bioretention-rain-gardens.pdf',
+      },
+      {
+        label: 'Agencja Ochrony Środowiska Stanów Zjednoczonych: przebudowa odwodnienia w Burnsville w Minnesocie (archiwum, po angielsku)',
+        url: 'https://19january2021snapshot.epa.gov/sites/static/files/documents/Burnsville_MN.pdf',
+      },
+      {
+        label: 'Przedsiębiorstwo komunalne Seattle: projekt „Alternatywy dla krawędzi ulicy” (po angielsku)',
+        url: 'https://www.seattle.gov/utilities/neighborhood-projects/street-edge-alternatives',
+      },
+      {
+        label: 'Horner i Chapman, Uniwersytet Waszyngtoński: pomiary naturalnego systemu odwodnienia przy 110. Ulicy, z podsumowaniem pomiarów w Viewlands i przy 2. Alei Północno-Zachodniej (raport dla przedsiębiorstwa komunalnego Seattle, wrzesień 2007 roku, po angielsku)',
+        url: 'https://waterboards.ca.gov/losangeles/water_issues/programs/stormwater/municipal/ventura_ms4/CommentLetters/AttachNRC/Chapman%20and%20Horner%20-%20110th%20monitoring%20report.pdf',
+      },
+      {
+        label: 'Wydział Wodny Filadelfii: roczny raport o kanalizacji ogólnospławnej i wodach opadowych za rok budżetowy 2026 (po angielsku)',
+        url: 'https://water.phila.gov/wp-content/uploads/files/fy26-npdes-annual-report.pdf',
+      },
+      {
+        label: 'Wydział Wodny Filadelfii: 15 lat programu „Zielone miasto, czyste wody” (po angielsku)',
+        url: 'https://water.phila.gov/drops/15-years-of-green-city-clean-waters/',
+      },
+      {
+        label: 'Susdrain, brytyjska sieć zrównoważonego odwodnienia: „Bardziej zielony Grangetown”, Cardiff, studium przypadku (po angielsku)',
+        url: 'https://www.susdrain.org/case-studies/pdfs/greener_grangetown_case_study_lightv2.pdf',
       },
     ],
   },

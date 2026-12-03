@@ -13,11 +13,16 @@ import {
   type TagKey,
 } from '../data/solutions';
 import { isForestEncyclopediaSlug, forestEncyclopediaPath } from '../data/solutions-forests';
-import { isCitiesEncyclopediaSlug, citiesEncyclopediaPath } from '../data/solutions-cities';
+import {
+  isCitiesEncyclopediaSlug,
+  citiesEncyclopediaPath,
+  citiesScaleArticleSlugs,
+} from '../data/solutions-cities';
 import { isWaterEncyclopediaSlug, waterEncyclopediaPath } from '../data/solutions-water';
 import { isMaterialsEncyclopediaSlug, materialsEncyclopediaPath } from '../data/solutions-materials';
 import { isWasteEncyclopediaSlug, wasteEncyclopediaPath } from '../data/solutions-waste';
-import { getSolutions, getUi, localizePath, resolveLocale } from '../i18n';
+import { getCitiesEncyclopediaBySlug, getSolutions, getUi, localizePath, resolveLocale } from '../i18n';
+import { citiesScaleReadMore } from '../i18n/solutions-cities';
 
 interface Props {
   hub?: boolean;
@@ -150,6 +155,20 @@ const pageTitle = hub
       <>
         <ValueScale id="cities-cooling" />
         <ValueScale id="cities-rain" />
+        <section class="section cities-scale-articles" aria-labelledby="cities-scale-articles-heading">
+          <div class="wrap prose">
+            <h2 id="cities-scale-articles-heading">{citiesScaleReadMore[locale]}</h2>
+            <ul>
+              {citiesScaleArticleSlugs.map((slug) => (
+                <li>
+                  <a href={localizePath(citiesEncyclopediaPath(slug), locale)}>
+                    {getCitiesEncyclopediaBySlug(locale, slug)?.title}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
       </>
     )
   }

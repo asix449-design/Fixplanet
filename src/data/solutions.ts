@@ -239,6 +239,7 @@ export const solutionMeta: SolutionMeta[] = [
   },
   {
     slug: 'cool-roofs',
+    detailSlug: 'cool-and-green-roofs',
     tag: 'cities',
     sources: [
       cite(
@@ -249,6 +250,7 @@ export const solutionMeta: SolutionMeta[] = [
   },
   {
     slug: 'permeable-pavement',
+    detailSlug: 'cool-and-permeable-pavements',
     tag: 'cities',
     sources: [
       cite(
@@ -259,6 +261,7 @@ export const solutionMeta: SolutionMeta[] = [
   },
   {
     slug: 'urban-tree-canopy',
+    detailSlug: 'street-trees',
     tag: 'cities',
     sources: [
       cite(
@@ -699,6 +702,7 @@ export const solutionMeta: SolutionMeta[] = [
   },
   {
     slug: 'green-roofs',
+    detailSlug: 'cool-and-green-roofs',
     tag: 'cities',
     sources: [
       cite(
@@ -709,11 +713,13 @@ export const solutionMeta: SolutionMeta[] = [
   },
   {
     slug: 'rain-gardens-bioswales',
+    detailSlug: 'rain-gardens',
     tag: 'cities',
     sources: [cite('US EPA: types of green infrastructure', 'https://www.epa.gov/green-infrastructure/types-green-infrastructure')],
   },
   {
     slug: 'cool-pavements',
+    detailSlug: 'cool-and-permeable-pavements',
     tag: 'cities',
     sources: [cite('US EPA: cool pavements', 'https://www.epa.gov/heatislands/using-cool-pavements-reduce-heat-islands')],
   },

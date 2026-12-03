@@ -104,7 +104,7 @@ const plate =
             {item.credit}{' '}
             (
             <a href={item.image.sourceUrl || item.image.licenseUrl} rel="noopener noreferrer">
-              {item.image.license}
+              {item.licenseLabel ?? item.image.license}
             </a>
             )
           </p>

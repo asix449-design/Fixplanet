@@ -1,4 +1,8 @@
-import type { CitiesDetailCopy, CitiesEncyclopediaSlug } from '../data/solutions-cities';
+import type {
+  CitiesDetailCopy,
+  CitiesEncyclopediaSlug,
+  CitiesGridSlug,
+} from '../data/solutions-cities';
 import type { SolutionCopy } from '../data/solutions';
 
 const brtPdf =
@@ -8,7 +12,7 @@ const walkPdf =
 const roadPdf =
   'https://documents1.worldbank.org/curated/en/099031724120560318/pdf/P1766281e0163d01218640121bea8238a86.pdf';
 
-export const grid: Record<CitiesEncyclopediaSlug, SolutionCopy> = {
+export const grid: Record<CitiesGridSlug, SolutionCopy> = {
   'bus-rapid-transit': {
     problemTitle: 'Autobusi stāv tajos pašos sastrēgumos kā auto',
     fixTitle: 'Ātrais autobusu transports',
@@ -244,6 +248,252 @@ export const detail: Record<CitiesEncyclopediaSlug, CitiesDetailCopy> = {
       {
         label: 'Starptautiskā enerģētikas aģentūra: „Pasaules elektrotransportlīdzekļu pārskats 2026”',
         url: 'https://www.iea.org/reports/global-ev-outlook-2026',
+      },
+    ],
+  },
+  'cool-and-green-roofs': {
+    title: 'Gaišie un zaļie jumti',
+    hook: 'Jumtu var pārklāt ar gaišu pārklājumu, kas atstaro sauli, vai apstādīt ar augiem. Ņujorkā 2011. gada vasarā karstākajās stundās balts jumts bija vidēji par aptuveni 24 °C vēsāks nekā melns, bet Toronto pēc pilsētas noteikumiem no 2010. līdz 2025. gadam uzbūvēti vairāk nekā 1200 zaļo jumtu.',
+    imageAlt: 'Apstādīts Toronto rātsnama podija jumts ar augstām stiebrzālēm, violetām ehinācijām un baltu celiņu blakus augstam betona tornim',
+    caption: 'Apstādītais Toronto rātsnama podija jumts 2010. gada jūlijā. To pabeidza 2009. gadā ēkas pārbūves laikā, un tolaik tas bija lielākais visiem pieejamais zaļais jumts pilsētā.',
+    credit: 'Foto: GreenRoofGardener, Wikimedia Commons, samazinājis Fix Planet',
+    licenseLabel: 'Creative Commons „Autorības norāde, kopīgošana ar tādiem pašiem noteikumiem, 3.0 vispārīgā (valsts tiesībām nepielāgotā) versija”',
+    what: [
+      'Lielākā daļa pilsētu jumtu ir tumši. Darva, bitums un tumšas šindeļu plāksnes uzsūc saules gaismu, tāpēc vasaras pēcpusdienā pats jumts kļūst par vienu no karstākajām virsmām pilsētā. To var mainīt divos veidos. Gaišais jeb vēsais jumts atstaro vairāk saules atpakaļ debesīs ar baltu vai gaišu pārklājumu, atstarojošu membrānu, gaišiem dakstiņiem vai īpašām šindeļu plāksnēm. Zaļais jumts ir hidroizolācijas slānis, drenāžas slānis, augsne un augi uz ēkas, tāpēc jumts pats sevi noēno un atdziest, kad augi iztvaiko ūdeni.',
+      'Gaišie jumti ir lēti un ātri: plakanu jumtu var pārklāt ar rulli vienā dienā. Zaļie jumti ir dārgāki un smagāki, bet tie aiztur lietu, dod mājvietu kukaiņiem un putniem un pasargā hidroizolāciju zem tiem no saules un sala. Vieglajiem zaļajiem jumtiem ir tikai daži centimetri augsnes un izturīgi zemi augi. Dziļākie var noturēt zālāju, krūmus un pat nelielus kokus, bet tiem vajag stiprāku konstrukciju un pastāvīgu kopšanu.',
+    ],
+    why: [
+      'Ņujorka rāda, ko spēj pārklājums. 2011. gada 22. jūlijā, rekordlielā elektrības patēriņa dienā karstuma viļņa laikā, daži tumšie jumti pilsētā sakarsa līdz aptuveni 77 °C. Uz izmēģinājuma jumta lēts balts pārklājums, ko popularizē pilsēta, bija par aptuveni 23 °C vēsāks nekā parasts melns jumts, un visu vasaru tas samazināja jumta augstāko temperatūru vidēji par aptuveni 24 °C. To parādīja Kolumbijas Universitātes un Amerikas Savienoto Valstu Nacionālās aeronautikas un kosmosa pārvaldes Godarda Kosmosa pētījumu institūta zinātnieku pētījums. Pilsētas programma „Vēsie jumti” Ņujorkā, kas sākta 2009. gada septembrī, līdz 2019. gada aprīlim bija pārklājusi vairāk nekā 10 miljonus kvadrātpēdu jumtu, aptuveni 930 000 kvadrātmetru. Bezpeļņas organizācijām, pieejamiem mājokļiem un sabiedriskām ēkām tā ir bez maksas, un darbu veic vietējie darba meklētāji, kurus tam apmāca.',
+      'Ahmadabāda Indijas rietumos sagatavoja savu pirmo rīcības plānu karstuma gadījumiem 2013. gadā pēc tam, kad 2010. gada karstuma vilnis prasīja 1344 papildu nāves gadījumus. 2017. un 2018. gadā pilsēta ar baltu kaļķu krāsu nokrāsoja 3000 trūcīgu ģimeņu māju jumtus, pa 500 katrā no sešām zonām, gandrīz 2% šādu mājsaimniecību pilsētā. Kaļķu krāsa maksāja aptuveni pusi rūpijas par kvadrātpēdu, aptuveni 5,4 rūpijas par kvadrātmetru. Plānā teikts, ka gaišie jumti var padarīt mājas vēsākas par 2 līdz 5 °C atkarībā no apstākļiem. Neliels Gāndhinagaras Indijas Sabiedrības veselības institūta pētījums 2017. gada oktobrī izmērīja 16 mājas un atrada mazāku ieguvumu: zem skārda jumta ar atstarojošu baltu krāsu gaiss mājā bija vidēji par 1 °C vēsāks nekā zem kaila skārda.',
+      'Zaļie jumti jumta virsmu atdzesē vēl vairāk. Čikāga sāka apstādīt sava rātsnama jumtu 2000. gada aprīlī: 20 000 augu no 156 veidiem un šķirnēm aptuveni 1860 kvadrātmetru platībā. Karstā augusta pēcpusdienā apstādītais jumts bija no 33 līdz 48 °C silts, bet kaimiņos esošās apgabala ēkas tumšais darvas jumts sakarsa līdz 76 °C, un gaiss tieši virs zaļā jumta bija par aptuveni 4 °C vēsāks. Tādus datus sniedz Amerikas Savienoto Valstu Vides aizsardzības aģentūra.',
+      'Dažas pilsētas tagad prasa apstādītus jumtus. Toronto noteikumi par zaļajiem jumtiem prasīja jaunām dzīvojamām, biroju un sabiedriskām ēkām apstādīt no 20 līdz 60% pieejamās jumta platības, jo lielāku daļu, jo lielāka ēka, un pēc pilsētas datiem tādējādi no 2010. līdz 2025. gadam tapuši vairāk nekā 1200 zaļo jumtu. 2025. gadā Ontārio province šo prasību atcēla. Ar Izpildpadomes rīkojumu 1374/2025, kas apstiprināts 2025. gada 23. oktobrī, tā noteica 2025. gada 3. novembri par dienu, kad stājas spēkā 2006. gada Toronto pilsētas likuma 108. panta atcelšana, tas ir, panta, kas ļāva pilsētai prasīt zaļos jumtus. Pilsēta norāda, ka noteikumi par jumtiem tādēļ vairs nav spēkā. Kopš 2010. gada Kopenhāgena iekļauj zaļos jumtus lielākajā daļā jauno vietējo plānojumu jumtiem, kuru slīpums ir 30 grādi vai mazāks. Pēc pilsētas vadlīnijām šādam jumtam jāveic vismaz divi no vairākiem uzdevumiem, piemēram, jāuzsūc 50 līdz 80% uz to nolijušā lietus, un līdz šim apstiprinātie plānojumi kopā paredz aptuveni 200 000 kvadrātmetru zaļo jumtu.',
+      'Runa ir ne tikai par ērtībām, bet arī par veselību. Modelēšanas pētījums Lielbritānijā, uz ko atsaucas amerikāņu aģentūra, parādīja, ka gaiši jumti visā pilsētā varētu novērst 18% ar pilsētas siltuma salas efektu saistīto nāves gadījumu karstuma dēļ.',
+    ],
+    read: [
+      'Skaitļi par jumtiem mēra trīs dažādas lietas, un tās viegli sajaukt. Visvairāk mainās jumta virsmas temperatūra: par 23 līdz 24 °C Ņujorkā un par 28 līdz 43 °C Čikāgā. Temperatūra telpās mainās daudz mazāk: par 1,2 līdz 3,3 °C mājās bez gaisa kondicionētājiem pēc aģentūras pārskata un par 1 °C izmērītajās Ahmadabādas mājās. Vismazāk mainās gaiss ielā lejā. Aģentūra min modeli Ņujorkai, pēc kura, ja visi piemērotie jumti kļūtu zaļi, gaisa temperatūra pilsētā vidēji pazeminātos tikai par aptuveni 0,2 °C.',
+      'Tātad gaišs vai zaļš jumts galvenokārt pasargā cilvēkus zem tā un samazina elektrības patēriņu kondicionēšanai: pēc aģentūras datiem atstarojošs jumts var samazināt dzesēšanas maksimālo pieprasījumu mājās ar kondicionētājiem par 11 līdz 27%. Lai mainītu visas pilsētas gaisu, jumtiem būtu jāmainās ļoti lielā mērogā kopā ar kokiem un gaišākām ielām.',
+    ],
+    limits: [
+      'Balts jumts darbojas tikai tik ilgi, kamēr paliek balts. Netīrumi un laikapstākļi to padara blāvāku, un Ņujorkas pētījums atklāja, ka profesionāli ieklātas membrānas vairāku gadu laikā labāk saglabāja atstarošanas spēju nekā lētākā krāsa. Aģentūra norāda arī uz nelielām papildu apkures izmaksām aukstā klimatā, jo atstarojošs jumts ziemā saņem mazāk saules. Pēc tās vārdiem vasaras ietaupījums tās parasti atsver.',
+      'Zaļajam jumtam vajag ēku, kas iztur mitru augsni, pārbaudītu hidroizolāciju, kā arī laistīšanu un ravēšanu, īpaši pirmajos gados. Vieglu lietu tas aiztur gandrīz pilnībā, bet ilgu lietusgāzi daudz sliktāk, tāpēc vislabāk tas darbojas kopā ar citiem lietusūdens apsaimniekošanas veidiem. Kopenhāgena pieļauj izņēmumus, ja zaļais jumts ir tehniski neiespējams vai pārāk sadārdzina būvi, un 2010. gadā pilsēta lēsa, ka zaļais jumts izmaksā vismaz par 600 Dānijas kronām uz kvadrātmetru vairāk nekā parasts. Neviens no šiem jumtiem neaizstāj ēnu ielas līmenī, kur karstumu jūt lielākā daļa cilvēku.',
+    ],
+    sources: [
+      {
+        label: 'Amerikas Savienoto Valstu Nacionālās aeronautikas un kosmosa pārvaldes Godarda Kosmosa pētījumu institūts: „Gaišais melnā vietā”, Ņujorkas jumti kļūst vēsāki (2012. gada 7. marts, angļu valodā)',
+        url: 'https://www.giss.nasa.gov/research/news/20120307/',
+      },
+      {
+        label: 'Ņujorkas pilsēta, Mazā biznesa pakalpojumu departaments: pilsēta paziņo par vairāk nekā 10 miljoniem kvadrātpēdu energotaupīgu jumtu (2019. gada 22. aprīlis, angļu valodā)',
+        url: 'https://www.nyc.gov/site/sbs/about/pr20190422_NYCCoolRoofs.page',
+      },
+      {
+        label: 'Ahmadabādas pašvaldības korporācija: rīcības plāns karstuma gadījumiem, 2019. gada atjauninājums, vienkāršotā versija (angļu valodā)',
+        url: 'https://www.nrdc.org/sites/default/files/ahmedabad-heat-action-plan-2019.pdf',
+      },
+      {
+        label: 'Dabas resursu aizsardzības padome: „Saglabāt vēsumu”, pilsētu gaišo jumtu programmu modeļi (2018. gada 10. maijs, angļu valodā)',
+        url: 'https://www.nrdc.org/bio/anjali-jaiswal/keeping-it-cool-models-city-cool-roof-programs',
+      },
+      {
+        label: 'Vellingiri un līdzautori, Gāndhinagaras Indijas Sabiedrības veselības institūts: gaišo jumtu novērtējums un to ietekme uz temperatūru mājās Ahmadabādas graustos (Centrālais publikāciju arhīvs, angļu valodā)',
+        url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7227734/',
+      },
+      {
+        label: 'Amerikas Savienoto Valstu Vides aizsardzības aģentūra: „Kā mazināt pilsētu siltuma salas”, stratēģiju krājums, nodaļa par zaļajiem jumtiem (angļu valodā)',
+        url: 'https://www.epa.gov/sites/default/files/2014-06/documents/greenroofscompendium.pdf',
+      },
+      {
+        label: 'Amerikas Savienoto Valstu Vides aizsardzības aģentūra: pilsētu siltuma salu izmēģinājuma projekts, Čikāgas profils (arhīvs, angļu valodā)',
+        url: 'https://www.epa.gov/sites/default/files/2014-08/documents/chicago.pdf',
+      },
+      {
+        label: 'Amerikas Savienoto Valstu Vides aizsardzības aģentūra: gaišie jumti pret siltuma salām (angļu valodā)',
+        url: 'https://www.epa.gov/heatislands/using-cool-roofs-reduce-heat-islands',
+      },
+      {
+        label: 'Toronto pilsēta: noteikumi par zaļajiem jumtiem (angļu valodā)',
+        url: 'https://www.toronto.ca/city-government/planning-development/official-plan-guidelines/green-roofs/green-roof-bylaw/',
+      },
+      {
+        label: 'Ontārio valdība: Izpildpadomes rīkojums 1374/2025 (angļu valodā)',
+        url: 'https://www.ontario.ca/orders-in-council/oc-13742025',
+      },
+      {
+        label: 'Ontārio valdība: pielikums Izpildpadomes rīkojumam 1374/2025 (angļu valodā)',
+        url: 'https://www.ontario.ca/page/schedule-order-council-13742025',
+      },
+      {
+        label: 'Toronto pilsēta: zaļais jumts uz jaunas vai esošas ēkas (angļu valodā)',
+        url: 'https://www.toronto.ca/services-payments/building-construction/building-permit/before-you-apply-for-a-building-permit/building-permit-application-guides/guides-for-structures/green-roof-on-a-new-or-existing-building/',
+      },
+      {
+        label: 'Toronto pilsēta: kā mainījušies Ontārio plānošanas noteikumi (angļu valodā)',
+        url: 'https://www.toronto.ca/wp-content/uploads/2026/07/96d1-how-ontarios-planning-rules-have-changed.pdf',
+      },
+      {
+        label: 'Kopenhāgenas pašvaldība: vadlīnijas zaļajiem jumtiem, lieta 2010-5899 (dāņu valodā)',
+        url: 'https://www.kk.dk/sites/default/files/agenda/24e52d13ccd7ce89a01ce15cf07ff6d2840fdc4e/13-bilag-1.PDF',
+      },
+      {
+        label: 'Partnerība „Zaļā valsts”: Kopenhāgenas zaļie jumti (angļu valodā)',
+        url: 'https://stateofgreen.com/en/news/green-roofing-copenhagen/',
+      },
+    ],
+  },
+  'cool-and-permeable-pavements': {
+    title: 'Vēsie un ūdenscaurlaidīgie segumi',
+    hook: 'Ielas un stāvvietas var izbūvēt tā, lai saulē tās paliktu vēsākas vai laistu lietu zemē. Fīniksā atstarojošs pārklājums padarīja dzīvojamo rajonu ielas pusdienlaikā vidēji par 6,7 °C vēsākas, bet poraina stāvvieta Ņūhempšīrā samazināja lietusgāžu maksimālo noteci par 90%.',
+    imageAlt: 'Čikāgas šķērsiela, no jauna noklāta ar ūdenscaurlaidīgiem betona bruģakmeņiem, starp garāžām un atkritumu konteineriem',
+    caption: 'Čikāgas šķērsiela, no jauna noklāta ar ūdenscaurlaidīgu bruģi, Amerikas Savienoto Valstu Vides aizsardzības aģentūras fotogrāfijā no 2008. gada decembra. Lietus iesūcas šuvēs un akmens pamatnē zem tām, nevis kanalizācijā.',
+    credit: 'Foto: Amerikas Savienoto Valstu Vides aizsardzības aģentūra, Wikimedia Commons',
+    licenseLabel: 'publiskais īpašums (Amerikas Savienoto Valstu federālās valdības darbs)',
+    what: [
+      'Šajā lapā ir divi dažādi risinājumi, jo abi maina zemi zem mūsu kājām. Vēss segums sakarst mazāk nekā parasts tumšs asfalts, visbiežāk tāpēc, ka tas ir gaišāks un atstaro vairāk saules, dažreiz tāpēc, ka tas notur ūdeni, kas iztvaiko. Ūdenscaurlaidīgs segums laiž lietu cauri. Porains asfalts, porains betons un betona bruģis ar grants šuvēm guļ uz bieza šķembu pamata, kas glabā ūdeni, līdz tas iesūcas gruntī vai lēnām aizplūst.',
+      'Klātas virsmas aizņem lielu daļu jebkuras pilsētas. Fīniksā ceļi, ietves un stāvvietas veido aptuveni 40% pilsētas zemes. Tumšs segums uzkrāj dienas siltumu un atdod to vakarā un naktī, bet noslēgta zeme novada katru lietusgāzi kanalizācijā, kas var pārplūst un aiznest netīrumus, eļļu un metālus upēs.',
+    ],
+    why: [
+      '2020. gadā Fīniksa Arizonas tuksnesī uzklāja gaišu atstarojošu pārklājumu 36 jūdzēm dzīvojamo rajonu ielu, aptuveni 58 kilometriem, un vienai publiskai stāvvietai. Arizonas Štata universitātes pētnieki ļoti karstās 2020. gada augusta un septembra dienās izmērīja trīs apstrādātus rajonus. Ielas ar pārklājumu pusdienlaikā bija vidēji par 6,7 °C vēsākas nekā parasts asfalts, pēcpusdienā par 5,8 °C, bet vietām pat par 8,9 °C. Gaiss divus metrus virs ielas mainījās daudz mazāk: tūlīt pēc saulrieta tas bija vidēji par 0,3 °C vēsāks.',
+      'Tas pats pētījums atklāja arī ēnas pusi. Dienas vidū cilvēks, kas gāja pa ielu ar pārklājumu, saņēma vairāk siltuma, jo gaišā virsma atstaroja sauli atpakaļ uz augšu, tieši uz viņu. Vidējā starojuma temperatūra, mērs siltumam, ko ķermenis saņem no saules un apkārtējām virsmām, pusdienlaikā un pēcpusdienā bija par aptuveni 3,1 °C augstāka. Saullēktā un saulrietā starpība izzuda.',
+      'Ūdenscaurlaidīgi segumi darbojas arī aukstā klimatā. Ņūhempšīras Universitāte no 2004. līdz 2008. gadam novēroja poraina asfalta stāvvietu netālu no štata piekrastes, kur sals parasti ilgst apmēram sešus mēnešus gadā. Salīdzinājumā ar parastu segumu maksimālā ūdens notece no stāvvietas samazinājās par 90%. Sals iespiedās gruntī 71 centimetra dziļumā, bet nepasliktināja drenāžu un neizcēla segumu. Pēc Amerikas Savienoto Valstu Vides aizsardzības aģentūras datiem stāvvietai turklāt vajadzēja par 75% mazāk pretapledojuma materiālu nekā citām stāvvietām, jo ūdens aizplūst, pirms paspēj sasalt.',
+      'Čikāgā ir aptuveni 1900 jūdžu publisku šķērsielu, aptuveni 3060 kilometru, un daudzas no tām nav pieslēgtas lietus kanalizācijai un pēc stipra lietus applūst. Kopš 2007. gada pilsētas transporta departaments vairāk nekā 400 no tām pārbūvējis par zaļajām šķērsielām: ar ūdenscaurlaidīgu segumu, pazemes tvertnēm lietusūdenim, gaišu betonu, kas atstaro sauli, un otrreizējiem materiāliem. Katrs pilsētas iecirknis tagad katru gadu izvēlas vienu zaļo šķērsielu.',
+      'Pēc daudziem pētījumiem amerikāņu aģentūra secina, ka ūdenscaurlaidīgi segumi samazina lietusūdens noteci par 25 līdz 100% atkarībā no konstrukcijas, šķembu pamata biezuma un tā, cik labi ūdeni novada grunts zem tā.',
+    ],
+    read: [
+      'Skaitļi par segumiem parasti apraksta virsmu, nevis gaisu, ko elpojam, vai karstumu, ko jūtam. Par dažiem grādiem vēsākai virsmai ir nozīme siltumam, ko tā atdod naktī, un seguma kalpošanas laikam, bet gaiss virs tās mainās par grāda desmitdaļām, kā Fīniksā. Kad pilsēta ziņo par vēsa seguma rezultātu, der pajautāt, ko no trim tā izmērīja: virsmu, gaisu vai siltumu, kas tiek cilvēkam.',
+      'Ūdenscaurlaidīgiem segumiem maksimālā notece un noteces apjoms ir dažādi rādītāji. Maksimālās noteces samazinājums par 90% nozīmē, ka ūdens aizplūst lēni, nevis straumē, un tas pasargā kanalizāciju un strautus lietusgāzes laikā. Turpretī tas, kāda lietus daļa vispār nepamet vietu, ir atkarīgs no grunts: smilts var uzņemt gandrīz visu ūdeni, māls daudz mazāk. Tāpēc rezultāti svārstās no 25 līdz 100%.',
+    ],
+    limits: [
+      'Smalki netīrumi laika gaitā aizsprosto ūdenscaurlaidīgu segumu, tāpēc tas jātīra ar vakuuma slaucīšanas mašīnām, un to nevajag ieklāt vietās, kur var izlīt degviela vai ķīmiskas vielas, vai tur, kur smaga satiksme nodeldē virsmu. Uz tā nedrīkst atstāt sniega kaudzes, jo kušanas ūdens ienes smiltis šuvēs. Kā norāda aģentūra, aizsērēšana reti noslēdz segumu pilnībā, un vakuuma slaucīšana palīdz to atjaunot.',
+      'Atstarojošs pārklājums var padarīt ielu pusdienlaikā mazāk patīkamu gājējiem, kā pārliecinājās Fīniksa, pat ja pats brauktuves segums paliek vēsāks. Tāpēc karstās pilsētās gaišākas ielas dabiskais partneris ir koku un ēku ēna, lai iela būtu vēsāka gan pie zemes, gan cilvēkiem, kas pa to iet.',
+    ],
+    sources: [
+      {
+        label: 'Arizonas Štata universitāte un Fīniksas pilsēta: vēso segumu izmēģinājuma programma, kopīgs pētījums (2021. gada septembris, angļu valodā)',
+        url: 'https://globalfutures.asu.edu/sustainabilitysolutions/wp-content/uploads/sites/37/2025/03/COPE-Report_FULLFINAL.pdf',
+      },
+      {
+        label: 'Rozīns un līdzautori, Ņūhempšīras Universitātes Lietusūdeņu centrs: poraina asfalta ūdens kvalitāte un hidroloģiskā darbība lietusūdens attīrīšanai aukstā klimatā (vides inženierijas žurnāls, 2012. gads, angļu valodā)',
+        url: 'https://scholars.unh.edu/stormwater/6/',
+      },
+      {
+        label: 'Amerikas Savienoto Valstu Vides aizsardzības aģentūra: labākā prakse lietusūdeņiem, ūdenscaurlaidīgi segumi (2021. gada decembris, angļu valodā)',
+        url: 'https://www.epa.gov/system/files/documents/2021-11/bmp-permeable-pavements.pdf',
+      },
+      {
+        label: 'Čikāgas pilsēta, Transporta departaments: zaļās šķērsielas (angļu valodā)',
+        url: 'https://www.chicago.gov/city/en/depts/cdot/provdrs/street/svcs/green_alleys.html',
+      },
+    ],
+  },
+  'street-trees': {
+    title: 'Koki ielās',
+    hook: 'Koki noēno ielas un atvēsina gaisu, iztvaicējot ūdeni. 93 Eiropas pilsētās koku daļas palielināšana līdz 30% 2015. gada vasarā pēc aplēsēm būtu novērsusi 2644 priekšlaicīgas nāves, bet Melburna līdz 2040. gadam gandrīz divkāršo savu koku vainagu segumu.',
+    imageAlt: 'Lieli koki ar sakļautiem vainagiem virs Kolinsa ielas Melburnas centrā, zem tiem tramvajs, automašīnas un gājēji',
+    caption: 'Kolinsa iela Melburnas centrā Austrālijā 2023. gada februārī. Pilsēta plāno savus ielu kokus kā vienu pilsētas mežu un seko, cik lielu zemes daļu sedz to vainagi.',
+    credit: 'Foto: -wuppertaler, Wikimedia Commons, samazinājis Fix Planet',
+    licenseLabel: 'Creative Commons „Autorības norāde 4.0 Starptautiskā”',
+    what: [
+      'Ielu koki aug gar ceļiem un laukumos, ietvēs, zālājos un stādījumu joslās. Kopā ar kokiem parkos un dārzos tie veido pilsētas vainagu segumu, tas ir, to zemes daļu, ko sedz koku vainagi, skatoties no augšas. Koki atvēsina ielu divos veidos. To ēna pasargā no saules cilvēkus, ietves un sienas, bet lapas iztvaiko ūdeni, kas, iztvaikojot, atņem gaisam siltumu.',
+      'Koki arī aiztur lietu uz lapām un iesūc to augsnē pie saknēm, tāpēc kanalizācijā nonāk mazāk ūdens, kā rāda lietus skala augstāk. Kokam vajag gadus, lai izaugtu, un visvairāk ēnas tas dod liels un vesels, tāpēc tas, cik ilgi koki dzīvo, ir tikpat svarīgi kā tas, cik daudz to iestāda.',
+    ],
+    why: [
+      'Pētījums par 93 Eiropas pilsētām, kas 2023. gadā publicēts medicīnas žurnālā Lancet, aplēsa, cik dzīvību maksā pilsētu papildu karstums. 2015. gada vasarā, no jūnija līdz augustam, pilsētas bija vidēji par 1,5 °C siltākas nekā apkārtējie lauki, rēķinot tur, kur dzīvo cilvēki, un aptuveni 6700 priekšlaicīgu nāves gadījumu varēja saistīt ar šo papildu karstumu, 4,3% no visiem vasaras nāves gadījumiem. Koku daļas palielināšana līdz 30% katrā katras pilsētas daļā būtu atvēsinājusi pilsētas vidēji par 0,4 °C, dažas pat par 1,3 °C, un pēc aplēsēm būtu novērsusi 2644 no šiem nāves gadījumiem, aptuveni divus no katriem pieciem.',
+      'Mērījumi iela pēc ielas parāda, cik daudz nozīmē vainagi. Medisonā, Viskonsinas štatā, Amerikas Savienotajās Valstīs, pētnieki brauca ar velosipēdiem ar sensoriem pa desmit maršrutiem, katrs aptuveni septiņus kilometrus garš, un vasarā ik pēc pieciem metriem pierakstīja gaisa temperatūru. Viņu darbs iznāca 2019. gadā Amerikas Savienoto Valstu Nacionālās zinātņu akadēmijas žurnālā. Dienā gaiss viena maršruta garumā atšķīrās vidēji par 3,5 °C. Vēsākās bija vietas, kur vainagi sedza vairāk nekā 40% zemes apkārt, apmēram kvartāla lielā platībā. Piemēram, zālainā vietā pāreja no koku trūkuma uz 40% segumu atvēsināja gaisu par aptuveni 0,3 °C, bet pāreja no 40 uz 80% vēl par aptuveni 0,8 °C.',
+      'Melburna Austrālijā bija viena no pirmajām pilsētām, kas sāka plānot savus kokus kā vienu pilsētas mežu. Tās 2012. gada stratēģija paredz palielināt vainagu segumu no 22 līdz 40% līdz 2040. gadam. Tā arī ierobežo jebkuru koku sugu līdz 5% no visiem kokiem, jebkuru ģinti līdz 10% un jebkuru dzimtu līdz 20%, lai viens kaitēklis vai viena slimība nevarētu atkailināt ielas. Līdz 2023. gada martam pilsēta desmit gados bija iestādījusi vairāk nekā 47 000 koku, kopa vairāk nekā 78 000 publisku koku un sasniegusi vainagu segumu 25,22%.',
+      'Eiropas pilsētas sāk no ļoti dažādām pozīcijām. Eiropas Vides aģentūra noskaidroja, ka 2018. gadā koku vainagi sedza vidēji 30% pilsētu platības 38 valstīs, ko tā aptver, vairāk nekā pusi pilsētu platības Somijā un Norvēģijā un mazāk nekā 10% Kiprā, Islandē un Maltā. Galvaspilsētu vidū koku daļa svārstījās no 4% Nikosijā līdz 72% Oslo. Aģentūra piemin vienkāršu likumu „3-30-300”: ikvienam no mājām jāredz vismaz trīs koki, katrā apkaimē jābūt vismaz 30% koku seguma, un ikvienam jādzīvo ne tālāk kā 300 metru no zaļās zonas, kuras platība ir vismaz viens hektārs.',
+    ],
+    read: [
+      'Koku daļa ir atkarīga no tā, kā to skaita. Eiropas Vides aģentūra skaita vainagus visā pilsētas platībā, ieskaitot mežus nomalēs. Pētījums žurnālā Lancet skatījās kokus tur, kur dzīvo cilvēki, 250 metru kvadrātos, un atrada savās 93 pilsētās vidēji tikai 14,9%. Abi skaitļi ir pareizi, tie vienkārši atbild uz dažādiem jautājumiem. Cilvēkiem karstā ielā svarīgi ir koki pie mājām.',
+      'Arī ar atdzišanas skaitļiem jābūt uzmanīgiem. 1,6 °C uz atdzišanas skalas augstāk ir vidējais no 308 pētījumu pārskata, kas salīdzināja pilsētu mežus ar pilsētas daļām bez zaļumiem. Viena iela ar jauniem kokiem atdzisīs daudz mazāk, bet liels parks vairāk. Koki atvēsina visvairāk dienā. Naktī to ietekme ir neliela un svarīgāks ir klāto virsmu daudzums, kā parādīja Medisonas pētījums.',
+    ],
+    limits: [
+      'Daudzi ielu koki iet bojā jauni. 2011. gadā publicēts 16 agrāku pētījumu pārskats aplēsa, ka katru gadu iet bojā 3,5 līdz 5,1% iestādīto ielu koku, un tad iestādīta koka vidējais mūžs ielā ir tikai 19 līdz 28 gadi. Kokiem vajag pietiekami daudz augsnes saknēm, ūdeni sausās vasarās un aizsardzību pret automašīnām, ceļa sāli un rakšanu kabeļiem un caurulēm.',
+      'Stādīšanas mērķus ir viegli izziņot un grūti sasniegt. Melburna aptuveni desmit gados ieguva nedaudz vairāk par trim procentpunktiem vainagu seguma, bet līdz 2040. gadam tai vajag vēl gandrīz piecpadsmit. Kokiem vajag arī vietu, ko ielas bieži atvēl stāvvietām vai satiksmei. Amerikas Savienoto Valstu Vides aizsardzības aģentūra norāda, ka pilsētu daļās ar mazāk zaļumiem ir karstāks un tur dzīvo vairāk cilvēku ar zemiem ienākumiem, tāpēc tas, kur stādīt kokus, ir ne tikai klimata, bet arī taisnīguma jautājums.',
+    ],
+    sources: [
+      {
+        label: 'Jungmane un līdzautori: pilsētu atvēsināšana ar zaļo infrastruktūru, ietekmes uz veselību novērtējums Eiropas pilsētās (žurnāls Lancet, 2023. gads), Londonas Higiēnas un tropiskās medicīnas skolas krātuve (angļu valodā)',
+        url: 'https://researchonline.lshtm.ac.uk/id/eprint/4668939/',
+      },
+      {
+        label: 'Zitere un līdzautori: koku vainagu un noslēgto virsmu mijiedarbība dažādos mērogos mazina pilsētas dienas karstumu vasarā (Amerikas Savienoto Valstu Nacionālās zinātņu akadēmijas žurnāls, 2019. gads, autoru kopija, angļu valodā)',
+        url: 'https://www.carlyziter.com/uploads/5/3/4/6/53462323/ziter_etalpnas2019_urbanheat.pdf',
+      },
+      {
+        label: 'Melburnas pilsēta: pilsētas meža stratēģija (angļu valodā)',
+        url: 'https://www.melbourne.vic.gov.au/urban-forest-strategy',
+      },
+      {
+        label: 'Melburnas pilsēta: „Mūsu lielā zaļā pilsēta” (2023. gada 24. marts, angļu valodā)',
+        url: 'https://www.melbourne.vic.gov.au/news/our-big-green-city',
+      },
+      {
+        label: 'Eiropas Vides aģentūra: kam pieder daba pilsētās? Sociālā nevienlīdzība piekļuvē zaļajām un zilajām teritorijām Eiropā (angļu valodā)',
+        url: 'https://www.eea.europa.eu/en/analysis/publications/who-benefits-from-nature-in-cities-social-inequalities-in-access-to-urban-green-and-blue-spaces-across-europe',
+      },
+      {
+        label: 'Romāns un Skatena: ielu koku izdzīvošana, agrāko pētījumu metaanalīze un lauka apsekojums Filadelfijā (pilsētu mežsaimniecības un apzaļumošanas žurnāls, 2011. gads), Pensilvānijas Universitāte (angļu valodā)',
+        url: 'https://earth.sas.upenn.edu/content/street-tree-survival-rates-meta-analysis-previous-studies-and-application-field-survey',
+      },
+      {
+        label: 'Amerikas Savienoto Valstu Vides aizsardzības aģentūra: koku un augāja ieguvumi (angļu valodā)',
+        url: 'https://www.epa.gov/heatislands/benefits-trees-and-vegetation',
+      },
+    ],
+  },
+  'rain-gardens': {
+    title: 'Lietus dārzi',
+    hook: 'Seklas apstādītas dobes pie ielām un jumtiem savāc lietu un ļauj tam iesūkties. Kādā Minesotas piepilsētā 17 lietus dārzi samazināja noteci no ielas par aptuveni 90%, bet pārbūvēta iela Sietlā gandrīz pilnībā pārstāja novadīt lietusūdeni kanalizācijā.',
+    imageAlt: 'Neliels padziļināts lietus dārzs ar granti, zemiem augiem, jauniem kociņiem un kupolveida pārplūdes režģi akmens apmalē pie pilsētas ietves Šefīldā',
+    caption: 'Neliels lietus dārzs pie ielas Šefīldā Anglijā 2024. gada martā. Kupolveida režģis vidū ir pārplūde ūdenim, ko dobe nevar noturēt.',
+    credit: 'Foto: Gbgiinfras, Wikimedia Commons, apgriezis un samazinājis Fix Planet',
+    licenseLabel: 'publiskais īpašums (Creative Commons atteikšanās no tiesībām „Nulle 1.0 Universālā”)',
+    what: [
+      'Lietus dārzs ir sekla, apstādīta ieplaka, kas savāc lietusūdeni no jumtiem, ietvēm un ielām. Ūdens tajā stāv dažas stundas, tad iesūcas lejup caur augsni, smiltīm vai granti, kur saknes un augsnes dzīvība aiztur lielāko daļu netīrumu, eļļas, metālu un barības vielu, ko tas nes. Kur grunts zem dārza labi laiž cauri ūdeni, tas iesūcas tajā. Kur nelaiž, perforēta caurule apakšā novada attīrīto ūdeni uz notekcauruli vai upi. Garus, šaurus variantus gar ceļiem sauc par bioloģiskajām grāvjveida ieplakām.',
+      'Pēc Amerikas Savienoto Valstu Vides aizsardzības aģentūras datiem lietus dārzam parasti vajag platību, kas ir 5 līdz 10% no cietās virsmas, no kuras tajā notek ūdens. Katrs dārzs ir projektēts noteiktam lietus daudzumam. Merilendas štats, piemēram, projektē noteci no viena collas, aptuveni 25 milimetru, lietus. Stiprākas lietusgāzes ir retākas un veido nelielu daļu no gada nokrišņiem, norāda aģentūra, un, kad tās nāk, liekais ūdens pārplūst kanalizācijā.',
+    ],
+    why: [
+      '2004. gadā Bērnsvilas pilsēta Minesotas štatā, Amerikas Savienotajās Valstīs, ierīkoja 17 lietus dārzus 25 māju kvartālā no 1980. gadiem aptuveni 2,1 hektāra platībā. Ūdens tajos nonāca caur izgriezumiem apmalē, un katrs bija aprēķināts, lai uzņemtu vismaz pirmos 23 milimetrus noteces no katras lietusgāzes. Pētnieki salīdzināja šo kvartālu ar līdzīgu kaimiņu kvartālu. Ar vairāk nekā 95% ticamību dārzi samazināja noteces apjomu par aptuveni 90%, un vairāk nekā trijās ceturtdaļās lietusgāžu notece vispār neradās. Vairāk nekā 80% māju īpašnieku ar dārzu palīdzēja to kopt.',
+      'Sietla vienā ielā aizgāja tālāk. 2001. gada pavasarī pilsētas komunālais dienests pārbūvēja Ziemeļrietumu 2. avēniju starp Ziemeļrietumu 117. un 120. ielu: apmaļu un noteku vietā parādījās apstādīti grāvji, vairāk nekā 100 mūžzaļu koku un 1100 krūmu. Ielā bija par 11% mazāk cietās virsmas nekā parastā ielā. Pirmajos divos gados no ielas aizplūstošā lietusūdens apjoms samazinājās par 99%. Vašingtonas Universitātes novērojumi parādīja, ka notece bija tikai 11 no 162 lietusgāzēm, bet pēc 2002. gada 14. decembra tās nebija vispār līdz pat novērojumu beigām 2007. gada jūnijā. Tas ietver arī stiprāko diennakts lietu visā novērojumu vēsturē Sietlas lidostā 2003. gada oktobrī.',
+      'Filadelfija visā pilsētā izmanto lietus dārzus, tranšejas ar kokiem, apstādītus jumtus un porainus segumus programmā „Zaļa pilsēta, tīri ūdeņi”, kas sākta 2011. gadā, lai samazinātu kanalizācijas pārplūdes. Aptuveni 60% pilsētas lietusūdens un notekūdeņi plūst pa tām pašām caurulēm, kas stiprā lietū pārplūst upēs un strautos. Ūdens departaments skaita panākumus „apzaļumotajos akros”: tas ir akrs cietās virsmas, no kura pirmo collu lietus, aptuveni 25 milimetrus, tagad uzņem zaļā infrastruktūra. Tā pārskatā par 2026. finanšu gadu norādīti 3903 apzaļumoti akri, aptuveni 1580 hektāru, no 1208 projektiem, vairāk nekā piecpadsmit gadu mērķis 3812. Kopā ar uzkrāšanas tvertnēm, kanalizācijas modernizāciju un citiem darbiem pārplūdes samazinājušās vidēji par vairāk nekā 3,08 miljardiem galonu gadā, aptuveni 11,7 miljoniem kubikmetru.',
+      'Kārdifā, Velsā, projekts „Zaļāka Greindžtauna” pārbūvēja 12 Viktorijas laika ielas ar 550 mājām. Agrāk lietus no šīm ielām nonāca kopsistēmas kanalizācijā un tika sūknēts aptuveni 13 kilometrus līdz attīrīšanai. Tagad 108 lietus dārzi un 127 jauni koki uzņem ūdeni no aptuveni 4,4 hektāriem ielu, attīra to un novada Tafa upē pa četrām jaunām izplūdēm. Partneri, Kārdifas pilsētas padome, Velsas ūdensapgādes uzņēmums un vides iestāde „Velsas dabas resursi”, ziņo, ka tā no kanalizācijas gadā tiek novadīti aptuveni 40 000 kubikmetru lietusūdens.',
+    ],
+    read: [
+      'Lietus dārzu rezultātus norāda dažādi. Procenti, piemēram, 56 līdz 89% uz lietus skalas augstāk vai 90% Bērnsvilā, salīdzina noteci ar dārziem un bez tiem daudzu lietusgāžu laikā. Dārzi ar cauruli apakšā atdod notekās vairāk ūdens nekā tie, kas ļauj tam pilnībā iesūkties zemē: aģentūra min vidēju samazinājumu par 56% ar cauruli un par 89% bez tās. Pilsētas ar lielām programmām tā vietā skaita platību vai apjomu, piemēram, apzaļumotos akrus Filadelfijā vai kubikmetrus gadā Kārdifā.',
+      'Ne katrs skaitlis ir tiešs mērījums tikai lietus dārziem. Bērnsvilā un Sietlā mērīja ūdeni, kas aizplūda no ielām. Filadelfijas pārplūžu skaitlis ir gada vidējais no pārskata uzraugošajai iestādei, un tas aptver lielus inženierbūvju darbus līdzās zaļajai infrastruktūrai, tāpēc to nevar pilnībā piedēvēt lietus dārziem. 40 000 kubikmetru Kārdifā ir gada vidējais, ko norāda projekts, nevis publicēta mērījumu sērija.',
+    ],
+    limits: [
+      'Lietus dārzi ir atkarīgi no grunts. Bērnsvilā bija smilšaina augsne un lēzenas nogāzes, kas tiem labi derēja. Greindžtaunā grunts bija piesārņota un slikti laida cauri ūdeni, tāpēc katru dārzu nācās izolēt no apakšas un novadīt no tā ūdeni pa cauruli. Smagā mālā ūdens var stāvēt pārāk ilgi, bet stāvās vai šaurās ielās tiem var nepietikt vietas.',
+      'Tiem vajag arī kopšanu. Aģentūra norāda, ka pirmajā gadā var aiziet bojā līdz 10% augu un ka ūdens ieplūdes jāpārbauda un jātīra no dūņām, īpaši lietus sezonā. Dārzs, kas piepildās ar nogulsnēm vai lapām, pārstāj darboties. Lietus dārzi tiek galā ar biežu, parastu lietu. Retām lietusgāzēm pilsētai joprojām vajag kanalizāciju, tvertnes un drošus ceļus plūdu ūdenim.',
+    ],
+    sources: [
+      {
+        label: 'Amerikas Savienoto Valstu Vides aizsardzības aģentūra: labākā prakse lietusūdeņiem, bioaizture (lietus dārzi) (2021. gada decembris, angļu valodā)',
+        url: 'https://www.epa.gov/system/files/documents/2021-11/bmp-bioretention-rain-gardens.pdf',
+      },
+      {
+        label: 'Amerikas Savienoto Valstu Vides aizsardzības aģentūra: lietusūdens noteces pārbūve Bērnsvilā, Minesotā (arhīvs, angļu valodā)',
+        url: 'https://19january2021snapshot.epa.gov/sites/static/files/documents/Burnsville_MN.pdf',
+      },
+      {
+        label: 'Sietlas komunālie dienesti: projekts „Ielas malas alternatīvas” (angļu valodā)',
+        url: 'https://www.seattle.gov/utilities/neighborhood-projects/street-edge-alternatives',
+      },
+      {
+        label: 'Horners un Čepmens, Vašingtonas Universitāte: dabiskās noteces sistēmas novērojumi 110. ielā ar Vjūlendsas un Ziemeļrietumu 2. avēnijas novērojumu kopsavilkumu (pārskats Sietlas komunālajiem dienestiem, 2007. gada septembris, angļu valodā)',
+        url: 'https://waterboards.ca.gov/losangeles/water_issues/programs/stormwater/municipal/ventura_ms4/CommentLetters/AttachNRC/Chapman%20and%20Horner%20-%20110th%20monitoring%20report.pdf',
+      },
+      {
+        label: 'Filadelfijas Ūdens departaments: gada pārskats par kopsistēmas kanalizāciju un lietusūdeņiem par 2026. finanšu gadu (angļu valodā)',
+        url: 'https://water.phila.gov/wp-content/uploads/files/fy26-npdes-annual-report.pdf',
+      },
+      {
+        label: 'Filadelfijas Ūdens departaments: 15 gadi programmai „Zaļa pilsēta, tīri ūdeņi” (angļu valodā)',
+        url: 'https://water.phila.gov/drops/15-years-of-green-city-clean-waters/',
+      },
+      {
+        label: 'Susdrain, Lielbritānijas ilgtspējīgas lietusūdens novadīšanas tīkls: „Zaļāka Greindžtauna”, Kārdifa, gadījuma izpēte (angļu valodā)',
+        url: 'https://www.susdrain.org/case-studies/pdfs/greener_grangetown_case_study_lightv2.pdf',
       },
     ],
   },

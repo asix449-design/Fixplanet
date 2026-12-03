@@ -5,6 +5,7 @@ import {
   type CitiesDetailCopy,
   type CitiesEncyclopedia,
   type CitiesEncyclopediaSlug,
+  type CitiesGridSlug,
 } from '../data/solutions-cities';
 import type { SolutionCopy } from '../data/solutions';
 import type { Locale } from './config';
@@ -13,7 +14,7 @@ import { detail as lvDetail, grid as lvGrid } from './solutions-cities-lv';
 import { detail as plDetail, grid as plGrid } from './solutions-cities-pl';
 import { detail as ruDetail, grid as ruGrid } from './solutions-cities-ru';
 
-const gridCopy: Record<Locale, Record<CitiesEncyclopediaSlug, SolutionCopy>> = {
+const gridCopy: Record<Locale, Record<CitiesGridSlug, SolutionCopy>> = {
   en: enGrid,
   ru: ruGrid,
   pl: plGrid,
@@ -55,6 +56,14 @@ export const citiesDetailHeadings: Record<
     read: 'Kā to lasīt',
     limits: 'Ierobežojumi',
   },
+};
+
+/** Heading above the article links under the city scales. */
+export const citiesScaleReadMore: Record<Locale, string> = {
+  en: 'Read more about these numbers',
+  ru: 'Подробнее об этих цифрах',
+  pl: 'Więcej o tych liczbach',
+  lv: 'Vairāk par šiem skaitļiem',
 };
 
 export function getCitiesGrid(locale: Locale): Record<string, SolutionCopy> {

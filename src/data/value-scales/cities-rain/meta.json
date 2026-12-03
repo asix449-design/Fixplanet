@@ -25,7 +25,7 @@
       "sources": [
         "https://www.epa.gov/heatislands/benefits-trees-and-vegetation"
       ],
-      "linkTo": null
+      "linkTo": "/solutions/cities/street-trees"
     },
     {
       "slug": "permeable-pavement",
@@ -49,7 +49,7 @@
       "sources": [
         "https://www.epa.gov/system/files/documents/2021-11/bmp-permeable-pavements.pdf"
       ],
-      "linkTo": null
+      "linkTo": "/solutions/cities/cool-and-permeable-pavements"
     },
     {
       "slug": "rain-gardens",
@@ -74,7 +74,7 @@
         "https://www.epa.gov/system/files/documents/2021-11/bmp-bioretention-rain-gardens.pdf",
         "https://www.epa.gov/green-infrastructure/types-green-infrastructure"
       ],
-      "linkTo": null
+      "linkTo": "/solutions/cities/rain-gardens"
     },
     {
       "slug": "green-roof-runoff",
@@ -98,7 +98,7 @@
       "sources": [
         "https://www.epa.gov/heatislands/using-green-roofs-reduce-heat-islands"
       ],
-      "linkTo": null
+      "linkTo": "/solutions/cities/cool-and-green-roofs"
     }
   ]
 }
