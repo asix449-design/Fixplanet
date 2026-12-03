@@ -343,10 +343,10 @@ export const detail: Record<CitiesEncyclopediaSlug, CitiesDetailCopy> = {
   'cool-and-permeable-pavements': {
     title: 'Vēsie un ūdenscaurlaidīgie segumi',
     hook: 'Ielas un stāvvietas var izbūvēt tā, lai saulē tās paliktu vēsākas vai laistu lietu zemē. Fīniksā atstarojošs pārklājums padarīja dzīvojamo rajonu ielas pusdienlaikā vidēji par 6,7 °C vēsākas, bet poraina stāvvieta Ņūhempšīrā samazināja lietusgāžu maksimālo noteci par 90%.',
-    imageAlt: 'Zaļa šķērsiela Milvoki ar ūdenscaurlaidīgu bruģa joslu vidū starp divām betona joslām, tālāk zālāji un mājas',
-    caption: 'Zaļa šķērsiela Sautlonas dzīvojamā rajonā Milvoki, Viskonsinas štatā, 2012. gada oktobrī. To uzbūvēja 2011. gadā ar ūdenscaurlaidīgu bruģa joslu vidū, lai lietus iesūktos zemē, nevis notecētu kanalizācijā.',
-    credit: 'Foto: Aaron Volkening, Wikimedia Commons, samazinājis Fix Planet',
-    licenseLabel: 'Creative Commons „Autorības norāde 2.0 vispārīgā (valsts tiesībām nepielāgotā) versija”',
+    imageAlt: 'Čikāgas šķērsiela, no jauna noklāta ar ūdenscaurlaidīgiem betona bruģakmeņiem, starp garāžām un atkritumu konteineriem',
+    caption: 'Čikāgas šķērsiela, no jauna noklāta ar ūdenscaurlaidīgu bruģi, Amerikas Savienoto Valstu Vides aizsardzības aģentūras fotogrāfijā no 2008. gada decembra. Lietus iesūcas šuvēs un akmens pamatnē zem tām, nevis kanalizācijā.',
+    credit: 'Foto: Amerikas Savienoto Valstu Vides aizsardzības aģentūra, Wikimedia Commons',
+    licenseLabel: 'publiskais īpašums (Amerikas Savienoto Valstu federālās valdības darbs)',
     what: [
       'Šajā lapā ir divi dažādi risinājumi, jo abi maina zemi zem mūsu kājām. Vēss segums sakarst mazāk nekā parasts tumšs asfalts, visbiežāk tāpēc, ka tas ir gaišāks un atstaro vairāk saules, dažreiz tāpēc, ka tas notur ūdeni, kas iztvaiko. Ūdenscaurlaidīgs segums laiž lietu cauri. Porains asfalts, porains betons un betona bruģis ar grants šuvēm guļ uz bieza šķembu pamata, kas glabā ūdeni, līdz tas iesūcas gruntī vai lēnām aizplūst.',
       'Klātas virsmas aizņem lielu daļu jebkuras pilsētas. Fīniksā ceļi, ietves un stāvvietas veido aptuveni 40% pilsētas zemes. Tumšs segums uzkrāj dienas siltumu un atdod to vakarā un naktī, bet noslēgta zeme novada katru lietusgāzi kanalizācijā, kas var pārplūst un aiznest netīrumus, eļļu un metālus upēs.',

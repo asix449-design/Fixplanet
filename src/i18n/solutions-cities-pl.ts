@@ -336,10 +336,10 @@ export const detail: Record<CitiesEncyclopediaSlug, CitiesDetailCopy> = {
   'cool-and-permeable-pavements': {
     title: 'Chłodne i przepuszczalne nawierzchnie',
     hook: 'Ulice i parkingi można układać tak, by na słońcu pozostawały chłodniejsze albo przepuszczały deszcz w głąb ziemi. W Phoenix odblaskowa powłoka sprawiła, że ulice osiedlowe były w południe średnio o 6,7 °C chłodniejsze, a porowaty parking w New Hampshire zmniejszył szczytowy odpływ podczas ulew o 90%.',
-    imageAlt: 'Zielona uliczka w Milwaukee z pasem przepuszczalnej kostki pośrodku między dwoma pasami betonu, za nimi trawniki i domy',
-    caption: 'Zielona uliczka na osiedlu Southlawn w Milwaukee w stanie Wisconsin w październiku 2012 roku. Zbudowano ją w 2011 roku z pasem przepuszczalnej kostki pośrodku, żeby deszcz wsiąkał w ziemię, a nie spływał do kanalizacji.',
-    credit: 'Zdjęcie: Aaron Volkening, Wikimedia Commons, zmniejszył Fix Planet',
-    licenseLabel: 'Creative Commons Uznanie autorstwa 2.0 Uniwersalna',
+    imageAlt: 'Uliczka w Chicago na nowo wyłożona przepuszczalną kostką betonową, między garażami i pojemnikami na śmieci',
+    caption: 'Uliczka w Chicago na nowo wyłożona przepuszczalną kostką, na zdjęciu Agencji Ochrony Środowiska Stanów Zjednoczonych z grudnia 2008 roku. Deszcz wsiąka w szczeliny i w kamienną podbudowę, a nie spływa do kanalizacji.',
+    credit: 'Zdjęcie: Agencja Ochrony Środowiska Stanów Zjednoczonych, Wikimedia Commons',
+    licenseLabel: 'domena publiczna (praca rządu federalnego Stanów Zjednoczonych)',
     what: [
       'Na tej stronie są dwa różne rozwiązania, bo oba zmieniają grunt pod naszymi stopami. Chłodna nawierzchnia nagrzewa się mniej niż zwykły ciemny asfalt, najczęściej dlatego, że jest jaśniejsza i odbija więcej słońca, czasem dlatego, że zatrzymuje wodę, która paruje. Nawierzchnia przepuszczalna przepuszcza deszcz. Porowaty asfalt, porowaty beton i kostka betonowa ze szczelinami wypełnionymi żwirem leżą na grubej podbudowie z tłucznia, która magazynuje wodę, dopóki nie wsiąknie w grunt albo powoli nie odpłynie.',
       'Utwardzone powierzchnie zajmują dużą część każdego miasta. W Phoenix drogi, chodniki i parkingi stanowią około 40% terenów miejskich. Ciemna nawierzchnia gromadzi ciepło dnia i oddaje je wieczorem i nocą, a uszczelniony grunt kieruje każdą ulewę do kanalizacji, która może się przepełnić i wynieść brud, olej i metale do rzek.',

@@ -334,10 +334,10 @@ export const detail: Record<CitiesEncyclopediaSlug, CitiesDetailCopy> = {
   'cool-and-permeable-pavements': {
     title: 'Cool and permeable pavements',
     hook: 'Streets and car parks can be laid so that they stay cooler in the sun or let rain soak through. In Phoenix a reflective coating kept residential streets 6.7 °C cooler on average at noon, and a porous car park in New Hampshire cut peak storm flows by 90%.',
-    imageAlt: 'A green alley in Milwaukee with a centre strip of permeable pavers between two concrete lanes, and lawns and houses beyond',
-    caption: 'A green alley in the Southlawn housing development in Milwaukee, Wisconsin, in October 2012. It was built in 2011 with a centre strip of permeable pavers so that rain can soak in rather than run to the sewer.',
-    credit: 'Photo: Aaron Volkening, Wikimedia Commons, resized by Fix Planet',
-    licenseLabel: 'Creative Commons Attribution 2.0 Generic',
+    imageAlt: 'A Chicago alley rebuilt with permeable concrete pavers, between garages and rubbish bins',
+    caption: 'An alley in Chicago rebuilt with permeable pavers, in a photograph by the United States Environmental Protection Agency from December 2008. Rain runs into the joints and the stone bed below instead of into the sewer.',
+    credit: 'Photo: United States Environmental Protection Agency, Wikimedia Commons',
+    licenseLabel: 'public domain (work of the United States federal government)',
     what: [
       'Two different fixes share this page, because both change the ground under our feet. A cool pavement stays cooler than ordinary dark asphalt, usually because it is lighter and reflects more sunlight, sometimes because it holds water that evaporates. A permeable pavement lets rain pass through it. Porous asphalt, porous concrete and concrete pavers with gravel joints sit on a deep bed of crushed stone, which stores the water until it soaks into the soil or drains away slowly.',
       'Paved surfaces cover a large part of every city. In Phoenix, roads, pavements and car parks make up about 40% of the urban land. Dark paving stores the heat of the day and gives it back in the evening and at night, and sealed ground sends every shower into the drains, which can overflow and carry dirt, oil and metals into rivers.',
