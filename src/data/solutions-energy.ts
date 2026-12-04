@@ -1,0 +1,129 @@
+import type { PrimarySource } from './sources';
+
+/**
+ * Energy encyclopedia articles. Each article sits on an existing Energy card
+ * slug, so the card opens the article instead of an off-site source.
+ * Other Energy cards stay hub-only and keep their off-site source link.
+ * Adding an article is a data change: append the slug here, an image row,
+ * copy in the four `solutions-energy-*.ts` files, and an image in
+ * `public/images/solutions/`.
+ *
+ * Every figure in the copy comes from the primary source listed under the
+ * article. No openly licensed photo of the Hornsdale battery was found, so
+ * the grid-scale batteries article shows a comparable battery plant in Nevada
+ * and says so in the caption.
+ */
+export const energyEncyclopediaSlugs = [
+  'onshore-wind',
+  'concentrating-solar-power',
+  'grid-scale-batteries',
+  'geothermal',
+] as const;
+
+export type EnergyEncyclopediaSlug = (typeof energyEncyclopediaSlugs)[number];
+
+export type EnergyImage = {
+  file: string;
+  width: number;
+  height: number;
+  license: string;
+  licenseUrl: string;
+  sourceUrl: string;
+};
+
+export type EnergyDetailCopy = {
+  title: string;
+  hook: string;
+  imageAlt: string;
+  caption: string;
+  credit: string;
+  what: string[];
+  why: string[];
+  read: string[];
+  limits: string[];
+  sources: PrimarySource[];
+};
+
+export type EnergyEncyclopedia = {
+  slug: EnergyEncyclopediaSlug;
+  image: EnergyImage;
+} & EnergyDetailCopy;
+
+function img(
+  file: string,
+  width: number,
+  height: number,
+  license: string,
+  licenseUrl: string,
+  sourceUrl: string,
+): EnergyImage {
+  return { file, width, height, license, licenseUrl, sourceUrl };
+}
+
+export const energyEncyclopediaMeta: {
+  slug: EnergyEncyclopediaSlug;
+  image: EnergyImage;
+}[] = [
+  {
+    slug: 'onshore-wind',
+    image: img(
+      'samso-onshore-wind.webp',
+      1200,
+      799,
+      'CC BY 4.0',
+      'https://creativecommons.org/licenses/by/4.0/',
+      'https://commons.wikimedia.org/wiki/File:The_island_of_Samsoe-_an_example_of_a_self-sufficient_community_in_renewable_energy_(P-015696-00-10).tiff',
+    ),
+  },
+  {
+    slug: 'concentrating-solar-power',
+    image: img(
+      'noor-ouarzazate-iii.webp',
+      900,
+      1200,
+      'CC BY 2.0',
+      'https://creativecommons.org/licenses/by/2.0/',
+      'https://commons.wikimedia.org/wiki/File:Noor_3_-_Ouarzazate_Solar_Power_Station_(48985145947).jpg',
+    ),
+  },
+  {
+    slug: 'grid-scale-batteries',
+    image: img(
+      'reid-gardner-battery.webp',
+      1000,
+      750,
+      'CC0 1.0',
+      'https://creativecommons.org/publicdomain/zero/1.0/',
+      'https://commons.wikimedia.org/wiki/File:Reid_Gardner_BESS.jpg',
+    ),
+  },
+  {
+    slug: 'geothermal',
+    image: img(
+      'olkaria-geothermal.webp',
+      900,
+      675,
+      'CC BY-SA 4.0',
+      'https://creativecommons.org/licenses/by-sa/4.0/',
+      'https://commons.wikimedia.org/wiki/File:Olkaria_V_Geothermal_Power_Station.jpg',
+    ),
+  },
+];
+
+export function isEnergyEncyclopediaSlug(
+  value: string | undefined,
+): value is EnergyEncyclopediaSlug {
+  return !!value && (energyEncyclopediaSlugs as readonly string[]).includes(value);
+}
+
+export function energyEncyclopediaPath(slug: EnergyEncyclopediaSlug): string {
+  return `/solutions/energy/${slug}`;
+}
+
+export function energyEncyclopediaImageSrc(image: EnergyImage): string {
+  return `/images/solutions/${image.file}`;
+}
+
+export function getEnergyEncyclopediaMeta(slug: string) {
+  return energyEncyclopediaMeta.find((item) => item.slug === slug);
+}

@@ -1,0 +1,17 @@
+---
+import { isEnergyEncyclopediaSlug, energyEncyclopediaSlugs } from '../../../../data/solutions-energy';
+import { getEnergyEncyclopediaBySlug, otherLocales, resolveLocale } from '../../../../i18n';
+import SolutionEnergyDetailView from '../../../../views/SolutionEnergyDetailView.astro';
+
+export function getStaticPaths() {
+  return otherLocales.flatMap((locale) =>
+    energyEncyclopediaSlugs.map((slug) => ({ params: { locale, slug } })),
+  );
+}
+
+const { slug } = Astro.params;
+const locale = resolveLocale(Astro.currentLocale);
+const item = slug && isEnergyEncyclopediaSlug(slug) ? getEnergyEncyclopediaBySlug(locale, slug) : undefined;
+---
+
+{item && <SolutionEnergyDetailView item={item} />}

@@ -86,6 +86,8 @@ export type Solution = SolutionMeta & SolutionCopy;
  * The older Waste cards stay hub-only and keep their off-site source link.
  * Materials encyclopedia articles live at `/solutions/materials/{slug}`.
  * The older Materials cards stay hub-only and keep their off-site source link.
+ * Energy encyclopedia articles live at `/solutions/energy/{slug}` for the
+ * slugs listed in `solutions-energy.ts`. Other Energy cards stay hub-only.
  * Oceans stays hub-only: cards link to the primary source. Do not add
  * `/solutions/oceans/{slug}` until every oceans slug has a detail page.
  */
