@@ -6,7 +6,7 @@ export const detail: Record<EnergyEncyclopediaSlug, EnergyDetailCopy> = {
     hook: "A Danish island that owns its own wind turbines, and a country that went from almost no wind power to more than a quarter of its electricity in sixteen years.",
     imageAlt: "A tractor ploughs a brown field under three white wind turbines on the island of Samsø, Denmark.",
     caption: "Ploughing under the onshore wind turbines of Samsø, Denmark, in September 2009.",
-    credit: "Photo: Laurent Chamussy, Sipa Press, for the European Union, 2009, via Wikimedia Commons, licence Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/). File page: https://commons.wikimedia.org/wiki/File:The_island_of_Samsoe-_an_example_of_a_self-sufficient_community_in_renewable_energy_(P-015696-00-10).tiff",
+    credit: "Photo: Laurent Chamussy, Sipa Press, for the European Union, 2009, via Wikimedia Commons, licence Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/). File page: https://commons.wikimedia.org/wiki/File:The_island_of_Samsoe-_an_example_of_a_self-sufficient_community_in_renewable_energy_%28P-015696-00-10%29.tiff",
     what: [
       "Onshore wind turbines turn moving air into electricity on land. They produce power only when the wind blows, so a grid that relies on them also needs other sources, storage or links to its neighbours for calm hours. Two very different places show how far wind on land can go when it is planned for the long term: the Danish island of Samsø and the South American country of Uruguay.",
     ],
@@ -58,7 +58,7 @@ export const detail: Record<EnergyEncyclopediaSlug, EnergyDetailCopy> = {
     hook: "Near Ouarzazate in southern Morocco, three solar thermal plants store the heat of the day in molten salt and keep their turbines running after sunset.",
     imageAlt: "The tall receiver tower of the Noor III solar thermal plant rises above rows of mirrors near Ouarzazate, Morocco.",
     caption: "The receiver tower of Noor III at the Noor Ouarzazate solar complex, Morocco, in October 2019.",
-    credit: "Photo: Richard Allaway, via Wikimedia Commons, licence Creative Commons Attribution 2.0 (https://creativecommons.org/licenses/by/2.0/). File page: https://commons.wikimedia.org/wiki/File:Noor_3_-_Ouarzazate_Solar_Power_Station_(48985145947).jpg",
+    credit: "Photo: Richard Allaway, via Wikimedia Commons, licence Creative Commons Attribution 2.0 (https://creativecommons.org/licenses/by/2.0/). File page: https://commons.wikimedia.org/wiki/File:Noor_3_-_Ouarzazate_Solar_Power_Station_%2848985145947%29.jpg",
     what: [
       "Concentrating solar power uses mirrors to focus sunlight on a receiver. The heat makes steam that drives a turbine, as in a conventional power station. Heat is easier to store than electricity, so a plant can keep part of it in tanks of hot molten salt and generate after dark. This is a different technology from ordinary solar panels, which turn light directly into electricity.",
     ],

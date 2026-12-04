@@ -9,7 +9,7 @@ export const detail: Record<EnergyEncyclopediaSlug, EnergyDetailCopy> = {
     hook: "Dānijas sala, kuras iedzīvotājiem pieder pašiem savas vēja turbīnas, un valsts, kas sešpadsmit gados no gandrīz nulles vēja enerģijas nonāca līdz vairāk nekā ceturtdaļai savas elektrības.",
     imageAlt: "Traktors apstrādā brūnu lauku zem trim baltām vēja turbīnām Samsø salā, Dānijā.",
     caption: "Lauka apstrāde zem Samsø salas sauszemes vēja turbīnām Dānijā, 2009. gada septembrī.",
-    credit: "Foto: Laurent Chamussy, Sipa Press, Eiropas Savienības uzdevumā, 2009, caur Vikikrātuvi, licence Creative Commons Atsauce 4.0 (https://creativecommons.org/licenses/by/4.0/). Faila lapa: https://commons.wikimedia.org/wiki/File:The_island_of_Samsoe-_an_example_of_a_self-sufficient_community_in_renewable_energy_(P-015696-00-10).tiff",
+    credit: "Foto: Laurent Chamussy, Sipa Press, Eiropas Savienības uzdevumā, 2009, caur Vikikrātuvi, licence Creative Commons Atsauce 4.0 (https://creativecommons.org/licenses/by/4.0/). Faila lapa: https://commons.wikimedia.org/wiki/File:The_island_of_Samsoe-_an_example_of_a_self-sufficient_community_in_renewable_energy_%28P-015696-00-10%29.tiff",
     what: [
       "Sauszemes vēja turbīnas pārvērš gaisa kustību elektrībā uz sauszemes. Tās ražo strāvu tikai tad, kad pūš vējš, tāpēc tīklam, kas uz tām balstās, bezvēja stundām vajag arī citus avotus, uzkrāšanu vai savienojumus ar kaimiņiem. Divas ļoti atšķirīgas vietas rāda, cik tālu var aiziet vējš uz sauszemes, ja to plāno ilgam laikam: Dānijas sala Samsø un Dienvidamerikas valsts Urugvaja.",
     ],
@@ -40,7 +40,7 @@ export const detail: Record<EnergyEncyclopediaSlug, EnergyDetailCopy> = {
     hook: "Pie Ouarzazate pilsētas Marokas dienvidos trīs saules siltuma elektrostacijas uzkrāj dienas siltumu izkausētā sālī un griež turbīnas arī pēc saulrieta.",
     imageAlt: "Saules siltuma elektrostacijas Noor III augstais uztvērēja tornis paceļas pāri spoguļu rindām pie Ouarzazate, Marokā.",
     caption: "Noor III uztvērēja tornis Noor Ouarzazate saules kompleksā Marokā, 2019. gada oktobrī.",
-    credit: "Foto: Richard Allaway, caur Vikikrātuvi, licence Creative Commons Atsauce 2.0 (https://creativecommons.org/licenses/by/2.0/). Faila lapa: https://commons.wikimedia.org/wiki/File:Noor_3_-_Ouarzazate_Solar_Power_Station_(48985145947).jpg",
+    credit: "Foto: Richard Allaway, caur Vikikrātuvi, licence Creative Commons Atsauce 2.0 (https://creativecommons.org/licenses/by/2.0/). Faila lapa: https://commons.wikimedia.org/wiki/File:Noor_3_-_Ouarzazate_Solar_Power_Station_%2848985145947%29.jpg",
     what: [
       "Koncentrētā saules enerģija rodas tā: spoguļi savāc saules gaismu uz uztvērēja. Siltums rada tvaiku, kas griež turbīnu, kā parastā elektrostacijā. Siltumu uzkrāt ir vieglāk nekā elektrību, tāpēc stacija daļu siltuma var turēt tvertnēs ar karstu izkausētu sāli un ražot strāvu arī tumsā. Tā ir cita tehnoloģija nekā parastie saules paneļi, kas gaismu pārvērš elektrībā tieši.",
     ],

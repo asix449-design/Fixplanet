@@ -9,7 +9,7 @@ export const detail: Record<EnergyEncyclopediaSlug, EnergyDetailCopy> = {
     hook: "Duńska wyspa, której mieszkańcy są właścicielami własnych turbin wiatrowych, i kraj, który w szesnaście lat przeszedł od prawie zerowej energii wiatru do ponad jednej czwartej swojej elektryczności.",
     imageAlt: "Traktor orze brązowe pole pod trzema białymi turbinami wiatrowymi na wyspie Samsø w Danii.",
     caption: "Orka pod lądowymi turbinami wiatrowymi na wyspie Samsø w Danii, wrzesień 2009 roku.",
-    credit: "Zdjęcie: Laurent Chamussy, Sipa Press, dla Unii Europejskiej, 2009, za pośrednictwem Wikimedia Commons, licencja Creative Commons Uznanie autorstwa 4.0 (https://creativecommons.org/licenses/by/4.0/). Strona pliku: https://commons.wikimedia.org/wiki/File:The_island_of_Samsoe-_an_example_of_a_self-sufficient_community_in_renewable_energy_(P-015696-00-10).tiff",
+    credit: "Zdjęcie: Laurent Chamussy, Sipa Press, dla Unii Europejskiej, 2009, za pośrednictwem Wikimedia Commons, licencja Creative Commons Uznanie autorstwa 4.0 (https://creativecommons.org/licenses/by/4.0/). Strona pliku: https://commons.wikimedia.org/wiki/File:The_island_of_Samsoe-_an_example_of_a_self-sufficient_community_in_renewable_energy_%28P-015696-00-10%29.tiff",
     what: [
       "Lądowe turbiny wiatrowe zamieniają ruch powietrza w elektryczność na lądzie. Wytwarzają prąd tylko wtedy, gdy wieje wiatr, dlatego sieć, która na nich polega, potrzebuje także innych źródeł, magazynów lub połączeń z sąsiadami na bezwietrzne godziny. Dwa bardzo różne miejsca pokazują, jak daleko może zajść wiatr na lądzie, gdy planuje się go na długo: duńska wyspa Samsø i południowoamerykański Urugwaj.",
     ],
@@ -40,7 +40,7 @@ export const detail: Record<EnergyEncyclopediaSlug, EnergyDetailCopy> = {
     hook: "Pod Warzazatem na południu Maroka trzy słoneczne elektrownie cieplne magazynują ciepło dnia w stopionej soli i napędzają turbiny po zachodzie słońca.",
     imageAlt: "Wysoka wieża odbiorcza słonecznej elektrowni cieplnej Noor III nad rzędami luster pod Warzazatem w Maroku.",
     caption: "Wieża odbiorcza elektrowni Noor III w kompleksie słonecznym Noor Ouarzazate w Maroku, październik 2019 roku.",
-    credit: "Zdjęcie: Richard Allaway, za pośrednictwem Wikimedia Commons, licencja Creative Commons Uznanie autorstwa 2.0 (https://creativecommons.org/licenses/by/2.0/). Strona pliku: https://commons.wikimedia.org/wiki/File:Noor_3_-_Ouarzazate_Solar_Power_Station_(48985145947).jpg",
+    credit: "Zdjęcie: Richard Allaway, za pośrednictwem Wikimedia Commons, licencja Creative Commons Uznanie autorstwa 2.0 (https://creativecommons.org/licenses/by/2.0/). Strona pliku: https://commons.wikimedia.org/wiki/File:Noor_3_-_Ouarzazate_Solar_Power_Station_%2848985145947%29.jpg",
     what: [
       "Skoncentrowana energia słoneczna powstaje tak: lustra skupiają światło słońca na odbiorniku. Ciepło wytwarza parę, która napędza turbinę, jak w zwykłej elektrowni. Ciepło łatwiej magazynować niż prąd, więc elektrownia może trzymać część ciepła w zbiornikach z gorącą stopioną solą i wytwarzać prąd po zmroku. To inna technologia niż zwykłe panele słoneczne, które zamieniają światło bezpośrednio w elektryczność.",
     ],

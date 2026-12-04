@@ -72,7 +72,7 @@ export const energyEncyclopediaMeta: {
       799,
       'CC BY 4.0',
       'https://creativecommons.org/licenses/by/4.0/',
-      'https://commons.wikimedia.org/wiki/File:The_island_of_Samsoe-_an_example_of_a_self-sufficient_community_in_renewable_energy_(P-015696-00-10).tiff',
+      'https://commons.wikimedia.org/wiki/File:The_island_of_Samsoe-_an_example_of_a_self-sufficient_community_in_renewable_energy_%28P-015696-00-10%29.tiff',
     ),
   },
   {
@@ -83,7 +83,7 @@ export const energyEncyclopediaMeta: {
       1200,
       'CC BY 2.0',
       'https://creativecommons.org/licenses/by/2.0/',
-      'https://commons.wikimedia.org/wiki/File:Noor_3_-_Ouarzazate_Solar_Power_Station_(48985145947).jpg',
+      'https://commons.wikimedia.org/wiki/File:Noor_3_-_Ouarzazate_Solar_Power_Station_%2848985145947%29.jpg',
     ),
   },
   {
