@@ -149,7 +149,7 @@ export const pack2: Record<Locale, Record<string, SolutionCopy>> = {
       problem:
         'Wind and solar output does not follow the evening peak. Without storage or flexible plants, grids curtail midday power and fire gas after sunset.',
       fix: 'IEA’s grid-scale storage work treats utility batteries as short-duration flexibility: they shift energy across hours, supply fast balancing, and can ease some network upgrades. IEA’s Electricity 2026 analysis reports 63 GW of utility-scale battery additions in 2024 and 124 GW installed, with project costs falling about 40% that year to around USD 150/kWh: IEA’s figures. Batteries are not seasonal storage. Duration, minerals, and interconnection still bind. A container of cells is not a pumped-storage lake.',
-      imageAlt: 'Overhead view of the Tehachapi Energy Storage Project: white battery halls beside a California substation',
+      imageAlt: 'Rows of white battery containers at the Reid Gardner battery plant near Moapa, Nevada, seen from above',
     },
     geothermal: {
       problemTitle: 'Heat underfoot used in only a few countries',
