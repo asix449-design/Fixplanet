@@ -143,7 +143,7 @@ export const pack2Lv: Record<string, SolutionCopy> = {
     problem:
       'Vēja un saules izstrāde neseko vakara pīķim. Bez uzkrāšanas vai elastīgām stacijām tīkli griež pusdienlaika jaudu un iedarbina gāzi pēc saulrieta.',
     fix: 'IEA darbs par tīkla uzkrāšanu uzskata tīkla baterijas par īslaicīgu elastību: tās pārbīda enerģiju stundās, dod ātru balansu un var atvieglot daļu tīkla pastiprinājumu. IEA Electricity 2026 ziņo par 63 GW tīkla bateriju pieaugumu 2024. gadā un 124 GW uzstādīto, un projektu izmaksas tajā gadā kritās ap 40% līdz ap 150 USD/kWh: tie ir IEA skaitļi. Baterijas nav sezonāla uzkrāšana. Ilgums, minerāli un pieslēgums joprojām saista. Šūnu konteiners nav sūknēšanas hidroakumulācijas ezers.',
-    imageAlt: 'Skats no augšas uz Tehachapi Energy Storage Project: baltas bateriju zāles pie Kalifornijas apakšstacijas',
+    imageAlt: 'Baltu bateriju konteineru rindas Reid Gardner bateriju stacijā pie Moapa, Nevadā, skats no augšas',
   },
   geothermal: {
     problemTitle: 'Siltums zem kājām, ko lieto tikai dažās valstīs',

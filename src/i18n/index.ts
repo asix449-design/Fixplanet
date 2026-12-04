@@ -19,6 +19,7 @@ export { getWaterEncyclopediaBySlug, getWaterEncyclopediaPages } from './solutio
 export { getCitiesEncyclopediaBySlug, getCitiesEncyclopediaPages } from './solutions-cities';
 export { getWasteEncyclopediaBySlug, getWasteEncyclopediaPages } from './solutions-waste';
 export { getMaterialsEncyclopediaBySlug, getMaterialsEncyclopediaPages } from './solutions-materials';
+export { getEnergyEncyclopediaBySlug, getEnergyEncyclopediaPages } from './solutions-energy';
 export { getForestEncyclopediaBySlug, getForestEncyclopediaPages } from './solutions-forests';
 export {
   getWildlifeBySlug,

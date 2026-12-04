@@ -143,7 +143,7 @@ export const pack2Pl: Record<string, SolutionCopy> = {
     problem:
       'Wydajność wiatru i słońca nie idzie za wieczornym szczytem. Bez magazynu albo elastycznych elektrowni sieci obcinają moc w południe i palą gaz po zachodzie.',
     fix: 'Prace IEA o magazynowaniu sieciowym traktują baterie użytku publicznego jako krótkoterminową elastyczność: przesuwają energię o godziny, dają szybki bilans i mogą odciążyć część sieci. Electricity 2026 IEA podaje 63 GW przyrostu baterii sieciowych w 2024 r. i 124 GW zainstalowanych, a koszty projektów spadły o około 40% w tym roku do około 150 USD/kWh: to liczby IEA. Baterie to nie magazyn sezonowy. Czas trwania, minerały i przyłączenie nadal wiążą. Kontener ogniw to nie jezioro elektrowni szczytowo-pompowej.',
-    imageAlt: 'Widok z góry na Tehachapi Energy Storage Project: białe hale baterii przy kalifornijskiej stacji',
+    imageAlt: 'Rzędy białych kontenerów z bateriami w magazynie Reid Gardner pod Moapą w Nevadzie, widok z góry',
   },
   geothermal: {
     problemTitle: 'Ciepło pod stopami używane tylko w kilku krajach',

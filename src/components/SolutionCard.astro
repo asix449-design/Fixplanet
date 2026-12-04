@@ -21,6 +21,10 @@ import {
   isWasteEncyclopediaSlug,
   wasteEncyclopediaPath,
 } from '../data/solutions-waste';
+import {
+  isEnergyEncyclopediaSlug,
+  energyEncyclopediaPath,
+} from '../data/solutions-energy';
 import { getUi, localizePath, resolveLocale } from '../i18n';
 
 interface Props {
@@ -50,7 +54,9 @@ const encyclopediaHref =
           ? localizePath(wasteEncyclopediaPath(detailSlug), locale)
           : solution.tag === 'materials' && isMaterialsEncyclopediaSlug(detailSlug)
             ? localizePath(materialsEncyclopediaPath(detailSlug), locale)
-            : undefined;
+            : solution.tag === 'energy' && isEnergyEncyclopediaSlug(detailSlug)
+              ? localizePath(energyEncyclopediaPath(detailSlug), locale)
+              : undefined;
 const sourceLabel = solution.sourceLabel ?? primary?.label;
 const cardHref = encyclopediaHref ?? primary?.url ?? href;
 const cardRel = encyclopediaHref ? undefined : primary ? 'noopener noreferrer' : undefined;
