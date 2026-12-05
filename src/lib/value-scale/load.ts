@@ -16,6 +16,7 @@ const chrome: Record<Locale, {
   hint: string;
   position: string;
   sources: string;
+  readMore: string;
 }> = {
   en: {
     prev: 'Previous',
@@ -23,6 +24,7 @@ const chrome: Record<Locale, {
     hint: 'Swipe or press the arrow keys',
     position: '{n} of {total}',
     sources: 'Sources',
+    readMore: 'Read more',
   },
   ru: {
     prev: 'Назад',
@@ -30,6 +32,7 @@ const chrome: Record<Locale, {
     hint: 'Листайте или нажимайте клавиши со стрелками',
     position: '{n} из {total}',
     sources: 'Источники',
+    readMore: 'Подробнее',
   },
   pl: {
     prev: 'Wstecz',
@@ -37,6 +40,7 @@ const chrome: Record<Locale, {
     hint: 'Przesuń palcem lub naciśnij klawisze strzałek',
     position: '{n} z {total}',
     sources: 'Źródła',
+    readMore: 'Więcej',
   },
   lv: {
     prev: 'Atpakaļ',
@@ -44,6 +48,7 @@ const chrome: Record<Locale, {
     hint: 'Velciet ar pirkstu vai spiediet bulttaustiņus',
     position: '{n} no {total}',
     sources: 'Avoti',
+    readMore: 'Vairāk',
   },
 };
 
@@ -213,6 +218,7 @@ export type ValueScaleView = {
   hint: string;
   position: string;
   sourcesLabel: string;
+  readMore: string;
   /** Formatted right end of a bar axis. Empty on an area square. */
   axisMaxLabel: string;
   tabs: ValueScaleTab[];
@@ -438,6 +444,7 @@ function loadScale(entry: RegistryScale, locale: Locale): ValueScaleView {
     hint: ui.hint,
     position: ui.position,
     sourcesLabel: ui.sources,
+    readMore: ui.readMore,
     axisMaxLabel: bar ? formatScaleValue(axisMax, entry.numberFormat[locale]) : '',
     tabs,
   };
