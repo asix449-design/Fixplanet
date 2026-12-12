@@ -1,11 +1,11 @@
-Gads **1000**. Mūkam Reimsā tas ir tūkstošgades beigas no Kristus dzimšanas. Daudzi gaida pasaules galu: tas neiestājas. Ķīnai tas ir vienkārši kārtējais Sunu dinastijas gads. Krievzemniekam Kijevā: divpadsmitais gads pēc kristīšanas. Islandietim uz kuģa: gads, kad var kuģot vēl tālāk uz rietumiem un ieraudzīt nevis Grenlandi, bet citu krastu.
+Gads 1000. Mūkam Reimsā tas ir tūkstošgades beigas no Kristus dzimšanas. Daudzi gaida pasaules galu: tas neiestājas. Ķīnai tas ir vienkārši kārtējais Sunu dinastijas gads. Krievzemniekam Kijevā: divpadsmitais gads pēc kristīšanas. Islandietim uz kuģa: gads, kad var kuģot vēl tālāk uz rietumiem un ieraudzīt nevis Grenlandi, bet citu krastu.
 
 Nav vienotas «1000. gada pasaules». Ir vairākas lielas pasaules, kas jau tirgojas un reizēm sit viena otru, bet avīzes starp tām nav.
 
 ### Eiropa
-Svētā Romas impērija. Imperators **Oto III**: jauns, dīvains, grib atdzīvināt Kārļa Lielā un seno cēzaru Romu uzreiz. Martā viņš brauc uz Gņezno, pie svētā Vojteha relikvijām. Tur tikšanās ar poļu kņazu **Boļeslavu Drosmīgo**: goda zīmes, dāvanas, gandrīz karaļa žests. Polija ieiet kristīgo valdnieku «ģimenē» nopietni. Tad Oto Āhenē atver Kārļa kapu, skatās uz mirušo imperatoru kā uz paraugu. Šausmīgi un ļoti pēc tā laika.
+Svētā Romas impērija. Imperators Oto III: jauns, dīvains, grib atdzīvināt Kārļa Lielā un seno cēzaru Romu uzreiz. Martā viņš brauc uz Gņezno, pie svētā Vojteha relikvijām. Tur tikšanās ar poļu kņazu Boļeslavu Drosmīgo: goda zīmes, dāvanas, gandrīz karaļa žests. Polija ieiet kristīgo valdnieku «ģimenē» nopietni. Tad Oto Āhenē atver Kārļa kapu, skatās uz mirušo imperatoru kā uz paraugu. Šausmīgi un ļoti pēc tā laika.
 
-Ap to pašu laiku ungāru kņazs **Ištvanas** (Stefans) ņem karaļa titulu un kroni, kurš tieši atsūtīja, pāvests vai imperators, strīdas joprojām. Madjari no stepes jāšanas kļūst par kristīgu karaļvalsti. Eiropa austrumos aizver caurumu, pa kuru simts gadu lidoja bultas.
+Ap to pašu laiku ungāru kņazs Ištvanas (Stefans) ņem karaļa titulu un kroni, kurš tieši atsūtīja, pāvests vai imperators, strīdas joprojām. Madjari no stepes jāšanas kļūst par kristīgu karaļvalsti. Eiropa austrumos aizver caurumu, pa kuru simts gadu lidoja bultas.
 
 Anglija. Karalis Ethelrēds Negatavais. Dāņu vikingi atkal iet laupīt. Vienotas «Anglijas karaļvalsts» vairs nav iedīglī, tā ir, bet trausla. Normandija pretī, pāri Lamanšam, vēl hercogiste, ne iekarotāja.
 
@@ -18,7 +18,7 @@ Roma. Pāvests Silvestrs II: mācītais francūzis Žerbērs, Oto draugs. Ne tas
 Bailes no «tūkstošā gada» hronikās mazāk, nekā vēlāk uzrakstīs romantiķi. Kāds gaidīja Tiesu. 1. janvāra rīts iestājās. Gāja art tālāk.
 
 ### Krievzeme
-Kijeva. Kņazs **Vladimirs Svjatoslavičs**, jau kristīts Vasilijs. 988. gada kristīšana, ne viena diena un ne visa zeme uzreiz. Līdz 1000. gadam pilsētās stāv baznīcas, tiek noteikta desmitā daļa, nāk priesteri no grieķiem. Laukos vēl ilgi būs gan Peruns, gan Iļja uz viena plaukta.
+Kijeva. Kņazs Vladimirs Svjatoslavičs, jau kristīts Vasilijs. 988. gada kristīšana, ne viena diena un ne visa zeme uzreiz. Līdz 1000. gadam pilsētās stāv baznīcas, tiek noteikta desmitā daļa, nāk priesteri no grieķiem. Laukos vēl ilgi būs gan Peruns, gan Iļja uz viena plaukta.
 
 Vladimirs tur lielu zemi: no Novgorodas līdz stepēm. Dēlus izsēdina pa pilsētām: tā ir gan spēks, gan nākamā ķilda. Hāzarijas kā impērijas vairs nav: to piebeidza vēl Svjatoslavs, Vladimira tēvs. Pečeņegi pie robežas. Ar Bizantiju, radniecība: Anna, imperatoru māsa, Vladimira sieva. Ap 1000 seši tūkstoši krievu algotņu karo par basileju Vasiliju II Armēnijā. Maksā par līgavu ar asinīm.
 
@@ -36,16 +36,16 @@ Islāma pasaule «zelta laikmetā» zinātnē un ne vienībā politikā.
 Matemātika, medicīna, grieķu tulkojumi: šeit. Eiropa to vēlāk ņems atpakaļ caur Spāniju un Sicīliju.
 
 ### Āzija
-**Ķīna, Sun.** Visapdzīvotākā un bagātākā valsts pasaulē. Kaifena: simtiem tūkstošu cilvēku. Papīrs, drukāšana, kompass, labs porcelāns, milzīga upju flote. Ziemeļos Liao impērijas kidani. Sun maksā tiem sudrabu par mieru un uzskata to par saprātīgu. Ķīnietim Eiropa: baumas malā.
+Ķīna, Sun. Visapdzīvotākā un bagātākā valsts pasaulē. Kaifena: simtiem tūkstošu cilvēku. Papīrs, drukāšana, kompass, labs porcelāns, milzīga upju flote. Ziemeļos Liao impērijas kidani. Sun maksā tiem sudrabu par mieru un uzskata to par saprātīgu. Ķīnietim Eiropa: baumas malā.
 
-**Japāna.** Heiana, Kioto, galma skaistums, «Ģendži stāsts» tūlīt tiks uzrakstīts. Īstā vara jau aizplūst pie namiem kā Fudživara.
+Japāna. Heiana, Kioto, galma skaistums, «Ģendži stāsts» tūlīt tiks uzrakstīts. Īstā vara jau aizplūst pie namiem kā Fudživara.
 
-**Indija** sagriezta. Dienvidos spēcīgi Čoli: flote, Ceilona, ietekme līdz Dienvidaustrumāzijai. Ziemeļos savas karaļvalstis. Musulmaņu Delī iekarošana vēl priekšā.
+Indija sagriezta. Dienvidos spēcīgi Čoli: flote, Ceilona, ietekme līdz Dienvidaustrumāzijai. Ziemeļos savas karaļvalstis. Musulmaņu Delī iekarošana vēl priekšā.
 
 Angkora Kambodžā: akmens mežs ar tempļiem, viena no lielajām galvaspilsētām.
 
 ### Ziemeļrietumu okeāns
-Ap 1000. gadu **Leifs Eriksons**, Ērika Sarkanā dēls, iet no grenlandiešu sētām tālāk. Sāgas sauc Hellulandu, Marklandu, Vinlandi: visticamāk Bafina Zeme, Labradora, Ņūfaundlendas gabals. Eiropieši sper kāju Amerikā piecus gadsimtus pirms Kolumba. Kolonija neizdodas: maz cilvēku, ļaunas sadursmes ar vietējiem, tālu no mājām. Pēc tam aizmirsīs tik tālu, ka Kolumbs «atklās» no jauna.
+Ap 1000. gadu Leifs Eriksons, Ērika Sarkanā dēls, iet no grenlandiešu sētām tālāk. Sāgas sauc Hellulandu, Marklandu, Vinlandi: visticamāk Bafina Zeme, Labradora, Ņūfaundlendas gabals. Eiropieši sper kāju Amerikā piecus gadsimtus pirms Kolumba. Kolonija neizdodas: maz cilvēku, ļaunas sadursmes ar vietējiem, tālu no mājām. Pēc tam aizmirsīs tik tālu, ka Kolumbs «atklās» no jauna.
 
 Tas nav «Amerikas atklāšana» skolas nozīmē. Tas ir zābaka nospiedums kartes malā, ko karte nesaglabāja.
 

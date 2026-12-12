@@ -1,9 +1,9 @@
-**1.** gads mūsu ēras. Pašu „mūsu ēru” toreiz neviens neskaita. Ciparu pēc piecsimt gadiem izdomās mūks Dionīsijs Mazais, un tas izplatīsies vēl vēlāk. Tā laika cilvēkiem tas ir vienkārši kārtējais gads no Romas dibināšanas, 754., ja tic romiešu skaitītājiem. Ķīnā: imperatora Pina valdīšanas gads. Austrumos savs kalendārs, Jūdejā savs.
+1. gads mūsu ēras. Pašu „mūsu ēru” toreiz neviens neskaita. Ciparu pēc piecsimt gadiem izdomās mūks Dionīsijs Mazais, un tas izplatīsies vēl vēlāk. Tā laika cilvēkiem tas ir vienkārši kārtējais gads no Romas dibināšanas, 754., ja tic romiešu skaitītājiem. Ķīnā: imperatora Pina valdīšanas gads. Austrumos savs kalendārs, Jūdejā savs.
 
 Ziemassvētki, kurus pēc tam piesies pie šī punkta, visticamāk notika dažus gadus agrāk. Pašā „pirmajā gadā” zīdaiņa Jēzus silītē vairs nav. Ir Roma, kas šķiet mūžīga. Ir Ķīna, kas šķiet vidus. Starp tām: Partija, stepe un ceļi, pa kuriem iet karavānas, nevis kalendāra idejas.
 
 ### Roma un Vidusjūra
-Romu valda **Oktaviāns Augusts**. Republika uz papīra vēl dzīvo: senāts sēž, konsulus ievēl. Patiesībā viens cilvēks tur armiju, provinces un tiesības teikt „nē”. Pilsoņu kari beigušies. To sauc par Augusta mieru: *Pax Romana*. Itālijas iedzīvotājam miers tiešām ir klusāks nekā Cēzara un Antonija laikā. Iekarotās Gallijas vai Jūdejas iedzīvotājam miers izskatās kā nodokļi, garnizons un sveša likums.
+Romu valda Oktaviāns Augusts. Republika uz papīra vēl dzīvo: senāts sēž, konsulus ievēl. Patiesībā viens cilvēks tur armiju, provinces un tiesības teikt „nē”. Pilsoņu kari beigušies. To sauc par Augusta mieru: *Pax Romana*. Itālijas iedzīvotājam miers tiešām ir klusāks nekā Cēzara un Antonija laikā. Iekarotās Gallijas vai Jūdejas iedzīvotājam miers izskatās kā nodokļi, garnizons un sveša likums.
 
 Impērija gredzenā ap jūru: Spānija, Gallija, Itālija, Grieķija, Mazāzija, Sīrija, Ēģipte, Āfrika. Reina un Donava ir gandrīz mala. Britāniju vēl nav ņēmuši nopietni (to Klaudijs, pēc četrdesmit gadiem). Aiz Reinas: ģermāņi. Nesen, 9. gadā p.m.ē. un ap to, romieši spiedās Ģermānijā. Astoņus gadus pēc „pirmā gada” Teitoburgas mežā kritīs trīs leģioni. 1. gadā tas vēl nav noticis. Šķiet, ka ērgļi iet, kur grib.
 
@@ -14,12 +14,12 @@ Jūdeja: klientu valstība zem Romas. Hērods Lielais miris ap 4. gadu p.m.ē. Z
 Ēģipte, Augusta personīgā klēts: graudi Romai. Aleksandrija joprojām gudra pilsēta: bibliotēka vairs nav tāda kā Ptolemaju laikā, bet grieķu valoda un zinātne dzīvo.
 
 ### Partija un austrumi no Eifratas
-Romas galvenais līdzvērtīgais ienaidnieks: **Partija**. Kavalērija, smagie jātnieki, galvaspilsēta nu Ktēzifona, nu citas galmi. Robeža pa Eifrata. Reizēm mierojas, reizēm kaujas. Neviens neuzvar uz visiem laikiem. Starp tiem buferis: Armēnija, sīkas valstības, strīdi par prinčiem.
+Romas galvenais līdzvērtīgais ienaidnieks: Partija. Kavalērija, smagie jātnieki, galvaspilsēta nu Ktēzifona, nu citas galmi. Robeža pa Eifrata. Reizēm mierojas, reizēm kaujas. Neviens neuzvar uz visiem laikiem. Starp tiem buferis: Armēnija, sīkas valstības, strīdi par prinčiem.
 
 Tirgotājam svarīgāks par karu: zīds no austrumiem jau sasniedz Romu. Ne ķīniešu karavānas personīgi, bet ķēde: Ķīna, Vidusāzija, Partija, Sīrija. Romieši maksā zeltu un stiklu. Ķīnieši saņem zirgus un brīnumlietas. Katrs uzskata, ka pasaules centrs ir pie viņa.
 
 ### Ķīna
-Dinastija **Rietumu Haņi**. Imperators Pins: pusaudzis. Aiz viņa muguras spēku krāj Van Mans, radinieks pa sieviešu līniju, kārtības un reformu cilvēks. Pēc astoņiem gadiem viņš gāzīs Haņus un pasludinās jaunu Siņ dinastiju. Iznāks slikti. Pagaidām galms Čanjaņā izliekas, ka Debesu valstība ir mūžīga.
+Dinastija Rietumu Haņi. Imperators Pins: pusaudzis. Aiz viņa muguras spēku krāj Van Mans, radinieks pa sieviešu līniju, kārtības un reformu cilvēks. Pēc astoņiem gadiem viņš gāzīs Haņus un pasludinās jaunu Siņ dinastiju. Iznāks slikti. Pagaidām galms Čanjaņā izliekas, ka Debesu valstība ir mūžīga.
 
 Haņi: milzīgi. Iedzīvotāju desmitiem miljonu. Papīrs jau izgudrots (Cai Luņs vēl priekšā kā „oficiālais” varonis, bet uz plāna materiāla jau mēģina rakstīt). Zīds, dzelzs, tautas skaitīšana, kanāli, konfūciešu ierēdņi. Ziemeļos, sjunnu, stepes tauta: nu miers, nu karš, nu kukulis ar zīdu.
 

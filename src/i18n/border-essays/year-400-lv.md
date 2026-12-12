@@ -1,11 +1,11 @@
-**400.** gads. Romai no dibināšanas vairāk nekā tūkstoš gadu. Kartē impērija joprojām no Britānijas līdz Ēģiptei. Dzīvē tās jau ir divas valstis. Rietumos imperators Honorijs, Austrumos: Arkādijs. Abi Teodosija dēli. Tēvs mira 395. un nodeva valsti diviem jauniem mantiniekiem.
+400. gads. Romai no dibināšanas vairāk nekā tūkstoš gadu. Kartē impērija joprojām no Britānijas līdz Ēģiptei. Dzīvē tās jau ir divas valstis. Rietumos imperators Honorijs, Austrumos: Arkādijs. Abi Teodosija dēli. Tēvs mira 395. un nodeva valsti diviem jauniem mantiniekiem.
 
 Kristietība no 380. gada: oficiālā reliģija. Pagānu tempļus aizver ar ukaziem. Kāds no vecajām dzimtām vēl godā bijušos dievus mājās. Laukumos tā vairs nav valsts galvenā ticība.
 
 Goti dzīvo ne aiz robežas, bet impērijas iekšā: Balkānos un romiešu armijā. Līdz Alariha ieņemšanai Romā palikuši desmit gadi.
 
 ### Rietumu Roma
-Īstā galvaspilsēta vairs nav Roma. Galms sēž Milānā, drīz pārcelsies uz Ravennu: tur drošāk mitrāju dēļ. Honorijs tronī vājš. Zemi valda viņa aizbildnis **Stilihons**, vandāļu cilmes karavadonis. Viņš ir pēdējais lielais cilvēks, kas vēl notur Rietumus.
+Īstā galvaspilsēta vairs nav Roma. Galms sēž Milānā, drīz pārcelsies uz Ravennu: tur drošāk mitrāju dēļ. Honorijs tronī vājš. Zemi valda viņa aizbildnis Stilihons, vandāļu cilmes karavadonis. Viņš ir pēdējais lielais cilvēks, kas vēl notur Rietumus.
 
 Reina pagaidām skaitās romiešu robeža. 406. gada ziemā pa ledu to šķērsos vandāļi, alāni un svēbi. Pēc tam Galliju sāks plēst gabalos. 400. gadā tas vēl priekšā.
 
@@ -13,7 +13,7 @@ Britānija formāli impērijā, bet karavīrus arvien biežāk ņem uz kontinent
 
 Pati Romas pilsēta bagāta ar baznīcām un vecām pilīm. Senatori atceras diženumu. Armiju viņi nesavāc. Maizes mazāk nekā pirms simts gadiem. Galvenās bailes vienkāršas un tuvu: goti.
 
-**Alarihs**, vestgotu ķēniņš, kalpoja Romai un nesaņēma to, ko viņam apsolīja: zemi, maizi, cienīgu vietu. Austrumu impērija cenšas viņu uzspiest Rietumiem. Rietumi nezina, ar ko maksāt. 410. gadā viņš ieņems Romu. 400. gadā viņš vairs nav bauma no stepes, bet politiska problēma.
+Alarihs, vestgotu ķēniņš, kalpoja Romai un nesaņēma to, ko viņam apsolīja: zemi, maizi, cienīgu vietu. Austrumu impērija cenšas viņu uzspiest Rietumiem. Rietumi nezina, ar ko maksāt. 410. gadā viņš ieņems Romu. 400. gadā viņš vairs nav bauma no stepes, bet politiska problēma.
 
 Āfrika vēl mierīga un baro Itāliju ar graudiem. Spānija un Gallija kartē vēl romiešu.
 
@@ -25,7 +25,7 @@ Uz austrumu robežas persieši bīstami, tomēr nestāv katru gadu pie vārtiem.
 Šeit biežāk runā grieķiski nekā latīniski. Bīskapi strīdas, kā pareizi mācīt par Kristu. No šiem strīdiem iznāk izsūtīšanas, ielu kaujas un nākamie baznīcas šķelšanās. Jānis Zeltamute galvaspilsētā ķildojas ar imperatora galmu. Bīskaps pēc svara jau gandrīz namestnieks.
 
 ### Persija
-Valda **Sasānīdi**. Galms balstās uz zoroastrismu un smago kavalēriju. Valsts blīva, ne irdena. Ar romiešu Austrumiem nu tirgojas, nu karo. Neviena puse 400. gadā nesabrūk.
+Valda Sasānīdi. Galms balstās uz zoroastrismu un smago kavalēriju. Valsts blīva, ne irdena. Ar romiešu Austrumiem nu tirgojas, nu karo. Neviena puse 400. gadā nesabrūk.
 
 Ap šo laiku šahs Jezdigerds I pat samērā maigi izturas pret kristiešiem pie sevis. Persijai tas drīzāk izņēmums nekā likums.
 
@@ -37,7 +37,7 @@ Dienvidi: Austrumu Dzjiņ dinastija, galvaspilsēta Dzjaņkaņā, nākamajā Na�
 Zīda ceļš strādā, kad starp pilsētām nav kara.
 
 ### Indija un Āfrika
-Indijā ceļas **Guptu** valsts. Tieši Čandraguptas II laiks: zelta monētas, sanskrits, tempļi, tirdzniecība. Kamēr Roma Rietumos zaudē kārtību, Indija ieiet savā mierīgajā un bagātajā posmā.
+Indijā ceļas Guptu valsts. Tieši Čandraguptas II laiks: zelta monētas, sanskrits, tempļi, tirdzniecība. Kamēr Roma Rietumos zaudē kārtību, Indija ieiet savā mierīgajā un bagātajā posmā.
 
 Austrumāfrikā stiprs Aksums. Jau kristīgs un tur Sarkano jūru: ziloņkauls, zelts, tirdzniecība ar Indiju un Vidusjūru.
 

@@ -1,4 +1,4 @@
-Gads **1400**. Eiropa vēl ir viduslaicīga līdz kaulu smadzenēm: mēris nesen gājis pāri, Simtgadu karš nav beidzies, baznīcā uzreiz divi pāvesti. Un galvenais gada cilvēks nedzīvo Parīzē un ne Romā. Viņu sauc **Timurs**, Eiropā: Tamerlans. Klibais no Samarkandas, kas trīsdesmit gados salika impēriju no Deli līdz Damaskai un tagad spiežas uz Sīriju.
+Gads 1400. Eiropa vēl ir viduslaicīga līdz kaulu smadzenēm: mēris nesen gājis pāri, Simtgadu karš nav beidzies, baznīcā uzreiz divi pāvesti. Un galvenais gada cilvēks nedzīvo Parīzē un ne Romā. Viņu sauc Timurs, Eiropā: Tamerlans. Klibais no Samarkandas, kas trīsdesmit gados salika impēriju no Deli līdz Damaskai un tagad spiežas uz Sīriju.
 
 Kolumbs nav pat projektā. Līdz Kabrala Brazīlijai: simts gadi. Pasaule vēl nav «atklāta». Tā jau ir liela: Eiropa no tās vienkārši zina gabalu.
 
@@ -25,7 +25,7 @@ Viņš ieņem Sivasu, Alepo. Cilvēkus nogalina desmitiem tūkstošu, amatniekus
 Pats Timurs 1405. gadā mirs Otrarā ceļā uz Ķīnu. Impērija gandrīz uzreiz sabruks. Bet 1400. gadā viņš šķiet cilvēks, kuram karte nav likums.
 
 ### Krievu zemes
-Maskava. Dižkunigaitis **Vasilijs I**, Dmitrija Donska dēls. Kuļikovas lauks jau divdesmit gadus pagājis, bet Orda nav pazudusi: tā vienkārši ir slima.
+Maskava. Dižkunigaitis Vasilijs I, Dmitrija Donska dēls. Kuļikovas lauks jau divdesmit gadus pagājis, bet Orda nav pazudusi: tā vienkārši ir slima.
 
 Zelta Orda pēc Timura postījumiem ir nekārtībā. Hani mainās, varā bieži temniks Edigejs. Maskavai elpot mazliet vieglāk, bet jarliks un nodeva nekur nav pazuduši. 1408. gadā Edigejs vēl nāks un nodedzinās visu ap Maskavu.
 
@@ -34,15 +34,15 @@ Galvenais kaimiņš rietumos, ne Orda, bet Vītauta Lietuva. Smoļensku Vītauts
 Novgoroda vēl sava, Tvera vēl dzīva, Rjazaņa vēl atsevišķi. «Krievijas» mūsu nozīmē nav. Ir Maskava, jau spēcīgākais no krievu galdiem, bet ne vienīgais.
 
 ### Āzija tālāk
-**Ķīna.** Minu dinastija nomainīja mongoļu Juaņu tikai nedaudz vairāk nekā pirms trīsdesmit gadiem. Tagad pilsoņu karš: tēvocis, Jaņas kņazs Džu Di, cīnās ar brāļadēlu-imperatoru. 1400. gadā pie Baihe upes Džu Di sagrauj imperatora armiju. Pēc diviem gadiem viņš ieņems Naņdzjinu, kļūs par Junle imperatoru, pārcels galvaspilsētu uz Pekinu un sāks celt Aizliegto pilsētu. Viņa admirālis Džens He pēc tam vedīs milzīgu floti Indijas okeānā. 1400. gadā tā vēl nav flote, bet iekšējš karš.
+Ķīna. Minu dinastija nomainīja mongoļu Juaņu tikai nedaudz vairāk nekā pirms trīsdesmit gadiem. Tagad pilsoņu karš: tēvocis, Jaņas kņazs Džu Di, cīnās ar brāļadēlu-imperatoru. 1400. gadā pie Baihe upes Džu Di sagrauj imperatora armiju. Pēc diviem gadiem viņš ieņems Naņdzjinu, kļūs par Junle imperatoru, pārcels galvaspilsētu uz Pekinu un sāks celt Aizliegto pilsētu. Viņa admirālis Džens He pēc tam vedīs milzīgu floti Indijas okeānā. 1400. gadā tā vēl nav flote, bet iekšējš karš.
 
-**Osmaņi** pirms Timura virsotnē: Balkāni zem tiem, Konstantinopole gredzenā. Pēc Ankaras 1402: pauze.
+Osmaņi pirms Timura virsotnē: Balkāni zem tiem, Konstantinopole gredzenā. Pēc Ankaras 1402: pauze.
 
-**Indija.** Deli pēc Timura drupās. Deli sultanāts nav miris, bet mugurkauls lauzts.
+Indija. Deli pēc Timura drupās. Deli sultanāts nav miris, bet mugurkauls lauzts.
 
 Malakkā ap šo laiku Paramešvara ieliek ostu, kas kļūs par galveno Austrumāzijas dienvidaustrumu garšvielu krustcelēm. Pēc simts gadiem šeit nāks portugāļi.
 
-**Japāna** savā sadrumstalotībā. Ašikagu šoguni vājinās, kņazi stiprāki par centru.
+Japāna savā sadrumstalotībā. Ašikagu šoguni vājinās, kņazi stiprāki par centru.
 
 ### Āfrika un Amerika
 Ēģiptē mameluki: karavīru kasta, kas valda jau pusotru gadsimtu. Viņi tieši saņem pa seju no Timura Sīrijā.

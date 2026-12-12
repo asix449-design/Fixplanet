@@ -1,9 +1,9 @@
-Rok **1** naszej ery. Samej „naszej ery” wtedy nikt nie liczy. Cyfrę wymyśli za pięćset lat mnich Dionizy Mały, a rozjdzie się jeszcze później. Dla ludzi tamtego dnia to po prostu kolejny rok od założenia Rzymu, 754., jeśli wierzyć rzymskim rachmistrzom. W Chinach: rok panowania cesarza Pinga. Na Wschodzie własny kalendarz, w Judei własny.
+Rok 1 naszej ery. Samej „naszej ery” wtedy nikt nie liczy. Cyfrę wymyśli za pięćset lat mnich Dionizy Mały, a rozjdzie się jeszcze później. Dla ludzi tamtego dnia to po prostu kolejny rok od założenia Rzymu, 754., jeśli wierzyć rzymskim rachmistrzom. W Chinach: rok panowania cesarza Pinga. Na Wschodzie własny kalendarz, w Judei własny.
 
 Boże Narodzenie, które potem przywiążą do tego punktu, najpewniej wydarzyło się kilka lat wcześniej. W samym „pierwszym roku” niemowlęcia Jezusa w żłobie już nie ma. Jest Rzym, który wydaje się wieczny. Są Chiny, które wydają się środkowe. Między nimi: Partia, step i drogi, którymi idą karawany, a nie idee kalendarza.
 
 ### Rzym i Morze Śródziemne
-Rzymem rządzi **Oktawian August**. Republika na papierze jeszcze żyje: senat obraduje, konsulowie są wybierani. W praktyce jeden człowiek trzyma armię, prowincje i prawo powiedzieć „nie”. Wojny domowe się skończyły. Nazywają to pokojem Augusta: *Pax Romana*. Dla mieszkańca Italii pokój naprawdę jest cichszy niż za Cezara i Antoniusza. Dla mieszkańca podbitej Galii lub Judei pokój wygląda jak podatki, garnizon i cudze prawo.
+Rzymem rządzi Oktawian August. Republika na papierze jeszcze żyje: senat obraduje, konsulowie są wybierani. W praktyce jeden człowiek trzyma armię, prowincje i prawo powiedzieć „nie”. Wojny domowe się skończyły. Nazywają to pokojem Augusta: *Pax Romana*. Dla mieszkańca Italii pokój naprawdę jest cichszy niż za Cezara i Antoniusza. Dla mieszkańca podbitej Galii lub Judei pokój wygląda jak podatki, garnizon i cudze prawo.
 
 Imperium pierścieniem wokół morza: Hiszpania, Galia, Italia, Grecja, Azja Mniejsza, Syria, Egipt, Afryka. Ren i Dunaj są niemal kresem. Brytanii jeszcze nie brano na serio (to Klaudiusz, za czterdzieści lat). Za Renem: Germanie. Niedawno, w 9 r. p.n.e. i wokół, Rzymianie pchali się do Germanii. Osiem lat po „pierwszym roku”, w Lesie Teutoburskim, padną trzy legiony. W roku 1. to jeszcze się nie stało. Wydaje się, że orły idą dokąd chcą.
 
@@ -14,12 +14,12 @@ Judea: królestwo klienckie pod Rzymem. Herod Wielki umarł około 4 r. p.n.e. Z
 Egipt, osobista spiżarnia Augusta: zboże dla Rzymu. Aleksandria wciąż jest mądrym miastem: biblioteka już nie ta, co za Ptolemeuszy, ale grecki język i nauka żyją.
 
 ### Partia i wschód od Eufratu
-Główny równy wróg Rzymu: **Partia**. Kawaleria, ciężcy jeźdźcy, stolica to Ktezyfon, to inne dwory. Granica wzdłuż Eufratu. Czasem się godzą, czasem biją. Nikt nie wygrywa ostatecznie. Między nimi bufor: Armenia, drobne królestwa, spory o książąt.
+Główny równy wróg Rzymu: Partia. Kawaleria, ciężcy jeźdźcy, stolica to Ktezyfon, to inne dwory. Granica wzdłuż Eufratu. Czasem się godzą, czasem biją. Nikt nie wygrywa ostatecznie. Między nimi bufor: Armenia, drobne królestwa, spory o książąt.
 
 Dla kupca ważniejsza od wojny jest rzecz inna: jedwab ze wschodu już dociera do Rzymu. Nie chińskie karawany osobiście, lecz łańcuch: Chiny, Azja Środkowa, Partia, Syria. Rzymianie płacą złotem i szkłem. Chińczycy dostają konie i osobliwości. Każdy uważa, że środek świata jest u niego.
 
 ### Chiny
-Dynastia **Zachodnia Han**. Cesarz Ping: nastolatek. Za jego plecami nabiera siły Wang Mang, krewny po linii żeńskiej, człowiek porządku i reform. Za osiem lat obali Han i ogłosi nową dynastię Xin. Wyjdzie źle. Na razie dwór w Chang’anie udaje, że Państwo Środka jest wieczne.
+Dynastia Zachodnia Han. Cesarz Ping: nastolatek. Za jego plecami nabiera siły Wang Mang, krewny po linii żeńskiej, człowiek porządku i reform. Za osiem lat obali Han i ogłosi nową dynastię Xin. Wyjdzie źle. Na razie dwór w Chang’anie udaje, że Państwo Środka jest wieczne.
 
 Han: ogromna. Ludność dziesiątki milionów. Papier już wynaleziony (Cai Lun jeszcze przed nami jako „oficjalny” bohater, ale na cienkim materiale już próbują pisać). Jedwab, żelazo, spis, kanały, urzędnicy-konfucjaniści. Na północy, Xiongnu, lud stepowy: to pokój, to wojna, to łapówka jedwabiem.
 

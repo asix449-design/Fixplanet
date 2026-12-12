@@ -1,4 +1,4 @@
-Rok **2020**. Zaczyna się jak każdy inny: fajerwerki, plany, bilety kupione na lato. Po trzech miesiącach plany są odwołane prawie wszędzie naraz. Wirus, o którym w grudniu nikt nie słyszał, zamyka granice otwarte od dziesięcioleci. Mapa państw się nie zmienia. Zmienia się mapa tego, kto i gdzie może przejść, i zmienia się co tydzień.
+Rok 2020. Zaczyna się jak każdy inny: fajerwerki, plany, bilety kupione na lato. Po trzech miesiącach plany są odwołane prawie wszędzie naraz. Wirus, o którym w grudniu nikt nie słyszał, zamyka granice otwarte od dziesięcioleci. Mapa państw się nie zmienia. Zmienia się mapa tego, kto i gdzie może przejść, i zmienia się co tydzień.
 
 ### Nowy wirus
 31 grudnia 2019 roku biuro Światowej Organizacji Zdrowia w Chinach otrzymuje informację o przypadkach zapalenia płuc o nieznanej przyczynie w mieście Wuhan. W styczniu przyczyna ma już nazwę: nowy koronawirus.

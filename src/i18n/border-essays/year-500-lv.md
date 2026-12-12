@@ -1,4 +1,4 @@
-**500.** gads. Rietumu Romas impērijas kā amata vairs nav ceturtdaļgadsimtu: 476. pēdējo imperatoru Itālijā noņēma. Pati Romas pilsēta stāv. Senāts vēl sēž. Bet pussalas saimnieks: ostgotu ķēniņš **Teodorihs**. Viņš valda no Ravennas, nēsā romiešu mēteli un gotu varu reizē.
+500. gads. Rietumu Romas impērijas kā amata vairs nav ceturtdaļgadsimtu: 476. pēdējo imperatoru Itālijā noņēma. Pati Romas pilsēta stāv. Senāts vēl sēž. Bet pussalas saimnieks: ostgotu ķēniņš Teodorihs. Viņš valda no Ravennas, nēsā romiešu mēteli un gotu varu reizē.
 
 Austrumos impērija dzīvo. Konstantinopolē drīz sēdēs Justiniāns: pagaidām viņš vēl nav imperators. Ķīna joprojām pārdalīta ziemeļos un dienvidos. Indijā Guptu valsts vairs nav tā. Stepē savi kaganāti. Britānija pēc romiešu aiziešanas grimst sīku ķēniņu karos.
 
@@ -9,7 +9,7 @@ Teodorihs ieņēma Itāliju 493. Odovakru, to pašu, kas gāza pēdējo imperato
 
 Ravenna bagāta ar mozaīkām. Roma dzīvo atmiņā. Ceļi vēl romiešu. Skolu un piršu mazāk. Latīņu valoda paliek likuma valoda.
 
-Gallija vairs nav romiešu province. Tur **franku** valstība. Hlodvigs tikko, 496. vai ap to, kristījies. Svarīgi ne tikai tas, ka viņš kļuva kristietis. Svarīgi kāds: pēc Nīkejas parauga, kā Konstantinopolē un pie romiešu iedzīvotājiem, ne ariāniski kā goti un vandāļi. Tāpēc franku ķēniņam vieglāk vienoties ar gallu-romiešu bīskapiem. Pēc diviem-trim gadsimtiem no tā izaugs nākamās Francijas kodols.
+Gallija vairs nav romiešu province. Tur franku valstība. Hlodvigs tikko, 496. vai ap to, kristījies. Svarīgi ne tikai tas, ka viņš kļuva kristietis. Svarīgi kāds: pēc Nīkejas parauga, kā Konstantinopolē un pie romiešu iedzīvotājiem, ne ariāniski kā goti un vandāļi. Tāpēc franku ķēniņam vieglāk vienoties ar gallu-romiešu bīskapiem. Pēc diviem-trim gadsimtiem no tā izaugs nākamās Francijas kodols.
 
 Vestgoti sēž Spānijā un vēl dienvidu Gallijas gabalā. Vandāļi: Āfrikā, ar galvaspilsētu Kartāgā. Viņi pārgrieza veco romiešu saiti „Āfrika baro Itāliju”. Jūra starp viņiem un Itāliju kļuva bīstama.
 
@@ -30,7 +30,7 @@ Sasānīdi stipri. Šaha galms, zoroastriešu priesteri, smagā kavalērija. Ar 
 ### Ķīna
 Dienvidi: dienvidu dinastijas, galvaspilsēta Dzjaņkaņā. Galms plāns, dzeja stipra, armija neuzticama.
 
-Ziemeļus līdz šim laikam savāc **Ziemeļu Vei**, sjaņbi izcelsmes dinastija. Viņi jau stipri ķīniešojušies: galma valoda, apģērbs, ierēdņi. Notiek pat piespiedu ķīniešošana savējiem. Ziemeļi atkal kļūst par lielu valsts mašīnu. Līdz jaunai Ķīnas apvienošanai pie Sui vēl gandrīz gadsimts.
+Ziemeļus līdz šim laikam savāc Ziemeļu Vei, sjaņbi izcelsmes dinastija. Viņi jau stipri ķīniešojušies: galma valoda, apģērbs, ierēdņi. Notiek pat piespiedu ķīniešošana savējiem. Ziemeļi atkal kļūst par lielu valsts mašīnu. Līdz jaunai Ķīnas apvienošanai pie Sui vēl gandrīz gadsimts.
 
 Budisms ziemeļos un dienvidos jau savs, ne aizjūras brīnums. Alu tempļi, mūki, tulkojumi.
 

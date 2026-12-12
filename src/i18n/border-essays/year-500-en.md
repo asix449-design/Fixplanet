@@ -1,4 +1,4 @@
-Year **500**. The Western Roman Empire as an office has been gone a quarter-century: in 476 the last emperor in Italy was removed. The city of Rome itself stands. The Senate still sits. But the master of the peninsula is the Ostrogothic king **Theodoric**. He rules from Ravenna, wears a Roman cloak and Gothic power at once.
+Year 500. The Western Roman Empire as an office has been gone a quarter-century: in 476 the last emperor in Italy was removed. The city of Rome itself stands. The Senate still sits. But the master of the peninsula is the Ostrogothic king Theodoric. He rules from Ravenna, wears a Roman cloak and Gothic power at once.
 
 In the East the empire lives. In Constantinople Justinian will soon sit, for now he is not yet emperor. China is still cut into north and south. In India the Gupta realm is no longer what it was. On the steppe: their own khaganates. Britain after the Romans' departure sinks into wars of petty kings.
 
@@ -9,7 +9,7 @@ Theodoric took Italy in 493. Odoacer, the very man who overthrew the last empero
 
 Ravenna is rich in mosaics. Rome lives on memory. Roads are still Roman. Schools and baths fewer. Latin remains the language of law.
 
-Gaul is no longer a Roman province. There the kingdom of the **Franks**. Clovis has just, in 496 or around then, been baptized. What matters is not only that he became a Christian. What matters is which kind: in the Nicene pattern, as in Constantinople and among the Roman population, not Arian like Goths and Vandals. Because of that a Frankish king finds it easier to deal with Gallo-Roman bishops. In two or three centuries this will grow into the core of future France.
+Gaul is no longer a Roman province. There the kingdom of the Franks. Clovis has just, in 496 or around then, been baptized. What matters is not only that he became a Christian. What matters is which kind: in the Nicene pattern, as in Constantinople and among the Roman population, not Arian like Goths and Vandals. Because of that a Frankish king finds it easier to deal with Gallo-Roman bishops. In two or three centuries this will grow into the core of future France.
 
 Visigoths sit in Spain and still a piece of southern Gaul. Vandals: in Africa, capital Carthage. They cut the old Roman link "Africa feeds Italy." The sea between them and Italy became dangerous.
 
@@ -30,7 +30,7 @@ The Sasanians are strong. Shah's court, Zoroastrian priests, heavy cavalry. With
 ### China
 The south: southern dynasties, capital at Jiankang. Thin court, strong poetry, unreliable army.
 
-The north by this time is gathered by **Northern Wei**, a dynasty of Xianbei stock. They are already heavily Sinicized: court language, dress, officials. There is even forced Sinicization of their own. The north again becomes a big state machine. Almost a century until China's new unification under Sui.
+The north by this time is gathered by Northern Wei, a dynasty of Xianbei stock. They are already heavily Sinicized: court language, dress, officials. There is even forced Sinicization of their own. The north again becomes a big state machine. Almost a century until China's new unification under Sui.
 
 Buddhism in north and south is already their own, not an overseas curiosity. Cave temples, monks, translations.
 

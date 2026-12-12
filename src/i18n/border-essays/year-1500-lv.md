@@ -1,4 +1,4 @@
-Gads **1500**. Eiropa vēl domā, ka stāv pasaules centrā. Patiesībā portugāļi jau apbraukuši Āfriku, Kolumbs jau uzdūries Amerikai un līdz nāvei bija pārliecināts, ka tā ir Āzija. Šajā gadā vēl viena flote iet uz Indiju pēc pipariem, un pa ceļu «atrod» Brazīliju. Maskavā Ivans III izspiež zemes no Lietuvas. Itālijā franči un vietējie hercogi griežas par pilsētām. Reformācijas vēl nav. Luters pagaidām mūks, ne sprāgstoša paka.
+Gads 1500. Eiropa vēl domā, ka stāv pasaules centrā. Patiesībā portugāļi jau apbraukuši Āfriku, Kolumbs jau uzdūries Amerikai un līdz nāvei bija pārliecināts, ka tā ir Āzija. Šajā gadā vēl viena flote iet uz Indiju pēc pipariem, un pa ceļu «atrod» Brazīliju. Maskavā Ivans III izspiež zemes no Lietuvas. Itālijā franči un vietējie hercogi griežas par pilsētām. Reformācijas vēl nav. Luters pagaidām mūks, ne sprāgstoša paka.
 
 ### Eiropa
 Tas jau nav īsti viduslaiki un vēl nav tas «jaunais laikmets», ko pēc tam sauks par jauno laiku.
@@ -16,7 +16,7 @@ Drukā grāmatas. Mākslinieki Itālijā jau glezno ne tikai svētos anfas. Leon
 ### Jūra: kāpēc vispār Brazīlija
 Portugāļu karalis Manuels I jau zina: Vasko da Gama 1498. gadā sasniedza Indiju apkārt Āfrikai. Garšvielas: tā ir nauda, kas nav jāatdod venēciešiem un arābu starpniekiem.
 
-1500. gada 9. martā no Lisabonas iziet otra lielā flote uz Indiju: 13 kuģi, apmēram tūkstotis divi simti cilvēku, komandieris: **Pedru Alvarešs Kabrals**, muižnieks, ne liels jūrnieks, toties savējais. Ar viņu pieredzējuši kapteiņi, tostarp Bartolomeu Diašs, tas, kas pirmais apbrauca Āfrikas dienvidus.
+1500. gada 9. martā no Lisabonas iziet otra lielā flote uz Indiju: 13 kuģi, apmēram tūkstotis divi simti cilvēku, komandieris: Pedru Alvarešs Kabrals, muižnieks, ne liels jūrnieks, toties savējais. Ar viņu pieredzējuši kapteiņi, tostarp Bartolomeu Diašs, tas, kas pirmais apbrauca Āfrikas dienvidus.
 
 Lai noķertu vajadzīgo vēju, viņi aiziet tālu uz rietumiem Atlantijā. 22. aprīlī redz kalnu. Tas ir nākamās Brazīlijas krasts. Kabrals nolemj: zeme ir portugāļu pusē Tordesiljasas līnijai (to Spānija un Portugāle novilka 1494. gadā: «jums rietumi, mums austrumi»). Liec krustu, raksta karalim, vienu kuģi dzen atpakaļ ar vēstuli. Vietējos satiek, apmainās dāvanām. Tad flote iet tālāk uz Āfriku un Indiju, kā plānots.
 
@@ -25,7 +25,7 @@ Spāņi tajā pašā gadā arī taustās pie šī krasta: Pinsons jau janvārī 
 Indijā Kabralam iznāks slikti: Kalikutā faktoriju izgriezīs, viņš atbildēs ar uguni pa kuģiem, aizies pie cita kņaza, iekraus piparus un atgriezīsies nepilnā sastāvā. Shēma uz gadiem uz priekšu: tirdzniecība plus lielgabals.
 
 ### Krievija
-Valdnieks: **Ivans III**, vēlāk sauks par Lielo. Viņš jau savācis ap Maskavu Tveru, Novgorodu, kaudzi kņazistu, pārstājis klanīties Ordai. Divgalvainais ērglis uz zīmoga, ķieģeļu Kremlis, sieva kādreiz bija bizantiešu princese Sofija Paleologa, no turienes ieradums justies kā «trešajai Romai», kaut vārdi nāk mazliet vēlāk.
+Valdnieks: Ivans III, vēlāk sauks par Lielo. Viņš jau savācis ap Maskavu Tveru, Novgorodu, kaudzi kņazistu, pārstājis klanīties Ordai. Divgalvainais ērglis uz zīmoga, ķieģeļu Kremlis, sieva kādreiz bija bizantiešu princese Sofija Paleologa, no turienes ieradums justies kā «trešajai Romai», kaut vārdi nāk mazliet vēlāk.
 
 1500. gadā karš ar Lietuvas dižkunigaitiju. Iemesls vienkāršs: vairāki kņazi no pierobežas pārbēg pie Ivana kopā ar pilsētām. Lietuva to uzskata par vasalu zādzību. Ivans negaida un sit pirmais.
 
@@ -34,17 +34,17 @@ Valdnieks: **Ivans III**, vēlāk sauks par Lielo. Viņš jau savācis ap Maskav
 Dienvidos sabiedrotais: Krimas hans. Ziemeļrietumos drīz iejauksies Livonija. Zeme vēl nav Pētera impērija un nav «Krievija» uz visām Eiropas kartēm, bet jau nav apanāžu komplekts.
 
 ### Āzija
-**Osmaņi.** Sultāns Bajazids II. Turki pabeidz venēciešu lupatas Grieķijā, karo jūrā. Konstantinopole jau pusgadsimtu turku. Līdz Suleimanam Lieliskajam vēl paaudze.
+Osmaņi. Sultāns Bajazids II. Turki pabeidz venēciešu lupatas Grieķijā, karo jūrā. Konstantinopole jau pusgadsimtu turku. Līdz Suleimanam Lieliskajam vēl paaudze.
 
-**Irāna.** Pēc gada, 1501., jaunais Ismailis no Sefevidu dzimtas ieņems Tebrizu un sāks šiītu impēriju. 1500. gadā tas vēl gatavojas: nomadi, ordenis, veiksme.
+Irāna. Pēc gada, 1501., jaunais Ismailis no Sefevidu dzimtas ieņems Tebrizu un sāks šiītu impēriju. 1500. gadā tas vēl gatavojas: nomadi, ordenis, veiksme.
 
 Centrālāzijā uzbeku hans Muhameds Šeibani ieņem Buharu un Samarkandu. Timura mantinieki vājinās.
 
-**Indija.** Lielo Mogolu impērijas vēl nav (Baburs nāks 1526. gadā). Ziemeļos Deli sultanāts nīkst. Malabaras krastā: kņazi kā Kalikutas zamorins, caur kuriem iet pipari. Portugāļi tikai iespiežas.
+Indija. Lielo Mogolu impērijas vēl nav (Baburs nāks 1526. gadā). Ziemeļos Deli sultanāts nīkst. Malabaras krastā: kņazi kā Kalikutas zamorins, caur kuriem iet pipari. Portugāļi tikai iespiežas.
 
-**Ķīna.** Minu dinastija. Imperators Hundži. Zeme bagāta, milzīga, pret Džena He tālajiem braucieniem jau atdzisusi. Eiropai gandrīz neredzama, sev šķiet vidus.
+Ķīna. Minu dinastija. Imperators Hundži. Zeme bagāta, milzīga, pret Džena He tālajiem braucieniem jau atdzisusi. Eiropai gandrīz neredzama, sev šķiet vidus.
 
-**Japāna** sadrumstalotībā, līdz Tokugavu apvienošanai simts gadi.
+Japāna sadrumstalotībā, līdz Tokugavu apvienošanai simts gadi.
 
 ### Amerika, pagaidām bez vārda «kolonija»
 Acteki Meksikā virsotnē: Tenočtitlana, milzīga pilsēta uz ūdens. Inki Andos tur impēriju no kalniem līdz krastam. Ne vieni, ne otri nezina, ka pēc divdesmit-trīsdesmit gadiem nāks cilvēki ar zirgiem, bakām un zelta slāpēm. Kortess izkāps 1519. gadā. Pagaidām 1500. viņiem: savs parasts karu un nodevu gads.

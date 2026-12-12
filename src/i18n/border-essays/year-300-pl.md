@@ -1,9 +1,9 @@
-Rok **300**. Rzymowi prawie 1050 lat od założenia. Imperium jeszcze ogromne, od Brytanii do Egiptu, ale jeden człowiek nim już nie rządzi. Już prawie dziesięć lat stoi schemat **tetrarchii**: czterech władców na jedno państwo. W Persji siedzą Sasanidzi, złośliwsi od Partów. W Chinach dynastia Jin dopiero co jakoby zjednoczyła kraj po trójkrólestwie, i zaraz zaczyna gryźć siebie od środka.
+Rok 300. Rzymowi prawie 1050 lat od założenia. Imperium jeszcze ogromne, od Brytanii do Egiptu, ale jeden człowiek nim już nie rządzi. Już prawie dziesięć lat stoi schemat tetrarchii: czterech władców na jedno państwo. W Persji siedzą Sasanidzi, złośliwsi od Partów. W Chinach dynastia Jin dopiero co jakoby zjednoczyła kraj po trójkrólestwie, i zaraz zaczyna gryźć siebie od środka.
 
 Chrześcijan już wielu. Za trzy lata Dioklecjan spróbuje ich wypalić. Nie wyjdzie.
 
 ### Rzym
-Główny człowiek: **Dioklecjan**. Nie senacka legenda, lecz żołnierz z Bałkanów. Zrozumiał prostą rzecz: imperium III wieku łamało się, bo jeden cesarz nie nadążał na wszystkie wojny. Rozwiązanie: rozciąć władzę.
+Główny człowiek: Dioklecjan. Nie senacka legenda, lecz żołnierz z Bałkanów. Zrozumiał prostą rzecz: imperium III wieku łamało się, bo jeden cesarz nie nadążał na wszystkie wojny. Rozwiązanie: rozciąć władzę.
 
 Tetrarchia ku 300. już działa:
 - dwóch „augustów”: starsi;
@@ -20,7 +20,7 @@ Chrześcijaństwo. Już nie garstka w katakumbach. Są kościoły, biskupi, wła
 Obok, nieco po 300., w Armenii król Tiridates i Grzegorz Oświeciciel uczynią chrześcijaństwo religią państwową, wcześniej niż sam Rzym.
 
 ### Persja
-Dynastia **Sasanidów**. Nazywają się dziedzicami dawnych Achemenidów, zoroastryzm: oparcie dworu. Dla Rzymu to wróg poważniejszy od Partii: regularniejszy, ideologiczniejszy, bije boleśniej.
+Dynastia Sasanidów. Nazywają się dziedzicami dawnych Achemenidów, zoroastryzm: oparcie dworu. Dla Rzymu to wróg poważniejszy od Partii: regularniejszy, ideologiczniejszy, bije boleśniej.
 
 Granica w Mezopotamii wiecznie gorąca. Jeńcy rzymscy budują perskie miasta. Jeńcy Persowie: odwrotnie. Remis z przerwami na rzeź.
 

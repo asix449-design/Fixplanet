@@ -1,9 +1,9 @@
-Year **1100**. Jerusalem has been in crusader hands for two years. The man they would not call king, Godfrey of Bouillon, dies in summer. At Christmas his brother Baldwin puts on the crown in Bethlehem. In England a king is killed by an arrow on the hunt. In Rus the princes, after a fierce quarrel, swear again to live in peace. In China an emperor who loves painting more than war takes the throne. To Genghis Khan: another hundred and six years.
+Year 1100. Jerusalem has been in crusader hands for two years. The man they would not call king, Godfrey of Bouillon, dies in summer. At Christmas his brother Baldwin puts on the crown in Bethlehem. In England a king is killed by an arrow on the hunt. In Rus the princes, after a fierce quarrel, swear again to live in peace. In China an emperor who loves painting more than war takes the throne. To Genghis Khan: another hundred and six years.
 
 ### The Holy Land
 The First Crusade has already happened. In 1099 the knights took Jerusalem: cruelly, with a massacre. Godfrey of Bouillon refused to be “king where Christ wore a crown of thorns,” and took the title Defender of the Holy Sepulchre. On 18 July 1100 he dies. They argue: typhus, a wound, poison. No matter. The throne must be filled.
 
-His brother **Baldwin**, until then count of Edessa, goes south. Patriarch Daimbert, Pisa’s man, wants the holy city to be ecclesiastical. The knights want a king. On 25 December in the Church of the Nativity in Bethlehem Baldwin is crowned. The **Kingdom of Jerusalem** appears. Nearby: Antioch, Edessa, soon Tripoli. A narrow ribbon of fortresses on a foreign shore.
+His brother Baldwin, until then count of Edessa, goes south. Patriarch Daimbert, Pisa’s man, wants the holy city to be ecclesiastical. The knights want a king. On 25 December in the Church of the Nativity in Bethlehem Baldwin is crowned. The Kingdom of Jerusalem appears. Nearby: Antioch, Edessa, soon Tripoli. A narrow ribbon of fortresses on a foreign shore.
 
 Bohemond, prince of Antioch, that same year falls captive to the Danishmends. Tancred becomes regent. Haifa is taken with help from the Venetian fleet. Without Italian ships these states would have choked at once.
 
@@ -12,7 +12,7 @@ The Muslim world is not one. Seljuks fight each other. The Egyptian Fatimids wan
 Pope Paschal II calls new people to the East. The “crusade of 1101” will go. Later they will call it the crusade of those who funked the first time. Seljuks in Anatolia will smash them in pieces.
 
 ### Europe
-England. On 2 August in the New Forest on a hunt an arrow hits king **William Rufus**, son of the Conqueror. Officially: an accident. The shooter was supposedly the vassal Tirel; he fled at once. Younger brother **Henry I** does not wait for the funeral: gallops to Winchester for the treasury and in three days is crowned at Westminster. Elder brother Robert is still on crusade. So the barons will not revolt, Henry issues a “Charter of Liberties”, promises not to rob them as Rufus did. This is not the Great Charter of 1215, but the paper already exists: the king limits himself in writing.
+England. On 2 August in the New Forest on a hunt an arrow hits king William Rufus, son of the Conqueror. Officially: an accident. The shooter was supposedly the vassal Tirel; he fled at once. Younger brother Henry I does not wait for the funeral: gallops to Winchester for the treasury and in three days is crowned at Westminster. Elder brother Robert is still on crusade. So the barons will not revolt, Henry issues a “Charter of Liberties”, promises not to rob them as Rufus did. This is not the Great Charter of 1215, but the paper already exists: the king limits himself in writing.
 
 France. King Philip I: a scandalous man; for his marriage they even excommunicated him. Real power gradually passes to his son Louis, the future Fat. The Capetians are not yet France from sea to sea, but Paris is no longer a village.
 
@@ -23,7 +23,7 @@ Spain. The Reconquista goes on. El Cid died in 1099. The Almoravids from Africa 
 The Normans recently (1066) took England and have long sat in southern Italy and Sicily. Europe is tied by these people tighter than it seems.
 
 ### Rus
-Kiev is still “mother of cities,” but the throne no longer means what it did under Yaroslav. Grand Prince: **Sviatopolk II Iziaslavich**. Beside him stronger and wiser: **Vladimir Monomakh**.
+Kiev is still “mother of cities,” but the throne no longer means what it did under Yaroslav. Grand Prince: Sviatopolk II Iziaslavich. Beside him stronger and wiser: Vladimir Monomakh.
 
 In 1097 at Liubech the princes agreed: each holds his patrimony, do not trespass on your brother. They broke it at once: they blinded Vasylko of Terebovlia. War followed. In August 1100 a congress at Uvetichi. Peace. Davyd Igorevich, the main troublemaker, is judged and moved to lesser towns. On paper unity against the Cumans again. In fact the appanages harden. “Feudal” Rus is exactly these congresses: they swore, rode apart, in a year a knife in the back.
 
@@ -32,13 +32,13 @@ Cumans now marry daughters to princes, now burn the fringes. The Pechenegs have 
 Novgorod on its own. Polotsk on its own. To the Mongols: far. To Moscow as capital: farther still.
 
 ### Asia
-**China, Song dynasty.** In February Zhezong dies. His seventeen-year-old brother **Huizong** succeeds him, calligrapher, collector, aesthete. Kaifeng: one of the world’s largest cities, over a million with the garrison. The empire’s population about a hundred million. Gunpowder, compass, paper, printing already exist. Northern Khitans (Liao) sit at the border. The Jurchens are not yet the Jin empire. To the catastrophe of 1127, when the north will be lost, a quarter century. For now Song seems eternal and refined.
+China, Song dynasty. In February Zhezong dies. His seventeen-year-old brother Huizong succeeds him, calligrapher, collector, aesthete. Kaifeng: one of the world’s largest cities, over a million with the garrison. The empire’s population about a hundred million. Gunpowder, compass, paper, printing already exist. Northern Khitans (Liao) sit at the border. The Jurchens are not yet the Jin empire. To the catastrophe of 1127, when the north will be lost, a quarter century. For now Song seems eternal and refined.
 
-**Seljuks.** The great empire after Malik-Shah has sprawled into pieces: Iran, Syria, Rum in Anatolia. The Baghdad caliph under them like an honourable hostage.
+Seljuks. The great empire after Malik-Shah has sprawled into pieces: Iran, Syria, Rum in Anatolia. The Baghdad caliph under them like an honourable hostage.
 
-**Byzantium.** Alexios I Komnenos: a rare emperor who knows how to wriggle free. He let the crusaders through his lands, recovered a piece of Asia Minor, did not let them sit on his neck. Constantinople is still rich and intact. The Latins will take it in a hundred and four years.
+Byzantium. Alexios I Komnenos: a rare emperor who knows how to wriggle free. He let the crusaders through his lands, recovered a piece of Asia Minor, did not let them sit on his neck. Constantinople is still rich and intact. The Latins will take it in a hundred and four years.
 
-**Japan.** End of the Heian age. Samurai already matter more than court poets. To the first shogunate: ninety years.
+Japan. End of the Heian age. Samurai already matter more than court poets. To the first shogunate: ninety years.
 
 ### Africa and beyond
 Fatimids in Egypt: Shia, rivals of the Baghdad caliphs and the Seljuks. It was they who lost Jerusalem on the eve of the crusaders’ arrival.

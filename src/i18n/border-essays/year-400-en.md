@@ -1,11 +1,11 @@
-Year **400**. Rome is more than a thousand years from its founding. On the map the empire still runs from Britain to Egypt. In life it is already two countries. In the West Emperor Honorius, in the East: Arcadius. Both sons of Theodosius. The father died in 395 and gave the realm to two young heirs.
+Year 400. Rome is more than a thousand years from its founding. On the map the empire still runs from Britain to Egypt. In life it is already two countries. In the West Emperor Honorius, in the East: Arcadius. Both sons of Theodosius. The father died in 395 and gave the realm to two young heirs.
 
 Christianity since 380 is the official religion. Pagan temples are closed by decree. Some old families still honor the former gods at home. In the squares this is no longer the state's main faith.
 
 Goths live not beyond the border but inside the empire: in the Balkans and in the Roman army. Ten years until Alaric takes Rome.
 
 ### Western Rome
-The real capital is no longer Rome. The court sits in Milan; soon it will move to Ravenna, safer because of the marshes. Honorius on the throne is weak. The country is run by his guardian **Stilicho**, a general of Vandal stock. He is the last major man who still holds the West.
+The real capital is no longer Rome. The court sits in Milan; soon it will move to Ravenna, safer because of the marshes. Honorius on the throne is weak. The country is run by his guardian Stilicho, a general of Vandal stock. He is the last major man who still holds the West.
 
 The Rhine is still counted a Roman border. In the winter of 406 Vandals, Alans, and Suebi will cross it on the ice. After that Gaul will start to be torn to pieces. In 400 that is still ahead.
 
@@ -13,7 +13,7 @@ Britain is formally in the empire, but soldiers are more and more often taken to
 
 The city of Rome itself is rich in churches and old palaces. Senators remember greatness. They do not raise an army. There is less bread than a hundred years ago. The main fear is simple and close: the Goths.
 
-**Alaric**, king of the Visigoths, served Rome and did not get what he was promised: land, grain, a worthy place. The Eastern empire tries to shove him onto the West. The West does not know how to pay. In 410 he will take Rome. In 400 he is already not a rumor from the steppe, but a political problem.
+Alaric, king of the Visigoths, served Rome and did not get what he was promised: land, grain, a worthy place. The Eastern empire tries to shove him onto the West. The West does not know how to pay. In 410 he will take Rome. In 400 he is already not a rumor from the steppe, but a political problem.
 
 Africa is still calm and feeds Italy with grain. Spain and Gaul are still Roman on the map.
 
@@ -25,7 +25,7 @@ On the eastern border the Persians are dangerous, yet they do not stand at the g
 Here they more often speak Greek than Latin. Bishops argue how to teach correctly about Christ. From these disputes come exile, street fights, and future church schisms. John Chrysostom in the capital quarrels with the imperial court. A bishop already weighs almost like a governor.
 
 ### Persia
-The **Sasanians** rule. The court rests on Zoroastrianism and heavy cavalry. The state is dense, not loose. With the Roman East they now trade, now fight. Neither side collapses in 400.
+The Sasanians rule. The court rests on Zoroastrianism and heavy cavalry. The state is dense, not loose. With the Roman East they now trade, now fight. Neither side collapses in 400.
 
 Around this time Shah Yazdegerd I even treats Christians relatively mildly at home. For Persia that is more exception than rule.
 
@@ -37,7 +37,7 @@ The south: Eastern Jin dynasty, capital at Jiankang, future Nanjing. Noble famil
 The Silk Road works when there is no war between the cities.
 
 ### India and Africa
-In India the **Gupta** power is rising. Exactly the time of Chandragupta II: gold coins, Sanskrit, temples, trade. While Rome in the West loses order, India enters its calm and rich stretch.
+In India the Gupta power is rising. Exactly the time of Chandragupta II: gold coins, Sanskrit, temples, trade. While Rome in the West loses order, India enters its calm and rich stretch.
 
 In East Africa Aksum is strong. It is already Christian and holds the Red Sea: ivory, gold, trade with India and the Mediterranean.
 

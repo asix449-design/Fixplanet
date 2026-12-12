@@ -1,4 +1,4 @@
-Year **1400**. Europe is still medieval to the bone: the plague has not long passed, the Hundred Years' War is not over, the church has two popes at once. And the main man of the year does not live in Paris or Rome. His name is **Timur**, in Europe: Tamerlane. The lame man from Samarkand who in thirty years built an empire from Delhi to Damascus and is now driving into Syria.
+Year 1400. Europe is still medieval to the bone: the plague has not long passed, the Hundred Years' War is not over, the church has two popes at once. And the main man of the year does not live in Paris or Rome. His name is Timur, in Europe: Tamerlane. The lame man from Samarkand who in thirty years built an empire from Delhi to Damascus and is now driving into Syria.
 
 Columbus is not even a project yet. A hundred years until Cabral's Brazil. The world is not yet "discovered." It is already big: Europe simply knows a piece of it.
 
@@ -25,7 +25,7 @@ He takes Sivas, Aleppo. People are killed by the tens of thousands; craftsmen ar
 Timur himself will die in 1405 at Otrar on the road to China. The empire will almost immediately crumble. But in 1400 he seems a man to whom the map is no law.
 
 ### The Russian lands
-Moscow. Grand Prince **Vasily I**, son of Dmitry Donskoy. Kulikovo Field is already twenty years past, but the Horde has not vanished, it is simply sick.
+Moscow. Grand Prince Vasily I, son of Dmitry Donskoy. Kulikovo Field is already twenty years past, but the Horde has not vanished, it is simply sick.
 
 The Golden Horde after Timur's smashings is in disarray. Khans change; often the temnik Edigu holds power. Moscow can breathe a little easier, but the yarlyk and the tribute have gone nowhere. In 1408 Edigu will still come and burn everything around Moscow.
 
@@ -34,15 +34,15 @@ The main neighbour to the west is not the Horde, but Vytautas's Lithuania. Vytau
 Novgorod is still its own, Tver is still alive, Ryazan is still separate. There is no "Russia" in our sense. There is Moscow, already the strongest of the Russian seats, but not the only one.
 
 ### Asia further on
-**China.** The Ming dynasty replaced the Mongol Yuan only a little over thirty years ago. Now civil war: the uncle, Prince of Yan Zhu Di, fights the nephew-emperor. In 1400 at the Baihe River Zhu Di smashes the imperial army. In two years he will take Nanjing, become the Yongle Emperor, move the capital to Beijing and start building the Forbidden City. His admiral Zheng He will later lead a huge fleet into the Indian Ocean. In 1400 that is not yet a fleet, but a civil war.
+China. The Ming dynasty replaced the Mongol Yuan only a little over thirty years ago. Now civil war: the uncle, Prince of Yan Zhu Di, fights the nephew-emperor. In 1400 at the Baihe River Zhu Di smashes the imperial army. In two years he will take Nanjing, become the Yongle Emperor, move the capital to Beijing and start building the Forbidden City. His admiral Zheng He will later lead a huge fleet into the Indian Ocean. In 1400 that is not yet a fleet, but a civil war.
 
-**The Ottomans** at their peak before Timur: the Balkans under them, Constantinople in a ring. After Ankara 1402: a pause.
+The Ottomans at their peak before Timur: the Balkans under them, Constantinople in a ring. After Ankara 1402: a pause.
 
-**India.** Delhi after Timur is in ruins. The Delhi Sultanate has not died, but its spine is broken.
+India. Delhi after Timur is in ruins. The Delhi Sultanate has not died, but its spine is broken.
 
 At Malacca around this time Parameswara founds a port that will become the main spice crossroads of Southeast Asia. In a hundred years the Portuguese will come here.
 
-**Japan** in its fragmentation. The Ashikaga shoguns weaken; the princes are stronger than the centre.
+Japan in its fragmentation. The Ashikaga shoguns weaken; the princes are stronger than the centre.
 
 ### Africa and the Americas
 In Egypt the Mamluks: a military caste that has ruled for a century and a half. They are just getting their faces smashed by Timur in Syria.
