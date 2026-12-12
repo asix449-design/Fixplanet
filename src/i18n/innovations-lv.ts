@@ -46,7 +46,7 @@ export const lv: Record<string, InnovationCopy> = {
     risks:
       'Vajag daudz ūdens un īsto iezi. Mērogošana ārpus Islandes ir tikpat ģeoloģijas problēma kā inženierijas. Tā uzglabā oglekli, kas jau uztverts: pati no sevis CO₂ no debesīm neizvelk.',
     sourcesNote:
-      'Carbfix vietne; Matter et al., Science, 2016: vairāk nekā 95% ievadītā CO₂ mineralizējās mazāk nekā divos gados Hellisheiði.',
+      'Carbfix vietne; Matter u.c., Science, 2016: vairāk nekā 95% ievadītā CO₂ mineralizējās mazāk nekā divos gados Hellisheiði.',
   },
   'precision-fermentation': {
     title: 'Precīzā fermentācija',
@@ -91,7 +91,7 @@ export const lv: Record<string, InnovationCopy> = {
     risks:
       'Kvadrātcentimetra plēves mērogošana līdz kvadrātkilometra stacijai, plus hlors, bioplēve un izmaksas. Nanomateriālu drošībai dzeramā ūdens saskarē vajag regulējumu, ne saukļus.',
     sourcesNote:
-      'Nair et al., Nature, 2012; Abraham et al., Nature Nanotechnology, 2017. Komerciālā RO joprojām ir poliamīds.',
+      'Nair u.c., Nature, 2012; Abraham u.c., Nature Nanotechnology, 2017. Komerciālā RO joprojām ir poliamīds.',
   },
   'carbios-enzymes': {
     title: 'Plastmasu šķeļošie fermenti: Carbios',
@@ -102,11 +102,11 @@ export const lv: Record<string, InnovationCopy> = {
       'PET mehāniskā reciklēšana zaudē kvalitāti. Lielākā daļa poliestera tekstila vispār netiek reciklēta. Īsts cirkulārs monomērs ļautu pudelēm un krekliem atkal kļūt par pudelēm un krekliem: ja savākšana, šķirošana un enerģija saskaitās.',
     how: 'Sasmalcinātu PET sajauc ar inženierētu hidrolāzi zem maiga siltuma. Polimērs krīt atpakaļ līdz tereftalskābei un etilēnglikolam, ko var attīrīt un atkal polimerizēt. Tā ir ķīmija ar olbaltumvielu katalizatoru, ne komposta kaudze un ne burvju mikrobs, kas palaists okeānā.',
     players:
-      'Carbios (Francija) un partneri (tostarp Āzijas licencēšanas sarunas). Akadēmiskā PETase inženierija turpinās daudzās laboratorijās pēc Yoshida et al. 2016. Savākšanas sistēmas paliek pašvaldību un zīmolu: sašaurinājums tikpat bieži kā ferments.',
+      'Carbios (Francija) un partneri (tostarp Āzijas licencēšanas sarunas). Akadēmiskā PETase inženierija turpinās daudzās laboratorijās pēc Yoshida u.c. 2016. Savākšanas sistēmas paliek pašvaldību un zīmolu: sašaurinājums tikpat bieži kā ferments.',
     risks:
       'Izejvielai jābūt samērā tīram PET. Jauktā plastmasa joprojām uzvar ar to, ka to ir lēti aprakt vai sadedzināt. Rūpnīcu kavējumi ir parasti pirmā šāda veida reciklēšanai. Nesajauc demonstrācijas reaktoru ar atrisinātu atkritumu krīzi.',
     sourcesNote:
-      'Yoshida et al., Science, 2016. Oficiālās Carbios lapas pārbaudē neatbildēja; Vikipēdija nav avots. Longlaville 2026. gada augustā joprojām gaida finansējumu: tā nav darbojoša rūpnīca.',
+      'Yoshida u.c., Science, 2016. Oficiālās Carbios lapas pārbaudē neatbildēja; Vikipēdija nav avots. Longlaville 2026. gada augustā joprojām gaida finansējumu: tā nav darbojoša rūpnīca.',
   },
   'methane-feed-additive': {
     title: 'Metānu samazinošā liellopu barība (Bovaer)',
@@ -225,7 +225,7 @@ export const lv: Record<string, InnovationCopy> = {
     players:
       'Caltech Space Solar Power Project (MAPLE / SSPD-1, 2023); ESA SOLARIS; JAXA ilggadējie mikroviļņu demonstrējumi; daži jaunuzņēmumi. NASA un IEA SBSP uztver kā izpētes, ne 2030. gada ķīli.',
     risks:
-      'Izmaksas uz vatu, orbitālie atkritumi, stara vadība un zinātniskās fantastikas slaidi. Veiksmīgs milivatu demonstrējums nav teravatu nozare. Turi šo kartīti blakus kodolsintēzei: nopietns pētījums, ne mājas ģenerators.',
+      'Izmaksas uz vatu, orbitālie atkritumi, stara vadība un zinātniskās fantastikas slaidi. Veiksmīgs milivatu demonstrējums nav teravatu nozare. Tas ir nopietns pētījums, ne mājas ģenerators.',
     sourcesNote:
       'Caltech SSPD-1 / MAPLE paziņojums (palaišana 2023. gada janvāris; MAPLE demo 2023. gada marts); ESA SOLARIS.',
   },
@@ -272,7 +272,7 @@ export const lv: Record<string, InnovationCopy> = {
     risks:
       'Pārlieka uzticība, vāji ekstrēmi un novērojumu sistēmas (satelīti, radiosondes) izlaišana, kas jebkuru modeli tur godīgu. MI laikapstākļi ir infrastruktūra, ne tērzēšanas robots.',
     sourcesNote:
-      'Lam et al., Science, 2023. gada 14. novembris (GraphCast); DeepMind lapa. Prasmi mēra pret ECMWF sistēmām, ne pret preses demo.',
+      'Lam u.c., Science, 2023. gada 14. novembris (GraphCast); DeepMind lapa. Prasmi mēra pret ECMWF sistēmām, ne pret preses demo.',
   },
   'gnome-materials': {
     title: 'GNoME: MI materiāliem',
@@ -287,7 +287,7 @@ export const lv: Record<string, InnovationCopy> = {
     risks:
       'Rakstu skaita uzpūšana, «MI atklāja supravadītāju» virsraksti un toksicitātes un mērogošanas izlaišana. Paredzēts Li-jonu katods nav gigarūpnīca.',
     sourcesNote:
-      'Merchant et al., Nature, 2023; DeepMind GNoME lapa. Prognozētos kristālus vēl jāizaudzē.',
+      'Merchant u.c., Nature, 2023; DeepMind GNoME lapa. Prognozētos kristālus vēl jāizaudzē.',
   },
   'ai-grid-optimization': {
     title: 'MI elektrotīklam',
@@ -317,7 +317,7 @@ export const lv: Record<string, InnovationCopy> = {
     risks:
       'Bioloģiskā drošība (tie paši rīki var skicēt kaitīgas olbaltumvielas: laboratorijas un žurnāli tagad apspriež sijāšanu). Pārapgalvojums, ka prognozēta PETase ir reciklēšanas rūpnīca. Fermentiera enerģija un ūdens joprojām skaitās.',
     sourcesNote:
-      'Jumper et al., Nature, 2021; AlphaFold datubāze (EMBL-EBI). Prognozētā salocīšana nav rūpniecisks enzīms.',
+      'Jumper u.c., Nature, 2021; AlphaFold datubāze (EMBL-EBI). Prognozētā salocīšana nav rūpniecisks enzīms.',
   },
   'amp-recycling-robots': {
     title: 'Reciklēšanas roboti: AMP',

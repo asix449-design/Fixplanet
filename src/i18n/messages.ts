@@ -91,7 +91,7 @@ const en = {
     metaTitle: 'Solutions: Fix Planet',
     metaDescription:
       'Each card pairs a planetary problem with a technology already in use: water, forests, waste, cities, materials, oceans, energy.',
-    eyebrow: 'Problem → Fix',
+    eyebrow: 'From problem to fix',
     title: 'Solutions',
     lead: 'Each card pairs a planetary problem with a technology already in use. Filter by topic, then follow the sources.',
     filterAria: 'Filter solutions by topic',
@@ -557,7 +557,7 @@ const ru: typeof en = {
     mapLossNorth: '~72%',
     mapLossSouth: '~83%',
     mapSources:
-      'Диапазоны прихода, не точные годы. Более низкая африканская потеря: обычное чтение: животные там эволюционировали рядом с гомининами. Доли по континентам: по Barnosky 2008 (и сводкам вроде Our World in Data; см. также Andermann et al. 2020); ранняя стоянка Маджедбебе, Clarkson et al. 2017. Приход людей лучше объясняет позднечетвертичный рисунок, чем один климат (Sandom et al. 2014); некоторым видам, включая шерстистого мамонта, нужны оба фактора.',
+      'Диапазоны прихода, не точные годы. Более низкая африканская потеря: обычное чтение: животные там эволюционировали рядом с гомининами. Доли по континентам: по Barnosky 2008 (и сводкам вроде Our World in Data; см. также Andermann и др. 2020); ранняя стоянка Маджедбебе, Clarkson и др. 2017. Приход людей лучше объясняет позднечетвертичный рисунок, чем один климат (Sandom и др. 2014); некоторым видам, включая шерстистого мамонта, нужны оба фактора.',
     mapBaseCredit:
       'Основа суши: снимок НАСА «Голубой мрамор: новое поколение» (декабрь 2004, общественное достояние): безоблачная физическая Земля, не политическая карта.',
     cardCta: 'Читать карточку',
@@ -887,7 +887,7 @@ const pl: typeof en = {
     mapLossNorth: '~72%',
     mapLossSouth: '~83%',
     mapSources:
-      'Zakresy przybycia, nie dokładne lata. Niższa strata Afryki to zwykły odczyt: zwierzęta ewoluowały tam obok homininów. Odsetki kontynentów za Barnosky 2008 (i streszczenia jak Our World in Data; zob. też Andermann et al. 2020); wczesne stanowisko Madjedbebe, Clarkson et al. 2017. Przybycie ludzi lepiej tłumaczy późnoczwartorzędowy wzór niż sam klimat (Sandom et al. 2014); niektóre gatunki, w tym mamut włochaty, wciąż wymagają obu.',
+      'Zakresy przybycia, nie dokładne lata. Niższa strata Afryki to zwykły odczyt: zwierzęta ewoluowały tam obok homininów. Odsetki kontynentów za Barnosky 2008 (i streszczenia jak Our World in Data; zob. też Andermann i in. 2020); wczesne stanowisko Madjedbebe, Clarkson i in. 2017. Przybycie ludzi lepiej tłumaczy późnoczwartorzędowy wzór niż sam klimat (Sandom i in. 2014); niektóre gatunki, w tym mamut włochaty, wciąż wymagają obu.',
     mapBaseCredit:
       'Podstawa lądu: zdjęcie „Błękitna kulka: nowa generacja” amerykańskiej agencji kosmicznej (grudzień 2004, domena publiczna): bezchmurna fizyczna Ziemia, nie mapa polityczna.',
     cardCta: 'Czytaj hasło',
@@ -1217,7 +1217,7 @@ const lv: typeof en = {
     mapLossNorth: '~72%',
     mapLossSouth: '~83%',
     mapSources:
-      'Ierašanās diapazoni, ne precīzi gadi. Āfrikas mazāko zudumu parasti skaidro ar to, ka dzīvnieki tur evolūcijā jau bija līdzās hominīniem. Kontinentu procenti pēc Barnosky 2008 (un kopsavilkumiem kā Our World in Data; skat. arī Andermann et al. 2020); Austrālijas agrā vieta Madjedbebe, Clarkson et al. 2017. Cilvēku ierašanās vēlo kvartāru labāk izskaidro nekā klimats viens (Sandom et al. 2014); dažām sugām, tostarp vilnainajam mamutam, joprojām vajag abus.',
+      'Ierašanās diapazoni, ne precīzi gadi. Āfrikas mazāko zudumu parasti skaidro ar to, ka dzīvnieki tur evolūcijā jau bija līdzās hominīniem. Kontinentu procenti pēc Barnosky 2008 (un kopsavilkumiem kā Our World in Data; skat. arī Andermann u.c. 2020); Austrālijas agrā vieta Madjedbebe, Clarkson u.c. 2017. Cilvēku ierašanās vēlo kvartāru labāk izskaidro nekā klimats viens (Sandom u.c. 2014); dažām sugām, tostarp vilnainajam mamutam, joprojām vajag abus.',
     mapBaseCredit:
       'Sauszemes pamats: ASV kosmosa aģentūras attēls „Zilā bumbiņa: nākamā paaudze” (2004. gada decembris, sabiedriskais īpašums): bez mākoņiem fiziskā Zeme, ne politiskā karte.',
     cardCta: 'Lasīt šķirkli',

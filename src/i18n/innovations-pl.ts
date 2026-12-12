@@ -46,7 +46,7 @@ export const pl: Record<string, InnovationCopy> = {
     risks:
       'Potrzeba dużo wody i właściwej skały. Skalowanie poza Islandią to problem geologii tak samo jak inżynierii. Składuje węgiel, który już został wychwycony: samo z siebie nie wyciąga CO₂ z nieba.',
     sourcesNote:
-      'Strona Carbfix; Matter et al., Science, 2016: ponad 95% zatłoczonego CO₂ zmineralizowało się w mniej niż dwa lata w Hellisheiði.',
+      'Strona Carbfix; Matter i in., Science, 2016: ponad 95% zatłoczonego CO₂ zmineralizowało się w mniej niż dwa lata w Hellisheiði.',
   },
   'precision-fermentation': {
     title: 'Fermentacja precyzyjna',
@@ -91,7 +91,7 @@ export const pl: Record<string, InnovationCopy> = {
     risks:
       'Przeskalowanie filmu o powierzchni centymetra kwadratowego do zakładu o kilometrze kwadratowym, plus chlor, biofilm i koszt. Bezpieczeństwo nanomateriałów w kontakcie z wodą pitną wymaga regulacji, nie sloganów.',
     sourcesNote:
-      'Nair et al., Nature, 2012; Abraham et al., Nature Nanotechnology, 2017. Komercyjny RO nadal jest poliamidowy.',
+      'Nair i in., Nature, 2012; Abraham i in., Nature Nanotechnology, 2017. Komercyjny RO nadal jest poliamidowy.',
   },
   'carbios-enzymes': {
     title: 'Enzymy zjadające plastik: Carbios',
@@ -102,11 +102,11 @@ export const pl: Record<string, InnovationCopy> = {
       'Mechaniczny recykling PET traci jakość. Większości tekstyliów poliestrowych w ogóle nie poddaje się recyklingowi. Prawdziwy cyrkularny monomer pozwoliłby butelkom i koszulom znów stać się butelkami i koszulami: jeśli zbiórka, sortowanie i energia się złożą.',
     how: 'Rozdrobniony PET miesza się z inżynieryjną hydrolazą w łagodnym cieple. Polimer spada z powrotem do kwasu tereftalowego i glikolu etylenowego, które można oczyścić i ponownie spolimeryzować. To chemia z katalizatorem białkowym, nie pryzma kompostu i nie magiczny mikrob wypuszczony do oceanu.',
     players:
-      'Carbios (Francja) i partnerzy (w tym rozmowy licencyjne w Azji). Akademicka inżynieria PETazy trwa w wielu laboratoriach po Yoshida et al. 2016. Systemy zbiórki zostają w rękach gmin i marek: wąskie gardło równie często jak enzym.',
+      'Carbios (Francja) i partnerzy (w tym rozmowy licencyjne w Azji). Akademicka inżynieria PETazy trwa w wielu laboratoriach po Yoshida i in. 2016. Systemy zbiórki zostają w rękach gmin i marek: wąskie gardło równie często jak enzym.',
     risks:
       'Surowiec musi być stosunkowo czystym PET. Mieszany plastik wciąż wygrywa tym, że tanio go zakopać albo spalić. Opóźnienia zakładu są normalne przy recyklingu pierwszego w swoim rodzaju. Nie myl reaktora demonstracyjnego z rozwiązanym kryzysem odpadów.',
     sourcesNote:
-      'Yoshida et al., Science, 2016. Oficjalne strony Carbios nie odpowiadały przy sprawdzeniu; Wikipedia nie jest źródłem. Longlaville w sierpniu 2026 wciąż czeka na finansowanie: to nie działający zakład.',
+      'Yoshida i in., Science, 2016. Oficjalne strony Carbios nie odpowiadały przy sprawdzeniu; Wikipedia nie jest źródłem. Longlaville w sierpniu 2026 wciąż czeka na finansowanie: to nie działający zakład.',
   },
   'methane-feed-additive': {
     title: 'Dodatek paszowy ograniczający metan bydła (Bovaer)',
@@ -225,7 +225,7 @@ export const pl: Record<string, InnovationCopy> = {
     players:
       'Caltech Space Solar Power Project (MAPLE / SSPD-1, 2023); ESA SOLARIS; długotrwałe demo mikrofalowe JAXA; kilka startupów. NASA i IEA traktują SBSP jako rozpoznanie, nie jako klin redukcji na 2030.',
     risks:
-      'Koszt na wat, śmieci orbitalne, sterowanie wiązką i slajdy science fiction. Udane demo miliwatowe to nie przemysł terawatowy. Trzymaj tę kartę obok fuzji: poważne badania, nie generator domowy.',
+      'Koszt na wat, śmieci orbitalne, sterowanie wiązką i slajdy science fiction. Udane demo miliwatowe to nie przemysł terawatowy. To poważne badania, nie generator domowy.',
     sourcesNote:
       'Komunikat Caltech SSPD-1 / MAPLE (start styczeń 2023; demo MAPLE marzec 2023); ESA SOLARIS.',
   },
@@ -272,7 +272,7 @@ export const pl: Record<string, InnovationCopy> = {
     risks:
       'Nadmierne zaufanie, słabe ekstrema i pomijanie systemu obserwacji (satelity, radiosondy), który czyni jakikolwiek model uczciwym. Pogoda SI to infrastruktura, nie chatbot.',
     sourcesNote:
-      'Lam et al., Science, 14 listopada 2023 (GraphCast); strona DeepMind. Umiejętność mierzy się wobec systemów ECMWF, nie wobec dema prasowego.',
+      'Lam i in., Science, 14 listopada 2023 (GraphCast); strona DeepMind. Umiejętność mierzy się wobec systemów ECMWF, nie wobec dema prasowego.',
   },
   'gnome-materials': {
     title: 'GNoME: SI do materiałów',
@@ -287,7 +287,7 @@ export const pl: Record<string, InnovationCopy> = {
     risks:
       'Nadmuch liczby prac, nagłówki „SI odkryła nadprzewodnik” i pomijanie toksyczności oraz skalowania. Przewidziana katoda Li-ion to nie gigafabryka.',
     sourcesNote:
-      'Merchant et al., Nature, 2023; strona GNoME DeepMind. Przewidziane kryształy trzeba jeszcze wyhodować.',
+      'Merchant i in., Nature, 2023; strona GNoME DeepMind. Przewidziane kryształy trzeba jeszcze wyhodować.',
   },
   'ai-grid-optimization': {
     title: 'SI dla sieci elektroenergetycznej',
@@ -317,7 +317,7 @@ export const pl: Record<string, InnovationCopy> = {
     risks:
       'Bezpieczeństwo biologiczne (te same narzędzia potrafią naszkicować szkodliwe białka: laboratoria i czasopisma omawiają dziś przesiew). Nadmierne twierdzenie, że przewidziana PETaza to zakład recyklingu. Energia i woda fermentora wciąż się liczą.',
     sourcesNote:
-      'Jumper et al., Nature, 2021; baza AlphaFold (EMBL-EBI). Przewidziane zwinięcie to nie enzym przemysłowy.',
+      'Jumper i in., Nature, 2021; baza AlphaFold (EMBL-EBI). Przewidziane zwinięcie to nie enzym przemysłowy.',
   },
   'amp-recycling-robots': {
     title: 'Roboty recyklingowe: AMP',

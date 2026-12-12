@@ -97,13 +97,13 @@ export const lv: OceansPage = {
     'Nokopēts no citētajām publikācijām, ar gadu. Siltuma saturs nav SST; pH ir ķīmija, ne temperatūra; plastmasas plūsma nav krājums riņķojumā; noteikta MPA nav pilnībā aizsargāts okeāns.',
   distinguishTitle: 'Ko šie skaitļi īsti mēra',
   distinguish:
-    'IPCC SROCC: okeāns sedz ap 71 procentu Zemes virsmas. IPCC AR6: tas uzņēmis ap 90 procentiem klimata sistēmas liekā siltuma; vidējais jūras līmenis auga par 3,7 mm/gadā 2006.-2018. Cheng et al. 2024: 0-2000 m okeāna siltuma saturs 2023. gadā (un 2024. atjauninājums) ir instrumentālā rindas virsotnē: siltuma krājums ūdens stabiņā, ne SST karte augstāk. Virsmas pH kritis par ap 0,1 kopš ~1750 (IPCC AR6; NOAA PMEL). Atklātā okeāna skābeklis augšējos 1000 m kritis par 0,5-3,3 procentiem 1970.-2010. (IPCC SROCC): saistīts ar, bet nav tas pats, kas piekrastes hipoksijas vietas (Breitburg et al. 2018: >500). Jambeck et al. 2015: 4,8-12,7 miljoni tonnu plastmasas no sauszemes okeānā 2010. gadā: plūsma, ne masa riņķojumā. FAO 2025: 35,5 procenti vērtēto jūras krājumu ir pārzvejoti (stāvoklis 2021). GCRMN 2020: ap 14 procentiem cieto koraļļu zuduši no rifiem 2009.-2018. Protected Planet Report 2024: 8,4 procenti jūras un piekrastes platību aizsargājamās teritorijās un OECM: noteiktais pārklājums, ne pilnībā aizsargāta daļa.',
+    'IPCC SROCC: okeāns sedz ap 71 procentu Zemes virsmas. IPCC AR6: tas uzņēmis ap 90 procentiem klimata sistēmas liekā siltuma; vidējais jūras līmenis auga par 3,7 mm/gadā 2006.-2018. Cheng u.c. 2024: 0-2000 m okeāna siltuma saturs 2023. gadā (un 2024. atjauninājums) ir instrumentālā rindas virsotnē: siltuma krājums ūdens stabiņā, ne SST karte augstāk. Virsmas pH kritis par ap 0,1 kopš ~1750 (IPCC AR6; NOAA PMEL). Atklātā okeāna skābeklis augšējos 1000 m kritis par 0,5-3,3 procentiem 1970.-2010. (IPCC SROCC): saistīts ar, bet nav tas pats, kas piekrastes hipoksijas vietas (Breitburg u.c. 2018: >500). Jambeck u.c. 2015: 4,8-12,7 miljoni tonnu plastmasas no sauszemes okeānā 2010. gadā: plūsma, ne masa riņķojumā. FAO 2025: 35,5 procenti vērtēto jūras krājumu ir pārzvejoti (stāvoklis 2021). GCRMN 2020: ap 14 procentiem cieto koraļļu zuduši no rifiem 2009.-2018. Protected Planet Report 2024: 8,4 procenti jūras un piekrastes platību aizsargājamās teritorijās un OECM: noteiktais pārklājums, ne pilnībā aizsargāta daļa.',
   pollutionKinds: {
     patches: {
       title: 'Pieci atkritumu plankumi',
-      lead: 'Piecos lielajos subtropu riņķojumos ir paaugstināta peldošās plastmasas koncentrācija: ziemeļu Klusais okeāns, dienvidu Klusais okeāns, Ziemeļatlantija, Dienvidatlantija un Indijas okeāns. Atkritumu plankums ir paaugstinātas koncentrācijas zona: galvenokārt sīki fragmenti, ne cieta peldoša sala. Kartes ir Eriksen et al. 2014: modelēts daļiņu skaita blīvums (gab./km²) pēc izmēra klases, no tīklu vilcieniem un vizuāliem uzskaites braucieniem visos piecos riņķojumos. Ziemeļu Klusā okeāna plankums ir vislabāk pētītais; rietumu sakopojums pie Japānas pieder tam pašam riņķojumam, ne sestajam subtropu plankumam. Arktikas un Barenca jūras koncentrācijas mēdz aplūkot atsevišķi, un tās nav viens no šiem pieciem.',
+      lead: 'Piecos lielajos subtropu riņķojumos ir paaugstināta peldošās plastmasas koncentrācija: ziemeļu Klusais okeāns, dienvidu Klusais okeāns, Ziemeļatlantija, Dienvidatlantija un Indijas okeāns. Atkritumu plankums ir paaugstinātas koncentrācijas zona: galvenokārt sīki fragmenti, ne cieta peldoša sala. Kartes ir Eriksen u.c. 2014: modelēts daļiņu skaita blīvums (gab./km²) pēc izmēra klases, no tīklu vilcieniem un vizuāliem uzskaites braucieniem visos piecos riņķojumos. Ziemeļu Klusā okeāna plankums ir vislabāk pētītais; rietumu sakopojums pie Japānas pieder tam pašam riņķojumam, ne sestajam subtropu plankumam. Arktikas un Barenca jūras koncentrācijas mēdz aplūkot atsevišķi, un tās nav viens no šiem pieciem.',
       caption:
-        'Eriksen et al. 2014, PLOS ONE. Modelēts daļiņu skaita blīvums (gab./km²) četrās izmēru klasēs. CC0. Paraugi 2007.-2013.; ne satelīta foto ar atkritumu salām. NOAA izglītības materiāli apraksta tos pašus piecus subtropu riņķojumus.',
+        'Eriksen u.c. 2014, PLOS ONE. Modelēts daļiņu skaita blīvums (gab./km²) četrās izmēru klasēs. CC0. Paraugi 2007.-2013.; ne satelīta foto ar atkritumu salām. NOAA izglītības materiāli apraksta tos pašus piecus subtropu riņķojumus.',
       imageAlt:
         'Četras pasaules kartes ar modelētu peldošās plastmasas skaita blīvumu četrās izmēru klasēs, oranži sarkani sakopojumi piecos subtropu riņķojumos',
       seeAlso: 'Lielais Klusā okeāna atkritumu plankums: ziemeļu Klusā okeāna modelis ↓',
@@ -112,7 +112,7 @@ export const lv: OceansPage = {
       title: 'Lielais Klusā okeāna atkritumu plankums',
       lead: 'Lielais Klusā okeāna atkritumu plankums, starp Havajām un Kaliforniju, ir vislabāk pētītais no pieciem subtropu sakopojumiem: ūdens ar vairāk atkritumu ziemeļu Klusā okeāna riņķojumā, ne sala, pa kuru var staigāt. Rietumu koncentrācija pie Japānas pieder tam pašam riņķojumam. Lielākā daļa plastmasas ir sīki fragmenti. Karte rāda modelētu masas koncentrāciju (kg/km²) 2015. gada augustam.',
       caption:
-        'Lebreton et al. 2018, Scientific Reports. Modelēta masas koncentrācija, ziemeļu Klusais okeāns, 2015. gada augusts. CC BY 4.0.',
+        'Lebreton u.c. 2018, Scientific Reports. Modelēta masas koncentrācija, ziemeļu Klusais okeāns, 2015. gada augusts. CC BY 4.0.',
       imageAlt:
         'Izolīniju karte ar modelētu plastmasas masas koncentrāciju starp Havajām un Kaliforniju, sarkans kodols GPGP',
       seeAlso: 'Pieci subtropu atkritumu plankumi ↑',
@@ -193,7 +193,7 @@ export const lv: OceansPage = {
       label: '2024',
       title: 'Absolūtā SST, 2024. gada 1. jūlijs',
       caption:
-        '2023.-24. okeāna siltuma ieraksta virsotnē (Cheng et al. 2024). Absolūtā varavīksne joprojām lasās kā «tropi ir silti»; novirzi rāda anomālijas režīms.',
+        '2023.-24. okeāna siltuma ieraksta virsotnē (Cheng u.c. 2024). Absolūtā varavīksne joprojām lasās kā «tropi ir silti»; novirzi rāda anomālijas režīms.',
       imageAlt:
         'Ekvirektangulāra jūras virsmas temperatūras karte, 2024. gada 1. jūlijs: sarkani tropi, violeti polārie okeāni, melna sauszeme',
     },
@@ -273,7 +273,7 @@ export const lv: OceansPage = {
     },
     ohcRecord: {
       label: 'Okeāna siltuma saturs, nesenais maksimums',
-      text: 'Cheng et al. 2024 (Adv. Atmos. Sci.): 0-2000 m okeāna siltuma saturs 2023. gadā sasniedza jaunu instrumentālo maksimumu; 2024. atjauninājumi paliek rindas virsotnē. Siltuma saturs, ne viena SST diena.',
+      text: 'Cheng u.c. 2024 (Adv. Atmos. Sci.): 0-2000 m okeāna siltuma saturs 2023. gadā sasniedza jaunu instrumentālo maksimumu; 2024. atjauninājumi paliek rindas virsotnē. Siltuma saturs, ne viena SST diena.',
     },
     phDrop: {
       label: 'Virsmas pH kritums',
@@ -285,11 +285,11 @@ export const lv: OceansPage = {
     },
     plasticLand: {
       label: 'Plastmasa no sauszemes okeānā',
-      text: 'Jambeck et al. 2015, Science: 4,8-12,7 miljoni metrisko tonnu plastmasas atkritumu no sauszemes okeānā 2010. gadā. 2010. gada plūsmas vērtējums, ne masa Lielajā Klusā okeāna plankumā.',
+      text: 'Jambeck u.c. 2015, Science: 4,8-12,7 miljoni metrisko tonnu plastmasas atkritumu no sauszemes okeānā 2010. gadā. 2010. gada plūsmas vērtējums, ne masa Lielajā Klusā okeāna plankumā.',
     },
     plasticFloat: {
       label: 'Peldošas plastmasas daļiņas',
-      text: 'Eriksen et al. 2014: vismaz 5,25 triljoni daļiņu (268 940 tonnas) uz virsmas, no paraugiem piecos subtropu riņķojumos. Krājuma vērtējums no tīklu vilcieniem un modeļa.',
+      text: 'Eriksen u.c. 2014: vismaz 5,25 triljoni daļiņu (268 940 tonnas) uz virsmas, no paraugiem piecos subtropu riņķojumos. Krājuma vērtējums no tīklu vilcieniem un modeļa.',
     },
     overfished: {
       label: 'Pārzvejoti jūras krājumi',
@@ -301,7 +301,7 @@ export const lv: OceansPage = {
     },
     deadZones: {
       label: 'Piekrastes hipoksijas vietas',
-      text: 'Breitburg et al. 2018, Science: vairāk nekā 500 piekrastes vietas ar antropogēnu hipoksiju plus paplašinošās atklātā okeāna skābekļa minimuma zonas (~4,5 miljoni km²). Diasa agrākais apkopojums jau pārsniedza 400.',
+      text: 'Breitburg u.c. 2018, Science: vairāk nekā 500 piekrastes vietas ar antropogēnu hipoksiju plus paplašinošās atklātā okeāna skābekļa minimuma zonas (~4,5 miljoni km²). Diasa agrākais apkopojums jau pārsniedza 400.',
     },
     mpaCover: {
       label: 'Jūras aizsargājamās teritorijas',

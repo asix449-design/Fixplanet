@@ -34,7 +34,7 @@ export const pl: Record<string, GeoCopy> = {
     lessons:
       'Stacja pomp to nie miasto. Rekultywacja pustyni może wyhodować trochę plonów i nadal spudłować obietnicę demograficzną. Woda gruntowa obok zbiornika nie jest nieskończona; publikujcie pola studni i obniżenia, nie tylko zdjęcia inauguracji. Oficjalne liczby feddanów traktujcie jako twierdzenia, dopóki niezależne mapy się nie zgodzą.',
     sourcesNote:
-      'Ahram Online 2021 o pierwotnym celu 540 000 feddanów, zatrzymaniu 2008 i wznowieniu 2020; model wód gruntowych Toshka w Water 2023; Sultan et al. 2023 o deplecji GRACE nad Egiptem.',
+      'Ahram Online 2021 o pierwotnym celu 540 000 feddanów, zatrzymaniu 2008 i wznowieniu 2020; model wód gruntowych Toshka w Water 2023; Sultan i in. 2023 o deplecji GRACE nad Egiptem.',
   },
   'great-man-made-river': {
     title: 'Wielka Sztuczna Rzeka',
@@ -103,7 +103,7 @@ export const pl: Record<string, GeoCopy> = {
     outcome:
       'Miasta północnych Chin piją wodę Jangcy. To realny wynik eksploatacyjny. Zanieczyszczenie na wschodniej trasie, zmniejszony przepływ Jangcy w dole biegu, zmiany wód gruntowych i mokradeł oraz ludzki koszt przesiedlenia są udokumentowane w literaturze inżynierskiej i recenzyjnej. Zachodnia trasa pozostaje niezbudowana po dekadach badań; oficjalne komentarze z 2023 nadal opisywały konsensus planistyczny, nie wykop.',
     lessons:
-      'Przerzut może ulżyć miastu i nadal być maszyną przesiedleń. Przenosić wodę to nie to samo, co używać jej mniej. Zostawcie tunele zachodnie w kolumnie „nie zbudowane”, dopóki ich nie ma. Nie traktujcie działającego kanału jako dowodu, że każdy przyszły przerzut jest mądry.',
+      'Przerzut może ulżyć miastu i nadal być maszyną przesiedleń. Przenosić wodę to nie to samo, co używać jej mniej. Działający kanał nie dowodzi, że każdy przyszły przerzut jest mądry.',
     sourcesNote:
       'Przegląd Zhang 2016 w Engineering (wschód 15 listopada 2013; środek 12 grudnia 2014); Water 17:3275 (2025) o kosztach i przesiedleniu; China Daily 2023 o niezbudowanej zachodniej trasie.',
   },
@@ -154,11 +154,11 @@ export const pl: Record<string, GeoCopy> = {
     construction:
       'Dekady kampanii państwowych, lokalnych celów i późniejszej nauki inżynierii ekologicznej. Niektóre pasy się zadomowiły. Teledetekcja pokazuje wzrost roślinności w częściach regionu programu. To nie to samo, co ciągła ściana drzew od Xinjiangu do Heilongjiangu.',
     outcome:
-      'Turner et al. (2023) recenzują program Trzech Północy wraz z innymi „wielkimi zielonymi murami”: mieszany sukces techniczny; publikowane przeżycie często w zakresie 40-60 procent, gorzej na suchszych stanowiskach; korzyści przeciw erozji wiatrowej w niektórych miejscach; spadek wilgotności gleby i opadające zwierciadła wód w innych; koszty społeczne tam, gdzie nasadzenia zamknęły pastwiska. Studia terenowe dokumentują rozległe zamieranie Populus w pasach suchych. Nowsze prace (w tym artykuły 2024-2026) nadal znajdują napięcie między powierzchniowym zazielenianiem a wodą gruntową.',
+      'Turner i in. (2023) recenzują program Trzech Północy wraz z innymi „wielkimi zielonymi murami”: mieszany sukces techniczny; publikowane przeżycie często w zakresie 40-60 procent, gorzej na suchszych stanowiskach; korzyści przeciw erozji wiatrowej w niektórych miejscach; spadek wilgotności gleby i opadające zwierciadła wód w innych; koszty społeczne tam, gdzie nasadzenia zamknęły pastwiska. Studia terenowe dokumentują rozległe zamieranie Populus w pasach suchych. Nowsze prace (w tym artykuły 2024-2026) nadal znajdują napięcie między powierzchniowym zazielenianiem a wodą gruntową.',
     lessons:
       'NDVI to nie las. Monokulturowe topole to zakład o suszę. Pas wiatrochronny może ściąć piasek i nadal wydobywać wodonośny. Liczcie przetrwałą, użyteczną pokrywę, i kto stracił wypas: nie tylko wydane sadzonki.',
     sourcesNote:
-      'Turner, Davis & Barron, Annual Review of Environment and Resources 2023; Zheng et al. 2024 o programie do 2022.',
+      'Turner, Davis & Barron, Annual Review of Environment and Resources 2023; Zheng i in. 2024 o programie do 2022.',
   },
   'africa-great-green-wall': {
     title: 'Wielki Zielony Mur (Afryka)',
@@ -210,7 +210,7 @@ export const pl: Record<string, GeoCopy> = {
     outcome:
       'Studium z 2004 podaje: ziarno w obszarze projektu z 427 000 do około 700 000 ton, owoce z 80 000 do 345 000 ton, dochód netto rolnika na osobę z 360 do 1263 juanów, udział ludzi poniżej oficjalnej granicy biedy z 59 procent (1993) do 27 procent (2001), korzyści deklarowane dla ponad 1,2 miliona rolników. Traktujcie to jako liczby Banku / projektu, nie niezależny spis polowy. Wyżyna Lessowa jako całość ma około 640 000 km²; obszar fazy I był rzędu 15 500 km². Późniejsze programy krajowe dalej pracowały na wyżynie. To nie ta pożyczka i nie skończone zazielenienie.',
     lessons:
-      'Tarasy, umowy i reguły wypasu mogą podnieść plony i ściąć osad w traktowanych zlewniach, nie będąc murem ze sloganu. Liczcie przetrwałą pokrywę i kto trzyma ziemię: nie wydane sadzonki. Zamknięty projekt Banku Światowego to nie koniec erozji Huang He. Nie wkładajcie tej karty pod Trzy Północy ani Wielki Zielony Mur Afryki.',
+      'Tarasy, umowy i reguły wypasu mogą podnieść plony i ściąć osad w traktowanych zlewniach, nie będąc murem ze sloganu. Liczcie przetrwałą pokrywę i kto trzyma ziemię: nie wydane sadzonki. Zamknięty projekt Banku Światowego to nie koniec erozji Huang He.',
     sourcesNote:
       'PDF studium przypadku Banku Światowego, Szanghaj 2004 (wyniki fazy I); strony projektów P003608 (1994-2002) i P056216 (zatwierdzony 1999, zamknięty 2005).',
   },
@@ -264,9 +264,9 @@ export const pl: Record<string, GeoCopy> = {
     outcome:
       'Eksperymenty pokazały, że żelazo może zmienić ekologię powierzchni. Nie pokazały wiarygodnego, weryfikowalnego, długotrwałego pochłaniacza węgla w skali klimatu. Skutki uboczne obejmują przesunięte sieci pokarmowe, możliwe łatki niskiego tlenu i składniki odżywcze skradzione wodom w dole prądu. Kredyty sprzedane na grzbiecie zrzutu to nie nauka.',
     lessons:
-      'Zielony satelitarny wir to nie zsekwestrowany węgiel. Pomiarem są eksport i czas przebywania. Prawny domyślny reżim na otwartym morzu to nie. Zostawcie tę kartę na półce badawczej.',
+      'Zielony satelitarny wir to nie zsekwestrowany węgiel. Pomiarem są eksport i czas przebywania. Prawny domyślny reżim na otwartym morzu to nie.',
     sourcesNote:
-      'Boyd i inni o IronEx/SOIREE (Nature 2000); Martin et al. 2013 o eksporcie LOHAFEX.',
+      'Boyd i inni o IronEx/SOIREE (Nature 2000); Martin i in. 2013 o eksporcie LOHAFEX.',
   },
   'marine-cloud-brightening': {
     title: 'Rozjaśnianie chmur morskich',
@@ -284,7 +284,7 @@ export const pl: Record<string, GeoCopy> = {
     lessons:
       'Ślad statku to trop, nie polityka klimatyczna. Lokalne eksperymenty cieniowania rafy muszą zostać opisane jako eksperymenty. Nie sprzedawajcie MCB jako sposobu, by dalej emitować. Jeśli miasto może zamknąć próbę, nie macie planetarnej technologii: macie sporny instrument.',
     sourcesNote:
-      'Przegląd Latham et al. 2012 w Philosophical Transactions; program MCB University of Washington; strony programu RRAP Cooling and Shading.',
+      'Przegląd Latham i in. 2012 w Philosophical Transactions; program MCB University of Washington; strony programu RRAP Cooling and Shading.',
   },
   'cirrus-cloud-thinning': {
     title: 'Przerzedzanie chmur pierzastych',
@@ -300,7 +300,7 @@ export const pl: Record<string, GeoCopy> = {
     lessons:
       'Nie usuwa CO₂ i nie leczy zakwaszenia oceanu. Nie podpisywać jako gotowy termostat i nie mylić z SAI/MCB.',
     sourcesNote:
-      'IPCC AR6 WG I, rozdział 4 (i PDF); NOAA CSL: State of the Science Fact Sheet: Solar Radiation Modification (lipiec 2024); Gasparini et al., ACP 2017.',
+      'IPCC AR6 WG I, rozdział 4 (i PDF); NOAA CSL: State of the Science Fact Sheet: Solar Radiation Modification (lipiec 2024); Gasparini i in., ACP 2017.',
   },
   'surface-albedo-modification': {
     title: 'Podnoszenie albedo powierzchni',
@@ -346,6 +346,6 @@ export const pl: Record<string, GeoCopy> = {
     outcome: 'Na papierze. Nie zbudowany mur dla Antarktydy.',
     lessons: 'Ekosystemy, prawa ludności rdzennej, logistyka. Cięcie emisji: główna dźwignia.',
     sourcesNote:
-      'Glacial Climate Intervention: A Research Vision (2024, PDF przez AWI EPIC); przegląd Moore et al. 2024 w Climatic Change; NOAA CSL SRM SoS.',
+      'Glacial Climate Intervention: A Research Vision (2024, PDF przez AWI EPIC); przegląd Moore i in. 2024 w Climatic Change; NOAA CSL SRM SoS.',
   },
 };

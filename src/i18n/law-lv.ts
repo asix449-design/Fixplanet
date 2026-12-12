@@ -75,9 +75,9 @@ export const lv: Record<string, LawCopy> = {
     imageAlt:
       'Kūdras purvs ar atklātu ūdeni un zemu veģetāciju: tāds mitrājs, ko sedz ES atjaunošanas mērķi',
     jurisdiction: 'Eiropas Savienība',
-    officialName: 'Nature Restoration Regulation',
+    officialName: 'Dabas atjaunošanas regula',
     citation:
-      'Regulation (EU) 2024/1991 of the European Parliament and of the Council of 24 June 2024 on nature restoration',
+      'Eiropas Parlamenta un Padomes Regula (ES) 2024/1991 (2024. gada 24. jūnijs) par dabas atjaunošanu',
     yearStatus: 'Pieņemta 2024. gada 24. jūnijā. Spēkā kopš 2024. gada 18. augusta.',
     what: 'Regula nosaka Savienības mēroga atjaunošanas pienākumus. Dalībvalstīm kopīgi jāievieš atjaunošanas pasākumi vismaz 20 procentos ES sauszemes un jūras platību līdz 2030. gadam un visās ekosistēmās, kam vajadzīga atjaunošana, līdz 2050. gadam. Tā pievieno termiņotus mērķus Dzīvotņu direktīvas I pielikuma dzīvotņu tipiem, kūdrājiem, upēm, pilsētu zaļumam, lauksaimniecības ekosistēmām, mežiem un jūras dzīvotnēm: papildus, ne vietā, Putnu un Dzīvotņu direktīvām.',
     where: 'Piemērojas tieši katrā ES dalībvalstī. Katrai līdz 2026. gada 1. septembrim bija jānosūta Komisijai nacionālā atjaunošanas plāna projekts. Komisija un Eiropas Vides aģentūra tad izvērtē projektus; galīgie plāni seko pēc Komisijas piezīmēm. Implementing Regulation (EU) 2025/912 noteica vienotu plāna formātu.',
@@ -91,13 +91,13 @@ export const lv: Record<string, LawCopy> = {
     hook: 'Galvenais ASV gaisa piesārņojuma statūts. Parasti citētais avots ir EPA pašu recenzētie izmaksu-ieguvumu pētījumi: ne sauklis.',
     imageAlt: 'Amerikas Savienoto Valstu Kapitolija rietumu fasāde, kur Kongress raksta un groza federālos statūtus',
     jurisdiction: 'Amerikas Savienotās Valstis',
-    officialName: 'Clean Air Act',
-    citation: '42 U.S.C. § 7401 et seq. (1970; major amendments 1977 and 1990)',
+    officialName: 'Tīrā gaisa likums',
+    citation: '42 U.S.C. § 7401 un turpm. (1970; būtiski grozījumi 1977. un 1990. gadā)',
     yearStatus: 'Pieņemts 1970. gadā. Joprojām spēkā, ar vēlākiem grozījumiem.',
     what: 'Likums prasa nacionālos atmosfēras gaisa kvalitātes standartus, štatu īstenošanas plānus, atļaujas jauniem un pārveidotiem avotiem, mobilo avotu kontroli un: pēc 1990. gada: skābo lietu griestu un tirdzniecības programmu un stingrākus toksisko vielu noteikumus. Tas ir piesārņojuma statūts, ne visaptverošs klimata likums, lai gan uz tā būvēti daži siltumnīcasgāzu noteikumi.',
     where: 'ASV federālās tiesības, ko īsteno EPA un štati. Ārpus ASV jurisdikcijas nepiemērojas.',
     effects: 'EPA Otrais perspektīvais pētījums (2011), ko prasa 1990. gada grozījumu 812. pants, lēsa, ka šie grozījumi novērsīs ap 230 000 priekšlaicīgu nāvju 2020. gadā un ka centrālā ieguvumu aplēse pārsniegs izmaksas vairāk nekā 30 pret 1. Tie ir modeļa rezultāti pret bāzes līniju bez grozījumiem, ne nosauktu cilvēku skaitīšana.',
-    caveats: 'Ieguvumi ir aplēsti, ne novēroti viens pret vienu. Daži apgabali joprojām nesasniedz standartus. Tiesvedība un politiskie cikli maina noteikumus. Neuztver likumu kā pabeigtu klimata instrumentu vai kā pierādījumu, ka katrs vietējais gaisa baseins ir tīrs.',
+    caveats: 'Ieguvumi ir aplēsti, ne novēroti viens pret vienu. Daži apgabali joprojām nesasniedz standartus. Tiesvedība un politiskie cikli maina noteikumus. Likums nav pabeigts klimata instruments un nav pierādījums, ka katrs vietējais gaisa baseins ir tīrs.',
     sourcesNote:
       'EPA Clean Air Act pārskats; EPA “Benefits and Costs of the Clean Air Act 1990-2020, the Second Prospective Study”; ASV Kodeksa 85. nodaļa.',
   },
@@ -106,9 +106,9 @@ export const lv: Record<string, LawCopy> = {
     hook: 'Īsts produktu aizliegums un patēriņa samazināšanas noteikums uzskaitītam izstrādājumu kopumam: ne globāls polimēru ražošanas griests.',
     imageAlt: 'Savāktas PET pudeles: tāds vienreizlietojamais iepakojums, ko Direktīva skar tikai daļēji',
     jurisdiction: 'Eiropas Savienība',
-    officialName: 'Single-Use Plastics Directive',
+    officialName: 'Vienreiz lietojamās plastmasas direktīva',
     citation:
-      'Directive (EU) 2019/904 of the European Parliament and of the Council of 5 June 2019 on the reduction of the impact of certain plastic products on the environment',
+      'Eiropas Parlamenta un Padomes Direktīva (ES) 2019/904 (2019. gada 5. jūnijs) par konkrētu plastmasas izstrādājumu ietekmes uz vidi samazināšanu',
     yearStatus: 'Spēkā kopš 2019. gada 2. jūlija. Dalībvalstīm pamata tirgus ierobežojumi bija jātransponē līdz 2021. gada 3. jūlijam.',
     what: 'Direktīva aizliedz laist ES tirgū noteiktus uzskaitītus vienreizlietojamus plastmasas izstrādājumus (tostarp vates kociņus, galda piederumus, šķīvjus, salmiņus, maisītājus un oksonoārdāmo plastmasu). Tā arī prasa patēriņa samazinājumu daļai krūzīšu un pārtikas trauku, paplašinātās ražotāja atbildības noteikumus, marķējumu un atsevišķas savākšanas mērķus plastmasas pudelēm.',
     where: 'ES dalībvalstis, caur nacionālajiem transponēšanas likumiem. Aktā norādīta EEZ nozīme. Tas nav ANO līgums un nesaista valstis ārpus ES.',
@@ -121,8 +121,8 @@ export const lv: Record<string, LawCopy> = {
     hook: '1996. gada meža likums, kas maksā zemes īpašniekiem par stāvošu mežu. Tas ir viens instruments, ne vienīgais iemesls, kāpēc vainags atgriezās.',
     imageAlt: 'Monteverdes mākoņu mežs Kostarikā: tāds segums, ko PSA programma maksā aizsargāt',
     jurisdiction: 'Kostarika',
-    officialName: 'Pago por Servicios Ambientales (PSA), under the Forestry Law',
-    citation: 'Forestry Law No. 7575 (1996); PSA administered by FONAFIFO',
+    officialName: 'Maksājumi par vides pakalpojumiem saskaņā ar Meža likumu',
+    citation: 'Meža likums Nr. 7575 (1996); maksājumus administrē Nacionālais mežsaimniecības finansēšanas fonds',
     yearStatus: 'Likums 7575 pieņemts 1996. gadā. PSA programma darbojas no 1990. gadu beigām un joprojām ir atvērta līgumiem.',
     what: 'Kostarikas Meža likums radīja tiesisku pamatu maksāt privātiem zemes īpašniekiem par četriem nosauktiem vides pakalpojumiem: siltumnīcasgāzu mazināšanu, ūdens aizsardzību, bioloģisko daudzveidību un ainavas skaistumu. FONAFIFO, nacionālais mežsaimniecības finansēšanas fonds, vada līgumus par meža aizsardzību, apmežošanu, dabisko atjaunošanos un agromežsaimniecību. Degvielas nodoklis ir statūtu finansējuma avots, ko apraksta FONAFIFO.',
     where: 'Kostarika, uz atbilstošām privātām un dažām citām zemēm, kas iestājas PSA līgumā. Tas ir nacionāls likums, ne reģionāls līgums.',
@@ -136,9 +136,9 @@ export const lv: Record<string, LawCopy> = {
     imageAlt:
       'Apzaļumots prospekts Ašhabadā: pilsētas zaļums tāda veida, kādu 1992. gada dekrēts mēģina organizēt, ne tā gada stādīšanas mēneša fotogrāfija',
     jurisdiction: 'Turkmenistāna',
-    officialName: 'On the development of horticulture and greening in Turkmenistan',
+    officialName: 'Par dārzkopības attīstību un apzaļumošanu Turkmenistānā',
     citation:
-      'Постановление Президента Туркменистана «О развитии садоводства и озеленении в Туркменистане», 9 November 1992',
+      'Постановление Президента Туркменистана «О развитии садоводства и озеленении в Туркменистане», 1992. gada 9. novembrī',
     yearStatus:
       'Prezidenta dekrēts (постановление), 1992. gada 9. novembris. FAOLEX/UNEP LEAP norāda spēkā stāšanos no oficiālās publikācijas; atsevišķu dekrēta numuru nedod.',
     what: 'Preambulā teikts, ka katra Turkmenistānas pilsoņa pienākums ir katru gadu iestādīt divus kokus: vienu par godu jaundzimušam pilsonim, otru mirušā piemiņai. Operatīvie panti tad izsludina ikgadējos rudens un pavasara stādīšanas mēnešus, uzdod velajatu, Ašhabadas un etrapu hjakimiem organizēt masveida stādījumus (arī gar nosauktiem ceļiem) un prasa, lai dabas apsaimniekošanas ministrija piegādā stādāmo materiālu. Tas ir prezidenta постановление, ne Medžlisa likums un ne kriminālkodekss tiem, kas koku neiestāda.',
@@ -164,7 +164,7 @@ export const lv: Record<string, LawCopy> = {
     effects:
       'Iecerētie efekti, kā raksta pats grozījumu likums: atturēt nelikumīgu ciršanu, palielināt atbildību un vienādot piemērošanu. Šī lapa neizdomā 49.¹ panta ietvaros iestādīto stādu skaitu vai ieaugšanas rādītāju.',
     caveats:
-      '«Vismaz simts» attiecas uz vērtīgu, ārpus meža fonda esošu koku nelikumīgu ciršanu vai iznīcināšanu: ne uz katru koku valstī un ne kā ikgadēju pilsoņa pienākumu. Nesajauc to ar Turkmenistānas 1992. gada divu koku dekrētu, ar Tadžikistānas personīgo kvotu (šajā katalogā nav verificēta tāda statūta) vai ar Filipīnu izlaiduma likumprojektu. Vērtības, sugu, vietas un termiņu kārtību var noteikt Ministru kabinets; tie nav šī panta teksts.',
+      '«Vismaz simts» attiecas uz vērtīgu, ārpus meža fonda esošu koku nelikumīgu ciršanu vai iznīcināšanu: ne uz katru koku valstī un ne kā ikgadēju pilsoņa pienākumu. Tas atšķiras no Turkmenistānas 1992. gada divu koku dekrēta un no Filipīnu izlaiduma likumprojekta. Vērtības, sugu, vietas un termiņu kārtību var noteikt Ministru kabinets; tie nav šī panta teksts.',
     sourcesNote:
       'ЗРУ-916 primārais teksts lex.uz (krievu un uzbeku); konsolidētā flora likuma lapa ar 49.¹ pantu; UzDaily angļu piezīme par tā paša likuma izskatīšanu Senātā.',
   },
@@ -282,14 +282,14 @@ export const lv: Record<string, LawCopy> = {
     hook: 'Mandāts sarunām par juridiski saistošu plastmasas instrumentu. Saskaņota līguma teksta nav.',
     imageAlt: 'Nāciju pils Ženēvā, kur INC-5.2 sarunas pārtrauca bez plastmasas līguma',
     jurisdiction: 'Apvienoto Nāciju Organizācija (starpvaldību sarunas)',
-    officialName: 'International legally binding instrument on plastic pollution, including in the marine environment',
-    citation: 'UNEA resolution 5/14 (2 March 2022); Intergovernmental Negotiating Committee (INC)',
+    officialName: 'Starptautisks juridiski saistošs instruments par plastmasas piesārņojumu, tostarp jūras vidē',
+    citation: 'Apvienoto Nāciju Organizācijas Vides asamblejas rezolūcija 5/14 (2022. gada 2. marts); Starpvaldību sarunu komiteja',
     yearStatus:
       'Mandāts 2022. Nav pieņemts. INC-5.1 (Pusana, 2024) un INC-5.2 (Ženēva, 2025. gada augusts) beidzās bez konsensa. Neformāls darbs turpinājās 2026. gadā; par nākamo formālo kārtu runāja 2027. gadam.',
     what: 'UNEA lūdza valdības vest sarunas par līgumu, kas sedz plastmasas pilnu dzīves ciklu, tostarp jūras vidi. Projektu strīda par ražošanas limitiem, ķimikālijām, finansēm un to, vai lēmumus var pieņemt bez konsensa. 2026. gada priekšsēdētāja „Aid to Negotiations” papīrs ir neformāla atsauce, ne saskaņotas tiesības.',
     where: 'Jurisdikcijas vēl nav. Ja pieņemtu un ratificētu, tas saistītu tikai valstis, kas pievienojas. Līdz tam tas nesaista nevienu.',
     effects: 'Iecerētais efekts, ja pastāvētu spēcīgs līgums: samazināt noplūdi un, dažu valstu pozīcijās, ierobežot ražošanu. Tas ir sarunu mērķis. Nav īstenota globāla plastmasas statūta, ko izvērtēt.',
-    caveats: 'Neliec šo pie pieņemtiem likumiem. Divas „fināla” kārtas izgāzās. Priekšsēdētāja papīrs nav līgums. Nacionālie vienreizlietojamo izstrādājumu aizliegumi (tostarp ES Direktīva šajā katalogā) ir atsevišķi instrumenti.',
+    caveats: 'Tas nav pieņemts likums. Divas „fināla” kārtas izgāzās. Priekšsēdētāja papīrs nav līgums. Nacionālie vienreizlietojamo izstrādājumu aizliegumi (tostarp ES Vienreiz lietojamās plastmasas direktīva) ir atsevišķi instrumenti.',
     sourcesNote:
       'UNEP INC centrs; UNEA 5/14; ANO Ženēvas ziņa par 2025. gada augusta pārtraukumu.',
   },
@@ -298,9 +298,9 @@ export const lv: Record<string, LawCopy> = {
     hook: 'Ierosināts piektais SKT noziegums. Statūtā tā nav. Dažas valstis ir rakstījušas nacionālus ekocīda sastāvus: tas nav tas pats.',
     imageAlt: 'Starptautiskās Krimināltiesas ēka Hāgā: tiesa, kuras Statūtu šī ideja gribētu grozīt',
     jurisdiction: 'Priekšlikums Starptautiskās Krimināltiesas Dalībvalstu asamblejai',
-    officialName: 'Proposed amendment to add “ecocide” as a crime under the Rome Statute',
+    officialName: 'Ierosinātais grozījums, lai Romas statūtos kā noziegumu iekļautu „ekocīdu”',
     citation:
-      'Independent Expert Panel definition (June 2021); proposal presented by Vanuatu, Fiji, and Samoa (September 2024)',
+      'Neatkarīgās ekspertu grupas definīcija (2021. gada jūnijs); priekšlikumu iesniedza Vanuatu, Fidži un Samoa (2024. gada septembris)',
     yearStatus:
       'Ideja / līguma grozījuma priekšlikums. Nav pieņemts. Apspriests Asamblejas Grozījumu darba grupā; 2025. gada oktobrī Vanuatu teica grupai, ka neiesniegs tekstu pieņemšanai tā gada Asamblejā.',
     what: '2021. gada panelis definēja ekocīdu, projektā, kā pretlikumīgas vai vieglprātīgas darbības, izdarītas ar zināšanām par būtisku iespējamību, ka radīsies smags un vienlaikus plašs vai ilgtermiņa vides kaitējums. Ideja ir pievienot to kā piekto noziegumu blakus genocīdam, noziegumiem pret cilvēci, kara noziegumiem un agresijai. Romas statūta grozīšanai vajag lielu Dalībvalstu vairākumu un tad ratifikācijas.',
@@ -494,8 +494,8 @@ export const lv: Record<string, LawCopy> = {
     hook: 'Globālā savvaļas tirdzniecības konvencija. Tā regulē uzskaitītās sugas tirdzniecībā. Tas nav dzīvotņu likums.',
     imageAlt: 'Āfrikas ziloņi: taksons, kas jau sen saistīts ar CITES pielikumu sarakstiem un ziloņkaula kontroli',
     jurisdiction: 'Starptautiska (173+ puses; aktuālais saraksts cites.org)',
-    officialName: 'Convention on International Trade in Endangered Species of Wild Fauna and Flora',
-    citation: 'Signed 3 March 1973, Washington, D.C.; entered into force 1 July 1975',
+    officialName: 'Konvencija par starptautisko tirdzniecību ar apdraudētajām savvaļas dzīvnieku un augu sugām',
+    citation: 'Parakstīta Vašingtonā 1973. gada 3. martā; stājusies spēkā 1975. gada 1. jūlijā',
     yearStatus: 'Spēkā kopš 1975. gada 1. jūlija. Pielikumus groza Pušu konferencēs.',
     what: 'CITES kontrolē starptautisko komerciālo tirdzniecību ar uzskaitītiem dzīvniekiem un augiem caur atļaujām. I pielikums ir visstingrākais (komerciāla tirdzniecība ar savvaļas īpatņiem parasti aizliegta); II pielikums ļauj regulētu tirdzniecību; III pielikums ir puses vienpusējs saraksts. Katrai pusei jāpieņem iekšzemes īstenošanas likums.',
     where: 'Starp pusēm, uz robežas un atļauju sistēmā. Iekšzemes malumedniecība bez tirdzniecības saites ir galvenokārt citas tiesības (piemēram, nacionāls savvaļas likums vai ASV ESA).',
@@ -508,8 +508,8 @@ export const lv: Record<string, LawCopy> = {
     hook: 'ASV pamata statūts uzskaitītajām sugām un to kritiskajām dzīvotnēm: saraksti, „take” aizliegumi un federālo iestāžu pienākumi.',
     imageAlt: 'Baltgalvas ērglis, suga, kas reiz bija ESA sarakstā un vēlāk noņemta pēc dokumentētas atjaunošanās',
     jurisdiction: 'Amerikas Savienotās Valstis',
-    officialName: 'Endangered Species Act of 1973',
-    citation: '16 U.S.C. § 1531 et seq.',
+    officialName: '1973. gada Likums par apdraudētajām sugām',
+    citation: '16 U.S.C. § 1531 un turpm.',
     yearStatus: 'Pieņemts 1973. gada 28. decembrī. Joprojām spēkā, ar vēlākiem grozījumiem.',
     what: 'ESA prasa federālajai valdībai iekļaut apdraudētās un apdraudējuma tuvumā esošās sugas uz zinātnes pamata, daudzos gadījumos norādīt kritisko dzīvotni, aizliegt uzskaitīto dzīvnieku „take” (ar atļaujām un izņēmumiem) un likt federālajām iestādēm konsultēties, lai to rīcība ticami neapdraudētu uzskaitītās sugas. Atjaunošanas plāni ir obligāti, bet nav pašizpildošā maģija.',
     where: 'Amerikas Savienotās Valstis, tostarp teritoriālā jūra, kā statūts paredz. Tās ir iekšzemes tiesības, kas daļēji īsteno arī CITES.',
@@ -522,13 +522,13 @@ export const lv: Record<string, LawCopy> = {
     hook: 'Natura 2000 juridiskais mugurkauls uz sauszemes un jūrā, kopā ar Putnu direktīvu.',
     imageAlt: 'Belovežas mežs ES pusē pie Polijas robežas: dzīvotnes tips, ko Direktīva ir domāta saglabāt',
     jurisdiction: 'Eiropas Savienība',
-    officialName: 'Habitats Directive',
-    citation: 'Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora',
+    officialName: 'Biotopu direktīva',
+    citation: 'Padomes Direktīva 92/43/EEK (1992. gada 21. maijs) par dabisko dzīvotņu, savvaļas faunas un floras aizsardzību',
     yearStatus: 'Pieņemta 1992. gadā. Joprojām spēkā. Putnu direktīva (tagad 2009/147/EC) ir pāra instruments.',
     what: 'Dalībvalstīm jānorāda īpaši aizsargājamās dabas teritorijas uzskaitītajiem dzīvotņu tipiem un sugām, jātur tās labvēlīgā aizsardzības statusā un jāizvērtē plāni vai projekti, kas varētu būtiski ietekmēt Natura 2000 vietu. Stingrā aizsardzība attiecas arī uz noteiktām sugām ārpus šīm vietām.',
     where: 'ES dalībvalstis, caur nacionālajiem vietu sarakstiem un atļaujām. Natura 2000 ir vietu tīkls, ne viens mežonības žogs.',
     effects: 'Iecerētais efekts: saskanīgs ekoloģiskais tīkls un juridisks tests pirms uzskaitītas vietas bojāšanas. Komisija un EVA publicē statusa ziņojumus; daudzi dzīvotņu tipi paliek nelabvēlīgā statusā. Dabas atjaunošanas likums (arī šajā katalogā) pastāv daļēji tāpēc, ka viena norādīšana neatjaunoja pietiekami.',
-    caveats: 'Vieta kartē nav finansēts apsaimniekošanas plāns. Atkāpes pastāv. Lauksaimniecība, infrastruktūra un enerģijas projekti joprojām saduras ar izvērtēšanas pienākumu. Pievieno šai kartītei Putnu direktīvu, ja vajag putniem specifiskus noteikumus.',
+    caveats: 'Vieta kartē nav finansēts apsaimniekošanas plāns. Atkāpes pastāv. Lauksaimniecība, infrastruktūra un enerģijas projekti joprojām saduras ar izvērtēšanas pienākumu. Putniem specifiskos noteikumus satur Putnu direktīva.',
     sourcesNote: 'EUR-Lex 92/43/EEC; Komisijas Dzīvotņu direktīvas lapa; EUR-Lex 2009/147/EC.',
   },
   'kenya-wildlife-act': {
@@ -537,8 +537,8 @@ export const lv: Record<string, LawCopy> = {
     imageAlt:
       'Savannas ziloņi Amboseli nacionālajā parkā Kenijā: savvaļas dzīvnieki, ko 2013. gada likums ir rakstīts pārvaldīt, ne nosaukta lietas fotogrāfija',
     jurisdiction: 'Kenija',
-    officialName: 'Wildlife Conservation and Management Act',
-    citation: 'Act No. 47 of 2013, now Cap. 376; assented 24 December 2013, commenced 10 January 2014',
+    officialName: 'Savvaļas dabas aizsardzības un apsaimniekošanas likums',
+    citation: 'Likums Nr. 47 (2013. gads), tagad 376. nodaļa; apstiprināts 2013. gada 24. decembrī, stājies spēkā 2014. gada 10. janvārī',
     yearStatus: 'Spēkā kopš 2014. gada 10. janvāra, ar vēlākiem grozījumiem.',
     what: 'Likums nostiprina savvaļu Kenijas tautai, ko valsts tur uzticībā. Tas nosaka Kenijas savvaļas dienestu, nacionālos parkus un rezervātus, kopienu un privātās konservācijas, sugu sarakstus un pārkāpumus par nogalināšanu, ķeršanu vai tirdzniecību pretēji Likumam. Tas ir saglabāšanas un pārvaldības statūts, tostarp ilgtspējīgas izmantošanas valoda, ne importēts lauksaimniecības dzīvnieku kampaņas likums.',
     where: 'Kenija, tostarp aizsargājamās teritorijas un savvaļa uz citas zemes, kā Likums paredz.',
@@ -603,8 +603,8 @@ export const lv: Record<string, LawCopy> = {
     hook: 'ASV federālais likums, kas kopumā aizliedz jūras zīdītāju ņemšanu ASV ūdeņos un ASV personām. Plašāks par vien ESA sarakstu.',
     imageAlt: 'Kuprvalis un mazulis zem ūdens: jūras zīdītāji, ko sedz ASV ņemšanas moratorijs',
     jurisdiction: 'Amerikas Savienotās Valstis',
-    officialName: 'Marine Mammal Protection Act of 1972',
-    citation: 'Marine Mammal Protection Act of 1972, 16 U.S.C. § 1361 et seq. (ar grozījumiem)',
+    officialName: '1972. gada Likums par jūras zīdītāju aizsardzību',
+    citation: '1972. gada Likums par jūras zīdītāju aizsardzību, 16 U.S.C. § 1361 un turpm. (ar grozījumiem)',
     yearStatus: 'Pieņemts 1972. gadā. Grozījumi 1992. un 1994. gadā. Joprojām spēkā.',
     what: 'Moratorijs uz „take” un importu ar izņēmumiem; krājumu novērtējumi; NOAA, FWS un MMC lomas.',
     where: 'ASV federālās tiesības kopš 1972. gada; grozījumi 1992. un 1994. gadā.',
@@ -619,8 +619,8 @@ export const lv: Record<string, LawCopy> = {
     imageAlt:
       'Sakrauts konfiscēts ziloņa ziloņkauls noliktavā pirms iznīcināšanas: nelikumīgs savvaļas produkts, kādu Leisija likums ir rakstīts neielaist ASV tirdzniecībā',
     jurisdiction: 'Amerikas Savienotās Valstis',
-    officialName: 'Lacey Act',
-    citation: 'Lacey Act, 16 U.S.C. §§ 3371-3378 (no 1900; grozījumi savvaļas tirdzniecībā, t.sk. 1981)',
+    officialName: 'Leisija likums',
+    citation: 'Leisija likums, 16 U.S.C. §§ 3371-3378 (no 1900; grozījumi savvaļas tirdzniecībā, t.sk. 1981)',
     yearStatus: 'No 1900. gada. Grozījumi savvaļas tirdzniecībā, tostarp 1981. gadā. Joprojām spēkā.',
     what: 'Aizliegums tirgot, ja pārkāpts pamata likums; nepatiesa marķēšana. 2008. gada lauksaimniecības likums attiecināja likumu uz augiem un kokmateriālu produktiem.',
     where: 'ASV federālās tiesības no 1900. gada; grozījumi tostarp 1981. gadā.',
@@ -634,8 +634,8 @@ export const lv: Record<string, LawCopy> = {
     hook: 'Palātas likumprojekts dzīvotņu sasaistes kartēšanai un finansēšanai. Iesniegts. Nav pieņemts.',
     imageAlt: 'Apzaļumota savvaļas pāreja: tāds krustojums, ko koridoru likumprojekti mēģina legalizēt un finansēt',
     jurisdiction: 'Amerikas Savienotās Valstis (ierosināts federāls likumprojekts)',
-    officialName: 'Wildlife Corridors and Habitat Connectivity Conservation Act of 2026',
-    citation: 'H.R. 8438, 119th Congress; introduced 22 April 2026 by Rep. Donald S. Beyer and cosponsors',
+    officialName: '2026. gada Likums par savvaļas dzīvnieku koridoru un dzīvotņu savienojamības saglabāšanu',
+    citation: 'H.R. 8438, 119. Kongress; 2026. gada 22. aprīlī iesniedza pārstāvis Donald S. Beyer ar līdzautoriem',
     yearStatus:
       'Izskatīšanā. Iesniegts un nodots Palātas Dabas resursu, Lauksaimniecības, Transporta un infrastruktūras un Bruņoto spēku komitejām. Nav pieņemts; nav parakstīts.',
     what: 'Iesniegtais teksts uzdotu federālajai zinātnei kartēt koridorus, uzlabot sadarbību uz federālās zemes un ūdens un izveidot grantu programmu koridoru darbam uz nefederālās zemes: tostarp norādītu līdzekļu rezervāciju lielo medījumu migrācijas ceļiem. Autorizācijas iesniegtajā tekstā ir priekšlikumi, ne piešķirti dolāri.',
@@ -649,15 +649,15 @@ export const lv: Record<string, LawCopy> = {
     hook: 'Atkārtots finansējuma priekšlikums štatu un cilšu sugām ar lielāko saglabāšanas vajadzību. Palāta to reiz pieņēma. Tas nekad nav kļuvis par likumu.',
     imageAlt: 'Amerikas bizoni atklātā ganībā: atjaunota ikona, ne apgalvojums, ka RAWA finansēja šo baru',
     jurisdiction: 'Amerikas Savienotās Valstis (atkārtots priekšlikums)',
-    officialName: 'Recovering America’s Wildlife Act (various bill numbers)',
+    officialName: 'Likums par Amerikas savvaļas dabas atjaunošanu (dažādi likumprojektu numuri)',
     citation:
-      'e.g. H.R. 2773, 117th Congress (passed House 14 June 2022, 231-190; died in the Senate); later reintroductions including S.1149, 118th Congress',
+      'piemēram, H.R. 2773, 117. Kongress (Pārstāvju palāta pieņēma 2022. gada 14. jūnijā, 231 balss pret 190; Senātā netika pieņemts); vēlāk iesniegts atkārtoti, tostarp S.1149, 118. Kongress',
     yearStatus:
       'Ideja / atkārtots nepieņemts likumprojekts. Nav spēkā. 2026. gadā tas palika kampaņa un uzmetuma vingrinājums, ne parakstīts statūts. Jebkuru jaunu Kongresu pārbaudi congress.gov, pirms svaigu numuru uzskati par dzīvu.',
     what: 'Versijas sūtītu lielas, mērķētas summas: ap miljardu dolāru gadā 2022. gada Palātas pieņemtajā tekstā: štatu zivju un savvaļas aģentūrām un ciltīm, lai īstenotu State Wildlife Action Plans un atjaunotu sugas, pirms tām vajadzīgs ESA ārkārtas saraksts. Tā ir finansējuma konstrukcija, ne jauns sarakstu statūts.',
     where: 'Nekur kā likums. Ja pieņemtu, tā būtu ASV federālā apropriāciju arhitektūra, piesaistīta Pittman-Robertson stila kontiem.',
     effects: 'Iecerētais efekts: finansēt proaktīvu saglabāšanu, lai mazāk sugu nonāktu līdz ESA. Aizstāvji joprojām publicē šo argumentu. RAWA izdevumu reģistra nav, jo RAWA nav.',
-    caveats: 'Šī kartīte ir ideja, pat ja teksts reiz izgāja vienu palātu. Palātas balsojums nav likums. Neliec RAWA uz Spēkā plaukta. Neizdomā 2026. gada publiskā likuma numuru.',
+    caveats: 'Šī kartīte ir ideja, pat ja teksts reiz izgāja vienu palātu. Palātas balsojums nav likums.',
     sourcesNote:
       'Congress.gov H.R. 2773 (117th) un S.1149 (118th); NWF 2026. gada brīfings, kas joprojām tur pieņemšanu nākotnes laikā.',
   },
@@ -667,9 +667,9 @@ export const lv: Record<string, LawCopy> = {
     imageAlt:
       'Svītrains kaķis uz akmens mūra un zeltains suns aiz tā Mosteirosā, Azoru salās: kompanjondzīvnieki, ne nosauktas lietas fotogrāfija',
     jurisdiction: 'Ideja (nav pieņemošas jurisdikcijas)',
-    officialName: 'Proposed intentional companion-animal cruelty-parity rule (not a filed statute)',
+    officialName: 'Ierosinātais noteikums par vienlīdzīgu atbildību par tīšu nežēlību pret mājdzīvniekiem (nav iesniegts likumprojekts)',
     citation:
-      'Catalog idea. Nearest real instruments: 18 U.S.C. § 48 (PACT Act); Portugal Lei n.º 8/2017; German BGB § 90a; Ecuador Constitutional Court Sentencia 253-20-JH/22',
+      'Tuvākās spēkā esošās normas: 18 U.S.C. § 48 (likums par dzīvnieku nežēlības un spīdzināšanas novēršanu); Portugāles likums Nr. 8/2017; Vācijas Civilkodekss, § 90a; Ekvadoras Konstitucionālās tiesas spriedums 253-20-JH/22',
     yearStatus:
       'Ideja / priekšlikums. Nav pieņemts. Nav izskatīšanā nosauktā parlamentā. Neviena jurisdikcija nav ierakstījusi pilnu uzbrukuma vai slepkavības ekvivalenci par tīšu cietsirdību pret kompanjondzīvnieku.',
     what: 'Ideja ir soda skalas noteikums tikai tīšai vardarbībai. Tīša sišana, spīdzināšana vai cits sadistisks kaitējums sunim vai kaķim: kompanjonam: stāvētu tajā pašā noziegumu kāpnē kā atbilstošais noziegums pret cilvēku: uzbrukums, spīdzināšana vai smags miesas bojājums; un, ja tīšais nodarījums nogalina, slepkavības analogs. Tas nav atsevišķs zema tarifa cietsirdības pret dzīvniekiem sastāvs. Tas ir morāls un redakcionāls priekšlikums, ne teksts, ko būtu pieņēmis kāds parlaments. Nejaušs kaitējums ir ārpus idejas: kaķa, suņa vai jenota notriešana uz ceļa nav jāuzskata par cilvēka transportlīdzekļa slepkavību. Parastie attaisnojumi, kas jau pastāv krimināltiesībās: galējā nepieciešamība, likumīga veterinārā eitanāzija, nepieciešamā aizstāvēšanās: tāpat būtu jāuzraksta. Šī kartīte tos neraksta.',
@@ -678,7 +678,7 @@ export const lv: Record<string, LawCopy> = {
     effects:
       'Tikai iecerētais efekts: spēcīgāks atturējums no tīšas cietsirdības pret kompanjondzīvniekiem un publisks signāls, ka tie nav izmetama manta. Iznākuma statistikas nav, jo statūta nav.',
     caveats:
-      'Neapgalvo, ka kāda valsts ir ratificējusi vai pieņēmusi pilnu uzbrukuma vai slepkavības ekvivalenci par cietsirdību pret mājdzīvniekiem. Šis katalogs nevienu neatrada. Nelasi šo kartīti kā tādu, kas aptver negadījumus: ceļa pārbraukšana nav tvērumā un nav pielīdzināta cilvēka nogalināšanai satiksmē. Trīs reālus kaimiņus viegli sajaukt ar šo ideju, un tie nav tā. Pirmkārt, kriminālie cietsirdības pret dzīvniekiem statūti jau soda daļu tīšas vardarbības: piemēram, ASV Preventing Animal Cruelty and Torture Act, 18 U.S.C. § 48, līdz septiņiem gadiem par norādīto „animal crushing”. Tā ir cietsirdības felonija, ne uzbrukums un ne slepkavība. Otrkārt, civiltiesiskā statusa reformas atzīst dzīvniekus par jūtīgiem vai „ne lietām”: Portugāles Lei n.º 8/2017 Civilkodeksā ielika 201.º-B. pantu („os animais são seres vivos dotados de sensibilidade”); Vācijas BGB § 90a („Tiere sind keine Sachen”) joprojām piemēro lietu noteikumus, ja īpašs likums nesaka citādi. Statusa maiņa nav vardarbības skalas paritāte. Treškārt, ierobežota „tiesību subjektu” judikatūra: Ekvadoras Konstitucionālā tiesa, Sentencia 253-20-JH/22 (Estrellita, 2022. gada 27. janvāris): atzina savvaļas vilnaino pērtiķi par tiesību subjektu Dabas tiesību ietvarā un teica, ka šīs tiesības nav līdzvērtīgas cilvēka tiesībām. Tas nepadara suņa sišanu vai nogalināšanu juridiski identisku cilvēka piekaušanai vai slepkavībai.',
+      'Neviena valsts nav ratificējusi vai pieņēmusi pilnu uzbrukuma vai slepkavības ekvivalenci par cietsirdību pret mājdzīvniekiem. Šī kartīte neaptver negadījumus: ceļa pārbraukšana nav tvērumā un nav pielīdzināta cilvēka nogalināšanai satiksmē. Trīs reālus kaimiņus viegli sajaukt ar šo ideju, un tie nav tā. Pirmkārt, kriminālie cietsirdības pret dzīvniekiem statūti jau soda daļu tīšas vardarbības: piemēram, ASV Preventing Animal Cruelty and Torture Act, 18 U.S.C. § 48, līdz septiņiem gadiem par norādīto „animal crushing”. Tā ir cietsirdības felonija, ne uzbrukums un ne slepkavība. Otrkārt, civiltiesiskā statusa reformas atzīst dzīvniekus par jūtīgiem vai „ne lietām”: Portugāles Lei n.º 8/2017 Civilkodeksā ielika 201.º-B. pantu („os animais são seres vivos dotados de sensibilidade”); Vācijas BGB § 90a („Tiere sind keine Sachen”) joprojām piemēro lietu noteikumus, ja īpašs likums nesaka citādi. Statusa maiņa nav vardarbības skalas paritāte. Treškārt, ierobežota „tiesību subjektu” judikatūra: Ekvadoras Konstitucionālā tiesa, Sentencia 253-20-JH/22 (Estrellita, 2022. gada 27. janvāris): atzina savvaļas vilnaino pērtiķi par tiesību subjektu Dabas tiesību ietvarā un teica, ka šīs tiesības nav līdzvērtīgas cilvēka tiesībām. Tas nepadara suņa sišanu vai nogalināšanu juridiski identisku cilvēka piekaušanai vai slepkavībai.',
     sourcesNote:
       '18 U.S.C. § 48 Cornell LII / U.S. Code; Diário da República PDF Lei n.º 8/2017; gesetze-im-internet BGB § 90a; Ekvadoras Konstitucionālās tiesas lapa par Sentencia 253-20-JH/22.',
   },

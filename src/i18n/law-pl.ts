@@ -79,9 +79,9 @@ export const pl: Record<string, LawCopy> = {
     imageAlt:
       'Torfowisko z otwartą wodą i niską roślinnością: typ siedliska mokradłowego, który obejmują unijne cele odbudowy',
     jurisdiction: 'Unia Europejska',
-    officialName: 'Nature Restoration Regulation',
+    officialName: 'Rozporządzenie w sprawie odbudowy zasobów przyrodniczych',
     citation:
-      'Regulation (EU) 2024/1991 of the European Parliament and of the Council of 24 June 2024 on nature restoration',
+      'Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2024/1991 z dnia 24 czerwca 2024 r. w sprawie odbudowy zasobów przyrodniczych',
     yearStatus: 'Przyjęte 24 czerwca 2024. W mocy od 18 sierpnia 2024.',
     what: 'Rozporządzenie nakłada unijne obowiązki odbudowy. Państwa członkowskie mają wspólnie wprowadzić środki odbudowy na co najmniej 20 procentach lądowych i morskich obszarów UE do 2030 oraz na wszystkich ekosystemach wymagających odbudowy do 2050. Dodaje terminy dla typów siedlisk z załącznika I dyrektywy siedliskowej, torfowisk, rzek, zieleni miejskiej, ekosystemów rolnych, lasów i siedlisk morskich: obok, nie zamiast, dyrektyw ptasiej i siedliskowej.',
     where: 'Obowiązuje bezpośrednio w każdym państwie członkowskim UE. Każde miało przesłać Komisji projekt krajowego planu odbudowy do 1 września 2026. Komisja i Europejska Agencja Środowiska oceniają projekty; plany ostateczne następują po uwagach Komisji. Implementing Regulation (EU) 2025/912 ustalił jednolity format planu.',
@@ -95,13 +95,13 @@ export const pl: Record<string, LawCopy> = {
     hook: 'Główny amerykański statut o zanieczyszczeniu powietrza. Zwykle cytowane źródło to własne recenzowane studia kosztów i korzyści EPA: nie hasło.',
     imageAlt: 'Zachodnia fasada Kapitolu Stanów Zjednoczonych, gdzie Kongres pisze i nowelizuje ustawy federalne',
     jurisdiction: 'Stany Zjednoczone',
-    officialName: 'Clean Air Act',
-    citation: '42 U.S.C. § 7401 et seq. (1970; major amendments 1977 and 1990)',
+    officialName: 'Ustawa o czystym powietrzu',
+    citation: '42 U.S.C. § 7401 i nast. (1970; istotne nowelizacje w 1977 i 1990 r.)',
     yearStatus: 'Uchwalona w 1970. Nadal w mocy, z późniejszymi nowelizacjami.',
     what: 'Ustawa wymaga krajowych norm jakości powietrza atmosferycznego, stanowych planów wdrożenia, pozwoleń dla nowych i zmienianych źródeł, kontroli źródeł mobilnych oraz: po 1990: programu pułapu i handlu kwaśnymi deszczami i ostrzejszych reguł toksycznych. To statut o zanieczyszczeniu, nie kompleksowe prawo klimatyczne, choć na nim oparto niektóre reguły gazów cieplarnianych.',
     where: 'Federalne prawo USA, wdrażane przez EPA i stany. Nie obowiązuje poza jurysdykcją USA.',
     effects: 'Drugie studium prospektywne EPA (2011), wymagane przez sekcję 812 nowelizacji z 1990, oszacowało, że te nowelizacje zapobiegną około 230 000 przedwczesnych zgonów w roku 2020 i że centralny szacunek korzyści przekroczy koszty ponad 30 do 1. To wyniki modelu wobec linii bazowej bez nowelizacji, nie spis nazwanych osób.',
-    caveats: 'Korzyści są szacowane, nie obserwowane jeden do jednego. Niektóre obszary wciąż nie spełniają norm. Procesy i cykle polityczne zmieniają reguły. Nie traktuj ustawy jako skończonego instrumentu klimatycznego ani jako dowodu, że każdy lokalny basen powietrza jest czysty.',
+    caveats: 'Korzyści są szacowane, nie obserwowane jeden do jednego. Niektóre obszary wciąż nie spełniają norm. Procesy i cykle polityczne zmieniają reguły. Ustawa nie jest skończonym instrumentem klimatycznym ani dowodem, że każdy lokalny basen powietrza jest czysty.',
     sourcesNote:
       'Przegląd Clean Air Act EPA; EPA “Benefits and Costs of the Clean Air Act 1990-2020, the Second Prospective Study”; rozdział 85 Kodeksu USA.',
   },
@@ -110,9 +110,9 @@ export const pl: Record<string, LawCopy> = {
     hook: 'Prawdziwy zakaz produktów i reguła cięcia konsumpcji dla wymienionego zestawu wyrobów: nie globalny pułap produkcji polimerów.',
     imageAlt: 'Zebrane butelki PET, rodzaj opakowań jednorazowych, które dyrektywa obejmuje tylko częściowo',
     jurisdiction: 'Unia Europejska',
-    officialName: 'Single-Use Plastics Directive',
+    officialName: 'Dyrektywa w sprawie produktów jednorazowych z tworzyw sztucznych',
     citation:
-      'Directive (EU) 2019/904 of the European Parliament and of the Council of 5 June 2019 on the reduction of the impact of certain plastic products on the environment',
+      'Dyrektywa Parlamentu Europejskiego i Rady (UE) 2019/904 z dnia 5 czerwca 2019 r. w sprawie zmniejszenia wpływu niektórych produktów z tworzyw sztucznych na środowisko',
     yearStatus: 'W mocy od 2 lipca 2019. Państwa członkowskie miały transponować główne ograniczenia rynkowe do 3 lipca 2021.',
     what: 'Dyrektywa zakazuje wprowadzania na rynek UE niektórych wymienionych jednorazowych wyrobów z tworzyw (w tym patyczków higienicznych, sztućców, talerzy, słomek, mieszadełek i tworzyw oksydegradowalnych). Wymaga też ograniczenia konsumpcji części kubków i pojemników na żywność, reguł rozszerzonej odpowiedzialności producenta, oznakowania i celów selektywnej zbiórki butelek z tworzyw.',
     where: 'Państwa członkowskie UE, przez krajowe ustawy transponujące. Akt stwierdza znaczenie dla EOG. To nie traktat ONZ i nie wiąże państw spoza UE.',
@@ -125,8 +125,8 @@ export const pl: Record<string, LawCopy> = {
     hook: 'Leśna ustawa z 1996, która płaci właścicielom za stojący las. To jeden instrument, nie jedyna przyczyna powrotu koron.',
     imageAlt: 'Las mglisty Monteverde w Kostaryce: rodzaj pokrycia, które program PSA płaci chronić',
     jurisdiction: 'Kostaryka',
-    officialName: 'Pago por Servicios Ambientales (PSA), under the Forestry Law',
-    citation: 'Forestry Law No. 7575 (1996); PSA administered by FONAFIFO',
+    officialName: 'Płatności za usługi środowiskowe na podstawie ustawy leśnej',
+    citation: 'Ustawa leśna nr 7575 (1996); płatności obsługuje Krajowy Fundusz Finansowania Leśnictwa',
     yearStatus: 'Ustawa 7575 przyjęta w 1996. Program PSA działa od końca lat 90. i nadal jest otwarty na kontrakty.',
     what: 'Leśna ustawa Kostaryki dała podstawę prawną, by płacić prywatnym właścicielom za cztery nazwane usługi środowiskowe: łagodzenie gazów cieplarnianych, ochronę wody, bioróżnorodność i piękno krajobrazu. FONAFIFO, krajowy fundusz finansowania leśnictwa, prowadzi kontrakty na ochronę lasu, zalesianie, naturalną regenerację i agroleśnictwo. Podatek paliwowy jest statutowym źródłem finansowania opisanym przez FONAFIFO.',
     where: 'Kostaryka, na kwalifikowanych gruntach prywatnych i niektórych innych, które wchodzą w kontrakt PSA. To prawo krajowe, nie traktat regionalny.',
@@ -140,9 +140,9 @@ export const pl: Record<string, LawCopy> = {
     imageAlt:
       'Zadrzewiona aleja w Aszchabadzie: zieleń miejska tego rodzaju, którą dekret z 1992 próbuje organizować, nie zdjęcie tamtego miesiąca sadzenia',
     jurisdiction: 'Turkmenistan',
-    officialName: 'On the development of horticulture and greening in Turkmenistan',
+    officialName: 'O rozwoju ogrodnictwa i zazieleniania w Turkmenistanie',
     citation:
-      'Постановление Президента Туркменистана «О развитии садоводства и озеленении в Туркменистане», 9 November 1992',
+      'Постановление Президента Туркменистана «О развитии садоводства и озеленении в Туркменистане», 9 listopada 1992 r.',
     yearStatus:
       'Dekret prezydencki (постановление), 9 listopada 1992. FAOLEX/UNEP LEAP podają wejście w życie z urzędową publikacją; nie dają osobnego numeru dekretu.',
     what: 'Preambuła stanowi, że obowiązkiem każdego obywatela Turkmenistanu jest sadzić dwa drzewa rocznie: jedno na cześć nowo narodzonego obywatela, drugie w pamięci zmarłego. Artykuły operacyjne ogłaszają potem jesienne i wiosenne miesiące sadzenia, nakazują hyakimom welajatów, Aszchabadu i etrapów organizować masowe nasadzenia (w tym wzdłuż nazwanych dróg) oraz wymagają, by ministerstwo odpowiedzialne za gospodarkę przyrodą dostarczało materiał sadzeniowy. To prezydenckie постановление, nie ustawa Medżlisu i nie kodeks karny dla osób, które nie posadzą drzewa.',
@@ -168,7 +168,7 @@ export const pl: Record<string, LawCopy> = {
     effects:
       'Zamierzone skutki, jak pisze sama nowelizacja: odstraszać nielegalny wyrąb, podnieść odpowiedzialność i ujednolicić praktykę. Ta strona nie wymyśla liczby sadzonek posadzonych na podstawie art. 49¹ ani wskaźnika przeżywalności.',
     caveats:
-      '„Co najmniej sto” dotyczy nielegalnego wyrębu lub zniszczenia wymienionych cennych drzew poza funduszem leśnym: nie każdego drzewa w kraju i nie jako coroczny obowiązek obywatelski. Nie łącz tego z turkmenskim dekretem z 1992 o dwóch drzewach, z tadżycką osobistą kwotą (w katalogu nie ma zweryfikowanego takiego statutu) ani z filipińskim projektem o maturze. Szczegóły wartości, gatunków, miejsca i terminów może ustalić Gabinet Ministrów; to już nie ten artykuł.',
+      '„Co najmniej sto” dotyczy nielegalnego wyrębu lub zniszczenia wymienionych cennych drzew poza funduszem leśnym: nie każdego drzewa w kraju i nie jako coroczny obowiązek obywatelski. Różni się od turkmeńskiego dekretu z 1992 o dwóch drzewach i od filipińskiego projektu o maturze. Szczegóły wartości, gatunków, miejsca i terminów może ustalić Gabinet Ministrów; to już nie ten artykuł.',
     sourcesNote:
       'Pierwotny tekst ЗРУ-916 na lex.uz (rosyjski i uzbecki); skonsolidowana strona ustawy o świecie roślinnym z art. 49¹; angielska notatka UzDaily o rozpatrzeniu tej samej ustawy w Senacie.',
   },
@@ -285,14 +285,14 @@ export const pl: Record<string, LawCopy> = {
     hook: 'Mandat na negocjacje prawnie wiążącego instrumentu o plastiku. Nie ma uzgodnionego tekstu traktatu.',
     imageAlt: 'Pałac Narodów w Genewie, gdzie rozmowy INC-5.2 przerwano bez traktatu o plastiku',
     jurisdiction: 'Organizacja Narodów Zjednoczonych (negocjacje międzyrządowe)',
-    officialName: 'International legally binding instrument on plastic pollution, including in the marine environment',
-    citation: 'UNEA resolution 5/14 (2 March 2022); Intergovernmental Negotiating Committee (INC)',
+    officialName: 'Międzynarodowy prawnie wiążący instrument w sprawie zanieczyszczenia tworzywami sztucznymi, w tym w środowisku morskim',
+    citation: 'Rezolucja Zgromadzenia Narodów Zjednoczonych ds. Środowiska 5/14 (2 marca 2022 r.); Międzyrządowy Komitet Negocjacyjny',
     yearStatus:
       'Mandat 2022. Nie przyjęty. INC-5.1 (Pusan, 2024) i INC-5.2 (Genewa, sierpień 2025) zakończyły się bez konsensusu. Praca nieformalna trwała w 2026; o kolejnej rundzie formalnej mówiono na 2027.',
     what: 'UNEA poprosiła rządy o negocjacje traktatu obejmującego pełny cykl życia tworzyw, w tym środowisko morskie. Projekt spierano o limity produkcji, chemikalia, finanse i o to, czy decyzje można podejmować bez konsensusu. Papier przewodniczącego „Aid to Negotiations” z 2026 to nieformalna referencja, nie uzgodnione prawo.',
     where: 'Jurysdykcji jeszcze nie ma. Jeśli zostanie przyjęty i ratyfikowany, zwiąże tylko państwa, które przystąpią. Do tego czasu nie wiąże nikogo.',
     effects: 'Zamierzony skutek, gdyby istniał mocny traktat: obciąć wycieki i, w stanowiskach części krajów, ograniczyć produkcję. To cel negocjacyjny. Nie ma wdrożonego globalnego statutu o plastiku do oceny.',
-    caveats: 'Nie wkładaj tego pod uchwalone prawo. Dwie „finałowe” rundy padły. Papier przewodniczącego to nie traktat. Krajowe zakazy jednorazówek (w tym dyrektywa UE w tym katalogu) to osobne instrumenty.',
+    caveats: 'To nie jest uchwalone prawo. Dwie „finałowe” rundy padły. Papier przewodniczącego to nie traktat. Krajowe zakazy jednorazówek (w tym dyrektywa UE w sprawie produktów jednorazowych z tworzyw sztucznych) to osobne instrumenty.',
     sourcesNote:
       'Hub UNEP INC; UNEA 5/14; wiadomość ONZ w Genewie o przerwie w sierpniu 2025.',
   },
@@ -301,9 +301,9 @@ export const pl: Record<string, LawCopy> = {
     hook: 'Proponowana piąta zbrodnia MTK. Nie ma jej w Statucie. Niektóre kraje napisały krajowe przestępstwa ekobójstwa: to nie to samo.',
     imageAlt: 'Budynek Międzynarodowego Trybunału Karnego w Hadze: sąd, którego Statut ta idea chciałaby nowelizować',
     jurisdiction: 'Wniosek do Zgromadzenia Państw-Stron Międzynarodowego Trybunału Karnego',
-    officialName: 'Proposed amendment to add “ecocide” as a crime under the Rome Statute',
+    officialName: 'Proponowana poprawka dodająca „ekocyd” jako zbrodnię w Rzymskim Statucie',
     citation:
-      'Independent Expert Panel definition (June 2021); proposal presented by Vanuatu, Fiji, and Samoa (September 2024)',
+      'Definicja Niezależnego Panelu Ekspertów (czerwiec 2021 r.); wniosek przedstawiły Vanuatu, Fidżi i Samoa (wrzesień 2024 r.)',
     yearStatus:
       'Idea / propozycja nowelizacji traktatu. Nie przyjęta. Dyskutowana w Grupie Roboczej Zgromadzenia ds. poprawek; w październiku 2025 Vanuatu powiedziało grupie, że nie wniesie tekstu do przyjęcia na Zgromadzeniu tamtego roku.',
     what: 'Panel z 2021 zdefiniował ekobójstwo, w projekcie, jako bezprawne albo lekkomyślne czyny popełnione ze świadomością istotnego prawdopodobieństwa poważnej i przy tym rozległej albo długotrwałej szkody środowiskowej. Idea: dodać to jako piątą zbrodnię obok ludobójstwa, zbrodni przeciwko ludzkości, zbrodni wojennych i agresji. Nowelizacja Statutu Rzymskiego wymaga dużej większości państw-stron, potem ratyfikacji.',
@@ -497,8 +497,8 @@ export const pl: Record<string, LawCopy> = {
     hook: 'Globalna konwencja o handlu dzikimi gatunkami. Reguluje wymienione gatunki w handlu. To nie prawo siedlisk.',
     imageAlt: 'Słonie afrykańskie: takson od dawna wiązany z listami załączników CITES i kontrolą kości słoniowej',
     jurisdiction: 'Międzynarodowa (173+ stron; aktualna lista na cites.org)',
-    officialName: 'Convention on International Trade in Endangered Species of Wild Fauna and Flora',
-    citation: 'Signed 3 March 1973, Washington, D.C.; entered into force 1 July 1975',
+    officialName: 'Konwencja o międzynarodowym handlu dzikimi zwierzętami i roślinami gatunków zagrożonych wyginięciem',
+    citation: 'Podpisana w Waszyngtonie 3 marca 1973 r.; weszła w życie 1 lipca 1975 r.',
     yearStatus: 'W mocy od 1 lipca 1975. Załączniki nowelizuje się na Konferencjach Stron.',
     what: 'CITES kontroluje międzynarodowy handel komercyjny wymienionymi zwierzętami i roślinami przez zezwolenia. Załącznik I jest najostrzejszy (handel komercyjny dzikimi okazami zasadniczo zakazany); załącznik II dopuszcza handel regulowany; załącznik III to jednostronna lista strony. Każda strona musi uchwalić krajowe prawo wdrażające.',
     where: 'Między stronami, na granicy i w systemie zezwoleń. Kłusownictwo krajowe bez węzła handlowego to głównie inne prawo (na przykład krajowa ustawa o dzikiej przyrodzie albo amerykańska ESA).',
@@ -511,8 +511,8 @@ export const pl: Record<string, LawCopy> = {
     hook: 'Rdzenny amerykański statut o gatunkach z listy i ich siedlisku krytycznym: wpisy, zakazy „take” i obowiązki agencji federalnych.',
     imageAlt: 'Bielik amerykański, gatunek niegdyś wpisany na listę ESA i później zdjęty po udokumentowanej odbudowie',
     jurisdiction: 'Stany Zjednoczone',
-    officialName: 'Endangered Species Act of 1973',
-    citation: '16 U.S.C. § 1531 et seq.',
+    officialName: 'Ustawa o gatunkach zagrożonych z 1973 r.',
+    citation: '16 U.S.C. § 1531 i nast.',
     yearStatus: 'Uchwalona 28 grudnia 1973. Nadal w mocy, z późniejszymi nowelizacjami.',
     what: 'ESA wymaga od rządu federalnego wpisywania gatunków zagrożonych i narażonych na podstawie nauki, w wielu przypadkach wyznaczania siedliska krytycznego, zakazywania „take” zwierząt z listy (z pozwoleniami i wyjątkami) oraz konsultacji agencji federalnych, by ich działania z wysokim prawdopodobieństwem nie narażały gatunków z listy. Plany odbudowy są wymagane, ale nie są samowykonującą się magią.',
     where: 'Stany Zjednoczone, w tym morze terytorialne, jak stanowi statut. To prawo krajowe, które częściowo wdraża też CITES.',
@@ -525,13 +525,13 @@ export const pl: Record<string, LawCopy> = {
     hook: 'Prawny kręgosłup Natura 2000 na lądzie i na morzu, razem z dyrektywą ptasią.',
     imageAlt: 'Puszcza Białowieska po unijnej stronie granicy polskiej: typ siedliska, który dyrektywa ma utrzymać',
     jurisdiction: 'Unia Europejska',
-    officialName: 'Habitats Directive',
-    citation: 'Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora',
+    officialName: 'Dyrektywa siedliskowa',
+    citation: 'Dyrektywa Rady 92/43/EWG z dnia 21 maja 1992 r. w sprawie ochrony siedlisk przyrodniczych oraz dzikiej fauny i flory',
     yearStatus: 'Przyjęta w 1992. Nadal w mocy. Dyrektywa ptasia (obecnie 2009/147/EC) jest instrumentem towarzyszącym.',
     what: 'Państwa członkowskie muszą wyznaczać specjalne obszary ochrony dla wymienionych typów siedlisk i gatunków, utrzymywać je we właściwym stanie ochrony oraz oceniać plany albo projekty, które mogłyby istotnie wpłynąć na obszar Natura 2000. Ścisła ochrona dotyczy też niektórych gatunków poza tymi obszarami.',
     where: 'Państwa członkowskie UE, przez krajowe listy obszarów i pozwolenia. Natura 2000 to sieć obszarów, nie jeden płot wokół dziczy.',
     effects: 'Zamierzony skutek: spójna sieć ekologiczna i test prawny przed uszkodzeniem obszaru z listy. Komisja i EEA publikują raporty o statusie; wiele typów siedlisk zostaje w stanie niewłaściwym. Prawo odbudowy przyrody (też w tym katalogu) istnieje po części dlatego, że samo wyznaczenie nie wystarczyło do odbudowy.',
-    caveats: 'Obszar na mapie to nie sfinansowany plan zarządzania. Odstępstwa istnieją. Rolnictwo, infrastruktura i projekty energetyczne wciąż zderzają się z obowiązkiem oceny. Dołącz do tej karty dyrektywę ptasią, jeśli potrzebujesz reguł specyficznych dla ptaków.',
+    caveats: 'Obszar na mapie to nie sfinansowany plan zarządzania. Odstępstwa istnieją. Rolnictwo, infrastruktura i projekty energetyczne wciąż zderzają się z obowiązkiem oceny. Reguły specyficzne dla ptaków zawiera dyrektywa ptasia.',
     sourcesNote: 'EUR-Lex 92/43/EEC; strona Komisji o dyrektywie siedliskowej; EUR-Lex 2009/147/EC.',
   },
   'kenya-wildlife-act': {
@@ -540,8 +540,8 @@ export const pl: Record<string, LawCopy> = {
     imageAlt:
       'Słonie sawannowe w Parku Narodowym Amboseli w Kenii: dzika przyroda, którą ustawa z 2013 ma zarządzać, nie zdjęcie nazwanego procesu',
     jurisdiction: 'Kenia',
-    officialName: 'Wildlife Conservation and Management Act',
-    citation: 'Act No. 47 of 2013, now Cap. 376; assented 24 December 2013, commenced 10 January 2014',
+    officialName: 'Ustawa o ochronie dzikiej przyrody i zarządzaniu nią',
+    citation: 'Ustawa nr 47 z 2013 r., obecnie rozdział 376; zatwierdzona 24 grudnia 2013 r., weszła w życie 10 stycznia 2014 r.',
     yearStatus: 'W mocy od 10 stycznia 2014, z późniejszymi nowelizacjami.',
     what: 'Ustawa powierza dziką przyrodę ludowi Kenii, trzymaną w zaufaniu przez państwo. Określa Kenya Wildlife Service, parki narodowe i rezerwaty, konserwaty wspólnotowe i prywatne, listy gatunków oraz przestępstwa zabijania, chwytania albo handlu wbrew ustawie. To statut ochrony i zarządzania, z językiem zrównoważonego użytkowania, nie importowana ustawa kampanii o zwierzętach hodowlanych.',
     where: 'Kenia, w tym obszary chronione i dzika przyroda na innym gruncie, jak stanowi ustawa.',
@@ -607,8 +607,8 @@ export const pl: Record<string, LawCopy> = {
     hook: 'Federalna ustawa USA zasadniczo zakazująca pozyskania ssaków morskich w wodach USA i przez osoby USA. Szersza niż samo wpisanie na listę ESA.',
     imageAlt: 'Długopłetwiec i cielę pod wodą: ssaki morskie objęte amerykańskim moratorium na pozyskanie',
     jurisdiction: 'Stany Zjednoczone',
-    officialName: 'Marine Mammal Protection Act of 1972',
-    citation: 'Marine Mammal Protection Act of 1972, 16 U.S.C. § 1361 et seq. (ze zmianami)',
+    officialName: 'Ustawa o ochronie ssaków morskich z 1972 r.',
+    citation: 'Ustawa o ochronie ssaków morskich z 1972 r., 16 U.S.C. § 1361 i nast. (ze zmianami)',
     yearStatus: 'Uchwalona w 1972. Nowelizacje między innymi w 1992 i 1994. Nadal w mocy.',
     what: 'Moratorium na „take” i import z wyjątkami; oceny stad; role NOAA, FWS i MMC.',
     where: 'Federalne prawo USA od 1972; nowelizacje między innymi w 1992 i 1994.',
@@ -624,8 +624,8 @@ export const pl: Record<string, LawCopy> = {
     imageAlt:
       'Ułożona skonfiskowana kość słoniowa w magazynie przed zniszczeniem: nielegalny produkt dzikiej przyrody tego rodzaju, który ustawa Laceya ma nie wpuszczać do handlu USA',
     jurisdiction: 'Stany Zjednoczone',
-    officialName: 'Lacey Act',
-    citation: 'Lacey Act, 16 U.S.C. §§ 3371-3378 (od 1900; nowelizacje handlu dziką przyrodą m.in. 1981)',
+    officialName: 'Ustawa Laceya',
+    citation: 'Ustawa Laceya, 16 U.S.C. §§ 3371-3378 (od 1900; nowelizacje handlu dziką przyrodą m.in. 1981)',
     yearStatus: 'Od 1900. Nowelizacje handlu dziką przyrodą, między innymi w 1981. Nadal w mocy.',
     what: 'Zakaz handlu przy naruszeniu prawa bazowego; fałszywe oznakowanie przesyłek. Ustawa rolna z 2008 roku rozszerzyła ustawę na rośliny i produkty z drewna.',
     where: 'Federalne prawo USA od 1900; nowelizacje między innymi w 1981.',
@@ -639,8 +639,8 @@ export const pl: Record<string, LawCopy> = {
     hook: 'Projekt Izby o mapowaniu i finansowaniu spójności siedlisk. Wniesiony. Nie uchwalony.',
     imageAlt: 'Porośnięty przejazd dla zwierząt: rodzaj przejścia, które projekty o korytarzach próbują legalizować i finansować',
     jurisdiction: 'Stany Zjednoczone (proponowany projekt federalny)',
-    officialName: 'Wildlife Corridors and Habitat Connectivity Conservation Act of 2026',
-    citation: 'H.R. 8438, 119th Congress; introduced 22 April 2026 by Rep. Donald S. Beyer and cosponsors',
+    officialName: 'Ustawa z 2026 r. o ochronie korytarzy dla dzikich zwierząt i łączności siedlisk',
+    citation: 'H.R. 8438, 119. Kongres; wniesiony 22 kwietnia 2026 r. przez przedstawiciela Donalda S. Beyera i współautorów',
     yearStatus:
       'Rozpatrywany. Wniesiony i skierowany do komisji Izby: Zasobów Naturalnych, Rolnictwa, Transportu i Infrastruktury oraz Sił Zbrojnych. Nie uchwalony; nie podpisany.',
     what: 'Wniesiony tekst poleciłby federalnej nauce mapowanie korytarzy, poprawił współpracę na federalnej ziemi i wodzie oraz stworzył program grantów na pracę korytarzową na gruncie niefederalnym: w tym zadeklarowaną rezerwę środków na szlaki migracji dużej zwierzyny. Autoryzacje we wniesionym tekście to propozycje, nie przyznane dolary.',
@@ -654,15 +654,15 @@ export const pl: Record<string, LawCopy> = {
     hook: 'Powracająca propozycja finansowania gatunków stanowych i plemiennych o największej potrzebie ochrony. Izba raz ją uchwaliła. Nigdy nie stała się prawem.',
     imageAlt: 'Bizony amerykańskie na otwartym pastwisku: odbudowana ikona, nie twierdzenie, że RAWA sfinansowała to stado',
     jurisdiction: 'Stany Zjednoczone (powracająca propozycja)',
-    officialName: 'Recovering America’s Wildlife Act (various bill numbers)',
+    officialName: 'Ustawa o odbudowie dzikiej przyrody Ameryki (różne numery projektów)',
     citation:
-      'e.g. H.R. 2773, 117th Congress (passed House 14 June 2022, 231-190; died in the Senate); later reintroductions including S.1149, 118th Congress',
+      'np. H.R. 2773, 117. Kongres (przyjęty przez Izbę Reprezentantów 14 czerwca 2022 r., 231 głosów do 190; nie przeszedł w Senacie); późniejsze ponowne wnioski, w tym S.1149, 118. Kongres',
     yearStatus:
       'Idea / powracający nieuchwalony projekt. Nie w mocy. Na 2026 pozostawała kampanią i ćwiczeniem redakcyjnym, nie podpisanym statutem. Każdy nowy Kongres sprawdzaj na congress.gov, zanim potraktujesz świeży numer jako żywy.',
     what: 'Wersje kierowałyby duże, dedykowane sumy: rzędu miliarda dolarów rocznie w tekście uchwalonym przez Izbę w 2022: do stanowych agencji ryb i zwierzyny oraz plemion, by wdrażać State Wildlife Action Plans i odbudowywać gatunki zanim będą potrzebowały awaryjnego wpisu ESA. To konstrukcja finansowania, nie nowy statut o listach.',
     where: 'Nigdzie jako prawo. Gdyby uchwalono, byłaby federalną architekturą dotacji USA związaną z kontami w stylu Pittman-Robertson.',
     effects: 'Zamierzony skutek: finansować ochronę z wyprzedzeniem, by mniej gatunków trafiało na ESA. Zwolennicy wciąż publikują tę tezę. Nie ma rejestru wydatków RAWA, bo nie ma RAWA.',
-    caveats: 'Ta karta jest ideą, choć tekst raz przeszedł jedną izbę. Głosowanie Izby to nie ustawa. Nie kładź RAWA na półkę Obowiązujących. Nie wymyślaj numeru ustawy publicznej z 2026.',
+    caveats: 'Ta karta jest ideą, choć tekst raz przeszedł jedną izbę. Głosowanie Izby to nie ustawa.',
     sourcesNote:
       'Congress.gov H.R. 2773 (117th) i S.1149 (118th); briefing NWF 2026, który wciąż traktuje uchwalenie w czasie przyszłym.',
   },
@@ -672,9 +672,9 @@ export const pl: Record<string, LawCopy> = {
     imageAlt:
       'Pręgowany kot na kamiennym murze i złoty pies za nim w Mosteiros na Azorach: zwierzęta towarzyszące, nie zdjęcie nazwanej sprawy',
     jurisdiction: 'Idea (brak uchwalającej jurysdykcji)',
-    officialName: 'Proposed intentional companion-animal cruelty-parity rule (not a filed statute)',
+    officialName: 'Proponowana zasada równej odpowiedzialności za umyślne okrucieństwo wobec zwierząt towarzyszących (nie jest to złożony projekt ustawy)',
     citation:
-      'Catalog idea. Nearest real instruments: 18 U.S.C. § 48 (PACT Act); Portugal Lei n.º 8/2017; German BGB § 90a; Ecuador Constitutional Court Sentencia 253-20-JH/22',
+      'Najbliższe obowiązujące normy: 18 U.S.C. § 48 (ustawa o zapobieganiu okrucieństwu i torturom wobec zwierząt); portugalska ustawa nr 8/2017; niemiecki kodeks cywilny, § 90a; wyrok Trybunału Konstytucyjnego Ekwadoru 253-20-JH/22',
     yearStatus:
       'Idea / propozycja. Nie uchwalona. Nie rozpatrywana w nazwanym parlamencie. Żadna jurysdykcja nie zapisała pełnej równoważności pobicia albo zabójstwa człowieka za umyślne znęcanie się nad zwierzęciem towarzyszącym.',
     what: 'Idea to reguła skali karnej tylko dla umyślnej przemocy. Umyślne bicie, tortury albo inna sadystyczna krzywda psu albo kotu towarzyszącemu siedziałaby na tej samej drabinie przestępstw co odpowiadające przestępstwo przeciwko człowiekowi: pobicie, tortury albo ciężki uszczerbek na zdrowiu; a jeśli umyślny czyn zabija: analog zabójstwa. To nie osobny niski zarzut znęcania się nad zwierzętami. To propozycja moralna i redakcyjna, nie tekst przyjęty przez jakikolwiek parlament. Szkoda przypadkowa jest poza ideą: potrącenie kota, psa albo szopa na drodze nie ma być traktowane jak zabójstwo człowieka w ruchu drogowym. Zwykłe kontratypy, które już istnieją w prawie karnym: stan wyższej konieczności, legalna eutanazja weterynaryjna, obrona konieczna, i tak trzeba by dopisać. Ta karta ich nie pisze.',
@@ -683,7 +683,7 @@ export const pl: Record<string, LawCopy> = {
     effects:
       'Tylko zamierzony skutek: silniejsze odstraszenie od umyślnego znęcania się nad zwierzętami towarzyszącymi i publiczny sygnał, że nie są zużywalną własnością. Nie ma statystyk skutku, bo nie ma statutu.',
     caveats:
-      'Nie twierdź, że jakiekolwiek państwo ratyfikowało albo uchwaliło pełną równoważność pobicia albo zabójstwa człowieka za znęcanie się nad pupilami. Ten katalog nie znalazł żadnego. Nie czytaj tej karty jako obejmującej wypadki: zwierzę zabite na drodze nie jest w zakresie i nie jest zrównane z zabiciem człowieka w ruchu. Trzech rzeczywistych sąsiadów łatwo pomylić z tą ideą, i nie są nią. Po pierwsze, karne ustawy o znęcaniu się nad zwierzętami już karzą część umyślnej przemocy: na przykład amerykańska Preventing Animal Cruelty and Torture Act, 18 U.S.C. § 48, do siedmiu lat za określony „animal crushing”. To zbrodnia znęcania, nie pobicie i nie morderstwo człowieka. Po drugie, cywilne reformy statusu uznają zwierzęta za czujące albo za „nie rzeczy”: portugalska Lei n.º 8/2017 wstawiła do kodeksu cywilnego art. 201.º-B („os animais são seres vivos dotados de sensibilidade”); niemiecki BGB § 90a („Tiere sind keine Sachen”) nadal stosuje przepisy o rzeczach, dopóki ustawa szczególna nie powie inaczej. Zmiana statusu to nie parytet skali przemocy. Po trzecie, ograniczona jurysprudencja „podmiotów praw”: Trybunał Konstytucyjny Ekwadoru, Sentencia 253-20-JH/22 (Estrellita, 27 stycznia 2022): uznała dziką małpę wełnistą za podmiot praw w ramach praw Natury i powiedziała, że te prawa nie są równoważne prawom człowieka. To nie czyni bicia albo zabicia psa prawnie tożsamym z pobiciem albo morderstwem człowieka.',
+      'Żadne państwo nie ratyfikowało ani nie uchwaliło pełnej równoważności pobicia albo zabójstwa człowieka za znęcanie się nad pupilami. Ta karta nie obejmuje wypadków: zwierzę zabite na drodze nie wchodzi w zakres i nie jest zrównane z zabiciem człowieka w ruchu drogowym. Trzech rzeczywistych sąsiadów łatwo pomylić z tą ideą, i nie są nią. Po pierwsze, karne ustawy o znęcaniu się nad zwierzętami już karzą część umyślnej przemocy: na przykład amerykańska Preventing Animal Cruelty and Torture Act, 18 U.S.C. § 48, do siedmiu lat za określony „animal crushing”. To zbrodnia znęcania, nie pobicie i nie morderstwo człowieka. Po drugie, cywilne reformy statusu uznają zwierzęta za czujące albo za „nie rzeczy”: portugalska Lei n.º 8/2017 wstawiła do kodeksu cywilnego art. 201.º-B („os animais são seres vivos dotados de sensibilidade”); niemiecki BGB § 90a („Tiere sind keine Sachen”) nadal stosuje przepisy o rzeczach, dopóki ustawa szczególna nie powie inaczej. Zmiana statusu to nie parytet skali przemocy. Po trzecie, ograniczona jurysprudencja „podmiotów praw”: Trybunał Konstytucyjny Ekwadoru, Sentencia 253-20-JH/22 (Estrellita, 27 stycznia 2022): uznała dziką małpę wełnistą za podmiot praw w ramach praw Natury i powiedziała, że te prawa nie są równoważne prawom człowieka. To nie czyni bicia albo zabicia psa prawnie tożsamym z pobiciem albo morderstwem człowieka.',
     sourcesNote:
       '18 U.S.C. § 48 na Cornell LII / U.S. Code; PDF Diário da República Lei n.º 8/2017; gesetze-im-internet BGB § 90a; strona Trybunału Konstytucyjnego Ekwadoru dla Sentencia 253-20-JH/22.',
   },

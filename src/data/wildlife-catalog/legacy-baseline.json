@@ -4232,7 +4232,7 @@
       "locale": "ru",
       "field": "what",
       "rule": "C3",
-      "count": 5,
+      "count": 3,
       "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
     },
     {
@@ -4272,7 +4272,7 @@
       "locale": "ru",
       "field": "story",
       "rule": "C3",
-      "count": 4,
+      "count": 2,
       "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
     },
     {
@@ -4280,7 +4280,7 @@
       "locale": "ru",
       "field": "what",
       "rule": "C3",
-      "count": 15,
+      "count": 13,
       "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
     },
     {
@@ -4520,7 +4520,7 @@
       "locale": "ru",
       "field": "story",
       "rule": "C3",
-      "count": 3,
+      "count": 1,
       "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
     },
     {
@@ -4728,7 +4728,7 @@
       "locale": "ru",
       "field": "story",
       "rule": "C3",
-      "count": 3,
+      "count": 1,
       "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
     },
     {

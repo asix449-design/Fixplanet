@@ -103,7 +103,7 @@ export const en: Record<string, GeoCopy> = {
     outcome:
       'North China cities drink Yangtze water. That is a real operational result. Pollution on the eastern route, reduced downstream Yangtze flow, groundwater and wetland changes, and the human cost of resettlement are documented in the engineering and review literature. The western route remains unbuilt after decades of surveys; 2023 official comments still described planning consensus, not excavation.',
     lessons:
-      'A transfer can relieve a city and still be a displacement machine. Moving water is not the same as using less of it. Leave the western tunnels in the “not built” column until they are. Do not treat an operating canal as proof that every future diversion is wise.',
+      'A transfer can relieve a city and still be a displacement machine. Moving water is not the same as using less of it. An operating canal is not proof that every future diversion is wise.',
     sourcesNote:
       'Zhang 2016 Engineering review (east 15 Nov 2013; middle 12 Dec 2014); Water 17:3275 (2025) on costs and displacement; China Daily 2023 on the unbuilt western route.',
   },
@@ -210,7 +210,7 @@ export const en: Record<string, GeoCopy> = {
     outcome:
       'The 2004 case study reports grain output in the project area from 427,000 to about 700,000 tons, fruit from 80,000 to 345,000 tons, farmer net income per capita from 360 to 1,263 yuan, and the share of people under the official poverty line from 59 percent (1993) to 27 percent (2001), with benefits claimed for more than 1.2 million farmers. Treat those as World Bank / project figures, not an independent field census. The Loess Plateau as a whole is about 640,000 km²; the Phase I project area was on the order of 15,500 km². Later national programmes kept working the plateau. They are not this loan, and they are not a finished greening.',
     lessons:
-      'Terraces, contracts and grazing rules can raise yields and cut sediment in treated watersheds without being a slogan wall. Count surviving cover and who keeps the land: not seedlings issued. A closed World Bank project is not the end of Yellow River erosion. Do not file this card under Three-North or Africa’s Great Green Wall.',
+      'Terraces, contracts and grazing rules can raise yields and cut sediment in treated watersheds without being a slogan wall. Count surviving cover and who keeps the land: not seedlings issued. A closed World Bank project is not the end of Yellow River erosion.',
     sourcesNote:
       'World Bank 2004 Shanghai case study PDF (Phase I results); World Bank project pages P003608 (1994-2002) and P056216 (approved 1999, closed 2005).',
   },
@@ -264,7 +264,7 @@ export const en: Record<string, GeoCopy> = {
     outcome:
       'The experiments showed that iron can change surface ecology. They did not show a reliable, verifiable, long-lived carbon sink at climate scale. Side effects include shifted food webs, possible low-oxygen patches, and nutrients stolen from downstream waters. Credits sold on the back of a dump are not science.',
     lessons:
-      'A green satellite swirl is not sequestered carbon. Export and residence time are the measurement. The legal default on the high seas is no. Keep this card on the research shelf.',
+      'A green satellite swirl is not sequestered carbon. Export and residence time are the measurement. The legal default on the high seas is no.',
     sourcesNote:
       'Boyd & others on IronEx/SOIREE (Nature 2000); Martin et al. 2013 on LOHAFEX export.',
   },
@@ -336,7 +336,7 @@ export const en: Record<string, GeoCopy> = {
     outcome:
       'Documented: chemical principles and small-scale experiments showing alkalinity additions can increase CO₂ uptake in controlled settings; early trial reports remain limited in space and time. There is no verified gigatonne planetary removal ledger from OAE deployment.',
     lessons:
-      'Lifecycle emissions of mining, grinding, shipping, or electrochemistry can erase net removal if ignored. Trace metals, particle plumes, and ecosystem responses need monitoring. Do not merge this card with ocean iron fertilization. Do not call OAE a substitute for cutting emissions.',
+      'Lifecycle emissions of mining, grinding, shipping, or electrochemistry can erase net removal if ignored. Trace metals, particle plumes, and ecosystem responses need monitoring. Ocean alkalinity enhancement is not a substitute for cutting emissions.',
     sourcesNote:
       'NOAA Ocean Acidification Program Carbon Dioxide Removal page; NOAA / NOPP marine CDR research awards overview; National Academies A Research Strategy for Ocean-based CDR catalog; NOAA Science Advisory Board draft CDR research strategy PDF.',
   },

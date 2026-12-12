@@ -12,7 +12,7 @@
       "when": "Statuss Sarkanajā sarakstā: izmirusi savvaļā. Saujiņa izlaistu putnu, ne atjaunota suga.",
       "humanRole": "Mājdzīvnieku tirdzniecība un dzīvotņu zudums to izņēma; nebrīve saglabāja gēnu fondu; reintrodukcija ir nepabeigta un trausla.",
       "sources": [],
-      "sourcesNote": "Starptautiskā dabas aizsardzības savienība un BirdLife (Cyanopsitta spixii, EW); Vercillo et al. 2024 (Diversity) par Kurasā izlaišanu; 2025. gada prese par cirkovīrusa krīzi."
+      "sourcesNote": "Starptautiskā dabas aizsardzības savienība un BirdLife (Cyanopsitta spixii, EW); Vercillo u.c. 2024 (Diversity) par Kurasā izlaišanu; 2025. gada prese par cirkovīrusa krīzi."
     },
     "woolly-mammoth": {
       "commonName": "Mamuts",
@@ -306,11 +306,11 @@
       "imageAlt": "Milzu brieža skelets ar milzīgiem lāpstveida ragiem",
       "what": "Milzu briedis jeb “īru alnis” nebija alnis. Tas bija briedis, kura tēviņiem bija lielākie ragi starp briežiem: izpletums ap 3,5 m. Suga ir izmirsta. Slavenie īru kūdras skeleti ir pazīstamākie atradumi; dzīvais areāls bija daudz plašāks par Īriju.",
       "range": "Vēlā pleistocēna mērenā Eirāzija: no Īrijas un Rietumeiropas līdz Sibīrijai. Īrijā ir daudz pilnu kūdras skeletu.",
-      "story": "Īrijas populācija izzuda ap jaunākā driasas aukstuma vilni, pirms cilvēki apdzīvoja salu: lokāla klimatiska izzušana. Suga pēc tam palika Urālos un Sibīrijas rietumos līdz holocēnam. Jaunākie droši datētie kauli ir ap 7700 gadus veci (Stuart et al. 2004). Pēdējam areālam apspriež meža slēgšanos un, iespējams, pieaugošu neolīta medību spiedienu. Viena cēloņa nav pierādīta.",
+      "story": "Īrijas populācija izzuda ap jaunākā driasas aukstuma vilni, pirms cilvēki apdzīvoja salu: lokāla klimatiska izzušana. Suga pēc tam palika Urālos un Sibīrijas rietumos līdz holocēnam. Jaunākie droši datētie kauli ir ap 7700 gadus veci (Stuart u.c. 2004). Pēdējam areālam apspriež meža slēgšanos un, iespējams, pieaugošu neolīta medību spiedienu. Viena cēloņa nav pierādīta.",
       "when": "Izmira. Īrija: pleistocēna beigas. Pēdējās datētās Sibīrijas paliekas: ap 7700 gadiem.",
       "humanRole": "Nav cēlonis ledus laikmeta Īrijā. Iespējams ieguldījums pēdējās Sibīrijas populācijās līdzās dzīvotņu maiņai: strīds, ne spriedums.",
       "sources": [],
-      "sourcesNote": "Stuart et al. 2004 (Nature) par holocēna izdzīvošanu; vēlākās Megaloceros giganteus radiogļūdeņa sintēzes."
+      "sourcesNote": "Stuart u.c. 2004 (Nature) par holocēna izdzīvošanu; vēlākās Megaloceros giganteus radiogļūdeņa sintēzes."
     },
     "smilodon": {
       "commonName": "Smilodons",
@@ -334,7 +334,7 @@
       "when": "Izmira ap 12-10 tūkstošiem gadu; medīts vēlajā pleistocēnā.",
       "humanRole": "Medības ir arheoloģiski apliecinātas. Klimats ir līdzcēlonis plašākajā Dienvidamerikas izzušanas impulsā.",
       "sources": [],
-      "sourcesNote": "Campo Laborde sadalīšanas datējumi (Politis et al.); Dienvidamerikas megafaunas izzušanas pārskati."
+      "sourcesNote": "Campo Laborde sadalīšanas datējumi (Politis u.c.); Dienvidamerikas megafaunas izzušanas pārskati."
     },
     "thylacoleo": {
       "commonName": "Somainais lauva",
@@ -342,11 +342,11 @@
       "imageAlt": "Somainā lauvas fosilais galvaskauss ar milzīgiem griezējpremolaru zobiem",
       "what": "Thylacoleo carnifex, somainais lauva, bija leoparda līdz lauvas lieluma plēsējs ar milzīgiem griezējpremolaru zobiem. Suga ir izmirsta. Tas ir vombata radinieks, ne kaķis.",
       "range": "Pleistocēna Austrālija: meži un atklātas ainavas. Alu nogulumi to fiksē lielā kontinenta daļā.",
-      "story": "Austrālijas megafauna: lielo zīdītāju, rāpuļu un putnu ģintis: izzuda ap 50-40 tūkstošiem gadu, pēc cilvēku ierašanās Sahulā (~65-50 tūkst.). Kontinenta datējums liek impulsu ap 46 tūkstošiem gadu (Roberts et al. 2001). Klimats tiek apspriests; pats ledāja maksimums ir par vēlu, lai būtu vienīgais cēlonis. Cilvēka loma ir centrāla lielākajā daļā jauno sintēžu un joprojām strīdīga detaļās.",
+      "story": "Austrālijas megafauna: lielo zīdītāju, rāpuļu un putnu ģintis: izzuda ap 50-40 tūkstošiem gadu, pēc cilvēku ierašanās Sahulā (~65-50 tūkst.). Kontinenta datējums liek impulsu ap 46 tūkstošiem gadu (Roberts u.c. 2001). Klimats tiek apspriests; pats ledāja maksimums ir par vēlu, lai būtu vienīgais cēlonis. Cilvēka loma ir centrāla lielākajā daļā jauno sintēžu un joprojām strīdīga detaļās.",
       "when": "Izmira ap 46-40 tūkstošiem gadu kopā ar Austrālijas megafaunu.",
       "humanRole": "Cilvēku ierašanās ir galvenais citētais cēlonis, klimats: iespējams līdzfaktors, ne pierādīts vienīgais mehānisms.",
       "sources": [],
-      "sourcesNote": "Roberts et al. 2001 (Science) par ~46 ka izzušanu; vēlākie Austrālijas megafaunas pārskati."
+      "sourcesNote": "Roberts u.c. 2001 (Science) par ~46 ka izzušanu; vēlākie Austrālijas megafaunas pārskati."
     },
     "diprotodon": {
       "commonName": "Diprotodons",
@@ -358,7 +358,7 @@
       "when": "Izmira ap 46-40 tūkstošiem gadu.",
       "humanRole": "Centrāls laikā; klimats ir apspriests līdzcēlonis. Neviens nav vienīgais spriedums katrā atradnē.",
       "sources": [],
-      "sourcesNote": "Roberts et al. 2001; vēlākās diprotodona un Austrālijas megafaunas hronoloģijas."
+      "sourcesNote": "Roberts u.c. 2001; vēlākās diprotodona un Austrālijas megafaunas hronoloģijas."
     },
     "haast-eagle": {
       "commonName": "Hieraaetus moorei",
@@ -370,7 +370,7 @@
       "when": "Izmira ap 1400. gadiem kopā ar moa.",
       "humanRole": "Upura izzušana pēc cilvēku medībām plus zināma tieša nogalināšana: skaidra salas ķēde, ne klimatisks notikums.",
       "sources": [],
-      "sourcesNote": "Holdaway un vēlākās moa izzušanas hronoloģijas; Bunce et al. 2005 (senā DNS); vietne „Jaunzēlandes putni tiešsaistē”."
+      "sourcesNote": "Holdaway un vēlākās moa izzušanas hronoloģijas; Bunce u.c. 2005 (senā DNS); vietne „Jaunzēlandes putni tiešsaistē”."
     },
     "elephant-bird": {
       "commonName": "Ziloņputns",
@@ -430,7 +430,7 @@
       "when": "Savvaļā izmira 2000. gadā. 2003. gada klons neizdzīvoja.",
       "humanRole": "Ilgs medību spiediens, tad populācija pārāk maza, lai atjaunotos: datēta pasugas izzušana.",
       "sources": [],
-      "sourcesNote": "Starptautiskās dabas aizsardzības savienības Sarkanais saraksts (Capra pyrenaica pyrenaica, EX, 2008); Ordesas ieraksts par Sēliju, 2000; Folch et al. 2009 par klonēšanu."
+      "sourcesNote": "Starptautiskās dabas aizsardzības savienības Sarkanais saraksts (Capra pyrenaica pyrenaica, EX, 2008); Ordesas ieraksts par Sēliju, 2000; Folch u.c. 2009 par klonēšanu."
     },
     "japanese-sea-lion": {
       "commonName": "Japānas jūraslauva",

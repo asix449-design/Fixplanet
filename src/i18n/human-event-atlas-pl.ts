@@ -45,7 +45,7 @@ export const plHumanEventAtlas: HumanEventAtlasCopy = {
       where: 'Z Afryki do Lewantu i dalej. Nil, brzegi Morza Czerwonego i Bab al-Mandab to omawiane korytarze: nie jedna udowodniona autostrada.',
       why: 'Okna zielonej Sahary i Lewantu, potem bariery suche. To nie jeden „pęd do odkryć”.',
       uncertainty:
-        'Genetyka (Bergström et al. 2020) wspiera ekspansję późnego plejstocenu, z której pochodzi większość żyjącego nieafrykańskiego pochodzenia. Dokładnej trasy nie rysujemy jako faktu.',
+        'Genetyka (Bergström i in. 2020) wspiera ekspansję późnego plejstocenu, z której pochodzi większość żyjącego nieafrykańskiego pochodzenia. Dokładnej trasy nie rysujemy jako faktu.',
       caption: 'Dydaktyczna strzałka ku Azji Południowo-Zachodniej. Datowany ruch, nie GPS każdej grupy.',
       imageAlt: 'Schematyczna strzałka z Afryki ku Azji Południowo-Zachodniej na NASA Blue Marble',
     },
@@ -56,7 +56,7 @@ export const plHumanEventAtlas: HumanEventAtlasCopy = {
       where: 'Australia, Nowa Gwinea i Tasmania łączyły się jako Sahul przy niższym morzu. Docieranie wciąż wymagało przekroczeń wodnych z Sundy.',
       why: 'Lodowcowy spadek poziomu morza odsłonił szelfy i zwęził przerwy. Łodzie lub tratwy, nie bezlodowy korytarz śródlądowy.',
       uncertainty:
-        'Clarkson et al. 2017 datują Madjedbebe około 65 000 lat; inne przeglądy wolą później w 65-50 tys. Tak czy inaczej to dziesiątki tysiącleci przed Amerykami.',
+        'Clarkson i in. 2017 datują Madjedbebe około 65 000 lat; inne przeglądy wolą później w 65-50 tys. Tak czy inaczej to dziesiątki tysiącleci przed Amerykami.',
       caption: 'Dydaktyczna strzałka ku Sahulowi. Umiejętność wybrzeża i wysp, nie rok marszu.',
       imageAlt: 'Schematyczna strzałka z Sundy ku Sahulowi na NASA Blue Marble',
     },
@@ -64,7 +64,7 @@ export const plHumanEventAtlas: HumanEventAtlasCopy = {
       label: 'Ameryki',
       title: 'Zasiedlenie Ameryk: lód, wybrzeża, spór',
       when: 'Robocze okno około 16 000-11 000 lat dla wejścia i rozszerzającej się obecności. Starsze twierdzenia pozostają sporne.',
-      where: 'Beringia, potem Ameryki. Pacyficzna trasa przybrzeżna to zwykły model roboczy po Pedersen et al. 2016.',
+      where: 'Beringia, potem Ameryki. Pacyficzna trasa przybrzeżna to zwykły model roboczy po Pedersen i in. 2016.',
       why: 'Niski poziom morza połączył Syberię i Alaskę. Lądolody zablokowały wnętrze aż później.',
       uncertainty:
         'White Sands i inne starsze twierdzenia istnieją; tutaj nie są traktowane jako ustalone daty pierwszego przybycia. To nie spis półkuli.',
@@ -72,7 +72,7 @@ export const plHumanEventAtlas: HumanEventAtlasCopy = {
       imageAlt: 'Schematyczna strzałka do Ameryk na NASA Blue Marble',
     },
     neolithic: {
-      label: 'Rolnictwo → Europa',
+      label: 'Rolnictwo dociera do Europy',
       title: 'Neolityczne ekspansje rolnictwa: Anatolia ku Europie',
       when: 'Około 9600-4000 p.n.e. na tej płycie: rolnictwo z Azji Południowo-Zachodniej do Europy.',
       where:
@@ -88,7 +88,7 @@ export const plHumanEventAtlas: HumanEventAtlasCopy = {
       title: 'Ekspansja Bantu: języki, rolnictwo i długi zegar',
       when: 'Od około 4000-1000 p.n.e. z obszaru Nigerii-Kamerunu, dalej w pierwszym tysiącleciu n.e. na wschód i południe Afryki.',
       where: 'Afryka zachodnio-środkowa, potem wschód i południe przez las i sawannę. Dzisiejsza strefa języków bantu to skutek, nie mapa trasy.',
-      why: 'Rolnictwo, żelazo i wzrost ludności w zmieniającym się klimacie. Grollemund et al. 2015 argumentują drogę przez las deszczowy, nie tylko wokół niego.',
+      why: 'Rolnictwo, żelazo i wzrost ludności w zmieniającym się klimacie. Grollemund i in. 2015 argumentują drogę przez las deszczowy, nie tylko wokół niego.',
       uncertainty:
         'Wielotysiącletnia seria ruchów, nie jeden marsz. Nie ma jeszcze płyty datowanej trasy; strzałki to schemat dydaktyczny według nazwanych prac.',
       caption: 'Dydaktyczne strzałki w Afryce. Płyty datowanej trasy jeszcze nie ma: to nie językowy choroplet wszystkich ludzi.',
@@ -111,7 +111,7 @@ export const plHumanEventAtlas: HumanEventAtlasCopy = {
       when: 'Archeologiczny horyzont kultury jamowej około 3300-2600 p.n.e. Pokrewne ruchy do Europy i Azji w III-II tys. p.n.e.',
       where:
         'Step pontyjsko-kaspijski. Późniejsze pokrewne pochodzenie widać u kultury ceramiki sznurowej i innych grup. Ta płyta to zasięg kultury, nie mapa wszystkich języków indoeuropejskich.',
-      why: 'Pasterstwo, wozy i ruchoma gospodarka. Haak et al. 2015 opisują istotną migrację ze stepu do Europy. Zmiana języka jest wnioskowana, nie fotografowana.',
+      why: 'Pasterstwo, wozy i ruchoma gospodarka. Haak i in. 2015 opisują istotną migrację ze stepu do Europy. Zmiana języka jest wnioskowana, nie fotografowana.',
       uncertainty:
         'To archeologia i starożytne DNA, nie mapa rasowa i nie narodowy mit pochodzenia. Płyta pokazuje horyzont kultury. Późniejsze rozprzestrzenianie języków to oznaczona luka: nie rysujemy „strzał ludów” jako przeznaczenia.',
       caption: 'Horyzont jamowy według Krakkosa (CC BY-SA). Ostrożna karta: zasięg kultury, nie „Ariowie”.',
