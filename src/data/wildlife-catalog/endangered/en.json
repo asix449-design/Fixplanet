@@ -714,6 +714,54 @@
           "url": "https://en.wikipedia.org/wiki/Great_Indian_bustard"
         }
       ]
+    },
+    "madame-berthes-mouse-lemur": {
+      "commonName": "Madame Berthe's mouse lemur",
+      "hook": "The smallest known living primate, a tiny mouse lemur of the dry forests of south western Madagascar.",
+      "imageAlt": "A small reddish lemur with large dark eyes and big ears clinging to a tree trunk among green leaves at night",
+      "what": "Madame Berthe's mouse lemur (Microcebus berthae) is a tiny nocturnal primate with reddish fur, huge eyes ringed in cinnamon and a tail longer than its body. Its body is 9 to 11 cm long and it weighs about 31 grams. It is the smallest known living primate. The International Union for Conservation of Nature lists it as Critically Endangered.",
+      "range": "Dry deciduous forest in the Menabe region of south western Madagascar, at heights up to 150 m above sea level.",
+      "story": "It lives alone in the trees and forages at night, sleeping in nests of leaves and vines or in tree holes. Much of its food is honeydew, a sugary fluid made by insect larvae, and it also eats gum, flowers, fruit and insects. In the dry season, when food is scarce, it can enter torpor and cut its body temperature and energy use.",
+      "when": "Critically Endangered in the 2022 assessment, and its population is still decreasing.",
+      "humanRole": "The International Union for Conservation of Nature lists the clearing of its forest for crops and logging as the threats.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Madame Berthe's Mouse Lemur, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/41573/215090010"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology: Animal Diversity Web, Microcebus berthae (Berthe's mouse lemur)",
+          "url": "https://animaldiversity.org/accounts/Microcebus_berthae/"
+        }
+      ]
+    },
+    "giant-clam": {
+      "commonName": "Giant clam",
+      "hook": "The largest living bivalve, a clam whose shell can grow to 1.3 m.",
+      "imageAlt": "A giant clam with a half open shell and a wavy brown mantle with blue and white patterns among corals in an aquarium",
+      "what": "The giant clam (Tridacna gigas) is the largest living bivalve mollusc, with two thick, heavy shells like those of a mussel or a scallop. It can grow to 1.3 m. Its wavy mantle is yellowish brown to olive green, often with small bright blue green rings. The International Union for Conservation of Nature lists it as Critically Endangered.",
+      "range": "Shallow reefs and lagoons of the Indo-Pacific, including the Great Barrier Reef, usually in water less than 20 m deep.",
+      "story": "An adult never moves. It filters tiny plants and animals from the water, but it also lives on sugars made by algae that grow inside its body, and the pale spots on its mantle may let more light in for them. It can live for about 100 years. Despite old films about killer clams, there are no authentic cases of a person being trapped and drowned by one.",
+      "when": "Critically Endangered in the 2024 assessment, with a decreasing population. The International Union for Conservation of Nature lists it as extinct in Singapore, Thailand and New Caledonia.",
+      "humanRole": "Harvest for meat and shells is the main threat, and the International Union for Conservation of Nature also lists pollution and temperature extremes. Giant clams are now also raised on farms, some of them to restock reefs.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Giant Clam, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/22137/119167161"
+        },
+        {
+          "label": "University of Cambridge Museum of Zoology: Giant clam",
+          "url": "https://www.museum.zoo.cam.ac.uk/highlights/items/giant-clam"
+        },
+        {
+          "label": "National Oceanic and Atmospheric Administration Fisheries: True Giant Clam",
+          "url": "https://www.fisheries.noaa.gov/species/true-giant-clam"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology: Animal Diversity Web, Tridacna gigas",
+          "url": "https://animaldiversity.org/accounts/Tridacna_gigas/"
+        }
+      ]
     }
   }
 }

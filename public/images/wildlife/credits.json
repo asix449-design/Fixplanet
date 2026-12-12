@@ -1124,5 +1124,19 @@
     "artist": "Brenda Zaun of U.S. Fish and Wildlife Service Headquarters / Wikimedia Commons",
     "license": "CC BY 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Branta_sandvicensis_-Kilauea_Point_National_Wildlife_Refuge,_Hawaii,_USA-8.jpg"
+  },
+  {
+    "slug": "madame-berthes-mouse-lemur",
+    "file": "madame-berthes-mouse-lemur.webp",
+    "artist": "FC Casuario / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Microcebus_berthae.jpg"
+  },
+  {
+    "slug": "giant-clam",
+    "file": "giant-clam.webp",
+    "artist": "Wmpearl / Wikimedia Commons",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Living_giant_clam_(Tridacna_gigas),_Waikiki_Aquarium.JPG"
   }
 ]
