@@ -10,7 +10,7 @@ const PUBLIC_DOMAIN: Record<Locale, string> = {
   en: 'Public domain',
   ru: 'Общественное достояние',
   pl: 'Domena publiczna',
-  lv: 'Sabiedriskais īpašums',
+  lv: 'Publiskais domēns',
 };
 
 const US_GOVERNMENT: Record<Locale, string> = {

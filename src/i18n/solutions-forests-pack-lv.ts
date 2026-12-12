@@ -157,7 +157,7 @@ export const detail: Record<ForestPackSlug, ForestEncyclopediaCopy> = {
     caption: 'Balto kalnu apaču cilts meža nozares darbinieks ar rokas darbarīku Arizonā stāda dzeltenās priedes stādu.',
     figureCredit: credit(
       'Foto: Beverlija Mozlija (Beverly Moseley), ASV Lauksaimniecības departamenta Dabas resursu aizsardzības dienests, ',
-      'sabiedriskais īpašums',
+      'publiskais domēns',
       commonsApache,
       ', ar Wikimedia Commons starpniecību.',
     ),
@@ -187,7 +187,7 @@ export const detail: Record<ForestPackSlug, ForestEncyclopediaCopy> = {
     caption: 'Ēkas interjers, kas celta no krusteniski līmētās koksnes plāksnēm.',
     figureCredit: credit(
       'Foto: RoterRolf, ar Wikimedia Commons starpniecību, ',
-      'Creative Commons CC0 1.0 Vispārējā nodošana sabiedriskajā īpašumā',
+      'Creative Commons CC0 1.0 Vispārējā nodošana publiskajā domēnā',
       cc0,
       '.',
     ),

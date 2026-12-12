@@ -173,7 +173,7 @@ export const detail: Record<CitiesEncyclopediaSlug, CitiesDetailCopy> = {
     caption:
       'Slāpekļa dioksīda gada vidējā koncentrācija stacijās, kas iekļautas ziņojumā. Tie ir 4. kartes dati pārskatā „Gaisa kvalitātes stāvoklis Eiropā 2024”. Panelī ar atzīmi 2022 ir 3 597 stacijas: 833 ar koncentrāciju līdz 10 mikrogramiem uz kubikmetru, 2 659 virs 10 un līdz 40 ieskaitot, 105 virs 40. Panelī ar atzīmi 2023 ir 3 477 stacijas: 952, 2 440 un 85 tajās pašās klasēs. Rāmis ir no 25 grādiem rietumu garuma līdz 45 grādiem austrumu garuma un no 34 līdz 72 grādiem ziemeļu platuma, tāpēc stacijas ārpus šā rāmja nav uzzīmētas. Krasta līnija ir no Natural Earth.',
     credit:
-      'Karte pārzīmēta no Eiropas Vides aģentūras gaisa kvalitātes ziņošanas gada statistikas: mērījumiem, kas ir pamatā 4. kartei pārskatā „Gaisa kvalitātes stāvoklis Eiropā 2024”. Krasta līnija: Natural Earth, sabiedriskais īpašums.',
+      'Karte pārzīmēta no Eiropas Vides aģentūras gaisa kvalitātes ziņošanas gada statistikas: mērījumiem, kas ir pamatā 4. kartei pārskatā „Gaisa kvalitātes stāvoklis Eiropā 2024”. Krasta līnija: Natural Earth, publiskais domēns.',
     legend: [
       'Ne vairāk kā 10 mikrogrami uz kubikmetru',
       'Virs 10 un līdz 40 ieskaitot',

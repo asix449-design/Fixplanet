@@ -260,7 +260,7 @@ const pageLv: ReligionHistoryPage = {
     'Vecā pasaule',
     'Amerika nav rādīta',
   ],
-  companionReclus: 'Muzeja pavadonis: Reclus 1905. gada Vecās pasaules plāksne (sabiedriskais īpašums)',
+  companionReclus: 'Muzeja pavadonis: Reclus 1905. gada Vecās pasaules plāksne (publiskais domēns)',
   companionChristianity600: 'Arī: kristietības izplatība līdz 600. gadam (process)',
   laterUnpublished: 'Vēlākie gadsimti saglabā iepriekšējās avota plāksnes.',
   correspondingSource: 'Historical Basemaps, André Ourednik',
@@ -790,7 +790,7 @@ const captionsLv: Record<number, ReligionFrameCopy> = {
     title: '1900. m.ē., tuvākā lapa: Dobbins 1883',
     caption:
       'Frank Stockton Dobbins 1883. gada pasaules reliģiju karte: rozā kristieši, pelēki „mahometāņi”, zili „hindū”, dzelteni budisti un Austrumāzijas tradīcijas, zaļi „fetišisti”. Koloniālās etiķetes ir avota daļa. Leģendu nepadarām mūsdienīgu.',
-    imageAlt: 'Dobbins 1883. gada sabiedriskā īpašuma karte par pasaules reliģijām 1900. solim',
+    imageAlt: 'Dobbins 1883. gada publiskā domēna karte par pasaules reliģijām 1900. solim',
   },
   2000: {
     title: '2000. m.ē., tuvākā lapa: ASV armija, 1943.',
@@ -801,8 +801,8 @@ const captionsLv: Record<number, ReligionFrameCopy> = {
   2020: {
     title: '2020. gadi: vairākuma reliģiju reģioni',
     caption:
-      'TheGreenEditor sabiedriskā īpašuma vairākuma reliģiju reģioni (ne Pew kartogrāfija). Valsts krāsa ir vairākuma etiķete, ne prakses mērs. Minoritātes tur tik un tā dzīvo. Pew 2010.-2050. gada sastāva aplēses ir nosauktais statistiskais avots kartītē zemāk.',
-    imageAlt: 'Sabiedriskā īpašuma pasaules karte ar vairākuma reliģiju reģioniem mūsdienu solim',
+      'TheGreenEditor publiskā domēna vairākuma reliģiju reģioni (ne Pew kartogrāfija). Valsts krāsa ir vairākuma etiķete, ne prakses mērs. Minoritātes tur tik un tā dzīvo. Pew 2010.-2050. gada sastāva aplēses ir nosauktais statistiskais avots kartītē zemāk.',
+    imageAlt: 'Publiskā domēna pasaules karte ar vairākuma reliģiju reģioniem mūsdienu solim',
   },
 };
 
