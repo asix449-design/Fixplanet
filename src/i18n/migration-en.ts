@@ -204,7 +204,7 @@ export const page: MigrationPage = {
           imageAlt: 'Schematic arrow into the Americas on NASA Blue Marble',
         },
         neolithic: {
-          label: 'Farming → Europe',
+          label: 'Farming reaches Europe',
           title: 'Neolithic farming expansions: Anatolia toward Europe',
           when: 'About 9600-4000 BCE on this plate: farming from Southwest Asia into Europe.',
           where:

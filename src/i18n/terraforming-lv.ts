@@ -34,7 +34,7 @@ export const lv: Record<string, GeoCopy> = {
     lessons:
       'Sūknētava nav pilsēta. Tuksneša rekultivācija var izaudzēt dažas kultūras un tomēr palaist garām demogrāfisko solījumu. Pazemes ūdeņi blakus ūdenskrātuvei nav bezgalīgi; publicējiet aku laukus un līmeņu krišanu, ne tikai inaugurācijas fotogrāfijas. Oficiālos feddanu skaitļus uzskatiet par apgalvojumiem, kamēr neatkarīgās kartes nesakrīt.',
     sourcesNote:
-      'Ahram Online 2021 par sākotnējo 540 000 feddanu mērķi, 2008. gada apturēšanu un 2020. gada atjaunošanu; Water 2023 Toškas pazemes ūdeņu modelis; Sultan et al. 2023 par GRACE izsīkumu virs Ēģiptes.',
+      'Ahram Online 2021 par sākotnējo 540 000 feddanu mērķi, 2008. gada apturēšanu un 2020. gada atjaunošanu; Water 2023 Toškas pazemes ūdeņu modelis; Sultan u.c. 2023 par GRACE izsīkumu virs Ēģiptes.',
   },
   'great-man-made-river': {
     title: 'Lielā cilvēka veidotā upe',
@@ -154,11 +154,11 @@ export const lv: Record<string, GeoCopy> = {
     construction:
       'Gadu desmitiem valsts kampaņas, vietējie mērķi un vēlāka ekoloģiskās inženierijas zinātne. Dažas joslas ieauga. Attālā izpēte rāda veģetācijas pieaugumu programmas reģiona daļās. Tas nav tas pats, kas nepārtraukta koku siena no Siņdzjanas līdz Heilundzjanai.',
     outcome:
-      'Turner et al. (2023) pārskata Trīs ziemeļu programmu kopā ar citām «lielajām zaļajām sienām»: jaukts tehnisks panākums; publicētā izdzīvošana bieži 40-60 procentu diapazonā, sliktāka sausākās vietās; vēja erozijas ieguvumi dažās vietās; samazināts augsnes mitrums un krītoši gruntsūdeņi citās; sociālās izmaksas tur, kur stādījumi noslēdza ganības. Lauka pētījumi dokumentē plašu Populus nokalšanu sausajās joslās. Jaunāki darbi (tostarp 2024.-2026. raksti) joprojām atrod spriedzi starp virsmas apzaļumošanu un pazemes ūdeņiem.',
+      'Turner u.c. (2023) pārskata Trīs ziemeļu programmu kopā ar citām «lielajām zaļajām sienām»: jaukts tehnisks panākums; publicētā izdzīvošana bieži 40-60 procentu diapazonā, sliktāka sausākās vietās; vēja erozijas ieguvumi dažās vietās; samazināts augsnes mitrums un krītoši gruntsūdeņi citās; sociālās izmaksas tur, kur stādījumi noslēdza ganības. Lauka pētījumi dokumentē plašu Populus nokalšanu sausajās joslās. Jaunāki darbi (tostarp 2024.-2026. raksti) joprojām atrod spriedzi starp virsmas apzaļumošanu un pazemes ūdeņiem.',
     lessons:
       'NDVI nav mežs. Monokultūras apses ir sausuma likme. Vējiaizsargjosla var nogriezt smiltis un tomēr rakt ūdensnesēju. Skaitiet izdzīvojušo, noderīgo segumu, un kas zaudēja ganības:, ne tikai izsniegtos stādus.',
     sourcesNote:
-      'Turner, Davis & Barron, Annual Review of Environment and Resources 2023; Zheng et al. 2024 par programmu līdz 2022.',
+      'Turner, Davis & Barron, Annual Review of Environment and Resources 2023; Zheng u.c. 2024 par programmu līdz 2022.',
   },
   'africa-great-green-wall': {
     title: 'Lielā zaļā siena (Āfrika)',
@@ -266,7 +266,7 @@ export const lv: Record<string, GeoCopy> = {
     lessons:
       'Zaļš satelīta virpulis nav sekvestrēts ogleklis. Mērījums ir eksports un uzturēšanās laiks. Tiesiskais noklusējums atklātajā jūrā ir nē. Atstājiet šo kartīti pētījumu plauktā.',
     sourcesNote:
-      'Boyd un citi par IronEx/SOIREE (Nature 2000); Martin et al. 2013 par LOHAFEX eksportu.',
+      'Boyd un citi par IronEx/SOIREE (Nature 2000); Martin u.c. 2013 par LOHAFEX eksportu.',
   },
   'marine-cloud-brightening': {
     title: 'Jūras mākoņu gaišināšana',
@@ -284,7 +284,7 @@ export const lv: Record<string, GeoCopy> = {
     lessons:
       'Kuģa pēda ir pavediens, ne klimata politika. Vietējiem rifu ēnošanas eksperimentiem jāpaliek parakstītiem kā eksperimentiem. Nepārdodiet MCB kā veidu turpināt emitēt. Ja pilsēta var slēgt izmēģinājumu, jums nav planetāras tehnoloģijas: jums ir strīdīgs instruments.',
     sourcesNote:
-      'Latham et al. 2012 Philosophical Transactions pārskats; Vašingtonas universitātes MCB programma; RRAP Cooling and Shading programmas lapas.',
+      'Latham u.c. 2012 Philosophical Transactions pārskats; Vašingtonas universitātes MCB programma; RRAP Cooling and Shading programmas lapas.',
   },
   'cirrus-cloud-thinning': {
     title: 'Cirrus mākoņu retināšana',
@@ -300,7 +300,7 @@ export const lv: Record<string, GeoCopy> = {
     lessons:
       'Neizņem CO₂ un neārstē okeāna paskābināšanos. Nekartē kā gatavu termostatu un nejauc ar SAI/MCB.',
     sourcesNote:
-      'IPCC AR6 WG I, 4. nodaļa (un PDF); NOAA CSL: State of the Science Fact Sheet: Solar Radiation Modification (2024. gada jūlijs); Gasparini et al., ACP 2017.',
+      'IPCC AR6 WG I, 4. nodaļa (un PDF); NOAA CSL: State of the Science Fact Sheet: Solar Radiation Modification (2024. gada jūlijs); Gasparini u.c., ACP 2017.',
   },
   'surface-albedo-modification': {
     title: 'Virsmas albedo paaugstināšana',
@@ -346,6 +346,6 @@ export const lv: Record<string, GeoCopy> = {
     outcome: 'Uz papīra. Nav uzbūvēts mūris Antarktīdai.',
     lessons: 'Ekosistēmas, pamatiedzīvotāju tiesības, loģistika. Emisiju samazināšana: galvenais sviras.',
     sourcesNote:
-      'Glacial Climate Intervention: A Research Vision (2024, PDF caur AWI EPIC); Moore et al. 2024 apskats Climatic Change; NOAA CSL SRM SoS.',
+      'Glacial Climate Intervention: A Research Vision (2024, PDF caur AWI EPIC); Moore u.c. 2024 apskats Climatic Change; NOAA CSL SRM SoS.',
   },
 };

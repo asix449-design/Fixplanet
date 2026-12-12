@@ -214,7 +214,7 @@ export const packLv: Record<string, InnovationCopy> = {
     risks:
       'Iemācīti modeļi var izdomāt pieklājīgus ekstrēmus vai lauzt saglabāšanu bez važām: tāpēc 1.1 pievienoja robežas. GPU nedeterminisms nozīmē, ka oficiālo skrējienu mājās pa bitiem neatkārtosi. Laikapstākļu MI joprojām vajag satelītus.',
     sourcesNote:
-      'Dibinātāja saite: VAST Data eseja par AIFS 1.1. Prasmes skaitļi pēc Moldovan et al., GMD, 2026. ECMWF 1.1 nomainīja ar v2 2026. gada maijā.',
+      'Dibinātāja saite: VAST Data eseja par AIFS 1.1. Prasmes skaitļi pēc Moldovan u.c., GMD, 2026. ECMWF 1.1 nomainīja ar v2 2026. gada maijā.',
   },
   'esa-biomass': {
     title: 'ESA Biomass',
@@ -278,7 +278,7 @@ export const packLv: Record<string, InnovationCopy> = {
     risks:
       'Šodienas sensori redz blīvus metru mēroga agregātus. Izkliedēta mikroplastmasa paliek neredzama. Mākoņi un līdzinieki (putas, sargass) jāatsijā. No viena raksta neseko globāla operacionāla plastmasas karte.',
     sourcesNote:
-      'Cózar et al., Nature Communications (2024); ES JRC ziņa, 2024. gada 14. jūnijs; Copernicus Sentinel-2 (ESA). Joslas Vidusjūrā, ne globāla operacionāla karte.',
+      'Cózar u.c., Nature Communications (2024); ES JRC ziņa, 2024. gada 14. jūnijs; Copernicus Sentinel-2 (ESA). Joslas Vidusjūrā, ne globāla operacionāla karte.',
   },
   'encore-nature-risk': {
     title: 'ENCORE: dabas riska rīks',
@@ -321,7 +321,7 @@ export const packLv: Record<string, InnovationCopy> = {
     how: 'Plata tvēruma spektrometrs atjaunoja metāna kolonnu augstā pamatizšķirtspējā. Atmosfēras inversijas pārvērta šīs kolonnas laukumu emisiju tempos (ap 4 km šūnas) un baseinu kopsummās. Publiskie laidieni aptver vairāk nekā 221 ainu 45 reģionos (apmēram puse pasaules sauszemes naftas un gāzes ieguves). Misijas zinātne turpinās literatūrā, tostarp baseinu analīze ACP 2026.',
     players: 'Globāla lielo baseinu tēmēšana (Permian, Eagle Ford, San Joaquin, Centrālāzija, Tuvie Austrumi un citi). Sistēmas publiskais kopsavilkums (2026. gada februāris): izmērītais naftas un gāzes metāns aptuveni par 50% augstāks nekā EDGAR / EPA stila inventāri vērtētajos baseinos. Neviens izmērītais baseins nesasniedza OGDC 0,2% intensitātes mērķi.',
     risks: 'Anomālija orbītā, pēc tam sakari zaudēti 2025. gada 20. jūnijā (avionika vai elektroapgādes apakšsistēma: cēlonis nav viennozīmīgi noteikts). Šī kartīte ir par 2024.-2025. gada misiju un tās atklātajiem datiem un zinātni, ne par ikdienas globālu metāna darbību. Vietu labošanai vajag zemes noplūžu meklēšanu. Intensitātes un inventāri nesakrīt daudzu iemeslu dēļ. Viens raksts nav tiesas spriedums.',
-    sourcesNote: 'MethaneSAT palaišanas lapa, sistēmas skats (2026. gada februāris) un anomālijas izmeklēšana; Varon et al., Atmos. Chem. Phys. 26, 5961-5980 (2026). Viens raksts nav tiesas spriedums.',
+    sourcesNote: 'MethaneSAT palaišanas lapa, sistēmas skats (2026. gada februāris) un anomālijas izmeklēšana; Varon u.c., Atmos. Chem. Phys. 26, 5961-5980 (2026). Viens raksts nav tiesas spriedums.',
   },
   'firesat': {
     title: 'FireSat: agrīna ugunsgrēku noteikšana no kosmosa',
@@ -343,7 +343,7 @@ export const packLv: Record<string, InnovationCopy> = {
     how: 'Globāls mašīnmācīšanās hidroloģiskais modelis prognozē caurplūdumu un plūdu risku. To mācīja un vērtēja baseinos ar posteņiem un bez tiem (Nature, 2024. gada 20. marts). Pārbaudīto publisko prognožu pārklājums 2024. gada novembrī paplašinājās no aptuveni 80 līdz vairāk nekā 100 valstīm (ap 700 miljoniem cilvēku, iepriekš ap 460 miljoniem). Ekspertu slāņi pievieno ap 250 000 virtuālo posteņu aptuveni 150 valstīs pētniekiem un partneriem.',
     players: 'Publiskais Flood Hub un partnerības ar palīdzības grupām (anticipējošo izmaksu piloti, uz kuriem atsaucas Google 2025. gada produktu piezīmes). Tas nav nacionālā plūdu brīdinājuma dienesta aizstājējs.',
     risks: 'Spēcīgākais upju plūdos ar pārbaudāmiem posteņiem. Pēkšņie un pilsētu plūdi paliek grūtāki. Virtuālo posteņu slāņi ekspertiem nav tas pats, kas pilnībā pārbaudīti publiski brīdinājumi visur. Nacionālie meteoroloģijas un hidroloģijas dienesti paliek oficiālo brīdinājumu autoritāte. Flood Hub nav GraphCast, nav WeatherNext un nav AIFS. Prasme mainās pa baseiniem un datu blīvumu. Tas ir lēmumu atbalsts: pirms evakuācijas apgalvojuma jāsaskaņo ar vietējām iestādēm.',
-    sourcesNote: 'Nearing et al., Nature, 2024. gada 20. marts; Google pārklājuma paplašinājums, 2024. gada 11. novembris; Flood Hub; Google Research plūdu lapa. Oficiālie brīdinājumi paliek nacionālajiem dienestiem.',
+    sourcesNote: 'Nearing u.c., Nature, 2024. gada 20. marts; Google pārklājuma paplašinājums, 2024. gada 11. novembris; Flood Hub; Google Research plūdu lapa. Oficiālie brīdinājumi paliek nacionālajiem dienestiem.',
   },
   'alphaearth-foundations': {
     title: 'AlphaEarth Foundations: Zemes embeddingi',

@@ -186,7 +186,7 @@ export const pack2Lv: Record<string, SolutionCopy> = {
     problemTitle: 'Kūtsmēslu metāns un dīzeļģeneratori lopkopības fermās',
     fixTitle: 'Ferma biogāze uz elektrību',
     problem: 'Kūtsmēslu metāns un dīzeļģeneratori lopkopības fermās',
-    fix: 'Fermentācijas iekārtas fermās: kūtsmēsli → motors/koģenerācija. Jau lietots (EPA AgSTAR un līdzīgi). Nejauc ar atkritumu kartīti par pārtiku vai poligona gāzi.',
+    fix: 'Fermentācijas iekārtas fermās: kūtsmēsli dod biogāzi motoram vai koģenerācijai. Jau lietots (ASV Vides aizsardzības aģentūras programma AgSTAR un līdzīgi). Nejauc ar atkritumu kartīti par pārtiku vai poligona gāzi.',
     imageAlt: 'Divi balti biogāzes kupoli Great Thorns Farm stacijā pie Svaffemas, skats pāri zālei',
   },
   'reclaimed-asphalt-pavement': {

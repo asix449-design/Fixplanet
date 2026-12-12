@@ -45,7 +45,7 @@ export const lvHumanEventAtlas: HumanEventAtlasCopy = {
       where: 'No Āfrikas uz Levanti un tālāk. Nīla, Sarkanās jūras krasti un Bab el-Mandeba ir apspriesti koridori: ne viena pierādīta šoseja.',
       why: 'Zaļās Sahāras un Levantes logi, tad sausie barjeri. Tas nav viens «pētniecības dzinulis».',
       uncertainty:
-        'Ģenētika (Bergström et al. 2020) atbalsta vēlā pleistocēna ekspansiju, no kuras nāk lielākā daļa dzīvā neāfrikāņu izcelsmes. Precīzo ceļu nezīmējam kā faktu.',
+        'Ģenētika (Bergström u.c. 2020) atbalsta vēlā pleistocēna ekspansiju, no kuras nāk lielākā daļa dzīvā neāfrikāņu izcelsmes. Precīzo ceļu nezīmējam kā faktu.',
       caption: 'Mācību bulta pret Dienvidrietumāziju. Datēta kustība, ne katras grupas GPS.',
       imageAlt: 'Shēmātiska bulta no Āfrikas pret Dienvidrietumāziju uz NASA Blue Marble',
     },
@@ -56,7 +56,7 @@ export const lvHumanEventAtlas: HumanEventAtlasCopy = {
       where: 'Austrālija, Jaungvineja un Tasmanija bija savienotas kā Sahula, kad jūras līmenis bija zemāks. Aizsniegšana joprojām nozīmēja ūdens šķērsojumus no Sundas.',
       why: 'Ledāju jūras līmeņa kritums atsedza šelfus un sašaurināja spraugas. Laivas vai plosti, ne bezledus iekšzemes koridors.',
       uncertainty:
-        'Clarkson et al. 2017 Madjedbebe datē ap 65 000 gadiem; citi apskati vēlāk 65-50 tūkstošos. Jebkurā gadījumā tas ir desmitiem tūkstošu gadu pirms Amerikas.',
+        'Clarkson u.c. 2017 Madjedbebe datē ap 65 000 gadiem; citi apskati vēlāk 65-50 tūkstošos. Jebkurā gadījumā tas ir desmitiem tūkstošu gadu pirms Amerikas.',
       caption: 'Mācību bulta pret Sahulu. Krasta un salu prasme, ne soļa gads.',
       imageAlt: 'Shēmātiska bulta no Sundas pret Sahulu uz NASA Blue Marble',
     },
@@ -64,7 +64,7 @@ export const lvHumanEventAtlas: HumanEventAtlasCopy = {
       label: 'Amerika',
       title: 'Amerikas apdzīvošana: ledus, krasti, strīds',
       when: 'Darba logs ap 16 000-11 000 gadiem ieejai un izplešosai klātbūtnei. Vecāki apgalvojumi paliek strīdīgi.',
-      where: 'Beringija, tad Amerika. Klusā okeāna piekrastes ceļš ir parastais darba modelis pēc Pedersen et al. 2016.',
+      where: 'Beringija, tad Amerika. Klusā okeāna piekrastes ceļš ir parastais darba modelis pēc Pedersen u.c. 2016.',
       why: 'Zems jūras līmenis saistīja Sibīriju un Aļasku. Ledāju vaiņagi bloķēja iekšzemi līdz vēlāk.',
       uncertainty:
         'White Sands un citi vecāki apgalvojumi pastāv; šeit tos neuzskata par nostiprinātiem pirmās ierašanās datumiem. Tā nav puslodes tautas skaitīšana.',
@@ -72,7 +72,7 @@ export const lvHumanEventAtlas: HumanEventAtlasCopy = {
       imageAlt: 'Shēmātiska bulta Amerikā uz NASA Blue Marble',
     },
     neolithic: {
-      label: 'Zemkopība → Eiropa',
+      label: 'Zemkopība nonāk Eiropā',
       title: 'Neolīta zemkopības ekspansijas: Anatolija pret Eiropu',
       when: 'Ap 9600-4000 p.m.ē. šajā platē: zemkopība no Dienvidrietumāzijas uz Eiropu.',
       where:
@@ -88,7 +88,7 @@ export const lvHumanEventAtlas: HumanEventAtlasCopy = {
       title: 'Bantu ekspansija: valodas, zemkopība un garš pulkstenis',
       when: 'No ap 4000-1000 p.m.ē. no Nigērijas-Kamerūnas apgabala, turpinoties pirmajā tūkstošgadē m.ē. uz austrumiem un dienvidiem Āfrikā.',
       where: 'Rietumcentrālā Āfrika, tad austrumi un dienvidi caur mežu un savannu. Šodienas bantu valodu zona ir iznākums, ne maršruta karte.',
-      why: 'Zemkopība, dzelzs un iedzīvotāju pieaugums mainīgā klimatā. Grollemund et al. 2015 argumentē ceļu caur lietusmežu, ne tikai apkārt.',
+      why: 'Zemkopība, dzelzs un iedzīvotāju pieaugums mainīgā klimatā. Grollemund u.c. 2015 argumentē ceļu caur lietusmežu, ne tikai apkārt.',
       uncertainty:
         'Tūkstošgadu ilga kustību sērija, ne viens gājiens. Atklāti licencētas datētas maršruta plates nav; bultas ir mācību shēma pēc nosauktiem darbiem.',
       caption: 'Mācību bultas Āfrikā. Datētas maršruta plates vēl nav: tā nav visu cilvēku valodu horoplets.',
@@ -111,7 +111,7 @@ export const lvHumanEventAtlas: HumanEventAtlasCopy = {
       when: 'Jamnajas arheoloģiskais horizonts ap 3300-2600 p.m.ē. Saistītas kustības uz Eiropu un Āziju 3.-2. tūkst. p.m.ē.',
       where:
         'Pontijas-Kaspijas stepes. Vēlāk radniecīga izcelsme parādās auklas keramikas un citās grupās. Šī plate ir kultūras areāls, ne visu indoeiropiešu valodu karte.',
-      why: 'Ganīšana, rati un mobila ekonomika. Haak et al. 2015 apraksta būtisku migrāciju no stepes uz Eiropu. Valodas maiņa ir izsecināta, ne fotografēta.',
+      why: 'Ganīšana, rati un mobila ekonomika. Haak u.c. 2015 apraksta būtisku migrāciju no stepes uz Eiropu. Valodas maiņa ir izsecināta, ne fotografēta.',
       uncertainty:
         'Tā ir arheoloģija un senā DNS, ne rasu karte un ne nacionālistisks izcelsmes mīts. Plate rāda kultūras horizontu. Vēlākās valodu izplatības ir marķēta sprauga: nezīmējam «tautu bultas» kā likteni.',
       caption: 'Jamnajas horizonts pēc Krakkos (CC BY-SA). Piesardzīga kartīte: kultūras areāls, ne «ārieši».',

@@ -102,7 +102,7 @@ const pageEn: ReligionHistoryPage = {
     'Americas not shown',
   ],
   companionReclus: 'Museum companion: Reclus 1905 Old-World plate (public domain)',
-  companionChristianity600: 'Also: Christianity spread → 600 (process)',
+  companionChristianity600: 'Also: Christianity spreading until the year 600 (process)',
   laterUnpublished: 'Later centuries keep their earlier source plates.',
   correspondingSource: 'Historical Basemaps, André Ourednik',
 };
@@ -155,7 +155,7 @@ const pageRu: ReligionHistoryPage = {
     'Америка не нанесена',
   ],
   companionReclus: 'Музейный компаньон: лист Реклю 1905 года о Старом Свете (общественное достояние)',
-  companionChristianity600: 'Также: распространение христианства → 600 (процесс)',
+  companionChristianity600: 'Также: распространение христианства до 600 года (процесс)',
   laterUnpublished: 'Более поздние века сохраняют свои прежние исходные листы.',
   correspondingSource: 'Historical Basemaps, André Ourednik',
 };
@@ -208,7 +208,7 @@ const pagePl: ReligionHistoryPage = {
     'Ameryk nie pokazano',
   ],
   companionReclus: 'Towarzysz muzealny: tablica Reclusa z 1905 o Starym Świecie (domena publiczna)',
-  companionChristianity600: 'Także: rozprzestrzenianie chrześcijaństwa → 600 (proces)',
+  companionChristianity600: 'Także: rozprzestrzenianie chrześcijaństwa do roku 600 (proces)',
   laterUnpublished: 'Późniejsze wieki zachowują wcześniejsze płyty źródłowe.',
   correspondingSource: 'Historical Basemaps, André Ourednik',
 };
@@ -261,7 +261,7 @@ const pageLv: ReligionHistoryPage = {
     'Amerika nav rādīta',
   ],
   companionReclus: 'Muzeja pavadonis: Reclus 1905. gada Vecās pasaules plāksne (sabiedriskais īpašums)',
-  companionChristianity600: 'Arī: kristietības izplatība → 600. (process)',
+  companionChristianity600: 'Arī: kristietības izplatība līdz 600. gadam (process)',
   laterUnpublished: 'Vēlākie gadsimti saglabā iepriekšējās avota plāksnes.',
   correspondingSource: 'Historical Basemaps, André Ourednik',
 };

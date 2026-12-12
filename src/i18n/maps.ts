@@ -981,7 +981,7 @@ const en: Record<string, MapCopy> = {
     caveats:
       'Many speakers are multilingual; colonial borders cut across speech communities. Languages are not peoples and not states. A pin is not a claim about blood, loyalty, or territory.',
     licenseNote:
-      'UNESCO / Moseley (ed.) 2010. The preview is a Fix Planet schematic of Atlas endangerment degrees (vulnerable → extinct) on a public-domain world outline, not a political ethnicity choropleth and not a second Glottolog family tree. Cite the UNESDOC edition.',
+      'UNESCO / Moseley (ed.) 2010. The preview is a Fix Planet schematic of Atlas endangerment degrees (from vulnerable to extinct) on a public-domain world outline, not a political ethnicity choropleth and not a second Glottolog family tree. Cite the UNESDOC edition.',
     imageAlt:
       'Schematic world map with pins colored by UNESCO Atlas endangerment degrees from vulnerable (yellow) to extinct (black), not a census of peoples and not a language-family map',
   },

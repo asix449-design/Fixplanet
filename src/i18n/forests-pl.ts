@@ -75,7 +75,7 @@ export const pl: ForestsPage = {
   trendLead:
     'Wykres Ellis 12K odtwarza antromy: ziemie dzikie, kulturowe i intensywne: od 10 000 p.n.e. do 2017. To nie hektary FAO. Po 2000 liczby satelitarne są ciaśniejsze.',
   longViewCaption:
-    'Erle Ellis, Anthromes 12K DGG v1, za Ellis et al. 2021, PNAS. CC BY 2.0. Mapa to ok. 2017; słupki to długa rekonstrukcja. Dzikie lasy się kurczą; uprawy, pastwiska i osiedla rosną. Celowo grubo.',
+    'Erle Ellis, Anthromes 12K DGG v1, za Ellis i in. 2021, PNAS. CC BY 2.0. Mapa to ok. 2017; słupki to długa rekonstrukcja. Dzikie lasy się kurczą; uprawy, pastwiska i osiedla rosną. Celowo grubo.',
   longViewAlt:
     'Mapa antromów świata na 2017 nad słupkowym paskiem ziem dzikich, kulturowych i intensywnych od 10 000 p.n.e. do 2017',
   scenarioTitle: 'Ścieżki, nie destinacja',
@@ -101,7 +101,7 @@ export const pl: ForestsPage = {
   works: {
     soy: {
       title: 'Moratorium sojowe w Amazonii',
-      text: 'Po 2006 wycinka pod soję w brazylijskiej Amazonii ostro spadła w recenzowanym zapisie (Gibbs et al. 2015, Science). Przeciek do Cerrado to uczciwe zastrzeżenie. Reguły kupna plonu zmieniły frontier. Można je cofnąć.',
+      text: 'Po 2006 wycinka pod soję w brazylijskiej Amazonii ostro spadła w recenzowanym zapisie (Gibbs i in. 2015, Science). Przeciek do Cerrado to uczciwe zastrzeżenie. Reguły kupna plonu zmieniły frontier. Można je cofnąć.',
     },
     indonesia: {
       title: 'Reguły lasu i torfu w Indonezji',

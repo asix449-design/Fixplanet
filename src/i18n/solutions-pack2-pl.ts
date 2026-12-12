@@ -186,7 +186,7 @@ export const pack2Pl: Record<string, SolutionCopy> = {
     problemTitle: 'Metan z obornika i diesle na fermach zwierzęcych',
     fixTitle: 'Biogaz z farmy na prąd',
     problem: 'Metan z obornika i diesle na fermach zwierzęcych',
-    fix: 'Fermentory na farmach: obornik → silnik/CHP. Już w użyciu (EPA AgSTAR i podobne). Nie mylić z kartą odpadów o żywności ani z gazem składowiskowym.',
+    fix: 'Fermentory na farmach: obornik daje biogaz dla silnika lub kogeneracji. Już w użyciu (program AgSTAR Agencji Ochrony Środowiska Stanów Zjednoczonych i podobne). Nie mylić z kartą odpadów o żywności ani z gazem składowiskowym.',
     imageAlt: 'Dwie białe kopuły biogazowni Great Thorns Farm koło Swaffham, widok przez łąkę',
   },
   'reclaimed-asphalt-pavement': {

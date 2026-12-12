@@ -97,13 +97,13 @@ export const pl: OceansPage = {
     'Skopiowane z cytowanych prac, z datą. Zawartość ciepła to nie SST; pH to chemia, nie temperatura; przepływ plastiku to nie zapas w wirze; wyznaczony MPA to nie w pełni chroniony ocean.',
   distinguishTitle: 'Co właściwie mierzą te liczby',
   distinguish:
-    'IPCC SROCC: ocean pokrywa około 71 procent powierzchni Ziemi. IPCC AR6: przyjął około 90 procent nadmiaru ciepła w systemie klimatycznym; średni poziom morza rósł o 3,7 mm/rok w 2006-2018. Cheng et al. 2024: zawartość ciepła 0-2000 m w 2023 (i aktualizacja 2024) na szczycie instrumentalnego szeregu: zapas ciepła w słupie wody, nie mapa SST powyżej. Powierzchniowe pH spadło o ok. 0,1 od ~1750 (IPCC AR6; NOAA PMEL). Tlen otwartego oceanu w górnych 1000 m spadł o 0,5-3,3 procent w 1970-2010 (IPCC SROCC): związane z, ale nie to samo co przybrzeżne miejsca hipoksji (Breitburg et al. 2018: >500). Jambeck et al. 2015: 4,8-12,7 mln ton plastiku z lądu do oceanu w 2010: przepływ, nie masa w wirze. FAO 2025: 35,5 procent ocenionych stad morskich było przełowionych (stan 2021). GCRMN 2020: ok. 14 procent twardych korali ubyło z raf w 2009-2018. Protected Planet Report 2024: 8,4 procent morskich i przybrzeżnych obszarów w obszarach chronionych i OECM: pokrycie wyznaczone, nie udział w pełni chronionych wód.',
+    'IPCC SROCC: ocean pokrywa około 71 procent powierzchni Ziemi. IPCC AR6: przyjął około 90 procent nadmiaru ciepła w systemie klimatycznym; średni poziom morza rósł o 3,7 mm/rok w 2006-2018. Cheng i in. 2024: zawartość ciepła 0-2000 m w 2023 (i aktualizacja 2024) na szczycie instrumentalnego szeregu: zapas ciepła w słupie wody, nie mapa SST powyżej. Powierzchniowe pH spadło o ok. 0,1 od ~1750 (IPCC AR6; NOAA PMEL). Tlen otwartego oceanu w górnych 1000 m spadł o 0,5-3,3 procent w 1970-2010 (IPCC SROCC): związane z, ale nie to samo co przybrzeżne miejsca hipoksji (Breitburg i in. 2018: >500). Jambeck i in. 2015: 4,8-12,7 mln ton plastiku z lądu do oceanu w 2010: przepływ, nie masa w wirze. FAO 2025: 35,5 procent ocenionych stad morskich było przełowionych (stan 2021). GCRMN 2020: ok. 14 procent twardych korali ubyło z raf w 2009-2018. Protected Planet Report 2024: 8,4 procent morskich i przybrzeżnych obszarów w obszarach chronionych i OECM: pokrycie wyznaczone, nie udział w pełni chronionych wód.',
   pollutionKinds: {
     patches: {
       title: 'Pięć plam śmieci',
-      lead: 'W pięciu wielkich wirach podzwrotnikowych jest podwyższone stężenie pływającego plastiku: Pacyfik Północny, Pacyfik Południowy, Atlantyk Północny, Atlantyk Południowy i Ocean Indyjski. Plama śmieci to strefa wyższego stężenia: głównie drobnych okruchów, nie stała pływająca wyspa. Mapy to Eriksen et al. 2014: modelowane stężenie liczby cząstek (szt./km²) według klasy wielkości, z połowów siecią i obserwacji we wszystkich pięciu wirach. Plama północnego Pacyfiku jest najlepiej zbadana; skupienie na zachodzie, przy Japonii, należy do tego samego wiru, nie jest szóstą plamą podzwrotnikową. Koncentracje w Arktyce i na Morzu Barentsa omawia się osobno i nie są jedną z tych pięciu.',
+      lead: 'W pięciu wielkich wirach podzwrotnikowych jest podwyższone stężenie pływającego plastiku: Pacyfik Północny, Pacyfik Południowy, Atlantyk Północny, Atlantyk Południowy i Ocean Indyjski. Plama śmieci to strefa wyższego stężenia: głównie drobnych okruchów, nie stała pływająca wyspa. Mapy to Eriksen i in. 2014: modelowane stężenie liczby cząstek (szt./km²) według klasy wielkości, z połowów siecią i obserwacji we wszystkich pięciu wirach. Plama północnego Pacyfiku jest najlepiej zbadana; skupienie na zachodzie, przy Japonii, należy do tego samego wiru, nie jest szóstą plamą podzwrotnikową. Koncentracje w Arktyce i na Morzu Barentsa omawia się osobno i nie są jedną z tych pięciu.',
       caption:
-        'Eriksen et al. 2014, PLOS ONE. Modelowane stężenie liczby cząstek (szt./km²) w czterech klasach wielkości. CC0. Pomiary 2007-2013; nie zdjęcie satelitarne wysp ze śmieci. Materiały edukacyjne NOAA opisują te same pięć wirów podzwrotnikowych.',
+        'Eriksen i in. 2014, PLOS ONE. Modelowane stężenie liczby cząstek (szt./km²) w czterech klasach wielkości. CC0. Pomiary 2007-2013; nie zdjęcie satelitarne wysp ze śmieci. Materiały edukacyjne NOAA opisują te same pięć wirów podzwrotnikowych.',
       imageAlt:
         'Cztery mapy świata z modelowanym stężeniem pływającego plastiku w czterech klasach wielkości, pomarańczowo-czerwone skupienia w pięciu wirach podzwrotnikowych',
       seeAlso: 'Wielka Pacyficzna Plama Śmieci: model północnego Pacyfiku ↓',
@@ -112,7 +112,7 @@ export const pl: OceansPage = {
       title: 'Wielka Pacyficzna Plama Śmieci',
       lead: 'Wielka Pacyficzna Plama Śmieci, między Hawajami a Kalifornią, to najlepiej zbadane z pięciu skupień podzwrotnikowych: woda z większą ilością odpadów w wirze północnego Pacyfiku, nie wyspa, po której można chodzić. Skupienie na zachodzie, przy Japonii, należy do tego samego wiru. Większość plastiku to drobne okruchy. Mapa pokazuje modelowane stężenie masy (kg/km²) dla sierpnia 2015.',
       caption:
-        'Lebreton et al. 2018, Scientific Reports. Modelowane stężenie masy, północny Pacyfik, sierpień 2015. CC BY 4.0.',
+        'Lebreton i in. 2018, Scientific Reports. Modelowane stężenie masy, północny Pacyfik, sierpień 2015. CC BY 4.0.',
       imageAlt:
         'Mapa izolinii modelowanego stężenia masy plastiku między Hawajami a Kalifornią, czerwone jądro GPGP',
       seeAlso: 'Pięć podzwrotnikowych plam śmieci ↑',
@@ -193,7 +193,7 @@ export const pl: OceansPage = {
       label: '2024',
       title: 'Bezwzględna SST, 1 lipca 2024',
       caption:
-        '2023-24 na szczycie zapisu ciepła oceanu (Cheng et al. 2024). Bezwzględna tęcza wciąż czyta się jako „tropiki są ciepłe”; odchylenie widać w trybie anomalii.',
+        '2023-24 na szczycie zapisu ciepła oceanu (Cheng i in. 2024). Bezwzględna tęcza wciąż czyta się jako „tropiki są ciepłe”; odchylenie widać w trybie anomalii.',
       imageAlt:
         'Mapa równoodległościowa temperatury powierzchni morza, 1 lipca 2024: czerwone tropiki, fioletowe oceany polarne, czarny ląd',
     },
@@ -273,7 +273,7 @@ export const pl: OceansPage = {
     },
     ohcRecord: {
       label: 'Zawartość ciepła oceanu, niedawny szczyt',
-      text: 'Cheng et al. 2024 (Adv. Atmos. Sci.): zawartość ciepła 0-2000 m w 2023 osiągnęła nowe instrumentalne maksimum; aktualizacje 2024 zostają na szczycie szeregu. Zawartość ciepła, nie jeden dzień SST.',
+      text: 'Cheng i in. 2024 (Adv. Atmos. Sci.): zawartość ciepła 0-2000 m w 2023 osiągnęła nowe instrumentalne maksimum; aktualizacje 2024 zostają na szczycie szeregu. Zawartość ciepła, nie jeden dzień SST.',
     },
     phDrop: {
       label: 'Spadek powierzchniowego pH',
@@ -285,11 +285,11 @@ export const pl: OceansPage = {
     },
     plasticLand: {
       label: 'Plastik z lądu do oceanu',
-      text: 'Jambeck et al. 2015, Science: 4,8-12,7 mln ton metrycznych odpadów plastikowych trafiło do oceanu z lądu w 2010. Szacunek przepływu z 2010, nie masa w Wielkiej Pacyficznej Plamie Śmieci.',
+      text: 'Jambeck i in. 2015, Science: 4,8-12,7 mln ton metrycznych odpadów plastikowych trafiło do oceanu z lądu w 2010. Szacunek przepływu z 2010, nie masa w Wielkiej Pacyficznej Plamie Śmieci.',
     },
     plasticFloat: {
       label: 'Pływające cząstki plastiku',
-      text: 'Eriksen et al. 2014: co najmniej 5,25 bln cząstek (268 940 ton) na powierzchni, z pomiarów w pięciu wirach podzwrotnikowych. Szacunek zasobu z zaciągów sieci i modelu.',
+      text: 'Eriksen i in. 2014: co najmniej 5,25 bln cząstek (268 940 ton) na powierzchni, z pomiarów w pięciu wirach podzwrotnikowych. Szacunek zasobu z zaciągów sieci i modelu.',
     },
     overfished: {
       label: 'Przełowione stada morskie',
@@ -301,7 +301,7 @@ export const pl: OceansPage = {
     },
     deadZones: {
       label: 'Przybrzeżne miejsca hipoksji',
-      text: 'Breitburg et al. 2018, Science: ponad 500 przybrzeżnych miejsc antropogenicznej hipoksji plus rozszerzające się strefy minimum tlenu otwartego oceanu (~4,5 mln km²). Wcześniejsze zestawienie Diaza miało już ponad 400.',
+      text: 'Breitburg i in. 2018, Science: ponad 500 przybrzeżnych miejsc antropogenicznej hipoksji plus rozszerzające się strefy minimum tlenu otwartego oceanu (~4,5 mln km²). Wcześniejsze zestawienie Diaza miało już ponad 400.',
     },
     mpaCover: {
       label: 'Morskie obszary chronione',

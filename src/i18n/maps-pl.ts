@@ -260,17 +260,17 @@ export const pl: Record<string, MapCopy> = {
   },
   'mismanaged-plastic-waste': {
     title: 'Niekontrolowane odpady plastikowe',
-    cardMeta: 'Our World in Data, Meijer et al. 2021',
+    cardMeta: 'Our World in Data, Meijer i in. 2021',
     hook: 'Plastik niepoddany recyklingowi, spaleniu ani szczelnemu składowaniu: ryzyko wycieku do rzek i wybrzeży, nie zdjęcie śmieci na plaży.',
     description:
-      'Niewłaściwie zagospodarowane odpady plastikowe według Our World in Data (Meijer et al. 2021, tekst w repozytorium PubMed Central). Inny obiekt niż CO₂ i PM2.5.',
+      'Niewłaściwie zagospodarowane odpady plastikowe według Our World in Data (Meijer i in. 2021, tekst w repozytorium PubMed Central). Inny obiekt niż CO₂ i PM2.5.',
     whyOnShelf: 'Inny obiekt niż CO₂ i PM2.5. To odpady, nie emisje i nie masa cząstek.',
     howToRead:
       'Duża masa często idzie za ludnością i słabą infrastrukturą, nie za «charakterem kraju». Otwierać mapę Our World in Data; podgląd: przegląd Fix Planet.',
     caveats:
       'Duża masa często idzie za ludnością i słabą infrastrukturą, nie za «charakterem kraju». Nie zdjęcie śmieci na plaży.',
     licenseNote:
-      'Podgląd to przegląd Fix Planet, nie zdjęcie plastiku w oceanie i nie oficjalny kadr Our World in Data. Atrybucja: Our World in Data (CC BY) według Meijer et al. 2021; tekst artykułu jest w repozytorium PubMed Central.',
+      'Podgląd to przegląd Fix Planet, nie zdjęcie plastiku w oceanie i nie oficjalny kadr Our World in Data. Atrybucja: Our World in Data (CC BY) według Meijer i in. 2021; tekst artykułu jest w repozytorium PubMed Central.',
     imageAlt:
       'Przegląd Fix Planet: choropleth niekontrolowanych odpadów plastikowych, nie zdjęcie plaży i nie eksport Our World in Data',
   },
@@ -501,7 +501,7 @@ export const pl: Record<string, MapCopy> = {
     title: 'Sporne i odłączone terytoria',
     hook: 'Poligony, które Natural Earth oznacza jako odłączone lub sporne, roboczy zestaw kartografa dla spornego lądu, nie wyrok sądu i nie druga warstwa państw świata.',
     description:
-      'Warstwa poziomu 0: obszary oderwane i sporne. Ta sama rodzina public domain co karta państw, ale inny obiekt: sporne / specjalne poligony, nie zwykłe wypełnienie admin-0. Nie czytać jako uznanie państwa. WSE zostaje morskie; tu ląd.',
+      'Warstwa poziomu 0: obszary oderwane i sporne. Ta sama rodzina danych w domenie publicznej co karta państw, ale inny obiekt: sporne / specjalne poligony, nie zwykłe wypełnienie admin-0. Nie czytać jako uznanie państwa. WSE zostaje morskie; tu ląd.',
     howToRead: 'Nie czytać jako uznanie państwa. WSE zostaje morskie; tu ląd.',
     caveats:
       'Natural Earth oznacza te poligony jako odłączone lub sporne, żeby w ogóle narysować mapę. To wybór kartograficzny, nie uznanie państwa i nie wyrok sądu. Nie scalać tej warstwy z kartą państw jako drugiego wypełnienia admin-0.',
@@ -572,7 +572,7 @@ export const pl: Record<string, MapCopy> = {
     howToRead: 'Czytać jako uogólnienie atlasu, nie suwerenność i nie «krew».',
     caveats: 'Języki to nie ludy, a ludy to nie państwa. Czytać jako uogólnienie atlasu, nie suwerenność i nie «krew».',
     licenseNote:
-      'Poligony obszarów z Glottography/asher2007world (CC BY 4.0), zdigitalizowane z Asher & Moseley i powiązane z Glottocode; cytujcie Ranacher et al., Scientific Data 2025. Podgląd to próbka powierzchni z arkuszy tradycyjnych / czasu kontaktu, nie choropleth rodzin Glottolog i nie spis ludów.',
+      'Poligony obszarów z Glottography/asher2007world (CC BY 4.0), zdigitalizowane z Asher & Moseley i powiązane z Glottocode; cytujcie Ranacher i in., Scientific Data 2025. Podgląd to próbka powierzchni z arkuszy tradycyjnych / czasu kontaktu, nie choropleth rodzin Glottolog i nie spis ludów.',
     imageAlt:
       'Próbka poligonów obszarów językowych zdigitalizowanych z atlasu Asher & Moseley i powiązanych z Glottocode, powierzchnie, nie punkty Glottolog i nie spis ludów',
   },
@@ -601,7 +601,7 @@ export const pl: Record<string, MapCopy> = {
     caveats:
       'Wiele zlewni nie ma wyniku: szary to brak danych, nie „brak wody”. To model, nie mapa WHYMAP i nie system GGIS Międzynarodowego Centrum Oceny Zasobów Wód Podziemnych.',
     licenseNote:
-      'Aqueduct 4.0 jest na licencji CC BY 4.0 (Instytut Zasobów Światowych). Mapa to bazowy wynik spadku zwierciadła. Cytujcie Kuzma et al. 2023. To nie jest mapa WHYMAP.',
+      'Aqueduct 4.0 jest na licencji CC BY 4.0 (Instytut Zasobów Światowych). Mapa to bazowy wynik spadku zwierciadła. Cytujcie Kuzma i in. 2023. To nie jest mapa WHYMAP.',
     imageAlt:
       'Mapa świata wyników Aqueduct 4.0 dla spadku zwierciadła wód podziemnych: ciemniej tam, gdzie model pokazuje spadek, szaro tam, gdzie wyniku brak',
   },
@@ -615,7 +615,7 @@ export const pl: Record<string, MapCopy> = {
     caveats:
       'Nie mapa mokradeł (GLWD) i nie jakość wody. Objętość i głębokość dla większości to oceny modelowe.',
     licenseNote:
-      'Podgląd to przegląd Fix Planet znanych okręgów jeziornych, nie figura produktowa HydroSHEDS i nie drugie wypełnienie zlewni. Pobranie jest na stronie HydroLAKES. Cytujcie Messager et al. 2016.',
+      'Podgląd to przegląd Fix Planet znanych okręgów jeziornych, nie figura produktowa HydroSHEDS i nie drugie wypełnienie zlewni. Pobranie jest na stronie HydroLAKES. Cytujcie Messager i in. 2016.',
     imageAlt:
       'Mapa świata z ciemnoniebieskimi punktami jezior i zbiorników w znanych okręgach jeziornych, inwentarz brzegów, nie zlewnie rzeczne',
   },
@@ -628,7 +628,7 @@ export const pl: Record<string, MapCopy> = {
     howToRead: 'Nie lista Ramsar i nie stres wodny.',
     caveats: 'Nie lista Ramsar i nie stres wodny. HydroLAKES zostaje inwentarzem brzegów.',
     licenseNote:
-      'Podgląd to przegląd Fix Planet klas wód śródlądowych (woda otwarta, bagno, torf, woda okresowa), nie figura produktowa HydroSHEDS i nie druga warstwa brzegów HydroLAKES. GLWD v2 jest CC BY 4.0 (cytujcie Lehner et al. 2025). Strona produktu jest na HydroSHEDS.',
+      'Podgląd to przegląd Fix Planet klas wód śródlądowych (woda otwarta, bagno, torf, woda okresowa), nie figura produktowa HydroSHEDS i nie druga warstwa brzegów HydroLAKES. GLWD v2 jest CC BY 4.0 (cytujcie Lehner i in. 2025). Strona produktu jest na HydroSHEDS.',
     imageAlt:
       'Mapa świata z turkusową wodą otwartą, zielonymi bagnami, brązowym torfem i złotą wodą okresową, klasy mokradeł, nie brzegi jezior',
   },
@@ -643,7 +643,7 @@ export const pl: Record<string, MapCopy> = {
     caveats:
       'Wynik jest modelem. To nie głębokość zalania i nie wynik stresu wodnego. Mapy głębokości i ryzyko przybrzeżne zostają w Aqueduct Floods.',
     licenseNote:
-      'Aqueduct 4.0 jest na licencji CC BY 4.0 (Instytut Zasobów Światowych). Mapa to bazowy wynik ryzyka powodzi rzecznych, nie raster głębokości Aqueduct Floods i nie wynik stresu wodnego. Cytujcie Kuzma et al. 2023.',
+      'Aqueduct 4.0 jest na licencji CC BY 4.0 (Instytut Zasobów Światowych). Mapa to bazowy wynik ryzyka powodzi rzecznych, nie raster głębokości Aqueduct Floods i nie wynik stresu wodnego. Cytujcie Kuzma i in. 2023.',
     imageAlt:
       'Mapa świata wyników ryzyka powodzi rzecznych Aqueduct 4.0: ciemniej tam, gdzie wynik jest wyższy',
   },
@@ -651,13 +651,13 @@ export const pl: Record<string, MapCopy> = {
     title: 'Nienaruszone krajobrazy leśne (IFL)',
     hook: 'Nienaruszone krajobrazy leśne w 2020 roku: dzika mozaika leśna zespołu IFL, nie roczne piksele Hansena i nie granice parków.',
     description:
-      'Nienaruszone krajobrazy leśne (IFL) to duże mozaiki lasu bez wykrytej przemysłowej infrastruktury. Ta płyta to zasięg 2020 roku od zespołu IFL (laboratorium globalnej analizy lądu Uniwersytetu Maryland i partnerzy), CC BY 4.0. Ten sam zespół publikuje też lata 2000, 2013, 2016 i 2025. Metoda: Potapov et al., Science Advances 2017.',
+      'Nienaruszone krajobrazy leśne (IFL) to duże mozaiki lasu bez wykrytej przemysłowej infrastruktury. Ta płyta to zasięg 2020 roku od zespołu IFL (laboratorium globalnej analizy lądu Uniwersytetu Maryland i partnerzy), CC BY 4.0. Ten sam zespół publikuje też lata 2000, 2013, 2016 i 2025. Metoda: Potapov i in., Science Advances 2017.',
     howToRead:
       'Zielona łatka to poligon IFL w warstwie 2020: nie plantacja i nie granica parku. Różnica między opublikowanymi latami to fragmentacja albo przemysłowe wejście; może różnić się od sum utraty koron Hansena.',
     caveats:
       'IFL to klasa dzikiej mozaiki o minimalnej wielkości (około 500 km² bez wykrytej infrastruktury przemysłowej), nie cały las pierwotny i nie zapas węgla. Las może być pierwotny i nadal nie być IFL, jeśli drogi albo zręby go tną. Granice przesuwają się między latami aktualizacji. Drobne albo podokapowe użytkowanie satelita może pominąć.',
     licenseNote:
-      'Mapa to zasięg Intact Forest Landscapes z 2020 roku (IFL Mapping Team, CC BY 4.0). Późniejsze aktualizacje sięgają 2025 roku; ta płyta to warstwa 2020. Cytujcie zespół IFL i Potapov et al. 2017. Pliki są na intactforests.org i w Zenodo.',
+      'Mapa to zasięg Intact Forest Landscapes z 2020 roku (IFL Mapping Team, CC BY 4.0). Późniejsze aktualizacje sięgają 2025 roku; ta płyta to warstwa 2020. Cytujcie zespół IFL i Potapov i in. 2017. Pliki są na intactforests.org i w Zenodo.',
     imageAlt:
       'Ciemna mapa świata z jasnozielonymi blokami dzikiego lasu w Amazonii, Kotlinie Konga, borealnej Kanadzie i Syberii oraz na Nowej Gwinei, nienaruszone krajobrazy, nie roczne piksele utraty koron',
   },
@@ -665,41 +665,41 @@ export const pl: Record<string, MapCopy> = {
     title: 'Zasięg namorzyn',
     hook: 'Global Mangrove Watch, wersja 3, zasięg 2020: las pływowy, nie śródlądowy Hansen i nie parki WDPA.',
     description:
-      'Mapa to zasięg Global Mangrove Watch wersji 3 na rok 2020: udział pikseli namorzynu na siatce 0,02° (Bunting et al., CC BY 4.0). Późniejsze wersje, w tym roczny szereg v4.1 od 1985 do 2025, publikują Japońska Agencja Badań Kosmicznych i Zenodo. Ta płyta to zasięg v3 z 2020 roku, nie ten późniejszy szereg.',
+      'Mapa to zasięg Global Mangrove Watch wersji 3 na rok 2020: udział pikseli namorzynu na siatce 0,02° (Bunting i in., CC BY 4.0). Późniejsze wersje, w tym roczny szereg v4.1 od 1985 do 2025, publikują Japońska Agencja Badań Kosmicznych i Zenodo. Ta płyta to zasięg v3 z 2020 roku, nie ten późniejszy szereg.',
     howToRead:
       'Ciemniejsza zieleń to większy udział pikseli namorzynu w 2020 roku. To las pływowy klasyfikatora GMW, nie rafa, nie solnisko i nie status ochrony. Nie mieszaj tego zasięgu z sumami Hansena.',
     caveats:
       'Mapy namorzyn słabiej radzą sobie na mulistych krawędziach, stawach akwakultury i rzadkiej frędzli. Zmiana roczna to nie to samo co prawne wylesienie. Węgiel i gatunki to osobne produkty tej samej platformy. Dokładność zależy od kraju i zmętnienia. Nasadzenia odtworzeniowe mogą spóźniać się w klasyfikatorze. Alerty to przesiew, potem lokalny obraz.',
     licenseNote:
-      'Mapa to Global Mangrove Watch wersji 3, zasięg 2020 (CC BY 4.0; Bunting et al.). Późniejsze wersje GMW istnieją; ta płyta to v3 na rok 2020. Żywa platforma jest na globalmangrovewatch.org.',
+      'Mapa to Global Mangrove Watch wersji 3, zasięg 2020 (CC BY 4.0; Bunting i in.). Późniejsze wersje GMW istnieją; ta płyta to v3 na rok 2020. Żywa platforma jest na globalmangrovewatch.org.',
     imageAlt:
       'Mapa świata zasięgu namorzyn Global Mangrove Watch v3 w 2020 roku: ciemnozielona frędzla wzdłuż tropikalnych wybrzeży',
   },
   'primary-humid-tropical-forests': {
     title: 'Pierwotne wilgotne lasy tropikalne',
-    hook: 'Mapa laboratorium globalnej analizy lądu Uniwersytetu Maryland 30 m: zasięg pierwotnych wilgotnych lasów tropikalnych na 2001 (Turubanova et al.), baza pierwotności, nie roczne straty Hansena i nie reguły wielkości IFL.',
+    hook: 'Mapa laboratorium globalnej analizy lądu Uniwersytetu Maryland 30 m: zasięg pierwotnych wilgotnych lasów tropikalnych na 2001 (Turubanova i in.), baza pierwotności, nie roczne straty Hansena i nie reguły wielkości IFL.',
     description:
-      'Warstwa bazowa 2001. Laboratorium globalnej analizy lądu Uniwersytetu Maryland zmapowało pierwotny wilgotny las tropikalny w 30 m z Landsata: las, który nie został całkowicie wycięty w zapisie użytym do tej bazy. Kontynentalne GeoTIFF-y i kolekcja Earth Engine są publiczne. Metoda: Turubanova et al., Environmental Research Letters 2018 (DOI 10.1088/1748-9326/aacd1c). Tylko wilgotne tropiki.',
+      'Warstwa bazowa 2001. Laboratorium globalnej analizy lądu Uniwersytetu Maryland zmapowało pierwotny wilgotny las tropikalny w 30 m z Landsata: las, który nie został całkowicie wycięty w zapisie użytym do tej bazy. Kontynentalne GeoTIFF-y i kolekcja Earth Engine są publiczne. Metoda: Turubanova i in., Environmental Research Letters 2018 (DOI 10.1088/1748-9326/aacd1c). Tylko wilgotne tropiki.',
     howToRead:
       'Piksel 1 to pierwotny wilgotny las tropikalny na mapie 2001; 0 to inny ląd albo woda. Straty po 2001 zwykle czyta się z Hansen / Global Forest Watch. Sama warstwa 2001 nie jest mapą zasięgu 2025.',
     caveats:
       'Tylko wilgotne tropiki, nie pierwotny las borealny i nie las suchy. Las wtórny po wycięciu jest poza klasą pierwotną 2001. Błędy klasyfikacji bywają na krawędziach i w złożonej mozaice. Plantacje założone przed logiką bazy mogą mylić lokalny odczyt, czytaj noty laboratorium.',
     licenseNote:
-      'Warstwy są na stronie zbioru laboratorium i w katalogu Google Earth Engine. Podgląd to schemat Fix Planet pasa wilgotnych tropików, nie GeoTIFF 30 m. Cytuj Turubanova et al. 2018 i laboratorium globalnej analizy lądu Uniwersytetu Maryland.',
+      'Warstwy są na stronie zbioru laboratorium i w katalogu Google Earth Engine. Podgląd to schemat Fix Planet pasa wilgotnych tropików, nie GeoTIFF 30 m. Cytuj Turubanova i in. 2018 i laboratorium globalnej analizy lądu Uniwersytetu Maryland.',
     imageAlt:
       'Mapa świata z nasyconym zielonym pasem pierwotnego wilgotnego lasu tropikalnego w Amazonii, Kongu i Azji Południowo-Wschodniej na bazie 2001: nie las borealny i nie roczna utrata koron',
   },
   'forest-landscape-integrity': {
     title: 'Wskaźnik integralności krajobrazów leśnych (FLII)',
-    hook: 'Ciągła ocena integralności lasów Grantham et al. (~2019): antropogeniczna modyfikacja i łączność, nie sam Hansen i nie pokrycie WDPA.',
+    hook: 'Ciągła ocena integralności lasów Grantham i in. (~2019): antropogeniczna modyfikacja i łączność, nie sam Hansen i nie pokrycie WDPA.',
     description:
-      'Wskaźnik integralności krajobrazów leśnych (FLII) składa zasięg lasu, zmapowane presje człowieka, wnioskowane presje towarzyszące i utratę łączności w ciągłą ocenę 0-10 dla lasów świata (Grantham et al., Nature Communications 2020). Około 40% pozostałych lasów wpadło w ilustracyjne pasmo wysokiej integralności; tylko część tego pasma leży w obszarach chronionych.',
+      'Wskaźnik integralności krajobrazów leśnych (FLII) składa zasięg lasu, zmapowane presje człowieka, wnioskowane presje towarzyszące i utratę łączności w ciągłą ocenę 0-10 dla lasów świata (Grantham i in., Nature Communications 2020). Około 40% pozostałych lasów wpadło w ilustracyjne pasmo wysokiej integralności; tylko część tego pasma leży w obszarach chronionych.',
     howToRead:
       'Wysoki wynik to niższa modelowana antropogeniczna modyfikacja w skali krajobrazu, nie „nietknięte na zawsze” i nie gęstość węgla. Niski wynik może nadal być pod koroną. FLII to nie IFL i nie data utraty koron. Cięcia niska / średnia / wysoka są ilustracją; produktem jest wynik ciągły.',
     caveats:
       'FLII to indeks modelowy około 300 m, circa początek 2019, nie roczna aktualizacja 2025 w oryginalnym artykule. To nie zastępstwo ekologii terenowej ani mapa ziem rdzennych. Lokalne wagi mogą różnić się od globalnego domyślnego. Polowania i degradację podszytu częściowo wnioskuje się z dostępności.',
     licenseNote:
-      'Artykuł jest w Nature Communications. Rastry są na stronie pobierania Forest Landscape Integrity. Podgląd to schemat Fix Planet pasm integralności, nie raster autorów. Cytuj Grantham et al. 2020.',
+      'Artykuł jest w Nature Communications. Rastry są na stronie pobierania Forest Landscape Integrity. Podgląd to schemat Fix Planet pasm integralności, nie raster autorów. Cytuj Grantham i in. 2020.',
     imageAlt:
       'Mapa świata ze skalą integralności lasu: ciemnozielone odległe masywy, złoty środek i pomarańczowy silnie zmieniony las, nie data utraty koron',
   },

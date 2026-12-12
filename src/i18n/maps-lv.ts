@@ -258,17 +258,17 @@ export const lv: Record<string, MapCopy> = {
   },
   'mismanaged-plastic-waste': {
     title: 'Nekontrolēti plastmasas atkritumi',
-    cardMeta: 'Our World in Data, Meijer et al. 2021',
+    cardMeta: 'Our World in Data, Meijer u.c. 2021',
     hook: 'Plastmasa, kas nav pārstrādāta, sadedzināta vai hermētiski apglabāta: noplūdes risks upēs un piekrastē, ne pludmales atkritumu foto.',
     description:
-      'Nepareizi apsaimniekoti plastmasas atkritumi pēc Our World in Data (Meijer et al. 2021, teksts repozitorijā PubMed Central). Cits objekts nekā CO₂ un PM2.5.',
+      'Nepareizi apsaimniekoti plastmasas atkritumi pēc Our World in Data (Meijer u.c. 2021, teksts repozitorijā PubMed Central). Cits objekts nekā CO₂ un PM2.5.',
     whyOnShelf: 'Cits objekts nekā CO₂ un PM2.5. Tie ir atkritumi, ne emisijas un ne daļiņu masa.',
     howToRead:
       'Liela masa bieži saistīta ar iedzīvotājiem un vāju infrastruktūru, ne ar «valsts raksturu». Atvērt Our World in Data karti; priekšskatījums: Fix Planet pārskats.',
     caveats:
       'Liela masa bieži saistīta ar iedzīvotājiem un vāju infrastruktūru, ne ar «valsts raksturu». Ne pludmales atkritumu foto.',
     licenseNote:
-      'Priekšskats ir Fix Planet pārskats, ne okeāna plastmasas foto un ne Our World in Data oficiālais kadrs. Atribūcija: Our World in Data (CC BY) pēc Meijer et al. 2021; raksta teksts ir repozitorijā PubMed Central.',
+      'Priekšskats ir Fix Planet pārskats, ne okeāna plastmasas foto un ne Our World in Data oficiālais kadrs. Atribūcija: Our World in Data (CC BY) pēc Meijer u.c. 2021; raksta teksts ir repozitorijā PubMed Central.',
     imageAlt:
       'Fix Planet pārskats: nekontrolētu plastmasas atkritumu horoplēts, ne pludmales foto un ne Our World in Data eksports',
   },
@@ -499,7 +499,7 @@ export const lv: Record<string, MapCopy> = {
     title: 'Strīdīgās un atdalījušās teritorijas',
     hook: 'Poligoni, ko Natural Earth atzīmē kā atdalījušās vai strīdīgas, kartogrāfa darba kopa strīdīgai sauszemei, nevis tiesas spriedums un ne otrs pasaules valstu slānis.',
     description:
-      'Slānis „0. līmenis: atdalījušās un strīdīgas teritorijas”. Tā pati public domain ģimene kā valstu kartīte, bet cits objekts: strīdīgi / īpaši poligoni, ne parastā admin-0 aizpilde. Nelasīt kā valsts atzīšanu. IEZ paliek jūra; šeit sauszeme.',
+      'Slānis „0. līmenis: atdalījušās un strīdīgas teritorijas”. Tā pati sabiedriskā īpašuma ģimene kā valstu kartīte, bet cits objekts: strīdīgi / īpaši poligoni, ne parastā admin-0 aizpilde. Nelasīt kā valsts atzīšanu. IEZ paliek jūra; šeit sauszeme.',
     howToRead: 'Nelasīt kā valsts atzīšanu. IEZ paliek jūra; šeit sauszeme.',
     caveats:
       'Natural Earth atzīmē šos poligonus kā atdalījušās vai strīdīgas, lai karti vispār varētu uzzīmēt. Tas ir kartogrāfisks kodējums, ne valsts atzīšana un ne tiesas spriedums. Nesajauc šo slāni ar valstu kartīti kā otru admin-0 aizpildi.',
@@ -571,7 +571,7 @@ export const lv: Record<string, MapCopy> = {
     howToRead: 'Lasīt kā atlanta vispārinājumu, ne suverenitāti un ne «asinis».',
     caveats: 'Valodas nav tautas, un tautas nav valstis. Lasīt kā atlanta vispārinājumu, ne suverenitāti un ne «asinis».',
     licenseNote:
-      'Areālu poligoni no Glottography/asher2007world (CC BY 4.0), digitalizēti no Asher & Moseley un piesaistīti Glottocode; citējiet Ranacher et al., Scientific Data 2025. Priekšskats ir laukumu izlase no tradicionālajām / kontakta laika lapām, ne Glottolog saimju horoplēts un ne tautu skaitīšana.',
+      'Areālu poligoni no Glottography/asher2007world (CC BY 4.0), digitalizēti no Asher & Moseley un piesaistīti Glottocode; citējiet Ranacher u.c., Scientific Data 2025. Priekšskats ir laukumu izlase no tradicionālajām / kontakta laika lapām, ne Glottolog saimju horoplēts un ne tautu skaitīšana.',
     imageAlt:
       'Valodu areālu poligonu izlase, digitalizēta no Asher & Moseley atlanta un piesaistīta Glottocode, laukumi, ne Glottolog punkti un ne tautu skaitīšana',
   },
@@ -600,7 +600,7 @@ export const lv: Record<string, MapCopy> = {
     caveats:
       'Daudziem baseiniem vērtējuma nav: pelēks ir iztrūkums, ne „ūdens nav”. Tas ir modelis, ne WHYMAP karte un ne Starptautiskā gruntsūdeņu resursu novērtēšanas centra sistēma GGIS.',
     licenseNote:
-      'Aqueduct 4.0 ir CC BY 4.0 (Pasaules resursu institūts). Karte ir bāzes gruntsūdens līmeņa pazemināšanās vērtējums. Citējiet Kuzma et al. 2023. Šī nav WHYMAP karte.',
+      'Aqueduct 4.0 ir CC BY 4.0 (Pasaules resursu institūts). Karte ir bāzes gruntsūdens līmeņa pazemināšanās vērtējums. Citējiet Kuzma u.c. 2023. Šī nav WHYMAP karte.',
     imageAlt:
       'Pasaules karte ar Aqueduct 4.0 gruntsūdens līmeņa pazemināšanās vērtējumiem: tumšāk tur, kur modelis rāda kritumu, pelēki tur, kur vērtējuma nav',
   },
@@ -614,7 +614,7 @@ export const lv: Record<string, MapCopy> = {
     caveats:
       'Ne mitrāju karte (GLWD) un ne ūdens kvalitāte. Tilpums un dziļums lielākajai daļai ir modeļa aplēses.',
     licenseNote:
-      'Priekšskats ir Fix Planet pārskats par zināmiem ezeru apvidiem, ne HydroSHEDS produkta figūra un ne otra baseinu aizpilde. Lejupielāde ir HydroLAKES lapā. Citējiet Messager et al. 2016.',
+      'Priekšskats ir Fix Planet pārskats par zināmiem ezeru apvidiem, ne HydroSHEDS produkta figūra un ne otra baseinu aizpilde. Lejupielāde ir HydroLAKES lapā. Citējiet Messager u.c. 2016.',
     imageAlt:
       'Pasaules karte ar tumši ziliem ezeru un ūdenskrātuvju punktiem zināmos ezeru apvidos, krastu inventārs, ne upju baseini',
   },
@@ -627,7 +627,7 @@ export const lv: Record<string, MapCopy> = {
     howToRead: 'Ne Ramsar saraksts un ne ūdens stress.',
     caveats: 'Ne Ramsar saraksts un ne ūdens stress. HydroLAKES paliek krastu inventārs.',
     licenseNote:
-      'Priekšskats ir Fix Planet pārskats par iekšzemes ūdeņu klasēm (atklāts ūdens, purvs, kūdra, periodisks ūdens), ne HydroSHEDS produkta figūra un ne otrs HydroLAKES krastu slānis. GLWD v2 ir CC BY 4.0 (citējiet Lehner et al. 2025). Produkta lapa ir HydroSHEDS.',
+      'Priekšskats ir Fix Planet pārskats par iekšzemes ūdeņu klasēm (atklāts ūdens, purvs, kūdra, periodisks ūdens), ne HydroSHEDS produkta figūra un ne otrs HydroLAKES krastu slānis. GLWD v2 ir CC BY 4.0 (citējiet Lehner u.c. 2025). Produkta lapa ir HydroSHEDS.',
     imageAlt:
       'Pasaules karte ar tirkīza atklātu ūdeni, zaļiem purviem, brūnu kūdru un zeltainu periodisku ūdeni, mitrāju klases, ne ezeru krasti',
   },
@@ -642,7 +642,7 @@ export const lv: Record<string, MapCopy> = {
     caveats:
       'Vērtējums ir modelis. Tā nav applūšanas dziļuma karte un ne ūdens stresa vērtējums. Dziļuma kartes un piekrastes risks paliek Aqueduct Floods.',
     licenseNote:
-      'Aqueduct 4.0 ir CC BY 4.0 (Pasaules resursu institūts). Karte ir bāzes upju plūdu riska vērtējums, ne Aqueduct Floods dziļuma rastrs un ne ūdens stresa vērtējums. Citējiet Kuzma et al. 2023.',
+      'Aqueduct 4.0 ir CC BY 4.0 (Pasaules resursu institūts). Karte ir bāzes upju plūdu riska vērtējums, ne Aqueduct Floods dziļuma rastrs un ne ūdens stresa vērtējums. Citējiet Kuzma u.c. 2023.',
     imageAlt:
       'Pasaules karte ar Aqueduct 4.0 upju plūdu riska vērtējumiem: tumšāk tur, kur vērtējums ir augstāks',
   },
@@ -650,13 +650,13 @@ export const lv: Record<string, MapCopy> = {
     title: 'Neskartie meža ainavu kompleksi (IFL)',
     hook: 'Neskartie meža ainavu kompleksi 2020. gadā: IFL komandas savvaļas meža mozaīka, nevis Hansen ikgadējie pikseļi un nevis parku robežas.',
     description:
-      'Neskartie meža ainavu kompleksi (IFL) ir lielas meža mozaīkas bez konstatētas rūpnieciskas infrastruktūras. Šī plate ir 2020. gada izplatība no IFL komandas (Merilendas Universitātes Globālās zemes analīzes laboratorija un partneri), CC BY 4.0. Tā pati komanda publicē arī 2000., 2013., 2016. un 2025. gadu. Metode: Potapov et al., Science Advances 2017.',
+      'Neskartie meža ainavu kompleksi (IFL) ir lielas meža mozaīkas bez konstatētas rūpnieciskas infrastruktūras. Šī plate ir 2020. gada izplatība no IFL komandas (Merilendas Universitātes Globālās zemes analīzes laboratorija un partneri), CC BY 4.0. Tā pati komanda publicē arī 2000., 2013., 2016. un 2025. gadu. Metode: Potapov u.c., Science Advances 2017.',
     howToRead:
       'Zaļš laukums ir IFL poligons 2020. gada slānī, ne plantācija un ne parka robeža. Starpība starp publicētajiem gadiem ir fragmentācija vai rūpnieciska ielaušanās; tā var atšķirties no Hansen vainagu zuduma kopsummām.',
     caveats:
       'IFL ir minimāla izmēra savvaļas klase (apmēram 500 km² mozaīka bez konstatētas rūpnieciskas infrastruktūras), ne visi primārie meži un ne oglekļa krājums. Mežs var būt primārs un tomēr neiekļūt IFL, ja to sašķeļ ceļi vai izcirtumi. Robežas pārvietojas starp atjauninājumu gadiem. Sīku vai vainaga apakšēju izmantošanu satelīts var nepamanīt.',
     licenseNote:
-      'Karte ir Intact Forest Landscapes 2020. gada izplatība (IFL Mapping Team, CC BY 4.0). Vēlāki atjauninājumi sniedzas līdz 2025. gadam; šī plate ir 2020. gada slānis. Citējiet IFL komandu un Potapov et al. 2017. Faili ir intactforests.org un Zenodo.',
+      'Karte ir Intact Forest Landscapes 2020. gada izplatība (IFL Mapping Team, CC BY 4.0). Vēlāki atjauninājumi sniedzas līdz 2025. gadam; šī plate ir 2020. gada slānis. Citējiet IFL komandu un Potapov u.c. 2017. Faili ir intactforests.org un Zenodo.',
     imageAlt:
       'Tumša pasaules karte ar spilgti zaļiem savvaļas meža blokiem Amazōnijā, Kongo baseinā, boreālajā Kanādā un Sibīrijā un Jaungvinejā, neskartas ainavas, ne ikgadējie vainagu zuduma pikseļi',
   },
@@ -664,41 +664,41 @@ export const lv: Record<string, MapCopy> = {
     title: 'Mangrovju platība',
     hook: 'Global Mangrove Watch, 3. versija, 2020. gada platība: paisuma mežs, nevis iekšzemes Hansen un nevis WDPA parki.',
     description:
-      'Karte ir Global Mangrove Watch 3. versijas 2020. gada izplatība: mangrovju pikseļu daļa uz 0,02° režģa (Bunting et al., CC BY 4.0). Vēlākās versijas, tostarp v4.1 gada rinda no 1985. līdz 2025. gadam, publicē Japānas Aerokosmosa izpētes aģentūra un Zenodo. Šī plate ir 2020. gada v3 izplatība, ne šī vēlākā rinda.',
+      'Karte ir Global Mangrove Watch 3. versijas 2020. gada izplatība: mangrovju pikseļu daļa uz 0,02° režģa (Bunting u.c., CC BY 4.0). Vēlākās versijas, tostarp v4.1 gada rinda no 1985. līdz 2025. gadam, publicē Japānas Aerokosmosa izpētes aģentūra un Zenodo. Šī plate ir 2020. gada v3 izplatība, ne šī vēlākā rinda.',
     howToRead:
       'Tumšāks zaļš ir lielāka mangrovju pikseļu daļa 2020. gadā. Tas ir GMW klasifikatora paisuma mežs, ne koraļļu rifs, ne sāls purvs un ne aizsardzības statuss. Nejaukt šo platību ar Hansen kopsummām.',
     caveats:
       'Mangrovju kartes vājāk darbojas dubļainās malās, akvakultūras dīķos un retā apmalē. Ikgadējā izmaiņa nav tas pats, kas likumīga meža izciršana. Ogleklis un sugas ir atsevišķi produkti tajā pašā platformā. Precizitāte atšķiras pa valstīm un duļķainību. Atjaunošanas stādījumi klasifikatorā var kavēties. Brīdinājumi ir atlase, tad vietējais attēls.',
     licenseNote:
-      'Karte ir Global Mangrove Watch 3. versija, 2020. gada izplatība (CC BY 4.0; Bunting et al.). Vēlākas GMW versijas pastāv; šī plate ir v3 2020. gadam. Dzīvā platforma ir globalmangrovewatch.org.',
+      'Karte ir Global Mangrove Watch 3. versija, 2020. gada izplatība (CC BY 4.0; Bunting u.c.). Vēlākas GMW versijas pastāv; šī plate ir v3 2020. gadam. Dzīvā platforma ir globalmangrovewatch.org.',
     imageAlt:
       'Pasaules karte ar Global Mangrove Watch v3 mangrovju izplatību 2020. gadā: tumši zaļa apmale gar tropu piekrastēm',
   },
   'primary-humid-tropical-forests': {
     title: 'Primārie mitrie tropu meži',
-    hook: 'Merilendas Universitātes Globālās zemes analīzes laboratorijas 30 m karte: primāro mitro tropu mežu platība 2001. (Turubanova et al.): primaritātes bāze, nevis Hansen ikgadējie zudumi un nevis IFL izmēra noteikumi.',
+    hook: 'Merilendas Universitātes Globālās zemes analīzes laboratorijas 30 m karte: primāro mitro tropu mežu platība 2001. (Turubanova u.c.): primaritātes bāze, nevis Hansen ikgadējie zudumi un nevis IFL izmēra noteikumi.',
     description:
-      '2001. bāzes slānis. Merilendas Universitātes Globālās zemes analīzes laboratorija kartēja primāros mitros tropu mežus 30 m no Landsat: mežs, kas nebija pilnībā nocirsts ierakstā, ko izmantoja šai bāzei. Kontinentālie GeoTIFF un Earth Engine kolekcija ir publiski. Metode: Turubanova et al., Environmental Research Letters 2018 (DOI 10.1088/1748-9326/aacd1c). Tikai mitrie tropi.',
+      '2001. bāzes slānis. Merilendas Universitātes Globālās zemes analīzes laboratorija kartēja primāros mitros tropu mežus 30 m no Landsat: mežs, kas nebija pilnībā nocirsts ierakstā, ko izmantoja šai bāzei. Kontinentālie GeoTIFF un Earth Engine kolekcija ir publiski. Metode: Turubanova u.c., Environmental Research Letters 2018 (DOI 10.1088/1748-9326/aacd1c). Tikai mitrie tropi.',
     howToRead:
       'Pikselis 1 ir primārais mitrais tropu mežs 2001. kartē; 0 ir cita zeme vai ūdens. Zudumus pēc 2001. parasti lasa ar Hansen / Global Forest Watch. 2001. slānis pats nav 2025. platības karte.',
     caveats:
       'Tikai mitrie tropi, ne boreālais primārais mežs un ne sausais mežs. Sekundārais mežs pēc nociršanas ir ārpus 2001. primārās klases. Klasifikācijas kļūdas ir malās un sarežģītās mozaīkās. Plantācijas, kas ierīkotas pirms bāzes loģikas, var jaukt vietējo lasījumu: lasi laboratorijas piezīmes.',
     licenseNote:
-      'Slāņi ir laboratorijas datu kopas lapā un Google Earth Engine katalogā. Priekšskats ir Fix Planet mitro tropu joslas shēma, ne 30 m GeoTIFF. Citē Turubanova et al. 2018 un Merilendas Universitātes Globālās zemes analīzes laboratoriju.',
+      'Slāņi ir laboratorijas datu kopas lapā un Google Earth Engine katalogā. Priekšskats ir Fix Planet mitro tropu joslas shēma, ne 30 m GeoTIFF. Citē Turubanova u.c. 2018 un Merilendas Universitātes Globālās zemes analīzes laboratoriju.',
     imageAlt:
       'Pasaules karte ar piesātināti zaļu primāro mitro tropu mežu joslu Amazōnijā, Kongo un Dienvidaustrumāzijā 2001. bāzē, ne boreālais mežs un ne ikgadējais vainagu zudums',
   },
   'forest-landscape-integrity': {
     title: 'Meža ainavu integritātes indekss (FLII)',
-    hook: 'Grantham et al. nepārtrauktais mežu integritātes vērtējums (~2019): antropogēna modificēšana un savienojamība, nevis tikai Hansen un nevis WDPA pārklājums.',
+    hook: 'Grantham u.c. nepārtrauktais mežu integritātes vērtējums (~2019): antropogēna modificēšana un savienojamība, nevis tikai Hansen un nevis WDPA pārklājums.',
     description:
-      'Meža ainavu integritātes indekss (FLII) apvieno meža platību, kartētus cilvēka spiedienus, izsecinātus saistītos spiedienus un savienojamības zudumu nepārtrauktā 0-10 vērtējumā pasaules mežiem (Grantham et al., Nature Communications 2020). Aptuveni 40% atlikušo mežu iekrita autoru ilustratīvajā augstas integritātes joslā; tikai daļa no tās ir aizsargājamās teritorijās.',
+      'Meža ainavu integritātes indekss (FLII) apvieno meža platību, kartētus cilvēka spiedienus, izsecinātus saistītos spiedienus un savienojamības zudumu nepārtrauktā 0-10 vērtējumā pasaules mežiem (Grantham u.c., Nature Communications 2020). Aptuveni 40% atlikušo mežu iekrita autoru ilustratīvajā augstas integritātes joslā; tikai daļa no tās ir aizsargājamās teritorijās.',
     howToRead:
       'Augsts vērtējums nozīmē mazāku modelētu antropogēnu modificēšanu ainavas mērogā, ne „neskarts uz visiem laikiem” un ne oglekļa blīvumu. Zems vērtējums joprojām var būt zem vainaga. FLII nav IFL un nav vainagu zuduma datums. Zema / vidēja / augsta griezumi ir ilustrācija; produkts ir nepārtrauktais vērtējums.',
     caveats:
       'FLII ir modelēts indekss ap 300 m, aptuveni 2019. gada sākumā, ne 2025. gada ikgadējs atjauninājums oriģinālajā rakstā. Tas neaizstāj lauka ekoloģiju un nav pirmiedzīvotāju zemju karte. Vietējie svari var atšķirties no globālā noklusējuma. Medības un pameža degradāciju daļēji izsecina no pieejamības.',
     licenseNote:
-      'Raksts ir Nature Communications. Rastri ir Forest Landscape Integrity lejupielādes lapā. Priekšskats ir Fix Planet integritātes joslu shēma, ne autoru rastrs. Citē Grantham et al. 2020.',
+      'Raksts ir Nature Communications. Rastri ir Forest Landscape Integrity lejupielādes lapā. Priekšskats ir Fix Planet integritātes joslu shēma, ne autoru rastrs. Citē Grantham u.c. 2020.',
     imageAlt:
       'Pasaules karte ar meža integritātes skalu: tumši zaļi attāli masīvi, zelta vidus un oranžs stipri pārveidots mežs, ne vainagu zuduma datums',
   },

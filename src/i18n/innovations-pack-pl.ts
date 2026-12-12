@@ -214,7 +214,7 @@ export const packPl: Record<string, InnovationCopy> = {
     risks:
       'Modele wyuczone potrafią wymyślać grzeczne ekstremum albo łamać zachowanie bez więzów: dlatego 1.1 dodał granice. Nondeterminizm GPU znaczy, że oficjalnego przebiegu nie odtworzysz w domu bit w bit. Pogodowe SI nadal potrzebuje satelit.',
     sourcesNote:
-      'Link założyciela: esej VAST Data o AIFS 1.1. Liczby sprawności za Moldovan et al., GMD, 2026. ECMWF zastąpił 1.1 przez v2 w maju 2026.',
+      'Link założyciela: esej VAST Data o AIFS 1.1. Liczby sprawności za Moldovan i in., GMD, 2026. ECMWF zastąpił 1.1 przez v2 w maju 2026.',
   },
   'esa-biomass': {
     title: 'ESA Biomass',
@@ -278,7 +278,7 @@ export const packPl: Record<string, InnovationCopy> = {
     risks:
       'Dzisiejsze sensory widzą gęste agregacje w skali metrów. Rozproszony mikroplastik zostaje niewidoczny. Chmury i sobowtóry (piana, sargassum) trzeba odfiltrować. Z samego artykułu nie wynika globalna mapa operacyjna plastiku.',
     sourcesNote:
-      'Cózar et al., Nature Communications (2024); wiadomość JRC UE, 14 czerwca 2024; Copernicus Sentinel-2 (ESA). Pasma na Morzu Śródziemnym, nie globalna mapa operacyjna.',
+      'Cózar i in., Nature Communications (2024); wiadomość JRC UE, 14 czerwca 2024; Copernicus Sentinel-2 (ESA). Pasma na Morzu Śródziemnym, nie globalna mapa operacyjna.',
   },
   'encore-nature-risk': {
     title: 'ENCORE: narzędzie ryzyka dla przyrody',
@@ -321,7 +321,7 @@ export const packPl: Record<string, InnovationCopy> = {
     how: 'Szerokokątny spektrometr odtwarzał kolumnę metanu w wysokiej rozdzielczości natywnej. Inwersje atmosferyczne zamieniały te kolumny w emisje obszarowe (komórki około 4 km) i sumy basenów. Publiczne wydania obejmują ponad 221 scen w 45 regionach (około połowy światowego lądowego wydobycia ropy i gazu). Nauka misji trwa w literaturze, w tym analiza basenów w ACP 2026.',
     players: 'Globalne celowanie w duże baseny (Permian, Eagle Ford, San Joaquin, Azja Środkowa, Bliski Wschód i inne). Publiczne podsumowanie systemowe (luty 2026): zmierzony metan ropy i gazu około 50% wyższy niż inwentarze w stylu EDGAR / EPA w ocenionych basenach. Żaden zmierzony basen nie spełnił celu intensywności OGDC 0,2%.',
     risks: 'Anomalia na orbicie, potem utrata łączności 20 czerwca 2025 (awionika albo podsystem zasilania: przyczyna nie została jednoznacznie ustalona). Ta karta jest o misji 2024-2025 i o otwartych danych oraz nauce, nie o bieżącej codziennej globalnej obserwacji metanu. Naprawa miejsc wymaga naziemnego wykrywania wycieków. Intensywności i inwentarze rozchodzą się z wielu powodów. Jedna praca to nie wyrok sądu.',
-    sourcesNote: 'Strony MethaneSAT o starcie, widoku systemowym (luty 2026) i badaniu anomalii; Varon et al., Atmos. Chem. Phys. 26, 5961-5980 (2026). Jedna praca to nie wyrok sądu.',
+    sourcesNote: 'Strony MethaneSAT o starcie, widoku systemowym (luty 2026) i badaniu anomalii; Varon i in., Atmos. Chem. Phys. 26, 5961-5980 (2026). Jedna praca to nie wyrok sądu.',
   },
   'firesat': {
     title: 'FireSat: wczesne wykrywanie pożarów z kosmosu',
@@ -343,7 +343,7 @@ export const packPl: Record<string, InnovationCopy> = {
     how: 'Globalny hydrologiczny model uczenia maszynowego przewiduje przepływ i ryzyko powodzi. Trenowano i oceniano go na zlewniach z wodowskazami i bez nich (Nature, 20 marca 2024). Zasięg zweryfikowanych prognoz publicznych rozszerzono w listopadzie 2024 z około 80 do ponad 100 krajów (około 700 milionów ludzi, wcześniej około 460 milionów). Warstwy eksperckie dodają około 250 000 wirtualnych wodowskazów w około 150 krajach dla badaczy i partnerów.',
     players: 'Publiczny Flood Hub oraz partnerstwa z grupami pomocowymi (pilotaże wypłat wyprzedzających, o których piszą noty produktowe Google z 2025). To nie zamiennik krajowej służby ostrzegania przed powodzią.',
     risks: 'Najmocniejszy przy powodziach rzecznych z weryfikowalnymi wodowskazami. Powodzie błyskawiczne i miejskie zostają trudniejsze. Warstwy wirtualnych wodowskazów dla ekspertów to nie to samo co w pełni sprawdzone publiczne alerty wszędzie. Krajowe służby meteorologiczne i hydrologiczne pozostają autorytetem oficjalnych ostrzeżeń. Flood Hub to nie GraphCast, nie WeatherNext i nie AIFS. Umiejętność zależy od zlewni i gęstości danych. To wsparcie decyzji: przed twierdzeniem o ewakuacji trzeba potwierdzenia u lokalnych władz.',
-    sourcesNote: 'Nearing et al., Nature, 20 marca 2024; rozszerzenie zasięgu Google, 11 listopada 2024; Flood Hub; strona Google Research o powodziach. Oficjalne ostrzeżenia zostają przy służbach krajowych.',
+    sourcesNote: 'Nearing i in., Nature, 20 marca 2024; rozszerzenie zasięgu Google, 11 listopada 2024; Flood Hub; strona Google Research o powodziach. Oficjalne ostrzeżenia zostają przy służbach krajowych.',
   },
   'alphaearth-foundations': {
     title: 'AlphaEarth Foundations: embeddingi Ziemi',

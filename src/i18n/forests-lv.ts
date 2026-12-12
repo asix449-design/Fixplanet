@@ -75,7 +75,7 @@ export const lv: ForestsPage = {
   trendLead:
     'Ellis 12K grafiks rekonstruē antromus: savvaļas, kultūras un intensīvo zemi: no 10 000 p.m.ē. līdz 2017. Tas nav FAO hektāri. Pēc 2000. satelīta skaitļi ir ciešāki.',
   longViewCaption:
-    'Erle Ellis, Anthromes 12K DGG v1, pēc Ellis et al. 2021, PNAS. CC BY 2.0. Kartes seja ir ~2017; stabiņi ir garā rekonstrukcija. Savvaļas mežs sašaurinās; tīrumi, ganības un apdzīvotās vietas aug. Tīši rupji.',
+    'Erle Ellis, Anthromes 12K DGG v1, pēc Ellis u.c. 2021, PNAS. CC BY 2.0. Kartes seja ir ~2017; stabiņi ir garā rekonstrukcija. Savvaļas mežs sašaurinās; tīrumi, ganības un apdzīvotās vietas aug. Tīši rupji.',
   longViewAlt:
     'Pasaules antromu karte 2017. gadam virs stabiņu joslas ar savvaļas, kultūras un intensīvo zemi no 10 000 p.m.ē. līdz 2017',
   scenarioTitle: 'Ceļi, ne liktenis',
@@ -101,7 +101,7 @@ export const lv: ForestsPage = {
   works: {
     soy: {
       title: 'Amazones sojas moratorijs',
-      text: 'Pēc 2006. sojas ciršana Brazīlijas Amazonē recenzētajā ierakstā strauji krita (Gibbs et al. 2015, Science). Noplūde uz Serradu ir godīga atruna. Ražas pircēju noteikumi mainīja fronti. Tos var atcelt.',
+      text: 'Pēc 2006. sojas ciršana Brazīlijas Amazonē recenzētajā ierakstā strauji krita (Gibbs u.c. 2015, Science). Noplūde uz Serradu ir godīga atruna. Ražas pircēju noteikumi mainīja fronti. Tos var atcelt.',
     },
     indonesia: {
       title: 'Indonēzijas meža un kūdras noteikumi',

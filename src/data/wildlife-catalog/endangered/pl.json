@@ -244,13 +244,13 @@
       "commonName": "Salamander olbrzymi chiński",
       "hook": "Największy płaz: hodowany w dziesiątkach tysięcy, dzikie linie się załamują, i to nie jeden gatunek.",
       "imageAlt": "Salamander olbrzymi chiński pod wodą w zbiorniku zoo, szeroka płaska głowa i pomarszczona skóra",
-      "what": "Chińskie salamandry olbrzymie to największe żyjące płazy świata. Długo traktowano je jako jeden gatunek, Andrias davidianus. Genetyka pokazuje dziś kompleks: nazwane formy to A. davidianus, A. sligoi (salamander olbrzymi południowochiński), A. jiangxiensis i A. cheni plus dalsze nienazwane klady (Yan et al. 2018; Turvey i późniejsze przeglądy). Międzynarodowa Unia Ochrony Przyrody wciąż ocenia A. davidianus jako krytycznie zagrożonego; A. sligoi ma osobny wpis CR. Dzikie liczby nie są jedną uczciwą sumą.",
+      "what": "Chińskie salamandry olbrzymie to największe żyjące płazy świata. Długo traktowano je jako jeden gatunek, Andrias davidianus. Genetyka pokazuje dziś kompleks: nazwane formy to A. davidianus, A. sligoi (salamander olbrzymi południowochiński), A. jiangxiensis i A. cheni plus dalsze nienazwane klady (Yan i in. 2018; Turvey i późniejsze przeglądy). Międzynarodowa Unia Ochrony Przyrody wciąż ocenia A. davidianus jako krytycznie zagrożonego; A. sligoi ma osobny wpis CR. Dzikie liczby nie są jedną uczciwą sumą.",
       "range": "Górskie strumienie środkowych, południowych i wschodnich Chin, historycznie w dorzeczach Huang He, Jangcy i Perłowej. Stado hodowlane przenoszono daleko poza rodzime zlewnie.",
-      "story": "Boom hodowli na luksusowy stół od lat 2000. odessał dzikie zwierzęta na stado rozrodcze. Badanie 2013-16 na 97 prawdopodobnych stanowiskach znalazło salamandry tylko na czterech, i te mogły być uciekinierami z ferm (Turvey et al. 2018). Masowe wypuszczenia hodowlanych A. davidianus homogenizują dzikie pule genów. „Miliony na fermach” to nie dzika odbudowa.",
+      "story": "Boom hodowli na luksusowy stół od lat 2000. odessał dzikie zwierzęta na stado rozrodcze. Badanie 2013-16 na 97 prawdopodobnych stanowiskach znalazło salamandry tylko na czterech, i te mogły być uciekinierami z ferm (Turvey i in. 2018). Masowe wypuszczenia hodowlanych A. davidianus homogenizują dzikie pule genów. „Miliony na fermach” to nie dzika odbudowa.",
       "when": "Krytycznie zagrożony na wolności teraz. Taksonomia wciąż się dzieli.",
       "humanRole": "Rynki żywności i zarybianie złą linią: nadmierny połów plus zanieczyszczenie genetyczne.",
       "sources": [],
-      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Andrias davidianus, CR; A. sligoi, CR); Turvey et al. 2018; Yan et al. 2018; plan działania Londyńskiego Towarzystwa Zoologicznego dla chińskiego salamandra olbrzymiego."
+      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Andrias davidianus, CR; A. sligoi, CR); Turvey i in. 2018; Yan i in. 2018; plan działania Londyńskiego Towarzystwa Zoologicznego dla chińskiego salamandra olbrzymiego."
     },
     "addax": {
       "commonName": "Addaks",
@@ -289,13 +289,13 @@
       "commonName": "Gibon cao vit",
       "hook": "Jedna z najrzadszych wielkich małp: 74 zwierzęta w 11 rodzinach, nie starszy spis 120.",
       "imageAlt": "Zachowany holotyp gibona cao vit w słoju muzealnym, etykieta Hylobates nasutus",
-      "what": "Cao vit, czyli gibon czubaty wschodni, to śpiewająca małpa lasu wapiennego. Status na Czerwonej liście: krytycznie zagrożony. Badanie 2021 z odciskami głosowymi i termicznymi liczeniami z drona oszacowało 74 osobniki w 11 grupach rodzinnych na granicy wietnamsko-chińskiej (Wearn et al. 2024, Scientific Reports). Wcześniejsza triangulacja podwójnie liczyła grupy i publikowała ok. 120. Żywych zdjęć terenowych jest mało; zdjęcie karty to paryski holotyp.",
+      "what": "Cao vit, czyli gibon czubaty wschodni, to śpiewająca małpa lasu wapiennego. Status na Czerwonej liście: krytycznie zagrożony. Badanie 2021 z odciskami głosowymi i termicznymi liczeniami z drona oszacowało 74 osobniki w 11 grupach rodzinnych na granicy wietnamsko-chińskiej (Wearn i in. 2024, Scientific Reports). Wcześniejsza triangulacja podwójnie liczyła grupy i publikowała ok. 120. Żywych zdjęć terenowych jest mało; zdjęcie karty to paryski holotyp.",
       "range": "Jeden płat lasu krasowego poniżej 5000 hektarów, podzielony między Trung Khanh (Wietnam) i Bangliang (Chiny).",
       "story": "Polowania i wycinanie węgla drzewnego zbiły małpę do tego skrawka. Młode wciąż się rodzą. Las jest za mały na bezpieczną przyszłość bez przywróconych korytarzy. Gibon hajnański (Nomascus hainanus) to inny gatunek.",
       "when": "Krytycznie zagrożony teraz. Jeden las, dziesiątki zwierząt.",
       "humanRole": "Polowania i karczunek zostawiły jedną resztkę; trzymają ją patrole, nie pusta puszcza.",
       "sources": [],
-      "sourcesNote": "Wearn et al. 2024, Scientific Reports (74 w 11 grupach); Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Nomascus nasutus, CR)."
+      "sourcesNote": "Wearn i in. 2024, Scientific Reports (74 w 11 grupach); Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Nomascus nasutus, CR)."
     },
     "devils-hole-pupfish": {
       "commonName": "Karpieńczyk Devils Hole",
@@ -331,7 +331,7 @@
       "when": "Krytycznie zagrożony teraz.",
       "humanRole": "Międzynarodowy handel łuskami plus lokalne polowania na mięso.",
       "sources": [],
-      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Manis javanica, CR, 2019); syntezy handlu Challender et al.; konwencja waszyngtońska, załącznik I."
+      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Manis javanica, CR, 2019); syntezy handlu Challender i in.; konwencja waszyngtońska, załącznik I."
     },
     "philippine-pangolin": {
       "commonName": "Łuskowiec palawański",
@@ -343,7 +343,7 @@
       "when": "Krytycznie zagrożony teraz.",
       "humanRole": "Polowania i handel na małym zasięgu wyspowym.",
       "sources": [],
-      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Manis culionensis, CR, 2019); oceny Lagrada et al.; konwencja waszyngtońska, załącznik I."
+      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Manis culionensis, CR, 2019); oceny Lagrada i in.; konwencja waszyngtońska, załącznik I."
     },
     "indian-pangolin": {
       "commonName": "Łuskowiec indyjski",
@@ -379,7 +379,7 @@
       "when": "Krytycznie zagrożony teraz. Rzędu pięćdziesięciu zwierząt.",
       "humanRole": "Przemysłowe użycie małego, stałego żerowiska.",
       "sources": [],
-      "sourcesNote": "Ocena stada płetwala Rice’a Narodowej Służby Oceanicznej i Atmosferycznej Stanów Zjednoczonych (51, spisy 2017-18); Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Balaenoptera ricei, CR); opis Rosel et al. 2021."
+      "sourcesNote": "Ocena stada płetwala Rice’a Narodowej Służby Oceanicznej i Atmosferycznej Stanów Zjednoczonych (51, spisy 2017-18); Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Balaenoptera ricei, CR); opis Rosel i in. 2021."
     },
     "north-atlantic-right-whale": {
       "commonName": "Waleń biskajski",
