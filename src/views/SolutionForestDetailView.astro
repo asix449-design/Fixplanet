@@ -6,6 +6,7 @@ import {
   type ForestEncyclopedia,
 } from '../data/solutions-forests';
 import { getUi, localizePath, resolveLocale } from '../i18n';
+import { licenseCaption } from '../i18n/license-caption';
 import { forestDetailHeadings } from '../i18n/solutions-forests';
 
 interface Props {
@@ -94,12 +95,12 @@ const standard = Array.isArray(item.why) && Array.isArray(item.read);
                       {' '}
                       (
                       <a href={item.image.licenseUrl || item.image.sourceUrl} rel="noopener noreferrer">
-                        {item.image.license}
+                        {licenseCaption(item.image.license, locale)}
                       </a>
                       )
                     </>
                   ) : (
-                    <> ({item.image.license})</>
+                    <> ({licenseCaption(item.image.license, locale)})</>
                   )
                 }
               </p>

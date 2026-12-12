@@ -19,6 +19,7 @@ import {
   type MigrationShelf,
 } from '../data/migration';
 import { cartetikaRoundup } from '../data/human-map-links';
+import { licenseCaption } from '../i18n/license-caption';
 import {
   DISPLACEMENT_SOURCES_PATH,
   getDisplacementPage,
@@ -174,7 +175,7 @@ const pageDescription = activeShelf ? page.shelfLeads[activeShelf] : page.metaDe
                 height="810"
               />
               <figcaption>
-                {page.imageCredit}: {humanHeroImage.credit} ({humanHeroImage.license})
+                {page.imageCredit}: {humanHeroImage.credit} ({licenseCaption(humanHeroImage.license, locale)})
               </figcaption>
             </figure>
             <div class="wildlife-copy-card">

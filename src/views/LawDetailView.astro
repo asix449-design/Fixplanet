@@ -8,6 +8,7 @@ import {
   type LawEntry,
 } from '../data/law';
 import { getLawPage, getRelatedLaws, localizePath, resolveLocale } from '../i18n';
+import { licenseCaption } from '../i18n/license-caption';
 
 interface Props {
   item: LawEntry;
@@ -130,12 +131,12 @@ function linkedPlain(value: string): string {
                     {' '}
                     (
                     <a href={item.image.sourceUrl} rel="noopener noreferrer">
-                      {item.image.license}
+                      {licenseCaption(item.image.license, locale)}
                     </a>
                     )
                   </>
                 ) : (
-                  <> ({item.image.license})</>
+                  <> ({licenseCaption(item.image.license, locale)})</>
                 )}
               </>
             )

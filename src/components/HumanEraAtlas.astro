@@ -2,6 +2,7 @@
 import { humanEventPreviewSrc, type HumanEventId } from '../data/human-migration-events';
 import { localizePath, resolveLocale } from '../i18n';
 import type { HumanEventFrame } from '../i18n/migration';
+import { licenseCaption } from '../i18n/license-caption';
 
 interface Props {
   events: HumanEventFrame[];
@@ -62,7 +63,7 @@ const payload = events.map((event) => ({
   sourceShort: event.sourceShort,
   sourceOrg: event.sourceOrg,
   sourceUrl: event.sourceUrl,
-  license: event.license,
+  license: licenseCaption(event.license, locale),
   licenseUrl: event.licenseUrl,
   vintage: event.vintage,
   greatMigrationsLink: event.greatMigrationsLink === true,
@@ -248,7 +249,7 @@ const payload = events.map((event) => ({
       <a href={initial.sourceUrl} rel="noopener noreferrer">{initial.sourceUrl}</a>
       <br />
       {atlas.licenseLabel}:
-      <a href={initial.licenseUrl} rel="noopener noreferrer">{initial.license}</a>
+      <a href={initial.licenseUrl} rel="noopener noreferrer">{licenseCaption(initial.license, locale)}</a>
     </p>
     <p class="dispersal-sources dispersal-base-credit">{atlas.schematicCredit}</p>
   </div>
