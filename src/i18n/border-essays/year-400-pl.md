@@ -1,11 +1,11 @@
-Rok **400**. Rzymowi od założenia więcej niż tysiąc lat. Na mapie imperium wciąż od Brytanii do Egiptu. W życiu to już dwa kraje. Na Zachodzie cesarz Honoriusz, na Wschodzie: Arkadiusz. Obaj synowie Teodozjusza. Ojciec umarł w 395. i oddał państwo dwóm młodym dziedzicom.
+Rok 400. Rzymowi od założenia więcej niż tysiąc lat. Na mapie imperium wciąż od Brytanii do Egiptu. W życiu to już dwa kraje. Na Zachodzie cesarz Honoriusz, na Wschodzie: Arkadiusz. Obaj synowie Teodozjusza. Ojciec umarł w 395. i oddał państwo dwóm młodym dziedzicom.
 
 Od 380 roku chrześcijaństwo jest oficjalną religią. Pogańskie świątynie zamykają ukazami. Ktoś ze starych rodów jeszcze czci dawnych bogów w domu. Na placach to już nie główna wiara państwa.
 
 Goci mieszkają nie za granicą, lecz wewnątrz imperium: na Bałkanach i w rzymskiej armii. Do wzięcia Rzymu przez Alaryka zostało dziesięć lat.
 
 ### Zachodni Rzym
-Prawdziwa stolica już nie Rzym. Dwór siedzi w Mediolanie, wkrótce przeniesie się do Rawenny: tam bezpieczniej z powodu bagien. Honoriusz na tronie słaby. Krajem rządzi jego opiekun **Stylichon**, wódz z wandalskiego rodu. On ostatni wielki człowiek, który jeszcze utrzymuje Zachód.
+Prawdziwa stolica już nie Rzym. Dwór siedzi w Mediolanie, wkrótce przeniesie się do Rawenny: tam bezpieczniej z powodu bagien. Honoriusz na tronie słaby. Krajem rządzi jego opiekun Stylichon, wódz z wandalskiego rodu. On ostatni wielki człowiek, który jeszcze utrzymuje Zachód.
 
 Ren na razie liczy się za rzymską granicę. Zimą 406. po lodzie przekroczą go Wandalowie, Alanowie i Swebowie. Potem Galię zaczną szarpać na kawałki. W 400. to jeszcze przed nami.
 
@@ -13,7 +13,7 @@ Brytania formalnie w imperium, ale żołnierzy coraz częściej zabierają na ko
 
 Samo miasto Rzym bogate w kościoły i stare pałace. Senatorowie pamiętają wielkość. Armii nie zbierają. Chleba mniej niż sto lat wcześniej. Główny strach prosty i bliski: Goci.
 
-**Alaryk**, król Wizygotów, służył Rzymowi i nie dostał tego, co mu obiecano: ziemi, chleba, godnego miejsca. Wschodnie imperium stara się zepchnąć go na Zachód. Zachód nie wie, czym płacić. W 410. weźmie Rzym. W 400. nie jest już pogłoską ze stepu, lecz problemem politycznym.
+Alaryk, król Wizygotów, służył Rzymowi i nie dostał tego, co mu obiecano: ziemi, chleba, godnego miejsca. Wschodnie imperium stara się zepchnąć go na Zachód. Zachód nie wie, czym płacić. W 410. weźmie Rzym. W 400. nie jest już pogłoską ze stepu, lecz problemem politycznym.
 
 Afryka jeszcze spokojna i karmi Italię zbożem. Hiszpania i Galia na mapie jeszcze rzymskie.
 
@@ -25,7 +25,7 @@ Na wschodniej granicy Persowie groźni, jednak nie stoją co rok u bram.
 Tu częściej mówią po grecku niż po łacinie. Biskupi spierają się, jak poprawnie uczyć o Chrystusie. Z tych sporów wychodzą zesłania, uliczne bójki i przyszłe rozłamy Kościoła. Jan Złotousty w stolicy kłóci się z cesarskim dworem. Biskup wagą już niemal namiestnik.
 
 ### Persja
-Rządzą **Sasanidzi**. Dwór opiera się na zoroastryzmie i ciężkiej kawalerii. Państwo gęste, nie luźne. Z rzymskim Wschodem to handlują, to wojują. Żadna strona w 400. nie wali się.
+Rządzą Sasanidzi. Dwór opiera się na zoroastryzmie i ciężkiej kawalerii. Państwo gęste, nie luźne. Z rzymskim Wschodem to handlują, to wojują. Żadna strona w 400. nie wali się.
 
 Około tego czasu szach Jezdegerd I nawet stosunkowo łagodnie obchodzi się z chrześcijanami u siebie. Dla Persji to raczej wyjątek niż reguła.
 
@@ -37,7 +37,7 @@ Południe: dynastia Wschodnia Jin, stolica w Jiankangu, przyszłym Nankinie. Tam
 Jedwabny Szlak działa, gdy między miastami nie ma wojny.
 
 ### Indie i Afryka
-W Indiach wznosi się mocarstwo **Guptów**. Właśnie czas Ćandragupty II: złote monety, sanskryt, świątynie, handel. Póki Rzym na Zachodzie traci porządek, Indie wchodzą w swój spokojny i bogaty odcinek.
+W Indiach wznosi się mocarstwo Guptów. Właśnie czas Ćandragupty II: złote monety, sanskryt, świątynie, handel. Póki Rzym na Zachodzie traci porządek, Indie wchodzą w swój spokojny i bogaty odcinek.
 
 W Afryce Wschodniej silny Aksum. Już chrześcijański i trzyma Morze Czerwone: kość słoniowa, złoto, handel z Indiami i Śródziemnomorzem.
 

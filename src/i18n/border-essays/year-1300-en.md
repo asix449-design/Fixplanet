@@ -1,15 +1,15 @@
-Year **1300**. The pope declares a jubilee: come to Rome, we will remit sins. So many people that on the bridge they set up one-way traffic. On the surface the church is at the summit. In fact the king of France is already preparing a slap for it. The Mongol Empire is still huge, but no longer one whole. In a corner of Asia Minor a small bey named Osman bites the Byzantine edge. From that scrap will later grow an empire that will eat Constantinople.
+Year 1300. The pope declares a jubilee: come to Rome, we will remit sins. So many people that on the bridge they set up one-way traffic. On the surface the church is at the summit. In fact the king of France is already preparing a slap for it. The Mongol Empire is still huge, but no longer one whole. In a corner of Asia Minor a small bey named Osman bites the Byzantine edge. From that scrap will later grow an empire that will eat Constantinople.
 
 There is no plague yet. No printing. No America for Europe. The age of crusades has almost run out of breath: the Holy Land was lost already in 1291.
 
 ### Europe
-France under **Philip IV the Fair**. The king is handsome, the state is hard. He needs money for war with England and with Flanders, rich cloth towns that do not want to be merely a French cashbox. He taxes even the church. The pope rages.
+France under Philip IV the Fair. The king is handsome, the state is hard. He needs money for war with England and with Flanders, rich cloth towns that do not want to be merely a French cashbox. He taxes even the church. The pope rages.
 
 England. King Edward I, “Hammer of the Scots.” William Wallace has already been executed (1298). Scotland has not surrendered; Robert Bruce is still ahead. In 1300 the Swedes plant the fortress Landskrona at the mouth of the Neva, opposite the future Petersburg. The Novgorodians will later smoke them out.
 
 Italy is sliced into city-states. The Florentine florin is already counted in foreign lands, a rarity for money then. Dante has not finished the *Comedy* yet, but already lives in this politics of knives and exile. Sicily after the “Vespers” of 1282 is still an apple of discord between Anjou and Aragon.
 
-Pope **Boniface VIII** stages the first great jubilee year. Rome earns on pilgrims. The pope himself appears now in priest’s vestments, now almost as emperor: spiritual power, he says, is above royal. In three years Philip the Fair’s men will seize him at Anagni. Boniface will not survive the humiliation. Then the popes will long be dragged to Avignon. 1300 is a parade portrait of a power that has already cracked.
+Pope Boniface VIII stages the first great jubilee year. Rome earns on pilgrims. The pope himself appears now in priest’s vestments, now almost as emperor: spiritual power, he says, is above royal. In three years Philip the Fair’s men will seize him at Anagni. Boniface will not survive the humiliation. Then the popes will long be dragged to Avignon. 1300 is a parade portrait of a power that has already cracked.
 
 Germany: Holy Roman Empire without a firm hand. The Habsburgs are not yet what they will become.
 
@@ -18,13 +18,13 @@ On the Pyrenees their own kingdoms: Castile, Aragon, Portugal, and in the south 
 ### Byzantium and the Turks
 Constantinople the Greeks recovered already in 1261, driving out the Latin crusaders. The empire is a stump: the capital, scraps of Greece, western Asia Minor. No money. They hire whoever turns up.
 
-Around 1300 in Bithynia, not far from Nicaea and Nicomedia, rises the beylik of **Osman**. This is one of many Turkish appanages after the collapse of the Sultanate of Rum. Osman beats Byzantine detachments, settles on villages, does not yet storm the capital. In two years will be the battle of Bapheus. In a century and a half his descendants will take Constantinople. In 1300 it looks like a border gang, not like world history.
+Around 1300 in Bithynia, not far from Nicaea and Nicomedia, rises the beylik of Osman. This is one of many Turkish appanages after the collapse of the Sultanate of Rum. Osman beats Byzantine detachments, settles on villages, does not yet storm the capital. In two years will be the battle of Bapheus. In a century and a half his descendants will take Constantinople. In 1300 it looks like a border gang, not like world history.
 
 ### The Mongols
 Genghis Khan’s empire is formally still from Korea to the steppes by Rus, but it is already four big pieces:
 
-- in China: the **Yuan** dynasty, heirs of Kublai. Capital Dadu, the future Beijing. Chinese live under them, sit exams, seethe. To the expulsion of the Mongols and the Ming, 68 years;
-- in the steppe and over Rus: the **Golden Horde**;
+- in China: the Yuan dynasty, heirs of Kublai. Capital Dadu, the future Beijing. Chinese live under them, sit exams, seethe. To the expulsion of the Mongols and the Ming, 68 years;
+- in the steppe and over Rus: the Golden Horde;
 - in Iran: the Hulaguids, already weakening;
 - in the Chagatai ulus: its own mess.
 
@@ -35,9 +35,9 @@ In Rus princes ride to the Horde for yarlyks. In 1300 or 1301 they gather at Dmi
 Novgorod trades with the Hansa. Kiev has long not been the capital.
 
 ### Asia further
-**India.** The Delhi Sultanate. Muslim sultans hold the north; the south is still its own. Mongols were beaten back from Delhi quite recently.
+India. The Delhi Sultanate. Muslim sultans hold the north; the south is still its own. Mongols were beaten back from Delhi quite recently.
 
-**Japan.** Kamakura shogunate. Japan beat off the Mongol fleets of 1274 and 1281: helped by the “divine wind,” the typhoon. To a new turmoil not far.
+Japan. Kamakura shogunate. Japan beat off the Mongol fleets of 1274 and 1281: helped by the “divine wind,” the typhoon. To a new turmoil not far.
 
 Southeast Asia: on Java Majapahit rises. The Mongol landing there in the 1290s ended in disgrace.
 

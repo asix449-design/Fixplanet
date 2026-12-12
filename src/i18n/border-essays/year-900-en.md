@@ -1,12 +1,12 @@
-Year **900**: the Viking Age is not over yet, but the great empires are crumbling. The Carolingians are already gone as a unity. The Tang are living out their last years. The caliphate in Baghdad rules more in name. On the fringes new forces gather: Wessex, the Samanids, Oleg’s Rus, the Magyars.
+Year 900: the Viking Age is not over yet, but the great empires are crumbling. The Carolingians are already gone as a unity. The Tang are living out their last years. The caliphate in Baghdad rules more in name. On the fringes new forces gather: Wessex, the Samanids, Oleg’s Rus, the Magyars.
 
 ### Europe
-- **East Franks.** They proclaim seven-year-old Louis the Child king. Archbishops and dukes rule. Charlemagne’s empire after Verdun (843): three pieces, all weak. Magyars already fly on raids across Germany and Italy: light cavalry, tribute, fires. Venice in June beats them off at the Rialto.
-- **West Franks** are in civil strife too. Flanders arranges political murders. Rollo and Normandy (911) are almost here: the Normans already sit in the lower Seine.
-- **England.** Alfred the Great died in 899. On 8 June at Kingston they crown his son: **Edward the Elder**. The Danelaw is still Danish. Ahead lies the reconquest of Mercia and the east together with his sister Æthelflæd. There is no single England yet, but the vector is already clear.
-- **The North.** Around this time Harald Fairhair is counted the first king of all Norway (after Hafrsfjord). Iceland is being settled. Greenland is about to be “noticed” (Gunnbjörn around 900).
-- **Italy.** The papacy enters the stretch of “pornocracy.” Lombard principalities of the south live on their own. Muslims have almost finished taking Sicily (902).
-- **Rus.** Oleg in Kiev (from 882). The state already exists; the route “from the Varangians to the Greeks” works. The great campaign on Tsargrad: in 907.
+- East Franks. They proclaim seven-year-old Louis the Child king. Archbishops and dukes rule. Charlemagne’s empire after Verdun (843): three pieces, all weak. Magyars already fly on raids across Germany and Italy: light cavalry, tribute, fires. Venice in June beats them off at the Rialto.
+- West Franks are in civil strife too. Flanders arranges political murders. Rollo and Normandy (911) are almost here: the Normans already sit in the lower Seine.
+- England. Alfred the Great died in 899. On 8 June at Kingston they crown his son: Edward the Elder. The Danelaw is still Danish. Ahead lies the reconquest of Mercia and the east together with his sister Æthelflæd. There is no single England yet, but the vector is already clear.
+- The North. Around this time Harald Fairhair is counted the first king of all Norway (after Hafrsfjord). Iceland is being settled. Greenland is about to be “noticed” (Gunnbjörn around 900).
+- Italy. The papacy enters the stretch of “pornocracy.” Lombard principalities of the south live on their own. Muslims have almost finished taking Sicily (902).
+- Rus. Oleg in Kiev (from 882). The state already exists; the route “from the Varangians to the Greeks” works. The great campaign on Tsargrad: in 907.
 
 ### Byzantium
 - Emperor Leo VI the Wise. Macedonian dynasty. The empire has come alive after the nightmare of the seventh century: presses the Arabs in Cilicia, fights for Sicily and southern Italy, bargains with Simeon’s Bulgars. Constantinople is rich and learned again.
@@ -18,13 +18,13 @@ Year **900**: the Viking Age is not over yet, but the great empires are crumblin
 - Córdoba: a separate Umayyad emirate, on the road to a caliphate. Egypt is still Tulunid; soon Baghdad will temporarily take it back.
 
 ### Asia
-**China**  
+China  
 - The Tang are dying. The emperor is a puppet; the country is run by jiedushi; the capital is yanked this way and that. In seven years Zhu Wen will overthrow the Tang, the Five Dynasties and Ten Kingdoms begin. In the north the Khitans rise (soon the Liao empire).
 
-**Korea**  
+Korea  
 - Silla is crumbling. Around 900 Gyeon Hwon founds Later Baekje. Ahead: the Three Kingdoms again, then Goryeo.
 
-**Japan**  
+Japan  
 - Heian in full bloom. The Fujiwara already overshadow the throne. In 901 they will exile Sugawara no Michizane.
 
 ### The Americas

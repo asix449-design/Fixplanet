@@ -1,19 +1,19 @@
-The **2nd century**: roughly the years from 101 to 200. For Rome it looks like a "golden age" and the start of illness inside. For China: a century when great Han still stands at first, and by the end is already cracking. Christ was crucified in the previous century. Christians are still few; sometimes tolerated, sometimes executed; there is no great church empire. Nobody yet reckons an era "from the Nativity."
+The 2nd century: roughly the years from 101 to 200. For Rome it looks like a "golden age" and the start of illness inside. For China: a century when great Han still stands at first, and by the end is already cracking. Christ was crucified in the previous century. Christians are still few; sometimes tolerated, sometimes executed; there is no great church empire. Nobody yet reckons an era "from the Nativity."
 
 If the 1st century was the age of Augustus and the destruction of the Jerusalem Temple, the 2nd is the age of emperors later called "good," and of a plague that will show the world is not elastic.
 
 ### Rome
 After Domitian the Senate exhaled. On the throne a line of men the textbook will later arrange in a row: Trajan, Hadrian, Antoninus Pius, Marcus Aurelius. Then: Commodus. With Commodus the fairy tale ends.
 
-**Trajan** (98-117): the last who seriously pushes the borders forward. Takes Dacia (today's Romania: gold, colonists, a bridge over the Danube). Then drives at Parthia, reaches the Persian Gulf. The empire at its maximum. The map is beautiful. Holding it is already hard.
+Trajan (98-117): the last who seriously pushes the borders forward. Takes Dacia (today's Romania: gold, colonists, a bridge over the Danube). Then drives at Parthia, reaches the Persian Gulf. The empire at its maximum. The map is beautiful. Holding it is already hard.
 
-**Hadrian** (117-138) understands this better. Gives back part of the eastern conquests, travels the provinces, builds a wall in Britain. Not "forward," but "close the perimeter." Soldier and official matter more to him than triumph.
+Hadrian (117-138) understands this better. Gives back part of the eastern conquests, travels the provinces, builds a wall in Britain. Not "forward," but "close the perimeter." Soldier and official matter more to him than triumph.
 
-**Antoninus Pius** (138-161), quiet: few wars, many courts and grain. Later Romans will remember this as the norm. It was not the norm. It was a pause.
+Antoninus Pius (138-161), quiet: few wars, many courts and grain. Later Romans will remember this as the norm. It was not the norm. It was a pause.
 
-**Marcus Aurelius** (161-180): an emperor with a notebook. Writes *Meditations* on campaign. On the Danube frontier Germans and Sarmatians push in waves. In the east, Parthia again. In the 165-180s the **Antonine Plague** walks the empire, most likely smallpox. Armies melt, cities empty, prices jump. The philosopher on the throne fights to death at Vindobona (Vienna).
+Marcus Aurelius (161-180): an emperor with a notebook. Writes *Meditations* on campaign. On the Danube frontier Germans and Sarmatians push in waves. In the east, Parthia again. In the 165-180s the Antonine Plague walks the empire, most likely smallpox. Armies melt, cities empty, prices jump. The philosopher on the throne fights to death at Vindobona (Vienna).
 
-His son **Commodus** (180-192) wants to be Hercules in the circus, not Marcus in the saddle. They kill him. Then a short nightmare: a year of several emperors, then Septimius Severus: a soldier from Africa. By 200 Rome is no longer "Senate and citizens." Rome is an army that chooses its master.
+His son Commodus (180-192) wants to be Hercules in the circus, not Marcus in the saddle. They kill him. Then a short nightmare: a year of several emperors, then Septimius Severus: a soldier from Africa. By 200 Rome is no longer "Senate and citizens." Rome is an army that chooses its master.
 
 Law, roads, baths, amphitheaters: all of it works. In the provinces they speak Latin and Greek. A man from Spain can become emperor. A man from Syria: a senator. That is the Roman focus of the 2nd century: the empire is wider than Italy. Italy is no longer the only center, only the vainest.
 
@@ -25,9 +25,9 @@ Parthia is still the main neighbor. Wars with Trajan and with Lucius Verus under
 The Kushan Empire at the junction of India, Central Asia, and the roads to China: the 2nd century is exactly its strength. Kanishka and his heirs. Buddhism rides these roads east. Gold of Roman coins turns up in Indian hoards: pepper, textiles, ivory go west.
 
 ### China
-The dynasty is **Eastern Han**. Court in Luoyang. On paper: continuation of the ancient empire. In practice eunuchs, empresses' clans, generals.
+The dynasty is Eastern Han. Court in Luoyang. On paper: continuation of the ancient empire. In practice eunuchs, empresses' clans, generals.
 
-Until 184 you can still pretend the center holds the Middle Kingdom. In 184: the **Yellow Turban** rebellion. Religion, hunger, "Heaven has withdrawn from Han." The empire will not be eaten formally at once, but the spine is broken. By 200 the country is already in the hands of field commanders. Soon the "Three Kingdoms": Wei, Shu, Wu. The novel about it will be written a thousand years later. The blood is now.
+Until 184 you can still pretend the center holds the Middle Kingdom. In 184: the Yellow Turban rebellion. Religion, hunger, "Heaven has withdrawn from Han." The empire will not be eaten formally at once, but the spine is broken. By 200 the country is already in the hands of field commanders. Soon the "Three Kingdoms": Wei, Shu, Wu. The novel about it will be written a thousand years later. The blood is now.
 
 To the north, the steppe. The Xiongnu are no longer the force they were under Western Han, but the border is alive. Silk still goes west. Paper and ink: Chinese everyday life, not a marvel.
 

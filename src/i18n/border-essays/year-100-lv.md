@@ -1,19 +1,19 @@
-**II gadsimts**: gadi aptuveni no 101. līdz 200. Romai tas izskatās pēc „zelta laikmeta” un slimības sākuma iekšā. Ķīnai: gadsimts, kad lielie Haņi vispirms vēl stāv, bet līdz beigām jau plīst. Kristu piesita iepriekšējā gadsimtā. Kristiešu pagaidām maz, tos nu pacieš, nu sodī, lielas baznīcas impērijas nav. Ēru „no Ziemassvētkiem” joprojām neviens neveic.
+II gadsimts: gadi aptuveni no 101. līdz 200. Romai tas izskatās pēc „zelta laikmeta” un slimības sākuma iekšā. Ķīnai: gadsimts, kad lielie Haņi vispirms vēl stāv, bet līdz beigām jau plīst. Kristu piesita iepriekšējā gadsimtā. Kristiešu pagaidām maz, tos nu pacieš, nu sodī, lielas baznīcas impērijas nav. Ēru „no Ziemassvētkiem” joprojām neviens neveic.
 
 Ja I gadsimts bija Augusta un Jeruzalemes tempļa iznīcināšanas gadsimts, tad II: imperatoru gadsimts, kurus pēc tam sauks par „labajiem”, un mēra, kas parādīs, ka pasaule nav gumijas.
 
 ### Roma
 Pēc Domiciana senāts izelpoja. Tronī rinda cilvēku, kurus mācību grāmata pēc tam sakārtos rindā: Trajāns, Adriāns, Antonīns Pijs, Marks Aurēlijs. Tad: Komods. Pie Komoda pasaka beidzas.
 
-**Trajāns** (98-117): pēdējais, kas nopietni bīda robežas uz priekšu. Ņem Dakiju (mūsdienu Rumānija: zelts, kolonisti, tilts pāri Donavai). Tad spiežas uz Partiju, sasniedz Persijas līci. Impērija maksimumā. Karte skaista. Noturēt to jau grūti.
+Trajāns (98-117): pēdējais, kas nopietni bīda robežas uz priekšu. Ņem Dakiju (mūsdienu Rumānija: zelts, kolonisti, tilts pāri Donavai). Tad spiežas uz Partiju, sasniedz Persijas līci. Impērija maksimumā. Karte skaista. Noturēt to jau grūti.
 
-**Adriāns** (117-138) to saprot labāk. Atdod daļu austrumu iekarojumu, braukā pa provincēm, būvē mūri Britānijā. Ne „uz priekšu”, bet „aizvērt perimetru”. Karavīrs un ierēdnis viņam svarīgāki par triumfu.
+Adriāns (117-138) to saprot labāk. Atdod daļu austrumu iekarojumu, braukā pa provincēm, būvē mūri Britānijā. Ne „uz priekšu”, bet „aizvērt perimetru”. Karavīrs un ierēdnis viņam svarīgāki par triumfu.
 
-**Antonīns Pijs** (138-161), kluss: maz karu, daudz tiesu un graudu. Vēlākie romieši to atcerēsies kā normu. Norma tas nebija. Tā bija pauze.
+Antonīns Pijs (138-161), kluss: maz karu, daudz tiesu un graudu. Vēlākie romieši to atcerēsies kā normu. Norma tas nebija. Tā bija pauze.
 
-**Marks Aurēlijs** (161-180): imperators ar piezīmju blociņu. Raksta „Pašam ar sevi” karagājienos. Uz Donavas robežas ģermāņi un sarmati spiež viļņos. Austrumos atkal Partija. 165.-180. gados pa impēriju staigā **Antonīnu mēris**, visticamāk bakas. Karaspēks kūst, pilsētas tukšojas, cenas lec. Filozofs tronī karo līdz nāvei Vindobonā (Vīnē).
+Marks Aurēlijs (161-180): imperators ar piezīmju blociņu. Raksta „Pašam ar sevi” karagājienos. Uz Donavas robežas ģermāņi un sarmati spiež viļņos. Austrumos atkal Partija. 165.-180. gados pa impēriju staigā Antonīnu mēris, visticamāk bakas. Karaspēks kūst, pilsētas tukšojas, cenas lec. Filozofs tronī karo līdz nāvei Vindobonā (Vīnē).
 
-Dēls **Komods** (180-192) grib būt Herakls cirkā, ne Marks seglos. Viņu nogalina. Tālāk īss murgs: gads ar vairākiem imperatoriem, tad Septīmijs Sevērs: karavīrs no Āfrikas. Līdz 200. gadam Roma vairs nav „senāts un pilsoņi”. Roma: armija, kas izvēlas saimnieku.
+Dēls Komods (180-192) grib būt Herakls cirkā, ne Marks seglos. Viņu nogalina. Tālāk īss murgs: gads ar vairākiem imperatoriem, tad Septīmijs Sevērs: karavīrs no Āfrikas. Līdz 200. gadam Roma vairs nav „senāts un pilsoņi”. Roma: armija, kas izvēlas saimnieku.
 
 Tiesības, ceļi, pirtis, amfiteātri: tas viss strādā. Provincēs runā latīniski un grieķiski. Cilvēks no Spānijas var kļūt par imperatoru. Cilvēks no Sīrijas: par senatoru. Tas arī ir II gadsimta romiešu fokuss: impērija plašāka par Itāliju. Itālija vairs nav vienīgais centrs, tikai vistiesīgākais.
 
@@ -25,9 +25,9 @@ Partija joprojām galvenā kaimiņiene. Kari ar Trajānu un ar Lūciju Veru pie 
 Kušānu impērija Indijas, Vidusāzijas un ceļu uz Ķīnu krustpunktā, tieši II gadsimts ir tās spēks. Kaniška un mantinieki. Budisms brauc pa šiem ceļiem uz austrumiem. Romiešu monētu zeltu atroda indiskajos depozītos: pipari, audumi, ziloņkauls iet uz rietumiem.
 
 ### Ķīna
-Dinastija **Austrumu Haņi**. Galms Lojaņā. Uz papīra: senās impērijas turpinājums. Patiesībā einuhi, ķeizarienes klani, ģenerāļi.
+Dinastija Austrumu Haņi. Galms Lojaņā. Uz papīra: senās impērijas turpinājums. Patiesībā einuhi, ķeizarienes klani, ģenerāļi.
 
-Līdz 184. gadam vēl var izlikties, ka centrs tur Debesu valstību. 184. **Dzelteno lakatu** sacelšanās. Reliģija, bads, „debesis atteikušas Haņiem”. Impēriju formāli uzreiz neapēdīs, bet mugurkauls lauzts. Līdz 200. gadam zeme jau lauka komandieru rokās. Drīz „trīs valstības”: Vei, Šu, U. Romānu par to uzrakstīs pēc tūkstoš gadiem. Asinis: tagad.
+Līdz 184. gadam vēl var izlikties, ka centrs tur Debesu valstību. 184. Dzelteno lakatu sacelšanās. Reliģija, bads, „debesis atteikušas Haņiem”. Impēriju formāli uzreiz neapēdīs, bet mugurkauls lauzts. Līdz 200. gadam zeme jau lauka komandieru rokās. Drīz „trīs valstības”: Vei, Šu, U. Romānu par to uzrakstīs pēc tūkstoš gadiem. Asinis: tagad.
 
 Ziemeļos stepe. Sjunnu vairs nav tas spēks, kas Rietumu Haņu laikā, bet robeža dzīva. Zīds joprojām iet uz rietumiem. Papīrs un tuša: ķīniešu ikdiena, ne brīnums.
 

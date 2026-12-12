@@ -1,4 +1,4 @@
-Rok **1500**. Europa jeszcze myśli, że stoi w centrum świata. W rzeczywistości Portugalczycy już opłynęli Afrykę, Kolumb już natknął się na Amerykę i do śmierci był pewien, że to Azja. W tym roku jeszcze jedna flota idzie do Indii po pieprz, i po drodze «znajduje» Brazylię. W Moskwie Iwan III wyciska ziemie od Litwy. We Włoszech Francuzi i miejscowi książęta tną się o miasta. Reformacji jeszcze nie ma. Luter na razie mnich, nie ładunek wybuchowy.
+Rok 1500. Europa jeszcze myśli, że stoi w centrum świata. W rzeczywistości Portugalczycy już opłynęli Afrykę, Kolumb już natknął się na Amerykę i do śmierci był pewien, że to Azja. W tym roku jeszcze jedna flota idzie do Indii po pieprz, i po drodze «znajduje» Brazylię. W Moskwie Iwan III wyciska ziemie od Litwy. We Włoszech Francuzi i miejscowi książęta tną się o miasta. Reformacji jeszcze nie ma. Luter na razie mnich, nie ładunek wybuchowy.
 
 ### Europa
 To już nie całkiem średniowiecze i jeszcze nie ten «nowy wiek», który potem nazwą nowożytnością.
@@ -16,7 +16,7 @@ Drukują książki. Artystów we Włoszech już malują nie tylko świętych en 
 ### Morze: po co w ogóle Brazylia
 Portugalski król Manuel I już wie: Vasco da Gama w 1498 doszedł do Indii wokół Afryki. Przyprawy: to pieniądze, których nie trzeba oddawać Wenecjanom i arabskim pośrednikom.
 
-9 marca 1500 z Lizbony wychodzi druga wielka flota do Indii: 13 okrętów, około tysiąca dwustu ludzi, dowódca: **Pedro Álvares Cabral**, szlachcic, nie wielki żeglarz, za to swój. Z nim doświadczeni kapitanowie, w tym Bartolomeu Dias, ten, który pierwszy opłynął południe Afryki.
+9 marca 1500 z Lizbony wychodzi druga wielka flota do Indii: 13 okrętów, około tysiąca dwustu ludzi, dowódca: Pedro Álvares Cabral, szlachcic, nie wielki żeglarz, za to swój. Z nim doświadczeni kapitanowie, w tym Bartolomeu Dias, ten, który pierwszy opłynął południe Afryki.
 
 Żeby złapać właściwy wiatr, zabierają daleko na zachód w Atlantyku. 22 kwietnia widzą górę. To brzeg przyszłej Brazylii. Cabral decyduje: ziemia po portugalskiej stronie linii Tordesillas (Hiszpania i Portugalia wytyczyły ją w 1494: «wam zachód, nam wschód»). Stawia krzyż, pisze królowi, jeden okręt goni z powrotem z listem. Miejscowych spotykają, wymieniają dary. Potem flota idzie dalej do Afryki i Indii, jak planowano.
 
@@ -25,7 +25,7 @@ Hiszpanie w tym samym roku też grzebią przy tym brzegu: Pinzón jeszcze w styc
 W Indiach Cabralowi wyjdzie źle: w Kalikucie faktorię wytną, on odpowie ogniem po okrętach, odejdzie do innego księcia, załaduje pieprz i wróci niekompletnym składem. Schemat na lata naprzód: handel plus armata.
 
 ### Rosja
-Panujący: **Iwan III**, później nazwą go Wielkim. Już zebrał wokół Moskwy Twer, Nowogród, kupę księstw, przestał kłaniać się Ordzie. Dwugłowy orzeł na pieczęci, ceglany Kreml, żona kiedyś była bizantyńską księżniczką Zofią Paleolog, stąd nawyk czuć się «trzecim Rzymem», choć słowa te trochę później.
+Panujący: Iwan III, później nazwą go Wielkim. Już zebrał wokół Moskwy Twer, Nowogród, kupę księstw, przestał kłaniać się Ordzie. Dwugłowy orzeł na pieczęci, ceglany Kreml, żona kiedyś była bizantyńską księżniczką Zofią Paleolog, stąd nawyk czuć się «trzecim Rzymem», choć słowa te trochę później.
 
 W 1500 wojna z Wielkim Księstwem Litewskim. Przyczyna prosta: kilku książąt z pogranicza przechodzi do Iwana razem z miastami. Litwa uważa to za kradzież wasali. Iwan nie czeka i bije pierwszy.
 
@@ -34,17 +34,17 @@ W 1500 wojna z Wielkim Księstwem Litewskim. Przyczyna prosta: kilku książąt 
 Na południu sojusznik: chan krymski. Na północnym zachodzie wkrótce wlezie Inflanty. Kraj jeszcze nie imperium Piotra i nie «Rosja» na wszystkich mapach Europy, ale już nie zestaw dzielnic.
 
 ### Azja
-**Osmanowie.** Sułtan Bajazyd II. Turcy dobijają weneckie kawałki w Grecji, wojują na morzu. Konstantynopol już pół wieku turecki. Do Sulejmana Wspaniałego jeszcze pokolenie.
+Osmanowie. Sułtan Bajazyd II. Turcy dobijają weneckie kawałki w Grecji, wojują na morzu. Konstantynopol już pół wieku turecki. Do Sulejmana Wspaniałego jeszcze pokolenie.
 
-**Iran.** Za rok, w 1501, młody Ismail z rodu Safawidów weźmie Tebriz i zacznie szyickie imperium. W 1500 to się jeszcze przygotowuje: koczownicy, zakon, szczęście.
+Iran. Za rok, w 1501, młody Ismail z rodu Safawidów weźmie Tebriz i zacznie szyickie imperium. W 1500 to się jeszcze przygotowuje: koczownicy, zakon, szczęście.
 
 W Azji Środkowej uzbecki chan Muhammad Szajbani bierze Bucharę i Samarkandę. Spadkobiercy Timura słabną.
 
-**Indie.** Imperium Wielkich Mogołów jeszcze nie ma (Babur przyjdzie w 1526). Na północy sułtanat delhijski dogorywa. Na wybrzeżu Malabaru: książęta w rodzaju zamorina Kalikutu, przez których idzie pieprz. Portugalczycy dopiero się wklinowują.
+Indie. Imperium Wielkich Mogołów jeszcze nie ma (Babur przyjdzie w 1526). Na północy sułtanat delhijski dogorywa. Na wybrzeżu Malabaru: książęta w rodzaju zamorina Kalikutu, przez których idzie pieprz. Portugalczycy dopiero się wklinowują.
 
-**Chiny.** Dynastia Ming. Cesarz Hongzhi. Kraj bogaty, ogromny, do dalekich wypraw Zheng He już ostygł. Europie prawie niewidoczny, sobie wydaje się środkiem.
+Chiny. Dynastia Ming. Cesarz Hongzhi. Kraj bogaty, ogromny, do dalekich wypraw Zheng He już ostygł. Europie prawie niewidoczny, sobie wydaje się środkiem.
 
-**Japonia** w rozdrobnieniu, do zjednoczenia Tokugawy sto lat.
+Japonia w rozdrobnieniu, do zjednoczenia Tokugawy sto lat.
 
 ### Ameryka, na razie bez słowa «kolonia»
 Aztekowie w Meksyku na szczycie: Tenochtitlán, ogromne miasto na wodzie. Inkowie w Andach trzymają imperium od gór do brzegu. Ani jedni, ani drudzy nie wiedzą, że za dwadzieścia do trzydziestu lat przyjdą ludzie z końmi, ospą i żądzą złota. Cortés wyląduje w 1519. Na razie 1500 dla nich: zwykły rok wojen i daniny.

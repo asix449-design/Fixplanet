@@ -1,9 +1,9 @@
-**300.** gads. Romai gandrīz 1050 gadi no dibināšanas. Impērija vēl milzīga: no Britānijas līdz Ēģiptei, bet viens cilvēks to vairs nepārvalda. Jau gandrīz desmit gadus stāv **tetrarhijas** shēma: četri valdnieki vienai valstij. Persijā sēž Sasānīdi, ļaunāki par partiem. Ķīnā Dzjiņ dinastija tikko it kā apvienojusi zemi pēc trīs valstībām, un uzreiz sāk grauzt sevi no iekšpuses.
+300. gads. Romai gandrīz 1050 gadi no dibināšanas. Impērija vēl milzīga: no Britānijas līdz Ēģiptei, bet viens cilvēks to vairs nepārvalda. Jau gandrīz desmit gadus stāv tetrarhijas shēma: četri valdnieki vienai valstij. Persijā sēž Sasānīdi, ļaunāki par partiem. Ķīnā Dzjiņ dinastija tikko it kā apvienojusi zemi pēc trīs valstībām, un uzreiz sāk grauzt sevi no iekšpuses.
 
 Kristiešu jau daudz. Pēc trim gadiem Diokletiāns mēģinās viņus izdedzināt. Neizdosies.
 
 ### Roma
-Galvenais cilvēks: **Diokletiāns**. Ne senāta leģenda, bet karavīrs no Balkāniem. Viņš saprata vienkāršu lietu: III gadsimta impērija lūza, jo viens imperators nepaspēja uz visiem kariem. Risinājums: sagriezt varu.
+Galvenais cilvēks: Diokletiāns. Ne senāta leģenda, bet karavīrs no Balkāniem. Viņš saprata vienkāršu lietu: III gadsimta impērija lūza, jo viens imperators nepaspēja uz visiem kariem. Risinājums: sagriezt varu.
 
 Tetrarhija līdz 300. gadam jau strādā:
 - divi „augusti”: vecākie;
@@ -20,7 +20,7 @@ Kristietība. Vairs ne saujiņa katakombās. Ir baznīcas, bīskapi, savi strīd
 Blakus, nedaudz pēc 300., Armēnijā ķēniņš Trdats un Grigors Apgaismotājs padarīs kristietību par valsts reliģiju, agrāk nekā pati Roma.
 
 ### Persija
-**Sasānīdu** dinastija. Viņi sevi sauc par seno Ahemenīdu mantiniekiem, zoroastrisms: galma balsts. Romai tas ir nopietnāks ienaidnieks par Partiju: regulārāks, ideoloģiskāks, sit sāpīgāk.
+Sasānīdu dinastija. Viņi sevi sauc par seno Ahemenīdu mantiniekiem, zoroastrisms: galma balsts. Romai tas ir nopietnāks ienaidnieks par Partiju: regulārāks, ideoloģiskāks, sit sāpīgāk.
 
 Robeža Mezopotāmijā mūžīgi karsta. Romiešu gūstekņi būvē persiešu pilsētas. Persiešu gūstekņi: otrādi. Neizšķirts ar pārtraukumiem kaušanai.
 

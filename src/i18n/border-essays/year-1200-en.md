@@ -1,11 +1,11 @@
-Year **1200**. The pope in Rome is the strongest in a century: **Innocent III**. He is already thinking of a new crusade. In four years these crusaders, instead of Jerusalem, will take Christian Constantinople. At the other end of the steppe a man named Temüjin is not yet known to everyone as Genghis Khan. The kurultai that will make him “khan of khans” will be in 1206. In 1200 he has already gathered the Mongols into a fist and is looking at the neighbours.
+Year 1200. The pope in Rome is the strongest in a century: Innocent III. He is already thinking of a new crusade. In four years these crusaders, instead of Jerusalem, will take Christian Constantinople. At the other end of the steppe a man named Temüjin is not yet known to everyone as Genghis Khan. The kurultai that will make him “khan of khans” will be in 1206. In 1200 he has already gathered the Mongols into a fist and is looking at the neighbours.
 
 Europe is dense, Gothic, confident. To the Mongols in Rus: twenty-three years. To Magna Carta: fifteen.
 
 ### Europe
-France. King **Philip II Augustus**, a rare case: a king who actually gathers a kingdom. He squeezes Normandy and other pieces from the English (that will happen in the coming years; the conflict is already on). Paris grows. The university is no longer a circle but a force. They speak Latin, argue about Aristotle, who returned to Europe through Arabic translations.
+France. King Philip II Augustus, a rare case: a king who actually gathers a kingdom. He squeezes Normandy and other pieces from the English (that will happen in the coming years; the conflict is already on). Paris grows. The university is no longer a circle but a force. They speak Latin, argue about Aristotle, who returned to Europe through Arabic translations.
 
-England. On the throne since 1199 **John Lackland**, brother of Richard the Lionheart. Richard died of a wound a year ago. John will soon quarrel with everyone: barons, pope, France. In 1215 they will put Magna Carta under his nose. In 1200 he is simply a new king with a bad temper and a leaky treasury.
+England. On the throne since 1199 John Lackland, brother of Richard the Lionheart. Richard died of a wound a year ago. John will soon quarrel with everyone: barons, pope, France. In 1215 they will put Magna Carta under his nose. In 1200 he is simply a new king with a bad temper and a leaky treasury.
 
 Germany. An empire without a firm centre; the Hohenstaufen still hold on. On the Baltic Germans and Danes baptise and conquer pagan lands. The Sword Brothers in Livonia are already at work.
 
@@ -28,22 +28,22 @@ In Mongolia Temüjin has already beaten the main enemies among his own: Merkits,
 China to his north: the Jin empire, the Jurchens who once humiliated the Mongols. To the west: the Tanguts of Xi Xia. South of Jin: the Chinese Song empire, rich and vulnerable. In 1200 the map is still the old one. In twenty years it will be unrecognisable.
 
 ### Rus
-Kiev has long not been the only centre. Strongest of all in the northeast is the **Vladimir-Suzdal land**. In Vladimir, Vsevolod the Big Nest: the most powerful prince of Rus at this hour. Novgorod trades, the veche noise, invites and expels princes. Galicia-Volhynia looks to Hungary and Poland. Chernigov, Smolensk, Polotsk: their own thrones, their own quarrels.
+Kiev has long not been the only centre. Strongest of all in the northeast is the Vladimir-Suzdal land. In Vladimir, Vsevolod the Big Nest: the most powerful prince of Rus at this hour. Novgorod trades, the veche noise, invites and expels princes. Galicia-Volhynia looks to Hungary and Poland. Chernigov, Smolensk, Polotsk: their own thrones, their own quarrels.
 
 Cumans now father-in-law, now enemy. To the Kalka of 1223, where Russians and Cumans together will fall under the reconnaissance of Jebe and Subutai, still a generation. In 1200 the princes cut each other as usual. Batu’s invasion does not haunt their dreams.
 
 Orthodoxy their own, after the schism of 1054 with Rome. The pope is far. The steppe is close.
 
 ### Asia further
-**China** is cut in two. North: Jin. South, Song: canals, cities, paper, gunpowder, river fleets. The most advanced economy in the world. It does not know that the Mongols are learning to take cities.
+China is cut in two. North: Jin. South, Song: canals, cities, paper, gunpowder, river fleets. The most advanced economy in the world. It does not know that the Mongols are learning to take cities.
 
-**Japan.** Just now, in 1192, Minamoto no Yoritomo became shogun. The Kamakura shogunate: there is an emperor, a military house rules. Samurai are no longer just servants but a stratum.
+Japan. Just now, in 1192, Minamoto no Yoritomo became shogun. The Kamakura shogunate: there is an emperor, a military house rules. Samurai are no longer just servants but a stratum.
 
-**Near East.** After Saladin the Ayyubids divide Syria and Egypt. The Baghdad caliph still sits, but that is more shrine than power. To Hulagu and the burning of Baghdad, 58 years.
+Near East. After Saladin the Ayyubids divide Syria and Egypt. The Baghdad caliph still sits, but that is more shrine than power. To Hulagu and the burning of Baghdad, 58 years.
 
-**India.** In the north the Muslim Delhi Sultanate is only getting on its feet after the Ghurid campaigns. The south: its own Hindu kingdoms.
+India. In the north the Muslim Delhi Sultanate is only getting on its feet after the Ghurid campaigns. The south: its own Hindu kingdoms.
 
-**Cambodia.** Angkor still lives; the Khmer empire is huge, but no longer eternal.
+Cambodia. Angkor still lives; the Khmer empire is huge, but no longer eternal.
 
 ### Africa and the Americas
 Egypt: the centre of the Islamic world by money and grain. The Maghreb has its own dynasties. In the Sahel proto-states form, from which Mali will later come.

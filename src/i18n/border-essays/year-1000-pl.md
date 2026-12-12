@@ -1,11 +1,11 @@
-Rok **1000**. Dla mnicha w Reims to koniec tysiąclecia od Narodzenia. Wielu czeka końca świata, nie przychodzi. Dla Chin to po prostu kolejny rok dynastii Song. Dla Rusina w Kijowie: dwunasty rok po chrzcie. Dla Islandczyka na statku: rok, gdy można płynąć jeszcze dalej na zachód i zobaczyć nie Grenlandię, lecz inny brzeg.
+Rok 1000. Dla mnicha w Reims to koniec tysiąclecia od Narodzenia. Wielu czeka końca świata, nie przychodzi. Dla Chin to po prostu kolejny rok dynastii Song. Dla Rusina w Kijowie: dwunasty rok po chrzcie. Dla Islandczyka na statku: rok, gdy można płynąć jeszcze dalej na zachód i zobaczyć nie Grenlandię, lecz inny brzeg.
 
 Nie ma jednego „świata roku 1000”. Jest kilka wielkich światów, które już handlują i czasem się biją, ale gazety między nimi nie ma.
 
 ### Europa
-Święte Cesarstwo Rzymskie. Cesarz **Otton III**: młody, dziwny, chce wskrzesić Rzym Karola Wielkiego i starożytnych cezarów naraz. W marcu jedzie do Gniezna, do relikwii świętego Wojciecha. Tam spotkanie z polskim księciem **Bolesławem Chrobrym**: honory, dary, niemal królewski gest. Polska wchodzi do „rodziny” chrześcijańskich władców na serio. Potem Otton w Akwizgranie otwiera grób Karola, patrzy na martwego cesarza jak na wzór. Makabrycznie i bardzo po ówczesnemu.
+Święte Cesarstwo Rzymskie. Cesarz Otton III: młody, dziwny, chce wskrzesić Rzym Karola Wielkiego i starożytnych cezarów naraz. W marcu jedzie do Gniezna, do relikwii świętego Wojciecha. Tam spotkanie z polskim księciem Bolesławem Chrobrym: honory, dary, niemal królewski gest. Polska wchodzi do „rodziny” chrześcijańskich władców na serio. Potem Otton w Akwizgranie otwiera grób Karola, patrzy na martwego cesarza jak na wzór. Makabrycznie i bardzo po ówczesnemu.
 
-Około tego samego czasu węgierski książę **Stefan** (István) bierze królewski tytuł i koronę, kto dokładnie przysłał, papież czy cesarz, spierają się do dziś. Madziarzy ze stepowych jeźdźców stają się chrześcijańskim królestwem. Europa na wschodzie zamyka dziurę, przez którą sto lat leciały strzały.
+Około tego samego czasu węgierski książę Stefan (István) bierze królewski tytuł i koronę, kto dokładnie przysłał, papież czy cesarz, spierają się do dziś. Madziarzy ze stepowych jeźdźców stają się chrześcijańskim królestwem. Europa na wschodzie zamyka dziurę, przez którą sto lat leciały strzały.
 
 Anglia. Król Ethelred Bezradny. Duńscy wikingowie znów chodzą rabować. Jednego „królestwa angielskiego” już nie ma w zalążku, ono jest, ale kruche. Normandia naprzeciw, przez La Manche, jeszcze księstwo, nie zdobywca.
 
@@ -18,7 +18,7 @@ Rzym. Papież Sylwester II: uczony Francuz Gerbert, przyjaciel Ottona. Nie ten p
 Strachu „roku tysięcznego” w kronikach mniej, niż potem napiszą romantycy. Ktoś czekał Sądu. Poranek 1 stycznia nastał. Poszli orać dalej.
 
 ### Ruś
-Kijów. Książę **Włodzimierz Światosławicz**, już ochrzczony Bazyli. Chrzest 988 roku: nie jeden dzień i nie cały kraj naraz. Do 1000 w miastach stoją cerkwie, ustanawia się dziesięcinę, przychodzą księża z Greków. Na wsi jeszcze długo będą i Perun, i Eliasz na jednej półce.
+Kijów. Książę Włodzimierz Światosławicz, już ochrzczony Bazyli. Chrzest 988 roku: nie jeden dzień i nie cały kraj naraz. Do 1000 w miastach stoją cerkwie, ustanawia się dziesięcinę, przychodzą księża z Greków. Na wsi jeszcze długo będą i Perun, i Eliasz na jednej półce.
 
 Włodzimierz trzyma wielką ziemię: od Nowogrodu po step. Synów rozsadza po miastach: to i siła, i przyszła waśń. Chazarii jako imperium już nie ma: dobił ją jeszcze Światosław, ojciec Włodzimierza. Pieczyngowie u granicy. Z Bizancjum, powinowactwo: Anna, siostra cesarzy, żona Włodzimierza. Sześć tysięcy ruskich najemników około 1000 wojują za basileusa Bazylego II w Armenii. Płacą za narzeczoną krwią.
 
@@ -36,16 +36,16 @@ Konstantynopol: jedno z trzech-czterech prawdziwych światowych miast. Cesarz Ba
 Matematyka, medycyna, przekład Greków: tutaj. Europa to potem będzie brać z powrotem przez Hiszpanię i Sycylię.
 
 ### Azja
-**Chiny, Song.** Najludniejszy i najbogatszy kraj świata. Kaifeng: setki tysięcy ludzi. Papier, druk, kompas, dobry porcelan, ogromna rzeczna flota. Na północy Kidanie imperium Liao. Song płaci im srebro za pokój i uważa to za rozsądne. Dla Chińczyka Europa: pogłoska na skraju.
+Chiny, Song. Najludniejszy i najbogatszy kraj świata. Kaifeng: setki tysięcy ludzi. Papier, druk, kompas, dobry porcelan, ogromna rzeczna flota. Na północy Kidanie imperium Liao. Song płaci im srebro za pokój i uważa to za rozsądne. Dla Chińczyka Europa: pogłoska na skraju.
 
-**Japonia.** Heian, Kioto, dworska uroda, „Opowieść o Genjim” zaraz się napisze. Realna władza już wycieka do domów w rodzaju Fujiwara.
+Japonia. Heian, Kioto, dworska uroda, „Opowieść o Genjim” zaraz się napisze. Realna władza już wycieka do domów w rodzaju Fujiwara.
 
-**Indie** pocięte. Na południu silni Czołowie: flota, Cejlon, wpływy po Azję Południowo-Wschodnią. Na północy własne królestwa. Muzułmański podbój Delhi jeszcze przed nami.
+Indie pocięte. Na południu silni Czołowie: flota, Cejlon, wpływy po Azję Południowo-Wschodnią. Na północy własne królestwa. Muzułmański podbój Delhi jeszcze przed nami.
 
 Angkor w Kambodży: kamienny las świątyń, jedna z wielkich stolic.
 
 ### Północny zachód oceanu
-Około roku 1000 **Leif Eriksson**, syn Erika Rudego, idzie od grenlandzkich farm dalej. Sagi nazywają Helluland, Markland, Winlandię: najpewniej Ziemia Baffina, Labrador, kawałek Nowej Fundlandii. Europejczycy stąpają po Ameryce pięć wieków przed Kolumbem. Kolonii nie wychodzi: mało ludzi, złe starcia z miejscowymi, daleko od domu. Potem zapomną na tyle, że Kolumb będzie „odkrywał” na nowo.
+Około roku 1000 Leif Eriksson, syn Erika Rudego, idzie od grenlandzkich farm dalej. Sagi nazywają Helluland, Markland, Winlandię: najpewniej Ziemia Baffina, Labrador, kawałek Nowej Fundlandii. Europejczycy stąpają po Ameryce pięć wieków przed Kolumbem. Kolonii nie wychodzi: mało ludzi, złe starcia z miejscowymi, daleko od domu. Potem zapomną na tyle, że Kolumb będzie „odkrywał” na nowo.
 
 To nie „odkrycie Ameryki” w szkolnym sensie. To ślad buta na skraju mapy, którego mapa nie zachowała.
 

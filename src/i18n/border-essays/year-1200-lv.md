@@ -1,11 +1,11 @@
-Gads **1200**. Pāvests Romā, visspēcīgākais gadsimtā: **Inokentijs III**. Viņš jau domā par jaunu krusta karu. Pēc četriem gadiem šie krustneši vietā Jeruzalemes ieņems kristīgo Konstantinopoli. Stepes otrā galā cilvēks vārdā Temudžins vēl nav visiem zināms kā Čingishans. Kurultajs, kas viņu padarīs par «hanu hanu», būs 1206. gadā. 1200. gadā viņš jau savācis mongoļus dūrē un skatās uz kaimiņiem.
+Gads 1200. Pāvests Romā, visspēcīgākais gadsimtā: Inokentijs III. Viņš jau domā par jaunu krusta karu. Pēc četriem gadiem šie krustneši vietā Jeruzalemes ieņems kristīgo Konstantinopoli. Stepes otrā galā cilvēks vārdā Temudžins vēl nav visiem zināms kā Čingishans. Kurultajs, kas viņu padarīs par «hanu hanu», būs 1206. gadā. 1200. gadā viņš jau savācis mongoļus dūrē un skatās uz kaimiņiem.
 
 Eiropa blīva, gotiska, pārliecināta. Līdz mongoļiem Krievzemē: divdesmit trīs gadi. Līdz Lielajai brīvību hartai: piecpadsmit.
 
 ### Eiropa
-Francija. Karalis **Filips II Augusts**, rets gadījums: karalis, kas patiešām savāc karaļvalsti. Viņš izspiež angļiem Normandiju un citus gabalus (tas notiks tuvākajos gados, konflikts jau iet). Parīze aug. Universitāte vairs nav pulciņš, bet spēks. Runā latīniski, strīdas par Aristoteli, kas atgriezās Eiropā caur arābu tulkojumiem.
+Francija. Karalis Filips II Augusts, rets gadījums: karalis, kas patiešām savāc karaļvalsti. Viņš izspiež angļiem Normandiju un citus gabalus (tas notiks tuvākajos gados, konflikts jau iet). Parīze aug. Universitāte vairs nav pulciņš, bet spēks. Runā latīniski, strīdas par Aristoteli, kas atgriezās Eiropā caur arābu tulkojumiem.
 
-Anglija. Uz troņa no 1199. gada **Džons Bez Zemes**, Ričarda Lauvas Sirds brālis. Ričards mira no brūces pirms gada. Džons drīz ķildosies ar visiem: ar baroniem, ar pāvestu, ar Franciju. 1215. gadā viņam zem deguna noliks Lielo hartu. 1200. gadā viņš vienkārši jaunais karalis ar sliktu raksturu un caurumainu kasi.
+Anglija. Uz troņa no 1199. gada Džons Bez Zemes, Ričarda Lauvas Sirds brālis. Ričards mira no brūces pirms gada. Džons drīz ķildosies ar visiem: ar baroniem, ar pāvestu, ar Franciju. 1215. gadā viņam zem deguna noliks Lielo hartu. 1200. gadā viņš vienkārši jaunais karalis ar sliktu raksturu un caurumainu kasi.
 
 Vācija. Impērija bez stingra centra, Hoenštaufeni vēl turas. Baltijā vācieši un dāņi kristī un iekaro pagānu zemes. Zobratu ordenis Livonijā jau strādā.
 
@@ -28,22 +28,22 @@ Mongolijā Temudžins jau sakāvis galvenos ienaidniekus starp savējiem: merkit
 Ķīna no ziemeļiem viņam: Dzjiņas impērija, džurdžeņi, kas reiz pazemoja mongoļus. No rietumiem: Si Sja tanguti. Dienvidos no Dzjiņas: ķīniešu Sunu impērija, bagāta un ievainojama. 1200. gadā karte vēl vecā. Pēc divdesmit gadiem to nepazīs.
 
 ### Krievzeme
-Kijeva sen nav vienīgais centrs. Stiprākā ziemeļaustrumos **Vladimiras-Suzdaļas zeme**. Vladimirā Vsevolods Lielā Ligzda: spēcīgākais Krievzemes kņazs šajā stundā. Novgoroda tirgojas, veče trokšņo, kņazus aicina un dzen. Gaļiča-Voliņa skatās uz Ungāriju un Poliju. Čerņigova, Smoļenska, Polocka: savi galdi, savas ķildas.
+Kijeva sen nav vienīgais centrs. Stiprākā ziemeļaustrumos Vladimiras-Suzdaļas zeme. Vladimirā Vsevolods Lielā Ligzda: spēcīgākais Krievzemes kņazs šajā stundā. Novgoroda tirgojas, veče trokšņo, kņazus aicina un dzen. Gaļiča-Voliņa skatās uz Ungāriju un Poliju. Čerņigova, Smoļenska, Polocka: savi galdi, savas ķildas.
 
 Polovci nu sievastēvs, nu ienaidnieks. Līdz 1223. gada Kalkai, kur krievi un polovci kopā kritīs zem Džebe un Subedeja izlūkošanas, vēl paaudze. 1200. gadā kņazi griežas savā starpā ierasti. Batija iebrukums viņiem nerādās sapņos.
 
 Pareizticība sava, pēc 1054. gada šķelšanās ar Romu. Pāvests tālu. Stepe tuvu.
 
 ### Āzija tālāk
-**Ķīna** sagriezta. Ziemeļi: Dzjiņa. Dienvidi, Sun: kanāli, pilsētas, papīrs, šaujampulveris, upju flote. Attīstītākā ekonomika pasaulē. Tā nezina, ka mongoļi mācās ieņemt pilsētas.
+Ķīna sagriezta. Ziemeļi: Dzjiņa. Dienvidi, Sun: kanāli, pilsētas, papīrs, šaujampulveris, upju flote. Attīstītākā ekonomika pasaulē. Tā nezina, ka mongoļi mācās ieņemt pilsētas.
 
-**Japāna.** Tikko, 1192. gadā, Minamoto no Joritomo kļuva par šogunu. Kamakuras šogunāts: imperators ir, valda karavīru nams. Samuraji vairs nav tikai kalpi, bet kārta.
+Japāna. Tikko, 1192. gadā, Minamoto no Joritomo kļuva par šogunu. Kamakuras šogunāts: imperators ir, valda karavīru nams. Samuraji vairs nav tikai kalpi, bet kārta.
 
-**Tuvie Austrumi.** Pēc Saladīna Ajūbīdi dala Sīriju un Ēģipti. Bagdādes kalifs vēl sēž, bet tas drīzāk svētnīca nekā vara. Līdz Hulagu un Bagdādes nodedzināšanai: 58 gadi.
+Tuvie Austrumi. Pēc Saladīna Ajūbīdi dala Sīriju un Ēģipti. Bagdādes kalifs vēl sēž, bet tas drīzāk svētnīca nekā vara. Līdz Hulagu un Bagdādes nodedzināšanai: 58 gadi.
 
-**Indija.** Ziemeļos musulmaņu Delī sultanāts tikai ceļas kājās pēc Gurīdu gājieniem. Dienvidi: savas hinduistu karaļvalstis.
+Indija. Ziemeļos musulmaņu Delī sultanāts tikai ceļas kājās pēc Gurīdu gājieniem. Dienvidi: savas hinduistu karaļvalstis.
 
-**Kambodža.** Angkora vēl dzīva, khmeru impērija milzīga, bet vairs nav mūžīga.
+Kambodža. Angkora vēl dzīva, khmeru impērija milzīga, bet vairs nav mūžīga.
 
 ### Āfrika un Amerika
 Ēģipte: islāma pasaules centrs pēc naudas un graudiem. Magribai savas dinastijas. Sahelā veidojas protovalstis, no kurām vēlāk iznāks Mali.

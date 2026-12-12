@@ -1,12 +1,12 @@
-Gads **900**: vikingu laikmets vēl nav beidzies, bet lielās impērijas irt. Karolingi jau vairs nav vienība. Tanu dinastija nīkst pēdējos gadus. Kalifāts Bagdādē valda vairāk pēc vārda. Malās sapulcējas jauni spēki: Veseksa, Sāmānīdi, Oļega Krievzeme, madjari.
+Gads 900: vikingu laikmets vēl nav beidzies, bet lielās impērijas irt. Karolingi jau vairs nav vienība. Tanu dinastija nīkst pēdējos gadus. Kalifāts Bagdādē valda vairāk pēc vārda. Malās sapulcējas jauni spēki: Veseksa, Sāmānīdi, Oļega Krievzeme, madjari.
 
 ### Eiropa
-- **Austrumfranki.** Par karali pasludina septiņgadīgo Ludviķi Bērnu. Valda arhibīskapi un hercogi. Kārļa Lielā impērija pēc Verdēnas (843): trīs gabali, un visi vāji. Madjari jau lido uzlidojumos pa Vāciju un Itāliju: vieglā kavalērija, mesli, ugunsgrēki. Venēcija jūnijā atsit tos pie Rialto.
-- **Rietumfranki** arī iekšējās ķildās. Flandrija rīko politiskas slepkavības. Līdz Rolonam un Normandijai (911) atlikusi maza: normāņi jau sēž Sēnas lejtecē.
-- **Anglija.** Alfrēds Lielais mira 899. gadā. 8. jūnijā Kingstonā kronē dēlu: **Eduardu Vecāko**. Danelava vēl dāņu. Priekšā Mersijas un austrumu atkarošana kopā ar māsu Ethelflēdu. Vienotas Anglijas vēl nav, bet vektors jau skaidrs.
-- **Ziemeļi.** Ap šo laiku Haralds Skaistmatis tiek uzskatīts par pirmo visas Norvēģijas karali (pēc Hafrsfjordas). Islande tiek apdzīvota. Grenlandi tūlīt «pamana» (Gunbjorns ap 900).
-- **Itālija.** Pāvestība ieiet «pornokrātijas» joslā. Langobardu dienvidu kņazistes dzīvo pašas. Sicīliju musulmaņi gandrīz piebeiguši (902).
-- **Krievzeme.** Oļegs Kijevā (no 882). Valsts jau ir, ceļš «no varagiem uz grieķiem» darbojas. Lielais gājiens uz Cargradu: 907. gadā.
+- Austrumfranki. Par karali pasludina septiņgadīgo Ludviķi Bērnu. Valda arhibīskapi un hercogi. Kārļa Lielā impērija pēc Verdēnas (843): trīs gabali, un visi vāji. Madjari jau lido uzlidojumos pa Vāciju un Itāliju: vieglā kavalērija, mesli, ugunsgrēki. Venēcija jūnijā atsit tos pie Rialto.
+- Rietumfranki arī iekšējās ķildās. Flandrija rīko politiskas slepkavības. Līdz Rolonam un Normandijai (911) atlikusi maza: normāņi jau sēž Sēnas lejtecē.
+- Anglija. Alfrēds Lielais mira 899. gadā. 8. jūnijā Kingstonā kronē dēlu: Eduardu Vecāko. Danelava vēl dāņu. Priekšā Mersijas un austrumu atkarošana kopā ar māsu Ethelflēdu. Vienotas Anglijas vēl nav, bet vektors jau skaidrs.
+- Ziemeļi. Ap šo laiku Haralds Skaistmatis tiek uzskatīts par pirmo visas Norvēģijas karali (pēc Hafrsfjordas). Islande tiek apdzīvota. Grenlandi tūlīt «pamana» (Gunbjorns ap 900).
+- Itālija. Pāvestība ieiet «pornokrātijas» joslā. Langobardu dienvidu kņazistes dzīvo pašas. Sicīliju musulmaņi gandrīz piebeiguši (902).
+- Krievzeme. Oļegs Kijevā (no 882). Valsts jau ir, ceļš «no varagiem uz grieķiem» darbojas. Lielais gājiens uz Cargradu: 907. gadā.
 
 ### Bizantija
 - Imperators Leons VI Gudrais. Maķedoniešu dinastija. Impērija atdzīvojusies pēc VII gadsimta murga: spiež arābus Kilikijā, cīnās par Sicīliju un Dienviditāliju, kaulējas ar Simeona bulgāriem. Konstantinopole atkal bagāta un mācīta.
@@ -18,13 +18,13 @@ Gads **900**: vikingu laikmets vēl nav beidzies, bet lielās impērijas irt. Ka
 - Kordova: atsevišķs Omeijadu emirāts, ceļā uz kalifātu. Ēģipte pagaidām tulunīdu; drīz Bagdāde to uz laiku atgūs.
 
 ### Āzija
-**Ķīna**  
+Ķīna  
 - Tanu dinastija pie nāves. Imperators: marionete, zemi valda dzeduši, galvaspilsētu rauj šurp un turp. Pēc septiņiem gadiem Džu Veņs gāzīs Tan: sāksies Piecas dinastijas un Desmit karaļvalstis. Ziemeļos paceļas kidani (drīz Liao impērija).
 
-**Koreja**  
+Koreja  
 - Silla irt. Kjon Hvons ap 900 dibina Vēlo Pekče. Priekšā Trīs karaļvalstis no jauna, tad Korjo.
 
-**Japāna**  
+Japāna  
 - Heiana pašā sulā. Fudživara jau aizsedz troni. 901. gadā izsūtīs Sugavaru Mičizanē.
 
 ### Amerika

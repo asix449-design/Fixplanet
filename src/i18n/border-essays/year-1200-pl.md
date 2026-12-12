@@ -1,11 +1,11 @@
-Rok **1200**. Papież w Rzymie, najsilniejszy od stulecia: **Innocenty III**. Już myśli o nowej krucjacie. Za cztery lata ci krzyżowcy zamiast Jerozolimy wezmą chrześcijański Konstantynopol. Na drugim końcu stepu człowiek imieniem Temudżyn nie jest jeszcze wszystkim znany jako Czyngis-chan. Kurułtaj, który uczyni go „chanem chanów”, będzie w 1206. W 1200 już zebrał Mongołów w pięść i patrzy na sąsiadów.
+Rok 1200. Papież w Rzymie, najsilniejszy od stulecia: Innocenty III. Już myśli o nowej krucjacie. Za cztery lata ci krzyżowcy zamiast Jerozolimy wezmą chrześcijański Konstantynopol. Na drugim końcu stepu człowiek imieniem Temudżyn nie jest jeszcze wszystkim znany jako Czyngis-chan. Kurułtaj, który uczyni go „chanem chanów”, będzie w 1206. W 1200 już zebrał Mongołów w pięść i patrzy na sąsiadów.
 
 Europa gęsta, gotycka, pewna siebie. Do Mongołów na Rusi: dwadzieścia trzy lata. Do Wielkiej Karty Wolności: piętnaście.
 
 ### Europa
-Francja. Król **Filip II August**, rzadki przypadek: król, który naprawdę zbiera królestwo. Wyciska Anglikom Normandię i inne kawałki (to stanie się w najbliższych latach, konflikt już trwa). Paryż rośnie. Uniwersytet już nie kółko, lecz siła. Mówią po łacinie, spierają się o Arystotelesa, który wrócił do Europy przez arabskie przekłady.
+Francja. Król Filip II August, rzadki przypadek: król, który naprawdę zbiera królestwo. Wyciska Anglikom Normandię i inne kawałki (to stanie się w najbliższych latach, konflikt już trwa). Paryż rośnie. Uniwersytet już nie kółko, lecz siła. Mówią po łacinie, spierają się o Arystotelesa, który wrócił do Europy przez arabskie przekłady.
 
-Anglia. Na tronie od 1199 **Jan bez Ziemi**, brat Ryszarda Lwie Serce. Ryszard umarł od rany rok temu. Jan wkrótce pokłóci się ze wszystkimi: z baronami, z papieżem, z Francją. W 1215 pod nos mu położą Wielką Kartę. W 1200 jest po prostu nowym królem o złym charakterze i dziurawej kasie.
+Anglia. Na tronie od 1199 Jan bez Ziemi, brat Ryszarda Lwie Serce. Ryszard umarł od rany rok temu. Jan wkrótce pokłóci się ze wszystkimi: z baronami, z papieżem, z Francją. W 1215 pod nos mu położą Wielką Kartę. W 1200 jest po prostu nowym królem o złym charakterze i dziurawej kasie.
 
 Niemcy. Imperium bez twardego centrum, Hohenstaufowie jeszcze się trzymają. Na Bałtyku Niemcy i Duńczycy chrzczą i zdobywają pogańskie ziemie. Kawalerowie Mieczowi w Inflantach już pracują.
 
@@ -28,22 +28,22 @@ W Mongolii Temudżyn już pokonał głównych wrogów wśród swoich: Merkitów,
 Chiny od północy dla niego: imperium Jin, Dżurdżeni, którzy kiedyś upokarzali Mongołów. Od zachodu: Tanguci Xi Xia. Na południe od Jin: chińskie imperium Song, bogate i wrażliwe. W 1200 mapa jeszcze dawna. Za dwadzieścia lat jej nie poznać.
 
 ### Ruś
-Kijów dawno nie jedyny ośrodek. Najsilniejsza na północnym wschodzie **ziemia włodzimiersko-suzdalska**. We Włodzimierzu Wsiewołod Wielkie Gniazdo: najpotężniejszy książę Rusi o tej porze. Nowogród handluje, wiecze hałasuje, książąt zaprasza i wygoni. Halicz-Wołyń patrzy na Węgry i Polskę. Czernihów, Smoleńsk, Połock: swoje stoły, swoje swary.
+Kijów dawno nie jedyny ośrodek. Najsilniejsza na północnym wschodzie ziemia włodzimiersko-suzdalska. We Włodzimierzu Wsiewołod Wielkie Gniazdo: najpotężniejszy książę Rusi o tej porze. Nowogród handluje, wiecze hałasuje, książąt zaprasza i wygoni. Halicz-Wołyń patrzy na Węgry i Polskę. Czernihów, Smoleńsk, Połock: swoje stoły, swoje swary.
 
 Połowcy to teść, to wróg. Do Kałki 1223, gdzie Rusini i Połowcy razem legną pod zwiad Dżebe i Subedeja, jeszcze pokolenie. W 1200 książęta rżną się nawzajem jak zwykle. Najazd Batu im się nie śni.
 
 Prawosławie swoje, po rozłamie 1054 z Rzymem. Papież daleko. Step blisko.
 
 ### Azja dalej
-**Chiny** przecięte. Północ: Jin. Południe, Song: kanały, miasta, papier, proch, flota rzeczna. Najbardziej rozwinięta gospodarka świata. Nie wie, że Mongołowie uczą się brać miasta.
+Chiny przecięte. Północ: Jin. Południe, Song: kanały, miasta, papier, proch, flota rzeczna. Najbardziej rozwinięta gospodarka świata. Nie wie, że Mongołowie uczą się brać miasta.
 
-**Japonia.** Dopiero co, w 1192, Minamoto no Yoritomo został szogunem. Szogunat Kamakura: cesarz jest, rządzi dom wojskowy. Samuraje już nie tylko służący, lecz warstwa.
+Japonia. Dopiero co, w 1192, Minamoto no Yoritomo został szogunem. Szogunat Kamakura: cesarz jest, rządzi dom wojskowy. Samuraje już nie tylko służący, lecz warstwa.
 
-**Bliski Wschód.** Po Saladynie Ajjubidzi dzielą Syrię i Egipt. Bagdadzki kalif jeszcze siedzi, ale to raczej świętość niż władza. Do Hulagu i spalenia Bagdadu: 58 lat.
+Bliski Wschód. Po Saladynie Ajjubidzi dzielą Syrię i Egipt. Bagdadzki kalif jeszcze siedzi, ale to raczej świętość niż władza. Do Hulagu i spalenia Bagdadu: 58 lat.
 
-**Indie.** Na północy muzułmański Sułtanat Delhi dopiero staje na nogi po wyprawach Ghurydów. Południe: własne hinduskie królestwa.
+Indie. Na północy muzułmański Sułtanat Delhi dopiero staje na nogi po wyprawach Ghurydów. Południe: własne hinduskie królestwa.
 
-**Kambodża.** Angkor jeszcze żyje, imperium khmerskie ogromne, ale już nie wieczne.
+Kambodża. Angkor jeszcze żyje, imperium khmerskie ogromne, ale już nie wieczne.
 
 ### Afryka i Ameryka
 Egipt: centrum świata islamskiego pod względem pieniędzy i zboża. Maghreb swoje dynastie. W Sahelu składają się protopaństwa, z których potem wyjdzie Mali.

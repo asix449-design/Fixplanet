@@ -1,4 +1,4 @@
-Rok **1400**. Europa jest jeszcze średniowieczna do szpiku kości: zaraza niedawno przeszła, wojna stuletnia nie skończona, w kościele naraz dwóch papieży. A główny człowiek roku nie mieszka w Paryżu ani w Rzymie. Nazywa się **Timur**, w Europie: Tamerlan. Kulawy z Samarkandy, który w trzydzieści lat złożył imperium od Delhi do Damaszku i teraz pcha się na Syrię.
+Rok 1400. Europa jest jeszcze średniowieczna do szpiku kości: zaraza niedawno przeszła, wojna stuletnia nie skończona, w kościele naraz dwóch papieży. A główny człowiek roku nie mieszka w Paryżu ani w Rzymie. Nazywa się Timur, w Europie: Tamerlan. Kulawy z Samarkandy, który w trzydzieści lat złożył imperium od Delhi do Damaszku i teraz pcha się na Syrię.
 
 Kolumba nie ma nawet w projekcie. Do Brazylii Cabrala: sto lat. Świat jeszcze nie jest «odkryty». Jest już wielki: Europa zna z niego po prostu kawałek.
 
@@ -25,7 +25,7 @@ Bierze Sivas, Aleppo. Ludzi zabijają dziesiątkami tysięcy, rzemieślników p�
 Sam Timur w 1405 umrze w Otrarze w drodze na Chiny. Imperium niemal od razu się posypie. Ale w 1400 wydaje się człowiekiem, któremu mapa nie jest ukazem.
 
 ### Ziemie ruskie
-Moskwa. Wielki książę **Wasyl I**, syn Dymitra Dońskiego. Kulikowe Pole już dwadzieścia lat jak minęło, ale Orda nie znikła: jest po prostu chora.
+Moskwa. Wielki książę Wasyl I, syn Dymitra Dońskiego. Kulikowe Pole już dwadzieścia lat jak minęło, ale Orda nie znikła: jest po prostu chora.
 
 Złota Orda po pogromach Timura w rozsypce. Chanowie się zmieniają, u władzy często temnik Edygej. Moskwie trochę łatwiej oddychać, ale jarłyk i danina nigdzie nie zniknęły. W 1408 Edygej jeszcze przyjdzie i spali wszystko wokół Moskwy.
 
@@ -34,15 +34,15 @@ Główny sąsiad na zachodzie, nie Orda, lecz Litwa Witolda. Smoleńsk Witold ju
 Nowogród jeszcze swój, Twer jeszcze żywy, Riazań jeszcze osobno. «Rosji» w naszym sensie nie ma. Jest Moskwa, już najsilniejszy ze stołów ruskich, ale nie jedyny.
 
 ### Azja dalej
-**Chiny.** Dynastia Ming zmieniła mongolską Yuan zaledwie nieco ponad trzydzieści lat temu. Teraz wojna domowa: wujek, książę Yan Zhu Di, bije się z bratankiem-cesarzem. W 1400 nad rzeką Baihe Zhu Di grzmoci armię cesarską. Za dwa lata weźmie Nankin, zostanie cesarzem Yongle, przeniesie stolicę do Pekinu i zacznie budować Zakazane Miasto. Jego admirał Zheng He potem poprowadzi ogromną flotę na Ocean Indyjski. W 1400 to jeszcze nie flota, lecz wojna domowa.
+Chiny. Dynastia Ming zmieniła mongolską Yuan zaledwie nieco ponad trzydzieści lat temu. Teraz wojna domowa: wujek, książę Yan Zhu Di, bije się z bratankiem-cesarzem. W 1400 nad rzeką Baihe Zhu Di grzmoci armię cesarską. Za dwa lata weźmie Nankin, zostanie cesarzem Yongle, przeniesie stolicę do Pekinu i zacznie budować Zakazane Miasto. Jego admirał Zheng He potem poprowadzi ogromną flotę na Ocean Indyjski. W 1400 to jeszcze nie flota, lecz wojna domowa.
 
-**Osmanowie** na szczycie przed Timurem: Bałkany pod nimi, Konstantynopol w pierścieniu. Po Ankarze 1402: pauza.
+Osmanowie na szczycie przed Timurem: Bałkany pod nimi, Konstantynopol w pierścieniu. Po Ankarze 1402: pauza.
 
-**Indie.** Delhi po Timurze w ruinach. Sułtanat delhijski nie umarł, ale kręgosłup złamany.
+Indie. Delhi po Timurze w ruinach. Sułtanat delhijski nie umarł, ale kręgosłup złamany.
 
 W Malakce około tego czasu Parameswara zakłada port, który stanie się głównym skrzyżowaniem przypraw Azji Południowo-Wschodniej. Za sto lat przyjdą tu Portugalczycy.
 
-**Japonia** w swoim rozdrobnieniu. Szogunowie Ashikaga słabną, książęta silniejsi od centrum.
+Japonia w swoim rozdrobnieniu. Szogunowie Ashikaga słabną, książęta silniejsi od centrum.
 
 ### Afryka i Ameryka
 W Egipcie mamelucy: kasta wojskowa, która rządzi już półtora wieku. Właśnie dostają po twarzy od Timura w Syrii.

@@ -1,4 +1,4 @@
-Rok **500**. Zachodniego Cesarstwa Rzymskiego jako urzędu nie ma już ćwierć wieku: w 476. ostatniego cesarza we Włoszech zdjęto. Samo miasto Rzym stoi. Senat jeszcze obraduje. Ale gospodarz półwyspu: król Ostrogotów **Teodoryk**. Rządzi z Rawenny, nosi rzymski płaszcz i gotycką władzę naraz.
+Rok 500. Zachodniego Cesarstwa Rzymskiego jako urzędu nie ma już ćwierć wieku: w 476. ostatniego cesarza we Włoszech zdjęto. Samo miasto Rzym stoi. Senat jeszcze obraduje. Ale gospodarz półwyspu: król Ostrogotów Teodoryk. Rządzi z Rawenny, nosi rzymski płaszcz i gotycką władzę naraz.
 
 Na Wschodzie imperium żyje. W Konstantynopolu wkrótce zasiądzie Justynian: na razie nie jest jeszcze cesarzem. Chiny wciąż przecięte na północ i południe. W Indiach mocarstwo Guptów już nie to. Na stepie własne kaganaty. Brytania po odejściu Rzymian tonie w wojnach drobnych królów.
 
@@ -9,7 +9,7 @@ Teodoryk wziął Italię w 493. Odoakra, tego samego, który obalił ostatniego 
 
 Rawenna bogata mozaikami. Rzym żyje wspomnieniem. Drogi jeszcze rzymskie. Szkół i łaźni mniej. Łacina pozostaje językiem prawa.
 
-Galia już nie rzymska prowincja. Tam królestwo **Franków**. Chlodwig dopiero co, w 496. lub około, się ochrzcił. Ważne nie tylko to, że został chrześcijaninem. Ważne jakim: według wzoru nicejskiego, jak w Konstantynopolu i u ludności rzymskiej, a nie ariańsko, jak Goci i Wandalowie. Dlatego frankijskiemu królowi łatwiej dogadywać się z gallo-rzymskimi biskupami. Za dwa-trzy wieki z tego wyrośnie jądro przyszłej Francji.
+Galia już nie rzymska prowincja. Tam królestwo Franków. Chlodwig dopiero co, w 496. lub około, się ochrzcił. Ważne nie tylko to, że został chrześcijaninem. Ważne jakim: według wzoru nicejskiego, jak w Konstantynopolu i u ludności rzymskiej, a nie ariańsko, jak Goci i Wandalowie. Dlatego frankijskiemu królowi łatwiej dogadywać się z gallo-rzymskimi biskupami. Za dwa-trzy wieki z tego wyrośnie jądro przyszłej Francji.
 
 Wizygoci siedzą w Hiszpanii i jeszcze kawałku południowej Galii. Wandalowie: w Afryce, ze stolicą w Kartaginie. Przecięli starą rzymską więź „Afryka karmi Italię”. Morze między nimi a Italią stało się niebezpieczne.
 
@@ -30,7 +30,7 @@ Sasanidzi mocni. Dwór szacha, kapłani zoroastryjscy, ciężka kawaleria. Z Kon
 ### Chiny
 Południe: dynastie południowe, stolica w Jiankangu. Dwór cienki, poezja silna, armia zawodna.
 
-Północ ku temu czasowi zbiera **Północna Wei**, dynastia wychodźców z Xianbei. Już mocno zchinizowani: język dworu, ubiór, urzędnicy. Idzie nawet przymusowa chinizacja swoich. Północ znów staje się wielką maszyną państwową. Do nowego zjednoczenia Chin za Sui jeszcze prawie wiek.
+Północ ku temu czasowi zbiera Północna Wei, dynastia wychodźców z Xianbei. Już mocno zchinizowani: język dworu, ubiór, urzędnicy. Idzie nawet przymusowa chinizacja swoich. Północ znów staje się wielką maszyną państwową. Do nowego zjednoczenia Chin za Sui jeszcze prawie wiek.
 
 Buddyzm na północy i południu już swój, nie zamorska osobliwość. Jaskiniowe świątynie, mnisi, przekłady.
 

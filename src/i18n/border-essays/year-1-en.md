@@ -1,9 +1,9 @@
-Year **1** of the Common Era. Nobody then counts a "Common Era." A monk, Dionysius Exiguus, will invent the number five hundred years later, and it will spread later still. For people of that day it is just another year from the founding of Rome, the 754th, if you trust Roman counters. In China: a year of Emperor Ping's reign. The East has its own calendar; Judea has its own.
+Year 1 of the Common Era. Nobody then counts a "Common Era." A monk, Dionysius Exiguus, will invent the number five hundred years later, and it will spread later still. For people of that day it is just another year from the founding of Rome, the 754th, if you trust Roman counters. In China: a year of Emperor Ping's reign. The East has its own calendar; Judea has its own.
 
 Christmas, which later gets tied to this point, most likely happened a few years earlier. In the "first year" itself the infant Jesus is no longer in the manger. There is Rome, which seems eternal. There is China, which seems central. Between them: Parthia, the steppe, and roads that carry caravans, not calendar ideas.
 
 ### Rome and the Mediterranean
-Rome is ruled by **Octavian Augustus**. The Republic still lives on paper: the Senate sits, consuls are elected. In practice one man holds the army, the provinces, and the right to say "no." The civil wars are over. They call it the peace of Augustus: *Pax Romana*. For a resident of Italy the peace really is quieter than under Caesar and Antony. For a resident of conquered Gaul or Judea, peace looks like taxes, a garrison, and someone else's law.
+Rome is ruled by Octavian Augustus. The Republic still lives on paper: the Senate sits, consuls are elected. In practice one man holds the army, the provinces, and the right to say "no." The civil wars are over. They call it the peace of Augustus: *Pax Romana*. For a resident of Italy the peace really is quieter than under Caesar and Antony. For a resident of conquered Gaul or Judea, peace looks like taxes, a garrison, and someone else's law.
 
 The empire rings the sea: Spain, Gaul, Italy, Greece, Asia Minor, Syria, Egypt, Africa. The Rhine and the Danube are almost the edge. Britain has not been taken seriously yet (that is Claudius, forty years on). Beyond the Rhine: Germans. Recently, in 9 BCE and around then, Romans pushed into Germany. Eight years after the "first year," in the Teutoburg Forest, three legions will fall. In year 1 that has not happened yet. It seems the eagles go wherever they want.
 
@@ -14,12 +14,12 @@ Judea is a client kingdom under Rome. Herod the Great died around 4 BCE. His son
 Egypt is Augustus's personal granary: grain for Rome. Alexandria is still a smart city: the library is no longer what it was under the Ptolemies, but Greek language and science are alive.
 
 ### Parthia and east of the Euphrates
-Rome's main equal enemy is **Parthia**. Cavalry, heavy horsemen, capital sometimes Ctesiphon, sometimes other courts. The border runs along the Euphrates. Sometimes they make peace, sometimes they fight. Nobody wins for good. Between them a buffer: Armenia, small kingdoms, quarrels over princes.
+Rome's main equal enemy is Parthia. Cavalry, heavy horsemen, capital sometimes Ctesiphon, sometimes other courts. The border runs along the Euphrates. Sometimes they make peace, sometimes they fight. Nobody wins for good. Between them a buffer: Armenia, small kingdoms, quarrels over princes.
 
 For a merchant, war matters less: silk from the east already reaches Rome. Not Chinese caravans in person, but a chain: China, Central Asia, Parthia, Syria. Romans pay in gold and glass. Chinese get horses and curiosities. Each side thinks the center of the world is theirs.
 
 ### China
-The dynasty is **Western Han**. Emperor Ping is a teenager. Behind him Wang Mang gathers strength, a relative on the female line, a man of order and reforms. In eight years he will overthrow Han and proclaim a new Xin dynasty. It will go badly. For now the court in Chang'an pretends the Middle Kingdom is eternal.
+The dynasty is Western Han. Emperor Ping is a teenager. Behind him Wang Mang gathers strength, a relative on the female line, a man of order and reforms. In eight years he will overthrow Han and proclaim a new Xin dynasty. It will go badly. For now the court in Chang'an pretends the Middle Kingdom is eternal.
 
 Han is enormous. Population in the tens of millions. Paper is already invented (Cai Lun is still ahead as the "official" hero, but people already try writing on thin material). Silk, iron, census, canals, Confucian officials. To the north, the Xiongnu, a steppe people: now peace, now war, now a silk bribe.
 

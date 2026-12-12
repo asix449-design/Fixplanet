@@ -1,9 +1,9 @@
-Year **300**. Rome is almost 1,050 years from its founding. The empire is still huge, from Britain to Egypt, but one man no longer rules it. For almost ten years the **tetrarchy** scheme has stood: four rulers for one realm. In Persia sit the Sasanians, fiercer than the Parthians. In China the Jin dynasty has only just seemingly united the country after the Three Kingdoms, and at once begins to gnaw itself from within.
+Year 300. Rome is almost 1,050 years from its founding. The empire is still huge, from Britain to Egypt, but one man no longer rules it. For almost ten years the tetrarchy scheme has stood: four rulers for one realm. In Persia sit the Sasanians, fiercer than the Parthians. In China the Jin dynasty has only just seemingly united the country after the Three Kingdoms, and at once begins to gnaw itself from within.
 
 Christians are already many. In three years Diocletian will try to burn them out. It will not work.
 
 ### Rome
-The main man is **Diocletian**. Not a senatorial legend, but a soldier from the Balkans. He grasped a simple thing: the 3rd-century empire broke because one emperor could not make every war. The solution: cut power apart.
+The main man is Diocletian. Not a senatorial legend, but a soldier from the Balkans. He grasped a simple thing: the 3rd-century empire broke because one emperor could not make every war. The solution: cut power apart.
 
 By 300 the tetrarchy already works:
 - two "Augusti": the seniors;
@@ -20,7 +20,7 @@ Christianity. No longer a handful in the catacombs. There are churches, bishops,
 Nearby, a little after 300, in Armenia King Tiridates and Gregory the Illuminator will make Christianity the state religion, earlier than Rome itself.
 
 ### Persia
-The **Sasanian** dynasty. They call themselves heirs of the ancient Achaemenids; Zoroastrianism is the court's prop. For Rome this is a more serious enemy than Parthia: more regular, more ideological, hits harder.
+The Sasanian dynasty. They call themselves heirs of the ancient Achaemenids; Zoroastrianism is the court's prop. For Rome this is a more serious enemy than Parthia: more regular, more ideological, hits harder.
 
 The Mesopotamian border is forever hot. Captive Romans build Persian cities. Captive Persians: the reverse. A draw with pauses for slaughter.
 

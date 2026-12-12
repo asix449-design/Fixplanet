@@ -1,4 +1,4 @@
-Year **1500**. Europe still thinks it stands at the centre of the world. In fact the Portuguese have already rounded Africa; Columbus has already bumped into America and to his death was sure it was Asia. This year another fleet goes to India for pepper, and on the way "finds" Brazil. In Moscow Ivan III wrings land from Lithuania. In Italy the French and local dukes cut each other over cities. The Reformation is not yet here. Luther is still a monk, not a blast packet.
+Year 1500. Europe still thinks it stands at the centre of the world. In fact the Portuguese have already rounded Africa; Columbus has already bumped into America and to his death was sure it was Asia. This year another fleet goes to India for pepper, and on the way "finds" Brazil. In Moscow Ivan III wrings land from Lithuania. In Italy the French and local dukes cut each other over cities. The Reformation is not yet here. Luther is still a monk, not a blast packet.
 
 ### Europe
 This is already not quite the Middle Ages and not yet that "new age" later called the Early Modern period.
@@ -16,7 +16,7 @@ They print books. Artists in Italy already paint not only saints face-on. Leonar
 ### The sea: why Brazil at all
 Portuguese king Manuel I already knows: Vasco da Gama in 1498 reached India around Africa. Spices are money you do not have to hand to Venetians and Arab middlemen.
 
-On 9 March 1500 a second great fleet leaves Lisbon for India: 13 ships, about twelve hundred men, commander: **Pedro Álvares Cabral**, a nobleman, not a great sailor, but one of their own. With him experienced captains, including Bartolomeu Dias, the one who first rounded the south of Africa.
+On 9 March 1500 a second great fleet leaves Lisbon for India: 13 ships, about twelve hundred men, commander: Pedro Álvares Cabral, a nobleman, not a great sailor, but one of their own. With him experienced captains, including Bartolomeu Dias, the one who first rounded the south of Africa.
 
 To catch the right wind they swing far west in the Atlantic. On 22 April they see a mountain. That is the shore of future Brazil. Cabral decides: the land is on the Portuguese side of the Tordesillas line (Spain and Portugal drew it in 1494: "west for you, east for us"). He plants a cross, writes the king, sends one ship back with the letter. They meet the locals, exchange gifts. Then the fleet goes on to Africa and India as planned.
 
@@ -25,7 +25,7 @@ The Spanish that same year are also poking about that shore: Pinzón already in 
 In India Cabral will fare badly: at Calicut the factory is massacred, he answers with fire on ships, leaves for another prince, loads pepper and returns with an incomplete fleet. The scheme for years ahead: trade plus cannon.
 
 ### Russia
-The sovereign is **Ivan III**, later called the Great. He has already gathered around Moscow Tver, Novgorod, a pile of principalities, stopped bowing to the Horde. A double-headed eagle on the seal, a brick Kremlin, a wife who once was the Byzantine princess Sophia Palaiologina, hence the habit of feeling like a "Third Rome," though those words come a little later.
+The sovereign is Ivan III, later called the Great. He has already gathered around Moscow Tver, Novgorod, a pile of principalities, stopped bowing to the Horde. A double-headed eagle on the seal, a brick Kremlin, a wife who once was the Byzantine princess Sophia Palaiologina, hence the habit of feeling like a "Third Rome," though those words come a little later.
 
 In 1500 war with the Grand Duchy of Lithuania. The reason is simple: several princes from the borderlands defect to Ivan together with their towns. Lithuania calls that theft of vassals. Ivan does not wait and strikes first.
 
@@ -34,17 +34,17 @@ On 14 July on the Vedrosha River, not far from Dorogobuzh, the Russians smash th
 In the south the ally is the Crimean khan. In the northwest Livonia will soon push in. The country is not yet Peter's empire and not "Russia" on every European map, but already not a set of appanages.
 
 ### Asia
-**The Ottomans.** Sultan Bayezid II. The Turks finish off Venetian scraps in Greece, fight at sea. Constantinople has been Turkish for half a century. A generation yet until Suleiman the Magnificent.
+The Ottomans. Sultan Bayezid II. The Turks finish off Venetian scraps in Greece, fight at sea. Constantinople has been Turkish for half a century. A generation yet until Suleiman the Magnificent.
 
-**Iran.** In a year, in 1501, young Ismail of the Safavid house will take Tabriz and start a Shia empire. In 1500 that is still being prepared: nomads, an order, luck.
+Iran. In a year, in 1501, young Ismail of the Safavid house will take Tabriz and start a Shia empire. In 1500 that is still being prepared: nomads, an order, luck.
 
 In Central Asia the Uzbek khan Muhammad Shaybani takes Bukhara and Samarkand. Timur's heirs weaken.
 
-**India.** The Mughal Empire is not yet here (Babur will come in 1526). In the north the Delhi Sultanate is living out its days. On the Malabar coast: princes like the Zamorin of Calicut, through whom the pepper goes. The Portuguese are only wedging in.
+India. The Mughal Empire is not yet here (Babur will come in 1526). In the north the Delhi Sultanate is living out its days. On the Malabar coast: princes like the Zamorin of Calicut, through whom the pepper goes. The Portuguese are only wedging in.
 
-**China.** The Ming dynasty. Emperor Hongzhi. The country is rich, huge; it has already cooled toward Zheng He's distant voyages. To Europe it is almost invisible; to itself it seems the Middle Kingdom.
+China. The Ming dynasty. Emperor Hongzhi. The country is rich, huge; it has already cooled toward Zheng He's distant voyages. To Europe it is almost invisible; to itself it seems the Middle Kingdom.
 
-**Japan** in fragmentation; a hundred years until Tokugawa unification.
+Japan in fragmentation; a hundred years until Tokugawa unification.
 
 ### The Americas, still without the word "colony"
 The Aztecs in Mexico at their peak: Tenochtitlan, a huge city on water. The Incas in the Andes hold an empire from the mountains to the shore. Neither knows that in twenty to thirty years people will come with horses, smallpox and a thirst for gold. Cortés will land in 1519. For now 1500 for them is their ordinary year of wars and tribute.
