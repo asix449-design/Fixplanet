@@ -22,6 +22,10 @@ export const energyEncyclopediaSlugs = [
   'offshore-wind',
   'hydropower',
   'pumped-hydro',
+  'nuclear-fission',
+  'heat-pumps',
+  'solar-microgrids',
+  'farm-biogas-power',
 ] as const;
 
 export type EnergyEncyclopediaSlug = (typeof energyEncyclopediaSlugs)[number];
@@ -154,6 +158,50 @@ export const energyEncyclopediaMeta: {
       'CC BY-SA 4.0',
       'https://creativecommons.org/licenses/by-sa/4.0/',
       'https://commons.wikimedia.org/wiki/File:Bath_County_Pumped_Storage_Station.jpg',
+    ),
+  },
+  {
+    slug: 'nuclear-fission',
+    image: img(
+      'cattenom-nuclear-plant.webp',
+      1100,
+      733,
+      'CC BY 4.0',
+      'https://creativecommons.org/licenses/by/4.0/',
+      'https://commons.wikimedia.org/wiki/File:Cattenom-Kernkraftwerk-02-2013-gje.jpg',
+    ),
+  },
+  {
+    slug: 'heat-pumps',
+    image: img(
+      'heat-pump-in-snow.webp',
+      1200,
+      788,
+      'CC BY-SA 4.0',
+      'https://creativecommons.org/licenses/by-sa/4.0/',
+      'https://commons.wikimedia.org/wiki/File:Ecodan_outdoor_unit_in_the_snow.jpg',
+    ),
+  },
+  {
+    slug: 'solar-microgrids',
+    image: img(
+      'bayelsa-solar-mini-grid.webp',
+      800,
+      600,
+      'CC BY-SA 4.0',
+      'https://creativecommons.org/licenses/by-sa/4.0/',
+      'https://commons.wikimedia.org/wiki/File:Mini-Grid_Bayelsa.jpg',
+    ),
+  },
+  {
+    slug: 'farm-biogas-power',
+    image: img(
+      'great-thorns-biogas-plant.webp',
+      1200,
+      676,
+      'CC BY-SA 2.0',
+      'https://creativecommons.org/licenses/by-sa/2.0/',
+      'https://commons.wikimedia.org/wiki/File:Biogas_plant_at_Great_Thorns_Farm_near_Swaffham_-_geograph.org.uk_-_5621243.jpg',
     ),
   },
 ];

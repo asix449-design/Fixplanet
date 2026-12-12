@@ -214,7 +214,7 @@ const en: Record<string, SolutionCopy> = {
     fixTitle: 'Heat pumps for buildings',
     problem:
       'Space and water heating still burn gas or oil in much of Europe, North America, and temperate Asia. Buildings leak that heat all winter.',
-    fix: 'Air-source and ground-source heat pumps are the default heating kit in Norway, Sweden, and Finland and are rolling out across the EU. Cold-climate models work below freezing. They need a decent envelope, a grid that can take winter load, and refrigerants handled as chemicals, not slogans.',
+    fix: 'Heat pumps use electricity to move heat from outside air or the ground into a building. They are widely used in Norway, Sweden and Finland, through cold winters too. They need a well-insulated building, a grid that can carry the winter load, and refrigerant leaks kept in check.',
     imageAlt: 'An outdoor air-source heat pump unit running beside a brick wall in falling snow',
   },
   'rainwater-harvesting': {
@@ -612,7 +612,7 @@ const ru: Record<string, SolutionCopy> = {
     fixTitle: 'Тепловые насосы для зданий',
     problem:
       'Отопление и горячая вода всё ещё жгут газ или мазут в большей части Европы, Северной Америки и умеренной Азии. Здания всю зиму выпускают это тепло.',
-    fix: 'Воздушные и грунтовые тепловые насосы: обычный комплект отопления в Норвегии, Швеции и Финляндии и распространяются по ЕС. Холодоустойчивые модели работают ниже нуля. Нужны приличная оболочка здания, сеть, которая выдержит зимнюю нагрузку, и хладагенты как химикаты, а не лозунги.',
+    fix: 'Тепловые насосы тратят электричество на то, чтобы переносить тепло из наружного воздуха или грунта в здание. Их широко используют в Норвегии, Швеции и Финляндии, в том числе в холодные зимы. Им нужны хорошо утеплённое здание, сеть, которая выдержит зимнюю нагрузку, и контроль утечек хладагента.',
     imageAlt: 'Наружный блок воздушного теплового насоса у кирпичной стены в падающем снегу',
   },
   'rainwater-harvesting': {
@@ -1010,7 +1010,7 @@ const pl: Record<string, SolutionCopy> = {
     fixTitle: 'Pompy ciepła dla budynków',
     problem:
       'Ogrzewanie pomieszczeń i wody wciąż pali gaz albo olej w dużej części Europy, Ameryki Północnej i umiarkowanej Azji. Budynki całą zimę wypuszczają to ciepło.',
-    fix: 'Pompy ciepła powietrze-woda i gruntowe to standardowy zestaw grzewczy w Norwegii, Szwecji i Finlandii i wchodzą w całej UE. Modele zimnolubne działają poniżej zera. Potrzeba przyzwoitej obudowy budynku, sieci, która uniesie zimowe obciążenie, i czynników chłodniczych jako chemikaliów, nie haseł.',
+    fix: 'Pompy ciepła zużywają prąd, by przenosić ciepło z powietrza zewnętrznego lub gruntu do budynku. Są szeroko używane w Norwegii, Szwecji i Finlandii, także w mroźne zimy. Potrzebują dobrze ocieplonego budynku, sieci, która udźwignie zimowe obciążenie, i kontroli wycieków czynnika chłodniczego.',
     imageAlt: 'Zewnętrzna jednostka powietrznej pompy ciepła przy ceglanej ścianie w padającym śniegu',
   },
   'rainwater-harvesting': {
@@ -1408,7 +1408,7 @@ const lv: Record<string, SolutionCopy> = {
     fixTitle: 'Siltumsūkņi ēkām',
     problem:
       'Telpu un ūdens apkure joprojām dedzina gāzi vai eļļu lielā daļā Eiropas, Ziemeļamerikas un mērenās Āzijas. Ēkas visu ziemu laiž šo siltumu ārā.',
-    fix: 'Gaisa un grunts siltumsūkņi ir parastais apkures komplekts Norvēģijā, Zviedrijā un Somijā un izvēršas visā ES. Aukstuma modeļi strādā zem nulles. Vajag pieklājīgu ēkas apvalku, tīklu, kas iztur ziemas slodzi, un aukstumaģentus kā ķimikālijas, ne saukļus.',
+    fix: 'Siltumsūkņi izmanto elektrību, lai pārvietotu siltumu no ārgaisa vai grunts ēkā. Tos plaši izmanto Norvēģijā, Zviedrijā un Somijā, arī aukstās ziemās. Tiem vajadzīga labi siltināta ēka, tīkls, kas iztur ziemas slodzi, un aukstumaģenta noplūžu kontrole.',
     imageAlt: 'Āra gaisa siltumsūkņa bloks pie ķieģeļu sienas krītošā sniegā',
   },
   'rainwater-harvesting': {

@@ -913,5 +913,45 @@
     "license": "Creative Commons Attribution-ShareAlike 4.0 International",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "note": "Bath County Pumped Storage Station, Virginia, 18 June 2023. Article photo for the Energy encyclopedia page. Cropped to a wide band, resized to 1000 px wide, light softening (Gaussian radius 0.9) so the WebP stays under 120 KB, WebP quality 82."
+  },
+  {
+    "slug": "nuclear-fission-article",
+    "file": "cattenom-nuclear-plant.webp",
+    "commonsTitle": "Cattenom-Kernkraftwerk-02-2013-gje.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cattenom-Kernkraftwerk-02-2013-gje.jpg",
+    "artist": "Gerd Eichmann",
+    "license": "Creative Commons Attribution 4.0 International",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "Cattenom nuclear power plant, 2013 (Commons date field 15 August 2013; the file name says 02-2013). Article photo for the Energy encyclopedia page. Full frame resized to 1100 px wide, WebP quality 82. No text in the bitmap."
+  },
+  {
+    "slug": "heat-pumps-article",
+    "file": "heat-pump-in-snow.webp",
+    "commonsTitle": "Ecodan outdoor unit in the snow.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ecodan_outdoor_unit_in_the_snow.jpg",
+    "artist": "PeterEastern",
+    "license": "Creative Commons Attribution-ShareAlike 4.0 International",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Outdoor heat pump unit with snow on its casing, 13 March 2021. Location not stated on Commons. Article photo for the Energy encyclopedia page. Cropped on the right (13 percent) to remove a small brand label, resized to 1200 px wide, WebP quality 84. No text in the bitmap."
+  },
+  {
+    "slug": "solar-microgrids-article",
+    "file": "bayelsa-solar-mini-grid.webp",
+    "commonsTitle": "Mini-Grid Bayelsa.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mini-Grid_Bayelsa.jpg",
+    "artist": "Rupumped",
+    "license": "Creative Commons Attribution-ShareAlike 4.0 International",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Aerial view of a solar mini-grid in Bayelsa, Nigeria, 27 January 2020. The photographer does not name the site. Article photo for the Energy encyclopedia page. Full frame resized to 800 px wide, WebP quality 82. No text in the bitmap."
+  },
+  {
+    "slug": "farm-biogas-power-article",
+    "file": "great-thorns-biogas-plant.webp",
+    "commonsTitle": "Biogas plant at Great Thorns Farm near Swaffham - geograph.org.uk - 5621243.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Biogas_plant_at_Great_Thorns_Farm_near_Swaffham_-_geograph.org.uk_-_5621243.jpg",
+    "artist": "Colin Park (geograph.org.uk)",
+    "license": "Creative Commons Attribution-ShareAlike 2.0 Generic",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "note": "Biogas plant at Great Thorns Farm near Swaffham, Norfolk, 7 October 2017. The page carries no figures for this plant. Article photo for the Energy encyclopedia page. Full frame resized to 1200 px wide, WebP quality 86. No text in the bitmap."
   }
 ]

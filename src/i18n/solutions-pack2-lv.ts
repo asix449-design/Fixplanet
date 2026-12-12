@@ -169,11 +169,11 @@ export const pack2Lv: Record<string, SolutionCopy> = {
     imageAlt: 'Trīs aizu dambis uz Jandzi: betona siena un pārplūde, augšpusē ūdenskrātuve',
   },
   'nuclear-fission': {
-    problemTitle: 'Vajag stabilu mazoglekļa MWh bez laikapstākļiem',
+    problemTitle: 'Stabila jauda joprojām no akmeņogļu un gāzes',
     fixTitle: 'Kodolšķelšanās (esošais parks)',
-    problem: 'Vajag stabilu mazoglekļa MWh bez laikapstākļiem',
-    fix: 'Komerciālie reaktori, kas jau strādā tīklā. Šis ir esošais parks, ne laboratorijas ideja par maziem modulārajiem reaktoriem.',
-    imageAlt: 'Cattenom AES: četri darbojošies bloki un dzesēšanas torņi pie Mozeles',
+    problem: 'Tīkliem visu diennakti vajadzīga vienmērīga jauda, un liela tās daļa joprojām nāk no akmeņogļu un gāzes dedzināšanas.',
+    fix: 'Atomelektrostacijas, kas jau strādā tīklā, dod vienmērīgu elektrību. Starptautiskā Atomenerģijas aģentūra uzskaita 419 darbojošos reaktorus 31 valstī.',
+    imageAlt: 'Četri Cattenom atomelektrostacijas dzesēšanas torņi ar paceļošiem tvaikiem, skats pāri laukiem',
   },
   'concentrating-solar-power': {
     problemTitle: 'Daudz saules dienā, maz lēta vakara uzkrājuma objektā',
@@ -185,9 +185,9 @@ export const pack2Lv: Record<string, SolutionCopy> = {
   'farm-biogas-power': {
     problemTitle: 'Kūtsmēslu metāns un dīzeļģeneratori lopkopības fermās',
     fixTitle: 'Ferma biogāze uz elektrību',
-    problem: 'Kūtsmēslu metāns un dīzeļģeneratori lopkopības fermās',
-    fix: 'Fermentācijas iekārtas fermās: kūtsmēsli dod biogāzi motoram vai koģenerācijai. Jau lietots (ASV Vides aizsardzības aģentūras programma AgSTAR un līdzīgi).',
-    imageAlt: 'Divi balti biogāzes kupoli Great Thorns Farm stacijā pie Svaffemas, skats pāri zālei',
+    problem: 'Kūtsmēsli lagūnās un tvertnēs izdala metānu, un daļa fermu joprojām izmanto dīzeļģeneratorus.',
+    fix: 'Fermentācijas iekārtas fermās savāc biogāzi no kūtsmēsliem un sadedzina to dzinējos vai koģenerācijas iekārtās, iegūstot elektrību un siltumu. ASV Vides aizsardzības aģentūra 2024. gada jūnijā saskaitīja 400 šādu iekārtu ASV lopkopības fermās.',
+    imageAlt: 'Divi balti biogāzes kupoli fermā pie Swaffham, skats pāri zālei',
   },
   'reclaimed-asphalt-pavement': {
     problemTitle: 'Jauna šķembas un bitumens katram ceļa remontam',

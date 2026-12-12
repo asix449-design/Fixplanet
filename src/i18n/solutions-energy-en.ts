@@ -419,4 +419,225 @@ export const detail: Record<EnergyEncyclopediaSlug, EnergyDetailCopy> = {
       },
     ],
   },
+  "nuclear-fission": {
+    title: "Nuclear fission, the operating fleet: Cattenom, France, and the world's reactors",
+    hook: "Four reactors in north-eastern France and 419 reactors worldwide show what the running nuclear fleet delivers and what keeping it running takes.",
+    imageAlt: "Four cooling towers of the Cattenom nuclear power plant stand behind a harvested field and a field of maize, with white steam rising from two of them into a pale sky.",
+    caption: "The Cattenom nuclear power plant in the Grand Est region of France, with steam rising from its cooling towers, in 2013.",
+    credit: "Photo: Gerd Eichmann, via Wikimedia Commons, licence Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/). File page: https://commons.wikimedia.org/wiki/File:Cattenom-Kernkraftwerk-02-2013-gje.jpg",
+    what: [
+      "A nuclear fission power plant splits atoms of uranium in a reactor and uses the heat to make steam that turns a turbine. This page covers only reactors that run today. The International Atomic Energy Agency (IAEA) keeps the Power Reactor Information System (PRIS). When read on 12 December 2026, it listed 419 reactors in operation in 31 countries, with a combined net capacity of 381,222 megawatts, and 2,635 terawatt hours of nuclear electricity produced worldwide in 2025. PRIS lists the four Cattenom reactors as pressurised water reactors, a design that keeps the cooling water under high pressure.",
+    ],
+    why: [
+      "Cattenom, in the Moselle department in the Grand Est region of north-eastern France, has four reactors of 1,300 megawatts net each. PRIS gives their grid connection dates as 13 November 1986, 17 September 1987, 6 July 1990 and 27 May 1991. The operator is Électricité de France (EDF). In 2024 the plant produced 28.57 terawatt hours, which EDF says is 8% of French nuclear output and equal to 75% of the electricity needs of the Grand Est region.",
+      "France is a case where nuclear supplies most of the grid. RTE, the operator of the French transmission grid, reports that nuclear plants produced 361.7 terawatt hours of the 539.0 generated in France in 2024, after a historic low of 279.0 in 2022, and that nuclear and renewables together made up 95% of French generation. The Cour des comptes, France's national audit court, says the 57 reactors run by EDF provide more than two thirds of the country's electricity.",
+    ],
+    read: [
+      "Capacity and output differ. Four reactors of 1,300 megawatts running every hour of 2024, a leap year of 8,784 hours, would give 45.7 terawatt hours. Cattenom produced 28.57, about 63% of that, by our own calculation. EDF's press sheet lists three outages at Cattenom in 2024, including the third ten-year inspection of unit 4. The sources do not split the rest of the gap, so this page does not either.",
+      "Reliability is measured in more than one way. The World Nuclear Association, using PRIS data, gives a world average capacity factor of 83% for 2024 and 82% for 2023, and a record 2,667 terawatt hours of nuclear output in 2024. The Cour des comptes measures the availability of the French fleet and finds an average of 74% over 2014 to 2024, against 80% in the decade before. Capacity factor and availability are different measures of different fleets, so the numbers should not be set against each other. Carbon figures also depend on method: EDF's Cattenom sheet states 4 grams of carbon dioxide per kilowatt hour over the life cycle of the plant, which is an operator's figure, while RTE reports 21.7 grams of carbon dioxide equivalent per kilowatt hour for all French generation in 2024.",
+    ],
+    limits: [
+      "Ageing and upkeep cost a great deal. The Cour des comptes counts 56 historic EDF reactors in operation, not including the newer reactor at Flamanville, and says maintenance now costs more than 6 billion euros a year. It puts the Grand Carénage programme, which extends the life of the reactors and modernises them, at more than 100 billion euros for 2014 to 2035. The French nuclear safety authority requires a safety review every ten years, and says that operation beyond 40 years is only conceivable with an ambitious programme of safety improvements. On 1 July 2025 it took a position on the 20 reactors of 1,300 megawatts, the type at Cattenom: the measures planned by EDF and those it prescribed open the way to continued operation for the ten years after each fourth review, applied reactor by reactor.",
+      "At Cattenom, stress corrosion was found in 2021 on auxiliary pipes of several reactors, which disturbed the outage schedule. The third review of unit 4 could not be completed by its deadline of 19 December 2023, and the authority set a new deadline of 31 October 2024. EDF's annual report says that the third review of all four units concluded that they are fit to run until the next review at a satisfactory level of safety. The same report counts 49 significant events at Cattenom in 2024: 41 on safety, 4 on radiation protection, 3 on the environment and 1 on transport. Of the safety events, 2 were at level 1 of the international scale of nuclear events, plus 1 generic level 1 event shared with other EDF reactors. The press sheet adds 29 inspections by the safety authority, 9 of them unannounced, and a highest individual dose received of 6.773 millisieverts, against an annual legal limit of 20.",
+      "Waste is counted nationally, not by plant. The French national radioactive waste agency, Andra, counted about 1,760,000 cubic metres of radioactive waste of all categories and economic sectors in France at the end of 2021. Of this, 4,320 cubic metres of high-level waste and 39,500 cubic metres of intermediate-level long-lived waste have no disposal facility yet and stay at the sites of their producers, while a deep disposal project is under development. About 75% of the total volume, 1,320,000 cubic metres, was already disposed of in Andra facilities, and about 25%, 441,000 cubic metres, was still held at producer sites. The inventory does not give a figure for Cattenom alone.",
+    ],
+    sources: [
+      {
+        label: "International Atomic Energy Agency: Power Reactor Information System (PRIS), world statistics",
+        url: "https://pris-stats.iaea.org/",
+      },
+      {
+        label: "International Atomic Energy Agency: Power Reactor Information System (PRIS), reactors of France (data)",
+        url: "https://pris-stats.iaea.org/reactor/reactors-by-code/FR",
+      },
+      {
+        label: "Électricité de France: Cattenom nuclear power plant, press sheet 2025 (in French)",
+        url: "https://www.edf.fr/sites/groupe/files/2025-03/Fiche%20presse_%20CNPE%20DE%20CATTENOM_2025.pdf",
+      },
+      {
+        label: "Électricité de France: Cattenom nuclear power plant, annual report 2024 (in French)",
+        url: "https://www.edf.fr/sites/groupe/files/2025-06/EDF_RAPPORT_Cattenom_2024_basse%20definition_0.pdf",
+      },
+      {
+        label: "French nuclear safety authority: Cattenom, third periodic review of reactor 4 (in French)",
+        url: "https://reglementation-controle.asnr.fr/information/archives-des-actualites/centrale-nucleaire-de-cattenom-3e-reexamen-periodique-du-reacteur-4",
+      },
+      {
+        label: "French nuclear safety authority: periodic reviews of nuclear power plants (in French)",
+        url: "https://reglementation-controle.asnr.fr/controle/reexamens-periodiques/reexamens-periodiques-pour-les-centrales-nucleaires",
+      },
+      {
+        label: "RTE: Electricity report 2024, summary (in French)",
+        url: "https://analysesetdonnees.rte-france.com/bilan-electrique-2024/synthese",
+      },
+      {
+        label: "Cour des comptes: Maintenance of the EDF nuclear fleet in France (17 November 2025, in French)",
+        url: "https://www.ccomptes.fr/fr/publications/la-maintenance-du-parc-electronucleaire-dedf-en-france",
+      },
+      {
+        label: "Andra: National inventory of radioactive materials and waste, Essentials 2023",
+        url: "https://inventaire.andra.fr/sites/default/files/pdf/20230316_-_andra_-_inventaire_national_-_essentiel_-en.pdf",
+      },
+      {
+        label: "World Nuclear Association: World Nuclear Performance Report 2025 (industry association, built on PRIS data)",
+        url: "https://world-nuclear.org/images/articles/World_Nuclear_Performance_Report_2025_ec7e189b.pdf",
+      },
+    ],
+  },
+  "heat-pumps": {
+    title: "Heat pumps: Norway and Finland",
+    hook: "In Norway 41% of households had a heat pump in 2022, and in Finland more than 1.6 million have been sold. Both countries are cold, which makes them a hard test for a machine that moves heat instead of making it.",
+    imageAlt: "Close view of the fan grille of an outdoor heat pump unit, with a thick layer of snow on its side beside a red brick wall and snowflakes in the air.",
+    caption: "An outdoor heat pump unit with snow packed on its casing, in March 2021. The photographer does not say where it stands.",
+    credit: "Photo: PeterEastern, via Wikimedia Commons, licence Creative Commons Attribution Share Alike 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), cropped on the right. File page: https://commons.wikimedia.org/wiki/File:Ecodan_outdoor_unit_in_the_snow.jpg",
+    what: [
+      "A heat pump uses electricity to move heat from outside air, the ground or water into a building. Because most of the heat is moved rather than made, it can deliver more heat than the electricity it uses. The International Energy Agency (IEA) says that almost 85% of the heat pumps sold for buildings worldwide are air-source units, and that heat pumps supplied about 5% of global heating needs and about 12% of space heating needs in 2024. In Norway in 2015, according to the Norwegian Water Resources and Energy Directorate (NVE), heat pumps produced about 15 terawatt hours of heat from 6.5 terawatt hours of electricity, and took the other 8.5 from the surroundings. That is about 2.3 units of heat for each unit of electricity, by our own division.",
+    ],
+    why: [
+      "In Statistics Norway's survey for 2022, 41% of households had a heat pump, up from 27% in 2012. The share was 65% of detached houses, 33% of terraced and two-family houses and 13% of flats in blocks. About 35% of all households had an air-to-air heat pump, and 7% had another type that draws heat from the ground, water or rock. Heating with fuel oil has been banned since 2020. NVE's 2016 report, which uses data for 2015, counted about 750,000 heat pumps in Norway, most of them air-to-air units below 10 kilowatts in homes.",
+      "In Finland, the Finnish Heat Pump Association (SULPU) reports more than 100,000 heat pumps sold in 2024: 85,000 air-to-air, 7,000 air-to-water, 7,000 ground-source and 1,900 exhaust-air units. More than 1.6 million have been sold there over past decades, and a third of today's air-to-air sales replace older units. For Sweden, the IEA's 2022 report says that Sweden and Finland had heat pumps in over 40% of buildings and Norway in 60%, and that every fourth Swedish house has a ground-source heat pump.",
+    ],
+    read: [
+      "Different counts give different answers. Statistics Norway counts households and finds 41% in 2022. The IEA counts buildings and gives 60% for Norway in its 2022 report. The two figures come from different years and sources, so they do not contradict each other and should not be set against each other. The share also depends on the kind of home: 65% of detached houses, but 13% of flats in blocks.",
+      "Savings are always measured against something. Researchers at SINTEF, a Norwegian research institute, studied 675 detached houses across Norway. In most locations, houses with air-to-air heat pumps used 4% to 21% less electricity per square metre in winter than houses with electric heaters, and had a 10% to 12% lower peak load. The comparison is with electric heaters, not with oil or gas. Statistics Norway says that household energy use fell by about 13% between 2012 and 2022, from about 20,200 to 17,500 kilowatt hours, and that this is probably linked to more heat pumps and other savings. It adds that warmer weather helped as well, so the fall cannot be credited to heat pumps alone. NVE notes that sales of air-to-air units fell after 2010, probably because of falling electricity prices and mild temperatures.",
+    ],
+    limits: [
+      "Cold weather and winter peaks. The IEA says that in cold climates the defrosting of the outdoor parts of an air-source heat pump can use extra energy, and that for very cold climates the next generation of heat pumps needs to be efficient over a wider range of temperatures. The SINTEF study says that more research, with a larger database and colder periods, would be useful. It also notes that the peak demand of buildings can coincide in cold periods and put stress on the grid. NVE's page of 2018 gives 24.49 gigawatt hours as the record hour of electricity use in Norway at that time, between 8 and 9 in the morning of 21 January 2016. The IEA found that in 2024 heat pumps represented 2% to 16% of annual peak electricity demand across major markets, depending on climate and level of adoption.",
+      "Cost, sales and refrigerants. The IEA says that high upfront costs, and electricity that carries higher taxes and levies than fossil fuels, slow adoption, and that global heat pump sales for buildings peaked in 2022 and slowed in 2023 and 2024. SULPU reports that Finnish sales fell by 13.7% in 2024, and puts this down to weak construction, interest rates and a gloomy investment climate. Refrigerants are fluorinated gases that warm the climate if they leak. The IEA says leaks can reduce the climate benefit, yet with today's refrigerants heat pumps still cut greenhouse gas emissions by at least 20% compared with a gas boiler, even when running on emissions-intensive electricity.",
+    ],
+    sources: [
+      {
+        label: "Statistics Norway: We use less energy, household energy use 2022 (in Norwegian)",
+        url: "https://www.ssb.no/energi-og-industri/energi/statistikk/energibruk-i-husholdningene/artikler/vi-bruker-mindre-energi",
+      },
+      {
+        label: "Norwegian Water Resources and Energy Directorate: Heat pumps in the energy system, report 2016 (in Norwegian)",
+        url: "https://publikasjoner.nve.no/rapport/2016/rapport2016_60.pdf",
+      },
+      {
+        label: "Norwegian Water Resources and Energy Directorate: Energy and effect (2018)",
+        url: "https://www.nve.no/energy-consumption-and-efficiency/energy-consumption-in-norway/energy-and-effect/",
+      },
+      {
+        label: "SINTEF: Impact of Space Heating Technologies on the Electricity Demand in Norwegian Detached Houses (2025)",
+        url: "https://www.sintef.no/en/publications/publication/0199c26d70fe-ef611a6f-9016-47da-8d8c-504a73b50b16/",
+      },
+      {
+        label: "Finnish Heat Pump Association: Heat pump sales fell 14% in 2024 (22 January 2025, in Finnish)",
+        url: "https://www.sulpu.fi/lampopumppujen-myynnissa-pudotusta-14-kasvu-uralle-palaamisen-merkit-jo-nahtavissa/",
+      },
+      {
+        label: "International Energy Agency: The Future of Heat Pumps (2022)",
+        url: "https://www.iea.org/reports/the-future-of-heat-pumps",
+      },
+      {
+        label: "International Energy Agency: Heat Pump Monitor 2026, key findings",
+        url: "https://www.iea.org/reports/heat-pump-monitor-2026/key-findings",
+      },
+    ],
+  },
+  "solar-microgrids": {
+    title: "Solar microgrids: Nigeria's mini-grids",
+    hook: "Nigeria paid private developers a grant for each connection to small solar grids in places the main grid does not serve. By December 2024 that had produced 180 mini-grids and 118,123 paid connections, well short of the 850 mini-grids once planned.",
+    imageAlt: "Aerial view of a solar mini-grid in Bayelsa, Nigeria: rows of solar panels on a cleared plot beside a small building with a blue roof, surrounded by palm trees and forest, with a river and a village in the distance.",
+    caption: "A solar mini-grid in Bayelsa, Nigeria, seen from above in January 2020. The photographer does not name the site, so this page does not tie the picture to any figure.",
+    credit: "Photo: Rupumped, via Wikimedia Commons, licence Creative Commons Attribution Share Alike 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). File page: https://commons.wikimedia.org/wiki/File:Mini-Grid_Bayelsa.jpg",
+    what: [
+      "A solar microgrid, called a mini-grid in Nigeria, is a small local power system: solar panels, batteries and a local network that serve one community. The Nigerian Electricity Regulatory Commission's Mini-Grid Regulations of 2023 use the term for isolated or interconnected systems of up to 1 megawatt of generation per site, with separate permit categories for isolated systems up to 100 kilowatts and from 100 kilowatts to 1 megawatt. One example is the mini-grid in the Rokota community, Niger State, which the Energy Sector Management Assistance Program (ESMAP) of the World Bank describes in a 2020 case study. It has 64 kilowatts of solar panels and 360 kilowatt hours of batteries, was commissioned in December 2019 and reaches 3,000 people.",
+    ],
+    why: [
+      "The need is large. The International Energy Agency (IEA) says 750 million people lived without electricity in 2023, and that 80% of them live in sub-Saharan Africa, around 600 million people. ESMAP estimated in 2019 that about half a billion people could be served cost-effectively by mini-grids, and notes that nearly all electricity systems in high-income countries began as isolated mini-grids that later joined together.",
+      "Nigeria's Electrification Project, run by the Rural Electrification Agency with World Bank support, paid developers a performance-based grant for each new mini-grid connection. By 15 December 2024 the World Bank counted 180 commissioned mini-grids with 118,123 verified and paid connections, of which 111,290 households and 6,833 micro, small and medium enterprises. They reached about 556,450 people and added 19.2 megawatts of solar capacity, and 75.0 million US dollars of results-based financing had been paid to developers. In its completion report of June 2025, the World Bank adds that mini-grids also electrified 2,405 public institutions.",
+    ],
+    read: [
+      "Price and subsidy. According to the World Bank completion report, customers paid about 150 naira per kilowatt hour for mini-grid power, more than double the average grid tariff of 70 naira, and still more than 95% of bills were collected. The grant moved from 350 to 600 and back to 450 US dollars per connection during the project, and the World Bank puts the average capital subsidy at about 475 US dollars per mini-grid connection, with 82.8 million dollars paid out for mini-grids. ESMAP noted in 2020 that tariffs that cover the full cost are higher than subsidised retail rates.",
+      "Counts differ by source. The World Bank counts 180 mini-grids in December 2024, and the project page of the Rural Electrification Agency shows 176. This page uses the World Bank figure. The whole programme, solar home systems and mini-grids together, reached 1,228,798 households by April 2025, so the mini-grid numbers above are only part of it.",
+    ],
+    limits: [
+      "Plan against result. At appraisal, the aim was about 850 privately built mini-grids, around 300,000 households and 30,000 enterprises. By December 2024 the count was 180 mini-grids, 111,290 households and 6,833 enterprises. The closing targets in the World Bank's results table were lower than the appraisal aim: 60,000 households, 2,300 enterprises, 300,000 people and 15.5 megawatts, and all were exceeded. The completion report names causes of delay: the fall of the naira, remoteness, security problems and flooding raised costs and slowed work. Developers chose their own sites and went for accessible, commercially viable places, with limited reach into remote or conflict-affected areas. Most connections went to households, with limited focus on productive use such as businesses, and the report says that mini-grids without anchor or commercial customers struggle to earn enough to last.",
+      "What comes next for the systems. The completion report says that lithium-ion batteries are expected to reach replacement cycles from 2027, which adds cost, and that currency swings remain a threat to affordability and to the finances of mini-grids. The regulations of 2023 also set rules for the day the main grid arrives: the mini-grid owner can hand its assets over to the distribution company and receives compensation before the handover. They added a clustered settlement tariff option, which the completion report links to evidence that customers were willing to pay 150 naira per kilowatt hour for reliable supply.",
+    ],
+    sources: [
+      {
+        label: "International Energy Agency: SDG7 data and projections, access to electricity",
+        url: "https://www.iea.org/reports/sdg7-data-and-projections/access-to-electricity",
+      },
+      {
+        label: "World Bank, ESMAP: Mini Grids for Half a Billion People, executive summary (25 June 2019)",
+        url: "https://www.esmap.org/publications/2019-mini-grids-half-billion-people-market-outlook-and-handbook-decision-makers",
+      },
+      {
+        label: "World Bank, ESMAP: State of the Global Mini-Grids Market Report 2020, Nigeria case study",
+        url: "https://rise.esmap.org/sites/default/files/library/nigeria/Electricity%20Access/Nigeria_STATE%20OF%20THE%20GLOBAL%20MINI-GRIDS%20MARKET%20REPORT%202020_Case_Study.pdf",
+      },
+      {
+        label: "World Bank: Nigeria Electrification Project, implementation completion and results report (30 June 2025)",
+        url: "https://documents1.worldbank.org/curated/en/099071425165526450/pdf/BOSIB-b0c87311-cf8c-4056-b56a-6a732969fa65.pdf",
+      },
+      {
+        label: "World Bank: Nigeria Electrification Project, implementation status and results report (December 2024)",
+        url: "https://documents1.worldbank.org/curated/en/099123024214039631/pdf/P161885-bc5f2bca-9f95-4934-8e58-4c8592e0b7b4.pdf",
+      },
+      {
+        label: "Rural Electrification Agency of Nigeria: Nigeria Electrification Programme",
+        url: "https://nep.rea.gov.ng/",
+      },
+      {
+        label: "Nigerian Electricity Regulatory Commission: Mini-Grid Regulations 2023",
+        url: "https://nerc.gov.ng/wp-content/uploads/2024/01/MINIGRIDREGULATIONS.pdf",
+      },
+    ],
+  },
+  "farm-biogas-power": {
+    title: "Farm biogas power: US livestock digesters and Europe's biogas",
+    hook: "Manure gives off methane as it rots, and a digester collects the gas and burns it for electricity and heat. The United States had 400 such systems on livestock farms in June 2024, but since 2017 nearly all the growth has been in gas for vehicles and pipelines, not in electricity.",
+    imageAlt: "Two large pale domes of a biogas plant stand behind a grass field and a dirt track under a cloudy sky, with a hedge and trees on the right.",
+    caption: "A biogas plant at Great Thorns Farm near Swaffham, Norfolk, England, in October 2017. This page has no figures for this plant; its numbers come from the United States and Europe.",
+    credit: "Photo: Colin Park, geograph.org.uk, via Wikimedia Commons, licence Creative Commons Attribution Share Alike 2.0 (https://creativecommons.org/licenses/by-sa/2.0/). File page: https://commons.wikimedia.org/wiki/File:Biogas_plant_at_Great_Thorns_Farm_near_Swaffham_-_geograph.org.uk_-_5621243.jpg",
+    what: [
+      "Manure kept without air, in a covered lagoon or a closed tank, ferments into biogas, a gas rich in methane. The AgSTAR programme of the US Environmental Protection Agency says the gas can be burned to generate electricity, used as fuel for boilers or furnaces, cleaned to pipeline-quality gas, or compressed as vehicle fuel. In combined heat and power projects the leftover heat warms the digester or nearby buildings. Of the 400 US systems counted in June 2024, 174 were covered lagoons, 107 plug-flow, 105 complete-mix and 14 of other designs.",
+    ],
+    why: [
+      "AgSTAR counted 400 operating manure digesters in the United States in June 2024: 343 on dairy farms, 50 on hog farms, 8 on poultry farms and 9 on beef farms, with some taking manure from more than one kind of animal. There were 25 in 2000. In 2023 they reduced greenhouse gas emissions by 14.8 million tonnes of carbon dioxide equivalent, 13.8 of it from methane that was not released and the rest from emissions avoided elsewhere, and generated energy equal to 3.29 million megawatt hours. For scale, the US Department of Energy puts methane emissions from US manure management at 2.31 million tonnes in 2022.",
+      "The AgSTAR database lists farms one by one. AA Dairy Digester in Candor, New York, a plug-flow digester running since 1998, has 520 dairy animals and reports 613,000 kilowatt hours of electricity a year, with cogeneration. The Bidart-Old River digester near Bakersfield, California, a covered lagoon started in 2013, has 15,500 dairy animals and reports 16,206,000 kilowatt hours of electricity a year. In Europe, the European Biogas Association, an industry body, reports 22 billion cubic metres of biogas and biomethane produced in 2023, equal to 7% of the natural gas consumed in the European Union. That covers all feedstocks, not only farms. Biomethane was 4.9 billion cubic metres of it, and 15% of the biomethane used in 2023 went to power generation.",
+    ],
+    read: [
+      "Per-animal figures are rough. 613,000 kilowatt hours for 520 animals is about 1,180 per animal, and 16,206,000 for 15,500 is about 1,050. A third entry in the same database, Bidart-Stockdale, lists 1,700 dairy animals and 4,204,800 kilowatt hours, about 2,470 per animal. The Environmental Protection Agency says the data come from voluntary sources, that it cannot guarantee their accuracy and that the database is not exhaustive, so the rows should not be compared directly.",
+      "Avoided emissions are modelled, and energy is not the same as electricity. The 14.8 million tonnes is an estimate against what would otherwise have happened to the manure. The Department of Energy explains that such figures depend on a counterfactual, a weighted average of how manure would otherwise be managed, and that its method leaves out emissions when digestate is later spread on fields. The 3.29 million megawatt hours counts all uses of the gas: electricity projects generated 952.2 million kilowatt hours in 2023, about 29% of it by our own division, and projects that sell gas supplied the other 2,335.5 million kilowatt hours equivalent.",
+    ],
+    limits: [
+      "Power is not where the growth is. AgSTAR's tables show electricity from digesters at about the same level since 2013: 945.7 million kilowatt hours then and 952.2 million in 2023. Projects using combined heat and power or electricity numbered 200 in 2013 and 191 in 2024, while projects selling compressed gas or pipeline gas rose from 6 to 191. AgSTAR says 73 more systems were under construction or being modified to upgrade biogas to renewable natural gas, and that 13 projects, about 3.2%, flare their biogas full time. It estimates that biogas systems are technically feasible for over 8,000 large dairy and hog operations, against 400 running, and says the economics of poultry and beef systems vary. In the EU the same split shows: the International Energy Agency says that EU biogas, used mainly for electricity and combined heat and power, grew 1% in 2024 while biomethane grew 14%, and that Germany makes 53% of EU biogas production.",
+      "Leaks and venting. Researchers at Cornell University surveyed twelve biogas capture systems on dairy farms in New York State once a quarter for at least a year, using an infrared gas imaging camera. At the eight sites completed by March 2025, digesters vented biogas more than they leaked it, while covered manure storage with a flare leaked more than it vented. The researchers say that flares struggle with variable gas flow and quality, so the gas goes uncombusted for long periods of the year, and that more data are needed. The text is a conference proceeding, not a refereed publication.",
+    ],
+    sources: [
+      {
+        label: "US Environmental Protection Agency, AgSTAR: Data and trends",
+        url: "https://www.epa.gov/agstar/agstar-data-and-trends",
+      },
+      {
+        label: "US Environmental Protection Agency, AgSTAR: Livestock anaerobic digester database",
+        url: "https://www.epa.gov/agstar/livestock-anaerobic-digester-database",
+      },
+      {
+        label: "US Department of Energy: A generic counterfactual greenhouse gas emission factor for life-cycle assessment of manure-derived biogas and renewable natural gas (January 2025)",
+        url: "https://www.energy.gov/sites/default/files/2025-01/generic-counterfactual-greenhouse-gas-emission-factor-for-life-cycle-assessment-of-manure-derived-biogas-and-renewable-natural-gas_010225.pdf",
+      },
+      {
+        label: "Livestock and Poultry Environmental Learning Community, Waste to Worth 2025: Methane leakage imaging, detection and quantification from dairy manure biogas capture systems",
+        url: "https://lpelc.org/methane-leakage-imaging-detection-and-quantification-from-dairy-manure-biogas-capture-systems/",
+      },
+      {
+        label: "European Biogas Association: 22 bcm of biogases were produced in Europe in 2023 (4 December 2024)",
+        url: "https://www.europeanbiogas.eu/news/22-bcm-of-biogases-were-produced-in-europe-in-2023according-to-a-new-report-released-today/",
+      },
+      {
+        label: "European Biogas Association: Statistical Report 2024 (preview)",
+        url: "https://www.europeanbiogas.eu/wp-content/uploads/2024/12/EBA_stats_report_complete_241204_preview.pdf",
+      },
+      {
+        label: "International Energy Agency: Renewables 2025, biogases",
+        url: "https://www.iea.org/reports/renewables-2025/biogases",
+      },
+    ],
+  },
 };
