@@ -123,4 +123,132 @@ export const detail: Record<EnergyEncyclopediaSlug, EnergyDetailCopy> = {
       { label: "Pasaules Bankas Inspekcijas padome: Kenijas elektroapgādes paplašināšanas projekts", url: src("geothermal", 4) },
     ],
   },
+  "utility-scale-solar": {
+    title: "Tīkla mēroga saules enerģija: Topaz Solar Farm, Kalifornija",
+    hook: "550 MW stacija Kalifornijas līdzenumā rāda, ko dod viena liela saules ferma un ar ko jātiek galā tās tīklam, bet saules elektrības ražošana pasaulē 2025. gadā pieauga par 30%.",
+    imageAlt: "Zilu saules paneļu rindas uz tērauda rāmjiem stāv uz kailas sausas zemes zem zilām debesīm ar baltiem mākoņiem saules fermā Topaz Kalifornijā.",
+    caption: "Saules paneļu uzstādīšana Topaz saules fermā Kalifornijā, 2012. gada oktobrī.",
+    credit: "Foto: Sarah Swenty, ASV Zivju un savvaļas dzīvnieku dienests, caur Vikikrātuvi, publiskais domēns kā ASV federālās valdības darbs. Faila lapa: https://commons.wikimedia.org/wiki/File:Solar_Panels_at_Topaz_Solar_2_%288159035028%29.jpg",
+    what: [
+      "Tīkla mēroga saules enerģija ir lielas fotoelementu stacijas: paneļu lauki, kas saules gaismu pārvērš tieši elektrībā un caur apakšstaciju ievada augstsprieguma tīklā. Paneļi uz jumta ir cits veids. Topaz saules ferma Sanluisobispo apgabalā Kalifornijā ir labi dokumentēts piemērs. Pēc tās operatora teiktā, būvniecības brīdī tā bija lielākā saules ferma pasaulē.",
+    ],
+    why: [
+      "Topaz jauda ir 550 MW, un tajā ir aptuveni 8,5 miljoni paneļu, norāda operators, uzņēmums BHE Renewables. Būvniecība sākās 2011. gadā, un elektrība tiek pārdota energouzņēmumam Pacific Gas and Electric ilgtermiņa līgumā. ASV Nacionālās aeronautikas un kosmosa pārvaldes Zemes observatorija apraksta 9,5 kvadrātjūdžu (25,6 km²) lielu teritoriju Karrizo līdzenumā, paneļi ir uzstādīti aptuveni 1,5 m virs zemes. Operators lēš, ka stacija apgādā aptuveni 180 000 mājokļu ekvivalentu un novērš aptuveni 407 000 tonnu oglekļa dioksīda gadā. Dabas aizsardzībai atvēlēti 4700 akru (aptuveni 1900 ha), un veģetāciju uztur ganīti aitu bari. ASV Enerģētikas departaments projektu vērtēja kā nominālās jaudas 550 MW staciju, kad izskatīja federālo kredīta garantiju.",
+      "Visā pasaulē saule tagad ir galvenais jaunās jaudas avots. Pētniecības centrs Ember ziņo, ka saules elektrības ražošana 2025. gadā pieauga par rekordlielajiem 636 TWh jeb par 30% līdz 2778 TWh, vairāk nekā desmit reižu vairāk nekā 256 TWh 2015. gadā. Šis pieaugums sedza 75% no pasaules elektrības pieprasījuma kāpuma. Starptautiskā enerģētikas aģentūra (SEA) paredz, ka saules fotoelementi dos gandrīz 80% no 4600 GW atjaunojamās jaudas, ko pasaule pievienos no 2025. līdz 2030. gadam, un tam palīdz moduļu cenu kritums Ķīnā par vairāk nekā 60% kopš 2023. gada.",
+    ],
+    read: [
+      "Jauda un izstrāde ir dažādi skaitļi. 550 MW ir tas, ko Topaz var dot pilnā saulē. Gada laikā tas dod mazāk, jo naktī paneļi neražo neko, bet zem mākoņiem ražo maz. 180 000 mājokļu ir operatora ekvivalents šai gada enerģijai, nevis klientu skaits.",
+      "Avoti atšķiras arī sīkumos. Operators min aptuveni 8,5 miljonus paneļu, bet observatorija raksta par deviņiem miljoniem moduļu. Operators kā ekspluatācijas gadu norāda 2015., bet observatorija raksta, ka staciju ieslēdza 2014. gada novembrī un būvniecība beidzās 2015. gada februārī. Lielas stacijas nav visa saules enerģētika: SEA paredz, ka izkliedētās sistēmas, tas ir, jumta, komerciālie un autonomie projekti, dos 42% no saules fotoelementu pieauguma līdz 2030. gadam.",
+    ],
+    limits: [
+      "Šāda izmēra stacijai vajag tīklu, kas spēj uzņemt tās izstrādi. 2024. gadā Kalifornijas tīkla operators ierobežoja 3,4 miljonus MWh vēja un saules elektrības, par 29% vairāk nekā 2023. gadā, un 93% no tās bija saules elektrība, norāda ASV Enerģētikas informācijas administrācija. Šādi ierobežojumi rodas, kad līnijas ir pārslogotas vai piedāvājums pārsniedz pieprasījumu, un visbiežāk pavasarī. Bateriju jauda šajā tīklā 2024. gadā pieauga no 8,0 līdz 11,6 GW, kas palīdz pārnest saules elektrību uz vakaru, taču pavasarī ierobežojumi joprojām iespējami.",
+      "Pieslēgšanās ir lēna. Lorensa Berklijas Nacionālā laboratorija 2024. gada beigās saskaitīja aptuveni 956 GW saules jaudas ASV tīklu pieslēguma rindās. Lielākā daļa netiks uzbūvēta: no jaudas, kas rindās nonāca no 2000. līdz 2019. gadam, līdz 2024. gada beigām darbojās tikai 13%, bet 77% pieteikumu atsaukti. Reģionos ar datiem projekti, kas uzbūvēti no 2018. līdz 2024. gadam, gaidīja vidēji (mediāna) vairāk nekā 4 gadus. SEA piebilst, ka ierobežojumi un negatīvas elektrības cenas vairākos tirgos kļūst biežāki, bet saules moduļu ražošana paliek koncentrēta vienā valstī, un 2030. gadā paredzama daļa virs 90% galvenajos posmos.",
+    ],
+    sources: [
+      { label: "BHE Renewables: Topaz saules fermas", url: src("utility-scale-solar", 0) },
+      { label: "ASV Nacionālās aeronautikas un kosmosa pārvaldes Zemes observatorija: Topaz saules ferma, Kalifornija (2015. gada 5. marts)", url: src("utility-scale-solar", 1) },
+      { label: "ASV Enerģētikas departaments: ietekmes novērtējums EIS-0458, ierosinātā kredīta garantija Topaz saules fermas būvniecībai un palaišanai", url: src("utility-scale-solar", 2) },
+      { label: "Starptautiskā enerģētikas aģentūra: «Atjaunojamie resursi 2025», kopsavilkums", url: src("utility-scale-solar", 3) },
+      { label: "Starptautiskā enerģētikas aģentūra: «Atjaunojamie resursi 2025», atjaunojamā elektroenerģija", url: src("utility-scale-solar", 4) },
+      { label: "Ember: Globālais elektroenerģijas pārskats 2026", url: src("utility-scale-solar", 5) },
+      { label: "ASV Enerģētikas informācijas administrācija: saules un vēja elektrības ierobežojumi Kalifornijā kļūst biežāki (2025. gada 28. maijs)", url: src("utility-scale-solar", 6) },
+      { label: "Lorensa Berklijas Nacionālā laboratorija: «Rindā», 2025. gada izdevums (dati līdz 2024. gada beigām)", url: src("utility-scale-solar", 7) },
+    ],
+  },
+  "offshore-wind": {
+    title: "Jūras vējš: Middelgrunden Dānijā un pasaules parks",
+    hook: "Divdesmit turbīnas pie Kopenhāgenas, no kurām desmit pieder vietējo iedzīvotāju kooperatīvam, rāda, kāds jūras vējš ir bijis kopš 2000. gada, bet pasaules parks sasniedzis 92,5 GW un pieaugums palēninājies.",
+    imageAlt: "Deviņas baltas jūras vēja turbīnas stāv līkumotā rindā tumši zilā ūdenī, horizontā redzams garš zems tilts, priekšplānā divas mazas buru laivas.",
+    caption: "Middelgrunden jūras vēja parks Eresundā pie Kopenhāgenas Dānijā, 2009. gada jūlijā.",
+    credit: "Foto: CGP Grey, caur Vikikrātuvi, licence Creative Commons Atsauce 2.0 (https://creativecommons.org/licenses/by/2.0/). Faila lapa: https://commons.wikimedia.org/wiki/File:DK-84_-_K%C3%B8benhavn_-_Energy_-_Copenhagen_-_Denmark_-_Wind_Farm_%284890897324%29.jpg",
+    what: [
+      "Jūras vēja turbīnas stāv jūrā, nevis uz sauszemes. Tām vajag pamatus jūras gultnē un kabeļus uz krastu. Dānija pirmo jūras vēja parku pasaulē uzbūvēja 1991. gadā, un Dānijas Enerģētikas aģentūra joprojām uzskaita 17 jūras vēja parkus ar kopējo jaudu 2627,7 MW. Middelgrunden, dažus kilometrus no Kopenhāgenas centra, ir viens no tiem.",
+    ],
+    why: [
+      "Middelgrundenā ir 20 turbīnas pa 2 MW, kopā 40 MW, uzbūvētas 2000. gadā uz sēkļa un ar kabeli savienotas ar transformatoru Amāgeras spēkstacijā 3,5 km attālumā. Katras turbīnas rumba augstums ir 64 m, rotora diametrs 76 m un kopējais augstums 102 m; pamati stāv ūdenī 4 līdz 8 m dziļumā. Middelgrunden vēja turbīnu kooperatīvam, ko izveidoja vietējie iedzīvotāji, pieder desmit turbīnas, bet vēl desmit pieder energouzņēmumam. Aptuveni 10 000 vietējo iedzīvotāju iepriekš pierakstījās uz daļām, un ieguldījums bija 48 miljoni eiro. Parka brošūrā teikts, ka tas apgādā ar elektrību vairāk nekā 40 000 mājsaimniecību Kopenhāgenā, un norādīta 100 GWh izstrāde 2002. gadā.",
+      "Pasaulē Globālā vēja enerģijas padome 2025. gada beigās saskaita 92,5 GW jūras vēja 19 tirgos, tas ir 7,1% no visas vēja jaudas. 2025. gadā tīklam pieslēdza 9,3 GW: 6,6 Ķīnā un gandrīz 2 Eiropā. Ķīna, Lielbritānija, Vācija, Nīderlande un Taivāna tur 90,3% no pasaules kopsummas. Vidējā 2025. gadā uzstādītā turbīna bija 10,3 MW, vairāk nekā piecas reizes lielāka par Middelgrundena iekārtām.",
+    ],
+    read: [
+      "Jauda nav izstrāde. 40 MW parks, kas visu gadu strādātu ar pilnu jaudu, saražotu 350 400 MWh. Paša kooperatīva aplēse Middelgrundenam ir 99 000 MWh gadā, no tiem 89 000 garantēti, tas ir aptuveni 28% no pilnas jaudas lieluma pēc mūsu aprēķina. Vējš reti pūš ar spēku, kas vajadzīgs pilnai jaudai.",
+      "Globālā vēja enerģijas padome saka, ka skaitlis 102 miljoni mājokļu, ko apgādā pasaules jūras vējš, ir tās pašas aprēķins, tāpēc tas atkarīgs no mājsaimniecības patēriņa, ko tā pieņēmusi. To vajag uztvert kā mēroga ilustrāciju, nevis kā pieslēgto mājokļu skaitu.",
+    ],
+    limits: [
+      "Pieaugums ir palēninājies. 2025. gadā pieslēgtie 9,3 GW bija trešais labākais gads vēsturē, taču padome saka, ka nozare nesasniedz rekordus, jo to bremzē inflācija, augstākas procentu likmes, piegādes ķēžu ierobežojumi un politikas nenoteiktība. 2025. gada pārskatā padome par 24% samazināja īstermiņa prognozi, minot politikas maiņu ASV, neizdevušās izsoles Lielbritānijā un Dānijā un tīklu kavēšanos Eiropā. Starptautiskā enerģētikas aģentūra ziņojumā «Atjaunojamie resursi 2025» samazināja jūras vēja prognozi līdz 2030. gadam par vairāk nekā 25%.",
+      "Tīkla pieslēgumi kavējas. Padome saka, ka pārvades tīklu attīstība parasti atpaliek no ražošanas plāniem par gadiem, un bez tīklu ieguldījumiem projektiem draud kavējumi, ierobežojumi vai atcelšana. Arī turbīnām pienāk mūža beigas: pirmais jūras vēja parks pasaulē, Vindeby Dānijā, kas 1991. gadā uzbūvēts no 11 turbīnām ar kopējo jaudu 5 MW, tika demontēts 2017. gadā.",
+    ],
+    sources: [
+      { label: "Globālā vēja enerģijas padome: Globālais jūras vēja pārskats 2026", url: src("offshore-wind", 0) },
+      { label: "Globālā vēja enerģijas padome: Globālais jūras vēja pārskats 2025 (publicēts 2025. gada 25. jūnijā)", url: src("offshore-wind", 1) },
+      { label: "Starptautiskā enerģētikas aģentūra: «Atjaunojamie resursi 2025», kopsavilkums", url: src("offshore-wind", 2) },
+      { label: "Dānijas Enerģētikas aģentūra: esošie jūras vēja parki (dāņu valodā)", url: src("offshore-wind", 3) },
+      { label: "Middelgrunden vēja turbīnu kooperatīvs un Kopenhāgenas Vides un enerģijas birojs: Middelgrunden jūras vēja parks, tautas iniciatīva (brošūra)", url: src("offshore-wind", 4) },
+      { label: "Middelgrunden vēja turbīnu kooperatīvs: Middelgrunden vēja parks", url: src("offshore-wind", 5) },
+      { label: "Middelgrunden vēja turbīnu kooperatīvs: Middelgrunden izstrāde", url: src("offshore-wind", 6) },
+    ],
+  },
+  "hydropower": {
+    title: "Hidroenerģētika: Trīs aizu dambis Ķīnā un Norvēģija",
+    hook: "Lielākā hidroelektrostacija pasaulē atrodas uz Jandzi upes, bet Norvēģijā hidroenerģētika ir visa tīkla pamats. Abas rāda, ko var dot ūdens un cik tas maksā.",
+    imageAlt: "Ūdens plūst cauri Trīs aizu dambja pārplūdei uz Jandzi upes, labajā pusē garā betona dambja siena un sarkani celtņi, priekšplānā augstsprieguma līnijas.",
+    caption: "Trīs aizu dambis uz Jandzi upes Ķīnā, ūdens tiek izlaists caur pārplūdi, 2008. gada septembrī.",
+    credit: "Foto: allen watkin, Londona, caur Vikikrātuvi, licence Creative Commons Atsauce, tādi paši noteikumi 2.0 (https://creativecommons.org/licenses/by-sa/2.0/). Faila lapa: https://commons.wikimedia.org/wiki/File:Three_Gorges_Dam_%282872397048%29.jpg",
+    what: [
+      "Parastā hidroenerģētika izmanto upes plūsmu, parasti aizsprostotu ar dambi, lai grieztu turbīnas. Stacijas ar ūdenskrātuvi uzkrāj ūdeni mēnešiem, tāpēc var ražot, kad elektrība ir vajadzīga, bet caurplūdes stacijas laiž plūsmu cauri gandrīz bez krājuma. Starptautiskā hidroenerģētikas asociācija saka, ka hidroenerģētika ir lielākais atjaunojamās elektrības avots pasaulē un dod 14,3% pasaules elektrības, bet pasaules hidroelektrostaciju jauda 2025. gadā pieauga par 28 GW. Sūkņu akumulācijas stacijām, kas uzglabā elektrību, nevis izmanto upi, ir sava lapa.",
+    ],
+    why: [
+      "Trīs aizu stacijas uz Jandzi uzstādītā jauda ir 22,5 GW: 32 ģeneratori pa 700 MW un divi pa 50 MW. Tās operators, Ķīnas Trīs aizu korporācija, to sauc par lielāko hidroelektrostaciju pasaulē pēc jaudas. Pirmais ģenerators sāka darboties 2003. gadā. Staciju projektēja 88,2 miljardu kilovatstundu gadā ražošanai. Līdz 2020. gada 15. novembrim tā bija saražojusi 103,1 miljardu, kas ir pasaules rekords vienai hidroelektrostacijai, bet 2021. gadā saražoja 103,649 miljardus kilovatstundu. Tās elektrība nonāk 10 provincēs Ķīnas centrālajā, austrumu un dienvidu daļā, un projekts kalpo arī plūdu aizsardzībai un kuģošanai.",
+      "Norvēģija dzīvo uz ūdens. Tās 1791 hidroelektrostacijas ar 33 947 MW jaudu dod aptuveni 88% no valsts normālās gada elektrības ražošanas, norāda avots «Fakti par Norvēģijas enerģētiku». Aptuveni 1100 ūdenskrātuvju satur vairāk nekā 87 TWh, tas ir aptuveni puse no Eiropas ūdenskrātuvju krājuma, un vairāk nekā 75% jaudas ir elastīgas, tāpēc ražošanu var ātri palielināt un samazināt. 2024. gadā hidroelektrostacijas saražoja 140 TWh, salīdzinājumā ar 137,3 2023. gadā, norāda Norvēģijas Statistikas pārvalde.",
+    ],
+    read: [
+      "Jauda un izstrāde atkal atšķiras. 22,5 GW, kas strādātu visu gadu, dotu aptuveni 197 TWh, taču Trīs aizu rekordgads ir 103,649 miljardi kilovatstundu, aptuveni puse no tā, jo upes caurplūdums un pieprasījums mainās. Operators saka, ka 2021. gada izstrāde atbilst 31,758 miljoniem tonnu standartdegvielas un 86,858 miljoniem tonnu novērsta oglekļa dioksīda. Tas ir operatora aprēķins salīdzinājumā ar ogļu dedzināšanu, nevis mērījums.",
+      "Norvēģijas hidroelektrostaciju «normālā» gada izstrāde, 137,6 TWh, ir vidējais lielums, ko enerģētikas direktorāts aprēķina pēc novērotās ūdens pietekas no 1991. līdz 2020. gadam. Reālie gadi no tā atšķiras: 137,3 TWh 2023. gadā un 140 2024. gadā.",
+    ],
+    limits: [
+      "Dambji maina upes un cilvēku dzīvi. Ķīnas amatpersonas 2009. gadā paziņoja, ka Trīs aizu dēļ pārvietoti 1,27 miljoni cilvēku, un uzdevumu nosauca par gandrīz pabeigtu, bet 2007. gadā teica, ka kopumā būs jāpārvieto 1,35 miljoni, par 220 000 vairāk nekā sākotnēji plānots. Starptautiskā enerģētikas aģentūra (SEA) raksta, ka Ķīnas daļa jaunajā hidrojaudā kritās no gandrīz 60% laikā no 2001. līdz 2010. gadam, jo auga bažas par ietekmi uz vidi un labu vietu kļuva mazāk, un ka Ķīnai joprojām paredzēts dot 40% no pasaules pieauguma līdz 2030. gadam.",
+      "Ūdenskrātuves var izdalīt siltumnīcefekta gāzes, kad appludinātie augi sadalās, visvairāk pirmajos gados, no 10 līdz 20 gadiem pēc piepildīšanas. Asociācija, atsaucoties uz Klimata pārmaiņu starpvaldību padomi, min mediānu 24 grami oglekļa dioksīda ekvivalenta uz kilovatstundu visā dzīves ciklā pret 490 gāzei, taču saka, ka emisijas atkarīgas no ūdenskrātuves. Izstrāde seko lietum: Norvēģijas kopējā elektrības izstrāde bija 146,1 TWh sausajā 2022. gadā un rekordlielie 157,2 2024. gadā. SEA atzīmē arī, ka vidējā hidroelektrostacija Ziemeļamerikā ir gandrīz 50 gadu veca, bet Eiropā 45.",
+    ],
+    sources: [
+      { label: "Starptautiskā hidroenerģētikas asociācija: Pasaules hidroenerģētikas pārskats 2026", url: src("hydropower", 0) },
+      { label: "Starptautiskā hidroenerģētikas asociācija: Pasaules hidroenerģētikas pārskats 2025", url: src("hydropower", 1) },
+      { label: "Starptautiskā hidroenerģētikas asociācija: hidroenerģētikas oglekļa pēda", url: src("hydropower", 2) },
+      { label: "Starptautiskā enerģētikas aģentūra: īpašais ziņojums par hidroenerģētikas tirgu, kopsavilkums", url: src("hydropower", 3) },
+      { label: "Ķīnas Trīs aizu korporācija: Trīs aizu stacija 2021. gadā pārsniedza 100 miljardu kilovatstundu atzīmi", url: src("hydropower", 4) },
+      { label: "Ķīnas Valsts padomes Valsts īpašuma uzraudzības un pārvaldības komisija: Trīs aizu dambis uzstādīja pasaules rekordu gada izstrādē (2020. gada 20. novembris)", url: src("hydropower", 5) },
+      { label: "«Fakti par Norvēģijas enerģētiku»: elektroenerģijas ražošana", url: src("hydropower", 6) },
+      { label: "Norvēģijas Statistikas pārvalde: rekordliela elektrības ražošana 2024. gadā (norvēģu valodā)", url: src("hydropower", 7) },
+      { label: "china.org.cn, aģentūra Sjiņhua: no Trīs aizu projekta zonas pārvietoti 1,35 miljoni iedzīvotāju (2007. gada 27. februāris)", url: src("hydropower", 8) },
+      { label: "china.org.cn, aģentūra Sjiņhua: pārvietošana Trīs aizu projekta dēļ gandrīz pabeigta (2009. gada 13. septembris)", url: src("hydropower", 9) },
+    ],
+  },
+  "pumped-hydro": {
+    title: "Sūkņu akumulācijas stacijas: Bath County Virdžīnijā",
+    hook: "Divas ūdenskrātuves kalnā Virdžīnijā veido 3003 MW krātuvi, kas piepildās, kad elektrība ir lēta, un atdod to, kad tā vajadzīga tīklam. Pasaulē šādu staciju jauda 2025. gadā pārsniedza 200 GW.",
+    imageAlt: "Bath County stacijas ēkas stāv starp mežainiem Virdžīnijas pakalniem, priekšplānā tērauda masts un augstsprieguma līnijas.",
+    caption: "Bath County sūkņu akumulācijas stacija Alegeni kalnos Virdžīnijā ar tās elektrolīnijām, 2023. gada jūnijā.",
+    credit: "Foto: Z22, caur Vikikrātuvi, licence Creative Commons Atsauce, tādi paši noteikumi 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Faila lapa: https://commons.wikimedia.org/wiki/File:Bath_County_Pumped_Storage_Station.jpg",
+    what: [
+      "Sūkņu akumulācijas hidroelektrostacija ir divas ūdenskrātuves dažādā augstumā. Kad elektrība ir lēta vai tās ir daudz, sūkņi paceļ ūdeni augšējā ūdenskrātuvē. Kad strāva ir vajadzīga, ūdens plūst atpakaļ lejā caur turbīnām. ASV Enerģētikas departaments šādu staciju salīdzina ar milzu bateriju. Atvērtā cikla stacijā ūdenskrātuve ir savienota ar dabisku ūdenstilpi, slēgtā cikla stacijā ne. Ideja ir sena: pirmās stacijas uzbūvēja Itālijā un Šveicē 19. gadsimta deviņdesmitajos gados, bet pirmo ASV 1930. gadā. Parastajam dambim, kas izmanto upes plūsmu, ir sava lapa.",
+    ],
+    why: [
+      "Bath County sūkņu akumulācijas stacijā Alegeni kalnos Virdžīnijā ir seši agregāti un neto jauda 3003 MW. Tās operators, Dominion Energy, to sauc par lielāko sūkņu akumulācijas objektu Ziemeļamerikā un saka, ka tā apkalpo sešus štatus. Augšējā ūdenskrātuve atrodas aiz 460 pēdu (aptuveni 140 m) augsta dambja, un ūdens līmenis tajā var mainīties par 105 pēdām (aptuveni 32 m). Apakšējais dambis ir 135 pēdu (aptuveni 41 m) augsts. Pie augsta pieprasījuma ūdens plūst lejā ar ātrumu līdz 13,5 miljoniem ASV galonu minūtē. Licence izsniegta 1977. gada janvārī, bet komerciālā darbība sākās 1985. gada decembrī. Dominion Energy pieder 60%, Bath County Energy aptuveni 24% un Allegheny Power System aptuveni 16%.",
+      "Sūkņu akumulācija šodien ir lielākā elektrības krātuve tīklos. ASV tā veido 88% no tīkla mēroga enerģijas uzkrāšanas ar 43 stacijām, norāda ASV Enerģētikas departaments, atsaucoties uz savu 2024. gada hidroenerģētikas tirgus ziņojumu. Pasaulē, pēc Starptautiskās hidroenerģētikas asociācijas datiem, sūkņu akumulācijas jauda 2025. gadā pārsniedza 200 GW pēc rekordliela 11,7 GW pieauguma šajā gadā. Asociācija saskaita 621 GW šādu staciju projektu visos posmos, saka, ka 243 GW jau tiek būvēti, un min 218 GW būvējamu staciju Ķīnā. Starptautiskā enerģētikas aģentūra (SEA) paredz, ka straujāka sūkņu akumulācijas izaugsme no 2025. līdz 2030. gadam hidroenerģētikas pieaugumu paaugstinās krietni virs iepriekšējo piecu gadu līmeņa.",
+    ],
+    read: [
+      "Krātuvei ir divi skaitļi. Jauda megavatos saka, cik tā var atdot uzreiz, bet enerģija megavatstundās saka, cik ilgi tā to var turēt. Bath County 3003 MW ir jaudas lielums. Visām ASV Enerģētikas departaments norādīja, ka sūkņu akumulācijas stacijas var uzņemt līdz 553 GWh enerģijas, 2021. gada stāvoklī.",
+      "Uzkrāšana nav ražošana. Sūknēšana patērē vairāk elektrības, nekā stacija atdod. Enerģētikas departaments norāda lietderību no 70 līdz 80%, bet ASV Enerģētikas informācijas administrācija raksta, ka lielākajai daļai staciju ūdens pacelšanai vajag par 15 līdz 30% vairāk elektrības, nekā tās saražo, ūdenim plūstot lejā. Stacija pārbīda enerģiju laikā un pati neko neražo.",
+    ],
+    limits: [
+      "Labu vietu ir maz, un projekti ilgst gadiem. SEA raksta, ka jauniem hidroenerģētikas projektiem bieži ir gari termiņi, ilgas atļaujas, augstas izmaksas un vietējo iedzīvotāju pretestība, un sūkņu akumulācijas ekonomiskais pamats paliek ļoti sarežģīts, jo stacijas ir kapitālietilpīgas un ne vienmēr tiek apmaksāta elastība, ko tās dod. Bath County no licences 1977. gadā līdz komerciālai darbībai 1985. gadā vajadzēja astoņus gadus.",
+      "Šāda stacija maina arī ūdens režīmu. Dominion Energy ziņo, ka ūdens līmenis tās augšējā ūdenskrātuvē darbības laikā var mainīties par 105 pēdām, bet apakšējā par 60 pēdām, un saka, ka stacijas ūdenskrātuves sausuma laikā palielina plūsmu divos vietējos strautos. SEA min vides novērtējumus starp riskiem, kas bremzē jaunus hidroenerģētikas projektus.",
+    ],
+    sources: [
+      { label: "ASV Enerģētikas departaments: sūkņu akumulācijas hidroenerģētika", url: src("pumped-hydro", 0) },
+      { label: "ASV Enerģētikas departaments: 10 iemesli iemīlēt ūdens baterijas (2021. gada 24. augusts)", url: src("pumped-hydro", 1) },
+      { label: "Dominion Energy: Bath County sūkņu akumulācijas stacija", url: src("pumped-hydro", 2) },
+      { label: "ASV Enerģētikas informācijas administrācija: lielāko daļu ASV sūkņu akumulācijas staciju uzbūvēja 20. gadsimta septiņdesmitajos gados (2019. gada 31. oktobris)", url: src("pumped-hydro", 3) },
+      { label: "Starptautiskā hidroenerģētikas asociācija: Pasaules hidroenerģētikas pārskats 2026", url: src("pumped-hydro", 4) },
+      { label: "Starptautiskā enerģētikas aģentūra: īpašais ziņojums par hidroenerģētikas tirgu, kopsavilkums", url: src("pumped-hydro", 5) },
+      { label: "Starptautiskā enerģētikas aģentūra: «Atjaunojamie resursi 2025», kopsavilkums", url: src("pumped-hydro", 6) },
+    ],
+  },
 };

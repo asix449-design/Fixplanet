@@ -18,6 +18,10 @@ export const energyEncyclopediaSlugs = [
   'concentrating-solar-power',
   'grid-scale-batteries',
   'geothermal',
+  'utility-scale-solar',
+  'offshore-wind',
+  'hydropower',
+  'pumped-hydro',
 ] as const;
 
 export type EnergyEncyclopediaSlug = (typeof energyEncyclopediaSlugs)[number];
@@ -106,6 +110,50 @@ export const energyEncyclopediaMeta: {
       'CC BY-SA 4.0',
       'https://creativecommons.org/licenses/by-sa/4.0/',
       'https://commons.wikimedia.org/wiki/File:Olkaria_V_Geothermal_Power_Station.jpg',
+    ),
+  },
+  {
+    slug: 'utility-scale-solar',
+    image: img(
+      'topaz-solar-farm.webp',
+      1200,
+      797,
+      'Public domain',
+      'https://commons.wikimedia.org/wiki/Template:PD-USGov-FWS',
+      'https://commons.wikimedia.org/wiki/File:Solar_Panels_at_Topaz_Solar_2_%288159035028%29.jpg',
+    ),
+  },
+  {
+    slug: 'offshore-wind',
+    image: img(
+      'middelgrunden-offshore-wind.webp',
+      1200,
+      704,
+      'CC BY 2.0',
+      'https://creativecommons.org/licenses/by/2.0/',
+      'https://commons.wikimedia.org/wiki/File:DK-84_-_K%C3%B8benhavn_-_Energy_-_Copenhagen_-_Denmark_-_Wind_Farm_%284890897324%29.jpg',
+    ),
+  },
+  {
+    slug: 'hydropower',
+    image: img(
+      'three-gorges-dam.webp',
+      1200,
+      803,
+      'CC BY-SA 2.0',
+      'https://creativecommons.org/licenses/by-sa/2.0/',
+      'https://commons.wikimedia.org/wiki/File:Three_Gorges_Dam_%282872397048%29.jpg',
+    ),
+  },
+  {
+    slug: 'pumped-hydro',
+    image: img(
+      'bath-county-pumped-storage.webp',
+      1000,
+      510,
+      'CC BY-SA 4.0',
+      'https://creativecommons.org/licenses/by-sa/4.0/',
+      'https://commons.wikimedia.org/wiki/File:Bath_County_Pumped_Storage_Station.jpg',
     ),
   },
 ];

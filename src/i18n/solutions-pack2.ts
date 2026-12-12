@@ -170,8 +170,8 @@ export const pack2: Record<Locale, Record<string, SolutionCopy>> = {
     hydropower: {
       problemTitle: 'Fossil baseload where rivers already run turbines',
       fixTitle: 'Conventional hydropower',
-      problem: 'Fossil baseload where rivers already run turbines',
-      fix: 'Dam and run-of-river plants that generate electricity today: the largest renewable power source worldwide: distinct from pumped-storage, which stores power rather than harvesting river flow.',
+      problem: 'Steady power on many grids still comes from burning fuel, even where a river could already turn turbines.',
+      fix: 'Dams and run-of-river plants that already generate electricity: hydropower is the largest source of renewable electricity in the world, supplying 14.3% of global power, according to the International Hydropower Association. Plants with a reservoir can also hold water back and release it when the grid needs power.',
       imageAlt: 'Three Gorges Dam on the Yangtze: the concrete dam wall and spillway with the reservoir upstream',
     },
     'nuclear-fission': {
