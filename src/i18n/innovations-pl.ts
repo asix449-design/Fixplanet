@@ -225,7 +225,7 @@ export const pl: Record<string, InnovationCopy> = {
     players:
       'Caltech Space Solar Power Project (MAPLE / SSPD-1, 2023); ESA SOLARIS; długotrwałe demo mikrofalowe JAXA; kilka startupów. NASA i IEA traktują SBSP jako rozpoznanie, nie jako klin redukcji na 2030.',
     risks:
-      'Koszt na wat, śmieci orbitalne, sterowanie wiązką i slajdy science fiction. Udane demo miliwatowe to nie przemysł terawatowy. Trzymaj tę kartę obok fuzji: poważne badania, nie generator domowy.',
+      'Koszt na wat, śmieci orbitalne, sterowanie wiązką i slajdy science fiction. Udane demo miliwatowe to nie przemysł terawatowy. To poważne badania, nie generator domowy.',
     sourcesNote:
       'Komunikat Caltech SSPD-1 / MAPLE (start styczeń 2023; demo MAPLE marzec 2023); ESA SOLARIS.',
   },

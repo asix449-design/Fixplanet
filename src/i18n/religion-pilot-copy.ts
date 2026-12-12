@@ -82,7 +82,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
         'Schematic world religion map for 1 CE: Roman pagan Mediterranean, tiny Christian dots, Parthian zoroastrian wash, Indic and Han umbrellas, Americas unmapped gray',
       eraByContinent: {
         europe:
-          'Imperial and civic paganism from Britain and Gaul through Italy, the Balkans, and Anatolia. Jewish communities sit as spots in Rome and the eastern cities. Christian presence is a handful of house-churches, too small to paint a province. North of the limes, local traditions stay a coarse wash. Do not read the terracotta as “everyone believed the same thing.”',
+          'Imperial and civic paganism from Britain and Gaul through Italy, the Balkans, and Anatolia. Jewish communities sit as spots in Rome and the eastern cities. Christian presence is a handful of house-churches, too small to paint a province. North of the limes, local traditions stay a coarse wash. The terracotta does not mean “everyone believed the same thing.”',
         africa:
           'Egypt and the Maghreb sit in the Roman civic-cult layer, with a Jewish and a tiny Christian mark at Alexandria. South of the Sahara the sheet uses one African-traditions wash, a label of ignorance, not a census of cults. Aksum is not painted Christian.',
         asia:

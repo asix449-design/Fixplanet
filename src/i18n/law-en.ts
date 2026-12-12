@@ -79,7 +79,7 @@ export const en: Record<string, LawCopy> = {
     effects:
       'Intended: put a price on covered GHG emissions and cut them under a falling cap. Documented system outcomes belong in EEA/Commission ETS reports: cite those for tonne figures; do not invent.',
     caveats:
-      'Coverage is sector-limited; free allocation, carbon leakage rules, and price volatility are design features under debate. EU ETS is not the Paris Agreement and not a household fuel duty. Do not merge with EUDR or Nature Restoration on one card.',
+      'Coverage is sector-limited; free allocation, carbon leakage rules, and price volatility are design features under debate. EU ETS is not the Paris Agreement and not a household fuel duty.',
     sourcesNote:
       'Commission EU ETS hub; Commission “What is the EU ETS” page; EUR-Lex Directive 2003/87/EC.',
   },
@@ -111,7 +111,7 @@ export const en: Record<string, LawCopy> = {
     what: 'The Act requires national ambient air-quality standards, state implementation plans, permits for new and modified sources, mobile-source controls, and: after 1990: an acid-rain cap-and-trade programme and tighter toxics rules. It is a pollution statute, not a comprehensive climate law, though some greenhouse-gas rules have been built on it.',
     where: 'United States federal law, implemented by EPA and by the states. It does not apply outside U.S. jurisdiction.',
     effects: 'EPA’s Second Prospective study (2011), required by Section 812 of the 1990 amendments, estimated that those amendments would prevent about 230,000 premature deaths in the year 2020 and that the central benefits estimate exceeded costs by more than 30 to 1. Those figures are model results against a no-amendment baseline, not a count of named people.',
-    caveats: 'Benefits are estimated, not observed one-for-one. Some areas still miss standards. Litigation and political cycles change rules. Do not treat the Act as a finished climate instrument or as proof that every local airshed is clean.',
+    caveats: 'Benefits are estimated, not observed one-for-one. Some areas still miss standards. Litigation and political cycles change rules. The Act is not a finished climate instrument and is not proof that every local airshed is clean.',
     sourcesNote:
       'EPA Clean Air Act overview; EPA “Benefits and Costs of the Clean Air Act 1990-2020, the Second Prospective Study”; U.S. Code chapter 85.',
   },
@@ -178,7 +178,7 @@ export const en: Record<string, LawCopy> = {
     effects:
       'Intended effects, as the amending law itself states: deter illegal felling, raise liability, and unify enforcement practice. This page does not invent a count of saplings planted under Article 49¹ or a survival rate.',
     caveats:
-      '“At least one hundred” applies after illegal cutting or destruction of listed valuable non-forest-fund trees: not to every tree in the country and not as an annual civic duty. Do not merge this with the Turkmenistan 1992 two-trees decree, with a Tajikistan personal quota (this catalog has no verified statute of that kind), or with the Philippines graduation bill. Cabinet rules may set how value, species, place, and deadlines are decided; those implementing details are not this article.',
+      '“At least one hundred” applies after illegal cutting or destruction of listed valuable non-forest-fund trees: not to every tree in the country and not as an annual civic duty. It differs from the Turkmenistan 1992 two-trees decree and from the Philippines graduation bill. Cabinet rules may set how value, species, place, and deadlines are decided; those implementing details are not this article.',
     sourcesNote:
       'Primary text of ЗРУ-916 on lex.uz (Russian and Uzbek); consolidated flora-law page showing Article 49¹; UzDaily English note on Senate consideration of the same law.',
   },
@@ -301,7 +301,7 @@ export const en: Record<string, LawCopy> = {
     what: 'UNEA asked governments to negotiate a treaty covering the full life cycle of plastics, including the marine environment. The draft has been fought over production limits, chemicals, finance, and whether decisions can be taken without consensus. A 2026 chair’s “Aid to Negotiations” paper is an informal reference, not agreed law.',
     where: 'No jurisdiction yet. If adopted and ratified, it would bind only the states that join. Until then it binds no one.',
     effects: 'Intended effect, if a strong treaty existed: cut leakage and, in some countries’ positions, constrain production. That is a negotiating aim. There is no implemented global plastics statute to evaluate.',
-    caveats: 'Do not file this under enacted law. Two “final” rounds failed. A chair’s paper is not a treaty. National single-use bans (including the EU Directive in this catalog) are separate instruments.',
+    caveats: 'This is not enacted law. Two “final” rounds failed. A chair’s paper is not a treaty. National single-use bans (including the EU Single-Use Plastics Directive) are separate instruments.',
     sourcesNote:
       'UNEP INC hub; UNEA 5/14; UN Geneva news on the August 2025 adjournment.',
   },
@@ -461,7 +461,7 @@ export const en: Record<string, LawCopy> = {
     what: 'Member States must designate Special Areas of Conservation for listed habitat types and species, keep them in favourable conservation status, and assess plans or projects that could significantly affect a Natura 2000 site. Strict protection also applies to certain species outside those sites.',
     where: 'EU Member States, through national site lists and permitting. Natura 2000 is a network of sites, not a single wilderness fence.',
     effects: 'Intended effect: a coherent ecological network and a legal test before damaging a listed site. The Commission and the EEA publish status reports; many habitat types remain in unfavourable status. The Nature Restoration Law (also in this catalog) exists partly because designation alone did not restore enough.',
-    caveats: 'A site on a map is not a funded management plan. Derogations exist. Agriculture, infrastructure, and energy projects still collide with the assessment duty. Pair this card with the Birds Directive if you need bird-specific rules.',
+    caveats: 'A site on a map is not a funded management plan. Derogations exist. Agriculture, infrastructure, and energy projects still collide with the assessment duty. Bird-specific rules sit in the Birds Directive.',
     sourcesNote: 'EUR-Lex 92/43/EEC; Commission Habitats Directive page; EUR-Lex 2009/147/EC.',
   },
   'kenya-wildlife-act': {
@@ -600,7 +600,7 @@ export const en: Record<string, LawCopy> = {
     what: 'Versions would send large, dedicated sums: on the order of a billion dollars a year in the House-passed 2022 text: to state fish-and-wildlife agencies and Tribes to implement State Wildlife Action Plans and recover species before they need ESA emergency listing. It is a funding design, not a new listing statute.',
     where: 'Nowhere as law. If enacted it would be U.S. federal appropriations architecture tied to Pittman-Robertson-style accounts.',
     effects: 'Intended effect: fund proactive conservation so fewer species hit the ESA. Advocates still publish that case. There is no RAWA expenditure record because there is no RAWA.',
-    caveats: 'This card is an idea, even though a text once passed one chamber. A House vote is not a law. Do not put RAWA on the Existing shelf. Do not invent a 2026 public-law number.',
+    caveats: 'This card is an idea, even though a text once passed one chamber. A House vote is not a law.',
     sourcesNote:
       'Congress.gov H.R. 2773 (117th) and S.1149 (118th); NWF 2026 briefing that still treats passage as future tense.',
   },
@@ -612,7 +612,7 @@ export const en: Record<string, LawCopy> = {
     jurisdiction: 'Idea (no enacting jurisdiction)',
     officialName: 'Proposed intentional companion-animal cruelty-parity rule (not a filed statute)',
     citation:
-      'Catalog idea. Nearest real instruments: 18 U.S.C. § 48 (PACT Act); Portugal Lei n.º 8/2017; German BGB § 90a; Ecuador Constitutional Court Sentencia 253-20-JH/22',
+      'Nearest real instruments: 18 U.S.C. § 48 (PACT Act); Portugal Lei n.º 8/2017; German BGB § 90a; Ecuador Constitutional Court Sentencia 253-20-JH/22',
     yearStatus:
       'Idea / proposal. Not enacted. Not pending in a named legislature. No jurisdiction has written full assault- or homicide-equivalence for intentional cruelty to a companion animal.',
     what: 'The idea is a penal-scale rule for intentional violence only. Deliberate beating, torture, or other sadistic harm to a companion dog or cat would sit on the same criminal ladder as the matching crime against a human: assault, torture, or serious bodily harm; and, if the intentional act kills, a homicide analogue. It is not a standalone low-tariff animal-cruelty count. It is a moral and drafting proposal, not a text any parliament has adopted. Accidental harm is outside the idea: hitting a cat, dog, or raccoon on the road is not to be treated as vehicular homicide of a human. Ordinary justifications that already exist in criminal law: necessity, lawful veterinary euthanasia, self-defence: would still have to be written. This card does not draft those exceptions.',
@@ -621,7 +621,7 @@ export const en: Record<string, LawCopy> = {
     effects:
       'Intended effects only: a stronger deterrent against deliberate cruelty to companion animals, and a public signal that those animals are not disposable property. There are no outcome statistics, because there is no statute.',
     caveats:
-      'Do not claim any country has ratified or enacted full assault- or homicide-equivalence for cruelty to pets. This catalog found none. Do not read this card as covering accidents: roadkill is not in scope and is not equated with killing a human in traffic. Three real neighbours are easy to confuse with this idea and are not it. First, felony and other criminal animal-cruelty statutes already punish some intentional abuse: for example the U.S. Preventing Animal Cruelty and Torture Act, 18 U.S.C. § 48, which can mean up to seven years for specified “animal crushing.” That is a cruelty felony, not human assault or murder. Second, civil-status reforms recognise animals as sentient or as “not things”: Portugal Lei n.º 8/2017 inserted Civil Code art. 201.º-B (“os animais são seres vivos dotados de sensibilidade”); German BGB § 90a (“Tiere sind keine Sachen”) still applies the rules for things unless a special law says otherwise. A status change is not violence-scale parity. Third, limited “subjects of rights” jurisprudence: Ecuador Constitutional Court Sentencia 253-20-JH/22 (Estrellita, 27 January 2022): recognised a wild woolly monkey as a subject of rights under the rights of Nature and said those rights are not equivalent to human rights. It does not make beating or killing a dog legally identical to assaulting or murdering a human.',
+      'No country has ratified or enacted full assault- or homicide-equivalence for cruelty to pets. This card does not cover accidents: roadkill is not in scope and is not equated with killing a human in traffic. Three real neighbours are easy to confuse with this idea and are not it. First, felony and other criminal animal-cruelty statutes already punish some intentional abuse: for example the U.S. Preventing Animal Cruelty and Torture Act, 18 U.S.C. § 48, which can mean up to seven years for specified “animal crushing.” That is a cruelty felony, not human assault or murder. Second, civil-status reforms recognise animals as sentient or as “not things”: Portugal Lei n.º 8/2017 inserted Civil Code art. 201.º-B (“os animais são seres vivos dotados de sensibilidade”); German BGB § 90a (“Tiere sind keine Sachen”) still applies the rules for things unless a special law says otherwise. A status change is not violence-scale parity. Third, limited “subjects of rights” jurisprudence: Ecuador Constitutional Court Sentencia 253-20-JH/22 (Estrellita, 27 January 2022): recognised a wild woolly monkey as a subject of rights under the rights of Nature and said those rights are not equivalent to human rights. It does not make beating or killing a dog legally identical to assaulting or murdering a human.',
     sourcesNote:
       '18 U.S.C. § 48 on Cornell LII / U.S. Code; Diário da República PDF of Lei n.º 8/2017; gesetze-im-internet BGB § 90a; Corte Constitucional del Ecuador page for Sentencia 253-20-JH/22.',
   },

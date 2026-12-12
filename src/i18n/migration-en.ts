@@ -360,7 +360,7 @@ export const entries: Record<string, MigrationEntryCopy> = {
     timing:
       'Last Glacial Maximum around 26-19 thousand years ago; the main vegetational replacement in the millennia after. Giant deer: ~7,700 years in western Siberia. Wrangel mammoths: to ~4,000 years. Alaska sedimentary DNA (Haile et al. 2009) reports mammoth and horse to about 10,500 years: later than bones alone. Later bone-based Arctic surveys treat that ghost range as contested (possible reworked sedaDNA). This page labels the disagreement; it does not pick a slogan.',
     pressure:
-      'The steppe itself is gone as a Holarctic biome. What remains are fragments and analogies. Do not read a modern reindeer herd as a mammoth-steppe survivor. The extinction pages on Wildlife hold the species lists; this card holds the movement.',
+      'The steppe itself is gone as a Holarctic biome. What remains are fragments and analogies. A modern reindeer herd is not a mammoth-steppe survivor. The extinction pages on Wildlife hold the species lists; this card holds the movement.',
     sourcesNote:
       'Guthrie 2001 for the biome. Stuart et al. 2004 for giant-deer Holocene Siberia and the Wrangel contrast. Vartanyan et al. 1993 for Wrangel. Haile et al. 2009 for Alaska sedaDNA, labeled as disputed by later bone surveys.',
   },
@@ -377,7 +377,7 @@ export const entries: Record<string, MigrationEntryCopy> = {
     timing:
       'The last long open phase includes the interval ~50-19 thousand years for the horse cline in the 2025 genomes. The ice-free corridor is a latest-Pleistocene door (closed after ~23,000 until ~13,400). The Holocene flood ends the bridge as dry land.',
     pressure:
-      'The bridge is underwater. The lesson is permeability: some species crossed many times, some never. Do not invent a census of every crossing, and do not treat Beringia as an empty road.',
+      'The bridge is underwater. The lesson is permeability: some species crossed many times, some never. There is no census of every crossing, and Beringia was not an empty road.',
     sourcesNote:
       'Science 2025 horse genomes for two-way Late Pleistocene traffic and the Ural lineage. Vershinina et al. 2021 for earlier bidirectional pulses and the filter. Heintzman et al. 2016 for bison in the corridor. Woolly rhino / camel / short-faced bear absences are the standard Holarctic record, not a new count made here.',
   },

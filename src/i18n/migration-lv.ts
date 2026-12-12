@@ -185,7 +185,7 @@ export const entries: Record<string, MigrationEntryCopy> = {
     timing:
       'Pēdējais ledāja maksimums ap 26-19 tūkstošiem gadu; galvenā veģetācijas maiņa nākamajos gadu tūkstošos. Milzu briedis: ~7700 gadi Rietumsibīrijā. Vrangelas mamuti: līdz ~4000 gadiem. Aļaskas nogulumu DNS (Haile u.c. 2009) dod mamutu un zirgu ap 10 500 gadiem: vēlāk nekā kauli. Vēlākie Arktikas kaulu pārskati šo «spoku» areālu apstrīd. Lapa marķē strīdu, neizvēlas saukli.',
     pressure:
-      'Steppe kā holarktisks bioms ir zudusi. Palikuši fragmenti un analoģijas. Nelasiet mūsdienu ziemeļbriežu baru kā izdzīvojušu mamutu stepi. Sugu saraksti ir Savvaļā; šai kartītei pieder kustība.',
+      'Steppe kā holarktisks bioms ir zudusi. Palikuši fragmenti un analoģijas. Mūsdienu ziemeļbriežu bars nav izdzīvojusī mamutu stepe. Sugu saraksti ir Savvaļā; šai kartītei pieder kustība.',
     sourcesNote:
       'Guthrie 2001 par biomu. Stuart u.c. 2004 par holocēna milzu briedi Sibīrijā un kontrastu ar Vrangelu. Vartanyan u.c. 1993 par Vrangelu. Haile u.c. 2009 par Aļaskas sedaDNS, ar atzīmi, ka vēlākie kaulu pārskati to apstrīd.',
   },
@@ -202,7 +202,7 @@ export const entries: Record<string, MigrationEntryCopy> = {
     timing:
       'Pēdējā ilgā atvērtā fāze ietver intervalu ~50-19 tūkstoši gadu zirgu klīnam 2025. gada genomos. Bezledus koridors ir vēlā pleistocēna durvis (slēgts pēc ~23 000 līdz ~13 400). Holocēna applūšana beidz tiltu kā sauszemi.',
     pressure:
-      'Tilts ir zem ūdens. Mācība ir caurlaidība: dažas sugas gāja daudzas reizes, citas nekad. Neizdomājiet katras pārejas tautas skaitīšanu un neuzskatiet Beringiju par tukšu ceļu.',
+      'Tilts ir zem ūdens. Mācība ir caurlaidība: dažas sugas gāja daudzas reizes, citas nekad. Katras pārejas uzskaites nav, un Beringija nebija tukšs ceļš.',
     sourcesNote:
       'Science 2025 zirgu genomi: divvirzienu vēlā pleistocēna satiksme un Urālu līnija. Vershinina u.c. 2021: agrāki impulsi un filtrs. Heintzman u.c. 2016: bizoni koridorā. Degunradža / kamieļa / īsvaigu lāča neesamība ir standarta holarktiskais ieraksts.',
   },

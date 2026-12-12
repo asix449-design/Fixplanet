@@ -103,7 +103,7 @@ export const pl: Record<string, GeoCopy> = {
     outcome:
       'Miasta północnych Chin piją wodę Jangcy. To realny wynik eksploatacyjny. Zanieczyszczenie na wschodniej trasie, zmniejszony przepływ Jangcy w dole biegu, zmiany wód gruntowych i mokradeł oraz ludzki koszt przesiedlenia są udokumentowane w literaturze inżynierskiej i recenzyjnej. Zachodnia trasa pozostaje niezbudowana po dekadach badań; oficjalne komentarze z 2023 nadal opisywały konsensus planistyczny, nie wykop.',
     lessons:
-      'Przerzut może ulżyć miastu i nadal być maszyną przesiedleń. Przenosić wodę to nie to samo, co używać jej mniej. Zostawcie tunele zachodnie w kolumnie „nie zbudowane”, dopóki ich nie ma. Nie traktujcie działającego kanału jako dowodu, że każdy przyszły przerzut jest mądry.',
+      'Przerzut może ulżyć miastu i nadal być maszyną przesiedleń. Przenosić wodę to nie to samo, co używać jej mniej. Działający kanał nie dowodzi, że każdy przyszły przerzut jest mądry.',
     sourcesNote:
       'Przegląd Zhang 2016 w Engineering (wschód 15 listopada 2013; środek 12 grudnia 2014); Water 17:3275 (2025) o kosztach i przesiedleniu; China Daily 2023 o niezbudowanej zachodniej trasie.',
   },
@@ -210,7 +210,7 @@ export const pl: Record<string, GeoCopy> = {
     outcome:
       'Studium z 2004 podaje: ziarno w obszarze projektu z 427 000 do około 700 000 ton, owoce z 80 000 do 345 000 ton, dochód netto rolnika na osobę z 360 do 1263 juanów, udział ludzi poniżej oficjalnej granicy biedy z 59 procent (1993) do 27 procent (2001), korzyści deklarowane dla ponad 1,2 miliona rolników. Traktujcie to jako liczby Banku / projektu, nie niezależny spis polowy. Wyżyna Lessowa jako całość ma około 640 000 km²; obszar fazy I był rzędu 15 500 km². Późniejsze programy krajowe dalej pracowały na wyżynie. To nie ta pożyczka i nie skończone zazielenienie.',
     lessons:
-      'Tarasy, umowy i reguły wypasu mogą podnieść plony i ściąć osad w traktowanych zlewniach, nie będąc murem ze sloganu. Liczcie przetrwałą pokrywę i kto trzyma ziemię: nie wydane sadzonki. Zamknięty projekt Banku Światowego to nie koniec erozji Huang He. Nie wkładajcie tej karty pod Trzy Północy ani Wielki Zielony Mur Afryki.',
+      'Tarasy, umowy i reguły wypasu mogą podnieść plony i ściąć osad w traktowanych zlewniach, nie będąc murem ze sloganu. Liczcie przetrwałą pokrywę i kto trzyma ziemię: nie wydane sadzonki. Zamknięty projekt Banku Światowego to nie koniec erozji Huang He.',
     sourcesNote:
       'PDF studium przypadku Banku Światowego, Szanghaj 2004 (wyniki fazy I); strony projektów P003608 (1994-2002) i P056216 (zatwierdzony 1999, zamknięty 2005).',
   },
@@ -264,7 +264,7 @@ export const pl: Record<string, GeoCopy> = {
     outcome:
       'Eksperymenty pokazały, że żelazo może zmienić ekologię powierzchni. Nie pokazały wiarygodnego, weryfikowalnego, długotrwałego pochłaniacza węgla w skali klimatu. Skutki uboczne obejmują przesunięte sieci pokarmowe, możliwe łatki niskiego tlenu i składniki odżywcze skradzione wodom w dole prądu. Kredyty sprzedane na grzbiecie zrzutu to nie nauka.',
     lessons:
-      'Zielony satelitarny wir to nie zsekwestrowany węgiel. Pomiarem są eksport i czas przebywania. Prawny domyślny reżim na otwartym morzu to nie. Zostawcie tę kartę na półce badawczej.',
+      'Zielony satelitarny wir to nie zsekwestrowany węgiel. Pomiarem są eksport i czas przebywania. Prawny domyślny reżim na otwartym morzu to nie.',
     sourcesNote:
       'Boyd i inni o IronEx/SOIREE (Nature 2000); Martin i in. 2013 o eksporcie LOHAFEX.',
   },

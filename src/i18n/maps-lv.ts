@@ -70,7 +70,7 @@ export const lv: Record<string, MapCopy> = {
     description: 'Heidelbergas Starptautisko konfliktu pētījumu institūta Konfliktu barometrs kodē politisko konfliktu intensitāti gada griezumā.',
     whyOnShelf: 'Cits objekts nekā bruņoto konfliktu notikumu datubāze un Upsalas konfliktu datu programma.',
     howToRead: 'Atvērt aktuālo PDF un institūta kartes.',
-    caveats: 'Intensitātes klase nav ANO rezolūcija. ANO miera uzturēšanas karte nav vajadzīga: institūta lapa atbild ar kodu 200.',
+    caveats: 'Intensitātes klase nav ANO rezolūcija.',
     licenseNote: 'Priekšskatījums: Fix Planet pārskats, ne izdevēja oficiālā grafika.',
     imageAlt:
       'Fix Planet pārskats: dziļi sarkans: kara intensitātes orientācija, oranžs, cita vardarbība, pelēka zeme bez klases. Tā nav konfliktu barometra vāks un ne bruņoto konfliktu notikumu datubāzes punkti.',
@@ -447,7 +447,7 @@ export const lv: Record<string, MapCopy> = {
     howToRead:
       'Krāsains daudzstūris ir notece, ne valsts un ne sausuma balles. Iekļautie līmeņi ļauj tuvināt. Beznoteces baseini nesasniedz okeānu. Lejupielādes daudzstūri ir HydroBASINS. Priekšskats ir Commons pasaules sateces baseinu izlase, ne HydroBASINS shapefile.',
     caveats:
-      'DEM atvasināti ūdensšķirtnes var palaist garām karstu, kanālus un cilvēku pārliešanu starp baseiniem. Antarktīda nav iekļauta. Nelasi sīktēlu kā ūdens tiesības, stresu vai konflikta prognozi.',
+      'DEM atvasināti ūdensšķirtnes var palaist garām karstu, kanālus un cilvēku pārliešanu starp baseiniem. Antarktīda nav iekļauta. Sīktēls nerāda ūdens tiesības, ūdens stresu vai konflikta prognozi.',
     licenseNote:
       'HydroBASINS izplata zinātnei, izglītībai un komercijai ar HydroSHEDS licenci (citējiet Lehner & Grill 2013). Priekšskats ir Babelia Hidromundi sateces baseinu izlase (CC BY-SA 4.0), ne HydroSHEDS produkta figūra.',
     imageAlt:
@@ -461,7 +461,7 @@ export const lv: Record<string, MapCopy> = {
     howToRead:
       'Valsts vidējais slēpj pilsētas, kas ved ūdeni, un saimniecības, kas izžūst. Pārrobežu upes ir kopīgas; AQUASTAT raksta nacionālos rēķinus. Tabulas un profili ir AQUASTAT portālā. Priekšskats ir Our World in Data valstu karte par atjaunojamo saldūdeni uz cilvēku (AQUASTAT caur Pasaules Banku), ne Aqueduct baseini.',
     caveats:
-      'Nacionālā statistika kavējas, definīcijas atšķiras. «Atjaunojams» nav tas pats, kas pieejams vai tīrs. Neizgudro slāpstošu valstu rangu no sīktēla.',
+      'Nacionālā statistika kavējas, definīcijas atšķiras. «Atjaunojams» nav tas pats, kas pieejams vai tīrs. Sīktēls neļauj sastādīt slāpstošu valstu rangu.',
     licenseNote:
       'AQUASTAT ir ANO Pārtikas un lauksaimniecības organizācijas sistēma; citējiet šo organizāciju. Mēs izvietojam apgrieztu Our World in Data kartes eksportu (CC BY) par atjaunojamo saldūdeni uz iedzīvotāju, no AQUASTAT caur Pasaules Banku. Aktuālās tabulas ir datubāzē AQUASTAT.',
     imageAlt:
@@ -489,7 +489,7 @@ export const lv: Record<string, MapCopy> = {
     howToRead:
       'Dzīvais skaitlis ir Ethnologue ieskata lapā. Mēs šeit neliekam virsraksta skaitli, jo lapa ir uzskaites avots un skaitlis mainās. Priekšskats ir vecāks Ethnologue valodu daudzveidības indeksa horoplēts: tumšāks tur, kur daudzas valodas dala valsti, ne saimju koka atlants un ne tautu skaitīšana.',
     caveats:
-      '«Valoda» ir zinātnisks un politisks lēmums. Koloniālās robežas griež runas kopienas. Nelasi toni kā etniskumu, lojalitāti vai teritoriju. Neklonē šo kartīti kā otru Glottolog.',
+      '«Valoda» ir zinātnisks un politisks lēmums. Koloniālās robežas griež runas kopienas. Tonis nenozīmē etniskumu, lojalitāti vai teritoriju.',
     licenseNote:
       'Ieskata teksts ir Ethnologue. Priekšskats ir Wikimedia Ethnologue 18 valodu daudzveidības indeksa karte (cmglee, CC BY-SA 3.0): valstu daudzveidības horoplēts, ne Glottolog saimes un ne pašreizējā izdevuma Ethnologue grafika.',
     imageAlt:
@@ -502,7 +502,7 @@ export const lv: Record<string, MapCopy> = {
       'Slānis „0. līmenis: atdalījušās un strīdīgas teritorijas”. Tā pati sabiedriskā īpašuma ģimene kā valstu kartīte, bet cits objekts: strīdīgi / īpaši poligoni, ne parastā admin-0 aizpilde. Nelasīt kā valsts atzīšanu. IEZ paliek jūra; šeit sauszeme.',
     howToRead: 'Nelasīt kā valsts atzīšanu. IEZ paliek jūra; šeit sauszeme.',
     caveats:
-      'Natural Earth atzīmē šos poligonus kā atdalījušās vai strīdīgas, lai karti vispār varētu uzzīmēt. Tas ir kartogrāfisks kodējums, ne valsts atzīšana un ne tiesas spriedums. Nesajauc šo slāni ar valstu kartīti kā otru admin-0 aizpildi.',
+      'Natural Earth atzīmē šos poligonus kā atdalījušās vai strīdīgas, lai karti vispār varētu uzzīmēt. Tas ir kartogrāfisks kodējums, ne valsts atzīšana un ne tiesas spriedums.',
     licenseNote:
       'Natural Earth ir sabiedriskais īpašums. Sīktēls pārkrāso tikai slāņa „0. līmenis: atdalījušās un strīdīgas teritorijas” poligonus. Sīktēls ir kartogrāfija, ne tiesas spriedums.',
     imageAlt:

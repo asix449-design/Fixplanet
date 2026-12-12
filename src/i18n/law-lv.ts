@@ -97,7 +97,7 @@ export const lv: Record<string, LawCopy> = {
     what: 'Likums prasa nacionālos atmosfēras gaisa kvalitātes standartus, štatu īstenošanas plānus, atļaujas jauniem un pārveidotiem avotiem, mobilo avotu kontroli un: pēc 1990. gada: skābo lietu griestu un tirdzniecības programmu un stingrākus toksisko vielu noteikumus. Tas ir piesārņojuma statūts, ne visaptverošs klimata likums, lai gan uz tā būvēti daži siltumnīcasgāzu noteikumi.',
     where: 'ASV federālās tiesības, ko īsteno EPA un štati. Ārpus ASV jurisdikcijas nepiemērojas.',
     effects: 'EPA Otrais perspektīvais pētījums (2011), ko prasa 1990. gada grozījumu 812. pants, lēsa, ka šie grozījumi novērsīs ap 230 000 priekšlaicīgu nāvju 2020. gadā un ka centrālā ieguvumu aplēse pārsniegs izmaksas vairāk nekā 30 pret 1. Tie ir modeļa rezultāti pret bāzes līniju bez grozījumiem, ne nosauktu cilvēku skaitīšana.',
-    caveats: 'Ieguvumi ir aplēsti, ne novēroti viens pret vienu. Daži apgabali joprojām nesasniedz standartus. Tiesvedība un politiskie cikli maina noteikumus. Neuztver likumu kā pabeigtu klimata instrumentu vai kā pierādījumu, ka katrs vietējais gaisa baseins ir tīrs.',
+    caveats: 'Ieguvumi ir aplēsti, ne novēroti viens pret vienu. Daži apgabali joprojām nesasniedz standartus. Tiesvedība un politiskie cikli maina noteikumus. Likums nav pabeigts klimata instruments un nav pierādījums, ka katrs vietējais gaisa baseins ir tīrs.',
     sourcesNote:
       'EPA Clean Air Act pārskats; EPA “Benefits and Costs of the Clean Air Act 1990-2020, the Second Prospective Study”; ASV Kodeksa 85. nodaļa.',
   },
@@ -164,7 +164,7 @@ export const lv: Record<string, LawCopy> = {
     effects:
       'Iecerētie efekti, kā raksta pats grozījumu likums: atturēt nelikumīgu ciršanu, palielināt atbildību un vienādot piemērošanu. Šī lapa neizdomā 49.¹ panta ietvaros iestādīto stādu skaitu vai ieaugšanas rādītāju.',
     caveats:
-      '«Vismaz simts» attiecas uz vērtīgu, ārpus meža fonda esošu koku nelikumīgu ciršanu vai iznīcināšanu: ne uz katru koku valstī un ne kā ikgadēju pilsoņa pienākumu. Nesajauc to ar Turkmenistānas 1992. gada divu koku dekrētu, ar Tadžikistānas personīgo kvotu (šajā katalogā nav verificēta tāda statūta) vai ar Filipīnu izlaiduma likumprojektu. Vērtības, sugu, vietas un termiņu kārtību var noteikt Ministru kabinets; tie nav šī panta teksts.',
+      '«Vismaz simts» attiecas uz vērtīgu, ārpus meža fonda esošu koku nelikumīgu ciršanu vai iznīcināšanu: ne uz katru koku valstī un ne kā ikgadēju pilsoņa pienākumu. Tas atšķiras no Turkmenistānas 1992. gada divu koku dekrēta un no Filipīnu izlaiduma likumprojekta. Vērtības, sugu, vietas un termiņu kārtību var noteikt Ministru kabinets; tie nav šī panta teksts.',
     sourcesNote:
       'ЗРУ-916 primārais teksts lex.uz (krievu un uzbeku); konsolidētā flora likuma lapa ar 49.¹ pantu; UzDaily angļu piezīme par tā paša likuma izskatīšanu Senātā.',
   },
@@ -289,7 +289,7 @@ export const lv: Record<string, LawCopy> = {
     what: 'UNEA lūdza valdības vest sarunas par līgumu, kas sedz plastmasas pilnu dzīves ciklu, tostarp jūras vidi. Projektu strīda par ražošanas limitiem, ķimikālijām, finansēm un to, vai lēmumus var pieņemt bez konsensa. 2026. gada priekšsēdētāja „Aid to Negotiations” papīrs ir neformāla atsauce, ne saskaņotas tiesības.',
     where: 'Jurisdikcijas vēl nav. Ja pieņemtu un ratificētu, tas saistītu tikai valstis, kas pievienojas. Līdz tam tas nesaista nevienu.',
     effects: 'Iecerētais efekts, ja pastāvētu spēcīgs līgums: samazināt noplūdi un, dažu valstu pozīcijās, ierobežot ražošanu. Tas ir sarunu mērķis. Nav īstenota globāla plastmasas statūta, ko izvērtēt.',
-    caveats: 'Neliec šo pie pieņemtiem likumiem. Divas „fināla” kārtas izgāzās. Priekšsēdētāja papīrs nav līgums. Nacionālie vienreizlietojamo izstrādājumu aizliegumi (tostarp ES Direktīva šajā katalogā) ir atsevišķi instrumenti.',
+    caveats: 'Tas nav pieņemts likums. Divas „fināla” kārtas izgāzās. Priekšsēdētāja papīrs nav līgums. Nacionālie vienreizlietojamo izstrādājumu aizliegumi (tostarp ES Vienreiz lietojamās plastmasas direktīva) ir atsevišķi instrumenti.',
     sourcesNote:
       'UNEP INC centrs; UNEA 5/14; ANO Ženēvas ziņa par 2025. gada augusta pārtraukumu.',
   },
@@ -528,7 +528,7 @@ export const lv: Record<string, LawCopy> = {
     what: 'Dalībvalstīm jānorāda īpaši aizsargājamās dabas teritorijas uzskaitītajiem dzīvotņu tipiem un sugām, jātur tās labvēlīgā aizsardzības statusā un jāizvērtē plāni vai projekti, kas varētu būtiski ietekmēt Natura 2000 vietu. Stingrā aizsardzība attiecas arī uz noteiktām sugām ārpus šīm vietām.',
     where: 'ES dalībvalstis, caur nacionālajiem vietu sarakstiem un atļaujām. Natura 2000 ir vietu tīkls, ne viens mežonības žogs.',
     effects: 'Iecerētais efekts: saskanīgs ekoloģiskais tīkls un juridisks tests pirms uzskaitītas vietas bojāšanas. Komisija un EVA publicē statusa ziņojumus; daudzi dzīvotņu tipi paliek nelabvēlīgā statusā. Dabas atjaunošanas likums (arī šajā katalogā) pastāv daļēji tāpēc, ka viena norādīšana neatjaunoja pietiekami.',
-    caveats: 'Vieta kartē nav finansēts apsaimniekošanas plāns. Atkāpes pastāv. Lauksaimniecība, infrastruktūra un enerģijas projekti joprojām saduras ar izvērtēšanas pienākumu. Pievieno šai kartītei Putnu direktīvu, ja vajag putniem specifiskus noteikumus.',
+    caveats: 'Vieta kartē nav finansēts apsaimniekošanas plāns. Atkāpes pastāv. Lauksaimniecība, infrastruktūra un enerģijas projekti joprojām saduras ar izvērtēšanas pienākumu. Putniem specifiskos noteikumus satur Putnu direktīva.',
     sourcesNote: 'EUR-Lex 92/43/EEC; Komisijas Dzīvotņu direktīvas lapa; EUR-Lex 2009/147/EC.',
   },
   'kenya-wildlife-act': {
@@ -657,7 +657,7 @@ export const lv: Record<string, LawCopy> = {
     what: 'Versijas sūtītu lielas, mērķētas summas: ap miljardu dolāru gadā 2022. gada Palātas pieņemtajā tekstā: štatu zivju un savvaļas aģentūrām un ciltīm, lai īstenotu State Wildlife Action Plans un atjaunotu sugas, pirms tām vajadzīgs ESA ārkārtas saraksts. Tā ir finansējuma konstrukcija, ne jauns sarakstu statūts.',
     where: 'Nekur kā likums. Ja pieņemtu, tā būtu ASV federālā apropriāciju arhitektūra, piesaistīta Pittman-Robertson stila kontiem.',
     effects: 'Iecerētais efekts: finansēt proaktīvu saglabāšanu, lai mazāk sugu nonāktu līdz ESA. Aizstāvji joprojām publicē šo argumentu. RAWA izdevumu reģistra nav, jo RAWA nav.',
-    caveats: 'Šī kartīte ir ideja, pat ja teksts reiz izgāja vienu palātu. Palātas balsojums nav likums. Neliec RAWA uz Spēkā plaukta. Neizdomā 2026. gada publiskā likuma numuru.',
+    caveats: 'Šī kartīte ir ideja, pat ja teksts reiz izgāja vienu palātu. Palātas balsojums nav likums.',
     sourcesNote:
       'Congress.gov H.R. 2773 (117th) un S.1149 (118th); NWF 2026. gada brīfings, kas joprojām tur pieņemšanu nākotnes laikā.',
   },
@@ -678,7 +678,7 @@ export const lv: Record<string, LawCopy> = {
     effects:
       'Tikai iecerētais efekts: spēcīgāks atturējums no tīšas cietsirdības pret kompanjondzīvniekiem un publisks signāls, ka tie nav izmetama manta. Iznākuma statistikas nav, jo statūta nav.',
     caveats:
-      'Neapgalvo, ka kāda valsts ir ratificējusi vai pieņēmusi pilnu uzbrukuma vai slepkavības ekvivalenci par cietsirdību pret mājdzīvniekiem. Šis katalogs nevienu neatrada. Nelasi šo kartīti kā tādu, kas aptver negadījumus: ceļa pārbraukšana nav tvērumā un nav pielīdzināta cilvēka nogalināšanai satiksmē. Trīs reālus kaimiņus viegli sajaukt ar šo ideju, un tie nav tā. Pirmkārt, kriminālie cietsirdības pret dzīvniekiem statūti jau soda daļu tīšas vardarbības: piemēram, ASV Preventing Animal Cruelty and Torture Act, 18 U.S.C. § 48, līdz septiņiem gadiem par norādīto „animal crushing”. Tā ir cietsirdības felonija, ne uzbrukums un ne slepkavība. Otrkārt, civiltiesiskā statusa reformas atzīst dzīvniekus par jūtīgiem vai „ne lietām”: Portugāles Lei n.º 8/2017 Civilkodeksā ielika 201.º-B. pantu („os animais são seres vivos dotados de sensibilidade”); Vācijas BGB § 90a („Tiere sind keine Sachen”) joprojām piemēro lietu noteikumus, ja īpašs likums nesaka citādi. Statusa maiņa nav vardarbības skalas paritāte. Treškārt, ierobežota „tiesību subjektu” judikatūra: Ekvadoras Konstitucionālā tiesa, Sentencia 253-20-JH/22 (Estrellita, 2022. gada 27. janvāris): atzina savvaļas vilnaino pērtiķi par tiesību subjektu Dabas tiesību ietvarā un teica, ka šīs tiesības nav līdzvērtīgas cilvēka tiesībām. Tas nepadara suņa sišanu vai nogalināšanu juridiski identisku cilvēka piekaušanai vai slepkavībai.',
+      'Neviena valsts nav ratificējusi vai pieņēmusi pilnu uzbrukuma vai slepkavības ekvivalenci par cietsirdību pret mājdzīvniekiem. Šī kartīte neaptver negadījumus: ceļa pārbraukšana nav tvērumā un nav pielīdzināta cilvēka nogalināšanai satiksmē. Trīs reālus kaimiņus viegli sajaukt ar šo ideju, un tie nav tā. Pirmkārt, kriminālie cietsirdības pret dzīvniekiem statūti jau soda daļu tīšas vardarbības: piemēram, ASV Preventing Animal Cruelty and Torture Act, 18 U.S.C. § 48, līdz septiņiem gadiem par norādīto „animal crushing”. Tā ir cietsirdības felonija, ne uzbrukums un ne slepkavība. Otrkārt, civiltiesiskā statusa reformas atzīst dzīvniekus par jūtīgiem vai „ne lietām”: Portugāles Lei n.º 8/2017 Civilkodeksā ielika 201.º-B. pantu („os animais são seres vivos dotados de sensibilidade”); Vācijas BGB § 90a („Tiere sind keine Sachen”) joprojām piemēro lietu noteikumus, ja īpašs likums nesaka citādi. Statusa maiņa nav vardarbības skalas paritāte. Treškārt, ierobežota „tiesību subjektu” judikatūra: Ekvadoras Konstitucionālā tiesa, Sentencia 253-20-JH/22 (Estrellita, 2022. gada 27. janvāris): atzina savvaļas vilnaino pērtiķi par tiesību subjektu Dabas tiesību ietvarā un teica, ka šīs tiesības nav līdzvērtīgas cilvēka tiesībām. Tas nepadara suņa sišanu vai nogalināšanu juridiski identisku cilvēka piekaušanai vai slepkavībai.',
     sourcesNote:
       '18 U.S.C. § 48 Cornell LII / U.S. Code; Diário da República PDF Lei n.º 8/2017; gesetze-im-internet BGB § 90a; Ekvadoras Konstitucionālās tiesas lapa par Sentencia 253-20-JH/22.',
   },

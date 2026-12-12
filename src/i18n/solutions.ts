@@ -262,7 +262,7 @@ const en: Record<string, SolutionCopy> = {
     fixTitle: 'Non-revenue water / DMA leak reduction',
     problem:
       'Utilities produce drinking water that never reaches a billed tap: leaks, theft, and bad meters waste the catchments already under stress.',
-    fix: 'Utilities cut physical and commercial losses with district metered areas, pressure management, and active leak detection: saving water already treated. Distinct from drip irrigation (farm) and from rain gardens (street runoff).',
+    fix: 'Utilities cut physical and commercial losses with district metered areas, pressure management, and active leak detection: saving water already treated.',
     imageAlt:
       'A technician listens for a leak on a street water main in Saint-Maurice-de-Beynost with a correlator and a ground microphone',
   },
@@ -280,7 +280,7 @@ const en: Record<string, SolutionCopy> = {
     fixTitle: 'Onsite greywater reuse',
     problem:
       'Buildings send lightly used sink and shower water to the sewer while toilets and irrigation still take potable supply.',
-    fix: 'Treated greywater from sinks, showers, and laundry reused on-site for toilets or irrigation at building or district scale: EPA’s onsite non-potable reuse track. Distinct from Singapore NEWater (municipal full reclaim) and from rooftop rainwater harvesting.',
+    fix: 'Treated greywater from sinks, showers, and laundry reused on-site for toilets or irrigation at building or district scale: EPA’s onsite non-potable reuse track.',
     imageAlt:
       'Onsite greywater treatment: settling tanks with a grease trap, a planted bed, and storage tanks',
   },
@@ -289,7 +289,7 @@ const en: Record<string, SolutionCopy> = {
     fixTitle: 'Sand dams',
     problem:
       'Seasonal sandy rivers run for days then leave dryland villages walking hours for water while the bed looks empty.',
-    fix: 'A low masonry wall across a seasonal sandy river traps sand; water is stored in the pores of the sand bank: low-evaporation dryland storage already used in Kenya and elsewhere. Distinct from managed aquifer recharge (basins/wells) and from rooftop rainwater harvesting.',
+    fix: 'A low masonry wall across a seasonal sandy river traps sand; water is stored in the pores of the sand bank: low-evaporation dryland storage already used in Kenya and elsewhere.',
     imageAlt:
       'Diagram of a sand dam: a low wall across a sandy riverbed, with water stored in the sand and a hand pump on the bank',
   },
@@ -660,7 +660,7 @@ const ru: Record<string, SolutionCopy> = {
     fixTitle: 'Снижение потерь (NRW) / DMA',
     problem:
       'Коммунальные службы готовят питьевую воду, которая не доходит до оплачиваемого крана: утечки, хищения и неисправные счётчики тратят воду водосборов, которые и так под нагрузкой.',
-    fix: 'Районы учёта (DMA), давление и поиск утечек: экономия уже подготовленной воды. Не капельный полив и не дождевые сады на улице.',
+    fix: 'Районы учёта (DMA), давление и поиск утечек: экономия уже подготовленной воды.',
     imageAlt:
       'Техник слушает утечку на уличной водопроводной магистрали в Сен-Морис-де-Бейно коррелятором и наземным микрофоном',
   },
@@ -678,7 +678,7 @@ const ru: Record<string, SolutionCopy> = {
     fixTitle: 'Серая вода на месте (здание)',
     problem:
       'Здания отправляют слегка использованную воду из раковин и душа в канализацию, пока унитазы и полив всё ещё берут питьевую.',
-    fix: 'Очищенная серая вода из раковин, душа и стирки снова для унитазов или полива в здании/квартале (EPA ONWS). Не путать с NEWater и с дождевой водой с крыши.',
+    fix: 'Очищенная серая вода из раковин, душа и стирки снова для унитазов или полива в здании/квартале (EPA ONWS).',
     imageAlt:
       'Очистка серой воды на месте: отстойники с жироуловителем, засаженное ложе и накопительные баки',
   },
@@ -687,7 +687,7 @@ const ru: Record<string, SolutionCopy> = {
     fixTitle: 'Песчаные плотины (sand dams)',
     problem:
       'Сезонные песчаные реки текут несколько дней, а потом оставляют деревни в сухих землях, которым до воды идти часами, хотя русло выглядит пустым.',
-    fix: 'Низкая кладка поперёк песчаного русла копит песок; вода держится в порах: сухое хранилище уже в Кении и других засушливых местах. Не MAR и не бочка с крыши.',
+    fix: 'Низкая кладка поперёк песчаного русла копит песок; вода держится в порах: сухое хранилище уже в Кении и других засушливых местах.',
     imageAlt:
       'Схема песчаной плотины: низкая стенка поперёк песчаного русла, вода в порах песка и ручной насос на берегу',
   },
@@ -1058,7 +1058,7 @@ const pl: Record<string, SolutionCopy> = {
     fixTitle: 'Redukcja strat wody (NRW) / DMA',
     problem:
       'Wodociągi produkują wodę pitną, która nigdy nie dociera do opomiarowanego kranu: przecieki, kradzież i złe wodomierze marnują wodę zlewni, które już są pod presją.',
-    fix: 'Strefy DMA, ciśnienie i aktywne wykrywanie przecieków: oszczędność wody już uzdatnionej. To nie nawadnianie kropelkowe ani ogrody deszczowe.',
+    fix: 'Strefy DMA, ciśnienie i aktywne wykrywanie przecieków: oszczędność wody już uzdatnionej.',
     imageAlt:
       'Technik nasłuchuje przecieku na ulicznej magistrali wodociągowej w Saint-Maurice-de-Beynost korelatorem i mikrofonem gruntowym',
   },
@@ -1076,7 +1076,7 @@ const pl: Record<string, SolutionCopy> = {
     fixTitle: 'Szara woda na miejscu (budynek)',
     problem:
       'Budynki odprowadzają lekko zużytą wodę ze zlewów i pryszniców do kanalizacji, podczas gdy spłuczki i nawadnianie wciąż biorą wodę pitną.',
-    fix: 'Oczyszczona szara woda z umywalek, pryszniców i prania wraca do spłuczek lub nawadniania w budynku/osiedlu (EPA ONWS). Nie mylić z NEWater ani z deszczówką z dachu.',
+    fix: 'Oczyszczona szara woda z umywalek, pryszniców i prania wraca do spłuczek lub nawadniania w budynku/osiedlu (EPA ONWS).',
     imageAlt:
       'Oczyszczanie szarej wody na miejscu: osadniki z łapaczem tłuszczu, obsadzone złoże i zbiorniki magazynowe',
   },
@@ -1085,7 +1085,7 @@ const pl: Record<string, SolutionCopy> = {
     fixTitle: 'Tamy piaskowe (sand dams)',
     problem:
       'Sezonowe piaszczyste rzeki płyną kilka dni, a potem zostawiają suche wsie, które po wodę idą godzinami, choć koryto wygląda na puste.',
-    fix: 'Niski mur w poprzek piaszczystego koryta zatrzymuje piasek; woda siedzi w porach: magazyn dla suchych terenów (Kenya i inne). To nie MAR ani deszczówka z dachu.',
+    fix: 'Niski mur w poprzek piaszczystego koryta zatrzymuje piasek; woda siedzi w porach: magazyn dla suchych terenów (Kenya i inne).',
     imageAlt:
       'Schemat tamy piaskowej: niski mur w poprzek piaszczystego koryta, woda w porach piasku i ręczna pompa na brzegu',
   },
@@ -1456,7 +1456,7 @@ const lv: Record<string, SolutionCopy> = {
     fixTitle: 'Neieņēmumu ūdens / DMA noplūžu samazināšana',
     problem:
       'Ūdenssaimniecības sagatavo dzeramo ūdeni, kas nekad nesasniedz apmaksātu krānu: noplūdes, zādzības un slikti skaitītāji tērē sateces ūdeni, kas jau ir zem slodzes.',
-    fix: 'DMA zonas, spiediena vadība un noplūžu meklēšana: ietaupa jau sagatavotu ūdeni. Nav pilienveida apūdeņošana un nav lietus dārzi.',
+    fix: 'DMA zonas, spiediena vadība un noplūžu meklēšana: ietaupa jau sagatavotu ūdeni.',
     imageAlt:
       'Tehniķis klausās noplūdi ielas ūdensvadā Saint-Maurice-de-Beynost ar korelātoru un zemes mikrofonu',
   },
@@ -1474,7 +1474,7 @@ const lv: Record<string, SolutionCopy> = {
     fixTitle: 'Pelēkais ūdens uz vietas (ēka)',
     problem:
       'Ēkas sūta viegli lietotu izlietnes un dušas ūdeni kanalizācijā, kamēr tualetes un laistīšana joprojām ņem dzeramo ūdeni.',
-    fix: 'Attīrīts pelēkais ūdens no izlietnēm, dušām un veļas atkal tualetēm vai apūdeņošanai ēkā/kvartālā (EPA ONWS). Nejauc ar NEWater un jumta lietusūdeni.',
+    fix: 'Attīrīts pelēkais ūdens no izlietnēm, dušām un veļas atkal tualetēm vai apūdeņošanai ēkā/kvartālā (EPA ONWS).',
     imageAlt:
       'Pelēkā ūdens attīrīšana uz vietas: nostādinātāji ar tauku uztvērēju, apstādīta gultne un uzglabāšanas tvertnes',
   },
@@ -1483,7 +1483,7 @@ const lv: Record<string, SolutionCopy> = {
     fixTitle: 'Smilšu dambji (sand dams)',
     problem:
       'Sezonālas smilšainas upes tek dažas dienas un tad atstāj sauszemes ciemus, kuriem pēc ūdens jāiet stundām, lai gan gultne izskatās tukša.',
-    fix: 'Zems mūra dambis pāri smilšainai gultnei aiztur smiltis; ūdens glabājas porās: sauszemes krātuve jau Kenijā u.c. Nav MAR un nav jumta lietusūdens.',
+    fix: 'Zems mūra dambis pāri smilšainai gultnei aiztur smiltis; ūdens glabājas porās: sauszemes krātuve jau Kenijā u.c.',
     imageAlt:
       'Smilšu dambja shēma: zema siena pāri smilšainai gultnei, ūdens smilšu porās un rokas sūknis krastā',
   },

@@ -71,7 +71,7 @@ export const pl: Record<string, MapCopy> = {
     whyOnShelf: 'Inny obiekt niż baza zdarzeń konfliktów zbrojnych i Uppsalski program danych o konfliktach.',
     howToRead: 'Otwierać aktualny PDF i mapy instytutu.',
     caveats:
-      'Klasa intensywności to nie rezolucja ONZ. Zamiana na mapę misji pokojowych ONZ niepotrzebna: strona instytutu odpowiada kodem 200.',
+      'Klasa intensywności to nie rezolucja ONZ.',
     licenseNote: 'Podgląd: przegląd Fix Planet, nie oficjalna grafika wydawcy.',
     imageAlt:
       'Przegląd Fix Planet: głęboka czerwień: orientacja natężenia wojny, pomarańcz, inna przemoc, szara ziemia bez klasy. To nie okładka barometru konfliktów i nie pinezki bazy zdarzeń konfliktów zbrojnych.',
@@ -449,7 +449,7 @@ export const pl: Record<string, MapCopy> = {
     howToRead:
       'Kolorowy poligon to jednostka odpływu, nie kraj i nie wynik suszy. Zagnieżdżone poziomy pozwalają przybliżać. Zlewnie endoreiczne nie dochodzą do oceanu. Poligony do pobrania są na HydroBASINS. Podgląd to wybór zlewni świata z Commons, nie shapefile HydroBASINS.',
     caveats:
-      'Działy wodne z DEM mogą ominąć kras, kanały i ludzkie przerzuty między zlewniami. Antarktyda jest wyłączona. Nie czytajcie miniatury jako praw do wody, presji ani prognozy konfliktu.',
+      'Działy wodne z DEM mogą ominąć kras, kanały i ludzkie przerzuty między zlewniami. Antarktyda jest wyłączona. Miniatura nie pokazuje praw do wody, presji na zasoby wodne ani prognozy konfliktu.',
     licenseNote:
       'HydroBASINS jest rozprowadzany do użytku naukowego, edukacyjnego i komercyjnego na licencji HydroSHEDS (cytujcie Lehner & Grill 2013). Podgląd to wybór zlewni Hidromundi Babelii (CC BY-SA 4.0), nie figura produktowa HydroSHEDS.',
     imageAlt:
@@ -463,7 +463,7 @@ export const pl: Record<string, MapCopy> = {
     howToRead:
       'Średnia krajowa ukrywa miasta, które wożą wodę, i gospodarstwa, które wysychają. Rzeki transgraniczne są wspólne; AQUASTAT zapisuje rachunki krajowe. Tabele i profile są na portalu AQUASTAT. Podgląd to mapa krajowa Our World in Data odnawialnej wody słodkiej na osobę (AQUASTAT przez Bank Światowy), nie zlewnie Aqueduct.',
     caveats:
-      'Statystyka krajowa spóźnia się, definicje się różnią. „Odnawialne” to nie to samo co dostępne albo czyste. Nie wymyślajcie rankingu spragnionych krajów z miniatury.',
+      'Statystyka krajowa spóźnia się, definicje się różnią. „Odnawialne” to nie to samo co dostępne albo czyste. Miniatura nie pozwala ułożyć rankingu spragnionych krajów.',
     licenseNote:
       'AQUASTAT to system Organizacji Narodów Zjednoczonych do spraw Wyżywienia i Rolnictwa; cytujcie tę organizację. Hostujemy przycięty eksport mapy Our World in Data (CC BY) odnawialnych zasobów słodkiej wody na osobę, z AQUASTAT przez Bank Światowy. Aktualne tabele są w bazie AQUASTAT.',
     imageAlt:
@@ -491,7 +491,7 @@ export const pl: Record<string, MapCopy> = {
     howToRead:
       'Żywa liczba jest na stronie przeglądu Ethnologue. Nie drukujemy tu liczby w nagłówku, bo strona jest źródłem ewidencji, a liczba się zmienia. Podgląd to starszy choropleth indeksu różnorodności językowej Ethnologue: ciemniej tam, gdzie wiele języków dzieli kraj, nie atlas drzewa rodzin i nie spis ludów.',
     caveats:
-      '„Język” to decyzja naukowa i polityczna. Granice kolonialne tną wspólnoty mowy. Nie czytajcie odcienia jako etnosu, lojalności ani terytorium. Nie klonujcie tej karty jako drugiego Glottologu.',
+      '„Język” to decyzja naukowa i polityczna. Granice kolonialne tną wspólnoty mowy. Odcień nie oznacza etnosu, lojalności ani terytorium.',
     licenseNote:
       'Tekst przeglądu należy do Ethnologue. Podgląd to mapa indeksu różnorodności językowej Ethnologue 18 z Wikimedia (cmglee, CC BY-SA 3.0): krajowy choropleth różnorodności, nie rodziny Glottolog i nie grafika bieżącego wydania Ethnologue.',
     imageAlt:
@@ -504,7 +504,7 @@ export const pl: Record<string, MapCopy> = {
       'Warstwa poziomu 0: obszary oderwane i sporne. Ta sama rodzina danych w domenie publicznej co karta państw, ale inny obiekt: sporne / specjalne poligony, nie zwykłe wypełnienie admin-0. Nie czytać jako uznanie państwa. WSE zostaje morskie; tu ląd.',
     howToRead: 'Nie czytać jako uznanie państwa. WSE zostaje morskie; tu ląd.',
     caveats:
-      'Natural Earth oznacza te poligony jako odłączone lub sporne, żeby w ogóle narysować mapę. To wybór kartograficzny, nie uznanie państwa i nie wyrok sądu. Nie scalać tej warstwy z kartą państw jako drugiego wypełnienia admin-0.',
+      'Natural Earth oznacza te poligony jako odłączone lub sporne, żeby w ogóle narysować mapę. To wybór kartograficzny, nie uznanie państwa i nie wyrok sądu.',
     licenseNote:
       'Natural Earth jest w domenie publicznej. Miniatura przekolorowuje tylko poligony warstwy poziomu 0: obszary oderwane i sporne. Miniatura to kartografia, nie wyrok sądu.',
     imageAlt:

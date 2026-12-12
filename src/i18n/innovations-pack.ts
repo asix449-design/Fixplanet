@@ -111,7 +111,7 @@ export const pack: Record<Locale, Record<string, InnovationCopy>> = {
       players:
         'Avnos; U.S. Office of Naval Research (contract N00014-23-C-1011 on the IWVC subsidiary). The Navy interest is feedstock for fuels research, not a municipal water utility.',
       risks:
-        'Four hundred and fifty tonnes is a demonstration. “No external heat” still needs electricity. Water output is a company figure. Do not treat a Bridgewater pad as a national removal wedge.',
+        'Four hundred and fifty tonnes is a demonstration. “No external heat” still needs electricity. Water output is a company figure.',
       sourcesNote:
         'Avnos site and 1 Sep 2026 operations note (450 t / 475,000 gal design). Design capacity is not a year of metered tonnes.',
     },
@@ -127,7 +127,7 @@ export const pack: Record<Locale, Record<string, InnovationCopy>> = {
       players:
         'Yara International; Northern Lights (Equinor, Shell, TotalEnergies) and Norway’s Longship. Neighbor card: Northern Lights transport and storage. Yara’s 2026 capital-markets figures put net investment near $200 million.',
       risks:
-        'Capture rate, shipping, and storage have to operate together. Using CCS to stretch fossil ammonia is a real debate. 800,000 tonnes is serious engineering and still small next to EU industry. Do not file this tonne as a DAC credit.',
+        'Capture rate, shipping, and storage have to operate together. Using CCS to stretch fossil ammonia is a real debate. 800,000 tonnes is serious engineering and still small next to EU industry. These tonnes are not direct air capture credits.',
       sourcesNote:
         'Yara news-and-media hub; Northern Lights pages. Opening-week coverage put design capture at up to 800,000 t/yr. Design capacity is not a year of stored tonnes.',
     },
@@ -336,7 +336,7 @@ export const pack: Record<Locale, Record<string, InnovationCopy>> = {
       problem: 'Small wildfires invisible until they are already large',
       how: 'Multispectral infrared imagers plus AI that compares each ground spot with prior imagery and context (weather, infrastructure) to flag early fires. The Protoflight (launched March 2025) validated small and cool fire detection other systems missed. Three operational satellites launched 7 July 2026 on SpaceX Transporter-17 mark Initial Operational Capability.',
       players: 'Protoflight collected more than 1 million infrared frames across continents (Muon and Earth Fire Alliance public notes). The operational trio is in commissioning after the July 2026 launch. Early Adopter fire agencies are targeted for data in the fourth quarter of 2026 (at least twice daily), with broader access phased through 2027-2028.',
-      risks: 'Not a replacement for national warning services or aircraft. Constellation density, and therefore revisit: grows over years. Full 20-minute global revisit is a 2030s constellation goal. Fourth-quarter 2026 Early Adopter data is about twice daily, not yet global operations for every agency. Detection still needs ground confirmation; smoke, cloud, and false alarms remain hard. Do not treat “every fire on Earth every 20 minutes” as today’s service level.',
+      risks: 'Not a replacement for national warning services or aircraft. Constellation density, and therefore revisit: grows over years. Full 20-minute global revisit is a 2030s constellation goal. Fourth-quarter 2026 Early Adopter data is about twice daily, not yet global operations for every agency. Detection still needs ground confirmation; smoke, cloud, and false alarms remain hard. “Every fire on Earth every 20 minutes” is not today’s service level.',
       sourcesNote: 'Earth Fire Alliance, 7 July 2026 launch; Google Research FireSat page and 16 September 2024 announcement; Muon Space launch note. Not a 20-minute global service today.',
     },
     'google-flood-hub': {
@@ -358,7 +358,7 @@ export const pack: Record<Locale, Record<string, InnovationCopy>> = {
       problem: 'Planetary maps stalled by sparse labels and mismatched sensors',
       how: 'For each roughly 10×10 m cell the model produces a compact 64-dimensional embedding that summarises multi-sensor context over time (DeepMind: about 16 times less storage than other AI systems they tested). Annual embeddings are published as the Satellite Embedding dataset in Google Earth Engine for on-demand maps of land use, ecosystems, and agricultural change.',
       players: 'The Earth Engine dataset is public. DeepMind cites partner testing with more than 50 organisations (FAO-related ecosystem-atlas work, MapBiomas, universities). The embeddings are used to classify unmapped ecosystems and to speed mapping when labels are scarce: not as a weather service.',
-      risks: 'Embeddings accelerate mapping. They do not replace field validation, land rights, or policy. Performance claims, such as lower error against baselines DeepMind tested, are model-card science: not a guarantee for every national map. Antarctica and persistent cloud still need care. A foundation embedding is a starting representation. Downstream classifiers still need labels, quality checks, and governance. Do not claim AlphaEarth sees every change on Earth in real time from the annual embedding product alone.',
+      risks: 'Embeddings accelerate mapping. They do not replace field validation, land rights, or policy. Performance claims, such as lower error against baselines DeepMind tested, are model-card science: not a guarantee for every national map. Antarctica and persistent cloud still need care. A foundation embedding is a starting representation. Downstream classifiers still need labels, quality checks, and governance. The annual embedding product alone does not show every change on Earth in real time.',
       sourcesNote: 'Google DeepMind, 30 July 2025; Earth Engine Satellite Embedding V1; arXiv 2507.22291. An annual embedding is not a real-time change map.',
     },
   },

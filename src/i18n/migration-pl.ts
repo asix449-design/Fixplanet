@@ -185,7 +185,7 @@ export const entries: Record<string, MigrationEntryCopy> = {
     timing:
       'Ostatnie maksimum glacjalne około 26-19 tysięcy lat; główna zmiana roślinności w następnych tysiącleciach. Jeleń olbrzymi: ~7700 lat na Syberii Zachodniej. Mamuty Wrangla: do ~4000 lat. Osadowe DNA z Alaski (Haile i in. 2009) daje mamuta i konia do około 10 500 lat: później niż kości. Późniejsze przeglądy kostne Arktyki kwestionują ten „widmowy” areał. Strona oznacza spór, nie wybiera hasła.',
     pressure:
-      'Step jako biom holaraktyczny zniknął. Zostały fragmenty i analogie. Nie czytajcie współczesnego stada reniferów jako ocalałego stepu mamutowego. Listy gatunków są w Przyrodzie; tej karcie należy ruch.',
+      'Step jako biom holaraktyczny zniknął. Zostały fragmenty i analogie. Współczesne stado reniferów nie jest ocalałym stepem mamutowym. Listy gatunków są w Przyrodzie; tej karcie należy ruch.',
     sourcesNote:
       'Guthrie 2001 o biomie. Stuart i in. 2004 o holoceńskim jeleniu olbrzymim Syberii i kontraście z Wranglem. Vartanyan i in. 1993 o Wranglu. Haile i in. 2009 o sedaDNA Alaski, z adnotacją późniejszego sporu.',
   },
@@ -202,7 +202,7 @@ export const entries: Record<string, MigrationEntryCopy> = {
     timing:
       'Ostatnia długa faza otwarta obejmuje przedział ~50-19 tysięcy lat dla klina koni w genomach z 2025. Korytarz bezlodowy to drzwi najpóźniejszego plejstocenu (zamknięty po ~23 000 do ~13 400). Holoceński zalew kończy most jako ląd.',
     pressure:
-      'Most jest pod wodą. Lekcja to przepuszczalność: jedne gatunki szły wielokrotnie, inne nigdy. Nie wymyślajcie spisu każdej przeprawy i nie traktujcie Beringii jak pustej drogi.',
+      'Most jest pod wodą. Lekcja to przepuszczalność: jedne gatunki szły wielokrotnie, inne nigdy. Spisu każdej przeprawy nie ma, a Beringia nie była pustą drogą.',
     sourcesNote:
       'Genomy koni Science 2025: dwukierunkowy ruch późnego plejstocenu i linia uralska. Vershinina i in. 2021: wcześniejsze impulsy i filtr. Heintzman i in. 2016: bisony w korytarzu. Nieobecności nosorożca / wielbłąda / niedźwiedzia krótkopyskiego to standardowy zapis holaraktyczny.',
   },

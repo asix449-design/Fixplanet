@@ -105,7 +105,7 @@ export const packLv: Record<string, InnovationCopy> = {
     players:
       'Avnos; ASV Jūras spēku pētniecības birojs (līgums N00014-23-C-1011 uz meitas IWVC). Flotes interese ir izejviela degvielas pētījumiem, ne pilsētas ūdensvads.',
     risks:
-      'Četri simti piecdesmit tonnas ir demonstrācija. «Bez ārēja siltuma» joprojām vajag elektrību. Ūdens iznākums ir uzņēmuma skaitlis. Neuzskati Bridžvoteras laukumu par nacionālu izņemšanas ķīli.',
+      'Četri simti piecdesmit tonnas ir demonstrācija. «Bez ārēja siltuma» joprojām vajag elektrību. Ūdens iznākums ir uzņēmuma skaitlis.',
     sourcesNote:
       'Avnos vietne un 2026. g. 1. sept. darbības piezīme (450 t / 475 000 gal projektēšana). Projektētā jauda nav gada uzskaitītas tonnas.',
   },
@@ -121,7 +121,7 @@ export const packLv: Record<string, InnovationCopy> = {
     players:
       'Yara International; Northern Lights (Equinor, Shell, TotalEnergies) un Norvēģijas Longship. Kaimiņu kartīte: Northern Lights transports un glabāšana. Yara 2026. gada kapitāla dienas skaitļi liek tīro ieguldījumu ap 200 miljoniem dolāru.',
     risks:
-      'Uztveršanas koeficientam, kuģošanai un glabāšanai jāstrādā kopā. CCS lietošana, lai stieptu fosilo amonjaku, ir īsta debates. 800 000 tonnas ir nopietna inženierija un joprojām maz blakus ES rūpniecībai. Neieraksti šo tonnu kā DAC kredītu.',
+      'Uztveršanas koeficientam, kuģošanai un glabāšanai jāstrādā kopā. CCS lietošana, lai stieptu fosilo amonjaku, ir īsta debates. 800 000 tonnas ir nopietna inženierija un joprojām maz blakus ES rūpniecībai. Šīs tonnas nav tiešās gaisa uztveršanas kredīti.',
     sourcesNote:
       'Yara ziņu un mediju hubs; Northern Lights lapas. Atklāšanas nedēļas ziņās projektētā uztveršana: līdz 800 000 t/gadā. Projektētā jauda nav gada noglabātas tonnas.',
   },

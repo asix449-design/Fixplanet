@@ -177,7 +177,7 @@ export const en: Record<string, InnovationCopy> = {
     problem: 'Night and weather limit terrestrial solar. Orbit can see the Sun more of the time. The catch is launch mass, assembly, beam safety, and the cost of every kilogram.',
     how: 'A large photovoltaic or concentrator array feeds a phased-array transmitter. A rectenna on the ground turns the beam into electricity. Efficiency and land for the rectenna are ordinary engineering; cheap, frequent heavy lift is not ordinary yet.',
     players: 'Caltech Space Solar Power Project (MAPLE / SSPD-1, 2023); ESA SOLARIS; JAXA long-running microwave demos; a few startups. NASA and IEA treat SBSP as exploratory, not a 2030 wedge.',
-    risks: 'Cost per watt, orbital debris, beam control, and science-fiction slides. A successful milliwatt demo is not a terawatt industry. Keep this card next to fusion: serious research, not a home generator.',
+    risks: 'Cost per watt, orbital debris, beam control, and science-fiction slides. A successful milliwatt demo is not a terawatt industry. Space solar power is serious research, not a home generator.',
     sourcesNote:
       'Caltech SSPD-1 / MAPLE release (launch January 2023; MAPLE demo March 2023); ESA SOLARIS.',
   },

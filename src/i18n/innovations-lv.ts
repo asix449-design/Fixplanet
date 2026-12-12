@@ -225,7 +225,7 @@ export const lv: Record<string, InnovationCopy> = {
     players:
       'Caltech Space Solar Power Project (MAPLE / SSPD-1, 2023); ESA SOLARIS; JAXA ilggadējie mikroviļņu demonstrējumi; daži jaunuzņēmumi. NASA un IEA SBSP uztver kā izpētes, ne 2030. gada ķīli.',
     risks:
-      'Izmaksas uz vatu, orbitālie atkritumi, stara vadība un zinātniskās fantastikas slaidi. Veiksmīgs milivatu demonstrējums nav teravatu nozare. Turi šo kartīti blakus kodolsintēzei: nopietns pētījums, ne mājas ģenerators.',
+      'Izmaksas uz vatu, orbitālie atkritumi, stara vadība un zinātniskās fantastikas slaidi. Veiksmīgs milivatu demonstrējums nav teravatu nozare. Tas ir nopietns pētījums, ne mājas ģenerators.',
     sourcesNote:
       'Caltech SSPD-1 / MAPLE paziņojums (palaišana 2023. gada janvāris; MAPLE demo 2023. gada marts); ESA SOLARIS.',
   },

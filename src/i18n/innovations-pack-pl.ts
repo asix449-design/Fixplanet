@@ -105,7 +105,7 @@ export const packPl: Record<string, InnovationCopy> = {
     players:
       'Avnos; U.S. Office of Naval Research (kontrakt N00014-23-C-1011 na spółce IWVC). Interes marynarki to surowiec do badań paliwowych, nie miejskie wodociągi.',
     risks:
-      'Czterysta pięćdziesiąt ton to demonstracja. „Bez zewnętrznego ciepła” i tak potrzebuje prądu. Wyjście wody to liczba firmy. Nie traktuj płyty w Bridgewater jako krajowego klina usuwania.',
+      'Czterysta pięćdziesiąt ton to demonstracja. „Bez zewnętrznego ciepła” i tak potrzebuje prądu. Wyjście wody to liczba firmy.',
     sourcesNote:
       'Strona Avnos i nota operacyjna z 1 września 2026 (projekt 450 t / 475 000 gal). Moc projektowa to nie rok zliczonych ton.',
   },
@@ -121,7 +121,7 @@ export const packPl: Record<string, InnovationCopy> = {
     players:
       'Yara International; Northern Lights (Equinor, Shell, TotalEnergies) i norweski Longship. Karta sąsiednia: transport i magazyn Northern Lights. Materiały Yary z 2026 r. dają inwestycję netto ok. 200 mln dolarów.',
     risks:
-      'Stopień wychwytu, żegluga i magazyn muszą działać razem. Użycie CCS do rozciągania kopalnego amoniaku to realna debata. 800 000 ton to poważna inżynieria i wciąż mało obok przemysłu UE. Nie wpisuj tej tony jako kredytu DAC.',
+      'Stopień wychwytu, żegluga i magazyn muszą działać razem. Użycie CCS do rozciągania kopalnego amoniaku to realna debata. 800 000 ton to poważna inżynieria i wciąż mało obok przemysłu UE. Te tony nie są kredytami bezpośredniego wychwytu z powietrza.',
     sourcesNote:
       'Hub newsów Yary; strony Northern Lights. Relacje z otwarcia dają wychwyt projektowy do 800 000 t/rok. Moc projektowa to nie rok zmagazynowanych ton.',
   },

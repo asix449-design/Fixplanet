@@ -101,7 +101,7 @@ export const pl: Record<string, LawCopy> = {
     what: 'Ustawa wymaga krajowych norm jakości powietrza atmosferycznego, stanowych planów wdrożenia, pozwoleń dla nowych i zmienianych źródeł, kontroli źródeł mobilnych oraz: po 1990: programu pułapu i handlu kwaśnymi deszczami i ostrzejszych reguł toksycznych. To statut o zanieczyszczeniu, nie kompleksowe prawo klimatyczne, choć na nim oparto niektóre reguły gazów cieplarnianych.',
     where: 'Federalne prawo USA, wdrażane przez EPA i stany. Nie obowiązuje poza jurysdykcją USA.',
     effects: 'Drugie studium prospektywne EPA (2011), wymagane przez sekcję 812 nowelizacji z 1990, oszacowało, że te nowelizacje zapobiegną około 230 000 przedwczesnych zgonów w roku 2020 i że centralny szacunek korzyści przekroczy koszty ponad 30 do 1. To wyniki modelu wobec linii bazowej bez nowelizacji, nie spis nazwanych osób.',
-    caveats: 'Korzyści są szacowane, nie obserwowane jeden do jednego. Niektóre obszary wciąż nie spełniają norm. Procesy i cykle polityczne zmieniają reguły. Nie traktuj ustawy jako skończonego instrumentu klimatycznego ani jako dowodu, że każdy lokalny basen powietrza jest czysty.',
+    caveats: 'Korzyści są szacowane, nie obserwowane jeden do jednego. Niektóre obszary wciąż nie spełniają norm. Procesy i cykle polityczne zmieniają reguły. Ustawa nie jest skończonym instrumentem klimatycznym ani dowodem, że każdy lokalny basen powietrza jest czysty.',
     sourcesNote:
       'Przegląd Clean Air Act EPA; EPA “Benefits and Costs of the Clean Air Act 1990-2020, the Second Prospective Study”; rozdział 85 Kodeksu USA.',
   },
@@ -168,7 +168,7 @@ export const pl: Record<string, LawCopy> = {
     effects:
       'Zamierzone skutki, jak pisze sama nowelizacja: odstraszać nielegalny wyrąb, podnieść odpowiedzialność i ujednolicić praktykę. Ta strona nie wymyśla liczby sadzonek posadzonych na podstawie art. 49¹ ani wskaźnika przeżywalności.',
     caveats:
-      '„Co najmniej sto” dotyczy nielegalnego wyrębu lub zniszczenia wymienionych cennych drzew poza funduszem leśnym: nie każdego drzewa w kraju i nie jako coroczny obowiązek obywatelski. Nie łącz tego z turkmenskim dekretem z 1992 o dwóch drzewach, z tadżycką osobistą kwotą (w katalogu nie ma zweryfikowanego takiego statutu) ani z filipińskim projektem o maturze. Szczegóły wartości, gatunków, miejsca i terminów może ustalić Gabinet Ministrów; to już nie ten artykuł.',
+      '„Co najmniej sto” dotyczy nielegalnego wyrębu lub zniszczenia wymienionych cennych drzew poza funduszem leśnym: nie każdego drzewa w kraju i nie jako coroczny obowiązek obywatelski. Różni się od turkmeńskiego dekretu z 1992 o dwóch drzewach i od filipińskiego projektu o maturze. Szczegóły wartości, gatunków, miejsca i terminów może ustalić Gabinet Ministrów; to już nie ten artykuł.',
     sourcesNote:
       'Pierwotny tekst ЗРУ-916 na lex.uz (rosyjski i uzbecki); skonsolidowana strona ustawy o świecie roślinnym z art. 49¹; angielska notatka UzDaily o rozpatrzeniu tej samej ustawy w Senacie.',
   },
@@ -292,7 +292,7 @@ export const pl: Record<string, LawCopy> = {
     what: 'UNEA poprosiła rządy o negocjacje traktatu obejmującego pełny cykl życia tworzyw, w tym środowisko morskie. Projekt spierano o limity produkcji, chemikalia, finanse i o to, czy decyzje można podejmować bez konsensusu. Papier przewodniczącego „Aid to Negotiations” z 2026 to nieformalna referencja, nie uzgodnione prawo.',
     where: 'Jurysdykcji jeszcze nie ma. Jeśli zostanie przyjęty i ratyfikowany, zwiąże tylko państwa, które przystąpią. Do tego czasu nie wiąże nikogo.',
     effects: 'Zamierzony skutek, gdyby istniał mocny traktat: obciąć wycieki i, w stanowiskach części krajów, ograniczyć produkcję. To cel negocjacyjny. Nie ma wdrożonego globalnego statutu o plastiku do oceny.',
-    caveats: 'Nie wkładaj tego pod uchwalone prawo. Dwie „finałowe” rundy padły. Papier przewodniczącego to nie traktat. Krajowe zakazy jednorazówek (w tym dyrektywa UE w tym katalogu) to osobne instrumenty.',
+    caveats: 'To nie jest uchwalone prawo. Dwie „finałowe” rundy padły. Papier przewodniczącego to nie traktat. Krajowe zakazy jednorazówek (w tym dyrektywa UE w sprawie produktów jednorazowych z tworzyw sztucznych) to osobne instrumenty.',
     sourcesNote:
       'Hub UNEP INC; UNEA 5/14; wiadomość ONZ w Genewie o przerwie w sierpniu 2025.',
   },
@@ -531,7 +531,7 @@ export const pl: Record<string, LawCopy> = {
     what: 'Państwa członkowskie muszą wyznaczać specjalne obszary ochrony dla wymienionych typów siedlisk i gatunków, utrzymywać je we właściwym stanie ochrony oraz oceniać plany albo projekty, które mogłyby istotnie wpłynąć na obszar Natura 2000. Ścisła ochrona dotyczy też niektórych gatunków poza tymi obszarami.',
     where: 'Państwa członkowskie UE, przez krajowe listy obszarów i pozwolenia. Natura 2000 to sieć obszarów, nie jeden płot wokół dziczy.',
     effects: 'Zamierzony skutek: spójna sieć ekologiczna i test prawny przed uszkodzeniem obszaru z listy. Komisja i EEA publikują raporty o statusie; wiele typów siedlisk zostaje w stanie niewłaściwym. Prawo odbudowy przyrody (też w tym katalogu) istnieje po części dlatego, że samo wyznaczenie nie wystarczyło do odbudowy.',
-    caveats: 'Obszar na mapie to nie sfinansowany plan zarządzania. Odstępstwa istnieją. Rolnictwo, infrastruktura i projekty energetyczne wciąż zderzają się z obowiązkiem oceny. Dołącz do tej karty dyrektywę ptasią, jeśli potrzebujesz reguł specyficznych dla ptaków.',
+    caveats: 'Obszar na mapie to nie sfinansowany plan zarządzania. Odstępstwa istnieją. Rolnictwo, infrastruktura i projekty energetyczne wciąż zderzają się z obowiązkiem oceny. Reguły specyficzne dla ptaków zawiera dyrektywa ptasia.',
     sourcesNote: 'EUR-Lex 92/43/EEC; strona Komisji o dyrektywie siedliskowej; EUR-Lex 2009/147/EC.',
   },
   'kenya-wildlife-act': {
@@ -662,7 +662,7 @@ export const pl: Record<string, LawCopy> = {
     what: 'Wersje kierowałyby duże, dedykowane sumy: rzędu miliarda dolarów rocznie w tekście uchwalonym przez Izbę w 2022: do stanowych agencji ryb i zwierzyny oraz plemion, by wdrażać State Wildlife Action Plans i odbudowywać gatunki zanim będą potrzebowały awaryjnego wpisu ESA. To konstrukcja finansowania, nie nowy statut o listach.',
     where: 'Nigdzie jako prawo. Gdyby uchwalono, byłaby federalną architekturą dotacji USA związaną z kontami w stylu Pittman-Robertson.',
     effects: 'Zamierzony skutek: finansować ochronę z wyprzedzeniem, by mniej gatunków trafiało na ESA. Zwolennicy wciąż publikują tę tezę. Nie ma rejestru wydatków RAWA, bo nie ma RAWA.',
-    caveats: 'Ta karta jest ideą, choć tekst raz przeszedł jedną izbę. Głosowanie Izby to nie ustawa. Nie kładź RAWA na półkę Obowiązujących. Nie wymyślaj numeru ustawy publicznej z 2026.',
+    caveats: 'Ta karta jest ideą, choć tekst raz przeszedł jedną izbę. Głosowanie Izby to nie ustawa.',
     sourcesNote:
       'Congress.gov H.R. 2773 (117th) i S.1149 (118th); briefing NWF 2026, który wciąż traktuje uchwalenie w czasie przyszłym.',
   },
@@ -683,7 +683,7 @@ export const pl: Record<string, LawCopy> = {
     effects:
       'Tylko zamierzony skutek: silniejsze odstraszenie od umyślnego znęcania się nad zwierzętami towarzyszącymi i publiczny sygnał, że nie są zużywalną własnością. Nie ma statystyk skutku, bo nie ma statutu.',
     caveats:
-      'Nie twierdź, że jakiekolwiek państwo ratyfikowało albo uchwaliło pełną równoważność pobicia albo zabójstwa człowieka za znęcanie się nad pupilami. Ten katalog nie znalazł żadnego. Nie czytaj tej karty jako obejmującej wypadki: zwierzę zabite na drodze nie jest w zakresie i nie jest zrównane z zabiciem człowieka w ruchu. Trzech rzeczywistych sąsiadów łatwo pomylić z tą ideą, i nie są nią. Po pierwsze, karne ustawy o znęcaniu się nad zwierzętami już karzą część umyślnej przemocy: na przykład amerykańska Preventing Animal Cruelty and Torture Act, 18 U.S.C. § 48, do siedmiu lat za określony „animal crushing”. To zbrodnia znęcania, nie pobicie i nie morderstwo człowieka. Po drugie, cywilne reformy statusu uznają zwierzęta za czujące albo za „nie rzeczy”: portugalska Lei n.º 8/2017 wstawiła do kodeksu cywilnego art. 201.º-B („os animais são seres vivos dotados de sensibilidade”); niemiecki BGB § 90a („Tiere sind keine Sachen”) nadal stosuje przepisy o rzeczach, dopóki ustawa szczególna nie powie inaczej. Zmiana statusu to nie parytet skali przemocy. Po trzecie, ograniczona jurysprudencja „podmiotów praw”: Trybunał Konstytucyjny Ekwadoru, Sentencia 253-20-JH/22 (Estrellita, 27 stycznia 2022): uznała dziką małpę wełnistą za podmiot praw w ramach praw Natury i powiedziała, że te prawa nie są równoważne prawom człowieka. To nie czyni bicia albo zabicia psa prawnie tożsamym z pobiciem albo morderstwem człowieka.',
+      'Żadne państwo nie ratyfikowało ani nie uchwaliło pełnej równoważności pobicia albo zabójstwa człowieka za znęcanie się nad pupilami. Ta karta nie obejmuje wypadków: zwierzę zabite na drodze nie wchodzi w zakres i nie jest zrównane z zabiciem człowieka w ruchu drogowym. Trzech rzeczywistych sąsiadów łatwo pomylić z tą ideą, i nie są nią. Po pierwsze, karne ustawy o znęcaniu się nad zwierzętami już karzą część umyślnej przemocy: na przykład amerykańska Preventing Animal Cruelty and Torture Act, 18 U.S.C. § 48, do siedmiu lat za określony „animal crushing”. To zbrodnia znęcania, nie pobicie i nie morderstwo człowieka. Po drugie, cywilne reformy statusu uznają zwierzęta za czujące albo za „nie rzeczy”: portugalska Lei n.º 8/2017 wstawiła do kodeksu cywilnego art. 201.º-B („os animais são seres vivos dotados de sensibilidade”); niemiecki BGB § 90a („Tiere sind keine Sachen”) nadal stosuje przepisy o rzeczach, dopóki ustawa szczególna nie powie inaczej. Zmiana statusu to nie parytet skali przemocy. Po trzecie, ograniczona jurysprudencja „podmiotów praw”: Trybunał Konstytucyjny Ekwadoru, Sentencia 253-20-JH/22 (Estrellita, 27 stycznia 2022): uznała dziką małpę wełnistą za podmiot praw w ramach praw Natury i powiedziała, że te prawa nie są równoważne prawom człowieka. To nie czyni bicia albo zabicia psa prawnie tożsamym z pobiciem albo morderstwem człowieka.',
     sourcesNote:
       '18 U.S.C. § 48 na Cornell LII / U.S. Code; PDF Diário da República Lei n.º 8/2017; gesetze-im-internet BGB § 90a; strona Trybunału Konstytucyjnego Ekwadoru dla Sentencia 253-20-JH/22.',
   },

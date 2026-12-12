@@ -378,7 +378,7 @@ const en: Record<string, MapCopy> = {
     howToRead:
       'Read it as a map of reported events. Dense clusters mean more recorded incidents, not automatically “the worst country” or a moral ranking. Time sliders matter: last month is not the last decade.',
     caveats:
-      'Coverage depends on local reporting, language, and access. Some wars are under-counted; some protests are over-visible. ACLED does not decide which side is legitimate. Do not treat a pin as a census of every death.',
+      'Coverage depends on local reporting, language, and access. Some wars are under-counted; some protests are over-visible. ACLED does not decide which side is legitimate. A pin is not a census of every death.',
     licenseNote:
       'ACLED data may be used with attribution under their terms. The live event database is on their dashboard. The preview is a Fix Planet overview of well-known reporting theatres, not ACLED counts or their artwork.',
     imageAlt:
@@ -408,7 +408,7 @@ const en: Record<string, MapCopy> = {
     howToRead:
       'A colour on the map is a rank/score band, not a court finding and not “this side started the war.” Domain weights and year matter, open the latest GPI report for methods. Dense red on GPI is not the same object as dense ACLED pins.',
     caveats:
-      'Not this card: ACLED event points; UCDP battle-death tallies; Fragile States Index (separate card). Do not paste proprietary GPI artwork.',
+      'Other products answer different questions: ACLED event points, UCDP battle-death tallies, and the Fragile States Index.',
     licenseNote:
       'This card is a doorway to IEP’s living product; the preview is a Fix Planet overview after the named source, not that publisher’s official artwork. Attribute Institute for Economics & Peace / Vision of Humanity.',
     imageAlt:
@@ -422,9 +422,9 @@ const en: Record<string, MapCopy> = {
     whyOnShelf:
       'Conflicts today only show events and deaths. Fragility asks whether state institutions and social cohesion are under stress, often a different geography from the loudest war theatres. Complements GPI (peacefulness) without duplicating ACLED or UCDP.',
     howToRead:
-      'A high FSI score means higher measured fragility on FfP’s framework, not a UN listing, not a prediction that war will start tomorrow, and not a moral ranking of peoples. Indicators and years change; open methodology and global data. Do not treat the heat map as a census of every local conflict.',
+      'A high FSI score means higher measured fragility on FfP’s framework, not a UN listing, not a prediction that war will start tomorrow, and not a moral ranking of peoples. Indicators and years change; open methodology and global data. The heat map is not a census of every local conflict.',
     caveats:
-      'Not this card: GPI peacefulness ranks; ACLED pins; UCDP deaths; World Bank WGI (different product, defer).',
+      'Other products answer different questions: GPI peacefulness ranks, ACLED pins, UCDP deaths, and the World Bank Worldwide Governance Indicators.',
     licenseNote:
       'Attribute Fund for Peace / Fragile States Index. The preview is a Fix Planet overview, not Fund for Peace’s branded heat map.',
     imageAlt:
@@ -440,7 +440,7 @@ const en: Record<string, MapCopy> = {
     howToRead:
       'Figures are SIPRI estimates under their definitions (often constant prices / share of GDP depending on the view). High spend ≠ “aggressor” and low spend ≠ “peaceful.” Some countries are opaque; SIPRI marks uncertainty.',
     caveats:
-      'Not this card: arms-transfer ledgers, nuclear stockpiles, or equipment inventories: those are other SIPRI products. The interactive host milex.sipri.org did not respond to automated GET (timeout / no HTTP code). Primary cite is sipri.org/databases/milex and the fact sheet (both 200).',
+      'These figures do not cover arms-transfer ledgers, nuclear stockpiles, or equipment inventories: those are other SIPRI products. The interactive database at milex.sipri.org did not respond when checked. Rely on sipri.org/databases/milex and the fact sheet.',
     licenseNote:
       'Attribute SIPRI Military Expenditure Database. The preview is a Fix Planet overview of spending level (larger budgets darker), not share of GDP, not a weapons-systems catalog, and not SIPRI’s branded yearbook cover art.',
     imageAlt:
@@ -456,7 +456,7 @@ const en: Record<string, MapCopy> = {
     howToRead:
       'An intensity class is HIIK’s coding for that conflict-year, not a UN Security Council resolution and not ACLED’s pin count. One country can host several conflicts at different intensities. Open the current Conflict Barometer and the static maps and datasets pages. Preview = Fix Planet overview after HIIK, not their cover art.',
     caveats:
-      'Not this card: ACLED dashboard; UCDP GED; UN mission deployment maps (different question).',
+      'Other products answer different questions: the ACLED dashboard, UCDP GED, and UN mission deployment maps.',
     licenseNote:
       'Attribute Heidelberg Institute for International Conflict Research (HIIK). The preview is a Fix Planet overview, not a second ACLED dot field and not HIIK cover art.',
     imageAlt:
@@ -529,11 +529,11 @@ const en: Record<string, MapCopy> = {
     description:
       'Transparency International’s Corruption Perceptions Index (CPI) 2025 ranks countries on perceived public-sector corruption. The scale runs from 0 (highly corrupt) to 100 (very clean), combining expert and business surveys. Our World in Data republishes the series as an open map. This is a governance-risk composite, not a count of bribery cases and not a violent-crime rate.',
     whyOnShelf:
-      'Perceived public-sector corruption is a different public-harm signal from UNODC intentional homicide. Never merge this card with the homicide layer.',
+      'Perceived public-sector corruption is a different public-harm signal from UNODC intentional homicide.',
     howToRead:
       'A score is a perception composite, not a tally of prosecutions or street crime. The year label is the CPI edition year (here 2025), not necessarily the calendar year of every underlying survey. Higher is cleaner. Compare nearby editions; one- or two-point moves are often noise. Open the Transparency International edition page for the official scores; open the OWID grapher for the interactive map.',
     caveats:
-      'Missing countries are not “clean.” Household experience of bribery is a different series. Do not read the thumbnail as a most-corrupt-country list. This is not a homicide choropleth.',
+      'Missing countries are not “clean.” Household experience of bribery is a different series. The thumbnail is not a list of the most corrupt countries. This is not a homicide choropleth.',
     licenseNote:
       'We host a cropped Wikimedia Commons CPI 2025 country choropleth (Cnscrptr and ConnerMiner, CC BY-SA 4.0), drawn from Transparency International CPI 2025 data. Our World in Data republishes the CPI as an open map (CC BY). Open transparency.org/en/cpi/2025 for the edition.',
     imageAlt:
@@ -737,11 +737,11 @@ const en: Record<string, MapCopy> = {
     description:
       'Natural Earth’s Admin 0: Breakaway, disputed areas layer (10m cultural vectors) marks polygons the dataset treats as breakaway regions or disputed territories. Same public-domain family as the live World countries card; different object: contested / special-status polygons, not the standard sovereign admin-0 fill.',
     whyOnShelf:
-      'The Political hub already promises “disputed areas.” EEZ covers maritime claims; this card covers land polygons that are contested or breakaway in the Natural Earth coding, without pretending the shapefile settles sovereignty.',
+      'EEZ covers maritime claims; this card covers land polygons that are contested or breakaway in the Natural Earth coding, without pretending the shapefile settles sovereignty.',
     howToRead:
-      'Treat each polygon as “this dataset drew a special case here,” not as recognition of a state. For a legal claim, read a treaty or a court, not a 1:10m vector. Do not merge this into World countries as a second fill of the same admin-0 story.',
+      'Treat each polygon as “this dataset drew a special case here,” not as recognition of a state. For a legal claim, read a treaty or a court, not a 1:10m vector.',
     caveats:
-      'Natural Earth codes these polygons as breakaway or disputed so a world map can be drawn. That coding is a cartographic choice, not recognition of a state and not a court ruling. Do not merge this layer into World countries as a second admin-0 fill.',
+      'Natural Earth codes these polygons as breakaway or disputed so a world map can be drawn. That coding is a cartographic choice, not recognition of a state and not a court ruling.',
     licenseNote:
       'Natural Earth is public domain. The thumbnail recolors the Admin 0: Breakaway, disputed areas polygons only. A thumbnail is cartography, not a court ruling.',
     imageAlt:
@@ -753,7 +753,7 @@ const en: Record<string, MapCopy> = {
     description:
       'Natural Earth’s Admin 1: States, provinces layer: polygons for first-order subnational units worldwide, generalized for small-scale world maps. Public domain, same cultural-vector family as admin-0 countries.',
     whyOnShelf:
-      'Hub lede names “administrative lines.” World countries = who administers the sovereign polygon; this card = internal first-order divisions. EEZ stays maritime.',
+      'World countries show who administers the sovereign polygon; this card shows internal first-order divisions. Maritime zones are on the EEZ card.',
     howToRead:
       'Names and borders of provinces change; Natural Earth generalizes for cartography. This is not GADM street-level detail and not a census of local governments. Prefer Natural Earth here to stay license-consistent with the live countries card (GADM is a later optional deeper card if needed).',
     caveats:
@@ -769,9 +769,9 @@ const en: Record<string, MapCopy> = {
     description:
       'Natural Earth’s Admin 0: Boundary lines cultural vectors: the linear representation of international land boundaries used with the admin-0 polygons. Public domain.',
     whyOnShelf:
-      'Country polygons show fills; this card shows the lines the hub lede names. Distinct from EEZ (maritime) and from disputed polygons (special areas). Useful when a design needs borders without a full choropleth.',
+      'Country polygons show fills; this card shows the boundary lines. They are distinct from EEZ lines (maritime) and from disputed polygons (special areas). Useful when borders are needed without a full choropleth.',
     howToRead:
-      'Same caveats as World countries: some segments are disputed; Natural Earth documents coding choices. A boundary line on a small-scale map is still a political choice. Do not treat it as a UN surveyor’s cadastral edge.',
+      'Same caveats as World countries: some segments are disputed; Natural Earth documents coding choices. A boundary line on a small-scale map is still a political choice, not a UN surveyor’s cadastral edge.',
     caveats:
       'Some land-boundary segments are disputed; Natural Earth documents those coding choices. A line on a small-scale map is still a political choice, not a UN surveyor’s cadastral edge.',
     licenseNote:
@@ -921,7 +921,7 @@ const en: Record<string, MapCopy> = {
     howToRead:
       'A colored polygon is a drainage unit, not a country and not a drought score. Nested levels let you zoom. Endorheic basins do not reach an ocean. Open HydroBASINS for the downloadable polygons. The preview is a Commons selection of world watersheds, not the HydroBASINS shapefile.',
     caveats:
-      'DEM-derived divides can miss karst, canals, and human inter-basin transfers. Antarctica is excluded. Do not read this thumbnail as water rights, water stress, or a forecast of conflict.',
+      'DEM-derived divides can miss karst, canals, and human inter-basin transfers. Antarctica is excluded. The thumbnail does not show water rights, water stress, or a forecast of conflict.',
     licenseNote:
       'HydroBASINS is distributed for scientific, educational and commercial use under the HydroSHEDS license (cite Lehner & Grill 2013). The preview is Babelia’s Hidromundi watershed selection (CC BY-SA 4.0), not a HydroSHEDS product figure.',
     imageAlt:
@@ -935,7 +935,7 @@ const en: Record<string, MapCopy> = {
     howToRead:
       'A country mean hides cities that import water and farms that run dry. Transboundary rivers are shared; AQUASTAT records national accounts. Open the AQUASTAT portal for tables and profiles. The preview is an Our World in Data country map of renewable freshwater per person (AQUASTAT via World Bank), not Aqueduct basins.',
     caveats:
-      'National statistics lag and definitions differ. “Renewable” is not the same as accessible or clean. Do not invent a ranking of thirsty countries from the thumbnail.',
+      'National statistics lag and definitions differ. “Renewable” is not the same as accessible or clean. The thumbnail does not support a ranking of thirsty countries.',
     licenseNote:
       'AQUASTAT is FAO’s system; cite FAO. We host a cropped Our World in Data map export (CC BY) of renewable freshwater resources per capita, sourced from AQUASTAT via the World Bank. Open FAO AQUASTAT for the current tables.',
     imageAlt:
@@ -963,7 +963,7 @@ const en: Record<string, MapCopy> = {
     howToRead:
       'The live number lives on Ethnologue’s insight page. We do not print a headline count here because the page is the source of record and the number changes. The preview is an older Ethnologue linguistic-diversity-index choropleth, darker where many languages share a country, not a family-tree atlas and not a census of peoples.',
     caveats:
-      '“A language” is a scholarly and political decision. Colonial borders cut across speech communities. Do not treat a shade as ethnicity, loyalty, or territory. Do not clone this card as a second Glottolog.',
+      '“A language” is a scholarly and political decision. Colonial borders cut across speech communities. A shade is not ethnicity, loyalty, or territory.',
     licenseNote:
       'Ethnologue’s insight page is their text. The preview is Wikimedia’s Ethnologue 18 linguistic-diversity-index map (cmglee, CC BY-SA 3.0): a country choropleth of diversity, not Glottolog families and not current-edition Ethnologue artwork.',
     imageAlt:
@@ -1009,7 +1009,7 @@ const en: Record<string, MapCopy> = {
     whyOnShelf:
       'Live Language families is Glottolog classification geography. This card is the complementary object: polygonal language areas from a named atlas, interoperable with Glottolog IDs. It is still linguistic geography: not Political admin-0 and not Ethnicity-as-race.',
     howToRead:
-      'Treat polygons as “the atlas drew a speech-area here,” generalized for atlas scale. Historical vs contemporary sheets differ; colonial borders and multilingual regions cut across neat fills. Do not merge into World countries. Do not treat a Glottocode link as proof of sovereignty or blood. Prefer citing the Scientific Data article + the GitHub dataset together.',
+      'Treat polygons as “the atlas drew a speech-area here,” generalized for atlas scale. Historical vs contemporary sheets differ; colonial borders and multilingual regions cut across neat fills. A Glottocode link is not proof of sovereignty or blood. Cite the Scientific Data article and the GitHub dataset together.',
     caveats:
       'Polygons are a generalized atlas drawing of a speech-area, not sovereignty and not blood. Languages are not peoples and not states.',
     licenseNote:
