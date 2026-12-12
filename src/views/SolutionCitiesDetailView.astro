@@ -8,6 +8,7 @@ import {
 } from '../data/solutions-cities';
 import { getUi, localizePath, resolveLocale } from '../i18n';
 import { citiesDetailHeadings } from '../i18n/solutions-cities';
+import { licenseCaption } from '../i18n/license-caption';
 
 interface Props {
   item: CitiesEncyclopedia;
@@ -104,7 +105,7 @@ const plate =
             {item.credit}{' '}
             (
             <a href={item.image.sourceUrl || item.image.licenseUrl} rel="noopener noreferrer">
-              {item.licenseLabel ?? item.image.license}
+              {licenseCaption(item.licenseLabel ?? item.image.license, locale)}
             </a>
             )
           </p>

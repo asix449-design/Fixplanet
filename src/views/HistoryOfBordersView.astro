@@ -9,6 +9,7 @@ import {
 } from '../i18n';
 import { formatBorderSourceYear } from '../i18n/border-history';
 import { renderSafeMarkdown } from '../lib/safe-markdown';
+import { licenseCaption } from '../i18n/license-caption';
 
 const locale = resolveLocale(Astro.currentLocale);
 const gplLicence = {
@@ -19,7 +20,7 @@ const gplLicence = {
 } as const;
 
 function visibleLicense(license: string): string {
-  return license === 'GPL-3.0' ? gplLicence[locale] : license;
+  return license === 'GPL-3.0' ? gplLicence[locale] : licenseCaption(license, locale);
 }
 const page = getBorderHistoryPage(locale);
 const frames = getBorderHistoryFrames(locale);

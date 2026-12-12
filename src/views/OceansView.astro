@@ -31,6 +31,7 @@ import {
   worldviewSstAnomUrl,
   worldviewSstUrl,
 } from '../data/oceans';
+import { licenseCaption } from '../i18n/license-caption';
 import {
   getOceanCurrentFrames,
   getOceanHeroStats,
@@ -60,11 +61,11 @@ const activePanel: OceanPanel | undefined = hub
     ? requested
     : 'currents';
 
-const sstFrames = getOceanSstFrames(locale, 'sst');
-const anomalyFrames = getOceanSstFrames(locale, 'sst-anomaly');
-const salinityFrames = getOceanSalinityFrames(locale);
-const currentFrame = getOceanCurrentFrames(locale)[0];
-const pollution = getOceanPollution(locale);
+const sstFrames = getOceanSstFrames(locale, 'sst').map((frame) => ({ ...frame, license: licenseCaption(frame.license, locale) }));
+const anomalyFrames = getOceanSstFrames(locale, 'sst-anomaly').map((frame) => ({ ...frame, license: licenseCaption(frame.license, locale) }));
+const salinityFrames = getOceanSalinityFrames(locale).map((frame) => ({ ...frame, license: licenseCaption(frame.license, locale) }));
+const currentFrame = ((frame) => (frame ? { ...frame, license: licenseCaption(frame.license, locale) } : frame))(getOceanCurrentFrames(locale)[0]);
+const pollution = getOceanPollution(locale).map((item) => ({ ...item, license: licenseCaption(item.license, locale) }));
 const stats = getOceanStats(locale);
 const heroStats = getOceanHeroStats(locale);
 const atlasMaps = getOceanAtlas(locale);

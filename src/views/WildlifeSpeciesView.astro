@@ -4,6 +4,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { wildlifeImageSrc, type Species } from '../data/wildlife';
 import { getUi, localizePath, resolveLocale } from '../i18n';
 import { globalScopeLabel } from '../lib/wildlife-catalog/scope-label';
+import { licenseCaption } from '../i18n/license-caption';
 
 interface Props {
   species: Species;
@@ -20,7 +21,7 @@ const clickableSources = species.sourcesList?.length
   : (species.primarySources ?? []);
 const artWidth = species.image.width ?? 1280;
 const artHeight = species.image.height ?? 960;
-const licenseLabel = species.licenseLabel ?? species.image.license;
+const licenseLabel = licenseCaption(species.licenseLabel ?? species.image.license, locale);
 const heads =
   species.status === 'birds' ? ui.wildlifePage.birdsHeadings : ui.wildlifePage;
 ---

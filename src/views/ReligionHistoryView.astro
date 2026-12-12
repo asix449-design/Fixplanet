@@ -10,6 +10,7 @@ import {
   localizePath,
   resolveLocale,
 } from '../i18n';
+import { licenseCaption } from '../i18n/license-caption';
 
 const locale = resolveLocale(Astro.currentLocale);
 const page = getReligionHistoryPage(locale);
@@ -168,10 +169,10 @@ const emphasizeCaption = (text: string) =>
                   <p>
                     {frame.licenseUrl ? (
                       <a href={frame.licenseUrl} rel="noopener noreferrer">
-                        {frame.license}
+                        {licenseCaption(frame.license, locale)}
                       </a>
                     ) : (
-                      frame.license
+                      licenseCaption(frame.license, locale)
                     )}
                   </p>
                 </div>

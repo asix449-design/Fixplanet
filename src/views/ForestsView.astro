@@ -6,6 +6,7 @@ import ShelfHeader from '../components/ShelfHeader.astro';
 import ValueScale from '../components/ValueScale.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { forestAtlasPath } from '../data/forest-atlas';
+import { licenseCaption } from '../i18n/license-caption';
 import {
   forestBackdrop,
   forestFrameSrc,
@@ -44,8 +45,8 @@ const activePanel: ForestPanel | undefined = hub
     ? requested
     : 'satellite';
 
-const satelliteFrames = getForestFrames(locale, 'satellite');
-const reconstructionFrames = getForestFrames(locale, 'reconstruction');
+const satelliteFrames = getForestFrames(locale, 'satellite').map((frame) => ({ ...frame, license: licenseCaption(frame.license, locale) }));
+const reconstructionFrames = getForestFrames(locale, 'reconstruction').map((frame) => ({ ...frame, license: licenseCaption(frame.license, locale) }));
 const atlasMaps = getForestAtlas(locale);
 const atlasLede = forestAtlasHubLede[locale];
 const atlasChrome = forestAtlasChrome(locale);
@@ -296,7 +297,7 @@ const pageTitle = activePanel
                   <a href={frame.sourceUrl} rel="noopener noreferrer">{frame.sourceUrl}</a>
                   <br />
                   {page.licenseLabel}:
-                  <a href={frame.licenseUrl} rel="noopener noreferrer">{frame.license}</a>
+                  <a href={frame.licenseUrl} rel="noopener noreferrer">{licenseCaption(frame.license, locale)}</a>
                 </p>
               </article>
             ))
