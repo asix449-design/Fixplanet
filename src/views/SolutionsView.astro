@@ -20,6 +20,7 @@ import {
 } from '../data/solutions-cities';
 import { isWaterEncyclopediaSlug, waterEncyclopediaPath } from '../data/solutions-water';
 import { isMaterialsEncyclopediaSlug, materialsEncyclopediaPath } from '../data/solutions-materials';
+import { isEnergyEncyclopediaSlug, energyEncyclopediaPath } from '../data/solutions-energy';
 import { isWasteEncyclopediaSlug, wasteEncyclopediaPath } from '../data/solutions-waste';
 import { getCitiesEncyclopediaBySlug, getSolutions, getUi, localizePath, resolveLocale } from '../i18n';
 import { citiesScaleReadMore } from '../i18n/solutions-cities';
@@ -140,7 +141,13 @@ const pageTitle = hub
                                 materialsEncyclopediaPath(solution.detailSlug ?? solution.slug),
                                 locale,
                               )
-                            : localizePath(`/solutions/${solution.tag}#${solution.slug}`, locale)
+                            : solution.tag === 'energy' &&
+                                isEnergyEncyclopediaSlug(solution.detailSlug ?? solution.slug)
+                              ? localizePath(
+                                  energyEncyclopediaPath(solution.detailSlug ?? solution.slug),
+                                  locale,
+                                )
+                              : localizePath(`/solutions/${solution.tag}#${solution.slug}`, locale)
                 }
               />
             ))}
