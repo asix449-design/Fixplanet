@@ -717,6 +717,55 @@
           "url": "https://en.wikipedia.org/wiki/Great_Indian_bustard"
         }
       ]
+    },
+    "madame-berthes-mouse-lemur": {
+      "commonName": "Microcebus berthae",
+      "hook": "Mazākais zināmais mūsdienās dzīvojošais primāts, sīks lemurs no Madagaskaras dienvidrietumu sausajiem mežiem.",
+      "imageAlt": "Mazs sarkanbrūns lemurs ar lielām tumšām acīm un lielām ausīm kampjas pie koka stumbra zaļu lapu vidū naktī",
+      "what": "Šis lemurs (Microcebus berthae) ir sīks nakts primāts ar sarkanbrūnu kažokādu, milzīgām acīm ar kanēļkrāsas apmalēm un asti, kas garāka par ķermeni. Ķermeņa garums ir no 9 līdz 11 cm, un svars ir apmēram 31 grams. Tas ir mazākais zināmais mūsdienās dzīvojošais primāts. Starptautiskā dabas aizsardzības savienība to iekļauj kategorijā «kritiski apdraudēta suga».",
+      "range": "Menabes apgabala sausie lapu koku meži Madagaskaras dienvidrietumos, līdz 150 m augstumam virs jūras līmeņa.",
+      "story": "Tas dzīvo vienatnē kokos un barojas naktī, bet guļ lapu un liānu ligzdās vai koku dobumos. Liela daļa barības ir medusrasa, salds šķidrums, ko izdala kukaiņu kāpuri, un tas ēd arī koku sveķus, ziedus, augļus un kukaiņus. Sausajā sezonā, kad barības trūkst, tas var iekrist miera stāvoklī un pazemināt ķermeņa temperatūru un enerģijas patēriņu.",
+      "when": "2022. gada novērtējumā kritiski apdraudēts, un tā skaits joprojām samazinās.",
+      "humanRole": "Starptautiskā dabas aizsardzības savienība kā draudus min tā meža izciršanu laukiem un mežizstrādi.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: Apdraudēto sugu Sarkanais saraksts, sugas lapa (International Union for Conservation of Nature: Madame Berthe's Mouse Lemur, The IUCN Red List of Threatened Species)",
+          "url": "https://www.iucnredlist.org/species/41573/215090010"
+        },
+        {
+          "label": "Mičiganas Universitātes Zooloģijas muzejs: Dzīvnieku daudzveidība, sugas lapa (University of Michigan Museum of Zoology: Animal Diversity Web, Microcebus berthae (Berthe's mouse lemur))",
+          "url": "https://animaldiversity.org/accounts/Microcebus_berthae/"
+        }
+      ]
+    },
+    "giant-clam": {
+      "commonName": "Milzu tridakna",
+      "nameSource": "https://lv.wikipedia.org/wiki/Milzu_tridakna",
+      "hook": "Lielākais mūsdienās dzīvojošais divvāku gliemis, kura čaula var izaugt līdz 1,3 m.",
+      "imageAlt": "Milzu tridakna ar pusvirus atvērtu čaulu un viļņainu brūnu mantiju ar zilu un baltu rakstu starp koraļļiem akvārijā",
+      "what": "Milzu tridakna (Tridacna gigas) ir lielākais mūsdienās dzīvojošais divvāku gliemis ar divām biezām, smagām čaulām, līdzīgi kā gliemenēm un ķemmīšgliemenēm. Tā var izaugt līdz 1,3 m. Viļņainā mantija ir dzeltenbrūna līdz olīvzaļa, bieži ar maziem spilgtiem zilzaļiem gredzeniem. Starptautiskā dabas aizsardzības savienība to iekļauj kategorijā «kritiski apdraudēta suga».",
+      "range": "Seklie rifi un lagūnas Indijas un Klusā okeāna tropu ūdeņos, tostarp Lielajā Barjerrifā, parasti mazāk nekā 20 m dziļumā.",
+      "story": "Pieaugusī tridakna nekustas no vietas. Tā izfiltrē no ūdens sīkus augus un dzīvniekus, bet dzīvo arī no cukuriem, ko ražo aļģes tās ķermenī, un gaišie plankumi uz mantijas, iespējams, ļauj tām saņemt vairāk gaismas. Tā var nodzīvot apmēram 100 gadus. Neraugoties uz senām filmām par slepkavām gliemjiem, ticamu gadījumu, kad cilvēks būtu iesprostots un noslīcis, nav.",
+      "when": "2024. gada novērtējumā kritiski apdraudēta, un tās skaits samazinās. Starptautiskā dabas aizsardzības savienība to uzskata par izzudušu Singapūrā, Taizemē un Jaunkaledonijā.",
+      "humanRole": "Galvenie draudi ir izzvejošana gaļas un čaulu dēļ, un Starptautiskā dabas aizsardzības savienība min arī ūdens piesārņojumu un galējas temperatūras. Tagad milzu tridaknas audzē arī saimniecībās, tostarp lai papildinātu rifus.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: Apdraudēto sugu Sarkanais saraksts, milzu tridakna (International Union for Conservation of Nature: Giant Clam, The IUCN Red List of Threatened Species)",
+          "url": "https://www.iucnredlist.org/species/22137/119167161"
+        },
+        {
+          "label": "Kembridžas Universitātes Zooloģijas muzejs: Milzu tridakna (University of Cambridge Museum of Zoology: Giant clam)",
+          "url": "https://www.museum.zoo.cam.ac.uk/highlights/items/giant-clam"
+        },
+        {
+          "label": "Amerikas Savienoto Valstu Nacionālā okeānu un atmosfēras pārvalde, zivsaimniecības dienests: Īstā milzu tridakna (National Oceanic and Atmospheric Administration Fisheries: True Giant Clam)",
+          "url": "https://www.fisheries.noaa.gov/species/true-giant-clam"
+        },
+        {
+          "label": "Mičiganas Universitātes Zooloģijas muzejs: Dzīvnieku daudzveidība, milzu tridakna (University of Michigan Museum of Zoology: Animal Diversity Web, Tridacna gigas)",
+          "url": "https://animaldiversity.org/accounts/Tridacna_gigas/"
+        }
+      ]
     }
   }
 }

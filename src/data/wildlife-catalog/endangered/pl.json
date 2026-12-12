@@ -719,6 +719,56 @@
           "url": "https://en.wikipedia.org/wiki/Great_Indian_bustard"
         }
       ]
+    },
+    "madame-berthes-mouse-lemur": {
+      "commonName": "Mikrusek malutki",
+      "nameSource": "https://pl.wikipedia.org/wiki/Mikrusek_malutki",
+      "hook": "Najmniejszy znany żyjący ssak naczelny, malutki mikrusek z suchych lasów południowo-zachodniego Madagaskaru.",
+      "imageAlt": "Mały rudawy lemur z dużymi ciemnymi oczami i wielkimi uszami czepia się pnia drzewa wśród zielonych liści nocą",
+      "what": "Mikrusek malutki (Microcebus berthae) to maleńki nocny naczelny o rudawym futrze, ogromnych oczach otoczonych cynamonowymi obwódkami i ogonie dłuższym od ciała. Jego ciało ma od 9 do 11 cm długości, a masa wynosi około 31 gramów. To najmniejszy ze znanych żyjących naczelnych. Międzynarodowa Unia Ochrony Przyrody uznaje go za gatunek krytycznie zagrożony.",
+      "range": "Suche lasy liściaste regionu Menabe w południowo-zachodnim Madagaskarze, na wysokości do 150 m nad poziomem morza.",
+      "story": "Żyje samotnie na drzewach i żeruje nocą, a śpi w gniazdach z liści i pnączy albo w dziuplach. Duża część jego pożywienia to spadź, słodki płyn wydzielany przez larwy owadów, a poza tym zjada gumę drzewną, kwiaty, owoce i owady. W porze suchej, gdy brakuje pokarmu, potrafi zapadać w odrętwienie i obniżać temperaturę ciała oraz zużycie energii.",
+      "when": "W ocenie z 2022 roku krytycznie zagrożony, a jego liczebność nadal spada.",
+      "humanRole": "Za zagrożenia Międzynarodowa Unia Ochrony Przyrody uznaje wycinanie jego lasu pod uprawy oraz pozyskiwanie drewna.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Czerwona Lista gatunków zagrożonych, mikrusek malutki (International Union for Conservation of Nature: Madame Berthe's Mouse Lemur, The IUCN Red List of Threatened Species)",
+          "url": "https://www.iucnredlist.org/species/41573/215090010"
+        },
+        {
+          "label": "Muzeum Zoologii Uniwersytetu Michigan: Różnorodność zwierząt, mikrusek malutki (University of Michigan Museum of Zoology: Animal Diversity Web, Microcebus berthae (Berthe's mouse lemur))",
+          "url": "https://animaldiversity.org/accounts/Microcebus_berthae/"
+        }
+      ]
+    },
+    "giant-clam": {
+      "commonName": "Przydacznia olbrzymia",
+      "nameSource": "https://pl.wikipedia.org/wiki/Przydacznia_olbrzymia",
+      "hook": "Największy żyjący małż, którego muszla może urosnąć do 1,3 m.",
+      "imageAlt": "Przydacznia olbrzymia z uchyloną muszlą i falistym brązowym płaszczem w niebiesko-białe wzory wśród korali w akwarium",
+      "what": "Przydacznia olbrzymia (Tridacna gigas) to największy żyjący małż, który ma dwie grube, ciężkie muszle podobne do muszli omułka czy przegrzebka. Może urosnąć do 1,3 m. Jej falisty płaszcz jest żółtobrązowy do oliwkowozielonego, często z małymi, jaskrawymi niebieskozielonymi kółkami. Międzynarodowa Unia Ochrony Przyrody uznaje ją za gatunek krytycznie zagrożony.",
+      "range": "Płytkie rafy i laguny Indopacyfiku, w tym Wielka Rafa Koralowa, zwykle na głębokości poniżej 20 m.",
+      "story": "Dorosła przydacznia nigdy się nie przemieszcza. Odfiltrowuje z wody drobne rośliny i zwierzęta, ale żyje też z cukrów wytwarzanych przez glony rosnące wewnątrz jej ciała, a jasne plamki na płaszczu mogą wpuszczać do nich więcej światła. Może żyć około 100 lat. Wbrew dawnym filmom o zabójczych małżach nie ma wiarygodnych przypadków, by człowiek został w niej uwięziony i utonął.",
+      "when": "W ocenie z 2024 roku krytycznie zagrożona, a jej liczebność maleje. Międzynarodowa Unia Ochrony Przyrody uznaje ją za wymarłą w Singapurze, Tajlandii i Nowej Kaledonii.",
+      "humanRole": "Głównym zagrożeniem jest odłów dla mięsa i muszli, a Międzynarodowa Unia Ochrony Przyrody wymienia też zanieczyszczenie wód i skrajne temperatury. Przydacznie hoduje się dziś także na farmach, część z nich po to, by zasilać rafy.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Czerwona Lista gatunków zagrożonych, przydacznia olbrzymia (International Union for Conservation of Nature: Giant Clam, The IUCN Red List of Threatened Species)",
+          "url": "https://www.iucnredlist.org/species/22137/119167161"
+        },
+        {
+          "label": "Muzeum Zoologii Uniwersytetu Cambridge: Przydacznia olbrzymia (University of Cambridge Museum of Zoology: Giant clam)",
+          "url": "https://www.museum.zoo.cam.ac.uk/highlights/items/giant-clam"
+        },
+        {
+          "label": "Narodowa Administracja Oceaniczna i Atmosferyczna Stanów Zjednoczonych, służba rybołówstwa: Prawdziwa przydacznia olbrzymia (National Oceanic and Atmospheric Administration Fisheries: True Giant Clam)",
+          "url": "https://www.fisheries.noaa.gov/species/true-giant-clam"
+        },
+        {
+          "label": "Muzeum Zoologii Uniwersytetu Michigan: Różnorodność zwierząt, przydacznia olbrzymia (University of Michigan Museum of Zoology: Animal Diversity Web, Tridacna gigas)",
+          "url": "https://animaldiversity.org/accounts/Tridacna_gigas/"
+        }
+      ]
     }
   }
 }

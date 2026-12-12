@@ -2911,6 +2911,237 @@
         "added": "2026-10-19",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "madame-berthes-mouse-lemur",
+      "scientificName": "Microcebus berthae",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "endangered",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Primates",
+        "family": "Cheirogaleidae"
+      },
+      "iucn": {
+        "category": "CR",
+        "scope": "global",
+        "verifiedVia": "gbif",
+        "checkedAt": "2026-12-12",
+        "assessmentUrl": "https://www.iucnredlist.org/species/41573/215090010",
+        "iucnTaxonId": "41573"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AF"
+          ],
+          "countries": [
+            "MG"
+          ]
+        },
+        "islandEndemic": true
+      },
+      "size": {
+        "length": {
+          "value": 0.1,
+          "unit": "m",
+          "mean": 0.1,
+          "range": [
+            0.09,
+            0.11
+          ],
+          "confidence": "range_midpoint",
+          "basis": "body length without the tail",
+          "approx": false,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-ml-len",
+              "url": "https://animaldiversity.org/accounts/Microcebus_berthae/",
+              "title": "University of Michigan Museum of Zoology: Animal Diversity Web, Microcebus berthae (Berthe's mouse lemur)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                9,
+                11
+              ],
+              "quote": "With body lengths of 9 to 11 cm, tail lengths of 12 to 14 cm and an average weight of 30.6 g"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-12"
+        },
+        "mass": {
+          "value": 30.6,
+          "unit": "g",
+          "mean": 30.6,
+          "confidence": "single_source",
+          "basis": "average body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-ml-mass",
+              "url": "https://animaldiversity.org/accounts/Microcebus_berthae/",
+              "title": "University of Michigan Museum of Zoology: Animal Diversity Web, Microcebus berthae (Berthe's mouse lemur)",
+              "use": "counted",
+              "unit": "g",
+              "value": 30.6,
+              "quote": "an average weight of 30.6 g"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-12"
+        }
+      },
+      "image": {
+        "file": "madame-berthes-mouse-lemur.webp",
+        "kind": "photo",
+        "credit": "FC Casuario / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Microcebus_berthae.jpg",
+        "width": 900,
+        "height": 1200,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Madame Berthe's Mouse Lemur, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/41573/215090010"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology: Animal Diversity Web, Microcebus berthae (Berthe's mouse lemur)",
+          "url": "https://animaldiversity.org/accounts/Microcebus_berthae/"
+        }
+      ],
+      "provenance": {
+        "batch": "daily-2026-12-12",
+        "added": "2026-12-12",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "giant-clam",
+      "scientificName": "Tridacna gigas",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "endangered",
+      "tags": [],
+      "group": "invertebrate",
+      "taxon": {
+        "class": "Bivalvia",
+        "order": "Cardiida",
+        "family": "Cardiidae"
+      },
+      "iucn": {
+        "category": "CR",
+        "scope": "global",
+        "verifiedVia": "gbif",
+        "checkedAt": "2026-12-12",
+        "assessmentUrl": "https://www.iucnredlist.org/species/22137/119167161",
+        "iucnTaxonId": "22137"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "marine"
+        ],
+        "current": {
+          "continents": [
+            "AS",
+            "OC"
+          ],
+          "oceans": [
+            "IND",
+            "PAC"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 1.3,
+          "unit": "m",
+          "mean": 1.3,
+          "confidence": "mean_of_sources",
+          "basis": "maximum shell length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "cam-gc-len",
+              "url": "https://www.museum.zoo.cam.ac.uk/highlights/items/giant-clam",
+              "title": "University of Cambridge Museum of Zoology: Giant clam",
+              "use": "counted",
+              "unit": "m",
+              "value": 1.3,
+              "quote": "Specimens grow up to 1.3 m and can weigh up to 300 kg."
+            },
+            {
+              "id": "noaa-gc-len",
+              "url": "https://www.fisheries.noaa.gov/species/true-giant-clam",
+              "title": "NOAA Fisheries: True Giant Clam",
+              "use": "counted",
+              "unit": "cm",
+              "value": 129.5,
+              "quote": "Length Up to 51 inches"
+            },
+            {
+              "id": "adw-gc-len",
+              "url": "https://animaldiversity.org/accounts/Tridacna_gigas/",
+              "title": "University of Michigan Museum of Zoology: Animal Diversity Web, Tridacna gigas",
+              "use": "excluded",
+              "unit": "m",
+              "value": 1.5,
+              "quote": "The shell may reach up to 1.5 meters in length."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-12"
+        }
+      },
+      "image": {
+        "file": "giant-clam.webp",
+        "kind": "photo",
+        "credit": "Wmpearl / Wikimedia Commons",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Living_giant_clam_(Tridacna_gigas),_Waikiki_Aquarium.JPG",
+        "width": 1116,
+        "height": 944,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Giant Clam, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/22137/119167161"
+        },
+        {
+          "label": "University of Cambridge Museum of Zoology: Giant clam",
+          "url": "https://www.museum.zoo.cam.ac.uk/highlights/items/giant-clam"
+        },
+        {
+          "label": "National Oceanic and Atmospheric Administration Fisheries: True Giant Clam",
+          "url": "https://www.fisheries.noaa.gov/species/true-giant-clam"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology: Animal Diversity Web, Tridacna gigas",
+          "url": "https://animaldiversity.org/accounts/Tridacna_gigas/"
+        }
+      ],
+      "provenance": {
+        "batch": "daily-2026-12-12",
+        "added": "2026-12-12",
+        "suppliedBy": []
+      }
     }
   ]
 }
