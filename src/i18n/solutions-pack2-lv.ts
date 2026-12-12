@@ -164,8 +164,8 @@ export const pack2Lv: Record<string, SolutionCopy> = {
   hydropower: {
     problemTitle: 'Izrakteņu bāzes režīms tur, kur upes jau griež turbīnas',
     fixTitle: 'Parastā hidroenerģētika',
-    problem: 'Izrakteņu bāzes režīms tur, kur upes jau griež turbīnas',
-    fix: 'Dambji un upju HES, kas jau dod elektrību: lielākais atjaunojamais avots pasaulē. Tas nav sūkņu-akumulācijas HES (uzglabāšana) šajā pašā plauktā.',
+    problem: 'Stabilu jaudu daudzos tīklos joprojām dod kurināmā dedzināšana, kaut gan upes jau varētu griezt turbīnas.',
+    fix: 'Dambji un upju HES, kas jau ražo elektrību: hidroenerģētika ir lielākais atjaunojamās elektrības avots pasaulē un dod 14,3% pasaules elektrības, liecina Starptautiskās hidroenerģētikas asociācijas dati. Stacijas ar ūdenskrātuvi var arī aizturēt ūdeni un palaist to, kad tīklam vajadzīga jauda.',
     imageAlt: 'Trīs aizu dambis uz Jandzi: betona siena un pārplūde, augšpusē ūdenskrātuve',
   },
   'nuclear-fission': {

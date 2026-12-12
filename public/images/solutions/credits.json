@@ -873,5 +873,45 @@
     "license": "Creative Commons Zero 1.0 Universal public domain dedication",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "note": "Rain garden beside a street in Sheffield, 6 March 2024. Portrait original cropped to a 4:3 landscape band around the bed, resized to 750 px wide, light softening (Gaussian radius 0.5) so the WebP stays under 120 KB, WebP quality 80. PNG master kept in the pack."
+  },
+  {
+    "slug": "utility-scale-solar-article",
+    "file": "topaz-solar-farm.webp",
+    "commonsTitle": "Solar Panels at Topaz Solar 2 (8159035028).jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_Panels_at_Topaz_Solar_2_%288159035028%29.jpg",
+    "artist": "Sarah Swenty, U.S. Fish and Wildlife Service (Pacific Southwest Region)",
+    "license": "Public domain (work of the United States federal government)",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-FWS",
+    "note": "Topaz Solar Farm, California, 24 October 2012. Article photo for the Energy encyclopedia page. Full frame resized to 1200 px wide, WebP quality 86. The Commons page also carries a CC BY 2.0 Flickr tag; the public domain tag is used."
+  },
+  {
+    "slug": "offshore-wind-article",
+    "file": "middelgrunden-offshore-wind.webp",
+    "commonsTitle": "DK-84 - København - Energy - Copenhagen - Denmark - Wind Farm (4890897324).jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DK-84_-_K%C3%B8benhavn_-_Energy_-_Copenhagen_-_Denmark_-_Wind_Farm_%284890897324%29.jpg",
+    "artist": "CGP Grey",
+    "license": "Creative Commons Attribution 2.0 Generic",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "note": "Middelgrunden offshore wind farm off Copenhagen, July 2009. Article photo for the Energy encyclopedia page. Full frame resized to 1200 px wide, WebP quality 86."
+  },
+  {
+    "slug": "hydropower-article",
+    "file": "three-gorges-dam.webp",
+    "commonsTitle": "Three Gorges Dam (2872397048).jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Three_Gorges_Dam_%282872397048%29.jpg",
+    "artist": "allen watkin (London, UK)",
+    "license": "Creative Commons Attribution-ShareAlike 2.0 Generic",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "note": "Three Gorges Dam spillway, 5 September 2008. Article photo for the Energy encyclopedia page. Full frame resized to 1200 px wide, WebP quality 86."
+  },
+  {
+    "slug": "pumped-hydro-article",
+    "file": "bath-county-pumped-storage.webp",
+    "commonsTitle": "Bath County Pumped Storage Station.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bath_County_Pumped_Storage_Station.jpg",
+    "artist": "Z22",
+    "license": "Creative Commons Attribution-ShareAlike 4.0 International",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Bath County Pumped Storage Station, Virginia, 18 June 2023. Article photo for the Energy encyclopedia page. Cropped to a wide band, resized to 1000 px wide, light softening (Gaussian radius 0.9) so the WebP stays under 120 KB, WebP quality 82."
   }
 ]

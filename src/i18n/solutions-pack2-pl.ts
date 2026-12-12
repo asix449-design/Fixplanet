@@ -164,8 +164,8 @@ export const pack2Pl: Record<string, SolutionCopy> = {
   hydropower: {
     problemTitle: 'Kopalniana baza tam, gdzie rzeki już napędzają turbiny',
     fixTitle: 'Konwencjonalna hydroenergetyka',
-    problem: 'Kopalniana baza tam, gdzie rzeki już napędzają turbiny',
-    fix: 'Zapory i elektrownie przepływowe, które już produkują prąd: największe odnawialne źródło na świecie. To nie elektrownia szczytowo-pompowa (magazyn) z tej samej półki.',
+    problem: 'Stabilną moc w wielu sieciach nadal daje spalanie paliw, choć rzeki mogłyby już napędzać turbiny.',
+    fix: 'Zapory i elektrownie przepływowe, które już produkują prąd: hydroenergetyka jest największym na świecie źródłem odnawialnej energii elektrycznej i daje 14,3% światowego prądu, według Międzynarodowego Stowarzyszenia Hydroenergetyki. Elektrownie ze zbiornikiem mogą też zatrzymywać wodę i wypuszczać ją, gdy sieć potrzebuje mocy.',
     imageAlt: 'Zapora Trzech Przełomów na Jangcy: betonowa ściana i przelew, powyżej zbiornik',
   },
   'nuclear-fission': {
