@@ -177,9 +177,9 @@ export const pack2: Record<Locale, Record<string, SolutionCopy>> = {
     'nuclear-fission': {
       problemTitle: 'Firm power still burned from coal and gas',
       fixTitle: 'Nuclear fission (operating fleet)',
-      problem: 'Firm power still burned from coal and gas',
-      fix: 'Light-water and other commercial reactors already on the grid: decades of operating experience. This is the running commercial fleet, not a lab pitch for small modular reactors.',
-      imageAlt: 'Cattenom nuclear power plant: four operating reactor units and cooling towers beside the Moselle',
+      problem: 'Grids need steady power around the clock, and much of it still comes from burning coal and gas.',
+      fix: 'Nuclear power plants already on the grid produce steady electricity. The International Atomic Energy Agency lists 419 operating reactors in 31 countries.',
+      imageAlt: 'Four cooling towers of the Cattenom nuclear power plant with steam rising, seen across fields',
     },
     'concentrating-solar-power': {
       problemTitle: 'Daytime sun with no cheap evening storage on site',
@@ -191,8 +191,8 @@ export const pack2: Record<Locale, Record<string, SolutionCopy>> = {
     'farm-biogas-power': {
       problemTitle: 'Manure methane and diesel gensets on livestock farms',
       fixTitle: 'Farm biogas to power',
-      problem: 'Manure methane and diesel gensets on livestock farms',
-      fix: 'Anaerobic digesters on farms capture manure biogas for engines or CHP: electricity and heat already in use (US EPA AgSTAR and peers).',
+      problem: 'Manure stored in lagoons and tanks gives off methane, and some farms still run diesel generators for their power.',
+      fix: 'Digesters on farms collect manure biogas and burn it in engines or combined heat and power units for electricity and heat. The US Environmental Protection Agency counted 400 of them on US livestock farms in June 2024.',
       imageAlt: 'Two white biogas domes of the plant at Great Thorns Farm near Swaffham, seen across a grass field',
     },
     'reclaimed-asphalt-pavement': {

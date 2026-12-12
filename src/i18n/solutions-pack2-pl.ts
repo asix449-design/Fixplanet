@@ -169,11 +169,11 @@ export const pack2Pl: Record<string, SolutionCopy> = {
     imageAlt: 'Zapora Trzech Przełomów na Jangcy: betonowa ściana i przelew, powyżej zbiornik',
   },
   'nuclear-fission': {
-    problemTitle: 'Potrzebna stabilna niskoemisyjna MWh bez czekania na pogodę',
+    problemTitle: 'Stała moc wciąż z węgla i gazu',
     fixTitle: 'Rozszczepienie jądra (działająca flota)',
-    problem: 'Potrzebna stabilna niskoemisyjna MWh bez czekania na pogodę',
-    fix: 'Komercyjne reaktory już w sieci. To działająca flota, nie laboratoryjny pomysł na małe reaktory modułowe.',
-    imageAlt: 'Elektrownia jądrowa Cattenom: cztery pracujące bloki i chłodnie kominowe nad Mozelą',
+    problem: 'Sieci potrzebują równej mocy przez całą dobę, a duża jej część wciąż pochodzi ze spalania węgla i gazu.',
+    fix: 'Elektrownie jądrowe już podłączone do sieci dają równą ilość prądu. Międzynarodowa Agencja Energii Atomowej wymienia 419 pracujących reaktorów w 31 krajach.',
+    imageAlt: 'Cztery chłodnie kominowe elektrowni jądrowej Cattenom z unoszącą się parą, widok przez pola',
   },
   'concentrating-solar-power': {
     problemTitle: 'Dużo słońca w dzień, mało taniego wieczornego magazynu na miejscu',
@@ -185,9 +185,9 @@ export const pack2Pl: Record<string, SolutionCopy> = {
   'farm-biogas-power': {
     problemTitle: 'Metan z obornika i diesle na fermach zwierzęcych',
     fixTitle: 'Biogaz z farmy na prąd',
-    problem: 'Metan z obornika i diesle na fermach zwierzęcych',
-    fix: 'Fermentory na farmach: obornik daje biogaz dla silnika lub kogeneracji. Już w użyciu (program AgSTAR Agencji Ochrony Środowiska Stanów Zjednoczonych i podobne).',
-    imageAlt: 'Dwie białe kopuły biogazowni Great Thorns Farm koło Swaffham, widok przez łąkę',
+    problem: 'Obornik w lagunach i zbiornikach wydziela metan, a część ferm wciąż zasila się z generatorów diesla.',
+    fix: 'Fermentory na farmach zbierają biogaz z obornika i spalają go w silnikach lub jednostkach kogeneracji, dając prąd i ciepło. Amerykańska Agencja Ochrony Środowiska naliczyła 400 takich instalacji na fermach zwierzęcych w Stanach Zjednoczonych w czerwcu 2024 roku.',
+    imageAlt: 'Dwie białe kopuły biogazowni na farmie koło Swaffham, widok przez łąkę',
   },
   'reclaimed-asphalt-pavement': {
     problemTitle: 'Świeży kruszywo i bitum przy każdym remoncie drogi',
