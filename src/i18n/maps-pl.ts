@@ -316,16 +316,16 @@ export const pl: Record<string, MapCopy> = {
     ],
     gridSource: cite(
       'Amerykańska Agencja Informacji Energetycznej, międzynarodowe dane energetyczne',
-      'https://www.eia.gov/international/data/world',
+      'https://www.eia.gov/international/',
     ),
     sources: [
       cite(
         'Amerykańska Agencja Informacji Energetycznej: przegląd międzynarodowy',
-        'https://www.eia.gov/international/overview/world.php',
+        'https://www.eia.gov/international/',
       ),
       cite(
         'Amerykańska Agencja Informacji Energetycznej: międzynarodowe dane energetyczne (International energy data)',
-        'https://www.eia.gov/international/data/world',
+        'https://www.eia.gov/international/',
       ),
     ],
   },

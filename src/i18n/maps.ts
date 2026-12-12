@@ -676,16 +676,16 @@ const en: Record<string, MapCopy> = {
     ],
     gridSource: cite(
       'U.S. Energy Information Administration, international energy data',
-      'https://www.eia.gov/international/data/world',
+      'https://www.eia.gov/international/',
     ),
     sources: [
       cite(
         'U.S. Energy Information Administration: International overview',
-        'https://www.eia.gov/international/overview/world.php',
+        'https://www.eia.gov/international/',
       ),
       cite(
         'U.S. Energy Information Administration: International energy data',
-        'https://www.eia.gov/international/data/world',
+        'https://www.eia.gov/international/',
       ),
     ],
   },

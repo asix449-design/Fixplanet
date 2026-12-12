@@ -123,7 +123,7 @@ export const forestEncyclopediaMeta: ForestEncyclopediaMeta[] = [
       ),
       cite(
         'Regreening Africa, farmer-managed natural regeneration',
-        'https://regreeningafrica.org/approach/farmer-managed-natural-regeneration/',
+        'https://regreeningafrica.org/',
       ),
     ],
   },

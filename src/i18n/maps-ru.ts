@@ -317,16 +317,16 @@ export const ru: Record<string, MapCopy> = {
     ],
     gridSource: cite(
       'Управление энергетической информации США, международные энергетические данные',
-      'https://www.eia.gov/international/data/world',
+      'https://www.eia.gov/international/',
     ),
     sources: [
       cite(
         'Управление энергетической информации США: международный обзор (International overview)',
-        'https://www.eia.gov/international/overview/world.php',
+        'https://www.eia.gov/international/',
       ),
       cite(
         'Управление энергетической информации США: международные энергетические данные (International energy data)',
-        'https://www.eia.gov/international/data/world',
+        'https://www.eia.gov/international/',
       ),
     ],
   },
