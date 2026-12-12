@@ -1812,7 +1812,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
         oceania: 'Pelēks: bez aizpildes. Austrāliju un Kluso okeānu šajā plāksnē kā reliģijas neaizpildām.',
       },
       sources:
-        'Reliģiju daudzstūri © Fix Planet (shēmatiska rekonstrukcija, ne tautas skaitīšana). Apakšslānis: Historical Basemaps, André Ourednik, licence GPL-3.0. Muzeja pavadonis: Élisée Reclus, L’Homme et la Terre (1905), sabiedriskais īpašums.',
+        'Reliģiju daudzstūri © Fix Planet (shēmatiska rekonstrukcija, ne tautas skaitīšana). Apakšslānis: Historical Basemaps, André Ourednik, licence GPL-3.0. Muzeja pavadonis: Élisée Reclus, L’Homme et la Terre (1905), publiskais domēns.',
     },
     100: {
       title: '100. m.ē. Trajāns joprojām pagāns',

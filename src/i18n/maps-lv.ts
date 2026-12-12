@@ -208,7 +208,7 @@ export const lv: Record<string, MapCopy> = {
     caveats:
       'Satelīta-modeļa maisījumi nogludina vietējos maksimumus. Zemestrādes stacijas ir nevienmērīgas. Putekļu vētras un ugunssezonas dod īsus lēcienus. Šajā lapā valstu rangu neizdomājam.',
     licenseNote:
-      'ASV kosmosa aģentūras attēli ir sabiedriskais īpašums. PVO un Our World in Data materiālus var citēt; Our World in Data parasti CC BY. Interaktīvo slāni atver Our World in Data gaisa piesārņojuma kartē.',
+      'ASV kosmosa aģentūras attēli ir publiskais domēns. PVO un Our World in Data materiālus var citēt; Our World in Data parasti CC BY. Interaktīvo slāni atver Our World in Data gaisa piesārņojuma kartē.',
     imageAlt:
       'Our World in Data horoplēts par PM2.5: bālas valstis un tumši brūna josla pāri Ziemeļāfrikai, Tuvajiem Austrumiem, Dienvid- un Austrumāzijai',
   },
@@ -358,7 +358,7 @@ export const lv: Record<string, MapCopy> = {
   },
   'world-countries': {
     title: 'Pasaules valstis un robežas',
-    hook: 'Sabiedriskā īpašuma politiskā pamatne: kurš administrē kuru daudzstūri, ar parastajām atrunām par strīdīgām robežām.',
+    hook: 'Publiskā domēna politiskā pamatne: kurš administrē kuru daudzstūri, ar parastajām atrunām par strīdīgām robežām.',
     description:
       'Natural Earth publicē kultūras un fiziskos vektorus vairākos mērogos, tostarp admin-0 valstis. Kartogrāfi tos ņem skaidrās licences un vispārinājuma dēļ, kas der sīkmēroga pasaules kartēm.',
     howToRead:
@@ -366,8 +366,8 @@ export const lv: Record<string, MapCopy> = {
     caveats:
       'Robežas pārvietojas, vārdi mainās, dažas līnijas ir vardarbīgi strīdīgas. Natural Earth dokumentē strīdīgo robežu izvēli. Tukša politiskā karte joprojām ir politisks akts.',
     licenseNote:
-      'Natural Earth ir sabiedriskais īpašums. Priekšskata SVG ir Wikimedia sabiedriskā īpašuma BlankMap-World, līdzīgs sīkmēroga valstu kontūrs.',
-    imageAlt: 'Sabiedriskā īpašuma kontūrkarte ar pasaules valstīm, krēmīga zeme uz gaiši zila, bez uzrakstiem',
+      'Natural Earth ir publiskais domēns. Priekšskata SVG ir Wikimedia publiskā domēna BlankMap-World, līdzīgs sīkmēroga valstu kontūrs.',
+    imageAlt: 'Publiskā domēna kontūrkarte ar pasaules valstīm, krēmīga zeme uz gaiši zila, bez uzrakstiem',
   },
   'forest-cover-loss': {
     title: 'Koku seguma zudums',
@@ -421,7 +421,7 @@ export const lv: Record<string, MapCopy> = {
     caveats:
       'Tautas skaitīšanas ir nevienmērīgas un dažkārt vecas. Konfliktu zonas un neformālās apmetnes ir grūti saskaitīt. Režģis ir aplēse. Priekšskats ir ASV kosmosa aģentūras nakts gaismas: elektrificēta apdzīvotība, ne paši iedzīvotāji.',
     licenseNote:
-      'Pasaules iedzīvotāju režģim ir akadēmiskas lietošanas noteikumi; WorldPop parasti CC BY. ASV kosmosa aģentūras nakts gaismu attēli ir sabiedriskais īpašums. Iedzīvotāju režģi atver sociālekonomisko datu centra kartes skatītājā.',
+      'Pasaules iedzīvotāju režģim ir akadēmiskas lietošanas noteikumi; WorldPop parasti CC BY. ASV kosmosa aģentūras nakts gaismu attēli ir publiskais domēns. Iedzīvotāju režģi atver sociālekonomisko datu centra kartes skatītājā.',
     imageAlt:
       'Brūns horoplēts par iedzīvotāju blīvumu pēc valstīm un izraudzītiem reģioniem, tumšākais Dienvid- un Austrumāzijā un daļā Eiropas',
   },
@@ -435,7 +435,7 @@ export const lv: Record<string, MapCopy> = {
     caveats:
       'LED ielu laternas, mēness gaismas algoritmi un gāzes lāpas maina ainu. Tumšs pikselis nav „tukšums”. 2012. gada mozaīka ir vintāža, ne šīsdienas Zeme.',
     licenseNote:
-      'ASV kosmosa aģentūras Zemes observatorijas attēli ir sabiedriskais īpašums. Mēs izvietojam 2012. gada plakanās kartes JPEG. Vēlākie ikgadējie „Melnās bumbiņas” izdevumi ir ASV kosmosa aģentūras vietnē „Redzamā Zeme”.',
+      'ASV kosmosa aģentūras Zemes observatorijas attēli ir publiskais domēns. Mēs izvietojam 2012. gada plakanās kartes JPEG. Vēlākie ikgadējie „Melnās bumbiņas” izdevumi ir ASV kosmosa aģentūras vietnē „Redzamā Zeme”.',
     imageAlt:
       'ASV kosmosa aģentūras 2012. gada nakts gaismu karte: pilsētu gaismas uz tumšas sauszemes un melniem okeāniem, bez robežām un uzrakstiem',
   },
@@ -499,12 +499,12 @@ export const lv: Record<string, MapCopy> = {
     title: 'Strīdīgās un atdalījušās teritorijas',
     hook: 'Poligoni, ko Natural Earth atzīmē kā atdalījušās vai strīdīgas, kartogrāfa darba kopa strīdīgai sauszemei, nevis tiesas spriedums un ne otrs pasaules valstu slānis.',
     description:
-      'Slānis „0. līmenis: atdalījušās un strīdīgas teritorijas”. Tā pati sabiedriskā īpašuma ģimene kā valstu kartīte, bet cits objekts: strīdīgi / īpaši poligoni, ne parastā admin-0 aizpilde. Nelasīt kā valsts atzīšanu. IEZ paliek jūra; šeit sauszeme.',
+      'Slānis „0. līmenis: atdalījušās un strīdīgas teritorijas”. Tā pati publiskā domēna ģimene kā valstu kartīte, bet cits objekts: strīdīgi / īpaši poligoni, ne parastā admin-0 aizpilde. Nelasīt kā valsts atzīšanu. IEZ paliek jūra; šeit sauszeme.',
     howToRead: 'Nelasīt kā valsts atzīšanu. IEZ paliek jūra; šeit sauszeme.',
     caveats:
       'Natural Earth atzīmē šos poligonus kā atdalījušās vai strīdīgas, lai karti vispār varētu uzzīmēt. Tas ir kartogrāfisks kodējums, ne valsts atzīšana un ne tiesas spriedums.',
     licenseNote:
-      'Natural Earth ir sabiedriskais īpašums. Sīktēls pārkrāso tikai slāņa „0. līmenis: atdalījušās un strīdīgas teritorijas” poligonus. Sīktēls ir kartogrāfija, ne tiesas spriedums.',
+      'Natural Earth ir publiskais domēns. Sīktēls pārkrāso tikai slāņa „0. līmenis: atdalījušās un strīdīgas teritorijas” poligonus. Sīktēls ir kartogrāfija, ne tiesas spriedums.',
     imageAlt:
       'Pasaules karte ar krēmīgu sauszemi un gaiši zilu okeānu; koraļļu poligoni atzīmē tikai Natural Earth strīdīgās un atdalījušās teritorijas, ne otra valstu aizpilde un ne tiesas spriedums',
   },
@@ -518,7 +518,7 @@ export const lv: Record<string, MapCopy> = {
     caveats:
       'Provinču nosaukumi un robežas mainās. Natural Earth vispārina pirmās kārtas vienības maza mēroga kartēm. Tas nav GADM un nav vietējo pašvaldību tautas skaitīšana.',
     licenseNote:
-      'Natural Earth ir sabiedriskais īpašums. Sīktēls rāda Admin 1 štatu un provincu kontūras. Sīktēls ir kartogrāfija, ne tiesas spriedums.',
+      'Natural Earth ir publiskais domēns. Sīktēls rāda Admin 1 štatu un provincu kontūras. Sīktēls ir kartogrāfija, ne tiesas spriedums.',
     imageAlt:
       'Pasaules karte ar pirmās kārtas iekšējām vienībām kā plānām kontūrām: štati, provinces, apgabali, ne valstu horoplēts un ne jūras joslas',
   },
@@ -532,7 +532,7 @@ export const lv: Record<string, MapCopy> = {
     caveats:
       'Daži sauszemes robežu posmi ir strīdīgi; Natural Earth dokumentē šo kodējumu. Līnija mazā mērogā joprojām ir kartogrāfiska izvēle, ne ANO kadastrs.',
     licenseNote:
-      'Natural Earth ir sabiedriskais īpašums. Sīktēls ir Admin 0 sauszemes robežlīniju slānis. Sīktēls ir kartogrāfija, ne tiesas spriedums.',
+      'Natural Earth ir publiskais domēns. Sīktēls ir Admin 0 sauszemes robežlīniju slānis. Sīktēls ir kartogrāfija, ne tiesas spriedums.',
     imageAlt:
       'Pasaules karte ar starptautiskām sauszemes robežām kā tumšām līnijām uz gaišas sauszemes, līniju ģeometrija, ne valstu aizpilde un ne jūras robežas',
   },
@@ -546,7 +546,7 @@ export const lv: Record<string, MapCopy> = {
     howToRead: 'Nelasīt kā etnisko karti vai tiesas spriedumu.',
     caveats: 'Valodas nav tautas, un tautas nav valstis. Nelasīt kā etnisko karti vai tiesas spriedumu.',
     licenseNote:
-      'ANO Izglītības, zinātnes un kultūras organizācija / Moseley (red.) 2010. Priekšskats ir atlanta apdraudējuma pakāpju shēma (no ievainojamas līdz izzudušai) uz sabiedriskā īpašuma pasaules kontūra, ne etnisks horoplēts un ne otrs Glottolog ģimeņu koks. Citējiet UNESDOC izdevumu.',
+      'ANO Izglītības, zinātnes un kultūras organizācija / Moseley (red.) 2010. Priekšskats ir atlanta apdraudējuma pakāpju shēma (no ievainojamas līdz izzudušai) uz publiskā domēna pasaules kontūra, ne etnisks horoplēts un ne otrs Glottolog ģimeņu koks. Citējiet UNESDOC izdevumu.',
     imageAlt:
       'Shēmatiska pasaules karte ar ANO Izglītības, zinātnes un kultūras organizācijas atlanta apdraudējuma pakāpju punktiem no ievainojamas (dzeltena) līdz izzudušai (melna), ne tautu skaitīšana un ne valodu saimju karte',
   },

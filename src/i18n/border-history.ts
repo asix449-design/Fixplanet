@@ -1007,7 +1007,7 @@ const captionsLv: Record<number, BorderFrameCopy> = {
     caption:
       'Gads 2020: jauns koronavīruss kļūst par pandēmiju; aprīlī ceļošanas ierobežojumi ir visās valstīs un teritorijās; Lielbritānija izstājas no Eiropas Savienības; karš un pamiers Karabahā; decembrī pirmā apstiprinātā vakcīna.',
     essay: year2020Lv,
-    imageAlt: 'Mūsdienu sabiedriskā īpašuma valstu karte ar atlanta stila reģionu krāsām',
+    imageAlt: 'Mūsdienu publiskā domēna valstu karte ar atlanta stila reģionu krāsām',
   },
 };
 

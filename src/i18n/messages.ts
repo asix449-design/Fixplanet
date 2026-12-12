@@ -1032,7 +1032,7 @@ const lv: typeof en = {
     choosePath: 'Izvēlies virzienu',
     tagline: 'Analīze. Rīcība. Rezultāts.',
     globeLabel: 'Interaktīva Zeme: velc, lai pagrieztu',
-    globeCredit: 'Zemes tekstūra: ASV kosmosa aģentūras attēli „Zilā bumbiņa” (sabiedriskais īpašums).',
+    globeCredit: 'Zemes tekstūra: ASV kosmosa aģentūras attēli „Zilā bumbiņa” (publiskais domēns).',
     heroAlt: 'Zvaigžņu lauka fotogrāfija kā sākumlapas fons',
     latest: 'Jaunākie risinājumi',
     latestHeading: 'Kartītes «problēma: risinājums», jau lietošanā.',
@@ -1219,7 +1219,7 @@ const lv: typeof en = {
     mapSources:
       'Ierašanās diapazoni, ne precīzi gadi. Āfrikas mazāko zudumu parasti skaidro ar to, ka dzīvnieki tur evolūcijā jau bija līdzās hominīniem. Kontinentu procenti pēc Barnosky 2008 (un kopsavilkumiem kā Our World in Data; skat. arī Andermann u.c. 2020); Austrālijas agrā vieta Madjedbebe, Clarkson u.c. 2017. Cilvēku ierašanās vēlo kvartāru labāk izskaidro nekā klimats viens (Sandom u.c. 2014); dažām sugām, tostarp vilnainajam mamutam, joprojām vajag abus.',
     mapBaseCredit:
-      'Sauszemes pamats: ASV kosmosa aģentūras attēls „Zilā bumbiņa: nākamā paaudze” (2004. gada decembris, sabiedriskais īpašums): bez mākoņiem fiziskā Zeme, ne politiskā karte.',
+      'Sauszemes pamats: ASV kosmosa aģentūras attēls „Zilā bumbiņa: nākamā paaudze” (2004. gada decembris, publiskais domēns): bez mākoņiem fiziskā Zeme, ne politiskā karte.',
     cardCta: 'Lasīt šķirkli',
     back: 'Savvaļa',
     what: 'Kas tas ir',

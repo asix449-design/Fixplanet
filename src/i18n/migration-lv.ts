@@ -100,7 +100,7 @@ export const page: MigrationPage = {
     mapSources:
       'Ierašanās diapazoni, ne precīzi gadi. Džebel Irhūda, Hublin u.c. 2017; vēlā pleistocēna izplešanās, kas atstāja lielāko daļu dzīvā ārpusāfrikas senču fonda, Bergström u.c. 2020; Madjedbebe, Clarkson u.c. 2017 (daži pētnieki dod priekšroku vēlākam Sahulas datumam 65-50 tūkstošu logā). Bezledus koridora laiks, Pedersen u.c. 2016. Ledāja klimats un jūras līmenis: Starpvaldību klimata pārmaiņu ekspertu padomes sestais novērtējuma ziņojums. Agrākās Levantes fosīlijas (Skhul/Qafzeh) fiksē klātbūtni bez noturīgas vispasaules nomaiņas.',
     mapBaseCredit:
-      'Sauszemes pamats: ASV kosmosa aģentūras attēls „Zilā bumbiņa: nākamā paaudze” (2004. gada decembris, sabiedriskais īpašums): bez mākoņiem fiziskā Zeme, ne politiskā karte.',
+      'Sauszemes pamats: ASV kosmosa aģentūras attēls „Zilā bumbiņa: nākamā paaudze” (2004. gada decembris, publiskais domēns): bez mākoņiem fiziskā Zeme, ne politiskā karte.',
     honesty:
       'Shēma ar datētiem logiem uz fiziskas Zemes attēla. Tā nav satelītnavigācijas trase, nav ģenētiskais koks un nav apgalvojums, ka klimats vien pārvietoja cilvēkus.',
     mapLinks: {

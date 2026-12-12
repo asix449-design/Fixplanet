@@ -120,7 +120,7 @@ export const lv: OceansPage = {
     oil: {
       title: 'Nafta',
       lead: 'Nafta uz jūras virsmas izplūst plānā kārtiņā un ir saskatāma no kosmosa. Attēls ir NASA Terra MODIS 2010. gada 24. maijā, Deepwater Horizon izlijums Meksikas līcī: viens liels gadījums. Operatīvie ziņojumi par plankumiem: radars un VIIRS NOAA NESDIS.',
-      caption: 'NASA Terra MODIS. Deepwater Horizon naftas plankums, 2010. gada 24. maijs. Sabiedriskais īpašums.',
+      caption: 'NASA Terra MODIS. Deepwater Horizon naftas plankums, 2010. gada 24. maijs. Publiskais domēns.',
       imageAlt:
         'Satelīta skats uz Meksikas līci ar tumšu naftas plankumu uz dienvidiem no Misisipi deltas, 2010. gada maijs',
     },
@@ -128,7 +128,7 @@ export const lv: OceansPage = {
       title: 'Hlorofils',
       lead: 'Fitoplanktonam vajag gaismu un barības vielas. Hlorofils-a, šo šūnu zaļais pigments, tiek kartēts no okeāna krāsas. Augstas vērtības bieži iezīmē apveli, upju plūsmas un ziedēšanu; dzidrie subtropu riņķojumi ir nabadzīgi. Hlorofils ir dzīvas biomasas aizstājējs, ne nitrātu vai fosfātu karte un ne mirusī zona.',
       caption:
-        'NASA ocean color, hlorofila-a koncentrācija, 2019. gada oktobris. Sabiedriskais īpašums. Vienības mg/m³.',
+        'NASA ocean color, hlorofila-a koncentrācija, 2019. gada oktobris. Publiskais domēns. Vienības mg/m³.',
       imageAlt:
         'Mollveides okeāna hlorofila karte: zili riņķojumi, zaļi krasti un augstie platumi, pelēka sauszeme',
     },
@@ -136,7 +136,7 @@ export const lv: OceansPage = {
       title: 'Mirušās zonas',
       lead: 'Mirusī zona ir ūdens posms, kur izšķīdušā skābekļa ir par maz lielākajai daļai dzīvnieku. Piekrastē tas bieži seko eitrofikācijai: lieks slāpeklis un fosfors, ziedēšana, tad sadalīšanās, kas patērē skābekli. Karte atzīmē apkopotas piekrastes hipoksijas vietas pēc Diasa (2008). Atklātā okeāna skābekļa minimuma zonas ir radniecīga, lielāka mēroga parādība.',
       caption:
-        'NASA Earth Observatory, Aquatic Dead Zones, pēc Diasa. Sabiedriskais īpašums. Datējums: 2008. gada apkopojums.',
+        'NASA Earth Observatory, Aquatic Dead Zones, pēc Diasa. Publiskais domēns. Datējums: 2008. gada apkopojums.',
       imageAlt:
         'Pasaules karte ar sarkaniem punktiem piekrastes jūrās: dokumentētas hipoksiskas mirušās zonas',
     },
