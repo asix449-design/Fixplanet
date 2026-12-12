@@ -111,7 +111,7 @@ export const en: Record<string, MapCopy> = {
       ),
       cite(
         'U.S. Energy Information Administration: International energy data, coal and coke reserves',
-        'https://www.eia.gov/international/data/world/coal-and-coke/coal-and-coke-reserves',
+        'https://www.eia.gov/international/',
       ),
       cite(
         'U.S. Energy Information Administration: Copyrights and reuse',

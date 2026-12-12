@@ -236,7 +236,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     700: {
       title: '700 CE: first wide Islamic Umayyad belt',
       caption:
-        'Around 700 CE the plate first shows a wide **Islamic** Umayyad belt: Iberia and the Maghreb through Egypt and Arabia to Iran, Transoxiana, and Sind. Christianity holds Byzantium, Italy, the Frankish core, and Britain; northern and eastern Europe stay local traditions. India keeps a Hindu umbrella; Buddhist corridors and China keep their belts. Americas and Oceania stay unmapped.',
+        'Around 700 CE the plate first shows a wide Islamic Umayyad belt: Iberia and the Maghreb through Egypt and Arabia to Iran, Transoxiana, and Sind. Christianity holds Byzantium, Italy, the Frankish core, and Britain; northern and eastern Europe stay local traditions. India keeps a Hindu umbrella; Buddhist corridors and China keep their belts. Americas and Oceania stay unmapped.',
       imageAlt:
         'Schematic world religion map for 700 CE: first wide Islamic Umayyad belt from Iberia and the Maghreb through Egypt and Arabia to Iran, Transoxiana and Sind, Christian Byzantium Italy Frankish core and Britain, Hindu India, Americas unmapped',
       honestyPills: [
@@ -273,7 +273,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     800: {
       title: '800 CE: Abbasid belt, stronger Frankish west',
       caption:
-        'By 800 CE the Islamic belt is **Abbasid**, same Mediterranean-to-Iran wash, a little fuller in the east; al-Andalus and the Maghreb still on the plate. In the west, Frankish / Carolingian Christianity is stronger; Scandinavia and the Slavic east stay local. India Hindu; Buddhism and the Chinese imperial layer hold the East. Americas unmapped.',
+        'By 800 CE the Islamic belt is Abbasid, same Mediterranean-to-Iran wash, a little fuller in the east; al-Andalus and the Maghreb still on the plate. In the west, Frankish / Carolingian Christianity is stronger; Scandinavia and the Slavic east stay local. India Hindu; Buddhism and the Chinese imperial layer hold the East. Americas unmapped.',
       imageAlt:
         'Schematic world religion map for 800 CE: Abbasid Islamic belt fuller in the east, stronger Frankish Carolingian Christian west, Hindu India, Americas unmapped',
       honestyPills: [
@@ -347,7 +347,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     1000: {
       title: '1000 CE: schematic reconstruction',
       caption:
-        'Around 1000 CE a wide **Islamic** belt still holds the Maghreb, Libya, Egypt and the Near East, Arabia, Iran, Central Asia, and Sind; al-Andalus stays, with a light Sahel edge. Christian Europe pushes further north and east, Saxon / Polish / Kievan fringe, still not solid Scandinavia or the Baltic. India Hindu; Buddhist corridors and the Chinese imperial layer hold the East. Americas unmapped.',
+        'Around 1000 CE a wide Islamic belt still holds the Maghreb, Libya, Egypt and the Near East, Arabia, Iran, Central Asia, and Sind; al-Andalus stays, with a light Sahel edge. Christian Europe pushes further north and east, Saxon / Polish / Kievan fringe, still not solid Scandinavia or the Baltic. India Hindu; Buddhist corridors and the Chinese imperial layer hold the East. Americas unmapped.',
       imageAlt:
         'Schematic world religion map for 1000 CE: wide Islamic Maghreb, Libya, Egypt and the Near East belt, Christian Europe expanding north and east, Americas unmapped',
       honestyPills: [
@@ -384,7 +384,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     1100: {
       title: '1100 CE: schematic reconstruction',
       caption:
-        'By 1100 CE (Crusades era) the **Islamic** belt stays wide: Maghreb, Libya, Egypt, Levant, Arabia, Iran, Central Asia, al-Andalus; Sahel edge. Latin Christian West and Byzantium stronger; schematic Crusader Levant foothold. Northern and eastern Europe still partly local. India Hindu; stronger Buddhist Tibet / Southeast Asia / China inroads. Americas unmapped.',
+        'By 1100 CE (Crusades era) the Islamic belt stays wide: Maghreb, Libya, Egypt, Levant, Arabia, Iran, Central Asia, al-Andalus; Sahel edge. Latin Christian West and Byzantium stronger; schematic Crusader Levant foothold. Northern and eastern Europe still partly local. India Hindu; stronger Buddhist Tibet / Southeast Asia / China inroads. Americas unmapped.',
       imageAlt:
         'Schematic world religion map for 1100 CE: wide Islamic belt, Crusader Levant foothold, stronger Buddhist Tibet and Southeast Asia, Americas unmapped',
       honestyPills: [
@@ -421,7 +421,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     1200: {
       title: '1200 CE: schematic reconstruction',
       caption:
-        'Around 1200 CE (Mongol eve) the same major **Islamic** belt: the Maghreb, Libya, Egypt, the Near East, Iran and Central Asia, al-Andalus, Indus edge and Sahel edge, no invented new empire wash. Christianity a bit further into the Baltics and Scandinavia; still not all Europe solid. India Hindu; Buddhism and the Chinese imperial layer hold the East. Americas unmapped.',
+        'Around 1200 CE (Mongol eve) the same major Islamic belt: the Maghreb, Libya, Egypt, the Near East, Iran and Central Asia, al-Andalus, Indus edge and Sahel edge, no invented new empire wash. Christianity a bit further into the Baltics and Scandinavia; still not all Europe solid. India Hindu; Buddhism and the Chinese imperial layer hold the East. Americas unmapped.',
       imageAlt:
         'Schematic world religion map for 1200 CE: major Islamic belt, Christian Baltics and Scandinavia fringe, Americas unmapped',
       honestyPills: [
@@ -458,7 +458,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     1300: {
       title: '1300 CE: schematic reconstruction',
       caption:
-        'Around 1300 CE the **Islamic** belt is Mamluk Egypt and Syria, Maghreb and Libya, an Anatolia fringe (early Ottoman), a Granada pocket in Iberia, plus the Near East, Arabia, Iran and Central Asia and a Delhi fringe. Christian Europe is nearly solid in the west and center; the Balkans stay Christian. India Hindu; Buddhist corridors and the Chinese layer hold the East. In the Americas, local traditions: rising Mesoamerica (Aztec) and the Andes, plus other indigenous zones.',
+        'Around 1300 CE the Islamic belt is Mamluk Egypt and Syria, Maghreb and Libya, an Anatolia fringe (early Ottoman), a Granada pocket in Iberia, plus the Near East, Arabia, Iran and Central Asia and a Delhi fringe. Christian Europe is nearly solid in the west and center; the Balkans stay Christian. India Hindu; Buddhist corridors and the Chinese layer hold the East. In the Americas, local traditions: rising Mesoamerica (Aztec) and the Andes, plus other indigenous zones.',
       imageAlt:
         'Schematic world religion map for 1300 CE: Mamluk Islamic belt, Anatolia fringe, Granada pocket, Americas indigenous fill',
       honestyPills: packCHonesty.en,
@@ -490,7 +490,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     1400: {
       title: '1400 CE: schematic reconstruction',
       caption:
-        'By 1400 CE the **Islamic** belt is wider: Mamluk Egypt, Syria and the Levant, the Maghreb and Libya, the Timur zone (Central Asia / Iran / Near East), Anatolia already majority Islamic (Ottoman), Granada pocket still held. Christian Europe fuller; the Balkans still mostly Christian demographically. India Hindu; Buddhism and the Chinese layer hold the East. In the Americas, strong local cores: Aztec Mesoamerica and the Inca Andes, plus other indigenous zones.',
+        'By 1400 CE the Islamic belt is wider: Mamluk Egypt, Syria and the Levant, the Maghreb and Libya, the Timur zone (Central Asia / Iran / Near East), Anatolia already majority Islamic (Ottoman), Granada pocket still held. Christian Europe fuller; the Balkans still mostly Christian demographically. India Hindu; Buddhism and the Chinese layer hold the East. In the Americas, strong local cores: Aztec Mesoamerica and the Inca Andes, plus other indigenous zones.',
       imageAlt:
         'Schematic world religion map for 1400 CE: wider Islamic belt, Ottoman Anatolia, Granada pocket, Aztec and Inca cores',
       honestyPills: packCHonesty.en,
@@ -522,7 +522,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     1500: {
       title: '1500 CE: schematic reconstruction',
       caption:
-        'Around 1500 CE **no Granada**: all Iberia Christian. The **Islamic** belt is the Maghreb, Libya, Egypt, the Levant, Arabia, Iran and Central Asia, and Anatolia roughly Muslim Ottoman (Constantinople 1453). The Balkans sit under Ottoman rule but the population is still mostly Christian, no solid Islamic wash across Southeast Europe. India Hindu; Buddhism and the Chinese layer hold the East. In the Americas, Aztec and Inca local-tradition cores remain; a light early Christian colonial edge appears in the Caribbean and on the Mexican coast.',
+        'Around 1500 CE no Granada: all Iberia Christian. The Islamic belt is the Maghreb, Libya, Egypt, the Levant, Arabia, Iran and Central Asia, and Anatolia roughly Muslim Ottoman (Constantinople 1453). The Balkans sit under Ottoman rule but the population is still mostly Christian, no solid Islamic wash across Southeast Europe. India Hindu; Buddhism and the Chinese layer hold the East. In the Americas, Aztec and Inca local-tradition cores remain; a light early Christian colonial edge appears in the Caribbean and on the Mexican coast.',
       imageAlt:
         'Schematic world religion map for 1500 CE: no Granada, Ottoman Anatolia, Balkans Christian, Aztec and Inca cores, light colonial edge',
       honestyPills: packCHonesty.en,
@@ -809,7 +809,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     700: {
       title: '700 н. э.: впервые широкий исламский пояс Омейядов',
       caption:
-        'Около 700 н. э. на листе впервые широкий **исламский** пояс Омейядов, от Иберии и Магриба через Египет и Аравию к Ирану, Трансоксиане и Синд. Христианство держит Византию, Италию, франкское ядро и Британию; север и восток Европы ещё местные традиции. Индия, индуистский зонт; буддийские коридоры и Китай, свои пояса. Америка и Океания не нанесены.',
+        'Около 700 н. э. на листе впервые широкий исламский пояс Омейядов, от Иберии и Магриба через Египет и Аравию к Ирану, Трансоксиане и Синд. Христианство держит Византию, Италию, франкское ядро и Британию; север и восток Европы ещё местные традиции. Индия, индуистский зонт; буддийские коридоры и Китай, свои пояса. Америка и Океания не нанесены.',
       imageAlt:
         'Схематическая карта религий на 700 год н. э.: впервые широкий исламский пояс Омейядов от Иберии и Магриба через Египет и Аравию к Ирану, Трансоксиане и Синд, христианские Византия Италия франкское ядро и Британия, Америка без заливки',
       honestyPills: [
@@ -846,7 +846,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     800: {
       title: '800 н. э.: аббасидский пояс, сильнее франкский запад',
       caption:
-        'К 800 н. э. исламский пояс уже **аббасидский**: то же Средиземноморье и Иран, чуть полнее на востоке; аль-Андалус и Магриб на месте. На западе сильнее франкское / каролингское христианство; Скандинавия и славянский восток всё ещё местные. Индия индуистская; буддизм и китайский имперский слой держат Восток. Америка не нанесена.',
+        'К 800 н. э. исламский пояс уже аббасидский: то же Средиземноморье и Иран, чуть полнее на востоке; аль-Андалус и Магриб на месте. На западе сильнее франкское / каролингское христианство; Скандинавия и славянский восток всё ещё местные. Индия индуистская; буддизм и китайский имперский слой держат Восток. Америка не нанесена.',
       imageAlt:
         'Схематическая карта религий на 800 год н. э.: аббасидский исламский пояс полнее на востоке, сильнее франкское каролингское христианство на западе, индуистская Индия, Америка без заливки',
       honestyPills: [
@@ -920,7 +920,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     1000: {
       title: '1000 н. э.: схематическая реконструкция',
       caption:
-        'Около 1000 н. э. широкий **исламский** пояс всё ещё держит Магриб, Ливию, Египет и Ближний Восток, Аравию, Иран, Центральную Азию и Синд; аль-Андалус на месте, лёгкий сахельский край. Христианская Европа шире на север и восток, саксонский / польский / киевский край, но не сплошь Скандинавия и Балтика. Индия индуистская; буддийские коридоры и китайский имперский слой на Востоке. Америка не нанесена.',
+        'Около 1000 н. э. широкий исламский пояс всё ещё держит Магриб, Ливию, Египет и Ближний Восток, Аравию, Иран, Центральную Азию и Синд; аль-Андалус на месте, лёгкий сахельский край. Христианская Европа шире на север и восток, саксонский / польский / киевский край, но не сплошь Скандинавия и Балтика. Индия индуистская; буддийские коридоры и китайский имперский слой на Востоке. Америка не нанесена.',
       imageAlt:
         'Схематическая карта религий на 1000 год н. э.: широкий исламский пояс Магриб, Ливия, Египет и Ближний Восток, христианская Европа шире на север и восток, Америка без заливки',
       honestyPills: [
@@ -957,7 +957,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     1100: {
       title: '1100 н. э.: схематическая реконструкция',
       caption:
-        'К 1100 н. э. (эпоха крестовых походов) **исламский** пояс всё ещё широк: Магриб, Ливия, Египет, Левант, Аравия, Иран, Центральная Азия, аль-Андалус; сахельский край. Христианский латинский Запад и Византия сильнее; схематический крестоносный край в Леванте. Север и восток Европы ещё частично местные. Индия индуистская; сильнее буддийские Тибет / ЮВА / Китай. Америка не нанесена.',
+        'К 1100 н. э. (эпоха крестовых походов) исламский пояс всё ещё широк: Магриб, Ливия, Египет, Левант, Аравия, Иран, Центральная Азия, аль-Андалус; сахельский край. Христианский латинский Запад и Византия сильнее; схематический крестоносный край в Леванте. Север и восток Европы ещё частично местные. Индия индуистская; сильнее буддийские Тибет / ЮВА / Китай. Америка не нанесена.',
       imageAlt:
         'Схематическая карта религий на 1100 год н. э.: широкий исламский пояс, крестоносный край в Леванте, сильнее буддийские Тибет и ЮВА, Америка без заливки',
       honestyPills: [
@@ -994,7 +994,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     1200: {
       title: '1200 н. э.: схематическая реконструкция',
       caption:
-        'Около 1200 н. э. (канун монгольской эпохи) тот же крупный **исламский** пояс: Магриб, Ливия, Египет, Ближний Восток, Иран и Центральная Азия, аль-Андалус, край Инда и сахельский край; без выдуманной новой империи. Христианство чуть дальше в Балтику и Скандинавию, всё ещё не сплошь Европа. Индия индуистская; буддизм и китайский имперский слой на Востоке. Америка не нанесена.',
+        'Около 1200 н. э. (канун монгольской эпохи) тот же крупный исламский пояс: Магриб, Ливия, Египет, Ближний Восток, Иран и Центральная Азия, аль-Андалус, край Инда и сахельский край; без выдуманной новой империи. Христианство чуть дальше в Балтику и Скандинавию, всё ещё не сплошь Европа. Индия индуистская; буддизм и китайский имперский слой на Востоке. Америка не нанесена.',
       imageAlt:
         'Схематическая карта религий на 1200 год н. э.: крупный исламский пояс, христианский край Балтики и Скандинавии, Америка без заливки',
       honestyPills: [
@@ -1031,7 +1031,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     1300: {
       title: '1300 н. э.: схематическая реконструкция',
       caption:
-        'Около 1300 н. э. **исламский** пояс: мамлюкский Египет и Сирия, Магриб и Ливия, край Анатолии (ранние османы), анклав Гранады в Иберии, плюс Ближний Восток, Аравия, Иран и Центральная Азия и край Дели. Христианская Европа почти сплошная на Западе и в центре; Балканы христианские. Индия индуистская; буддийские коридоры и китайский слой на Востоке. В Америке, местные традиции: поднимающаяся Мезоамерика (ацтеки) и Анды, плюс другие коренные зоны.',
+        'Около 1300 н. э. исламский пояс: мамлюкский Египет и Сирия, Магриб и Ливия, край Анатолии (ранние османы), анклав Гранады в Иберии, плюс Ближний Восток, Аравия, Иран и Центральная Азия и край Дели. Христианская Европа почти сплошная на Западе и в центре; Балканы христианские. Индия индуистская; буддийские коридоры и китайский слой на Востоке. В Америке, местные традиции: поднимающаяся Мезоамерика (ацтеки) и Анды, плюс другие коренные зоны.',
       imageAlt:
         'Схематическая карта религий на 1300 год н. э.: мамлюкский исламский пояс, край Анатолии, анклав Гранады, Америка: местные традиции',
       honestyPills: packCHonesty.ru,
@@ -1063,7 +1063,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     1400: {
       title: '1400 н. э.: схематическая реконструкция',
       caption:
-        'К 1400 н. э. **исламский** пояс шире: мамлюкский Египет, Сирия и Левант, Магриб и Ливия, зона Тимура (Центральная Азия / Иран / Ближний Восток), Анатолия уже в основном исламская (османы), анклав Гранады ещё на месте. Христианская Европа полнее; Балканы демографически всё ещё в основном христианские. Индия индуистская; буддизм и китайский слой на Востоке. В Америке, сильные местные ядра: ацтекская Мезоамерика и империя инков в Андах, плюс другие коренные зоны.',
+        'К 1400 н. э. исламский пояс шире: мамлюкский Египет, Сирия и Левант, Магриб и Ливия, зона Тимура (Центральная Азия / Иран / Ближний Восток), Анатолия уже в основном исламская (османы), анклав Гранады ещё на месте. Христианская Европа полнее; Балканы демографически всё ещё в основном христианские. Индия индуистская; буддизм и китайский слой на Востоке. В Америке, сильные местные ядра: ацтекская Мезоамерика и империя инков в Андах, плюс другие коренные зоны.',
       imageAlt:
         'Схематическая карта религий на 1400 год н. э.: шире исламский пояс, османская Анатолия, анклав Гранады, ядра ацтеков и инков',
       honestyPills: packCHonesty.ru,
@@ -1095,7 +1095,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     1500: {
       title: '1500 н. э.: схематическая реконструкция',
       caption:
-        'Около 1500 н. э. **Гранады уже нет**: вся Иберия христианская. **Исламский** пояс: Магриб, Ливия, Египет, Левант, Аравия, Иран и Центральная Азия и Анатолия примерно мусульманская (османы; Константинополь 1453). Балканы под османским правлением, но население всё ещё в основном христианское, без сплошной исламской заливки Юго-Восточной Европы. Индия индуистская; буддизм и китайский слой на Востоке. В Америке: ацтекские и инкские ядра местных традиций; лёгкий ранний христианский колониальный край на Карибах и побережье Мексики.',
+        'Около 1500 н. э. Гранады уже нет: вся Иберия христианская. Исламский пояс: Магриб, Ливия, Египет, Левант, Аравия, Иран и Центральная Азия и Анатолия примерно мусульманская (османы; Константинополь 1453). Балканы под османским правлением, но население всё ещё в основном христианское, без сплошной исламской заливки Юго-Восточной Европы. Индия индуистская; буддизм и китайский слой на Востоке. В Америке: ацтекские и инкские ядра местных традиций; лёгкий ранний христианский колониальный край на Карибах и побережье Мексики.',
       imageAlt:
         'Схематическая карта религий на 1500 год н. э.: без Гранады, османская Анатолия, христианские Балканы, ядра ацтеков и инков, лёгкий колониальный край',
       honestyPills: packCHonesty.ru,
@@ -1382,7 +1382,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     700: {
       title: '700 n.e.: pierwszy szeroki pas islamu Umajjadów',
       caption:
-        'Około 700 n.e. na arkuszu po raz pierwszy szeroki pas **islamu** Umajjadów, od Iberii i Maghrebu przez Egipt i Arabię po Iran, Transoksjanię i Sind. Chrześcijaństwo trzyma Bizancjum, Włochy, frankijskie jądro i Brytanię; północ i wschód Europy to jeszcze tradycje lokalne. Indie, parasol hinduistyczny; korytarze buddyjskie i Chiny, własne pasy. Ameryki i Oceania bez wypełnienia.',
+        'Około 700 n.e. na arkuszu po raz pierwszy szeroki pas islamu Umajjadów, od Iberii i Maghrebu przez Egipt i Arabię po Iran, Transoksjanię i Sind. Chrześcijaństwo trzyma Bizancjum, Włochy, frankijskie jądro i Brytanię; północ i wschód Europy to jeszcze tradycje lokalne. Indie, parasol hinduistyczny; korytarze buddyjskie i Chiny, własne pasy. Ameryki i Oceania bez wypełnienia.',
       imageAlt:
         'Schematyczna mapa religii na rok 700 n.e.: pierwszy szeroki pas islamu Umajjadów od Iberii i Maghrebu przez Egipt i Arabię po Iran, Transoksjanię i Sind, chrześcijańskie Bizancjum Włochy frankijskie jądro i Brytania, Ameryki bez wypełnienia',
       honestyPills: [
@@ -1419,7 +1419,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     800: {
       title: '800 n.e.: pas abbasydzki, silniejszy zachód frankijski',
       caption:
-        'Do 800 n.e. pas islamski jest już **abbasydzki**: ta sama plama od Śródziemnomorza po Iran, nieco pełniejsza na wschodzie; al-Andalus i Maghreb nadal na arkuszu. Na zachodzie silniejsze chrześcijaństwo frankijskie / karolińskie; Skandynawia i słowiański wschód wciąż lokalne. Indie hinduistyczne; buddyzm i chińska warstwa cesarska trzymają Wschód. Ameryki nie naniesione.',
+        'Do 800 n.e. pas islamski jest już abbasydzki: ta sama plama od Śródziemnomorza po Iran, nieco pełniejsza na wschodzie; al-Andalus i Maghreb nadal na arkuszu. Na zachodzie silniejsze chrześcijaństwo frankijskie / karolińskie; Skandynawia i słowiański wschód wciąż lokalne. Indie hinduistyczne; buddyzm i chińska warstwa cesarska trzymają Wschód. Ameryki nie naniesione.',
       imageAlt:
         'Schematyczna mapa religii na rok 800 n.e.: abbasydzki pas islamski pełniejszy na wschodzie, silniejsze chrześcijaństwo frankijskie karolińskie na zachodzie, hinduistyczne Indie, Ameryki bez wypełnienia',
       honestyPills: [
@@ -1493,7 +1493,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     1000: {
       title: '1000 n.e.: rekonstrukcja schematyczna',
       caption:
-        'Około 1000 n.e. szeroki pas **islamu** nadal trzyma Maghreb, Libię, Egipt i Bliski Wschód, Arabię, Iran, Azję Środkową i Sind; al-Andalus na miejscu, lekka krawędź sahelska. Chrześcijańska Europa szersza na północ i wschód, krawędź saska / polska / kijowska, wciąż nie jednolita Skandynawia ani Bałtyk. Indie hinduistyczne; korytarze buddyjskie i chińska warstwa cesarska na Wschodzie. Ameryki nie naniesione.',
+        'Około 1000 n.e. szeroki pas islamu nadal trzyma Maghreb, Libię, Egipt i Bliski Wschód, Arabię, Iran, Azję Środkową i Sind; al-Andalus na miejscu, lekka krawędź sahelska. Chrześcijańska Europa szersza na północ i wschód, krawędź saska / polska / kijowska, wciąż nie jednolita Skandynawia ani Bałtyk. Indie hinduistyczne; korytarze buddyjskie i chińska warstwa cesarska na Wschodzie. Ameryki nie naniesione.',
       imageAlt:
         'Schematyczna mapa religii na rok 1000 n.e.: szeroki pas islamu Maghreb, Libia, Egipt i Bliski Wschód, chrześcijańska Europa szersza na północ i wschód, Ameryki bez wypełnienia',
       honestyPills: [
@@ -1530,7 +1530,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     1100: {
       title: '1100 n.e.: rekonstrukcja schematyczna',
       caption:
-        'Do 1100 n.e. (epoka wypraw krzyżowych) pas **islamu** nadal szeroki: Maghreb, Libia, Egipt, Lewant, Arabia, Iran, Azja Środkowa, al-Andalus; krawędź Sahelu. Łaciński chrześcijański Zachód i Bizancjum silniejsze; schematyczna krawędź krzyżowców w Lewancie. Północ i wschód Europy wciąż częściowo lokalne. Indie hinduistyczne; silniejsze buddyjskie Tybet / Azja Płd.-Wsch. / Chiny. Ameryki nie naniesione.',
+        'Do 1100 n.e. (epoka wypraw krzyżowych) pas islamu nadal szeroki: Maghreb, Libia, Egipt, Lewant, Arabia, Iran, Azja Środkowa, al-Andalus; krawędź Sahelu. Łaciński chrześcijański Zachód i Bizancjum silniejsze; schematyczna krawędź krzyżowców w Lewancie. Północ i wschód Europy wciąż częściowo lokalne. Indie hinduistyczne; silniejsze buddyjskie Tybet / Azja Płd.-Wsch. / Chiny. Ameryki nie naniesione.',
       imageAlt:
         'Schematyczna mapa religii na rok 1100 n.e.: szeroki pas islamu, krawędź krzyżowców w Lewancie, silniejsze buddyjskie Tybet i Azja Płd.-Wsch., Ameryki bez wypełnienia',
       honestyPills: [
@@ -1567,7 +1567,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     1200: {
       title: '1200 n.e.: rekonstrukcja schematyczna',
       caption:
-        'Około 1200 n.e. (przededniu ery mongolskiej) ten sam wielki pas **islamu**: Maghreb, Libia, Egipt, Bliski Wschód, Iran i Azja Środkowa, al-Andalus, krawędź Indusu i Sahelu, bez wymyślonego nowego imperium. Chrześcijaństwo nieco dalej w Bałtyk i Skandynawię; wciąż nie cała Europa. Indie hinduistyczne; buddyzm i chińska warstwa cesarska na Wschodzie. Ameryki nie naniesione.',
+        'Około 1200 n.e. (przededniu ery mongolskiej) ten sam wielki pas islamu: Maghreb, Libia, Egipt, Bliski Wschód, Iran i Azja Środkowa, al-Andalus, krawędź Indusu i Sahelu, bez wymyślonego nowego imperium. Chrześcijaństwo nieco dalej w Bałtyk i Skandynawię; wciąż nie cała Europa. Indie hinduistyczne; buddyzm i chińska warstwa cesarska na Wschodzie. Ameryki nie naniesione.',
       imageAlt:
         'Schematyczna mapa religii na rok 1200 n.e.: wielki pas islamu, chrześcijańska krawędź Bałtyku i Skandynawii, Ameryki bez wypełnienia',
       honestyPills: [
@@ -1604,7 +1604,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     1300: {
       title: '1300 n.e.: rekonstrukcja schematyczna',
       caption:
-        'Około 1300 n.e. pas **islamu**: mamelucki Egipt i Syria, Maghreb i Libia, krawędź Anatolii (wcześni Osmanowie), enklawa Granady w Iberii, plus Bliski Wschód, Arabia, Iran i Azja Środkowa i krawędź Delhi. Chrześcijańska Europa niemal jednolita na zachodzie i w centrum; Bałkany chrześcijańskie. Indie hinduistyczne; korytarze buddyjskie i chińska warstwa na Wschodzie. W Amerykach, tradycje lokalne: rosnąca Mezoameryka (Aztekowie) i Andy, plus inne strefy rdzenne.',
+        'Około 1300 n.e. pas islamu: mamelucki Egipt i Syria, Maghreb i Libia, krawędź Anatolii (wcześni Osmanowie), enklawa Granady w Iberii, plus Bliski Wschód, Arabia, Iran i Azja Środkowa i krawędź Delhi. Chrześcijańska Europa niemal jednolita na zachodzie i w centrum; Bałkany chrześcijańskie. Indie hinduistyczne; korytarze buddyjskie i chińska warstwa na Wschodzie. W Amerykach, tradycje lokalne: rosnąca Mezoameryka (Aztekowie) i Andy, plus inne strefy rdzenne.',
       imageAlt:
         'Schematyczna mapa religii na rok 1300 n.e.: mamelucki pas islamu, krawędź Anatolii, enklawa Granady, Ameryki: tradycje lokalne',
       honestyPills: packCHonesty.pl,
@@ -1636,7 +1636,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     1400: {
       title: '1400 n.e.: rekonstrukcja schematyczna',
       caption:
-        'Do 1400 n.e. pas **islamu** szerszy: mamelucki Egipt, Syria i Lewant, Maghreb i Libia, strefa Timura (Azja Środkowa / Iran / Bliski Wschód), Anatolia już w większości islamska (Osmanowie), enklawa Granady nadal na miejscu. Chrześcijańska Europa pełniejsza; Bałkany demograficznie wciąż w większości chrześcijańskie. Indie hinduistyczne; buddyzm i chińska warstwa na Wschodzie. W Amerykach, silne lokalne jądra: aztecka Mezoameryka i Andy inkaskie, plus inne strefy rdzenne.',
+        'Do 1400 n.e. pas islamu szerszy: mamelucki Egipt, Syria i Lewant, Maghreb i Libia, strefa Timura (Azja Środkowa / Iran / Bliski Wschód), Anatolia już w większości islamska (Osmanowie), enklawa Granady nadal na miejscu. Chrześcijańska Europa pełniejsza; Bałkany demograficznie wciąż w większości chrześcijańskie. Indie hinduistyczne; buddyzm i chińska warstwa na Wschodzie. W Amerykach, silne lokalne jądra: aztecka Mezoameryka i Andy inkaskie, plus inne strefy rdzenne.',
       imageAlt:
         'Schematyczna mapa religii na rok 1400 n.e.: szerszy pas islamu, osmańska Anatolia, enklawa Granady, jądra Azteków i Inków',
       honestyPills: packCHonesty.pl,
@@ -1668,7 +1668,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     1500: {
       title: '1500 n.e.: rekonstrukcja schematyczna',
       caption:
-        'Około 1500 n.e. **Granady już nie ma**: cała Iberia chrześcijańska. Pas **islamu**: Maghreb, Libia, Egipt, Lewant, Arabia, Iran i Azja Środkowa oraz Anatolia w przybliżeniu muzułmańska osmańska (Konstantynopol 1453). Bałkany pod panowaniem osmańskim, ale ludność wciąż w większości chrześcijańska, bez jednolitej plamy islamskiej w Europie Południowo-Wschodniej. Indie hinduistyczne; buddyzm i chińska warstwa na Wschodzie. W Amerykach: lokalne jądra azteckie i inkaskie; lekka wczesna chrześcijańska krawędź kolonialna na Karaibach i wybrzeżu Meksyku.',
+        'Około 1500 n.e. Granady już nie ma: cała Iberia chrześcijańska. Pas islamu: Maghreb, Libia, Egipt, Lewant, Arabia, Iran i Azja Środkowa oraz Anatolia w przybliżeniu muzułmańska osmańska (Konstantynopol 1453). Bałkany pod panowaniem osmańskim, ale ludność wciąż w większości chrześcijańska, bez jednolitej plamy islamskiej w Europie Południowo-Wschodniej. Indie hinduistyczne; buddyzm i chińska warstwa na Wschodzie. W Amerykach: lokalne jądra azteckie i inkaskie; lekka wczesna chrześcijańska krawędź kolonialna na Karaibach i wybrzeżu Meksyku.',
       imageAlt:
         'Schematyczna mapa religii na rok 1500 n.e.: bez Granady, osmańska Anatolia, chrześcijańskie Bałkany, jądra Azteków i Inków, lekka krawędź kolonialna',
       honestyPills: packCHonesty.pl,
@@ -1955,7 +1955,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     700: {
       title: '700. g. m.ē. Pirmo reizi plata islāma Omeijadu josla',
       caption:
-        'Ap 700. g. m.ē. uz plāksnes pirmo reizi plats **islāma** Omeijadu josla, no Ibērijas un Magribas caur Ēģipti un Arābiju līdz Irānai, Transoksānai un Sindai. Kristietība tur Bizantiju, Itāliju, franku kodolu un Britāniju; Eiropas ziemeļi un austrumi vēl vietējās tradīcijas. Indija, hinduistu lietussargs; budistu koridori un Ķīna, savas joslas. Amerika un Okeānija nav kartētas.',
+        'Ap 700. g. m.ē. uz plāksnes pirmo reizi plats islāma Omeijadu josla, no Ibērijas un Magribas caur Ēģipti un Arābiju līdz Irānai, Transoksānai un Sindai. Kristietība tur Bizantiju, Itāliju, franku kodolu un Britāniju; Eiropas ziemeļi un austrumi vēl vietējās tradīcijas. Indija, hinduistu lietussargs; budistu koridori un Ķīna, savas joslas. Amerika un Okeānija nav kartētas.',
       imageAlt:
         'Shēmatiska reliģiju karte 700. gadam m.ē.: pirmo reizi plata islāma Omeijadu josla no Ibērijas un Magribas caur Ēģipti un Arābiju līdz Irānai, Transoksānai un Sindai, kristīgā Bizantija Itālija franku kodols un Britānija, Amerika bez aizpildes',
       honestyPills: [
@@ -1992,7 +1992,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     800: {
       title: '800. g. m.ē. Abasīdu josla, spēcīgāki franku rietumi',
       caption:
-        'Līdz 800. g. m.ē. islāma josla jau ir **abasīdu**: tā pati Vidusjūras un Irānas aizpilde, austrumos nedaudz pilnāka; al-Andalusa un Magriba joprojām uz plāksnes. Rietumos spēcīgāka franku / karolingiskā kristietība; Skandināvija un slāvu austrumi vēl vietējie. Indija hinduistu; budisms un ķīniešu imperiālais slānis tur Austrumus. Amerika nav kartēta.',
+        'Līdz 800. g. m.ē. islāma josla jau ir abasīdu: tā pati Vidusjūras un Irānas aizpilde, austrumos nedaudz pilnāka; al-Andalusa un Magriba joprojām uz plāksnes. Rietumos spēcīgāka franku / karolingiskā kristietība; Skandināvija un slāvu austrumi vēl vietējie. Indija hinduistu; budisms un ķīniešu imperiālais slānis tur Austrumus. Amerika nav kartēta.',
       imageAlt:
         'Shēmatiska reliģiju karte 800. gadam m.ē.: abasīdu islāma josla pilnāka austrumos, spēcīgāka franku karolingiskā kristietība rietumos, hinduistu Indija, Amerika bez aizpildes',
       honestyPills: [
@@ -2066,7 +2066,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     1000: {
       title: '1000. g. m.ē. Shēmatiska rekonstrukcija',
       caption:
-        'Ap 1000. g. m.ē. plata **islāma** josla joprojām tur Magribu, Lībiju, Ēģipti un Tuvos Austrumus, Arābiju, Irānu, Centrālāziju un Sindu; al-Andalusa vietā, viegla sahēlas mala. Kristīgā Eiropa platāka uz ziemeļiem un austrumiem, sakšu / poļu / Kijivas mala, joprojām ne vienlaidus Skandināvija vai Baltija. Indija hinduistu; budistu koridori un ķīniešu imperiālais slānis Austrumos. Amerika nav kartēta.',
+        'Ap 1000. g. m.ē. plata islāma josla joprojām tur Magribu, Lībiju, Ēģipti un Tuvos Austrumus, Arābiju, Irānu, Centrālāziju un Sindu; al-Andalusa vietā, viegla sahēlas mala. Kristīgā Eiropa platāka uz ziemeļiem un austrumiem, sakšu / poļu / Kijivas mala, joprojām ne vienlaidus Skandināvija vai Baltija. Indija hinduistu; budistu koridori un ķīniešu imperiālais slānis Austrumos. Amerika nav kartēta.',
       imageAlt:
         'Shēmatiska reliģiju karte 1000. gadam m.ē.: plata islāma Magribas, Lībijas, Ēģiptes un Tuvo Austrumu josla, kristīgā Eiropa platāka uz ziemeļiem un austrumiem, Amerika bez aizpildes',
       honestyPills: [
@@ -2103,7 +2103,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     1100: {
       title: '1100. g. m.ē. Shēmatiska rekonstrukcija',
       caption:
-        'Līdz 1100. g. m.ē. (krusta karu laikmets) **islāma** josla joprojām plata: Magriba, Lībija, Ēģipte, Levanta, Arābija, Irāna, Centrālāzija, al-Andalusa; sahēlas mala. Latīņu kristīgais Rietums un Bizantija spēcīgāki; shēmatiska krustnešu mala Levantā. Eiropas ziemeļi un austrumi vēl daļēji vietēji. Indija hinduistu; spēcīgāki budistu Tibeta / DA Āzija / Ķīna. Amerika nav kartēta.',
+        'Līdz 1100. g. m.ē. (krusta karu laikmets) islāma josla joprojām plata: Magriba, Lībija, Ēģipte, Levanta, Arābija, Irāna, Centrālāzija, al-Andalusa; sahēlas mala. Latīņu kristīgais Rietums un Bizantija spēcīgāki; shēmatiska krustnešu mala Levantā. Eiropas ziemeļi un austrumi vēl daļēji vietēji. Indija hinduistu; spēcīgāki budistu Tibeta / DA Āzija / Ķīna. Amerika nav kartēta.',
       imageAlt:
         'Shēmatiska reliģiju karte 1100. gadam m.ē.: plata islāma josla, krustnešu mala Levantā, spēcīgāki budistu Tibeta un DA Āzija, Amerika bez aizpildes',
       honestyPills: [
@@ -2140,7 +2140,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     1200: {
       title: '1200. g. m.ē. Shēmatiska rekonstrukcija',
       caption:
-        'Ap 1200. g. m.ē. (mongolu laikmeta priekšvakarā) tā pati lielā **islāma** josla: Magriba, Lībija, Ēģipte, Tuvie Austrumi, Irāna un Centrālāzija, al-Andalusa, Indas un sahēlas mala, bez izdomātas jaunas impērijas. Kristietība nedaudz tālāk Baltijā un Skandināvijā; joprojām ne visa Eiropa. Indija hinduistu; budisms un ķīniešu imperiālais slānis Austrumos. Amerika nav kartēta.',
+        'Ap 1200. g. m.ē. (mongolu laikmeta priekšvakarā) tā pati lielā islāma josla: Magriba, Lībija, Ēģipte, Tuvie Austrumi, Irāna un Centrālāzija, al-Andalusa, Indas un sahēlas mala, bez izdomātas jaunas impērijas. Kristietība nedaudz tālāk Baltijā un Skandināvijā; joprojām ne visa Eiropa. Indija hinduistu; budisms un ķīniešu imperiālais slānis Austrumos. Amerika nav kartēta.',
       imageAlt:
         'Shēmatiska reliģiju karte 1200. gadam m.ē.: lielā islāma josla, kristīgā Baltijas un Skandināvijas mala, Amerika bez aizpildes',
       honestyPills: [
@@ -2177,7 +2177,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     1300: {
       title: '1300. g. m.ē. Shēmatiska rekonstrukcija',
       caption:
-        'Ap 1300. g. m.ē. **islāma** josla: mameluku Ēģipte un Sīrija, Magriba un Lībija, Anatolijas mala (agrie osmaņi), Granadas anklāvs Ibērijā, plus Tuvie Austrumi, Arābija, Irāna un Centrālāzija un Deli mala. Kristīgā Eiropa gandrīz vienlaidus rietumos un centrā; Balkāni kristīgi. Indija hinduistu; budistu koridori un ķīniešu slānis Austrumos. Amerikā, vietējās tradīcijas: augošā Mezoamerika (acteki) un Andi, plus citas indīgēnās zonas.',
+        'Ap 1300. g. m.ē. islāma josla: mameluku Ēģipte un Sīrija, Magriba un Lībija, Anatolijas mala (agrie osmaņi), Granadas anklāvs Ibērijā, plus Tuvie Austrumi, Arābija, Irāna un Centrālāzija un Deli mala. Kristīgā Eiropa gandrīz vienlaidus rietumos un centrā; Balkāni kristīgi. Indija hinduistu; budistu koridori un ķīniešu slānis Austrumos. Amerikā, vietējās tradīcijas: augošā Mezoamerika (acteki) un Andi, plus citas indīgēnās zonas.',
       imageAlt:
         'Shēmatiska reliģiju karte 1300. gadam m.ē.: mameluku islāma josla, Anatolijas mala, Granadas anklāvs, Amerika: vietējās tradīcijas',
       honestyPills: packCHonesty.lv,
@@ -2209,7 +2209,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     1400: {
       title: '1400. g. m.ē. Shēmatiska rekonstrukcija',
       caption:
-        'Līdz 1400. g. m.ē. **islāma** josla platāka: mameluku Ēģipte, Sīrija un Levanta, Magriba un Lībija, Timura zona (Centrālāzija / Irāna / Tuvie Austrumi), Anatolija jau pārsvarā islāmiska (osmaņi), Granadas anklāvs vēl vietā. Kristīgā Eiropa pilnāka; Balkāni demogrāfiski joprojām pārsvarā kristīgi. Indija hinduistu; budisms un ķīniešu slānis Austrumos. Amerikā, spēcīgi vietējie kodoli: acteku Mezoamerika un Inku Andi, plus citas indīģēnās zonas.',
+        'Līdz 1400. g. m.ē. islāma josla platāka: mameluku Ēģipte, Sīrija un Levanta, Magriba un Lībija, Timura zona (Centrālāzija / Irāna / Tuvie Austrumi), Anatolija jau pārsvarā islāmiska (osmaņi), Granadas anklāvs vēl vietā. Kristīgā Eiropa pilnāka; Balkāni demogrāfiski joprojām pārsvarā kristīgi. Indija hinduistu; budisms un ķīniešu slānis Austrumos. Amerikā, spēcīgi vietējie kodoli: acteku Mezoamerika un Inku Andi, plus citas indīģēnās zonas.',
       imageAlt:
         'Shēmatiska reliģiju karte 1400. gadam m.ē.: platāka islāma josla, osmaņu Anatolija, Granadas anklāvs, acteku un Inku kodoli',
       honestyPills: packCHonesty.lv,
@@ -2241,7 +2241,7 @@ export const religionPilotCopy: Record<Locale, Record<number, ReligionPilotFrame
     1500: {
       title: '1500. g. m.ē. Shēmatiska rekonstrukcija',
       caption:
-        'Ap 1500. g. m.ē. **Granadas vairs nav**: visa Ibērija kristīga. **Islāma** josla: Magriba, Lībija, Ēģipte, Levanta, Arābija, Irāna un Centrālāzija un Anatolija aptuveni musulmaņu osmaņu (Konstantinopole 1453). Balkāni osmaņu varā, bet iedzīvotāji joprojām pārsvarā kristīgi, bez vienlaidus islāma aizpildes Dienvidaustrumeiropā. Indija hinduistu; budisms un ķīniešu slānis Austrumos. Amerikā: acteku un Inku vietējo tradīciju kodoli; viegla agrā kristīgā koloniālā mala Karību jūrā un Meksikas piekrastē.',
+        'Ap 1500. g. m.ē. Granadas vairs nav: visa Ibērija kristīga. Islāma josla: Magriba, Lībija, Ēģipte, Levanta, Arābija, Irāna un Centrālāzija un Anatolija aptuveni musulmaņu osmaņu (Konstantinopole 1453). Balkāni osmaņu varā, bet iedzīvotāji joprojām pārsvarā kristīgi, bez vienlaidus islāma aizpildes Dienvidaustrumeiropā. Indija hinduistu; budisms un ķīniešu slānis Austrumos. Amerikā: acteku un Inku vietējo tradīciju kodoli; viegla agrā kristīgā koloniālā mala Karību jūrā un Meksikas piekrastē.',
       imageAlt:
         'Shēmatiska reliģiju karte 1500. gadam m.ē.: bez Granadas, osmaņu Anatolija, kristīgie Balkāni, acteku un Inku kodoli, viegla koloniālā mala',
       honestyPills: packCHonesty.lv,

@@ -114,7 +114,7 @@ export const lv: Record<string, MapCopy> = {
       ),
       cite(
         `${eia}: starptautiskie enerģētikas dati, ogļu un koksa rezerves (International energy data: coal and coke reserves)`,
-        'https://www.eia.gov/international/data/world/coal-and-coke/coal-and-coke-reserves',
+        'https://www.eia.gov/international/',
       ),
       cite(
         `${eia}: autortiesības un atkalizmantošana (Copyrights and reuse)`,

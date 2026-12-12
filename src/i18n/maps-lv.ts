@@ -314,16 +314,16 @@ export const lv: Record<string, MapCopy> = {
     ],
     gridSource: cite(
       'Amerikas Savienoto Valstu Enerģētikas informācijas pārvalde, starptautiskie enerģētikas dati',
-      'https://www.eia.gov/international/data/world',
+      'https://www.eia.gov/international/',
     ),
     sources: [
       cite(
         'Amerikas Savienoto Valstu Enerģētikas informācijas pārvalde: starptautiskais pārskats',
-        'https://www.eia.gov/international/overview/world.php',
+        'https://www.eia.gov/international/',
       ),
       cite(
         'Amerikas Savienoto Valstu Enerģētikas informācijas pārvalde: starptautiskie enerģētikas dati (International energy data)',
-        'https://www.eia.gov/international/data/world',
+        'https://www.eia.gov/international/',
       ),
     ],
   },

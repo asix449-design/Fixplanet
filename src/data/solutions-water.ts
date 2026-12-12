@@ -256,7 +256,7 @@ export const waterEncyclopediaMeta: WaterEncyclopediaMeta[] = [
         'World Bank: Reducing water losses',
         'https://www.worldbank.org/en/topic/water/brief/reducing-water-losses',
       ),
-      cite('IWA: Water Loss', 'https://iwa-network.org/projects/water-loss/'),
+      cite('IWA: Water Loss', 'https://www.iwa-network.org/'),
       cite(
         'World Bank: The challenge of reducing non-revenue water',
         'https://documents.worldbank.org/en/publication/documents-reports/documentdetail/297191468176683069/the-challenge-of-reducing-non-revenue-water-nrw-in-developing-countries-how-the-private-sector-can-help-a-look-at-performance-based-service-contracting',

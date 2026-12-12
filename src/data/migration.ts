@@ -110,7 +110,7 @@ export const migrationEntryMeta: MigrationEntryMeta[] = [
       ),
       cite(
         'Guthrie, Quaternary Science Reviews, 2001: origin and cause of the mammoth steppe',
-        'https://doi.org/10.1016/S0277-3791(00)00111-8',
+        'https://doi.org/10.1016/S0277-3791%2800%2900099-8',
       ),
     ],
   },
@@ -154,7 +154,7 @@ export const migrationEntryMeta: MigrationEntryMeta[] = [
       ),
       cite(
         'Hewitt, Nature, 2000: genetic consequences of Quaternary climatic oscillations',
-        'https://doi.org/10.1038/35015746',
+        'https://doi.org/10.1038/35016000',
       ),
       cite(
         'Sommer & Zachos, Journal of Biogeography, 2009: red deer and roe deer: LGM southern restriction, GI-1 / Bølling-Allerød push into Central Europe, northern lowlands in the early Holocene',
@@ -248,11 +248,11 @@ export const migrationEntryMeta: MigrationEntryMeta[] = [
       ),
       cite(
         'BirdLife International: migratory birds and flyways',
-        'https://www.birdlife.org/projects/migratory-birds-and-flyways/',
+        'https://www.birdlife.org/flyways/',
       ),
       cite(
         'CAFF / Arctic Council: Arctic Biodiversity Assessment, migratory birds',
-        'https://www.caff.is/assessment-series/arctic-biodiversity-assessment',
+        'https://www.arcticbiodiversity.is/',
       ),
       cite(
         'CMS: Convention on the Conservation of Migratory Species of Wild Animals',
