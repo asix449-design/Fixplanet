@@ -119,16 +119,25 @@ export const page: MigrationPage = {
       cards: {
         'human-odyssey': {
           title: 'Karte „Cilvēces odiseja”',
+          imageAlt:
+            'Omo Kibišas galvaskausa kopija, agrīnā Homo sapiens no Etiopijas, muzeja vitrīnā',
+          imageChange: 'Apgriezts.',
           hook:
             'Kalifornijas Zinātņu akadēmijas interaktīvs: arheoloģisks, ģenētisks un klimata ieskicējums Homo sapiens izplatībai no Āfrikas, ar klimata laika skalu. Akadēmijas galddatora karte; viņi atzīmē, ka tā nav veidota tālruņiem.',
         },
         'early-fossils': {
           title: 'Agrīnās Homo sapiens fosiliju vietas',
+          imageAlt:
+            'Skhul 5 galvaskausa atlējums, agrīns mūsdienu cilvēks, skats no priekšpuses',
+          imageChange: 'Apgriezts; melnais fons paplašināts.',
           hook:
             'Globāli agrīno atradumu punkti pēc Vikipēdijas.',
         },
         'hominid-evolution': {
           title: 'Hominīdu evolūcijas kartes (~7 miljoni gadu)',
+          imageAlt:
+            'Lūsijas skeleta modelis, Australopithecus afarensis, muzeja vitrīnā',
+          imageChange: 'Apgriezts.',
           hook:
             '„Cilvēka evolūcijas atlants”: trīs laikmetu kartes: australopitēki, Homo erectus un Homo sapiens: ar atlanta paša periodu etiķetēm.',
         },

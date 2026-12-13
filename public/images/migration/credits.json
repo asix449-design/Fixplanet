@@ -70,5 +70,29 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hunnic_cauldron_(2023-03-07)_02.jpg",
     "artist": "Vyacheslav Kirillin: museum copy (2006) of a Hunnic cauldron type, Kazan Kremlin",
     "license": "CC BY-SA 4.0"
+  },
+  {
+    "slug": "human-odyssey-card",
+    "file": "human-odyssey.webp",
+    "commonsTitle": "Omo Kibish - MCN 4152.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Omo_Kibish_-_MCN_4152.jpg",
+    "artist": "GuillaumeG / Wikimedia Commons",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "slug": "early-fossils-card",
+    "file": "early-fossils.webp",
+    "commonsTitle": "Skhul 5 cast, norma frontalis.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skhul_5_cast,_norma_frontalis.jpg",
+    "artist": "Rama / Wikimedia Commons",
+    "license": "CC BY-SA 3.0 FR"
+  },
+  {
+    "slug": "hominid-evolution-card",
+    "file": "hominid-evolution.webp",
+    "commonsTitle": "Lucy (30826226995).jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lucy_(30826226995).jpg",
+    "artist": "Erik Drost / Wikimedia Commons",
+    "license": "CC BY 2.0"
   }
 ]
