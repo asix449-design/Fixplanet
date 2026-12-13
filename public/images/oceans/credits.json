@@ -255,5 +255,14 @@
     "license": "Fix Planet schematic",
     "kind": "schematic",
     "note": "Share of assessed marine stocks classified as overfished. Not fishing gear and not an agency logo."
+  },
+  {
+    "file": "marine-protected-areas-preview.webp",
+    "title": "Reef fish at 90 m off Kure Atoll, Papahānaumokuākea Marine National Monument",
+    "source": "Richard L. Pyle, frame from a video taken on 17 September 2015, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:100%25_reef-fish_Endemism_at_90_m_off_Kure_Atoll.jpg",
+    "license": "Public domain, Creative Commons Zero 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/)",
+    "kind": "hosted-original",
+    "note": "Illustrative photograph. Scaled from 3840 by 2160 to 1200 by 675 pixels and saved as WebP. Carries no data from the article."
   }
 ]

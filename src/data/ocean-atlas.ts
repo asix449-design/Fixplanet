@@ -11,6 +11,7 @@ export const oceanAtlasCoreSlugs = [
   'ocean-heat-content',
   'coral-reefs',
   'marine-fisheries',
+  'marine-protected-areas',
 ] as const;
 
 export const oceanAtlasSlugs = [
@@ -347,6 +348,45 @@ export const oceanAtlasMeta: OceanAtlasMeta[] = [
       cite(
         'FAO FishStat data (optional secondary)',
         'https://www.fao.org/fishery/en/fishstat/data',
+      ),
+    ],
+  },
+  {
+    slug: 'marine-protected-areas',
+    preview: 'marine-protected-areas-preview.webp',
+    plate: '16x9',
+    sourceOrg: 'UNEP-WCMC / Protected Planet',
+    sourceLabel: 'Protected Planet',
+    sourceUrl: 'https://www.protectedplanet.net/en/thematic-areas/marine-protected-areas',
+    usesCoastline: false,
+    sources: [
+      cite(
+        'Protected Planet: Marine Protected and Conserved Areas',
+        'https://www.protectedplanet.net/en/thematic-areas/marine-protected-areas',
+      ),
+      cite(
+        'Protected Planet: global protected area and OECM statistics (updated December 2026)',
+        'https://www.protectedplanet.net/en',
+      ),
+      cite(
+        'Protected Planet: Calculating protected area and OECM coverage',
+        'https://www.protectedplanet.net/en/resources/calculating-protected-area-coverage',
+      ),
+      cite(
+        'UNEP-WCMC and IUCN: Protected Planet Report 2024 (digital report)',
+        'https://digitalreport.protectedplanet.net/',
+      ),
+      cite(
+        'UNEP: World must act faster to protect 30% of the planet by 2030 (press release)',
+        'https://www.unep.org/en/news-and-stories/press-release/world-must-act-faster-protect-30-planet-2030',
+      ),
+      cite(
+        'Convention on Biological Diversity: Kunming-Montreal Global Biodiversity Framework, Target 3',
+        'https://www.cbd.int/gbf/targets/3',
+      ),
+      cite(
+        'United Nations: BBNJ Agreement (Agreement on Marine Biological Diversity of Areas beyond National Jurisdiction)',
+        'https://www.un.org/bbnjagreement/en',
       ),
     ],
   },
