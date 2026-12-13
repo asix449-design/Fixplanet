@@ -9,7 +9,7 @@
         "en": "Photo: GlacierNPS, public domain",
         "ru": "Фото: Служба национальных парков США (GlacierNPS), общественное достояние",
         "pl": "Zdjęcie: GlacierNPS, domena publiczna",
-        "lv": "Foto: GlacierNPS, publiskais īpašums"
+        "lv": "Foto: GlacierNPS, publiskais domēns"
       },
       "licenceHref": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NPS",
       "filePage": "https://commons.wikimedia.org/wiki/File:Bald_Eagle_(51859038267).jpg"
@@ -86,17 +86,23 @@
     "red-deer": {
       "png": "/images/wildlife/size-scale/red-deer.png",
       "webp": "/images/wildlife/size-scale/red-deer.webp",
-      "pxW": 1028,
-      "pxH": 833,
+      "pxW": 802,
+      "pxH": 850,
       "credits": {
-        "en": "Photo: Gareth James, CC BY-SA 2.0",
-        "ru": "Фото: Гарет Джеймс (Gareth James), лицензия «Атрибуция, на тех же условиях» 2.0 (CC BY-SA 2.0)",
-        "pl": "Zdjęcie: Gareth James, licencja Uznanie autorstwa na tych samych warunkach 2.0 (CC BY-SA 2.0)",
-        "lv": "Foto: Gareth James, licence «Ar autora norādi, tādos pašos noteikumos» 2.0 (CC BY-SA 2.0)"
+        "en": "Photo: Lubor Ferenc, CC BY-SA 4.0",
+        "ru": "Фото: Лубор Ференц (Lubor Ferenc), лицензия «Атрибуция, на тех же условиях» 4.0 (CC BY-SA 4.0)",
+        "pl": "Zdjęcie: Lubor Ferenc, licencja Uznanie autorstwa na tych samych warunkach 4.0 (CC BY-SA 4.0)",
+        "lv": "Foto: Lubor Ferenc, licence «Ar autora norādi, tādos pašos noteikumos» 4.0 (CC BY-SA 4.0)"
       },
-      "licenceHref": "https://creativecommons.org/licenses/by-sa/2.0",
-      "filePage": "https://commons.wikimedia.org/wiki/File:Red_deer_stag_in_Margam_Park_-_geograph.org.uk_-_3793422.jpg",
-      "changed": true
+      "licenceHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Obora_Hory_%C3%BAnor_2020_(12).jpg",
+      "changed": true,
+      "changes": {
+        "en": "Background removed, image scaled",
+        "ru": "Фон удалён, изображение уменьшено",
+        "pl": "Usunięto tło, zmniejszono obraz",
+        "lv": "Fons noņemts, attēls samazināts"
+      }
     },
     "brown-bear": {
       "png": "/images/wildlife/size-scale/brown-bear.png",
@@ -121,22 +127,23 @@
     "lion": {
       "png": "/images/wildlife/size-scale/lion.png",
       "webp": "/images/wildlife/size-scale/lion.webp",
-      "pxW": 1498,
-      "pxH": 680,
+      "pxW": 1200,
+      "pxH": 702,
       "credits": {
-        "en": "Photo: flightlog, CC BY 2.0",
-        "ru": "Фото: Флайтлог (flightlog), лицензия «Атрибуция» 2.0 (CC BY 2.0)",
-        "pl": "Zdjęcie: flightlog, licencja Uznanie autorstwa 2.0 (CC BY 2.0)",
-        "lv": "Foto: flightlog, licence «Ar autora norādi» 2.0 (CC BY 2.0)"
+        "en": "Photo: Bernard DUPONT, CC BY-SA 2.0",
+        "ru": "Фото: Бернар Дюпон (Bernard DUPONT), лицензия «Атрибуция, на тех же условиях» 2.0 (CC BY-SA 2.0)",
+        "pl": "Zdjęcie: Bernard DUPONT, licencja Uznanie autorstwa na tych samych warunkach 2.0 (CC BY-SA 2.0)",
+        "lv": "Foto: Bernard DUPONT, licence «Ar autora norādi, tādos pašos noteikumos» 2.0 (CC BY-SA 2.0)"
       },
-      "licenceHref": "https://creativecommons.org/licenses/by/2.0",
+      "licenceHref": "https://creativecommons.org/licenses/by-sa/2.0",
       "changes": {
-        "en": "Background removed from the original photo.",
-        "ru": "Фон удалён с оригинального фото.",
-        "pl": "Tło usunięto z oryginalnego zdjęcia.",
-        "lv": "Fons noņemts no oriģinālās fotogrāfijas."
+        "en": "Background removed, image scaled",
+        "ru": "Фон удалён, изображение уменьшено",
+        "pl": "Usunięto tło, zmniejszono obraz",
+        "lv": "Fons noņemts, attēls samazināts"
       },
-      "filePage": "https://commons.wikimedia.org/wiki/File:Lions_of_Masai_Mara_17.jpg"
+      "filePage": "https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_(30941994012).jpg",
+      "changed": true
     },
     "american-bison": {
       "png": "/images/wildlife/size-scale/american-bison.png",
@@ -147,7 +154,7 @@
         "en": "Photo: Graham Morazán, CC0 1.0",
         "ru": "Фото: Грэм Моразан (Graham Morazán), общественное достояние (CC0 1.0)",
         "pl": "Zdjęcie: Graham Morazán, domena publiczna (CC0 1.0)",
-        "lv": "Foto: Graham Morazán, publiskais īpašums (CC0 1.0)"
+        "lv": "Foto: Graham Morazán, publiskais domēns (CC0 1.0)"
       },
       "licenceHref": "https://creativecommons.org/publicdomain/zero/1.0/",
       "filePage": "https://commons.wikimedia.org/wiki/File:American_Bison_In_Yellowstone_National_Park.jpg"
@@ -155,28 +162,44 @@
     "european-bison": {
       "png": "/images/wildlife/size-scale/european-bison.png",
       "webp": "/images/wildlife/size-scale/european-bison.webp",
-      "pxW": 756,
-      "pxH": 486,
+      "pxW": 800,
+      "pxH": 507,
       "credits": {
-        "en": "Fix Planet illustration",
-        "ru": "Иллюстрация Fix Planet",
-        "pl": "Ilustracja Fix Planet",
-        "lv": "Fix Planet ilustrācija"
+        "en": "Photo: Charles J. Sharp, CC BY-SA 4.0",
+        "ru": "Фото: Чарльз Дж. Шарп (Charles J. Sharp), лицензия «Атрибуция, на тех же условиях» 4.0 (CC BY-SA 4.0)",
+        "pl": "Zdjęcie: Charles J. Sharp, licencja Uznanie autorstwa na tych samych warunkach 4.0 (CC BY-SA 4.0)",
+        "lv": "Foto: Charles J. Sharp, licence «Ar autora norādi, tādos pašos noteikumos» 4.0 (CC BY-SA 4.0)"
       },
-      "licenceHref": ""
+      "licenceHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "filePage": "https://commons.wikimedia.org/wiki/File:European_bison_(Bison_bonasus)_male_Bia%C5%82owieza.jpg",
+      "changed": true,
+      "changes": {
+        "en": "Background removed, image scaled",
+        "ru": "Фон удалён, изображение уменьшено",
+        "pl": "Usunięto tło, zmniejszono obraz",
+        "lv": "Fons noņemts, attēls samazināts"
+      }
     },
     "white-rhinoceros": {
       "png": "/images/wildlife/size-scale/white-rhinoceros.png",
       "webp": "/images/wildlife/size-scale/white-rhinoceros.webp",
-      "pxW": 1076,
-      "pxH": 453,
+      "pxW": 850,
+      "pxH": 482,
       "credits": {
-        "en": "Fix Planet illustration",
-        "ru": "Иллюстрация Fix Planet",
-        "pl": "Ilustracja Fix Planet",
-        "lv": "Fix Planet ilustrācija"
+        "en": "Photo: Joselodos, CC0 1.0",
+        "ru": "Фото: Джоселодос (Joselodos), общественное достояние (CC0 1.0)",
+        "pl": "Zdjęcie: Joselodos, domena publiczna (CC0 1.0)",
+        "lv": "Foto: Joselodos, publiskais domēns (CC0 1.0)"
       },
-      "licenceHref": ""
+      "licenceHref": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "filePage": "https://commons.wikimedia.org/wiki/File:White_rhino_posing_in_profile.jpg",
+      "changed": true,
+      "changes": {
+        "en": "Background removed, image scaled",
+        "ru": "Фон удалён, изображение уменьшено",
+        "pl": "Usunięto tło, zmniejszono obraz",
+        "lv": "Fons noņemts, attēls samazināts"
+      }
     },
     "african-savanna-elephant": {
       "png": "/images/wildlife/size-scale/african-savanna-elephant.png",
@@ -187,7 +210,7 @@
         "en": "Photo: Hobbyfotowiki, CC0 1.0",
         "ru": "Фото: Хоббифотовики (Hobbyfotowiki), общественное достояние (CC0 1.0)",
         "pl": "Zdjęcie: Hobbyfotowiki, domena publiczna (CC0 1.0)",
-        "lv": "Foto: Hobbyfotowiki, publiskais īpašums (CC0 1.0)"
+        "lv": "Foto: Hobbyfotowiki, publiskais domēns (CC0 1.0)"
       },
       "licenceHref": "https://creativecommons.org/publicdomain/zero/1.0/",
       "filePage": "https://commons.wikimedia.org/wiki/File:African_bush_elephant_(Loxodonta_africana),_Masai_Mara.jpg"
