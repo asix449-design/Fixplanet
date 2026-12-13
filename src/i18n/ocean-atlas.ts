@@ -121,6 +121,47 @@ const en: Record<OceanAtlasSlug, OceanAtlasCopy> = {
     howToRead:
       'FAO’s stock-status shares cover assessed marine stocks only. SOFIA defines the categories and the year each figure refers to, so check the current report for the latest figures. Catch statistics from FishStat are useful context, but they measure something different from the overfished share.',
   },
+  'marine-protected-areas': {
+    "title": "Marine protected areas",
+    "meta": "Share of the ocean protected, December 2026 update",
+    "blurb": "How much of the global ocean lies inside marine protected areas and other area-based conservation measures. The December 2026 update of Protected Planet puts the total at 10.01 percent of the ocean, against a target of 30 percent by 2030.",
+    "what": "Protected Planet is the global source of statistics on protected areas and other effective area-based conservation measures, and it is updated monthly with submissions from governments, non-governmental organisations, landowners and communities. The coverage figures are calculated from the World Database on Protected and Conserved Areas by the United Nations Environment Programme World Conservation Monitoring Centre. In its December 2026 update, Protected Planet lists 17,439 marine protected areas, which cover 9.73 percent of the ocean, and 268 marine areas under other effective area-based conservation measures, which cover a further 0.28 percent. Together they cover 10.01 percent of the ocean, an area of 36,332,684 km².",
+    "why": "In December 2022 the Parties to the Convention on Biological Diversity agreed Target 3 of the Kunming-Montreal Global Biodiversity Framework: by 2030, at least 30 percent of coastal and marine areas are to be effectively conserved and managed through protected areas and other effective area-based conservation measures. For the marine realm the earlier target was 10 percent. The Protected Planet Report 2024, by the United Nations Environment Programme World Conservation Monitoring Centre and the International Union for Conservation of Nature, found 8.44 percent of marine and coastal areas covered and calculated that a further 21.56 percent, or 78.26 million km², would be needed to reach 30 percent. It also names 31 countries and territories with more than 30 percent coverage at sea. The United Nations Environment Programme says that protected and conserved areas play a critical role in halting and reversing biodiversity loss.",
+    "howToRead": "The photograph illustrates a marine habitat and carries no data, so the numbers are in the text. Each percentage is a share of the area of the ocean. Protected Planet counts protected areas and other effective area-based conservation measures separately, and it removes overlaps so that an area under several designations is counted once. The ocean is reported in two parts. National waters reach the edge of the exclusive economic zone, 200 nautical miles from the baseline of the coast, and make up 39 percent of the ocean; 22.85 percent of them lie inside protected areas or other effective area-based conservation measures. Areas beyond national jurisdiction, meaning the high seas and the seabed beyond national waters, make up 61 percent of the ocean, and 1.45 percent of them are covered. The United Nations agreement on marine biodiversity beyond national jurisdiction entered into force on 17 January 2026, and it lets its parties propose marine protected areas there.",
+    "limits": "Coverage measures area and says little about what happens inside it. Protected Planet states that these areas benefit biodiversity only if they are well governed and managed. Using a method called the MPA Guide, the Protected Planet Report 2024 found that 5.7 percent of the ocean lies in marine protected areas that are implemented or actively managed, and 2.8 percent in fully or highly protected areas, where no extractive activities or only light ones with a low total impact are allowed. Management effectiveness had been assessed for 1.26 percent of the marine realm. The figures also depend on method. Protected Planet leaves out proposed areas, draws a buffer around areas reported only as points, and calculates against one global base map, so its results can differ slightly from national statistics. Coverage changes from month to month, and the report notes that it rises both with new designations and with the recognition of conservation measures that already existed. The 2024 figure of 8.44 percent and the December 2026 figure of 10.01 percent come from different publications and dates, so they are two separate readings.",
+    "caption": "Reef fish at a depth of 90 metres off Kure Atoll, within Papahānaumokuākea Marine National Monument in the Northwestern Hawaiian Islands, 17 September 2015. Frame from a video.",
+    "credit": "Photo: Richard L. Pyle, frame from a video taken on 17 September 2015, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:100%25_reef-fish_Endemism_at_90_m_off_Kure_Atoll.jpg). Licence: public domain, Creative Commons Zero 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). The image was scaled to 1200 by 675 pixels.",
+    "sources": [
+      {
+        "label": "Protected Planet: Marine Protected and Conserved Areas",
+        "url": "https://www.protectedplanet.net/en/thematic-areas/marine-protected-areas"
+      },
+      {
+        "label": "Protected Planet: global protected area and OECM statistics (updated December 2026)",
+        "url": "https://www.protectedplanet.net/en"
+      },
+      {
+        "label": "Protected Planet: Calculating protected area and OECM coverage",
+        "url": "https://www.protectedplanet.net/en/resources/calculating-protected-area-coverage"
+      },
+      {
+        "label": "UNEP-WCMC and IUCN: Protected Planet Report 2024 (digital report)",
+        "url": "https://digitalreport.protectedplanet.net/"
+      },
+      {
+        "label": "UNEP: World must act faster to protect 30% of the planet by 2030 (press release)",
+        "url": "https://www.unep.org/en/news-and-stories/press-release/world-must-act-faster-protect-30-planet-2030"
+      },
+      {
+        "label": "Convention on Biological Diversity: Kunming-Montreal Global Biodiversity Framework, Target 3",
+        "url": "https://www.cbd.int/gbf/targets/3"
+      },
+      {
+        "label": "United Nations: BBNJ Agreement (Agreement on Marine Biological Diversity of Areas beyond National Jurisdiction)",
+        "url": "https://www.un.org/bbnjagreement/en"
+      }
+    ]
+  },
   ...oceanBlueCopy.en,
 };
 
@@ -188,6 +229,47 @@ const ru: Record<OceanAtlasSlug, OceanAtlasCopy> = {
     detailShort:
       'Доклад ФАО «Состояние мирового рыболовства и аквакультуры» (SOFIA): главная глобальная оценка рыболовства и аквакультуры. 35,5 процента оценённых морских промысловых запасов классифицированы как переловленные (обзор ФАО 2025; состояние на 2021). Доклады доступны на сайте ФАО и в репозитории Open Knowledge, а база FishStat дополняет их статистикой уловов. Избирательные орудия лова и морские охраняемые районы: это способы решения проблемы, а данные ФАО показывают состояние самих запасов.',
   },
+  'marine-protected-areas': {
+    "title": "Морские охраняемые районы",
+    "meta": "Доля океана под охраной, обновление за декабрь 2026 года",
+    "blurb": "Какая часть Мирового океана входит в морские охраняемые районы и другие территориальные меры охраны. По обновлению Protected Planet за декабрь 2026 года, под охраной находится 10,01 процента океана при цели в 30 процентов к 2030 году.",
+    "what": "Protected Planet это мировой источник статистики об охраняемых районах и других эффективных территориальных мерах охраны; сайт обновляется ежемесячно по данным правительств, неправительственных организаций, землевладельцев и сообществ. Показатели охвата рассчитывает по Всемирной базе данных об охраняемых и сохраняемых территориях Всемирный центр мониторинга охраны природы Программы Организации Объединённых Наций по окружающей среде. В обновлении за декабрь 2026 года Protected Planet указывает 17 439 морских охраняемых районов, которые занимают 9,73 процента океана, и 268 морских районов под другими эффективными территориальными мерами охраны, которые занимают ещё 0,28 процента. Вместе они занимают 10,01 процента океана, то есть 36 332 684 км².",
+    "why": "В декабре 2022 года стороны Конвенции о биологическом разнообразии приняли задачу 3 Куньминско-Монреальской глобальной рамочной программы по биоразнообразию: к 2030 году не менее 30 процентов прибрежных и морских районов должны эффективно сохраняться и управляться через охраняемые районы и другие эффективные территориальные меры охраны. Прежняя цель для моря составляла 10 процентов. Доклад Protected Planet Report 2024 года, подготовленный Всемирным центром мониторинга охраны природы Программы Организации Объединённых Наций по окружающей среде и Международным союзом охраны природы, насчитал 8,44 процента морских и прибрежных районов под охраной и подсчитал, что для достижения 30 процентов нужно ещё 21,56 процента, то есть 78,26 миллиона км². В докладе также названы 31 страна и территория, где охват в море превышает 30 процентов. Программа Организации Объединённых Наций по окружающей среде пишет, что охраняемые и сохраняемые районы играют ключевую роль в том, чтобы остановить и обратить вспять утрату биоразнообразия.",
+    "howToRead": "Фотография иллюстрирует морскую среду обитания и не содержит данных, поэтому числа приведены в тексте. Каждый процент означает долю площади океана. Protected Planet считает охраняемые районы и другие эффективные территориальные меры охраны отдельно и убирает наложения, чтобы территория с несколькими статусами учитывалась один раз. Океан показан в двух частях. Национальные воды доходят до границы исключительной экономической зоны, в 200 морских милях от исходной линии побережья, и составляют 39 процентов океана; 22,85 процента из них находятся в охраняемых районах или под другими эффективными территориальными мерами охраны. Районы за пределами национальной юрисдикции, то есть открытое море и морское дно за пределами национальных вод, составляют 61 процент океана, и охвачен 1,45 процента из них. Соглашение Организации Объединённых Наций о морском биологическом разнообразии за пределами национальной юрисдикции вступило в силу 17 января 2026 года и позволяет его сторонам предлагать там морские охраняемые районы.",
+    "limits": "Охват измеряет площадь и мало говорит о том, что происходит внутри. Protected Planet указывает, что такие районы приносят пользу биоразнообразию только при хорошем управлении. По методу под названием MPA Guide доклад Protected Planet Report 2024 года установил, что 5,7 процента океана находится в морских охраняемых районах, где управление введено в действие или ведётся активно, а 2,8 процента в полностью или в высокой степени охраняемых районах, где добыча ресурсов запрещена или разрешена лишь лёгкая, с малым суммарным воздействием. Эффективность управления была оценена для 1,26 процента морской зоны. Цифры зависят и от метода. Protected Planet не учитывает предложенные районы, строит буфер вокруг районов, заданных только точками, и считает по одной общей мировой основе, поэтому результаты могут немного отличаться от национальной статистики. Охват меняется от месяца к месяцу, и в докладе отмечено, что он растёт как из-за новых решений о создании районов, так и из-за признания мер охраны, существовавших раньше. Показатель 8,44 процента за 2024 год и показатель 10,01 процента за декабрь 2026 года взяты из разных публикаций и относятся к разным датам, поэтому это два отдельных замера.",
+    "caption": "Рифовые рыбы на глубине 90 метров у атолла Куре, в пределах морского национального памятника Papahānaumokuākea на Северо-Западных Гавайских островах, 17 сентября 2015 года. Кадр из видео.",
+    "credit": "Фото: Richard L. Pyle, кадр из видео, снятого 17 сентября 2015 года, через Wikimedia Commons (https://commons.wikimedia.org/wiki/File:100%25_reef-fish_Endemism_at_90_m_off_Kure_Atoll.jpg). Лицензия: Общественное достояние, Creative Commons Zero 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Изображение уменьшено до 1200 на 675 пикселей.",
+    "sources": [
+      {
+        "label": "Protected Planet: морские охраняемые и сохраняемые районы",
+        "url": "https://www.protectedplanet.net/en/thematic-areas/marine-protected-areas"
+      },
+      {
+        "label": "Protected Planet: мировая статистика по охраняемым районам и другим эффективным территориальным мерам охраны, обновление за декабрь 2026 года",
+        "url": "https://www.protectedplanet.net/en"
+      },
+      {
+        "label": "Protected Planet: как рассчитывается охват охраняемыми районами и другими эффективными территориальными мерами охраны",
+        "url": "https://www.protectedplanet.net/en/resources/calculating-protected-area-coverage"
+      },
+      {
+        "label": "Всемирный центр мониторинга охраны природы Программы Организации Объединённых Наций по окружающей среде и Международный союз охраны природы: доклад Protected Planet Report 2024",
+        "url": "https://digitalreport.protectedplanet.net/"
+      },
+      {
+        "label": "Программа Организации Объединённых Наций по окружающей среде: мир должен действовать быстрее, чтобы защитить 30 процентов планеты к 2030 году (пресс-релиз)",
+        "url": "https://www.unep.org/en/news-and-stories/press-release/world-must-act-faster-protect-30-planet-2030"
+      },
+      {
+        "label": "Секретариат Конвенции о биологическом разнообразии: Куньминско-Монреальская глобальная рамочная программа по биоразнообразию, задача 3",
+        "url": "https://www.cbd.int/gbf/targets/3"
+      },
+      {
+        "label": "Организация Объединённых Наций: Соглашение о морском биологическом разнообразии за пределами национальной юрисдикции",
+        "url": "https://www.un.org/bbnjagreement/en"
+      }
+    ]
+  },
   ...oceanBlueCopy.ru,
 };
 
@@ -253,6 +335,47 @@ const pl: Record<OceanAtlasSlug, OceanAtlasCopy> = {
     blurb: 'Jak radzą sobie oceniane stada ryb morskich: według globalnych danych FAO o stanie stad.',
     detailShort:
       'Raport FAO The State of World Fisheries and Aquaculture (SOFIA) to najważniejsza globalna ocena rybołówstwa i akwakultury. 35,5 procent ocenionych stad rybołówstwa morskiego sklasyfikowano jako przełowione (przegląd FAO 2025; stan 2021). Raporty są dostępne na stronie FAO i w repozytorium Open Knowledge, a baza FishStat uzupełnia je statystykami połowów. Selektywne narzędzia połowowe i morskie obszary chronione to sposoby rozwiązywania problemu, a dane FAO pokazują stan samych stad.',
+  },
+  'marine-protected-areas': {
+    "title": "Morskie obszary chronione",
+    "meta": "Udział oceanu pod ochroną, aktualizacja z grudnia 2026 roku",
+    "blurb": "Jaka część Oceanu Światowego leży w morskich obszarach chronionych i innych obszarowych środkach ochrony. Według grudniowej aktualizacji Protected Planet z 2026 roku pod ochroną jest 10,01 procent oceanu, przy celu 30 procent do 2030 roku.",
+    "what": "Protected Planet to światowe źródło statystyk o obszarach chronionych i innych skutecznych obszarowych środkach ochrony; serwis jest aktualizowany co miesiąc na podstawie zgłoszeń rządów, organizacji pozarządowych, właścicieli ziemi i społeczności. Wskaźniki pokrycia oblicza na podstawie Światowej Bazy Danych o Obszarach Chronionych i Objętych Ochroną Światowe Centrum Monitorowania Ochrony Przyrody Programu Narodów Zjednoczonych do spraw Środowiska. W grudniowej aktualizacji z 2026 roku Protected Planet wymienia 17 439 morskich obszarów chronionych, które obejmują 9,73 procent oceanu, oraz 268 obszarów morskich objętych innymi skutecznymi obszarowymi środkami ochrony, które obejmują dodatkowe 0,28 procent. Razem obejmują 10,01 procent oceanu, czyli 36 332 684 km².",
+    "why": "W grudniu 2022 roku strony Konwencji o różnorodności biologicznej przyjęły cel 3 Kunmingsko-Montrealskich Globalnych Ram Różnorodności Biologicznej: do 2030 roku co najmniej 30 procent obszarów przybrzeżnych i morskich ma być skutecznie chronione i zarządzane przez obszary chronione oraz inne skuteczne obszarowe środki ochrony. Wcześniejszy cel dla mórz wynosił 10 procent. Raport Protected Planet Report 2024, przygotowany przez Światowe Centrum Monitorowania Ochrony Przyrody Programu Narodów Zjednoczonych do spraw Środowiska i Międzynarodową Unię Ochrony Przyrody, wykazał pokrycie 8,44 procent obszarów morskich i przybrzeżnych i obliczył, że do osiągnięcia 30 procent potrzeba jeszcze 21,56 procent, czyli 78,26 miliona km². Raport wymienia też 31 państw i terytoriów, w których pokrycie na morzu przekracza 30 procent. Program Narodów Zjednoczonych do spraw Środowiska pisze, że obszary chronione i zachowywane odgrywają kluczową rolę w powstrzymaniu i odwróceniu utraty różnorodności biologicznej.",
+    "howToRead": "Fotografia ilustruje środowisko morskie i nie zawiera danych, dlatego liczby podano w tekście. Każdy procent oznacza udział w powierzchni oceanu. Protected Planet liczy osobno obszary chronione i inne skuteczne obszarowe środki ochrony oraz usuwa nakładanie się, aby obszar o kilku statusach był liczony raz. Ocean jest pokazany w dwóch częściach. Wody krajowe sięgają granicy wyłącznej strefy ekonomicznej, 200 mil morskich od linii podstawowej wybrzeża, i stanowią 39 procent oceanu; 22,85 procent z nich leży w obszarach chronionych lub objętych innymi skutecznymi obszarowymi środkami ochrony. Obszary poza jurysdykcją krajową, czyli morze otwarte i dno morskie poza wodami krajowymi, stanowią 61 procent oceanu, a objęte jest 1,45 procent z nich. Porozumienie Organizacji Narodów Zjednoczonych o morskiej różnorodności biologicznej poza jurysdykcją krajową weszło w życie 17 stycznia 2026 roku i pozwala jego stronom proponować tam morskie obszary chronione.",
+    "limits": "Pokrycie mierzy powierzchnię i niewiele mówi o tym, co dzieje się wewnątrz. Protected Planet wskazuje, że takie obszary przynoszą korzyść różnorodności biologicznej tylko wtedy, gdy są dobrze zarządzane. Według metody o nazwie MPA Guide raport Protected Planet Report 2024 ustalił, że 5,7 procent oceanu leży w morskich obszarach chronionych, w których zarządzanie jest wdrożone lub aktywnie prowadzone, a 2,8 procent w obszarach w pełni lub w wysokim stopniu chronionych, gdzie eksploatacja zasobów jest zakazana albo dozwolona tylko lekka, o małym łącznym oddziaływaniu. Skuteczność zarządzania oceniono dla 1,26 procent strefy morskiej. Liczby zależą też od metody. Protected Planet pomija obszary proponowane, tworzy bufor wokół obszarów zgłoszonych tylko jako punkty i liczy na jednej globalnej mapie bazowej, więc wyniki mogą się nieznacznie różnić od statystyk krajowych. Pokrycie zmienia się z miesiąca na miesiąc, a raport zauważa, że rośnie zarówno przez nowe ustanowienia, jak i przez uznanie środków ochrony istniejących wcześniej. Wartość 8,44 procent z 2024 roku i wartość 10,01 procent z grudnia 2026 roku pochodzą z różnych publikacji i dat, więc są dwoma osobnymi odczytami.",
+    "caption": "Ryby rafowe na głębokości 90 metrów u atolu Kure, w obrębie narodowego pomnika morskiego Papahānaumokuākea na Północno-Zachodnich Wyspach Hawajskich, 17 września 2015 roku. Kadr z filmu.",
+    "credit": "Zdjęcie: Richard L. Pyle, kadr z filmu nakręconego 17 września 2015 roku, za pośrednictwem Wikimedia Commons (https://commons.wikimedia.org/wiki/File:100%25_reef-fish_Endemism_at_90_m_off_Kure_Atoll.jpg). Licencja: Domena publiczna, Creative Commons Zero 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Obraz przeskalowano do 1200 na 675 pikseli.",
+    "sources": [
+      {
+        "label": "Protected Planet: morskie obszary chronione i zachowywane",
+        "url": "https://www.protectedplanet.net/en/thematic-areas/marine-protected-areas"
+      },
+      {
+        "label": "Protected Planet: światowe statystyki obszarów chronionych i innych skutecznych obszarowych środków ochrony, aktualizacja z grudnia 2026 roku",
+        "url": "https://www.protectedplanet.net/en"
+      },
+      {
+        "label": "Protected Planet: jak oblicza się pokrycie obszarami chronionymi i innymi skutecznymi obszarowymi środkami ochrony",
+        "url": "https://www.protectedplanet.net/en/resources/calculating-protected-area-coverage"
+      },
+      {
+        "label": "Światowe Centrum Monitorowania Ochrony Przyrody Programu Narodów Zjednoczonych do spraw Środowiska i Międzynarodowa Unia Ochrony Przyrody: raport Protected Planet Report 2024",
+        "url": "https://digitalreport.protectedplanet.net/"
+      },
+      {
+        "label": "Program Narodów Zjednoczonych do spraw Środowiska: świat musi działać szybciej, by chronić 30 procent planety do 2030 roku (komunikat prasowy)",
+        "url": "https://www.unep.org/en/news-and-stories/press-release/world-must-act-faster-protect-30-planet-2030"
+      },
+      {
+        "label": "Sekretariat Konwencji o różnorodności biologicznej: Kunmingsko-Montrealskie Globalne Ramy Różnorodności Biologicznej, cel 3",
+        "url": "https://www.cbd.int/gbf/targets/3"
+      },
+      {
+        "label": "Organizacja Narodów Zjednoczonych: Porozumienie o morskiej różnorodności biologicznej poza jurysdykcją krajową",
+        "url": "https://www.un.org/bbnjagreement/en"
+      }
+    ]
   },
   ...oceanBlueCopy.pl,
 };
@@ -320,6 +443,47 @@ const lv: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       'Kā klājas novērtētajiem jūras zivju krājumiem: pēc FAO globālajiem datiem par krājumu stāvokli.',
     detailShort:
       'FAO ziņojums The State of World Fisheries and Aquaculture (SOFIA) ir galvenais globālais zvejniecības un akvakultūras novērtējums. 35,5 procenti vērtēto jūras zvejas krājumu klasificēti kā pārzvejoti (FAO 2025. gada pārskats; stāvoklis 2021). Ziņojumi pieejami FAO tīmekļvietnē un krātuvē Open Knowledge, bet datubāze FishStat tos papildina ar nozvejas statistiku. Selektīvi zvejas rīki un jūras aizsargājamās teritorijas ir problēmas risināšanas veidi, bet FAO dati parāda pašu krājumu stāvokli.',
+  },
+  'marine-protected-areas': {
+    "title": "Jūras aizsargājamās teritorijas",
+    "meta": "Okeāna aizsargātā daļa, 2026. gada decembra atjauninājums",
+    "blurb": "Cik liela Pasaules okeāna daļa atrodas jūras aizsargājamās teritorijās un citos teritoriālos saglabāšanas pasākumos. Pēc Protected Planet 2026. gada decembra atjauninājuma aizsargāti ir 10,01 procents okeāna, ar mērķi 30 procenti līdz 2030. gadam.",
+    "what": "Protected Planet ir pasaules avots statistikai par aizsargājamām teritorijām un citiem efektīviem teritoriāliem saglabāšanas pasākumiem; vietne tiek atjaunināta katru mēnesi, pamatojoties uz valdību, nevalstisko organizāciju, zemes īpašnieku un kopienu iesniegtajiem datiem. Seguma rādītājus pēc Pasaules aizsargāto un saglabāto teritoriju datubāzes aprēķina Apvienoto Nāciju Organizācijas Vides programmas Pasaules dabas aizsardzības monitoringa centrs. 2026. gada decembra atjauninājumā Protected Planet uzskaita 17 439 jūras aizsargājamās teritorijas, kas aizņem 9,73 procentus okeāna, un 268 jūras teritorijas ar citiem efektīviem teritoriāliem saglabāšanas pasākumiem, kas aizņem vēl 0,28 procentus. Kopā tās aizņem 10,01 procentu okeāna, tas ir 36 332 684 km².",
+    "why": "2022. gada decembrī Konvencijas par bioloģisko daudzveidību puses pieņēma Kunmina-Monreālas globālā bioloģiskās daudzveidības ietvara 3. mērķi: līdz 2030. gadam vismaz 30 procentiem piekrastes un jūras teritoriju jābūt efektīvi saglabātām un pārvaldītām ar aizsargājamu teritoriju un citu efektīvu teritoriālu saglabāšanas pasākumu palīdzību. Iepriekšējais mērķis jūrai bija 10 procenti. 2024. gada ziņojums Protected Planet Report, ko sagatavoja Apvienoto Nāciju Organizācijas Vides programmas Pasaules dabas aizsardzības monitoringa centrs un Starptautiskā dabas aizsardzības savienība, konstatēja, ka 8,44 procenti jūras un piekrastes teritoriju ir aptverti, un aprēķināja, ka 30 procentu sasniegšanai vajadzīgi vēl 21,56 procenti, tas ir 78,26 miljoni km². Ziņojumā minētas arī 31 valsts un teritorija, kurās segums jūrā pārsniedz 30 procentus. Apvienoto Nāciju Organizācijas Vides programma raksta, ka aizsargājamām un saglabātajām teritorijām ir izšķiroša loma bioloģiskās daudzveidības zudumu apturēšanā un pagriešanā pretējā virzienā.",
+    "howToRead": "Fotogrāfija ilustrē jūras dzīvotni un nesatur datus, tāpēc skaitļi ir tekstā. Katrs procents ir daļa no okeāna platības. Protected Planet aizsargājamās teritorijas un citus efektīvus teritoriālus saglabāšanas pasākumus skaita atsevišķi un novērš pārklāšanos, lai teritorija ar vairākiem statusiem tiktu skaitīta vienreiz. Okeāns ir parādīts divās daļās. Nacionālie ūdeņi sniedzas līdz ekskluzīvās ekonomiskās zonas robežai, 200 jūras jūdžu attālumā no krasta bāzes līnijas, un veido 39 procentus okeāna; 22,85 procenti no tiem atrodas aizsargājamās teritorijās vai citos efektīvos teritoriālos saglabāšanas pasākumos. Teritorijas ārpus nacionālās jurisdikcijas, tas ir, atklātā jūra un jūras dibens ārpus nacionālajiem ūdeņiem, veido 61 procentu okeāna, un no tām aptverti 1,45 procenti. Apvienoto Nāciju Organizācijas nolīgums par jūras bioloģisko daudzveidību ārpus nacionālās jurisdikcijas stājās spēkā 2026. gada 17. janvārī, un tas ļauj tā pusēm tur ierosināt jūras aizsargājamās teritorijas.",
+    "limits": "Segums mēra platību un maz stāsta par to, kas notiek iekšpusē. Protected Planet norāda, ka šādas teritorijas dod labumu bioloģiskajai daudzveidībai tikai tad, ja tās ir labi pārvaldītas. Pēc metodes MPA Guide ziņojums Protected Planet Report 2024 konstatēja, ka 5,7 procenti okeāna atrodas jūras aizsargājamās teritorijās, kur pārvaldība ir ieviesta vai aktīvi tiek īstenota, un 2,8 procenti pilnībā vai augsti aizsargātās teritorijās, kur resursu ieguve ir aizliegta vai atļauta tikai viegla, ar nelielu kopējo ietekmi. Pārvaldības efektivitāte novērtēta 1,26 procentiem jūras zonas. Skaitļi ir atkarīgi arī no metodes. Protected Planet neņem vērā ierosinātās teritorijas, ap teritorijām, kas ziņotas tikai kā punkti, veido buferi un rēķina pēc vienotas pasaules pamatkartes, tāpēc rezultāti var nedaudz atšķirties no nacionālās statistikas. Segums mainās no mēneša uz mēnesi, un ziņojumā norādīts, ka tas aug gan jaunu teritoriju izveides, gan agrāk pastāvējušu saglabāšanas pasākumu atzīšanas dēļ. 2024. gada rādītājs 8,44 procenti un 2026. gada decembra rādītājs 10,01 procents ir no dažādām publikācijām un datumiem, tāpēc tie ir divi atsevišķi nolasījumi.",
+    "caption": "Rifu zivis 90 metru dziļumā pie Kure atola, Papahānaumokuākea jūras nacionālā pieminekļa robežās Ziemeļrietumu Havaju salās, 2015. gada 17. septembrī. Kadrs no video.",
+    "credit": "Foto: Richard L. Pyle, kadrs no video, kas uzņemts 2015. gada 17. septembrī, ar Wikimedia Commons starpniecību (https://commons.wikimedia.org/wiki/File:100%25_reef-fish_Endemism_at_90_m_off_Kure_Atoll.jpg). Licence: publiskais domēns, Creative Commons Zero 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Attēls samazināts līdz 1200 reiz 675 pikseļiem.",
+    "sources": [
+      {
+        "label": "Protected Planet: jūras aizsargājamās un saglabātās teritorijas",
+        "url": "https://www.protectedplanet.net/en/thematic-areas/marine-protected-areas"
+      },
+      {
+        "label": "Protected Planet: pasaules statistika par aizsargājamām teritorijām un citiem efektīviem teritoriāliem saglabāšanas pasākumiem, 2026. gada decembra atjauninājums",
+        "url": "https://www.protectedplanet.net/en"
+      },
+      {
+        "label": "Protected Planet: kā aprēķina aizsargājamo teritoriju un citu efektīvu teritoriālu saglabāšanas pasākumu segumu",
+        "url": "https://www.protectedplanet.net/en/resources/calculating-protected-area-coverage"
+      },
+      {
+        "label": "Apvienoto Nāciju Organizācijas Vides programmas Pasaules dabas aizsardzības monitoringa centrs un Starptautiskā dabas aizsardzības savienība: ziņojums Protected Planet Report 2024",
+        "url": "https://digitalreport.protectedplanet.net/"
+      },
+      {
+        "label": "Apvienoto Nāciju Organizācijas Vides programma: pasaulei jārīkojas ātrāk, lai līdz 2030. gadam aizsargātu 30 procentus planētas (preses relīze)",
+        "url": "https://www.unep.org/en/news-and-stories/press-release/world-must-act-faster-protect-30-planet-2030"
+      },
+      {
+        "label": "Konvencijas par bioloģisko daudzveidību sekretariāts: Kunmina-Monreālas globālais bioloģiskās daudzveidības ietvars, 3. mērķis",
+        "url": "https://www.cbd.int/gbf/targets/3"
+      },
+      {
+        "label": "Apvienoto Nāciju Organizācija: nolīgums par jūras bioloģisko daudzveidību ārpus nacionālās jurisdikcijas",
+        "url": "https://www.un.org/bbnjagreement/en"
+      }
+    ]
   },
   ...oceanBlueCopy.lv,
 };
