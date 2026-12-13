@@ -362,7 +362,7 @@ export const pl: Record<string, MapCopy> = {
     title: 'Państwa i granice świata',
     hook: 'Publicznie dostępna podstawa polityczna: kto administruje którym wielokątem, ze zwykłymi zastrzeżeniami o spornych granicach.',
     description:
-      'Natural Earth publikuje wektory kulturowe i fizyczne w kilku skalach, w tym kraje admin-0. Kartografowie biorą je dla jasnej licencji i generalizacji pod małoskalowe mapy świata.',
+      'Natural Earth publikuje wektory kulturowe i fizyczne w kilku skalach, w tym kraje (zerowy poziom administracyjny). Kartografowie biorą je dla jasnej licencji i generalizacji pod małoskalowe mapy świata.',
     howToRead:
       'To kontur referencyjny, nie sąd. Sporne obszary narysowano jednym sposobem, żeby mapę w ogóle dało się narysować. Przy roszczeniu prawnym czytaj traktat albo wyrok, nie shapefile 1:110 mln.',
     caveats:
@@ -473,7 +473,7 @@ export const pl: Record<string, MapCopy> = {
     title: 'Wyłączne strefy ekonomiczne',
     hook: 'Morskie poligony WSE: kto zgłasza który pas oceanu. Uzupełnia granice lądowe; nie druga warstwa państw.',
     description:
-      'Wyłączna strefa ekonomiczna to zwykle pas do 200 mil morskich od linii podstawowej, gdzie państwo ma suwerenne prawa do zasobów w wodzie i na dnie. Serwis Marine Regions (Flamandzki Instytut Morza) publikuje globalną bazę WSE, zwykłe publiczne odniesienie. To jurysdykcja morska, nie druga mapa państw Natural Earth admin-0. Serwis Marine Regions jest na marineregions.org.',
+      'Wyłączna strefa ekonomiczna to zwykle pas do 200 mil morskich od linii podstawowej, gdzie państwo ma suwerenne prawa do zasobów w wodzie i na dnie. Serwis Marine Regions (Flamandzki Instytut Morza) publikuje globalną bazę WSE, zwykłe publiczne odniesienie. To jurysdykcja morska, nie druga mapa państw Natural Earth. Serwis Marine Regions jest na marineregions.org.',
     howToRead:
       'Niebieski pas oceanu to roszczenie albo linia traktatu, czasem z nachodzeniem. Morze pełne leży dalej. Sporne WSE rysuje się jednym sposobem, żeby w ogóle narysować mapę. Aktualne poligony są w serwisie Marine Regions. Podgląd to schemat WSE świata z Commons, nie zrzut ich bazy.',
     caveats:
@@ -501,7 +501,7 @@ export const pl: Record<string, MapCopy> = {
     title: 'Sporne i odłączone terytoria',
     hook: 'Poligony, które Natural Earth oznacza jako odłączone lub sporne, roboczy zestaw kartografa dla spornego lądu, nie wyrok sądu i nie druga warstwa państw świata.',
     description:
-      'Warstwa poziomu 0: obszary oderwane i sporne. Ta sama rodzina danych w domenie publicznej co karta państw, ale inny obiekt: sporne / specjalne poligony, nie zwykłe wypełnienie admin-0. Nie czytać jako uznanie państwa. WSE zostaje morskie; tu ląd.',
+      'Warstwa poziomu 0: obszary oderwane i sporne. Ta sama rodzina danych w domenie publicznej co karta państw, ale inny obiekt: sporne / specjalne poligony, nie zwykłe wypełnienie krajów. Nie czytać jako uznanie państwa. WSE zostaje morskie; tu ląd.',
     howToRead: 'Nie czytać jako uznanie państwa. WSE zostaje morskie; tu ląd.',
     caveats:
       'Natural Earth oznacza te poligony jako odłączone lub sporne, żeby w ogóle narysować mapę. To wybór kartograficzny, nie uznanie państwa i nie wyrok sądu.',
@@ -514,12 +514,12 @@ export const pl: Record<string, MapCopy> = {
     title: 'Stany i prowincje',
     hook: 'Wewnętrzne jednostki pierwszego rzędu (stany, prowincje, obwody…): linie administracyjne wewnątrz państw, nie drugi atlas granic suwerennych i nie WSE.',
     description:
-      'Warstwa Admin 1. Uzupełnia kartę państw: wewnątrz kraju, nie suwerenność i nie morze. Uogólnienie do map małoskalowych; nie GADM. Natural Earth: ta sama licencja co żywa karta krajów.',
+      'Warstwa jednostek administracyjnych pierwszego rzędu (stany, prowincje). Uzupełnia kartę państw: wewnątrz kraju, nie suwerenność i nie morze. Uogólnienie do map małoskalowych; nie GADM. Natural Earth: ta sama licencja co żywa karta krajów.',
     howToRead: 'Uogólnienie do map małoskalowych; nie GADM. Natural Earth: ta sama licencja co żywa karta krajów.',
     caveats:
       'Nazwy i granice prowincji się zmieniają. Natural Earth uogólnia jednostki pierwszego rzędu do map małoskalowych. To nie GADM i nie spis samorządów.',
     licenseNote:
-      'Natural Earth jest w domenie publicznej. Miniatura pokazuje kontury stanów i prowincji Admin 1. Miniatura to kartografia, nie wyrok sądu.',
+      'Natural Earth jest w domenie publicznej. Miniatura pokazuje kontury stanów i prowincji. Miniatura to kartografia, nie wyrok sądu.',
     imageAlt:
       'Mapa świata wewnętrznych jednostek pierwszego rzędu cienkimi konturami: stany, prowincje, obwody, nie choropleth państw i nie strefy morskie',
   },
@@ -527,13 +527,13 @@ export const pl: Record<string, MapCopy> = {
     title: 'Linie granic lądowych',
     hook: 'Międzynarodowe granice lądowe jako linie: krawędź między poligonami, nie wypełnienie państw i nie morskie limity WSE.',
     description:
-      'Liniowa warstwa granic przy admin-0. Uzupełnia wypełnienie państw; nie WSE i nie sporne poligony. Te same zastrzeżenia o spornych odcinkach, linia na małej skali to nadal wybór kartograficzny, nie kataster ONZ.',
+      'Liniowa warstwa granic przy warstwie krajów. Uzupełnia wypełnienie państw; nie WSE i nie sporne poligony. Te same zastrzeżenia o spornych odcinkach, linia na małej skali to nadal wybór kartograficzny, nie kataster ONZ.',
     howToRead:
       'Te same zastrzeżenia o spornych odcinkach, linia na małej skali to nadal wybór kartograficzny, nie kataster ONZ.',
     caveats:
       'Niektóre odcinki granic lądowych są sporne; Natural Earth dokumentuje ten wybór. Linia na małej skali to nadal wybór kartograficzny, nie kataster ONZ.',
     licenseNote:
-      'Natural Earth jest w domenie publicznej. Miniatura to liniowa warstwa granic lądowych Admin 0. Miniatura to kartografia, nie wyrok sądu.',
+      'Natural Earth jest w domenie publicznej. Miniatura to liniowa warstwa granic lądowych krajów. Miniatura to kartografia, nie wyrok sądu.',
     imageAlt:
       'Mapa świata międzynarodowych granic lądowych ciemnymi liniami na jasnym lądzie, geometria liniowa, nie wypełnienie państw i nie limity morskie',
   },

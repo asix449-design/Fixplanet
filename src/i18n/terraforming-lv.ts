@@ -326,7 +326,7 @@ export const lv: Record<string, GeoCopy> = {
     jurisdiction: 'Pētniecības grupas / mCDR izmēģinājumi ar NOAA atbalstu (bez komerciālas planētas licences)',
     yearStatus:
       'Ocean alkalinity enhancement (OAE); National Academies okeāna CDR stratēģija; NOAA OAP pārskats; NOPP granti. Statuss: pētījums.',
-    plan: 'Paaugstina jūras ūdens sārmainību (minerāli vai elektroķīmija) → lielāka CO₂ uzņemšana. Nejauc ar dzelzs mēslošanu.',
+    plan: 'Paaugstina jūras ūdens sārmainību (minerāli vai elektroķīmija), kas palielina CO₂ uzņemšanu. Nejauc ar dzelzs mēslošanu.',
     construction: 'Laboratorijas, modeļi, agrīni lauka izmēģinājumi; nav gatavs klimata pakalpojums.',
     outcome: 'Ķīmija, ne dzelzs «planktona sēšana». Joprojām pētījums.',
     lessons: 'Dzīves cikls, ekoloģija, monitorings. Neaizstāj emisiju samazināšanu.',

@@ -126,7 +126,7 @@ export const pack2Lv: Record<string, SolutionCopy> = {
     fixTitle: 'Tīkla mēroga saules PV',
     problem:
       'Tīkli joprojām lielu daļu pusdienlaika un pēcpusdienas pieprasījuma sedz ar fosilajām stacijām. Jumti palīdz mājsaimniecībām; paši par sevi tie neaizstāj elektrostaciju.',
-    fix: 'Tīkla fotovoltāžas stacijas ir moduļu lauki, kas baro apakšstaciju. IEA saules PV apskats uzskata PV par pamata ģenerācijas tehnoloģiju: no maziem masīviem līdz gigavatu stacijām. Tempu nosaka zeme, atļaujas un rindas uz pieslēgumu. Tuksneša masīvam joprojām vajag līniju, uzkrāšanu vai elastīgu rezervi un plānu zemei. Tas nav jumta mikrotīkls.',
+    fix: 'Tīkla fotovoltāžas stacijas ir moduļu lauki, kas baro apakšstaciju. IEA saules PV apskats uzskata PV par pamata ģenerācijas tehnoloģiju: no maziem masīviem līdz gigavatu stacijām. Tempu nosaka zeme, atļaujas un rindas uz pieslēgumu. Tuksneša masīvam joprojām vajag līniju, uzkrāšanu vai elastīgu rezervi un plānu zemei.',
     imageAlt: 'Satelīta skats uz Topaz Solar Farm: tumši taisnstūra masīvi Kalifornijas ielejā',
   },
   'offshore-wind': {
@@ -134,7 +134,7 @@ export const pack2Lv: Record<string, SolutionCopy> = {
     fixTitle: 'Jūras vējš',
     problem:
       'Sauszemes vēju ierobežo zeme, kaimiņi un vājāks piekrastes vējš. Labāks resurss bieži slēpjas virs jūras, tālāk no cilvēkiem un tuvāk daļai piekrastes pieprasījuma.',
-    fix: 'IEA Offshore Wind Outlook 2019 nosauca tehnoloģiju par strauji nobriestošu. 2018. gadā tā deva tikai niecīgu daļu pasaules elektrības; IEA Stated Policies ceļš toreiz redzēja jaudas pieaugumu ap piecpadsmit reizēm līdz 2040. gadam un aptuveni 1 triljona dolāru ieguldījumu klasi: lielāku turbīnu un peldošu pamatu dēļ. Fermām joprojām vajag ostas, kuģus un sauszemes tīkla pastiprinājumus. Peldošās iekārtas ir jaunākas nekā Ziemeļjūras pāļi. Jūras vējš nav iemesls izlaist jau strādājošas sauszemes vietas.',
+    fix: 'IEA Offshore Wind Outlook 2019 nosauca tehnoloģiju par strauji nobriestošu. 2018. gadā tā deva tikai niecīgu daļu pasaules elektrības; IEA Stated Policies ceļš toreiz redzēja jaudas pieaugumu ap piecpadsmit reizēm līdz 2040. gadam un aptuveni 1 triljona dolāru ieguldījumu klasi: lielāku turbīnu un peldošu pamatu dēļ. Fermām joprojām vajag ostas, kuģus un sauszemes tīkla pastiprinājumus. Peldošās iekārtas ir jaunākas nekā Ziemeļjūras pāļi.',
     imageAlt: 'Līkumota jūras vēja turbīnu rinda Middelgrundenā Eresundā, horizontā Kopenhāgena',
   },
   'grid-scale-batteries': {
@@ -158,7 +158,7 @@ export const pack2Lv: Record<string, SolutionCopy> = {
     fixTitle: 'Sūknēšanas hidroakumulācija',
     problem:
       'Baterijas sedz stundas. Tīkliem ar daudz vēja un saules vajag arī garāku, lētāku tilpuma uzkrāšanu. Maz tehnoloģiju pārvieto tik daudz enerģijas.',
-    fix: 'Sūknēšanas stacija paceļ ūdeni augšējā baseinā un laiž to lejā caur turbīnām, kad jaudas trūkst. IEA Hydropower Special Market Report sauc ūdenskrātuvju un sūknēšanas staciju elastību par nepārspētu un prognozē sūknēšanu kā 30% no tīrā hidropieauguma līdz 2030. gadam. IEA lēsa, ka esošās parastās ūdenskrātuves var uzkrāt ap 1500 TWh vienā ciklā: daudz vairāk enerģijas nekā šodienas sūknēšanas parks vai baterijas. Jaunām stacijām vajag divus baseinus, gadu atļaujas un tirgu, kas maksā par uzkrāšanu, ne tikai kilovatstundām. Sūknēšana nav jauna upe.',
+    fix: 'Sūknēšanas stacija paceļ ūdeni augšējā baseinā un laiž to lejā caur turbīnām, kad jaudas trūkst. IEA Hydropower Special Market Report sauc ūdenskrātuvju un sūknēšanas staciju elastību par nepārspētu un prognozē sūknēšanu kā 30% no tīrā hidropieauguma līdz 2030. gadam. IEA lēsa, ka esošās parastās ūdenskrātuves var uzkrāt ap 1500 TWh vienā ciklā: daudz vairāk enerģijas nekā šodienas sūknēšanas parks vai baterijas. Jaunām stacijām vajag divus baseinus, gadu atļaujas un tirgu, kas maksā par uzkrāšanu, ne tikai kilovatstundām.',
     imageAlt: 'Bath County sūknēšanas stacijas ar kokiem apaugušais augšējais baseins kalnu bļodā',
   },
   hydropower: {

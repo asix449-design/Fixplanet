@@ -199,7 +199,7 @@ export const migrationEntryMeta: MigrationEntryMeta[] = [
       ),
       cite(
         'IUCN Red List: Connochaetes taurinus (Least Concern)',
-        'https://www.iucnredlist.org/species/5227/233511186',
+        'https://www.iucnredlist.org/species/5229/163322525',
       ),
       cite(
         'Holdo, Holt & Fryxell, PLoS Biology, 2009: rainfall, grass, and the Serengeti migration',

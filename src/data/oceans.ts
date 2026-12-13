@@ -118,7 +118,7 @@ export const sstFrames: OceanFrameMeta[] = [
     sourceShort: 'NASA GHRSST MUR',
     sourceUrl: 'https://worldview.earthdata.nasa.gov/',
     license: 'Public domain (NASA)',
-    licenseUrl: 'https://www.earthdata.nasa.gov/learn/earth-observation-data-policy',
+    licenseUrl: 'https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-information-guidance',
     vintage: '1 July 2003',
   },
   {
@@ -130,7 +130,7 @@ export const sstFrames: OceanFrameMeta[] = [
     sourceShort: 'NASA GHRSST MUR',
     sourceUrl: 'https://worldview.earthdata.nasa.gov/',
     license: 'Public domain (NASA)',
-    licenseUrl: 'https://www.earthdata.nasa.gov/learn/earth-observation-data-policy',
+    licenseUrl: 'https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-information-guidance',
     vintage: '1 July 2010',
   },
   {
@@ -142,7 +142,7 @@ export const sstFrames: OceanFrameMeta[] = [
     sourceShort: 'NASA GHRSST MUR',
     sourceUrl: 'https://worldview.earthdata.nasa.gov/',
     license: 'Public domain (NASA)',
-    licenseUrl: 'https://www.earthdata.nasa.gov/learn/earth-observation-data-policy',
+    licenseUrl: 'https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-information-guidance',
     vintage: '1 July 2015',
   },
   {
@@ -154,7 +154,7 @@ export const sstFrames: OceanFrameMeta[] = [
     sourceShort: 'NASA GHRSST MUR',
     sourceUrl: 'https://worldview.earthdata.nasa.gov/',
     license: 'Public domain (NASA)',
-    licenseUrl: 'https://www.earthdata.nasa.gov/learn/earth-observation-data-policy',
+    licenseUrl: 'https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-information-guidance',
     vintage: '1 July 2020',
   },
   {
@@ -166,7 +166,7 @@ export const sstFrames: OceanFrameMeta[] = [
     sourceShort: 'NASA GHRSST MUR',
     sourceUrl: 'https://worldview.earthdata.nasa.gov/',
     license: 'Public domain (NASA)',
-    licenseUrl: 'https://www.earthdata.nasa.gov/learn/earth-observation-data-policy',
+    licenseUrl: 'https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-information-guidance',
     vintage: '1 July 2024',
   },
   {
@@ -178,7 +178,7 @@ export const sstFrames: OceanFrameMeta[] = [
     sourceShort: 'NASA GHRSST MUR',
     sourceUrl: 'https://worldview.earthdata.nasa.gov/',
     license: 'Public domain (NASA)',
-    licenseUrl: 'https://www.earthdata.nasa.gov/learn/earth-observation-data-policy',
+    licenseUrl: 'https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-information-guidance',
     vintage: '1 July 2025',
   },
 ];
@@ -193,7 +193,7 @@ export const sstAnomalyFrames: OceanFrameMeta[] = [
     sourceShort: 'NASA MUR SST anomaly',
     sourceUrl: 'https://worldview.earthdata.nasa.gov/',
     license: 'Public domain (NASA)',
-    licenseUrl: 'https://www.earthdata.nasa.gov/learn/earth-observation-data-policy',
+    licenseUrl: 'https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-information-guidance',
     vintage: '1 July 2020',
   },
   {
@@ -205,7 +205,7 @@ export const sstAnomalyFrames: OceanFrameMeta[] = [
     sourceShort: 'NASA MUR SST anomaly',
     sourceUrl: 'https://worldview.earthdata.nasa.gov/',
     license: 'Public domain (NASA)',
-    licenseUrl: 'https://www.earthdata.nasa.gov/learn/earth-observation-data-policy',
+    licenseUrl: 'https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-information-guidance',
     vintage: '1 July 2022',
   },
   {
@@ -217,7 +217,7 @@ export const sstAnomalyFrames: OceanFrameMeta[] = [
     sourceShort: 'NASA MUR SST anomaly',
     sourceUrl: 'https://worldview.earthdata.nasa.gov/',
     license: 'Public domain (NASA)',
-    licenseUrl: 'https://www.earthdata.nasa.gov/learn/earth-observation-data-policy',
+    licenseUrl: 'https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-information-guidance',
     vintage: '1 July 2023',
   },
   {
@@ -229,7 +229,7 @@ export const sstAnomalyFrames: OceanFrameMeta[] = [
     sourceShort: 'NASA MUR SST anomaly',
     sourceUrl: 'https://worldview.earthdata.nasa.gov/',
     license: 'Public domain (NASA)',
-    licenseUrl: 'https://www.earthdata.nasa.gov/learn/earth-observation-data-policy',
+    licenseUrl: 'https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-information-guidance',
     vintage: '1 July 2024',
   },
 ];
@@ -242,7 +242,7 @@ export const salinityFrames: OceanFrameMeta[] = [
     file: 'salinity-aquarius-2011.jpg',
     sourceOrg: 'NASA / JPL-Caltech, Aquarius mission first global salinity map',
     sourceShort: 'NASA Aquarius 2011',
-    sourceUrl: 'https://www.jpl.nasa.gov/images/pia14786-aquarius-unveils-the-salty-sea/',
+    sourceUrl: 'https://commons.wikimedia.org/wiki/File:Aquarius_spacecraft_first_global_salinity_map_Aug-Sep_2011.jpg',
     license: 'Public domain (NASA)',
     licenseUrl: 'https://www.jpl.nasa.gov/jpl-image-use-policy/',
     vintage: '25 Aug-11 Sep 2011',
@@ -306,7 +306,7 @@ export const pollutionStills: OceanPollutionMeta[] = [
     sourceShort: 'NASA MODIS 2010',
     sourceUrl: 'https://commons.wikimedia.org/wiki/File:Deepwater_Horizon_oil_spill_-_May_24,_2010.jpg',
     license: 'Public domain (NASA)',
-    licenseUrl: 'https://www.earthdata.nasa.gov/learn/earth-observation-data-policy',
+    licenseUrl: 'https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-information-guidance',
     vintage: '24 May 2010',
   },
   {
@@ -316,7 +316,7 @@ export const pollutionStills: OceanPollutionMeta[] = [
     sourceShort: 'NASA chlorophyll-a',
     sourceUrl: 'https://oceancolor.gsfc.nasa.gov/',
     license: 'Public domain (NASA)',
-    licenseUrl: 'https://www.earthdata.nasa.gov/learn/earth-observation-data-policy',
+    licenseUrl: 'https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-information-guidance',
     vintage: 'October 2019',
   },
   {

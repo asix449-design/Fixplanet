@@ -360,7 +360,7 @@ export const lv: Record<string, MapCopy> = {
     title: 'Pasaules valstis un robežas',
     hook: 'Publiskā domēna politiskā pamatne: kurš administrē kuru daudzstūri, ar parastajām atrunām par strīdīgām robežām.',
     description:
-      'Natural Earth publicē kultūras un fiziskos vektorus vairākos mērogos, tostarp admin-0 valstis. Kartogrāfi tos ņem skaidrās licences un vispārinājuma dēļ, kas der sīkmēroga pasaules kartēm.',
+      'Natural Earth publicē kultūras un fiziskos vektorus vairākos mērogos, tostarp valstis (nulles administratīvais līmenis). Kartogrāfi tos ņem skaidrās licences un vispārinājuma dēļ, kas der sīkmēroga pasaules kartēm.',
     howToRead:
       'Šis ir atsauces kontūrs, ne tiesa. Strīdīgie apgabali uzzīmēti vienā veidā, lai karti vispār varētu uzzīmēt. Tiesiskam prasījumam lasi līgumu vai tiesas lēmumu, ne 1:110 miljonu shapefile.',
     caveats:
@@ -471,7 +471,7 @@ export const lv: Record<string, MapCopy> = {
     title: 'Ekskluzīvās ekonomiskās zonas',
     hook: 'Jūras IEZ daudzstūri: kas piesaka kuru okeāna joslu. Papildina sauszemes robežas; ne otrs valstu slānis.',
     description:
-      'Ekskluzīvā ekonomiskā zona parasti ir josla līdz 200 jūras jūdzēm no sākuma līnijas, kur valstij ir suverēnas tiesības uz resursiem ūdenī un gultnē. Vietne Marine Regions (Flandrijas jūras institūts) publicē globālu IEZ ģeodatubāzi, parasto publisko atsauci. Tā ir jūras jurisdikcija, ne otra Natural Earth admin-0 valstu karte. Vietne Marine Regions ir marineregions.org.',
+      'Ekskluzīvā ekonomiskā zona parasti ir josla līdz 200 jūras jūdzēm no sākuma līnijas, kur valstij ir suverēnas tiesības uz resursiem ūdenī un gultnē. Vietne Marine Regions (Flandrijas jūras institūts) publicē globālu IEZ ģeodatubāzi, parasto publisko atsauci. Tā ir jūras jurisdikcija, ne otra Natural Earth valstu karte. Vietne Marine Regions ir marineregions.org.',
     howToRead:
       'Zila okeāna josla ir pretenzija vai līguma līnija, dažkārt ar pārklāšanos. Atklātā jūra ir tālāk. Strīdīgās IEZ zīmē vienā veidā, lai karti vispār varētu uzzīmēt. Aktuālie daudzstūri ir vietnē Marine Regions. Priekšskats ir Commons pasaules IEZ shēma, ne viņu datubāzes izgāšana.',
     caveats:
@@ -499,7 +499,7 @@ export const lv: Record<string, MapCopy> = {
     title: 'Strīdīgās un atdalījušās teritorijas',
     hook: 'Poligoni, ko Natural Earth atzīmē kā atdalījušās vai strīdīgas, kartogrāfa darba kopa strīdīgai sauszemei, nevis tiesas spriedums un ne otrs pasaules valstu slānis.',
     description:
-      'Slānis „0. līmenis: atdalījušās un strīdīgas teritorijas”. Tā pati publiskā domēna ģimene kā valstu kartīte, bet cits objekts: strīdīgi / īpaši poligoni, ne parastā admin-0 aizpilde. Nelasīt kā valsts atzīšanu. IEZ paliek jūra; šeit sauszeme.',
+      'Slānis „0. līmenis: atdalījušās un strīdīgas teritorijas”. Tā pati publiskā domēna ģimene kā valstu kartīte, bet cits objekts: strīdīgi / īpaši poligoni, ne parastā valstu aizpilde. Nelasīt kā valsts atzīšanu. IEZ paliek jūra; šeit sauszeme.',
     howToRead: 'Nelasīt kā valsts atzīšanu. IEZ paliek jūra; šeit sauszeme.',
     caveats:
       'Natural Earth atzīmē šos poligonus kā atdalījušās vai strīdīgas, lai karti vispār varētu uzzīmēt. Tas ir kartogrāfisks kodējums, ne valsts atzīšana un ne tiesas spriedums.',
@@ -512,13 +512,13 @@ export const lv: Record<string, MapCopy> = {
     title: 'Štati un provinces',
     hook: 'Iekšējās pirmās kārtas vienības (štati, provinces, apgabali…): administratīvās līnijas valstu iekšienē, ne otrs suverēno robežu atlants un ne IEZ.',
     description:
-      'Slānis Admin 1. Papildina valstu kartīti: valsts iekšienē, ne suverenitāte un ne jūra. Vispārinājums maza mēroga kartēm; ne GADM. Natural Earth: tā pati licence kā dzīvajai valstu kartītei.',
+      'Slānis ar pirmās kārtas administratīvajām vienībām (štati, provinces). Papildina valstu kartīti: valsts iekšienē, ne suverenitāte un ne jūra. Vispārinājums maza mēroga kartēm; ne GADM. Natural Earth: tā pati licence kā dzīvajai valstu kartītei.',
     howToRead:
       'Vispārinājums maza mēroga kartēm; ne GADM. Natural Earth: tā pati licence kā dzīvajai valstu kartītei.',
     caveats:
       'Provinču nosaukumi un robežas mainās. Natural Earth vispārina pirmās kārtas vienības maza mēroga kartēm. Tas nav GADM un nav vietējo pašvaldību tautas skaitīšana.',
     licenseNote:
-      'Natural Earth ir publiskais domēns. Sīktēls rāda Admin 1 štatu un provincu kontūras. Sīktēls ir kartogrāfija, ne tiesas spriedums.',
+      'Natural Earth ir publiskais domēns. Sīktēls rāda štatu un provincu kontūras. Sīktēls ir kartogrāfija, ne tiesas spriedums.',
     imageAlt:
       'Pasaules karte ar pirmās kārtas iekšējām vienībām kā plānām kontūrām: štati, provinces, apgabali, ne valstu horoplēts un ne jūras joslas',
   },
@@ -526,13 +526,13 @@ export const lv: Record<string, MapCopy> = {
     title: 'Sauszemes robežlīnijas',
     hook: 'Starptautiskās sauszemes robežas kā līnijas: mala starp poligoniem, ne valstu aizpilde un ne jūras IEZ robežas.',
     description:
-      'Lineārais robežu slānis pie admin-0. Papildina valstu aizpildi; ne IEZ un ne strīdīgie poligoni. Tās pašas atrunas par strīdīgiem posmiem, līnija mazā mērogā joprojām ir kartogrāfiska izvēle, ne ANO kadastrs.',
+      'Lineārais robežu slānis pie valstu slāņa. Papildina valstu aizpildi; ne IEZ un ne strīdīgie poligoni. Tās pašas atrunas par strīdīgiem posmiem, līnija mazā mērogā joprojām ir kartogrāfiska izvēle, ne ANO kadastrs.',
     howToRead:
       'Tās pašas atrunas par strīdīgiem posmiem, līnija mazā mērogā joprojām ir kartogrāfiska izvēle, ne ANO kadastrs.',
     caveats:
       'Daži sauszemes robežu posmi ir strīdīgi; Natural Earth dokumentē šo kodējumu. Līnija mazā mērogā joprojām ir kartogrāfiska izvēle, ne ANO kadastrs.',
     licenseNote:
-      'Natural Earth ir publiskais domēns. Sīktēls ir Admin 0 sauszemes robežlīniju slānis. Sīktēls ir kartogrāfija, ne tiesas spriedums.',
+      'Natural Earth ir publiskais domēns. Sīktēls ir valstu sauszemes robežlīniju slānis. Sīktēls ir kartogrāfija, ne tiesas spriedums.',
     imageAlt:
       'Pasaules karte ar starptautiskām sauszemes robežām kā tumšām līnijām uz gaišas sauszemes, līniju ģeometrija, ne valstu aizpilde un ne jūras robežas',
   },

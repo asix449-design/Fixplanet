@@ -302,7 +302,7 @@ export const humanEventSources: PrimarySource[] = [
     'https://www.weidenfeldandnicolson.co.uk/titles/hugh-kennedy/the-great-arab-conquests/9780297866169/',
   ),
   cite(
-    'DieBuche, Wikimedia Commons: expansion of the caliphate 622-750 CE (public domain)',
+    'DieBuche, Wikimedia Commons: expansion of the caliphate 622-750 CE',
     'https://commons.wikimedia.org/wiki/File:Map_of_expansion_of_Caliphate.svg',
   ),
   cite(
@@ -318,7 +318,7 @@ export const humanEventSources: PrimarySource[] = [
     'https://academic.oup.com/book/10169',
   ),
   cite(
-    'Minard, 1862: worldwide emigrants in the year 1858 (one-year flow map, public domain)',
+    'Minard, 1862: worldwide emigrants in the year 1858 (one-year flow map)',
     'https://commons.wikimedia.org/wiki/File:Charles_Joseph_Minard_-_%C3%89migrants_du_Globe.jpg',
   ),
   cite(

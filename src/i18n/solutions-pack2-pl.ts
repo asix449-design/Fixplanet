@@ -126,7 +126,7 @@ export const pack2Pl: Record<string, SolutionCopy> = {
     fixTitle: 'Wielkoskalowa fotowoltaika',
     problem:
       'Sieci nadal zaspokajają dużą część południowego i popołudniowego popytu elektrowniami kopalnymi. Dachy pomagają gospodarstwom; same nie zastępują elektrowni.',
-    fix: 'Wielkoskalowe elektrownie fotowoltaiczne to pola modułów zasilające stację. Opracowanie IEA o PV traktuje ją jako podstawową technologię wytwarzania: od małych układów po stacje gigawatowe. Tempo decydują ziemia, pozwolenia i kolejki do sieci. Pustynny układ i tak potrzebuje linii, magazynu albo elastycznej rezerwy i planu dla terenu. To nie dachowa mikrosieć.',
+    fix: 'Wielkoskalowe elektrownie fotowoltaiczne to pola modułów zasilające stację. Opracowanie IEA o PV traktuje ją jako podstawową technologię wytwarzania: od małych układów po stacje gigawatowe. Tempo decydują ziemia, pozwolenia i kolejki do sieci. Pustynny układ i tak potrzebuje linii, magazynu albo elastycznej rezerwy i planu dla terenu.',
     imageAlt: 'Widok satelitarny Topaz Solar Farm: ciemne prostokątne pola w California Valley',
   },
   'offshore-wind': {
@@ -134,7 +134,7 @@ export const pack2Pl: Record<string, SolutionCopy> = {
     fixTitle: 'Morska energetyka wiatrowa',
     problem:
       'Wiatr lądowy ogranicza ziemia, sąsiedzi i słabszy wiatr przy brzegu. Lepszy zasób często leży nad morzem, dalej od ludzi i bliżej części nadbrzeżnego popytu.',
-    fix: 'Offshore Wind Outlook 2019 IEA nazwał technologię szybko dojrzewającą. W 2018 r. dawała tylko ułamek światowej elektryczności; w ścieżce Stated Policies IEA widziała wtedy wzrost mocy około piętnastokrotny do 2040 r. i klasę inwestycji rzędu 1 bln dolarów: dzięki większym turbinom i pływającym fundamentom. Farmy i tak potrzebują portów, jednostek i wzmocnień sieci na lądzie. Jednostki pływające są nowsze niż pale na dnie Morza Północnego. Offshore nie jest powodem, by omijać działające lądowe lokalizacje.',
+    fix: 'Offshore Wind Outlook 2019 IEA nazwał technologię szybko dojrzewającą. W 2018 r. dawała tylko ułamek światowej elektryczności; w ścieżce Stated Policies IEA widziała wtedy wzrost mocy około piętnastokrotny do 2040 r. i klasę inwestycji rzędu 1 bln dolarów: dzięki większym turbinom i pływającym fundamentom. Farmy i tak potrzebują portów, jednostek i wzmocnień sieci na lądzie. Jednostki pływające są nowsze niż pale na dnie Morza Północnego.',
     imageAlt: 'Łuk morskich turbin Middelgrunden na Sundzie, na horyzoncie Kopenhaga',
   },
   'grid-scale-batteries': {
@@ -158,7 +158,7 @@ export const pack2Pl: Record<string, SolutionCopy> = {
     fixTitle: 'Elektrownie szczytowo-pompowe',
     problem:
       'Baterie pokrywają godziny. Sieci z dużą ilością wiatru i słońca potrzebują też dłuższego, tańszego magazynu masowego. Niewiele technologii rusza tyle energii.',
-    fix: 'Elektrownia szczytowo-pompowa podnosi wodę do górnego zbiornika i spuszcza ją przez turbiny, gdy brakuje mocy. Specjalny raport IEA o hydroenergetyce nazywa elastyczność zbiorników i ESP niezrównaną i prognozuje ESP jako 30% przyrostu netto mocy wodnych do 2030 r. IEA oszacowała, że istniejące konwencjonalne zbiorniki mogą zmagazynować około 1500 TWh w jednym cyklu: znacznie więcej energii niż dzisiejsza flota ESP albo baterie. Nowe elektrownie potrzebują dwóch mis, lat pozwoleń i rynku, który płaci za magazyn, nie tylko za kilowatogodziny. Pompownie to nie nowa rzeka.',
+    fix: 'Elektrownia szczytowo-pompowa podnosi wodę do górnego zbiornika i spuszcza ją przez turbiny, gdy brakuje mocy. Specjalny raport IEA o hydroenergetyce nazywa elastyczność zbiorników i ESP niezrównaną i prognozuje ESP jako 30% przyrostu netto mocy wodnych do 2030 r. IEA oszacowała, że istniejące konwencjonalne zbiorniki mogą zmagazynować około 1500 TWh w jednym cyklu: znacznie więcej energii niż dzisiejsza flota ESP albo baterie. Nowe elektrownie potrzebują dwóch mis, lat pozwoleń i rynku, który płaci za magazyn, nie tylko za kilowatogodziny.',
     imageAlt: 'Zadrzewiony górny zbiornik elektrowni szczytowo-pompowej Bath County w górskiej misie',
   },
   hydropower: {

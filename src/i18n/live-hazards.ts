@@ -74,7 +74,7 @@ const href = {
   gdacs: 'https://www.gdacs.org/',
   gdacsLicense: 'https://www.gdacs.org/About/termofuse.aspx',
   firms: 'https://firms.modaps.eosdis.nasa.gov/',
-  firmsLicense: 'https://www.earthdata.nasa.gov/data/instruments/lance-firms',
+  firmsLicense: 'https://www.earthdata.nasa.gov/data/tools/firms',
   eonet: 'https://eonet.gsfc.nasa.gov/',
   nhc: 'https://www.nhc.noaa.gov/',
   nhcLicense: 'https://www.weather.gov/disclaimer',
