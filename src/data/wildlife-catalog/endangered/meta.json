@@ -3142,6 +3142,236 @@
         "added": "2026-12-12",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "proboscis-monkey",
+      "scientificName": "Nasalis larvatus",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "endangered",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Primates",
+        "family": "Cercopithecidae"
+      },
+      "iucn": {
+        "category": "EN",
+        "scope": "global",
+        "verifiedVia": "gbif",
+        "checkedAt": "2026-12-13",
+        "assessmentUrl": "https://www.iucnredlist.org/species/14352/195372486",
+        "iucnTaxonId": "14352"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AS"
+          ],
+          "countries": [
+            "BN",
+            "ID",
+            "MY"
+          ]
+        },
+        "islandEndemic": true
+      },
+      "size": {
+        "length": {
+          "value": 0.65,
+          "unit": "m",
+          "mean": 0.65,
+          "range": [
+            0.6,
+            0.7
+          ],
+          "confidence": "range_midpoint",
+          "basis": "body length (type not stated by the source), females about 60 cm, males about 70 cm",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-pm-len",
+              "url": "https://animaldiversity.org/accounts/Nasalis_larvatus/",
+              "title": "University of Michigan Museum of Zoology: Animal Diversity Web, Nasalis larvatus (proboscis monkey)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                60,
+                70
+              ],
+              "quote": "The males have a length of 70 cm and weight of between 16 and 22 kg. Females measure 60 cm and weigh between 7 and 12 kg."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-13"
+        }
+      },
+      "image": {
+        "file": "proboscis-monkey.webp",
+        "kind": "photo",
+        "credit": "Charles J. Sharp / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Proboscis_monkey_(Nasalis_larvatus)_male_Labuk_Bay.jpg",
+        "width": 719,
+        "height": 479,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Proboscis Monkey, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/14352/195372486"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology: Animal Diversity Web, Nasalis larvatus (proboscis monkey)",
+          "url": "https://animaldiversity.org/accounts/Nasalis_larvatus/"
+        }
+      ],
+      "provenance": {
+        "batch": "daily-2026-12-13",
+        "added": "2026-12-13",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "siberian-crane",
+      "scientificName": "Leucogeranus leucogeranus",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "endangered",
+      "tags": [
+        "birds"
+      ],
+      "group": "bird",
+      "taxon": {
+        "class": "Aves",
+        "order": "Gruiformes",
+        "family": "Gruidae"
+      },
+      "iucn": {
+        "category": "CR",
+        "scope": "global",
+        "verifiedVia": "gbif",
+        "checkedAt": "2026-12-13",
+        "assessmentUrl": "https://www.iucnredlist.org/species/22692053/134180990",
+        "iucnTaxonId": "22692053"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial",
+          "freshwater"
+        ],
+        "current": {
+          "continents": [
+            "AS"
+          ],
+          "countries": [
+            "RU",
+            "CN",
+            "MN",
+            "IR"
+          ]
+        }
+      },
+      "size": {
+        "height": {
+          "value": 1.4,
+          "unit": "m",
+          "mean": 1.4,
+          "confidence": "mean_of_sources",
+          "basis": "standing height",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "icf-sc-h",
+              "url": "https://savingcranes.org/species/siberian-crane/",
+              "title": "International Crane Foundation: Siberian Crane",
+              "use": "counted",
+              "unit": "cm",
+              "value": 140,
+              "quote": "HEIGHT: 140 cm, 5 ft"
+            },
+            {
+              "id": "adw-sc-h",
+              "url": "https://animaldiversity.org/accounts/Grus_leucogeranus/",
+              "title": "University of Michigan Museum of Zoology: Animal Diversity Web, Grus leucogeranus (Siberian crane)",
+              "use": "counted",
+              "unit": "m",
+              "value": 1.4,
+              "quote": "These thin, white birds stand at 1.4 m and have wingspans of 2.1 to 2.3 m."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-13"
+        },
+        "wingspan": {
+          "value": 2.2,
+          "unit": "m",
+          "mean": 2.2,
+          "range": [
+            2.1,
+            2.3
+          ],
+          "confidence": "range_midpoint",
+          "basis": "wingspan",
+          "approx": false,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-sc-w",
+              "url": "https://animaldiversity.org/accounts/Grus_leucogeranus/",
+              "title": "University of Michigan Museum of Zoology: Animal Diversity Web, Grus leucogeranus (Siberian crane)",
+              "use": "counted",
+              "unit": "m",
+              "range": [
+                2.1,
+                2.3
+              ],
+              "quote": "have wingspans of 2.1 to 2.3 m"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-13"
+        }
+      },
+      "image": {
+        "file": "siberian-crane.webp",
+        "kind": "photo",
+        "credit": "A Dim Light Chaser / Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Full-body_Portrait_of_an_Adult_Siberian_Crane_at_Poyang_Lake.jpg",
+        "width": 900,
+        "height": 1200,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Siberian Crane, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/22692053/134180990"
+        },
+        {
+          "label": "International Crane Foundation: Siberian Crane",
+          "url": "https://savingcranes.org/species/siberian-crane/"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology: Animal Diversity Web, Grus leucogeranus (Siberian crane)",
+          "url": "https://animaldiversity.org/accounts/Grus_leucogeranus/"
+        }
+      ],
+      "provenance": {
+        "batch": "daily-2026-12-13",
+        "added": "2026-12-13",
+        "suppliedBy": []
+      }
     }
   ]
 }

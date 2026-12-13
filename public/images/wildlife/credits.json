@@ -1138,5 +1138,19 @@
     "artist": "Wmpearl / Wikimedia Commons",
     "license": "CC0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Living_giant_clam_(Tridacna_gigas),_Waikiki_Aquarium.JPG"
+  },
+  {
+    "slug": "proboscis-monkey",
+    "file": "proboscis-monkey.webp",
+    "artist": "Charles J. Sharp / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Proboscis_monkey_(Nasalis_larvatus)_male_Labuk_Bay.jpg"
+  },
+  {
+    "slug": "siberian-crane",
+    "file": "siberian-crane.webp",
+    "artist": "A Dim Light Chaser / Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Full-body_Portrait_of_an_Adult_Siberian_Crane_at_Poyang_Lake.jpg"
   }
 ]

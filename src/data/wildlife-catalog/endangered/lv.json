@@ -766,6 +766,50 @@
           "url": "https://animaldiversity.org/accounts/Tridacna_gigas/"
         }
       ]
+    },
+    "proboscis-monkey": {
+      "commonName": "Nasalis larvatus",
+      "hook": "Borneo pērtiķis, kura tēviņiem ir garš, nokarens deguns.",
+      "imageAlt": "Pērtiķa tēviņš ar garu sarkanīgu degunu, oranžbrūnu kažoku un pelēkām ekstremitātēm sēž uz kailas zemes",
+      "what": "Šis pērtiķis (Nasalis larvatus) ir liels Borneo pērtiķis ar sarkanbrūnu kažoku uz galvas un pleciem, pelēkām rokām, kājām un asti un garu asti. Pieaugušiem tēviņiem ir liels, nokarens deguns, kas pastiprina to saucienus, bet mātītēm deguns ir mazāks. Tēviņi sasniedz apmēram 70 cm garumu, mātītes apmēram 60 cm. Starptautiskā dabas aizsardzības savienība to iekļauj kategorijā «stipri apdraudēta suga».",
+      "range": "Tikai Borneo salā, Brunejā, Indonēzijā un Malaizijā, galvenokārt piekrastes tuvumā. Tas dzīvo mangrovju mežos gar upēm un estuāriem, purvos un zemieņu lietus mežos.",
+      "story": "Šie pērtiķi labi peld un lec no kokiem ūdenī, un zem ūdens tie var nopeldēt 20 m. Tie dzīvo grupās no 3 līdz 32 dzīvniekiem, un vairākas grupas vakarā sapulcējas kopā nakšņot. Tie ēd augļus, sēklas, jaunas lapas un dzinumus, īpaši mangrovju, un reizēm kāpurus.",
+      "when": "2015. gada novērtējumā stipri apdraudēta suga, un tās skaits samazinās.",
+      "humanRole": "Starptautiskā dabas aizsardzības savienība starp draudiem min medības, mežu izciršanu, lauksaimniecību, apbūvi un ugunsgrēkus.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: Apdraudēto sugu Sarkanais saraksts, degunpērtiķis (International Union for Conservation of Nature: Proboscis Monkey, The IUCN Red List of Threatened Species)",
+          "url": "https://www.iucnredlist.org/species/14352/195372486"
+        },
+        {
+          "label": "Mičiganas Universitātes Zooloģijas muzejs: Dzīvnieku daudzveidība, degunpērtiķis (University of Michigan Museum of Zoology: Animal Diversity Web, Nasalis larvatus (proboscis monkey))",
+          "url": "https://animaldiversity.org/accounts/Nasalis_larvatus/"
+        }
+      ]
+    },
+    "siberian-crane": {
+      "commonName": "Leucogeranus leucogeranus",
+      "hook": "Augsta balta dzērve no Sibīrijas mitrājiem, tagad kritiski apdraudēta.",
+      "imageAlt": "Balta dzērve ar kailu sarkanu seju, tumšu knābi un rozā kājām stāv seklā ūdenī",
+      "what": "Šī dzērve (Leucogeranus leucogeranus) ir augsts, slaids balts putns ar melniem spārnu galiem, kailu ķieģeļsarkanu seju un sārti rozā kājām. Tā ir apmēram 1,4 m augsta, un tās spārnu izpletums ir no 2,1 līdz 2,3 m. Jaunajiem putniem apspalvojums ir kanēļkrāsā. Starptautiskā dabas aizsardzības savienība to iekļauj kategorijā «kritiski apdraudēta suga».",
+      "range": "Galvenā populācija ligzdo Sibīrijas ziemeļaustrumos un ziemo Pojanas ezerā Jandzi lejtecē Ķīnā. No rietumu un centrālās populācijas palikuši tikai daži putni, un viena dzērve joprojām ziemo Kaspijas jūras dienvidu krastā Irānā.",
+      "story": "Tā ir visvairāk ar ūdeni saistītā no dzērvēm un ligzdo un barojas purvos un citos seklos mitrājos. Ar roboto knābi tā izvelk no dūņām saknes un bumbuļus, bet ligzdošanas laikā ēd arī kukaiņus, zivis, sīkus zīdītājus un dzērvenes. Pāri dzied kopā duetā. Mātītes dēj divas olas, bet parasti izdzīvo tikai viens cālis.",
+      "when": "2018. gada novērtējumā kritiski apdraudēta, un tās skaits samazinās.",
+      "humanRole": "Starptautiskais dzērvju aizsardzības fonds min dzīvotņu zudumu, īpaši ūdens novadīšanas un mitrāju pārveidošanas dēļ, nelikumīgas medības, ķeršanu un saindēšanu, kā arī piesārņojumu.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: Apdraudēto sugu Sarkanais saraksts, Sibīrijas dzērve (International Union for Conservation of Nature: Siberian Crane, The IUCN Red List of Threatened Species)",
+          "url": "https://www.iucnredlist.org/species/22692053/134180990"
+        },
+        {
+          "label": "Starptautiskais dzērvju aizsardzības fonds: Sibīrijas dzērve (International Crane Foundation: Siberian Crane)",
+          "url": "https://savingcranes.org/species/siberian-crane/"
+        },
+        {
+          "label": "Mičiganas Universitātes Zooloģijas muzejs: Dzīvnieku daudzveidība, Sibīrijas dzērve (University of Michigan Museum of Zoology: Animal Diversity Web, Grus leucogeranus (Siberian crane))",
+          "url": "https://animaldiversity.org/accounts/Grus_leucogeranus/"
+        }
+      ]
     }
   }
 }

@@ -762,6 +762,50 @@
           "url": "https://animaldiversity.org/accounts/Tridacna_gigas/"
         }
       ]
+    },
+    "proboscis-monkey": {
+      "commonName": "Proboscis monkey",
+      "hook": "A Borneo monkey whose males carry a long, hanging nose.",
+      "imageAlt": "A male proboscis monkey with a long reddish nose, orange brown fur and grey limbs sitting on bare ground",
+      "what": "The proboscis monkey (Nasalis larvatus) is a large monkey of Borneo with reddish brown fur on the head and shoulders, grey arms, legs and tail, and a long tail. Adult males have a large, hanging nose that makes their calls louder, while females have a smaller nose. Males measure about 70 cm and females about 60 cm. The International Union for Conservation of Nature lists it as Endangered.",
+      "range": "Only on the island of Borneo, in Brunei, Indonesia and Malaysia, mostly near the coast. It lives in mangrove forest along rivers and estuaries, in swamps and in lowland rainforest.",
+      "story": "Proboscis monkeys are good swimmers and leap from trees into the water, and they can swim 20 m underwater. They live in groups of 3 to 32 animals, and several groups come together in the evening to sleep. They eat fruit, seeds, young leaves and shoots, especially of mangroves, and sometimes caterpillars.",
+      "when": "Endangered in the 2015 assessment, and its population is decreasing.",
+      "humanRole": "The International Union for Conservation of Nature lists hunting, logging, farming, housing and fire among the threats.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Proboscis Monkey, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/14352/195372486"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology: Animal Diversity Web, Nasalis larvatus (proboscis monkey)",
+          "url": "https://animaldiversity.org/accounts/Nasalis_larvatus/"
+        }
+      ]
+    },
+    "siberian-crane": {
+      "commonName": "Siberian crane",
+      "hook": "A tall white crane of Siberian wetlands, now Critically Endangered.",
+      "imageAlt": "A white Siberian crane with a bare red face, dark bill and pink legs standing in shallow water",
+      "what": "The Siberian crane (Leucogeranus leucogeranus) is a tall, slender white bird with black wing tips, a bare brick red face and reddish pink legs. It stands about 1.4 m tall and has a wingspan of 2.1 to 2.3 m. Young birds have cinnamon coloured plumage. The International Union for Conservation of Nature lists it as Critically Endangered.",
+      "range": "The main population breeds in north eastern Siberia and winters at Poyang Lake in the lower Yangtze basin of China. Only a few birds remain of the western and central populations, and a single crane still winters on the south coast of the Caspian Sea in Iran.",
+      "story": "It is the most aquatic of the cranes and nests and feeds in bogs, marshes and other shallow wetlands. It uses its serrated bill to pull roots and tubers from the mud, and in the breeding season it also eats insects, fish, small mammals and cranberries. Pairs sing together in a duet. Females lay two eggs, but usually only one chick survives.",
+      "when": "Critically Endangered in the 2018 assessment, and its population is decreasing.",
+      "humanRole": "The International Crane Foundation lists habitat loss, especially from water diversions and the conversion of wetlands, illegal hunting, trapping and poisoning, and pollution.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Siberian Crane, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/22692053/134180990"
+        },
+        {
+          "label": "International Crane Foundation: Siberian Crane",
+          "url": "https://savingcranes.org/species/siberian-crane/"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology: Animal Diversity Web, Grus leucogeranus (Siberian crane)",
+          "url": "https://animaldiversity.org/accounts/Grus_leucogeranus/"
+        }
+      ]
     }
   }
 }
