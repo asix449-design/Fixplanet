@@ -1,4 +1,5 @@
 import {
+  oceanAtlasLandCredit,
   oceanAtlasMeta,
   type OceanAtlasMeta,
   type OceanAtlasSlug,
@@ -35,6 +36,14 @@ export const oceanAtlasSectionLabels = {
 
 /** Oceans hub lede above the atlas grid, in all four languages. */
 export const oceanAtlasHubLede: Record<Locale, string> = oceanBlueLede;
+
+/** Coastline line on schematic ocean maps. English stays the shared data string. */
+export const oceanAtlasLandCreditByLocale: Record<Locale, string> = {
+  en: oceanAtlasLandCredit,
+  ru: 'Береговая линия: Natural Earth, суша в масштабе 1:110 000 000, общественное достояние.',
+  pl: 'Linia brzegowa: Natural Earth, ląd w skali 1:110 000 000, domena publiczna.',
+  lv: 'Krasta līnija: Natural Earth, sauszeme mērogā 1:110 000 000, publiskais domēns.',
+};
 
 const en: Record<OceanAtlasSlug, OceanAtlasCopy> = {
   'ocean-acidification': {

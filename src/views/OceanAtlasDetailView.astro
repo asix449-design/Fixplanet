@@ -4,7 +4,6 @@ import OceanRelated from '../components/OceanRelated.astro';
 import ShelfHeader from '../components/ShelfHeader.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import {
-  oceanAtlasLandCredit,
   oceanAtlasPreviewSrc,
   type OceanAtlasSlug,
 } from '../data/ocean-atlas';
@@ -17,6 +16,7 @@ import {
   oceanAtlasSectionLabels,
   resolveLocale,
 } from '../i18n';
+import { oceanAtlasLandCreditByLocale } from '../i18n/ocean-atlas';
 import { oceanBlueSectionLabels } from '../i18n/ocean-blue';
 import { realMapCredit } from '../i18n/real-map-credits';
 
@@ -91,7 +91,7 @@ const creditParts = map.credit ? map.credit.split(urlPattern) : [];
               ) : (
                 <>
                   {map.sourceOrg}. {maps.schematicNote}
-                  {map.usesCoastline ? <><br />{oceanAtlasLandCredit}</> : null}
+                  {map.usesCoastline ? <><br />{oceanAtlasLandCreditByLocale[locale]}</> : null}
                 </>
               )
             }
