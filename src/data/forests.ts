@@ -101,7 +101,7 @@ export const satelliteFrames: ForestFrameMeta[] = [
     sourceShort: 'NASA MODIS NDVI',
     sourceUrl: 'https://worldview.earthdata.nasa.gov/',
     license: 'Public domain (NASA)',
-    licenseUrl: 'https://www.earthdata.nasa.gov/learn/earth-observation-data-policy',
+    licenseUrl: 'https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-information-guidance',
     vintage: 'July 2001',
   },
   {
@@ -113,7 +113,7 @@ export const satelliteFrames: ForestFrameMeta[] = [
     sourceShort: 'NASA MODIS NDVI',
     sourceUrl: 'https://worldview.earthdata.nasa.gov/',
     license: 'Public domain (NASA)',
-    licenseUrl: 'https://www.earthdata.nasa.gov/learn/earth-observation-data-policy',
+    licenseUrl: 'https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-information-guidance',
     vintage: 'July 2005',
   },
   {
@@ -125,7 +125,7 @@ export const satelliteFrames: ForestFrameMeta[] = [
     sourceShort: 'NASA MODIS NDVI',
     sourceUrl: 'https://worldview.earthdata.nasa.gov/',
     license: 'Public domain (NASA)',
-    licenseUrl: 'https://www.earthdata.nasa.gov/learn/earth-observation-data-policy',
+    licenseUrl: 'https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-information-guidance',
     vintage: 'July 2010',
   },
   {
@@ -137,7 +137,7 @@ export const satelliteFrames: ForestFrameMeta[] = [
     sourceShort: 'NASA MODIS NDVI',
     sourceUrl: 'https://worldview.earthdata.nasa.gov/',
     license: 'Public domain (NASA)',
-    licenseUrl: 'https://www.earthdata.nasa.gov/learn/earth-observation-data-policy',
+    licenseUrl: 'https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-information-guidance',
     vintage: 'July 2015',
   },
   {
@@ -149,7 +149,7 @@ export const satelliteFrames: ForestFrameMeta[] = [
     sourceShort: 'NASA MODIS NDVI',
     sourceUrl: 'https://worldview.earthdata.nasa.gov/',
     license: 'Public domain (NASA)',
-    licenseUrl: 'https://www.earthdata.nasa.gov/learn/earth-observation-data-policy',
+    licenseUrl: 'https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-information-guidance',
     vintage: 'July 2020',
   },
   {
@@ -161,7 +161,7 @@ export const satelliteFrames: ForestFrameMeta[] = [
     sourceShort: 'NASA MODIS NDVI',
     sourceUrl: 'https://worldview.earthdata.nasa.gov/',
     license: 'Public domain (NASA)',
-    licenseUrl: 'https://www.earthdata.nasa.gov/learn/earth-observation-data-policy',
+    licenseUrl: 'https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-information-guidance',
     vintage: 'July 2024',
   },
   {
@@ -173,7 +173,7 @@ export const satelliteFrames: ForestFrameMeta[] = [
     sourceShort: 'NASA MODIS NDVI',
     sourceUrl: 'https://worldview.earthdata.nasa.gov/',
     license: 'Public domain (NASA)',
-    licenseUrl: 'https://www.earthdata.nasa.gov/learn/earth-observation-data-policy',
+    licenseUrl: 'https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-information-guidance',
     vintage: 'July 2025',
   },
 ];

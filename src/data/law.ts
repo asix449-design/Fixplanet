@@ -103,7 +103,7 @@ export const lawMeta: LawMeta[] = [
       },
       {
         label: 'UNFCCC: Paris Agreement (English PDF)',
-        url: 'https://unfccc.int/sites/default/files/english_paris_agreement.pdf',
+        url: 'https://unfccc.int/sites/default/files/resource/parisagreement_publication.pdf',
       },
       {
         label: 'UN Treaty Depositary: Paris Agreement',

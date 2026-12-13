@@ -132,7 +132,7 @@ export const pack2: Record<Locale, Record<string, SolutionCopy>> = {
       fixTitle: 'Utility-scale solar PV',
       problem:
         'Grids still meet a large share of midday and afternoon demand with fossil plants. Rooftops help households; they do not, by themselves, replace a power station.',
-      fix: 'Utility-scale photovoltaic plants are fields of modules feeding a substation. IEA’s solar-PV briefing treats PV as a core generating technology whose plants range from small arrays to gigawatt stations. Land, permitting, and grid connection queues decide how fast it grows. A desert array still needs a line, storage or flexible backup, and a plan for the land. It is not a rooftop microgrid.',
+      fix: 'Utility-scale photovoltaic plants are fields of modules feeding a substation. IEA’s solar-PV briefing treats PV as a core generating technology whose plants range from small arrays to gigawatt stations. Land, permitting, and grid connection queues decide how fast it grows. A desert array still needs a line, storage or flexible backup, and a plan for the land.',
       imageAlt: 'Satellite view of the Topaz Solar Farm: dark rectangular arrays across California Valley',
     },
     'offshore-wind': {
@@ -140,7 +140,7 @@ export const pack2: Record<Locale, Record<string, SolutionCopy>> = {
       fixTitle: 'Offshore wind',
       problem:
         'Onshore wind is constrained by land, neighbours, and weaker coastal winds. The better resource often sits over the sea, farther from people and closer to some coastal demand.',
-      fix: 'The IEA’s Offshore Wind Outlook 2019 called the technology rapidly maturing. In 2018 it supplied only a tiny fraction of world electricity; IEA’s Stated Policies path then saw capacity rising about fifteen-fold to 2040 and becoming a roughly $1 trillion investment class, helped by larger turbines and floating foundations. Farms still need ports, vessels, and onshore grid upgrades. Floating units are newer than fixed-bottom North Sea piles. Offshore wind is not a reason to skip onshore sites that already work.',
+      fix: 'The IEA’s Offshore Wind Outlook 2019 called the technology rapidly maturing. In 2018 it supplied only a tiny fraction of world electricity; IEA’s Stated Policies path then saw capacity rising about fifteen-fold to 2040 and becoming a roughly $1 trillion investment class, helped by larger turbines and floating foundations. Farms still need ports, vessels, and onshore grid upgrades. Floating units are newer than fixed-bottom North Sea piles.',
       imageAlt: 'A curved row of offshore wind turbines at Middelgrunden in the Øresund, with Copenhagen on the horizon',
     },
     'grid-scale-batteries': {
@@ -164,7 +164,7 @@ export const pack2: Record<Locale, Record<string, SolutionCopy>> = {
       fixTitle: 'Pumped-storage hydropower',
       problem:
         'Batteries cover hours. Grids with a lot of wind and solar also need longer, cheaper bulk storage. Few technologies move that much energy.',
-      fix: 'Pumped storage lifts water to an upper reservoir and runs it down through turbines when power is scarce. IEA’s Hydropower Special Market Report calls the flexibility of reservoirs and pumped plants unmatched, and forecasts pumped storage as 30% of net hydropower additions through 2030. IEA estimated existing conventional reservoirs can store about 1,500 TWh in one cycle: far more energy than today’s pumped fleet or batteries. New plants need two basins, years of permitting, and a market that pays for storage, not only kilowatt-hours. Pumping is not a new river.',
+      fix: 'Pumped storage lifts water to an upper reservoir and runs it down through turbines when power is scarce. IEA’s Hydropower Special Market Report calls the flexibility of reservoirs and pumped plants unmatched, and forecasts pumped storage as 30% of net hydropower additions through 2030. IEA estimated existing conventional reservoirs can store about 1,500 TWh in one cycle: far more energy than today’s pumped fleet or batteries. New plants need two basins, years of permitting, and a market that pays for storage, not only kilowatt-hours.',
       imageAlt: 'The tree-lined upper reservoir of Bath County Pumped Storage Station held in a mountain bowl',
     },
     hydropower: {

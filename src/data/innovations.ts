@@ -324,7 +324,7 @@ export const innovationMeta: InnovationMeta[] = [
     sources: [
       cite(
         'ESA: Biomass (FutureEO)',
-        'https://www.esa.int/Applications/Observing_the_Earth/FutureEO/Biomass',
+        'https://www.esa.int/missions/about-us/directorates/earth-observation-programmes/futureeo/biomass',
       ),
     ],
   },

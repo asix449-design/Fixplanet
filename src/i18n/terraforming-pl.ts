@@ -326,7 +326,7 @@ export const pl: Record<string, GeoCopy> = {
     jurisdiction: 'Grupy badawcze / próby mCDR przy wsparciu NOAA (bez komercyjnej licencji planetarnej)',
     yearStatus:
       'Ocean alkalinity enhancement (OAE); strategia National Academies dla oceanicznego CDR; przegląd NOAA OAP; granty NOPP. Status: badania.',
-    plan: 'Podnosi zasadowość wody morskiej (minerały lub elektrochemia) → większe pochłanianie CO₂. Nie mylić z nawożeniem żelazem.',
+    plan: 'Podnosi zasadowość wody morskiej (minerały lub elektrochemia), co zwiększa pochłanianie CO₂. Nie mylić z nawożeniem żelazem.',
     construction: 'Laboratoria, modele, wczesne próby terenowe; nie gotowa usługa klimatyczna.',
     outcome: 'Chemia, nie żelazne „zasiewanie” planktonu. Nadal badania.',
     lessons: 'Cykl życia, ekologia, monitoring. Nie zastępuje cięcia emisji.',
