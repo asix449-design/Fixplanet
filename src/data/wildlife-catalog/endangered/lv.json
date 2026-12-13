@@ -699,10 +699,10 @@
       ]
     },
     "great-indian-bustard": {
-      "commonName": "Ardeotis nigriceps",
+      "commonName": "Indijas melngalvas sīga",
       "hook": "Viens no smagākajiem putniem, kas spēj lidot, garkājains Indijas zālāju putns.",
       "imageAlt": "Liels putns ar garu baltu kaklu, melnu cepurīti un brūnu muguru sausā zālē",
-      "what": "Šis putns (Ardeotis nigriceps) ir liels, garkājains zemes putns ar baltu kaklu, melnu cepurīti uz galvas un brūnu muguru. Tas ir apmēram metru augsts un pieder pie smagākajiem putniem, kas spēj lidot. Starptautiskā dabas aizsardzības savienība to iekļauj kategorijā «kritiski apdraudēta suga».",
+      "what": "Indijas melngalvas sīga (Ardeotis nigriceps) ir liels, garkājains zemes putns ar baltu kaklu, melnu cepurīti uz galvas un brūnu muguru. Tas ir apmēram metru augsts un pieder pie smagākajiem putniem, kas spēj lidot. Starptautiskā dabas aizsardzības savienība to iekļauj kategorijā «kritiski apdraudēta suga».",
       "range": "Indijas rietumu un centrālās daļas sausie zālāji un pustuksneši, galvenokārt Radžastānā.",
       "story": "Tēviņi uzpūš rīkles maisu un izdod dobjas, dunošas skaņas, lai pievilinātu mātītes. Smagie un lidojumā neveiklie putni bieži ietriecas elektrolīnijās, kas tagad šķērso to zālājus.",
       "when": "Tagad kritiski apdraudēts, palikuši ļoti maz putnu.",
@@ -713,7 +713,7 @@
           "url": "https://iucn.org/content/big-birds-lose-out-a-crowded-world"
         },
         {
-          "label": "Vikipēdija: Ardeotis nigriceps",
+          "label": "Vikipēdija: Indijas melngalvas sīga",
           "url": "https://en.wikipedia.org/wiki/Great_Indian_bustard"
         }
       ]
@@ -764,6 +764,50 @@
         {
           "label": "Mičiganas Universitātes Zooloģijas muzejs: Dzīvnieku daudzveidība, milzu tridakna (University of Michigan Museum of Zoology: Animal Diversity Web, Tridacna gigas)",
           "url": "https://animaldiversity.org/accounts/Tridacna_gigas/"
+        }
+      ]
+    },
+    "proboscis-monkey": {
+      "commonName": "Kalimantānas gardegunpērtiķis",
+      "hook": "Borneo pērtiķis, kura tēviņiem ir garš, nokarens deguns.",
+      "imageAlt": "Pērtiķa tēviņš ar garu sarkanīgu degunu, oranžbrūnu kažoku un pelēkām ekstremitātēm sēž uz kailas zemes",
+      "what": "Kalimantānas gardegunpērtiķis (Nasalis larvatus) ir liels Borneo pērtiķis ar sarkanbrūnu kažoku uz galvas un pleciem, pelēkām rokām, kājām un asti un garu asti. Pieaugušiem tēviņiem ir liels, nokarens deguns, kas pastiprina to saucienus, bet mātītēm deguns ir mazāks. Tēviņi sasniedz apmēram 70 cm garumu, mātītes apmēram 60 cm. Starptautiskā dabas aizsardzības savienība to iekļauj kategorijā «stipri apdraudēta suga».",
+      "range": "Tikai Borneo salā, Brunejā, Indonēzijā un Malaizijā, galvenokārt piekrastes tuvumā. Tas dzīvo mangrovju mežos gar upēm un estuāriem, purvos un zemieņu lietus mežos.",
+      "story": "Šie pērtiķi labi peld un lec no kokiem ūdenī, un zem ūdens tie var nopeldēt 20 m. Tie dzīvo grupās no 3 līdz 32 dzīvniekiem, un vairākas grupas vakarā sapulcējas kopā nakšņot. Tie ēd augļus, sēklas, jaunas lapas un dzinumus, īpaši mangrovju, un reizēm kāpurus.",
+      "when": "2015. gada novērtējumā stipri apdraudēta suga, un tās skaits samazinās.",
+      "humanRole": "Starptautiskā dabas aizsardzības savienība starp draudiem min medības, mežu izciršanu, lauksaimniecību, apbūvi un ugunsgrēkus.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: Apdraudēto sugu Sarkanais saraksts, Kalimantānas gardegunpērtiķis (International Union for Conservation of Nature: Proboscis Monkey, The IUCN Red List of Threatened Species)",
+          "url": "https://www.iucnredlist.org/species/14352/195372486"
+        },
+        {
+          "label": "Mičiganas Universitātes Zooloģijas muzejs: Dzīvnieku daudzveidība, Kalimantānas gardegunpērtiķis (University of Michigan Museum of Zoology: Animal Diversity Web, Nasalis larvatus (proboscis monkey))",
+          "url": "https://animaldiversity.org/accounts/Nasalis_larvatus/"
+        }
+      ]
+    },
+    "siberian-crane": {
+      "commonName": "Baltā dzērve",
+      "hook": "Augsta balta dzērve no Sibīrijas mitrājiem, tagad kritiski apdraudēta.",
+      "imageAlt": "Balta dzērve ar kailu sarkanu seju, tumšu knābi un rozā kājām stāv seklā ūdenī",
+      "what": "Baltā dzērve (Leucogeranus leucogeranus) ir augsts, slaids balts putns ar melniem spārnu galiem, kailu ķieģeļsarkanu seju un sārti rozā kājām. Tā ir apmēram 1,4 m augsta, un tās spārnu izpletums ir no 2,1 līdz 2,3 m. Jaunajiem putniem apspalvojums ir kanēļkrāsā. Starptautiskā dabas aizsardzības savienība to iekļauj kategorijā «kritiski apdraudēta suga».",
+      "range": "Galvenā populācija ligzdo Sibīrijas ziemeļaustrumos un ziemo Pojanas ezerā Jandzi lejtecē Ķīnā. No rietumu un centrālās populācijas palikuši tikai daži putni, un viena dzērve joprojām ziemo Kaspijas jūras dienvidu krastā Irānā.",
+      "story": "Tā ir visvairāk ar ūdeni saistītā no dzērvēm un ligzdo un barojas purvos un citos seklos mitrājos. Ar roboto knābi tā izvelk no dūņām saknes un bumbuļus, bet ligzdošanas laikā ēd arī kukaiņus, zivis, sīkus zīdītājus un dzērvenes. Pāri dzied kopā duetā. Mātītes dēj divas olas, bet parasti izdzīvo tikai viens cālis.",
+      "when": "2018. gada novērtējumā kritiski apdraudēta, un tās skaits samazinās.",
+      "humanRole": "Starptautiskais dzērvju aizsardzības fonds min dzīvotņu zudumu, īpaši ūdens novadīšanas un mitrāju pārveidošanas dēļ, nelikumīgas medības, ķeršanu un saindēšanu, kā arī piesārņojumu.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: Apdraudēto sugu Sarkanais saraksts, Baltā dzērve (International Union for Conservation of Nature: Siberian Crane, The IUCN Red List of Threatened Species)",
+          "url": "https://www.iucnredlist.org/species/22692053/134180990"
+        },
+        {
+          "label": "Starptautiskais dzērvju aizsardzības fonds: Baltā dzērve (International Crane Foundation: Siberian Crane)",
+          "url": "https://savingcranes.org/species/siberian-crane/"
+        },
+        {
+          "label": "Mičiganas Universitātes Zooloģijas muzejs: Dzīvnieku daudzveidība, Baltā dzērve (University of Michigan Museum of Zoology: Animal Diversity Web, Grus leucogeranus (Siberian crane))",
+          "url": "https://animaldiversity.org/accounts/Grus_leucogeranus/"
         }
       ]
     }

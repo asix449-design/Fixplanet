@@ -769,6 +769,50 @@
           "url": "https://animaldiversity.org/accounts/Tridacna_gigas/"
         }
       ]
+    },
+    "proboscis-monkey": {
+      "commonName": "Nosacz sundajski",
+      "hook": "Małpa z Borneo, której samce noszą długi, zwisający nos.",
+      "imageAlt": "Samiec małpy z długim rudawym nosem, pomarańczowobrązowym futrem i szarymi kończynami siedzi na gołej ziemi",
+      "what": "Nosacz sundajski (Nasalis larvatus) to duża małpa z Borneo o rudawobrązowym futrze na głowie i barkach, szarych rękach, nogach i ogonie oraz długim ogonie. Dorosłe samce mają duży, zwisający nos, który wzmacnia ich głosy, a samice mają mniejszy nos. Samce mierzą około 70 cm, a samice około 60 cm. Międzynarodowa Unia Ochrony Przyrody uznaje ją za gatunek zagrożony.",
+      "range": "Tylko na wyspie Borneo, w Brunei, Indonezji i Malezji, głównie w pobliżu wybrzeża. Żyje w lasach namorzynowych wzdłuż rzek i estuariów, na bagnach i w nizinnych lasach deszczowych.",
+      "story": "Te małpy dobrze pływają i skaczą z drzew do wody, a pod wodą potrafią przepłynąć 20 m. Żyją w grupach od 3 do 32 osobników, a kilka grup zbiera się wieczorem razem na nocleg. Jedzą owoce, nasiona, młode liście i pędy, zwłaszcza namorzynów, a czasem gąsienice.",
+      "when": "W ocenie z 2015 roku gatunek zagrożony, a jego liczebność maleje.",
+      "humanRole": "Międzynarodowa Unia Ochrony Przyrody wymienia wśród zagrożeń polowania, wycinkę lasów, rolnictwo, zabudowę i pożary.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Czerwona Lista gatunków zagrożonych, nosacz sundajski (International Union for Conservation of Nature: Proboscis Monkey, The IUCN Red List of Threatened Species)",
+          "url": "https://www.iucnredlist.org/species/14352/195372486"
+        },
+        {
+          "label": "Muzeum Zoologii Uniwersytetu Michigan: Różnorodność zwierząt, nosacz sundajski (University of Michigan Museum of Zoology: Animal Diversity Web, Nasalis larvatus (proboscis monkey))",
+          "url": "https://animaldiversity.org/accounts/Nasalis_larvatus/"
+        }
+      ]
+    },
+    "siberian-crane": {
+      "commonName": "Żuraw biały",
+      "hook": "Wysoki biały żuraw syberyjskich mokradeł, dziś krytycznie zagrożony.",
+      "imageAlt": "Biały żuraw z nagą czerwoną twarzą, ciemnym dziobem i różowymi nogami stoi w płytkiej wodzie",
+      "what": "Żuraw biały (Leucogeranus leucogeranus) to wysoki, smukły biały ptak z czarnymi końcami skrzydeł, nagą ceglastoczerwoną twarzą i czerwonaworóżowymi nogami. Ma około 1,4 m wzrostu, a rozpiętość jego skrzydeł wynosi od 2,1 do 2,3 m. Młode ptaki mają cynamonowe upierzenie. Międzynarodowa Unia Ochrony Przyrody uznaje go za gatunek krytycznie zagrożony.",
+      "range": "Główna populacja gniazduje w północno-wschodniej Syberii i zimuje nad jeziorem Poyang w dolnym biegu Jangcy w Chinach. Z populacji zachodniej i środkowej zostało tylko kilka ptaków, a jeden żuraw nadal zimuje na południowym brzegu Morza Kaspijskiego w Iranie.",
+      "story": "To najbardziej wodny z żurawi, który gniazduje i żeruje na torfowiskach, bagnach i innych płytkich mokradłach. Ząbkowanym dziobem wyciąga z mułu korzenie i bulwy, a w okresie lęgowym zjada także owady, ryby, małe ssaki i żurawinę. Pary śpiewają razem w duecie. Samice składają dwa jaja, ale zwykle przeżywa tylko jedno pisklę.",
+      "when": "W ocenie z 2018 roku krytycznie zagrożony, a jego liczebność maleje.",
+      "humanRole": "Międzynarodowa Fundacja Ochrony Żurawi wymienia utratę siedlisk, zwłaszcza przez odprowadzanie wody i przekształcanie mokradeł, nielegalne polowania, chwytanie i trucie oraz zanieczyszczenia.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Czerwona Lista gatunków zagrożonych, żuraw biały (International Union for Conservation of Nature: Siberian Crane, The IUCN Red List of Threatened Species)",
+          "url": "https://www.iucnredlist.org/species/22692053/134180990"
+        },
+        {
+          "label": "Międzynarodowa Fundacja Ochrony Żurawi: Żuraw biały (International Crane Foundation: Siberian Crane)",
+          "url": "https://savingcranes.org/species/siberian-crane/"
+        },
+        {
+          "label": "Muzeum Zoologii Uniwersytetu Michigan: Różnorodność zwierząt, żuraw biały (University of Michigan Museum of Zoology: Animal Diversity Web, Grus leucogeranus (Siberian crane))",
+          "url": "https://animaldiversity.org/accounts/Grus_leucogeranus/"
+        }
+      ]
     }
   }
 }
