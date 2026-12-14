@@ -133,6 +133,34 @@
       "humanRole": "Introduced predators reduced the wētā to one island. Rat clearance, captive breeding, and island releases by the Department of Conservation and Auckland Zoo put animals back: only where predators stay out.",
       "sources": [],
       "sourcesNote": "NZTCS assessment (Deinacrida heteracantha); Department of Conservation Wetapunga page and giant wētā translocation guidance; Auckland Zoo, 2020."
+    },
+    "clouded-apollo": {
+      "commonName": "Clouded Apollo",
+      "hook": "A white butterfly with glassy wing tips that is specially protected in Latvia.",
+      "imageAlt": "A pale Clouded Apollo butterfly with thin, nearly transparent wings and dark veins resting on a green grass head",
+      "what": "The Clouded Apollo (Parnassius mnemosyne) is a white butterfly with a wingspan of 56 to 70 mm, and females are slightly larger than males. Its rounded wings are thinly scaled, the outer part is semi transparent, the veins are dark and the forewing has two dark spots. The International Union for Conservation of Nature lists it as Least Concern.",
+      "range": "It lives across Europe except the British Isles, and in Asia from the Caucasus and Asia Minor to southern Siberia. In Latvia it is found in western Kurzeme, in Vidzeme south to the Daugava and in northern Latgale, but it has not been recorded in Zemgale or Sēlija. It lives in moderately wet to wet meadows, in sparse deciduous and mixed forests, in clearings and at forest edges where corydalis grows.",
+      "story": "Its caterpillars are black with yellow spots and feed on the leaves of corydalis. By day they hide in the top layer of soil, and they feed only at night. A female lays 40 to 50 eggs, and the species spends the winter as eggs. The caterpillars hatch in April or early May, and the pupa, a stage that lasts two weeks, forms on the ground or in leaves inside a thick cocoon.",
+      "when": "Least Concern in the global assessment of 2020 and in the European assessment of 2023. In the Latvian assessment of 2023 it is Near Threatened, because its sites are few, small and isolated. Some local populations have vanished, for example on Moricsala, but more new sites have been found in the last ten years.",
+      "humanRole": "The Latvian Red Data Book names intensive forest management that fragments its habitat, scrub overgrowing meadows and forest edges, and nitrogen enrichment from intensive farming, overgrazing and fertiliser among the threats. It is specially protected in Latvia and listed among the species needing strict protection under the Habitats Directive of the European Union.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Clouded Apollo, The IUCN Red List of Threatened Species (global assessment)",
+          "url": "https://www.iucnredlist.org/species/174210/122602056"
+        },
+        {
+          "label": "International Union for Conservation of Nature: Clouded Apollo, The IUCN Red List of Threatened Species (Europe assessment)",
+          "url": "https://www.iucnredlist.org/species/174210/211392391"
+        },
+        {
+          "label": "LIFE FOR SPECIES project: Latvijas Sarkanā grāmata, Cīrulīšu dižtauriņš (Latvian Red Data Book, Clouded Apollo)",
+          "url": "https://sarkanagramata.lu.lv/suga/cirulisu-diztaurins/"
+        },
+        {
+          "label": "Nature Conservation Agency of Latvia: Protected species",
+          "url": "https://www.daba.gov.lv/lv/aizsargajamas-sugas"
+        }
+      ]
     }
   }
 }

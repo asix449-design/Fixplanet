@@ -133,6 +133,34 @@
       "humanRole": "Wprowadzone drapieżniki ścięły wetę do jednej wyspy. Usunięcie szczurów, hodowla i wsiedlenia na wyspy przez Departament Ochrony Przyrody Nowej Zelandii i zoo w Auckland przywróciły zwierzęta: tylko tam, gdzie drapieżniki zostają poza wyspą.",
       "sources": [],
       "sourcesNote": "Ocena według nowozelandzkiego systemu klasyfikacji zagrożeń (Deinacrida heteracantha); strona Departamentu Ochrony Przyrody Nowej Zelandii o wetapunga i wytyczne translokacji wielkich wet; zoo w Auckland, 2020."
+    },
+    "clouded-apollo": {
+      "commonName": "Niepylak mnemozyna",
+      "hook": "Biały motyl o szklistych końcach skrzydeł, objęty na Łotwie szczególną ochroną.",
+      "imageAlt": "Blady niepylak mnemozyna o cienkich, niemal przezroczystych skrzydłach i ciemnych żyłkach siedzi na zielonym kłosku trawy",
+      "what": "Niepylak mnemozyna (Parnassius mnemosyne) to biały motyl o rozpiętości skrzydeł od 56 do 70 mm, a samice są nieco większe od samców. Jego zaokrąglone skrzydła są rzadko pokryte łuskami, zewnętrzna część jest półprzezroczysta, żyłki są ciemne, a na przednim skrzydle widać dwie ciemne plamki. Międzynarodowa Unia Ochrony Przyrody uznaje go za gatunek najmniejszej troski.",
+      "range": "Występuje w całej Europie poza Wyspami Brytyjskimi oraz w Azji od Kaukazu i Azji Mniejszej po południową Syberię. Na Łotwie spotyka się go w zachodniej części krainy Kurzeme, w Vidzeme na południe do Dźwiny i w północnej części Latgale, ale nie stwierdzono go w Zemgale ani w krainie Sēlija. Żyje na umiarkowanie wilgotnych i wilgotnych łąkach, w rzadkich lasach liściastych i mieszanych, na zrębach i skrajach lasów, gdzie rośnie kokorycz.",
+      "story": "Jego gąsienice są czarne z żółtymi plamkami i żywią się liśćmi kokoryczy. W dzień chowają się w wierzchniej warstwie gleby, a żerują tylko w nocy. Samica składa od 40 do 50 jaj, a gatunek zimuje w stadium jaja. Gąsienice wylęgają się w kwietniu lub na początku maja, a poczwarka, której stadium trwa dwa tygodnie, powstaje na ziemi lub w liściach w gęstym kokonie.",
+      "when": "W ocenie światowej z 2020 roku i w ocenie europejskiej z 2023 roku jest to gatunek najmniejszej troski. W łotewskiej ocenie z 2023 roku jest gatunkiem bliskim zagrożenia, ponieważ jego stanowiska są nieliczne, małe i izolowane. Niektóre lokalne populacje zniknęły, na przykład na stanowisku Moricsala, ale w ciągu ostatnich dziesięciu lat znaleziono więcej nowych stanowisk.",
+      "humanRole": "Czerwona Księga Łotwy wymienia wśród zagrożeń intensywną gospodarkę leśną, która rozdrabnia siedliska, zarastanie łąk i skrajów lasów krzewami oraz wzbogacanie środowiska w azot z powodu intensywnego rolnictwa, nadmiernego wypasu i nawożenia. Na Łotwie gatunek podlega szczególnej ochronie i jest wpisany na listę gatunków wymagających ścisłej ochrony w dyrektywie siedliskowej Unii Europejskiej.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Czerwona Lista gatunków zagrożonych, niepylak mnemozyna, ocena światowa (International Union for Conservation of Nature: Clouded Apollo, The IUCN Red List of Threatened Species, global assessment)",
+          "url": "https://www.iucnredlist.org/species/174210/122602056"
+        },
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Czerwona Lista gatunków zagrożonych, niepylak mnemozyna, ocena dla Europy (International Union for Conservation of Nature: Clouded Apollo, The IUCN Red List of Threatened Species, Europe assessment)",
+          "url": "https://www.iucnredlist.org/species/174210/211392391"
+        },
+        {
+          "label": "Projekt LIFE FOR SPECIES: Czerwona Księga Łotwy, niepylak mnemozyna (LIFE FOR SPECIES project: Latvijas Sarkanā grāmata, Cīrulīšu dižtauriņš)",
+          "url": "https://sarkanagramata.lu.lv/suga/cirulisu-diztaurins/"
+        },
+        {
+          "label": "Łotewski Urząd Ochrony Przyrody: Gatunki chronione (Nature Conservation Agency of Latvia: Protected species)",
+          "url": "https://www.daba.gov.lv/lv/aizsargajamas-sugas"
+        }
+      ]
     }
   }
 }

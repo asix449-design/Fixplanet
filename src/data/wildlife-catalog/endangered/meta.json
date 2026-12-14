@@ -3372,6 +3372,106 @@
         "added": "2026-12-13",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "european-eel",
+      "scientificName": "Anguilla anguilla",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "endangered",
+      "tags": [],
+      "group": "fish",
+      "taxon": {
+        "class": "Actinopterygii",
+        "order": "Anguilliformes",
+        "family": "Anguillidae"
+      },
+      "iucn": {
+        "category": "CR",
+        "scope": "global",
+        "verifiedVia": "gbif",
+        "checkedAt": "2026-12-14",
+        "assessmentUrl": "https://www.iucnredlist.org/species/60344/152845178",
+        "iucnTaxonId": "60344"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "freshwater",
+          "marine"
+        ],
+        "current": {
+          "continents": [
+            "EU",
+            "AF"
+          ],
+          "oceans": [
+            "ATL"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.5,
+          "unit": "m",
+          "mean": 0.5,
+          "range": [
+            0.4,
+            0.6
+          ],
+          "confidence": "range_midpoint",
+          "basis": "usual body length (males 21 to 44 cm, females 26 to 101 cm, can exceed 1 m)",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "lsg-ee-len",
+              "url": "https://sarkanagramata.lu.lv/suga/eiropas-zutis/",
+              "title": "LIFE FOR SPECIES project: Latvijas Sarkanā grāmata, Eiropas zutis (Latvian Red Data Book, European Eel)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                40,
+                60
+              ],
+              "quote": "parasti 40 līdz 60 cm garš, taču var pārsniegt 1 m"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-14"
+        }
+      },
+      "image": {
+        "file": "european-eel.webp",
+        "kind": "photo",
+        "credit": "jujurenoult / Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anguilla_anguilla_Corse.jpg",
+        "width": 1200,
+        "height": 900,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: European Eel, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/60344/152845178"
+        },
+        {
+          "label": "LIFE FOR SPECIES project: Latvijas Sarkanā grāmata, Eiropas zutis (Latvian Red Data Book, European Eel)",
+          "url": "https://sarkanagramata.lu.lv/suga/eiropas-zutis/"
+        },
+        {
+          "label": "Council of the European Union: Council Regulation (EC) No 1100/2007 establishing measures for the recovery of the stock of European eel",
+          "url": "https://eur-lex.europa.eu/eli/reg/2007/1100/oj/eng"
+        }
+      ],
+      "provenance": {
+        "batch": "daily-2026-12-14",
+        "added": "2026-12-14",
+        "suppliedBy": []
+      }
     }
   ]
 }

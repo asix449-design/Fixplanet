@@ -813,6 +813,30 @@
           "url": "https://animaldiversity.org/accounts/Grus_leucogeranus/"
         }
       ]
+    },
+    "european-eel": {
+      "commonName": "Węgorz europejski",
+      "hook": "Ryba, która dorasta w europejskich wodach i płynie na tarło do Morza Sargassowego, a dziś jest krytycznie zagrożona.",
+      "imageAlt": "Zielonożółty węgorz europejski z małym okiem i smukłym, gładkim ciałem leży na piaszczystym dnie wśród roślin wodnych",
+      "what": "Węgorz europejski (Anguilla anguilla) to smukła, długa, walcowata ryba. Zwykle ma od 40 do 60 cm długości, ale może przekraczać 1 m, a samice są większe od samców. Przechodzi kilka stadiów: przezroczysta larwa o kształcie liścia, węgorz szklisty, węgorz żółty i węgorz srebrzysty. Międzynarodowa Unia Ochrony Przyrody uznaje go za gatunek krytycznie zagrożony.",
+      "range": "Żyje w słodkich, przybrzeżnych i morskich wodach Europy i Afryki Północnej, w tym w całym basenie Morza Bałtyckiego. W naturze występuje tylko w wodach połączonych z morzem. Jego tarlisko leży na Morzu Sargassowym, ale samego tarła nigdy nie widziano. Prądy oceaniczne niosą larwy do wybrzeży Europy i Afryki Północnej.",
+      "story": "Po stadium węgorza szklistego wiele węgorzy wpływa w górę rzek i staje się węgorzami żółtymi, które żerują i rosną od 2 do ponad 50 lat. Potem srebrzeją i jesienią zaczynają wędrówkę na tarło do Morza Sargassowego. Węgorze mogą żyć ponad 50 lat i giną po rozmnożeniu.",
+      "when": "Krytycznie zagrożony w ocenie światowej z 2018 roku, opublikowanej w 2020 roku, a jego liczebność maleje. Do 2001 roku naturalny napływ węgorzy szklistych spadł do około 1 lub 2 procent rocznej ilości sprzed 1980 roku i nie widać prawdziwej odbudowy. W Morzu Bałtyckim naturalny napływ młodych węgorzy zmniejszył się od 1981 do 2012 roku o 95 procent. Na Łotwie w ocenie z 2023 roku również jest krytycznie zagrożony.",
+      "humanRole": "Czerwona Księga Łotwy wymienia wśród zagrożeń niezrównoważone połowy, zapory elektrowni wodnych, które blokują drogi wędrówki i zabijają węgorze w turbinach, zanieczyszczenie, pasożytniczego robaka i wirusy. Naukowa rada Międzynarodowej Rady Badań Morza mówi, że połowy w całym zasięgu gatunku powinny wynosić zero. Od 1920 roku węgorze wypuszczano do ponad 100 jezior i 26 rzek na Łotwie, a rozporządzenie Unii Europejskiej z 2007 roku ustanawia środki odbudowy zasobów.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Czerwona Lista gatunków zagrożonych, węgorz europejski (International Union for Conservation of Nature: European Eel, The IUCN Red List of Threatened Species)",
+          "url": "https://www.iucnredlist.org/species/60344/152845178"
+        },
+        {
+          "label": "Projekt LIFE FOR SPECIES: Czerwona Księga Łotwy, węgorz europejski (LIFE FOR SPECIES project: Latvijas Sarkanā grāmata, Eiropas zutis)",
+          "url": "https://sarkanagramata.lu.lv/suga/eiropas-zutis/"
+        },
+        {
+          "label": "Rada Unii Europejskiej: Rozporządzenie Rady (WE) nr 1100/2007 ustanawiające środki służące odbudowie zasobów węgorza europejskiego (Council of the European Union: Council Regulation (EC) No 1100/2007 establishing measures for the recovery of the stock of European eel)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2007/1100/oj/eng"
+        }
+      ]
     }
   }
 }

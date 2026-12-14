@@ -810,6 +810,30 @@
           "url": "https://animaldiversity.org/accounts/Grus_leucogeranus/"
         }
       ]
+    },
+    "european-eel": {
+      "commonName": "Eiropas zutis",
+      "hook": "Zivs, kas uzaug Eiropas ūdeņos un dodas nārstot uz Sargasu jūru, un tagad ir kritiski apdraudēta.",
+      "imageAlt": "Zaļgani dzeltens Eiropas zutis ar mazu aci un slaidu, gludu ķermeni guļ uz smilšaina dibena starp ūdensaugiem",
+      "what": "Eiropas zutis (Anguilla anguilla) ir slaida, gara, cilindriska zivs. Parasti tā ir 40 līdz 60 cm gara, taču var pārsniegt 1 m, un mātītes ir lielākas par tēviņiem. Tā iziet vairākas attīstības stadijas: caurspīdīgs lapas formas kāpurs, stikla zutis, dzeltenzutis un sudrabzutis. Starptautiskā dabas aizsardzības savienība to iekļauj kategorijā «kritiski apdraudēta suga».",
+      "range": "Tas dzīvo saldūdeņos, piekrastes un jūras ūdeņos Eiropā un Ziemeļāfrikā, ieskaitot visu Baltijas jūras baseinu. Dabā tas sastopams tikai ūdeņos, kas savienoti ar jūru. Tā nārsta apgabals ir Sargasu jūrā, taču pašu nārstu vēl nekad nav redzējuši. Okeāna straumes kāpurus aiznes uz Eiropas un Ziemeļāfrikas krastiem.",
+      "story": "Pēc stikla zuša stadijas daudzi zuši dodas augšup pa upēm un kļūst par dzeltenzušiem, kas barojas un aug no 2 līdz vairāk nekā 50 gadiem. Pēc tam tie kļūst sudrabaini un rudenī sāk nārsta migrāciju uz Sargasu jūru. Zuši var dzīvot vairāk nekā 50 gadu un pēc vairošanās iet bojā.",
+      "when": "Pasaules 2018. gada novērtējumā, kas publicēts 2020. gadā, suga ir kritiski apdraudēta, un tās skaits samazinās. Līdz 2001. gadam dabiskā stikla zušu pieplūde bija nokritusies līdz aptuveni 1 līdz 2 procentiem no gada apjoma pirms 1980. gada, un patiesa atveseļošanās nav redzama. Baltijas jūrā dabiskā jauno zušu pieplūde no 1981. līdz 2012. gadam samazinājās par 95 procentiem. Latvijas 2023. gada novērtējumā tas arī ir kritiski apdraudēts.",
+      "humanRole": "Latvijas Sarkanā grāmata starp draudiem min neilgtspējīgu zveju, hidroelektrostaciju aizsprostus, kas bloķē migrācijas ceļus un nogalina zušus turbīnās, piesārņojumu, parazītisku tārpu un vīrusus. Starptautiskās Jūras pētniecības padomes zinātniskais ieteikums ir, ka nozvejai visā izplatības areālā jābūt nullei. Kopš 1920. gada zuši Latvijā ielaisti vairāk nekā 100 ezeros un 26 upēs, un Eiropas Savienības 2007. gada regula nosaka pasākumus krājumu atjaunošanai.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: Apdraudēto sugu Sarkanais saraksts, Eiropas zutis (International Union for Conservation of Nature: European Eel, The IUCN Red List of Threatened Species)",
+          "url": "https://www.iucnredlist.org/species/60344/152845178"
+        },
+        {
+          "label": "Projekts LIFE FOR SPECIES: Latvijas Sarkanā grāmata, Eiropas zutis (LIFE FOR SPECIES project: Latvijas Sarkanā grāmata, Eiropas zutis)",
+          "url": "https://sarkanagramata.lu.lv/suga/eiropas-zutis/"
+        },
+        {
+          "label": "Eiropas Savienības Padome: Padomes Regula (EK) Nr. 1100/2007, ar ko nosaka pasākumus Eiropas zušu krājumu atjaunošanai (Council of the European Union: Council Regulation (EC) No 1100/2007 establishing measures for the recovery of the stock of European eel)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2007/1100/oj/eng"
+        }
+      ]
     }
   }
 }
