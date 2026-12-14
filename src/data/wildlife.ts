@@ -130,6 +130,40 @@ export function wildlifeImageSrc(image: ImageCredit): string {
   return `/images/wildlife/${image.file}`;
 }
 
+/**
+ * Card and page headings. On the extinct shelf the scientific name is the main
+ * title in every locale and the local common name is the subtitle. Elsewhere the
+ * common name leads and the scientific name is the subtitle.
+ */
+export type SpeciesHeading = {
+  title: string;
+  titleItalic: boolean;
+  subtitle?: string;
+  subtitleItalic: boolean;
+};
+
+export function speciesHeading(
+  species: Pick<Species, 'status' | 'commonName' | 'scientificName'>,
+): SpeciesHeading {
+  const { commonName, scientificName } = species;
+  if (species.status === 'extinct') {
+    const sameAsTitle = commonName.trim().toLowerCase() === scientificName.toLowerCase();
+    return {
+      title: scientificName,
+      titleItalic: true,
+      subtitle: sameAsTitle ? undefined : commonName,
+      // A genus-only common name such as "Palaeopropithecus" is still a Latin name.
+      subtitleItalic: scientificName.toLowerCase().startsWith(commonName.trim().toLowerCase()),
+    };
+  }
+  return {
+    title: commonName,
+    titleItalic: commonName === scientificName,
+    subtitle: scientificName,
+    subtitleItalic: true,
+  };
+}
+
 /** Hub-only hero. Species shelves keep the blurred section backdrop. */
 export const wildlifeHubBackdrop = {
   file: 'wildlife-hub-bg.jpg',

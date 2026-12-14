@@ -1,7 +1,7 @@
 ---
 import CitedSourceList from '../components/CitedSourceList.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { wildlifeImageSrc, type Species } from '../data/wildlife';
+import { speciesHeading, wildlifeImageSrc, type Species } from '../data/wildlife';
 import { getUi, localizePath, resolveLocale } from '../i18n';
 import { globalScopeLabel } from '../lib/wildlife-catalog/scope-label';
 import { licenseCaption } from '../i18n/license-caption';
@@ -14,7 +14,8 @@ const locale = resolveLocale(Astro.currentLocale);
 const ui = getUi(locale);
 const { species } = Astro.props;
 const scopeLabel = globalScopeLabel(locale, species.iucnScope);
-const title = `${species.commonName}: Fix Planet`;
+const heading = speciesHeading(species);
+const title = `${heading.title}: Fix Planet`;
 const image = wildlifeImageSrc(species.image);
 const clickableSources = species.sourcesList?.length
   ? species.sourcesList
@@ -53,8 +54,12 @@ const heads =
         >
       </p>
       <div class="eyebrow wildlife-on-dark">{ui.wildlifePage.status[species.status]}</div>
-      <h1 id="species-heading">{species.commonName === species.scientificName ? <em>{species.commonName}</em> : species.commonName}</h1>
-      <p class="scientific-kicker"><em>{species.scientificName}</em></p>
+      <h1 id="species-heading">{heading.titleItalic ? <em>{heading.title}</em> : heading.title}</h1>
+      {
+        heading.subtitle ? (
+          <p class="scientific-kicker">{heading.subtitleItalic ? <em>{heading.subtitle}</em> : heading.subtitle}</p>
+        ) : null
+      }
     </div>
   </header>
 

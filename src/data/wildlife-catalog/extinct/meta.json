@@ -1570,7 +1570,7 @@
     },
     {
       "slug": "laughing-owl",
-      "scientificName": "Sceloglaux albifacies",
+      "scientificName": "Ninox albifacies",
       "rank": "species",
       "parentSpecies": null,
       "primaryShelf": "extinct",
@@ -2042,7 +2042,7 @@
     },
     {
       "slug": "toolache-wallaby",
-      "scientificName": "Macropus greyi",
+      "scientificName": "Notamacropus greyi",
       "rank": "species",
       "parentSpecies": null,
       "primaryShelf": "extinct",
