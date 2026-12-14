@@ -12,6 +12,9 @@ import { readJson, readShelfFiles } from '../lib/wildlife-catalog/read.mjs';
 
 const SHELVES = ['endangered', 'extinct'] as const;
 
+// Cards leaving the extinct shelf keep their common-name scale label.
+const EXTINCT_COMMON_LABEL = new Set(['baiji', 'spixs-macaw']);
+
 type ScaleShelf = (typeof SHELVES)[number];
 
 type SharedCopy = {
@@ -310,6 +313,8 @@ export function getCatalogSizeScale(shelf: string, locale: Locale, sourcesLabel:
       const image = card.scale?.image;
       const sortKey = card.scale?.sortKey;
       if (!heightText || !lengthText || !heightM || !lengthM || !image?.webp || !image.pxW || !image.pxH || !(sortKey > 0)) return null;
+      // Extinct shelf: the Latin name is the main title (#178), so the scale label uses it too.
+      const latinLabel = shelf === 'extinct' && !!card.scientificName && !EXTINCT_COMMON_LABEL.has(card.slug);
       const basis = drawBasis(card, methods);
       const mPerUnit = basis === 'height' ? heightM / image.pxH : lengthM / image.pxW;
       const photoGeom = geom(image.pxW, image.pxH, image.pxH, mPerUnit);
@@ -337,8 +342,8 @@ export function getCatalogSizeScale(shelf: string, locale: Locale, sourcesLabel:
         group: groupIdFor(sortKey, card.scale?.sizeGroup, scale.groups),
         animal: {
           slug: card.slug,
-          name: copy.commonName,
-          nameItalic: copy.commonName === card.scientificName,
+          name: latinLabel ? card.scientificName! : copy.commonName,
+          nameItalic: latinLabel || copy.commonName === card.scientificName,
           caption,
           credit,
           licenceHref: image.licenseUrl || '',
