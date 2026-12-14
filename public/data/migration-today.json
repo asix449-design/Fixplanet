@@ -21,22 +21,22 @@
       },
       {
         "id": "bidibidi",
-        "population": 211130,
-        "asOf": "2026-10-31",
-        "sourceUrl": "https://data.unhcr.org/en/documents/details/124732"
+        "population": 211811,
+        "asOf": "2026-11-30",
+        "sourceUrl": "https://data.unhcr.org/en/documents/details/125074"
       },
       {
         "id": "zaatari",
-        "population": 43067,
-        "asOf": "2026-10-31",
-        "sourceUrl": "https://data.unhcr.org/en/documents/details/124758"
+        "population": 42326,
+        "asOf": "2026-11-30",
+        "sourceUrl": "https://data.unhcr.org/en/documents/details/125091"
       }
     ]
   },
   "borderDetections": {
     "source2024Url": "https://www.frontex.europa.eu/media-centre/news/news-release/irregular-border-crossings-into-eu-drop-sharply-in-2024-oqpweX",
     "source2025Url": "https://www.frontex.europa.eu/media-centre/news/news-release/frontex-irregular-border-crossings-down-26-in-2025-europe-must-stay-prepared-lyKpVb",
-    "sourceLatestUrl": "https://www.frontex.europa.eu/media-centre/news/news-release/frontex-irregular-border-crossings-into-the-eu-down-29-in-the-first-ten-months-of-2026-Yj3qp4",
+    "sourceLatestUrl": "https://www.frontex.europa.eu/media-centre/news/news-release/frontex-eu-irregular-crossings-down-19-but-canary-islands-see-record-month-HY6tGw",
     "years": [
       {
         "year": 2024,

@@ -181,7 +181,7 @@ export const enToday: TodayShelfCopy = {
   },
   campsTitle: 'Largest camps and settlements',
   campsLead:
-    'Five named settlements with a published headcount. The date on each card is the date of that figure: 31 October 2026.',
+    'Five named settlements with a published headcount. The date on each card is the date of that figure.',
   campsHonesty:
     'Sizes are operational figures for the date on each card. The list is these five large named settlements.',
   campsRegister:
@@ -211,13 +211,13 @@ export const enToday: TodayShelfCopy = {
       name: 'Bidibidi',
       country: 'Uganda',
       note: 'Bidibidi settlement, Yumbe District. Most residents were displaced from South Sudan.',
-      source: 'Uganda settlement figures, 31 October 2026',
+      source: 'Uganda settlement figures, 30 November 2026',
     },
     zaatari: {
       name: 'Zaatari',
       country: 'Jordan',
-      note: 'Zaatari camp. Most residents were displaced from Syria. Jordan population figures, 31 October 2026.',
-      source: 'Jordan population figures, 31 October 2026',
+      note: 'Zaatari camp. Most residents were displaced from Syria. Jordan population figures, 30 November 2026.',
+      source: 'Jordan population figures, 30 November 2026',
     },
   },
   detectionsTitle: 'European Union border detections, 2024 and 2025',
@@ -238,9 +238,9 @@ export const enToday: TodayShelfCopy = {
   detectionsSource2024: 'Frontex, irregular border crossings into the European Union in 2024',
   detectionsSource2025: 'Frontex, irregular border crossings in 2025',
   detectionsLatest:
-    'Preliminary figures for January to October 2026: almost 110,000 detections, 29 percent fewer than in the same months of 2025. Eastern Mediterranean about 38,200 (12 percent fewer), Central Mediterranean about 26,600 (55 percent fewer), Western Mediterranean about 19,700 (21 percent more, the only major route with an increase), Western Africa about 12,300 (13 percent fewer). In October, detections on the Western African route were four times higher than a year earlier.',
+    'Preliminary figures for January to November 2026: about 135,700 detections, 19 percent fewer than in the same months of 2025. Eastern Mediterranean about 43,300 (8 percent fewer), Central Mediterranean about 29,000 (54 percent fewer), Western Mediterranean about 20,300 (17 percent more), Western Africa about 29,100 (73 percent more). November was the busiest month on the Western African route since Frontex began monthly records in 2009, with about 16,700 crossings detected.',
   detectionsSourceLatest:
-    'Frontex, irregular border crossings in January to October 2026 (preliminary, 13 November 2026)',
+    'Frontex, irregular border crossings in January to November 2026 (preliminary, 11 December 2026)',
   yearCopy: {
     '2024': {
       note: 'Just over 239,000 detections, 38 percent below 2023. Lowest since 2021 at the time of the 2024 release.',
