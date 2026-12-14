@@ -180,7 +180,7 @@ export const lvToday: TodayShelfCopy = {
   },
   campsTitle: 'Lielākās nometnes un apmetnes',
   campsLead:
-    'Piecas nosauktas apmetnes ar publicētu cilvēku skaitu. Datums katrā kartītē ir šī skaitļa datums: 2026. gada 31. oktobris.',
+    'Piecas nosauktas apmetnes ar publicētu cilvēku skaitu. Datums katrā kartītē ir šī skaitļa datums.',
   campsHonesty:
     'Izmēri ir operatīvie skaitļi kartītes datumā. Sarakstā ir šīs piecas lielās nosauktās apmetnes.',
   campsRegister:
@@ -210,13 +210,13 @@ export const lvToday: TodayShelfCopy = {
       name: 'Bidibidi',
       country: 'Uganda',
       note: 'Bidibidi apmetne Jumbes apgabalā. Lielākā daļa iedzīvotāju bija pārvietoti no Dienvidsudānas.',
-      source: 'Ugandas apmetņu dati, 2026. gada 31. oktobris',
+      source: 'Ugandas apmetņu dati, 2026. gada 30. novembris',
     },
     zaatari: {
       name: 'Zātari',
       country: 'Jordānija',
-      note: 'Zātari nometne. Lielākā daļa iedzīvotāju bija pārvietoti no Sīrijas. Jordānijas iedzīvotāju dati, 2026. gada 31. oktobrī.',
-      source: 'Jordānijas iedzīvotāju dati, 2026. gada 31. oktobris',
+      note: 'Zātari nometne. Lielākā daļa iedzīvotāju bija pārvietoti no Sīrijas. Jordānijas iedzīvotāju dati, 2026. gada 30. novembrī.',
+      source: 'Jordānijas iedzīvotāju dati, 2026. gada 30. novembris',
     },
   },
   detectionsTitle: 'Atklājumi Eiropas Savienības robežās, 2024. un 2025. gads',
@@ -239,9 +239,9 @@ export const lvToday: TodayShelfCopy = {
   detectionsSource2025:
     'Eiropas Robežu un krasta apsardzes aģentūra, neregulāri robežšķērsojumi 2025. gadā',
   detectionsLatest:
-    'Provizoriskie dati no 2026. gada janvāra līdz oktobrim: gandrīz 110 000 atklājumu, par 29 procentiem mazāk nekā tajos pašos 2025. gada mēnešos. Vidusjūras austrumu daļa: ap 38 200 (par 12 procentiem mazāk), Vidusjūras centrālā daļa: ap 26 600 (par 55 procentiem mazāk), Vidusjūras rietumu daļa: ap 19 700 (par 21 procentu vairāk, vienīgais lielais maršruts ar pieaugumu), Rietumāfrika: ap 12 300 (par 13 procentiem mazāk). Oktobrī Rietumāfrikas maršrutā atklājumu bija četras reizes vairāk nekā gadu iepriekš.',
+    'Provizoriskie dati no 2026. gada janvāra līdz novembrim: ap 135 700 atklājumu, par 19 procentiem mazāk nekā tajos pašos 2025. gada mēnešos. Vidusjūras austrumu daļa: ap 43 300 (par 8 procentiem mazāk), Vidusjūras centrālā daļa: ap 29 000 (par 54 procentiem mazāk), Vidusjūras rietumu daļa: ap 20 300 (par 17 procentiem vairāk), Rietumāfrika: ap 29 100 (par 73 procentiem vairāk). Novembrī Rietumāfrikas maršrutā atklāja ap 16 700 šķērsojumu, un tas bija aktīvākais mēnesis šajā maršrutā, kopš aģentūra sāka mēneša uzskaiti 2009. gadā.',
   detectionsSourceLatest:
-    'Eiropas Robežu un krasta apsardzes aģentūra, neregulāri robežšķērsojumi no 2026. gada janvāra līdz oktobrim (provizoriskie dati, 2026. gada 13. novembris)',
+    'Eiropas Robežu un krasta apsardzes aģentūra, neregulāri robežšķērsojumi no 2026. gada janvāra līdz novembrim (provizoriskie dati, 2026. gada 11. decembris)',
   yearCopy: {
     '2024': {
       note: 'Nedaudz vairāk nekā 239 000 atklājumu, par 38 procentiem zem 2023. gada. Zemākais kopš 2021. gada 2024. gada datu publicēšanas brīdī.',

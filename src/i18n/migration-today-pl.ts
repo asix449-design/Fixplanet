@@ -180,7 +180,7 @@ export const plToday: TodayShelfCopy = {
   },
   campsTitle: 'Największe obozy i osiedla',
   campsLead:
-    'Pięć nazwanych osiedli z opublikowaną liczbą mieszkańców. Data na każdej karcie jest datą tej liczby: 31 października 2026 roku.',
+    'Pięć nazwanych osiedli z opublikowaną liczbą mieszkańców. Data na każdej karcie jest datą tej liczby.',
   campsHonesty:
     'Rozmiary to liczby operacyjne na datę karty. Lista obejmuje te pięć dużych nazwanych osiedli.',
   campsRegister:
@@ -210,13 +210,13 @@ export const plToday: TodayShelfCopy = {
       name: 'Bidibidi',
       country: 'Uganda',
       note: 'Osiedle Bidibidi, dystrykt Yumbe. Większość mieszkańców została przesiedlona z Sudanu Południowego.',
-      source: 'Dane o osiedlach Ugandy, 31 października 2026',
+      source: 'Dane o osiedlach Ugandy, 30 listopada 2026',
     },
     zaatari: {
       name: 'Zaatari',
       country: 'Jordania',
-      note: 'Obóz Zaatari. Większość mieszkańców została przesiedlona z Syrii. Dane o ludności Jordanii, 31 października 2026 roku.',
-      source: 'Dane o ludności Jordanii, 31 października 2026',
+      note: 'Obóz Zaatari. Większość mieszkańców została przesiedlona z Syrii. Dane o ludności Jordanii, 30 listopada 2026 roku.',
+      source: 'Dane o ludności Jordanii, 30 listopada 2026',
     },
   },
   detectionsTitle: 'Wykrycia na granicach Unii Europejskiej, 2024 i 2025',
@@ -239,9 +239,9 @@ export const plToday: TodayShelfCopy = {
   detectionsSource2025:
     'Europejska Agencja Straży Granicznej i Przybrzeżnej, nieuregulowane przekroczenia granicy w 2025 roku',
   detectionsLatest:
-    'Dane wstępne od stycznia do października 2026 roku: prawie 110 000 wykryć, 29 procent mniej niż w tych samych miesiącach 2025 roku. Wschodni obszar Morza Śródziemnego: około 38 200 (12 procent mniej), środkowy obszar Morza Śródziemnego: około 26 600 (55 procent mniej), zachodni obszar Morza Śródziemnego: około 19 700 (21 procent więcej, jedyny duży szlak ze wzrostem), Afryka Zachodnia: około 12 300 (13 procent mniej). W październiku na szlaku zachodnioafrykańskim wykryć było cztery razy więcej niż rok wcześniej.',
+    'Dane wstępne od stycznia do listopada 2026 roku: około 135 700 wykryć, 19 procent mniej niż w tych samych miesiącach 2025 roku. Wschodni obszar Morza Śródziemnego: około 43 300 (8 procent mniej), środkowy obszar Morza Śródziemnego: około 29 000 (54 procent mniej), zachodni obszar Morza Śródziemnego: około 20 300 (17 procent więcej), Afryka Zachodnia: około 29 100 (73 procent więcej). W listopadzie na szlaku zachodnioafrykańskim wykryto około 16 700 przekroczeń, najwięcej w jednym miesiącu od rozpoczęcia miesięcznych rejestrów w 2009 roku.',
   detectionsSourceLatest:
-    'Europejska Agencja Straży Granicznej i Przybrzeżnej, nieuregulowane przekroczenia granicy od stycznia do października 2026 roku (dane wstępne, 13 listopada 2026)',
+    'Europejska Agencja Straży Granicznej i Przybrzeżnej, nieuregulowane przekroczenia granicy od stycznia do listopada 2026 roku (dane wstępne, 11 grudnia 2026)',
   yearCopy: {
     '2024': {
       note: 'Nieco ponad 239 000 wykryć, 38 procent poniżej 2023 roku. Najmniej od 2021 roku w chwili publikacji danych za 2024 rok.',
