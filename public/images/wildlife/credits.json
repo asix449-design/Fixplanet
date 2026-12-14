@@ -1152,5 +1152,19 @@
     "artist": "A Dim Light Chaser / Wikimedia Commons",
     "license": "CC BY 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Full-body_Portrait_of_an_Adult_Siberian_Crane_at_Poyang_Lake.jpg"
+  },
+  {
+    "slug": "clouded-apollo",
+    "file": "clouded-apollo.webp",
+    "artist": "Michael Schroeren / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parnassius_mnemosyne_(Schwarzer_Apollo)_Schw%C3%A4bische_Alb.jpg"
+  },
+  {
+    "slug": "european-eel",
+    "file": "european-eel.webp",
+    "artist": "jujurenoult / Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anguilla_anguilla_Corse.jpg"
   }
 ]

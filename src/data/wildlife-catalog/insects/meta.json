@@ -430,6 +430,106 @@
         "migratedFrom": "speciesMeta",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "clouded-apollo",
+      "scientificName": "Parnassius mnemosyne",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "insects",
+      "tags": [],
+      "group": "insect",
+      "taxon": {
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Papilionidae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "global",
+        "verifiedVia": "gbif",
+        "checkedAt": "2026-12-14",
+        "assessmentUrl": "https://www.iucnredlist.org/species/174210/122602056",
+        "iucnTaxonId": "174210"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "EU",
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "wingspan": {
+          "value": 63,
+          "unit": "mm",
+          "mean": 63,
+          "range": [
+            56,
+            70
+          ],
+          "confidence": "range_midpoint",
+          "basis": "wingspan, both sexes (females slightly larger)",
+          "approx": false,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "lsg-ca-ws",
+              "url": "https://sarkanagramata.lu.lv/suga/cirulisu-diztaurins/",
+              "title": "LIFE FOR SPECIES project: Latvijas Sarkanā grāmata, Cīrulīšu dižtauriņš (Latvian Red Data Book, Clouded Apollo)",
+              "use": "counted",
+              "unit": "mm",
+              "range": [
+                56,
+                70
+              ],
+              "quote": "spārnu plētums ir 56 līdz 70 mm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-14"
+        }
+      },
+      "image": {
+        "file": "clouded-apollo.webp",
+        "kind": "photo",
+        "credit": "Michael Schroeren / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parnassius_mnemosyne_(Schwarzer_Apollo)_Schw%C3%A4bische_Alb.jpg",
+        "width": 750,
+        "height": 1000,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Clouded Apollo, The IUCN Red List of Threatened Species (global assessment)",
+          "url": "https://www.iucnredlist.org/species/174210/122602056"
+        },
+        {
+          "label": "International Union for Conservation of Nature: Clouded Apollo, The IUCN Red List of Threatened Species (Europe assessment)",
+          "url": "https://www.iucnredlist.org/species/174210/211392391"
+        },
+        {
+          "label": "LIFE FOR SPECIES project: Latvijas Sarkanā grāmata, Cīrulīšu dižtauriņš (Latvian Red Data Book, Clouded Apollo)",
+          "url": "https://sarkanagramata.lu.lv/suga/cirulisu-diztaurins/"
+        },
+        {
+          "label": "Nature Conservation Agency of Latvia: Protected species",
+          "url": "https://www.daba.gov.lv/lv/aizsargajamas-sugas"
+        }
+      ],
+      "provenance": {
+        "batch": "daily-2026-12-14",
+        "added": "2026-12-14",
+        "suppliedBy": []
+      }
     }
   ]
 }

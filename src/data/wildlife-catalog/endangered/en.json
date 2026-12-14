@@ -806,6 +806,30 @@
           "url": "https://animaldiversity.org/accounts/Grus_leucogeranus/"
         }
       ]
+    },
+    "european-eel": {
+      "commonName": "European eel",
+      "hook": "A fish that grows up in European waters and swims to the Sargasso Sea to breed, and is now Critically Endangered.",
+      "imageAlt": "A greenish yellow European eel with a small eye and a slim, smooth body lying on a sandy bottom among water plants",
+      "what": "The European eel (Anguilla anguilla) is a slim, long, cylindrical fish. It is usually 40 to 60 cm long but can exceed 1 m, and females are larger than males. It passes through several stages: a transparent leaf shaped larva, a glass eel, a yellow eel and a silver eel. The International Union for Conservation of Nature lists it as Critically Endangered.",
+      "range": "It lives in the fresh, coastal and sea waters of Europe and North Africa, including the whole Baltic Sea basin. In nature it occurs only in waters that are connected to the sea. Its spawning area is in the Sargasso Sea, but the spawning itself has never been seen. Ocean currents carry the larvae to the coasts of Europe and North Africa.",
+      "story": "After the glass eel stage many eels swim up the rivers and become yellow eels, which feed and grow for 2 to more than 50 years. Then they turn silver and in autumn start the spawning migration to the Sargasso Sea. Eels can live for more than 50 years, and they die after they have reproduced.",
+      "when": "Critically Endangered in the global assessment of 2018, published in 2020, and its population is decreasing. By 2001 the natural arrival of glass eels had fallen to about 1 to 2 percent of the yearly amount before 1980, and no real recovery has been seen. In the Baltic Sea the natural arrival of young eels fell by 95 percent from 1981 to 2012. In Latvia it is also Critically Endangered in the assessment of 2023.",
+      "humanRole": "The Latvian Red Data Book lists unsustainable fishing, hydropower dams that block migration and kill eels in turbines, pollution, a parasitic worm and viruses among the threats. The scientific advice of the International Council for the Exploration of the Sea is that catches should be zero across the whole range. Since 1920 eels have been released into more than 100 lakes and 26 rivers in Latvia, and a regulation of the European Union from 2007 sets measures to restore the stock.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: European Eel, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/60344/152845178"
+        },
+        {
+          "label": "LIFE FOR SPECIES project: Latvijas Sarkanā grāmata, Eiropas zutis (Latvian Red Data Book, European Eel)",
+          "url": "https://sarkanagramata.lu.lv/suga/eiropas-zutis/"
+        },
+        {
+          "label": "Council of the European Union: Council Regulation (EC) No 1100/2007 establishing measures for the recovery of the stock of European eel",
+          "url": "https://eur-lex.europa.eu/eli/reg/2007/1100/oj/eng"
+        }
+      ]
     }
   }
 }

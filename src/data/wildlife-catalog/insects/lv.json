@@ -133,6 +133,34 @@
       "humanRole": "Ievazāti plēsēji samazināja vetu līdz vienai salai. Žurku izskaušana, audzēšana nebrīvē un salu izlaišanas, ko veica Dabas aizsardzības departaments un Oklendas zoodārzs, dzīvniekus atgrieza: tikai tur, kur plēsēji paliek ārpusē.",
       "sources": [],
       "sourcesNote": "Jaunzēlandes apdraudētības klasifikācijas sistēmas novērtējums (Deinacrida heteracantha); Jaunzēlandes Dabas aizsardzības departamenta vetapungas lapa un milzu vetu pārvietošanas vadlīnijas; Oklendas zoodārzs, 2020."
+    },
+    "clouded-apollo": {
+      "commonName": "Cīrulīšu dižtauriņš",
+      "hook": "Balts tauriņš ar stiklainiem spārnu galiem, kas Latvijā ir īpaši aizsargāts.",
+      "imageAlt": "Bāls cīrulīšu dižtauriņš ar plāniem, gandrīz caurspīdīgiem spārniem un tumšām dzīslām sēž uz zaļas zāles ziedkopas",
+      "what": "Cīrulīšu dižtauriņš (Parnassius mnemosyne) ir balts tauriņš, kura spārnu plētums ir no 56 līdz 70 mm, un mātītes ir nedaudz lielākas par tēviņiem. Tā apaļīgie spārni ir klāti retām zvīņām, ārējā daļa ir puscaurspīdīga, dzīslas ir tumšas, un uz priekšspārna ir divi tumši plankumi. Starptautiskā dabas aizsardzības savienība to iekļauj kategorijā «nav apdraudēta suga».",
+      "range": "Tas sastopams visā Eiropā, izņemot Britu salas, un Āzijā no Kaukāza un Mazāzijas līdz Sibīrijas dienvidiem. Latvijā to atrod Kurzemes rietumos, Vidzemē uz dienvidiem līdz Daugavai un Latgales ziemeļos, bet Zemgalē un Sēlijā tas nav novērots. Tas dzīvo mēreni mitrās līdz slapjās pļavās, skrajos lapu koku un jauktu koku mežos, izcirtumos un mežmalās, kur aug cīrulīši.",
+      "story": "Kāpuri ir melni ar dzelteniem plankumiem, un tie barojas ar cīrulīšu lapām. Dienā tie slēpjas augsnes virsējā slānī, bet barojas tikai naktī. Mātīte izdēj no 40 līdz 50 olām, un suga pārziemo olu stadijā. Kāpuri izšķiļas aprīlī vai maija sākumā, bet kūniņa, kuras stadija ilgst divas nedēļas, veidojas uz zemes vai lapās biezā kokonā.",
+      "when": "Starptautiskās dabas aizsardzības savienības 2020. gada pasaules novērtējumā un 2023. gada Eiropas novērtējumā suga nav apdraudēta. Latvijas 2023. gada novērtējumā tā ir gandrīz apdraudēta suga, jo tās atradnes ir nelielas, izolētas un ļoti maz. Dažas vietējās populācijas ir izzudušas, piemēram, Moricsalā, taču pēdējos desmit gados atrastas jaunas atradnes.",
+      "humanRole": "Latvijas Sarkanā grāmata starp draudiem min intensīvu mežsaimniecību, kas sadrumstalo dzīvotnes, pļavu un mežmalu aizaugšanu ar krūmiem, kā arī vides bagātināšanos ar slāpekļa savienojumiem intensīvas lauksaimniecības, pārganīšanas un mēslošanas dēļ. Suga Latvijā ir īpaši aizsargājama, un tā ir iekļauta to sugu sarakstā, kurām nepieciešama stingra aizsardzība saskaņā ar Eiropas Savienības Biotopu direktīvu.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: Apdraudēto sugu Sarkanais saraksts, cīrulīšu dižtauriņš, pasaules novērtējums (International Union for Conservation of Nature: Clouded Apollo, The IUCN Red List of Threatened Species, global assessment)",
+          "url": "https://www.iucnredlist.org/species/174210/122602056"
+        },
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: Apdraudēto sugu Sarkanais saraksts, cīrulīšu dižtauriņš, Eiropas novērtējums (International Union for Conservation of Nature: Clouded Apollo, The IUCN Red List of Threatened Species, Europe assessment)",
+          "url": "https://www.iucnredlist.org/species/174210/211392391"
+        },
+        {
+          "label": "Projekts LIFE FOR SPECIES: Latvijas Sarkanā grāmata, Cīrulīšu dižtauriņš (LIFE FOR SPECIES project: Latvijas Sarkanā grāmata, Cīrulīšu dižtauriņš)",
+          "url": "https://sarkanagramata.lu.lv/suga/cirulisu-diztaurins/"
+        },
+        {
+          "label": "Dabas aizsardzības pārvalde: Aizsargājamās sugas (Nature Conservation Agency of Latvia: Protected species)",
+          "url": "https://www.daba.gov.lv/lv/aizsargajamas-sugas"
+        }
+      ]
     }
   }
 }
