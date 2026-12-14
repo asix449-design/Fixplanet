@@ -3472,6 +3472,42 @@
         "added": "2026-12-14",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "baiji",
+      "scientificName": "Lipotes vexillifer",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "endangered",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Cetacea"
+      },
+      "iucn": {
+        "category": "CR",
+        "scope": "global"
+      },
+      "flags": {
+        "possiblyExtinct": true
+      },
+      "image": {
+        "file": "baiji.png",
+        "kind": "photo",
+        "credit": "Alessio Marrucci / Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lipotes_vexillifer.png"
+      },
+      "primarySources": [],
+      "provenance": {
+        "added": "2026-10-08",
+        "migratedFrom": "speciesMeta",
+        "suppliedBy": []
+      },
+      "primaryShelfOverride": {
+        "reason": "IUCN lists the baiji as Critically Endangered (Possibly Extinct); moved from Extinct to Under threat by the site owner's decision of 14 December 2026"
+      }
     }
   ]
 }

@@ -830,6 +830,18 @@
           "url": "https://eur-lex.europa.eu/eli/reg/2007/1100/oj/eng"
         }
       ]
+    },
+    "baiji": {
+      "commonName": "Baiji",
+      "hook": "The Yangtze river dolphin: no confirmed sighting since 2002; IUCN still says possibly extinct.",
+      "imageAlt": "Scientific illustration of a baiji, a long-beaked river dolphin, on a dark background",
+      "what": "The baiji is a long-beaked freshwater dolphin of the Yangtze. A 2006 range-wide survey found none. IUCN lists it as Critically Endangered (Possibly Extinct), not as Extinct, because a last individual cannot be ruled out with certainty.",
+      "range": "The middle and lower Yangtze River, China. It did not occur at sea.",
+      "story": "Rolling-hook fisheries, ship strikes, dams, and pollution removed quiet water. The last confirmed sighting is 2002. The 2006 expedition found no baiji. The animal is missing from the river, and IUCN lists it as Critically Endangered (Possibly Extinct).",
+      "when": "Last confirmed 2002. The 2006 survey found none; IUCN lists it as Critically Endangered (Possibly Extinct).",
+      "humanRole": "Industrial use of the Yangtze: bycatch, traffic, and dams: left no room for a river dolphin.",
+      "sources": [],
+      "sourcesNote": "IUCN Red List (Lipotes vexillifer, CR Possibly Extinct); Turvey et al. 2006 survey."
     }
   }
 }

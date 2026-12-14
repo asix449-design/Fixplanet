@@ -475,28 +475,28 @@
           "name": "Birds",
           "status": "Birds",
           "tile": "Living birds of coasts, skies and recovery programmes, from condors and cranes to penguins, puffins and albatrosses.",
-          "lead": "Five living birds and what has happened to their numbers: the California condor and the whooping crane of North America, the Atlantic puffin of the cold North Atlantic, the African penguin of the coasts of southern Africa and the wandering albatross of the Southern Ocean.",
+          "lead": "Six living birds and what has happened to their numbers: the California condor and the whooping crane of North America, the Atlantic puffin of the cold North Atlantic, the African penguin of the coasts of southern Africa, the wandering albatross of the Southern Ocean and Spix’s macaw of Brazil.",
           "back": "Wildlife"
         },
         "ru": {
           "name": "Птицы",
           "status": "Птицы",
           "tile": "Живые птицы побережий, неба и программ восстановления: от кондоров и журавлей до пингвинов, тупиков и альбатросов.",
-          "lead": "Пять живых птиц и то, что происходит с их численностью: калифорнийский кондор и американский журавль Северной Америки, атлантический тупик холодной северной Атлантики, африканский пингвин побережий юга Африки и странствующий альбатрос Южного океана.",
+          "lead": "Шесть живых птиц и то, что происходит с их численностью: калифорнийский кондор и американский журавль Северной Америки, атлантический тупик холодной северной Атлантики, африканский пингвин побережий юга Африки, странствующий альбатрос Южного океана и голубой ара Спикса из Бразилии.",
           "back": "Природа"
         },
         "pl": {
           "name": "Ptaki",
           "status": "Ptaki",
           "tile": "Żywe ptaki wybrzeży, nieba i programów odbudowy: od kondorów i żurawi po pingwiny, maskonury i albatrosy.",
-          "lead": "Pięć żywych ptaków i to, co dzieje się z ich liczebnością: kondor kalifornijski i żuraw krzykliwy z Ameryki Północnej, maskonur zwyczajny z zimnego północnego Atlantyku, pingwin przylądkowy z wybrzeży południa Afryki i albatros wędrowny z Oceanu Południowego.",
+          "lead": "Sześć żywych ptaków i to, co dzieje się z ich liczebnością: kondor kalifornijski i żuraw krzykliwy z Ameryki Północnej, maskonur zwyczajny z zimnego północnego Atlantyku, pingwin przylądkowy z wybrzeży południa Afryki, albatros wędrowny z Oceanu Południowego i ara Spixa z Brazylii.",
           "back": "Przyroda"
         },
         "lv": {
           "name": "Putni",
           "status": "Putni",
           "tile": "Dzīvie piekrastes, debesu un atjaunošanas programmu putni: no kondoriem un dzērvēm līdz pingvīniem, luņiem un albatrosiem.",
-          "lead": "Pieci dzīvi putni un tas, kas notiek ar to skaitu: Kalifornijas kondors un amerikāņu dzērve Ziemeļamerikā, Atlantijas lunis aukstajā Atlantijas okeāna ziemeļu daļā, Āfrikas pingvīns Āfrikas dienvidu piekrastē un klejojošais albatross Dienvidu okeānā.",
+          "lead": "Seši dzīvi putni un tas, kas notiek ar to skaitu: Kalifornijas kondors un amerikāņu dzērve Ziemeļamerikā, Atlantijas lunis aukstajā Atlantijas okeāna ziemeļu daļā, Āfrikas pingvīns Āfrikas dienvidu piekrastē, klejojošais albatross Dienvidu okeānā un Spiksa ara Brazīlijā.",
           "back": "Savvaļa"
         }
       },

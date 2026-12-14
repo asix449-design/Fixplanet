@@ -837,6 +837,18 @@
           "url": "https://eur-lex.europa.eu/eli/reg/2007/1100/oj/eng"
         }
       ]
+    },
+    "baiji": {
+      "commonName": "Baiji",
+      "hook": "Delfin Jangcy: brak potwierdzonej obserwacji od 2002; Międzynarodowa Unia Ochrony Przyrody wciąż pisze „prawdopodobnie wymarły”.",
+      "imageAlt": "Ilustracja naukowa baiji, długodziobego delfina rzecznego, na ciemnym tle",
+      "what": "Baiji jest długodziobym delfinem słodkowodnym Jangcy. Zasięgowy spis z 2006 nie znalazł nikogo. Międzynarodowa Unia Ochrony Przyrody zalicza go do kategorii krytycznie zagrożony (prawdopodobnie wymarły), a nie do wymarłych, bo ostatniego osobnika nie da się wykluczyć pewnie.",
+      "range": "Środkowa i dolna Jangcy, Chiny. Nie wychodził w morze.",
+      "story": "Rybołówstwo na haki, zderzenia ze statkami, tamy i zanieczyszczenie zabrały cichą wodę. Ostatnia potwierdzona obserwacja: 2002. Wyprawa 2006 nie znalazła baiji. Zwierzęcia nie ma w rzece, a Międzynarodowa Unia Ochrony Przyrody zalicza gatunek do kategorii krytycznie zagrożony (prawdopodobnie wymarły).",
+      "when": "Ostatnie potwierdzenie 2002. Spis z 2006 nie znalazł nikogo; Międzynarodowa Unia Ochrony Przyrody zalicza gatunek do kategorii krytycznie zagrożony (prawdopodobnie wymarły).",
+      "humanRole": "Przemysłowe użycie Jangcy: przyłów, ruch i tamy: nie zostawiło miejsca dla delfina rzecznego.",
+      "sources": [],
+      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Lipotes vexillifer, CR, prawdopodobnie wymarły); spis Turvey i in., 2006."
     }
   }
 }

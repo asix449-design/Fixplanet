@@ -2,39 +2,6 @@
   "shelf": "extinct",
   "cards": [
     {
-      "slug": "spixs-macaw",
-      "scientificName": "Cyanopsitta spixii",
-      "rank": "species",
-      "parentSpecies": null,
-      "primaryShelf": "extinct",
-      "tags": [],
-      "group": "bird",
-      "taxon": {
-        "class": "Aves",
-        "order": "Psittaciformes"
-      },
-      "iucn": {
-        "category": "EW",
-        "scope": "global"
-      },
-      "flags": {
-        "extinctInWild": true
-      },
-      "image": {
-        "file": "spixs-macaw.jpg",
-        "kind": "photo",
-        "credit": "Evan Centanni / Wikimedia Commons",
-        "license": "CC BY-SA 4.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spix%27s_Macaw_(Cyanopsitta_spixii)_at_Jurong_Bird_Park_in_Singapore.jpg"
-      },
-      "primarySources": [],
-      "provenance": {
-        "added": "2026-10-08",
-        "migratedFrom": "speciesMeta",
-        "suppliedBy": []
-      }
-    },
-    {
       "slug": "woolly-mammoth",
       "scientificName": "Mammuthus primigenius",
       "rank": "species",
@@ -878,39 +845,6 @@
         "credit": "Senckenberg Museum (Wikimedia Commons)",
         "license": "Public domain",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diceros_bicornis_longipes.jpg"
-      },
-      "primarySources": [],
-      "provenance": {
-        "added": "2026-10-08",
-        "migratedFrom": "speciesMeta",
-        "suppliedBy": []
-      }
-    },
-    {
-      "slug": "baiji",
-      "scientificName": "Lipotes vexillifer",
-      "rank": "species",
-      "parentSpecies": null,
-      "primaryShelf": "extinct",
-      "tags": [],
-      "group": "mammal",
-      "taxon": {
-        "class": "Mammalia",
-        "order": "Cetacea"
-      },
-      "iucn": {
-        "category": "CR",
-        "scope": "global"
-      },
-      "flags": {
-        "possiblyExtinct": true
-      },
-      "image": {
-        "file": "baiji.png",
-        "kind": "photo",
-        "credit": "Alessio Marrucci / Wikimedia Commons",
-        "license": "CC BY-SA 3.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lipotes_vexillifer.png"
       },
       "primarySources": [],
       "provenance": {

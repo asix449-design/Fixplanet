@@ -153,6 +153,42 @@
         "migratedFrom": "speciesMeta",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "spixs-macaw",
+      "scientificName": "Cyanopsitta spixii",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "birds",
+      "tags": [],
+      "group": "bird",
+      "taxon": {
+        "class": "Aves",
+        "order": "Psittaciformes"
+      },
+      "iucn": {
+        "category": "EW",
+        "scope": "global"
+      },
+      "flags": {
+        "extinctInWild": true
+      },
+      "image": {
+        "file": "spixs-macaw.jpg",
+        "kind": "photo",
+        "credit": "Evan Centanni / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spix%27s_Macaw_(Cyanopsitta_spixii)_at_Jurong_Bird_Park_in_Singapore.jpg"
+      },
+      "primarySources": [],
+      "provenance": {
+        "added": "2026-10-08",
+        "migratedFrom": "speciesMeta",
+        "suppliedBy": []
+      },
+      "primaryShelfOverride": {
+        "reason": "IUCN lists Spix's macaw as Extinct in the Wild; taken off Extinct by the site owner's decision of 14 December 2026 and kept on Birds, because Under threat takes only CR and EN"
+      }
     }
   ]
 }
