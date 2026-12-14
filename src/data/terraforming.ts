@@ -347,7 +347,7 @@ export const geoMeta: GeoMeta[] = [
       },
       {
         label: 'SPA / MEWA (2026): official 1 million ha / 159 million trees claim',
-        url: 'https://www.mewa.gov.sa/en/MediaCenter/News/Pages/News14482020.aspx',
+        url: 'https://www.mewa.gov.sa/ar/MediaCenter/News/Pages/saudi-rehabilitates-first-million-hectares.aspx',
       },
       {
         label: 'FAO AQUASTAT: country water profiles (non-renewable groundwater context)',

@@ -671,6 +671,14 @@ export const lawMeta: LawMeta[] = [
         label: 'UN News: INC-5.2 Geneva adjourned without consensus (August 2025)',
         url: 'https://www.ungeneva.org/en/news-media/news/2025/08/109610/plastic-pollution-treaty-talks-adjourn-countries-want-remain-table',
       },
+      {
+        label: 'UNEP: Fourth Part of the Fifth Session (INC-5.4), 14 to 23 March 2027, Nairobi',
+        url: 'https://www.unep.org/en/inc-plastic-pollution/sessions/fourth-part-fifth-session',
+      },
+      {
+        label: 'UNEP: Third Part of the Fifth Session (INC-5.3), 7 February 2026, Geneva',
+        url: 'https://www.unep.org/en/inc-plastic-pollution/sessions/third-part-fifth-session',
+      },
     ],
   },
   {

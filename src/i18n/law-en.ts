@@ -297,7 +297,7 @@ export const en: Record<string, LawCopy> = {
     officialName: 'International legally binding instrument on plastic pollution, including in the marine environment',
     citation: 'UNEA resolution 5/14 (2 March 2022); Intergovernmental Negotiating Committee (INC)',
     yearStatus:
-      'Mandate 2022. Not adopted. INC-5.1 (Busan, 2024) and INC-5.2 (Geneva, August 2025) ended without consensus. Informal work continued in 2026; a further formal round has been discussed for 2027.',
+      'Mandate 2022. Not adopted. INC-5.1 (Busan, 2024) and INC-5.2 (Geneva, August 2025) ended without consensus. Informal work continued in 2026. The one-day resumed session on 7 February 2026 in Geneva dealt only with organisational matters. The next part of the session is scheduled for 14 to 23 March 2027 in Nairobi.',
     what: 'UNEA asked governments to negotiate a treaty covering the full life cycle of plastics, including the marine environment. The draft has been fought over production limits, chemicals, finance, and whether decisions can be taken without consensus. A 2026 chair’s “Aid to Negotiations” paper is an informal reference, not agreed law.',
     where: 'No jurisdiction yet. If adopted and ratified, it would bind only the states that join. Until then it binds no one.',
     effects: 'Intended effect, if a strong treaty existed: cut leakage and, in some countries’ positions, constrain production. That is a negotiating aim. There is no implemented global plastics statute to evaluate.',

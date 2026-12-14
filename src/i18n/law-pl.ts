@@ -288,7 +288,7 @@ export const pl: Record<string, LawCopy> = {
     officialName: 'Międzynarodowy prawnie wiążący instrument w sprawie zanieczyszczenia tworzywami sztucznymi, w tym w środowisku morskim',
     citation: 'Rezolucja Zgromadzenia Narodów Zjednoczonych ds. Środowiska 5/14 (2 marca 2022 r.); Międzyrządowy Komitet Negocjacyjny',
     yearStatus:
-      'Mandat 2022. Nie przyjęty. INC-5.1 (Pusan, 2024) i INC-5.2 (Genewa, sierpień 2025) zakończyły się bez konsensusu. Praca nieformalna trwała w 2026; o kolejnej rundzie formalnej mówiono na 2027.',
+      'Mandat 2022. Nie przyjęty. INC-5.1 (Pusan, 2024) i INC-5.2 (Genewa, sierpień 2025) zakończyły się bez konsensusu. Praca nieformalna trwała w 2026 roku. Jednodniowa wznowiona sesja 7 lutego 2026 roku w Genewie zajmowała się wyłącznie sprawami organizacyjnymi. Kolejna część sesji jest zaplanowana na okres od 14 do 23 marca 2027 roku w Nairobi.',
     what: 'UNEA poprosiła rządy o negocjacje traktatu obejmującego pełny cykl życia tworzyw, w tym środowisko morskie. Projekt spierano o limity produkcji, chemikalia, finanse i o to, czy decyzje można podejmować bez konsensusu. Papier przewodniczącego „Aid to Negotiations” z 2026 to nieformalna referencja, nie uzgodnione prawo.',
     where: 'Jurysdykcji jeszcze nie ma. Jeśli zostanie przyjęty i ratyfikowany, zwiąże tylko państwa, które przystąpią. Do tego czasu nie wiąże nikogo.',
     effects: 'Zamierzony skutek, gdyby istniał mocny traktat: obciąć wycieki i, w stanowiskach części krajów, ograniczyć produkcję. To cel negocjacyjny. Nie ma wdrożonego globalnego statutu o plastiku do oceny.',
