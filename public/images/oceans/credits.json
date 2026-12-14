@@ -264,5 +264,50 @@
     "license": "Public domain, Creative Commons Zero 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/)",
     "kind": "hosted-original",
     "note": "Illustrative photograph. Scaled from 3840 by 2160 to 1200 by 675 pixels and saved as WebP. Carries no data from the article."
+  },
+  {
+    "file": "mangroves-preview.jpg",
+    "title": "Mangrove change in Southeast Asia and New Guinea, 1996 to 2020",
+    "source": "Fix Planet map from Global Mangrove Watch 1996 to 2020 edition (Bunting and others, 2022), shared through the Esri Living Atlas. Coastline: Natural Earth 10m land",
+    "url": "https://www.arcgis.com/home/item.html?id=3a08770f1929427fb7d33d509d27969e",
+    "license": "Creative Commons Attribution 4.0 International (Esri Living Atlas item). Coastline public domain (Natural Earth).",
+    "kind": "rendered-from-source",
+    "note": "Green: mangrove in 1996 and 2020. Orange: 1996 only. Blue: 2020 only. 1920 by 1080 JPEG, no text in the bitmap."
+  },
+  {
+    "file": "seagrass-preview.jpg",
+    "title": "Mapped seagrass area by region, six bars",
+    "source": "Fix Planet chart from Table 1 of McKenzie and others, 2020, The global distribution of seagrass meadows, Environmental Research Letters 15, 074041",
+    "url": "https://www.seagrasswatch.org/wp-content/uploads/Resources/Publications/2020/PDF/McKenzie-et-al_2020.pdf",
+    "license": "Creative Commons Attribution 4.0 International",
+    "kind": "rendered-from-source",
+    "note": "Mapped area with moderate to high confidence, 160,387 km2 in total. 1920 by 1080 JPEG, no text in the bitmap."
+  },
+  {
+    "file": "salt-marshes-preview.jpg",
+    "title": "Recorded salt marsh area, ten largest entries",
+    "source": "Fix Planet chart from Table 1 of Mcowen and others, 2017, A global map of saltmarshes, Biodiversity Data Journal 5, e11764",
+    "url": "https://bdj.pensoft.net/article/11764/",
+    "license": "Creative Commons Attribution 4.0 International",
+    "kind": "rendered-from-source",
+    "note": "Ten bars in hectares. 1920 by 1080 JPEG, no text in the bitmap."
+  },
+  {
+    "file": "kelp-forests-preview.jpg",
+    "title": "Kelp forest change, waffle chart",
+    "source": "Fix Planet chart from percentages reported by Krumhansl and others, 2016, Proceedings of the National Academy of Sciences 113 (48), pages 13785 to 13790",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5137772/",
+    "license": "No Creative Commons licence stated by the article; only the published percentages are used",
+    "kind": "rendered-from-source",
+    "note": "100 squares: 38 decline, 35 no detectable change, 27 increase. 1920 by 1080 JPEG, no text in the bitmap."
+  },
+  {
+    "file": "blue-carbon-preview.jpg",
+    "title": "Blue carbon stocks of mangroves, tidal marshes and seagrass",
+    "source": "Fix Planet chart from the global stock estimates quoted in chapter 4 of the 2013 Wetlands Supplement of the Intergovernmental Panel on Climate Change",
+    "url": "https://www.ipcc-nggip.iges.or.jp/public/wetlands/",
+    "license": "No open licence; IPCC copyright terms apply (https://www.ipcc.ch/copyright/); only the published numbers are used",
+    "kind": "rendered-from-source",
+    "note": "Three bars in billion tonnes of carbon. 1920 by 1080 JPEG, no text in the bitmap."
   }
 ]

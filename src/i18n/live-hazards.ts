@@ -638,9 +638,9 @@ const pageLv: LiveHazardsPage = {
     {
       name: 'ASV Ģeoloģijas dienests',
       href: href.usgs,
-      license: 'Publiskais īpašums',
+      license: 'Publiskais domēns',
       licenseHref: href.usgsLicense,
-      text: 'Zemestrīču dati: ASV Ģeoloģijas dienests, publiskais īpašums.',
+      text: 'Zemestrīču dati: ASV Ģeoloģijas dienests, publiskais domēns.',
     },
     {
       name: 'Resursu pārvaldības ugunsgrēku informācijas sistēma',
@@ -652,9 +652,9 @@ const pageLv: LiveHazardsPage = {
     {
       name: 'Globālā katastrofu brīdināšanas un koordinācijas sistēma',
       href: href.gdacs,
-      license: 'Publiskais īpašums',
+      license: 'Publiskais domēns',
       licenseHref: href.nhcLicense,
-      text: 'Vētru dati: Globālā katastrofu brīdināšanas un koordinācijas sistēma; Nacionālais viesuļvētru centrs, ASV Nacionālā okeānu un atmosfēras pārvalde, publiskais īpašums.',
+      text: 'Vētru dati: Globālā katastrofu brīdināšanas un koordinācijas sistēma; Nacionālais viesuļvētru centrs, ASV Nacionālā okeānu un atmosfēras pārvalde, publiskais domēns.',
     },
     {
       name: 'Globālā plūdu brīdināšanas sistēma',
@@ -666,7 +666,7 @@ const pageLv: LiveHazardsPage = {
     {
       name: 'Globālā vulkānisma programma',
       href: href.volcano,
-      license: 'Publiskais īpašums',
+      license: 'Publiskais domēns',
       licenseHref: href.usgsLicense,
       text: 'Vulkānu dati: Globālā vulkānisma programma, Smitsona institūts; ASV Nacionālā aeronautikas un kosmosa pārvalde; ASV Ģeoloģijas dienests.',
     },

@@ -97,6 +97,7 @@ const licencePhrases = [
   'общественное достояние',
   'domena publiczna',
   'publiskais īpašums',
+  'publiskais domēns',
 ];
 
 type NumberFormat = { thousands: string; decimal: string };
