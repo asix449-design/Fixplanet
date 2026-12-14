@@ -285,7 +285,7 @@ export const lv: Record<string, LawCopy> = {
     officialName: 'Starptautisks juridiski saistošs instruments par plastmasas piesārņojumu, tostarp jūras vidē',
     citation: 'Apvienoto Nāciju Organizācijas Vides asamblejas rezolūcija 5/14 (2022. gada 2. marts); Starpvaldību sarunu komiteja',
     yearStatus:
-      'Mandāts 2022. Nav pieņemts. INC-5.1 (Pusana, 2024) un INC-5.2 (Ženēva, 2025. gada augusts) beidzās bez konsensa. Neformāls darbs turpinājās 2026. gadā; par nākamo formālo kārtu runāja 2027. gadam.',
+      'Mandāts 2022. Nav pieņemts. INC-5.1 (Pusana, 2024) un INC-5.2 (Ženēva, 2025. gada augusts) beidzās bez konsensa. Neformāls darbs turpinājās 2026. gadā. Vienas dienas atsāktā sesija 2026. gada 7. februārī Ženēvā risināja tikai organizatoriskus jautājumus. Nākamā sesijas daļa ir plānota no 2027. gada 14. līdz 23. martam Nairobi.',
     what: 'UNEA lūdza valdības vest sarunas par līgumu, kas sedz plastmasas pilnu dzīves ciklu, tostarp jūras vidi. Projektu strīda par ražošanas limitiem, ķimikālijām, finansēm un to, vai lēmumus var pieņemt bez konsensa. 2026. gada priekšsēdētāja „Aid to Negotiations” papīrs ir neformāla atsauce, ne saskaņotas tiesības.',
     where: 'Jurisdikcijas vēl nav. Ja pieņemtu un ratificētu, tas saistītu tikai valstis, kas pievienojas. Līdz tam tas nesaista nevienu.',
     effects: 'Iecerētais efekts, ja pastāvētu spēcīgs līgums: samazināt noplūdi un, dažu valstu pozīcijās, ierobežot ražošanu. Tas ir sarunu mērķis. Nav īstenota globāla plastmasas statūta, ko izvērtēt.',
