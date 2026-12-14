@@ -171,6 +171,71 @@ const en: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       }
     ]
   },
+  'ocean-plastic': {
+    "title": "Plastic in the ocean",
+    "meta": "Studies and estimates from 2021 to 2026",
+    "blurb": "How much plastic is in the ocean and where it comes from. A 2023 study puts the plastic afloat at the surface in 2019 at 171 trillion particles weighing 2.3 million tonnes, and a 2024 inventory counts 52.1 million tonnes of plastic waste emitted into the environment in 2020.",
+    "what": "Several separate measurements describe plastic in the ocean, and each counts something different. Eriksen and colleagues (PLOS ONE, 2023) turned surface net tows and visual surveys into a time series and estimated that about 171 trillion plastic particles, weighing 2.3 million tonnes, were afloat in the world’s oceans in 2019, mostly as microplastics. Cottom, Cook and Velis (Nature, 2024) built an inventory of land-based sources and estimated that 52.1 million tonnes of plastic waste were emitted into the environment in 2020, of which 57 percent was burned in the open. The Organisation for Economic Co-operation and Development estimated that 6.1 million tonnes of plastic waste leaked into aquatic environments in 2019 and that 1.7 million tonnes flowed into the ocean. It put the plastic waste now lying in seas and oceans at 30 million tonnes and the amount built up in rivers at 109 million tonnes. For microplastics alone, a 2026 study in Science estimated that rivers delivered about 263,000 tonnes to the ocean in 2022.",
+    "why": "Plastic in the sea lasts a long time and breaks into ever smaller pieces, so what enters now adds to a stock that stays for decades. The Organisation for Economic Co-operation and Development notes that the plastic already built up in rivers means leakage into the ocean will continue for decades, even if mismanaged waste is cut substantially. Rivers are one of the main routes. Meijer and colleagues (Science Advances, 2021) estimated that more than 1000 rivers account for 80 percent of global annual plastic emissions from rivers into the ocean, which range from 0.8 to 2.7 million tonnes a year, with small urban rivers among the most polluting. The 2026 study in Science found that 96 percent of river microplastic export to the ocean came from developing countries. Governments have been negotiating a legally binding treaty on plastic pollution, including in the marine environment, since 2022. The session in Geneva adjourned on 15 August 2025 without consensus on a text. A one-day session on 7 February 2026 dealt only with organisational matters, with no substantive negotiations, and the next negotiating session is scheduled for 14 to 23 March 2027 in Nairobi.",
+    "howToRead": "The map comes from Eriksen and colleagues (PLOS ONE, 2014). It shows modelled counts of floating plastic pieces per square kilometre in four size classes, based on 24 expeditions between 2007 and 2013, and the five subtropical gyres stand out as zones of higher counts. The map is older than the figures in the text: that study estimated a minimum of 5.25 trillion pieces weighing 268,940 tonnes, and the 2023 study is a separate, later estimate, so the two totals do not show a measured change. Each number should be read for what it counts. Plastic afloat at the surface and plastic lying in seas and rivers are stocks. Waste emitted from land and leakage into rivers and the ocean are yearly flows. Particle counts and masses, stocks and flows, and microplastics and macroplastics should not be added together. Other cards on this site cover parts of the picture: Mismanaged plastic waste, River interceptor barriers, The Ocean Cleanup, Ghost-gear recovery, Marine litter from space and UN plastics treaty.",
+    "limits": "Estimates differ widely. A 2026 review in Environmental Research Letters compiled 22 global estimates from 14 studies of plastic in marine reservoirs. The 12 estimates for the ocean surface span three orders of magnitude, the single estimate for the water column is 40 to 90 million tonnes and the single estimate for the ocean floor is 3 to 11 million tonnes. The authors conclude that a full mass balance would carry substantial uncertainty with current knowledge. Size matters as well. A 2025 study in Nature measured nanoplastics, particles smaller than one micrometre, along a transect of the North Atlantic and estimated that the mixed layer of the temperate to subtropical North Atlantic may hold 27 million tonnes, in the same range as or above earlier budgets of larger plastic for the whole Atlantic or the global ocean. The 171 trillion particles and 2.3 million tonnes are for small plastics in the surface layer in 2019, with a range of 82 to 358 trillion particles and 1.1 to 4.9 million tonnes. The 52.1 million tonnes, with a range of 48.3 to 56.3, covers five land-based sources, which leaves out fishing gear lost at sea, and counts emissions into the environment as a whole, on land and in water. Satellites can map hot spots of floating litter: a 2024 study in Nature Communications followed metre-sized aggregations of floating debris in 300,000 images of the Mediterranean Sea and found that torrential rains largely control inputs from land. Removal is uncertain too. A 2026 model study in Communications Earth & Environment found that halting new marine inputs by 2050 and removing existing floating macroplastics may not prevent substantial microplastic accumulation, and it put annual cleanup costs at 0.1 to 5.6 billion euros. One of its authors works for The Ocean Cleanup.",
+    "caption": "Modelled count density of floating plastic pieces per square kilometre in four size classes, from 24 expeditions between 2007 and 2013. The five subtropical gyres stand out as zones of higher counts.",
+    "credit": "Map: Marcus Eriksen and co-authors, figure 2 of the article published in PLOS ONE in 2014 (https://doi.org/10.1371/journal.pone.0111913). Licence: public domain, Creative Commons Zero 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/).",
+    "sources": [
+      {
+        "label": "Eriksen et al., PLOS ONE (2023): A growing plastic smog, now estimated to be over 170 trillion plastic particles afloat in the world’s oceans. Urgent solutions required",
+        "url": "https://doi.org/10.1371/journal.pone.0281596"
+      },
+      {
+        "label": "Eriksen et al., PLOS ONE (2014): Plastic Pollution in the World’s Oceans: More than 5 Trillion Plastic Pieces Weighing over 250,000 Tons Afloat at Sea",
+        "url": "https://doi.org/10.1371/journal.pone.0111913"
+      },
+      {
+        "label": "Cottom, Cook and Velis, Nature (2024): A local-to-global emissions inventory of macroplastic pollution",
+        "url": "https://www.nature.com/articles/s41586-024-07758-6"
+      },
+      {
+        "label": "Meijer et al., Science Advances (2021): More than 1000 rivers account for 80% of global riverine plastic emissions into the ocean",
+        "url": "https://www.science.org/doi/10.1126/sciadv.aaz5803"
+      },
+      {
+        "label": "Qin et al., Science (2026): Hydroclimatic-driven pulse enrichment amplifies riverine microplastic export in developing countries",
+        "url": "https://www.science.org/doi/10.1126/science.aeb4487"
+      },
+      {
+        "label": "OECD (2022): Plastic pollution is growing relentlessly as waste management and recycling fall short (press release on the Global Plastics Outlook)",
+        "url": "https://www.oecd.org/en/about/news/press-releases/2022/02/plastic-pollution-is-growing-relentlessly-as-waste-management-and-recycling-fall-short.html"
+      },
+      {
+        "label": "ten Hietbrink et al., Nature (2025): Nanoplastic concentrations across the North Atlantic",
+        "url": "https://www.nature.com/articles/s41586-025-09218-1"
+      },
+      {
+        "label": "Zhu, Law and Hoffman, Environmental Research Letters (2026): Comparison of inventories of plastic in different global marine reservoirs",
+        "url": "https://doi.org/10.1088/1748-9326/ae74e5"
+      },
+      {
+        "label": "Cózar et al., Nature Communications (2024): Proof of concept for a new sensor to monitor marine litter from space",
+        "url": "https://www.nature.com/articles/s41467-024-48674-7"
+      },
+      {
+        "label": "Uehara, Cordier and Lebreton, Communications Earth & Environment (2026): Halting marine plastic inputs by 2050 is necessary but not sufficient to avoid microplastic accumulation",
+        "url": "https://www.nature.com/articles/s43247-026-04054-1"
+      },
+      {
+        "label": "UNEP (15 August 2025): Talks on global plastic pollution treaty adjourn without consensus",
+        "url": "https://www.unep.org/en/news-and-stories/press-release/talks-global-plastic-pollution-treaty-adjourn-without-consensus"
+      },
+      {
+        "label": "UNEP: Third Part of the Fifth Session of the Intergovernmental Negotiating Committee on plastic pollution (7 February 2026)",
+        "url": "https://www.unep.org/en/inc-plastic-pollution/sessions/third-part-fifth-session"
+      },
+      {
+        "label": "UNEP: Fourth Part of the Fifth Session of the Intergovernmental Negotiating Committee on plastic pollution (14 to 23 March 2027)",
+        "url": "https://www.unep.org/en/inc-plastic-pollution/sessions/fourth-part-fifth-session"
+      }
+    ]
+  },
   ...oceanBlueCopy.en,
 };
 
@@ -276,6 +341,71 @@ const ru: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       {
         "label": "Организация Объединённых Наций: Соглашение о морском биологическом разнообразии за пределами национальной юрисдикции",
         "url": "https://www.un.org/bbnjagreement/en"
+      }
+    ]
+  },
+  'ocean-plastic': {
+    "title": "Пластик в океане",
+    "meta": "Исследования и оценки с 2021 по 2026 год",
+    "blurb": "Сколько пластика в океане и откуда он берётся. По исследованию 2023 года, в 2019 году на поверхности океана плавало 171 триллион частиц пластика общей массой 2,3 миллиона тонн, а по инвентаризации 2024 года в 2020 году в окружающую среду поступило 52,1 миллиона тонн пластиковых отходов.",
+    "what": "Пластик в океане описывают несколько отдельных измерений, и каждое считает своё. Eriksen с соавторами (PLOS ONE, 2023) превратили данные поверхностных сетных ловов и визуальных учётов во временной ряд и оценили, что в 2019 году в мировых океанах плавало около 171 триллиона частиц пластика массой 2,3 миллиона тонн, в основном микропластика. Cottom, Cook и Velis (Nature, 2024) составили инвентаризацию наземных источников и оценили, что в 2020 году в окружающую среду поступило 52,1 миллиона тонн пластиковых отходов, из них 57 процентов сожжено на открытом воздухе. Организация экономического сотрудничества и развития оценила, что в 2019 году в водную среду просочилось 6,1 миллиона тонн пластиковых отходов, а в океан попало 1,7 миллиона тонн. Количество пластиковых отходов, лежащих сейчас в морях и океанах, она оценила в 30 миллионов тонн, а накопленных в реках в 109 миллионов тонн. Только для микропластика исследование в Science 2026 года оценило, что реки доставили в океан около 263 000 тонн в 2022 году.",
+    "why": "Пластик в море долго не разрушается и дробится на всё более мелкие части, поэтому то, что попадает туда сейчас, пополняет запас, который остаётся на десятилетия. Организация экономического сотрудничества и развития отмечает, что пластик, уже накопленный в реках, означает: утечка в океан продолжится ещё десятилетия, даже если неправильно управляемые отходы значительно сократить. Реки остаются одним из главных путей. Meijer с соавторами (Science Advances, 2021) оценили, что более 1000 рек дают 80 процентов мировых ежегодных выбросов пластика из рек в океан, которые составляют от 0,8 до 2,7 миллиона тонн в год, причём малые городские реки входят в число самых загрязняющих. По исследованию в Science 2026 года, 96 процентов речного выноса микропластика в океан приходилось на развивающиеся страны. С 2022 года правительства ведут переговоры о юридически обязывающем договоре о пластиковом загрязнении, включая морскую среду. Сессия в Женеве закончилась 15 августа 2025 года без консенсуса по тексту. Однодневная сессия 7 февраля 2026 года занималась только организационными вопросами, содержательных переговоров на ней не было, а следующая переговорная сессия назначена на период с 14 по 23 марта 2027 года в Найроби.",
+    "howToRead": "Карта взята из работы Eriksen с соавторами (PLOS ONE, 2014). Она показывает модельную плотность плавающих кусков пластика на квадратный километр в четырёх классах размера по данным 24 экспедиций с 2007 по 2013 год; пять субтропических круговоротов выделяются зонами повышенной плотности. Карта старше цифр в тексте: то исследование оценило минимум в 5,25 триллиона кусков массой 268 940 тонн, а исследование 2023 года является отдельной, более поздней оценкой, поэтому две суммы не показывают измеренного изменения. Каждое число нужно читать по тому, что оно считает. Пластик, плавающий на поверхности, и пластик, лежащий в морях и реках, это запасы. Отходы, поступающие с суши, и утечка в реки и океан это годовые потоки. Числа частиц и массы, запасы и потоки, микропластик и макропластик складывать нельзя. Другие карточки на этом сайте освещают части картины: «Бесконтрольные пластиковые отходы», «Речные барьеры-перехватчики», «The Ocean Cleanup», «Сбор брошенных орудий лова», «Морской мусор из космоса» и «Договор ООН о пластике».",
+    "limits": "Оценки сильно расходятся. Обзор 2026 года в Environmental Research Letters собрал 22 мировые оценки запасов пластика в морских резервуарах из 14 исследований. Для поверхности океана 12 оценок охватывают три порядка величины, единственная оценка для толщи воды составляет от 40 до 90 миллионов тонн, а единственная оценка для океанского дна от 3 до 11 миллионов тонн. Авторы заключают, что полный баланс масс при нынешних знаниях связан со значительной неопределённостью. Важен и размер частиц. Исследование 2025 года в Nature измерило наночастицы пластика, то есть частицы меньше одного микрометра, на разрезе через Северную Атлантику и оценило, что перемешанный слой умеренной и субтропической частей Северной Атлантики может содержать 27 миллионов тонн, то есть столько же, сколько прежние оценки более крупного пластика для всей Атлантики или всего океана, или больше. Цифры 171 триллион частиц и 2,3 миллиона тонн относятся к мелкому пластику в поверхностном слое в 2019 году, с диапазоном от 82 до 358 триллионов частиц и от 1,1 до 4,9 миллиона тонн. Цифра 52,1 миллиона тонн, с диапазоном от 48,3 до 56,3, охватывает пять наземных источников, поэтому орудия лова, потерянные в море, в неё не входят, и считает поступление в окружающую среду в целом, на суше и в воде. Спутники могут картировать очаги плавающего мусора: исследование 2024 года в Nature Communications проследило метровые скопления плавающих отходов на 300 000 снимков Средиземного моря и показало, что ливни во многом определяют поступление мусора с суши. Неопределённо и удаление пластика. Модельное исследование 2026 года в Communications Earth & Environment показало, что прекращение новых поступлений в море к 2050 году и удаление уже плавающего макропластика могут не предотвратить значительного накопления микропластика; годовые расходы на очистку оно оценило от 0,1 до 5,6 миллиарда евро. Один из его авторов работает в The Ocean Cleanup.",
+    "caption": "Модельная плотность плавающих кусков пластика на квадратный километр в четырёх классах размера по данным 24 экспедиций с 2007 по 2013 год. Пять субтропических круговоротов выделяются зонами повышенной плотности.",
+    "credit": "Карта: Marcus Eriksen и соавторы, рисунок 2 статьи, опубликованной в PLOS ONE в 2014 году (https://doi.org/10.1371/journal.pone.0111913). Лицензия: Общественное достояние, Creative Commons Zero 1.0 (https://creativecommons.org/publicdomain/zero/1.0/).",
+    "sources": [
+      {
+        "label": "Eriksen и соавторы, PLOS ONE (2023): растущий пластиковый смог, по оценке более 170 триллионов частиц пластика на поверхности мировых океанов. Нужны срочные решения",
+        "url": "https://doi.org/10.1371/journal.pone.0281596"
+      },
+      {
+        "label": "Eriksen и соавторы, PLOS ONE (2014): загрязнение пластиком мировых океанов, более 5 триллионов кусков пластика общей массой свыше 250 000 тонн на поверхности моря",
+        "url": "https://doi.org/10.1371/journal.pone.0111913"
+      },
+      {
+        "label": "Cottom, Cook и Velis, Nature (2024): инвентаризация выбросов макропластика от местного до мирового уровня",
+        "url": "https://www.nature.com/articles/s41586-024-07758-6"
+      },
+      {
+        "label": "Meijer и соавторы, Science Advances (2021): более 1000 рек дают 80 процентов мировых выбросов пластика из рек в океан",
+        "url": "https://www.science.org/doi/10.1126/sciadv.aaz5803"
+      },
+      {
+        "label": "Qin и соавторы, Science (2026): импульсное обогащение, вызванное гидроклиматом, усиливает речной вынос микропластика в развивающихся странах",
+        "url": "https://www.science.org/doi/10.1126/science.aeb4487"
+      },
+      {
+        "label": "Организация экономического сотрудничества и развития (2022): загрязнение пластиком неумолимо растёт, пока обращение с отходами и переработка отстают (пресс-релиз к докладу «Глобальный прогноз по пластику»)",
+        "url": "https://www.oecd.org/en/about/news/press-releases/2022/02/plastic-pollution-is-growing-relentlessly-as-waste-management-and-recycling-fall-short.html"
+      },
+      {
+        "label": "ten Hietbrink и соавторы, Nature (2025): концентрации наночастиц пластика в Северной Атлантике",
+        "url": "https://www.nature.com/articles/s41586-025-09218-1"
+      },
+      {
+        "label": "Zhu, Law и Hoffman, Environmental Research Letters (2026): сравнение оценок запасов пластика в разных мировых морских резервуарах",
+        "url": "https://doi.org/10.1088/1748-9326/ae74e5"
+      },
+      {
+        "label": "Cózar и соавторы, Nature Communications (2024): доказательство концепции нового датчика для наблюдения за морским мусором из космоса",
+        "url": "https://www.nature.com/articles/s41467-024-48674-7"
+      },
+      {
+        "label": "Uehara, Cordier и Lebreton, Communications Earth & Environment (2026): прекращения поступления пластика в море к 2050 году необходимо, но недостаточно, чтобы избежать накопления микропластика",
+        "url": "https://www.nature.com/articles/s43247-026-04054-1"
+      },
+      {
+        "label": "Программа Организации Объединённых Наций по окружающей среде (15 августа 2025 года): переговоры о мировом договоре о пластиковом загрязнении прерваны без консенсуса",
+        "url": "https://www.unep.org/en/news-and-stories/press-release/talks-global-plastic-pollution-treaty-adjourn-without-consensus"
+      },
+      {
+        "label": "Программа Организации Объединённых Наций по окружающей среде: третья часть пятой сессии Межправительственного переговорного комитета по пластиковому загрязнению (7 февраля 2026 года)",
+        "url": "https://www.unep.org/en/inc-plastic-pollution/sessions/third-part-fifth-session"
+      },
+      {
+        "label": "Программа Организации Объединённых Наций по окружающей среде: четвёртая часть пятой сессии Межправительственного переговорного комитета по пластиковому загрязнению (с 14 по 23 марта 2027 года)",
+        "url": "https://www.unep.org/en/inc-plastic-pollution/sessions/fourth-part-fifth-session"
       }
     ]
   },
@@ -386,6 +516,71 @@ const pl: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       }
     ]
   },
+  'ocean-plastic': {
+    "title": "Plastik w oceanie",
+    "meta": "Badania i szacunki z lat 2021 do 2026",
+    "blurb": "Ile plastiku jest w oceanie i skąd się bierze. Według badania z 2023 roku na powierzchni oceanów w 2019 roku unosiło się 171 bilionów cząstek plastiku o łącznej masie 2,3 miliona ton, a inwentaryzacja z 2024 roku wskazuje, że w 2020 roku do środowiska trafiło 52,1 miliona ton odpadów plastikowych.",
+    "what": "Plastik w oceanie opisuje kilka odrębnych pomiarów i każdy liczy coś innego. Eriksen i współautorzy (PLOS ONE, 2023) zamienili połowy sieciami powierzchniowymi i obserwacje wizualne w szereg czasowy i oszacowali, że w 2019 roku w oceanach świata unosiło się około 171 bilionów cząstek plastiku o masie 2,3 miliona ton, głównie mikroplastiku. Cottom, Cook i Velis (Nature, 2024) opracowali inwentaryzację źródeł lądowych i oszacowali, że w 2020 roku do środowiska trafiło 52,1 miliona ton odpadów plastikowych, z czego 57 procent spalono na otwartym powietrzu. Organizacja Współpracy Gospodarczej i Rozwoju oszacowała, że w 2019 roku do środowiska wodnego przedostało się 6,1 miliona ton odpadów plastikowych, a do oceanu trafiło 1,7 miliona ton. Ilość odpadów plastikowych leżących obecnie w morzach i oceanach oceniła na 30 milionów ton, a nagromadzonych w rzekach na 109 milionów ton. Tylko dla mikroplastiku badanie z 2026 roku w czasopiśmie Science oszacowało, że rzeki dostarczyły do oceanu około 263 000 ton w 2022 roku.",
+    "why": "Plastik w morzu utrzymuje się długo i rozpada się na coraz mniejsze kawałki, więc to, co trafia tam teraz, powiększa zasób, który zostaje na dziesięciolecia. Organizacja Współpracy Gospodarczej i Rozwoju zauważa, że plastik już nagromadzony w rzekach oznacza, że wycieki do oceanu będą trwać jeszcze przez dziesięciolecia, nawet jeśli odpady niewłaściwie zagospodarowane uda się znacznie ograniczyć. Rzeki są jedną z głównych dróg. Meijer i współautorzy (Science Advances, 2021) oszacowali, że ponad 1000 rzek odpowiada za 80 procent światowych rocznych emisji plastiku z rzek do oceanu, które wynoszą od 0,8 do 2,7 miliona ton rocznie, a małe rzeki miejskie należą do najbardziej zanieczyszczających. Według badania w Science z 2026 roku 96 procent rzecznego wynosu mikroplastiku do oceanu pochodziło z krajów rozwijających się. Od 2022 roku rządy negocjują prawnie wiążący traktat o zanieczyszczeniu plastikiem, w tym w środowisku morskim. Sesja w Genewie zakończyła się 15 sierpnia 2025 roku bez konsensusu co do tekstu. Jednodniowa sesja 7 lutego 2026 roku zajmowała się wyłącznie sprawami organizacyjnymi, bez negocjacji merytorycznych, a kolejna sesja negocjacyjna jest zaplanowana na okres od 14 do 23 marca 2027 roku w Nairobi.",
+    "howToRead": "Mapa pochodzi z pracy Eriksen i współautorów (PLOS ONE, 2014). Pokazuje modelowaną gęstość pływających kawałków plastiku na kilometr kwadratowy w czterech klasach wielkości, na podstawie 24 wypraw z lat 2007 do 2013; pięć subtropikalnych wirów wyróżnia się strefami zwiększonej gęstości. Mapa jest starsza niż liczby w tekście: to badanie oszacowało co najmniej 5,25 biliona kawałków o masie 268 940 ton, a badanie z 2023 roku jest odrębnym, późniejszym szacunkiem, więc obie sumy nie pokazują zmierzonej zmiany. Każdą liczbę trzeba czytać według tego, co liczy. Plastik unoszący się na powierzchni oraz plastik leżący w morzach i rzekach to zasoby. Odpady emitowane z lądu i wycieki do rzek i oceanu to przepływy roczne. Liczb cząstek i mas, zasobów i przepływów oraz mikroplastiku i makroplastiku nie wolno dodawać do siebie. Inne karty na tej stronie obejmują części tego obrazu: „Niekontrolowane odpady plastikowe”, „Rzeczne bariery przechwytujące”, „The Ocean Cleanup”, „Zbiór porzuconych narzędzi połowowych”, „Śmieci morskie z kosmosu” i „Traktat ONZ o plastiku”.",
+    "limits": "Szacunki bardzo się różnią. Przegląd z 2026 roku w Environmental Research Letters zebrał 22 światowe szacunki zasobów plastiku w morskich zbiornikach z 14 badań. Dla powierzchni oceanu 12 szacunków rozciąga się na trzy rzędy wielkości, jedyny szacunek dla słupa wody wynosi od 40 do 90 milionów ton, a jedyny szacunek dla dna oceanu od 3 do 11 milionów ton. Autorzy wnioskują, że pełny bilans masy przy obecnej wiedzy wiąże się ze znaczną niepewnością. Ważna jest też wielkość cząstek. Badanie z 2025 roku w Nature zmierzyło nanoplastik, czyli cząstki mniejsze niż jeden mikrometr, na przekroju przez północny Atlantyk i oszacowało, że warstwa mieszana umiarkowanej i subtropikalnej części północnego Atlantyku może zawierać 27 milionów ton, czyli tyle samo co wcześniejsze szacunki większego plastiku dla całego Atlantyku lub całego oceanu, albo więcej. Liczby 171 bilionów cząstek i 2,3 miliona ton dotyczą drobnego plastiku w warstwie powierzchniowej w 2019 roku, z przedziałem od 82 do 358 bilionów cząstek i od 1,1 do 4,9 miliona ton. Liczba 52,1 miliona ton, z przedziałem od 48,3 do 56,3, obejmuje pięć źródeł lądowych, więc nie uwzględnia narzędzi połowowych utraconych na morzu, i liczy emisje do środowiska jako całości, na lądzie i w wodzie. Satelity potrafią mapować ogniska pływających śmieci: badanie z 2024 roku w Nature Communications śledziło metrowe skupiska pływających odpadów na 300 000 zdjęć Morza Śródziemnego i wykazało, że ulewne deszcze w dużej mierze decydują o dopływie śmieci z lądu. Niepewne jest także usuwanie plastiku. Badanie modelowe z 2026 roku w Communications Earth & Environment wykazało, że zatrzymanie nowych wpływów do morza do 2050 roku i usunięcie już pływających makroplastików może nie zapobiec znacznemu gromadzeniu się mikroplastiku; roczne koszty sprzątania oszacowało na od 0,1 do 5,6 miliarda euro. Jeden z jego autorów pracuje w The Ocean Cleanup.",
+    "caption": "Modelowana gęstość pływających kawałków plastiku na kilometr kwadratowy w czterech klasach wielkości, na podstawie 24 wypraw z lat 2007 do 2013. Pięć subtropikalnych wirów wyróżnia się strefami zwiększonej gęstości.",
+    "credit": "Mapa: Marcus Eriksen i współautorzy, rycina 2 artykułu opublikowanego w PLOS ONE w 2014 roku (https://doi.org/10.1371/journal.pone.0111913). Licencja: domena publiczna, Creative Commons Zero 1.0 (https://creativecommons.org/publicdomain/zero/1.0/).",
+    "sources": [
+      {
+        "label": "Eriksen i współautorzy, PLOS ONE (2023): rosnący plastikowy smog, według szacunków ponad 170 bilionów cząstek plastiku unoszących się w oceanach świata. Potrzebne pilne rozwiązania",
+        "url": "https://doi.org/10.1371/journal.pone.0281596"
+      },
+      {
+        "label": "Eriksen i współautorzy, PLOS ONE (2014): zanieczyszczenie plastikiem oceanów świata, ponad 5 bilionów kawałków plastiku o masie ponad 250 000 ton unoszących się na morzu",
+        "url": "https://doi.org/10.1371/journal.pone.0111913"
+      },
+      {
+        "label": "Cottom, Cook i Velis, Nature (2024): inwentaryzacja emisji zanieczyszczeń makroplastikiem od poziomu lokalnego do globalnego",
+        "url": "https://www.nature.com/articles/s41586-024-07758-6"
+      },
+      {
+        "label": "Meijer i współautorzy, Science Advances (2021): ponad 1000 rzek odpowiada za 80 procent światowych emisji plastiku z rzek do oceanu",
+        "url": "https://www.science.org/doi/10.1126/sciadv.aaz5803"
+      },
+      {
+        "label": "Qin i współautorzy, Science (2026): impulsowe wzbogacenie napędzane hydroklimatem nasila rzeczny eksport mikroplastiku w krajach rozwijających się",
+        "url": "https://www.science.org/doi/10.1126/science.aeb4487"
+      },
+      {
+        "label": "Organizacja Współpracy Gospodarczej i Rozwoju (2022): zanieczyszczenie plastikiem nieustannie rośnie, a gospodarka odpadami i recykling nie nadążają (komunikat prasowy do raportu „Globalne perspektywy dla plastiku”)",
+        "url": "https://www.oecd.org/en/about/news/press-releases/2022/02/plastic-pollution-is-growing-relentlessly-as-waste-management-and-recycling-fall-short.html"
+      },
+      {
+        "label": "ten Hietbrink i współautorzy, Nature (2025): stężenia nanoplastiku w północnym Atlantyku",
+        "url": "https://www.nature.com/articles/s41586-025-09218-1"
+      },
+      {
+        "label": "Zhu, Law i Hoffman, Environmental Research Letters (2026): porównanie szacunków zasobów plastiku w różnych światowych zbiornikach morskich",
+        "url": "https://doi.org/10.1088/1748-9326/ae74e5"
+      },
+      {
+        "label": "Cózar i współautorzy, Nature Communications (2024): dowód koncepcji nowego czujnika do monitorowania śmieci morskich z kosmosu",
+        "url": "https://www.nature.com/articles/s41467-024-48674-7"
+      },
+      {
+        "label": "Uehara, Cordier i Lebreton, Communications Earth & Environment (2026): powstrzymanie wpływu plastiku do morza do 2050 roku jest konieczne, ale niewystarczające, by uniknąć gromadzenia się mikroplastiku",
+        "url": "https://www.nature.com/articles/s43247-026-04054-1"
+      },
+      {
+        "label": "Program Narodów Zjednoczonych do spraw Środowiska (15 sierpnia 2025): rozmowy o światowym traktacie w sprawie zanieczyszczenia plastikiem zakończone bez konsensusu",
+        "url": "https://www.unep.org/en/news-and-stories/press-release/talks-global-plastic-pollution-treaty-adjourn-without-consensus"
+      },
+      {
+        "label": "Program Narodów Zjednoczonych do spraw Środowiska: trzecia część piątej sesji Międzyrządowego Komitetu Negocjacyjnego w sprawie zanieczyszczenia plastikiem (7 lutego 2026 roku)",
+        "url": "https://www.unep.org/en/inc-plastic-pollution/sessions/third-part-fifth-session"
+      },
+      {
+        "label": "Program Narodów Zjednoczonych do spraw Środowiska: czwarta część piątej sesji Międzyrządowego Komitetu Negocjacyjnego w sprawie zanieczyszczenia plastikiem (od 14 do 23 marca 2027 roku)",
+        "url": "https://www.unep.org/en/inc-plastic-pollution/sessions/fourth-part-fifth-session"
+      }
+    ]
+  },
   ...oceanBlueCopy.pl,
 };
 
@@ -491,6 +686,71 @@ const lv: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       {
         "label": "Apvienoto Nāciju Organizācija: nolīgums par jūras bioloģisko daudzveidību ārpus nacionālās jurisdikcijas",
         "url": "https://www.un.org/bbnjagreement/en"
+      }
+    ]
+  },
+  'ocean-plastic': {
+    "title": "Plastmasa okeānā",
+    "meta": "Pētījumi un aplēses no 2021. līdz 2026. gadam",
+    "blurb": "Cik daudz plastmasas ir okeānā un no kurienes tā nāk. Pēc 2023. gada pētījuma 2019. gadā okeāna virsmā peldēja 171 triljons plastmasas daļiņu ar kopējo masu 2,3 miljoni tonnu, bet 2024. gada inventarizācija rāda, ka 2020. gadā vidē nonāca 52,1 miljons tonnu plastmasas atkritumu.",
+    "what": "Plastmasu okeānā raksturo vairāki atsevišķi mērījumi, un katrs skaita ko citu. Eriksen un līdzautori (PLOS ONE, 2023) no virsmas tīklu zvejas un vizuālo uzskaišu datiem izveidoja laikrindu un novērtēja, ka 2019. gadā pasaules okeānos peldēja aptuveni 171 triljons plastmasas daļiņu ar masu 2,3 miljoni tonnu, galvenokārt mikroplastmasas. Cottom, Cook un Velis (Nature, 2024) izveidoja sauszemes avotu inventarizāciju un novērtēja, ka 2020. gadā vidē nonāca 52,1 miljons tonnu plastmasas atkritumu, no kuriem 57 procenti tika sadedzināti brīvā dabā. Ekonomiskās sadarbības un attīstības organizācija novērtēja, ka 2019. gadā ūdens vidē noplūda 6,1 miljons tonnu plastmasas atkritumu, bet okeānā nonāca 1,7 miljoni tonnu. Jūrās un okeānos tagad esošo plastmasas atkritumu daudzumu tā lēš 30 miljonu tonnu apmērā, bet upēs uzkrāto 109 miljonu tonnu apmērā. Tikai mikroplastmasai 2026. gada pētījums žurnālā Science novērtēja, ka upes 2022. gadā okeānā ienesa aptuveni 263 000 tonnu.",
+    "why": "Plastmasa jūrā saglabājas ilgi un sadrumstalojas arvien sīkākos gabalos, tāpēc tas, kas nonāk jūrā tagad, papildina krājumu, kas paliek uz gadu desmitiem. Ekonomiskās sadarbības un attīstības organizācija norāda, ka upēs jau uzkrātā plastmasa nozīmē, ka noplūde okeānā turpināsies vēl gadu desmitiem, pat ja nepareizi apsaimniekotos atkritumus izdotos ievērojami samazināt. Upes ir viens no galvenajiem ceļiem. Meijer un līdzautori (Science Advances, 2021) novērtēja, ka vairāk nekā 1000 upju rada 80 procentus pasaules gada plastmasas emisiju no upēm okeānā, kas ir no 0,8 līdz 2,7 miljoniem tonnu gadā, un mazās pilsētu upes ir starp visvairāk piesārņojošajām. Pēc 2026. gada pētījuma žurnālā Science 96 procenti upju mikroplastmasas iznesuma okeānā nāca no jaunattīstības valstīm. Kopš 2022. gada valdības sarunā par juridiski saistošu līgumu par plastmasas piesārņojumu, ieskaitot jūras vidi. Sesija Ženēvā beidzās 2025. gada 15. augustā bez vienprātības par tekstu. Vienas dienas sesija 2026. gada 7. februārī risināja tikai organizatoriskus jautājumus, būtiskas sarunas nenotika, un nākamā sarunu sesija ir plānota no 2027. gada 14. līdz 23. martam Nairobi.",
+    "howToRead": "Karte ņemta no Eriksen un līdzautoru darba (PLOS ONE, 2014). Tā rāda modelēto peldošo plastmasas gabalu blīvumu uz kvadrātkilometru četrās izmēru klasēs pēc 24 ekspedīcijām no 2007. līdz 2013. gadam; pieci subtropu virpuļi izceļas ar paaugstināta blīvuma zonām. Karte ir vecāka par skaitļiem tekstā: tas pētījums novērtēja vismaz 5,25 triljonus gabalu ar masu 268 940 tonnu, bet 2023. gada pētījums ir atsevišķa, vēlāka aplēse, tāpēc abas kopsummas neparāda izmērītu izmaiņu. Katrs skaitlis jālasa pēc tā, ko tas skaita. Virspusē peldošā plastmasa un jūrās un upēs esošā plastmasa ir krājumi. No sauszemes nonākošie atkritumi un noplūde upēs un okeānā ir gada plūsmas. Daļiņu skaitu un masu, krājumus un plūsmas, mikroplastmasu un makroplastmasu nedrīkst saskaitīt kopā. Citas šīs vietnes kartītes aptver šīs ainas daļas: «Nekontrolēti plastmasas atkritumi», «Upes uztvērējbarjeras», «The Ocean Cleanup», «Pamesto zvejas rīku savākšana», «Jūras atkritumi no kosmosa» un «ANO plastmasas līgums».",
+    "limits": "Aplēses ļoti atšķiras. 2026. gada pārskats žurnālā Environmental Research Letters apkopoja 22 pasaules aplēses par plastmasas krājumiem jūras rezervuāros no 14 pētījumiem. Okeāna virsmai 12 aplēses aptver trīs kārtu lielumus, vienīgā aplēse ūdens kolonnai ir no 40 līdz 90 miljoniem tonnu, bet vienīgā aplēse okeāna dibenam no 3 līdz 11 miljoniem tonnu. Autori secina, ka pilnīga masas bilance pie pašreizējām zināšanām ir saistīta ar būtisku nenoteiktību. Svarīgs ir arī daļiņu izmērs. 2025. gada pētījums žurnālā Nature izmērīja nanoplastmasu, tas ir, daļiņas, kas mazākas par vienu mikrometru, griezumā cauri Atlantijas okeāna ziemeļdaļai un novērtēja, ka mērenās un subtropu Atlantijas ziemeļdaļas jauktajā slānī var būt 27 miljoni tonnu, tas ir, tikpat, cik agrākajās lielākas plastmasas aplēsēs visam Atlantijas okeānam vai pasaules okeānam, vai vairāk. Skaitļi 171 triljons daļiņu un 2,3 miljoni tonnu attiecas uz sīko plastmasu virsmas slānī 2019. gadā, ar diapazonu no 82 līdz 358 triljoniem daļiņu un no 1,1 līdz 4,9 miljoniem tonnu. Skaitlis 52,1 miljons tonnu, ar diapazonu no 48,3 līdz 56,3, aptver piecus sauszemes avotus, tāpēc jūrā pazaudētie zvejas rīki tajā neietilpst, un skaita emisijas vidē kopumā, uz sauszemes un ūdenī. Pavadoņi var kartēt peldošu atkritumu karstos punktus: 2024. gada pētījums žurnālā Nature Communications sekoja metru lieliem peldošu atkritumu uzkrājumiem 300 000 Vidusjūras attēlu un atklāja, ka stipras lietusgāzes lielā mērā nosaka atkritumu ieplūdi no sauszemes. Neskaidra ir arī plastmasas izņemšana. 2026. gada modelēšanas pētījums žurnālā Communications Earth & Environment atklāja, ka jaunas ieplūdes jūrā apturēšana līdz 2050. gadam un jau peldošās makroplastmasas izņemšana var nepasargāt no būtiskas mikroplastmasas uzkrāšanās; gada tīrīšanas izmaksas tas novērtēja no 0,1 līdz 5,6 miljardiem eiro. Viens no tā autoriem strādā organizācijā The Ocean Cleanup.",
+    "caption": "Modelētais peldošo plastmasas gabalu blīvums uz kvadrātkilometru četrās izmēru klasēs pēc 24 ekspedīcijām no 2007. līdz 2013. gadam. Pieci subtropu virpuļi izceļas ar paaugstināta blīvuma zonām.",
+    "credit": "Karte: Marcus Eriksen un līdzautori, 2014. gadā žurnālā PLOS ONE publicētā raksta 2. attēls (https://doi.org/10.1371/journal.pone.0111913). Licence: publiskais domēns, Creative Commons Zero 1.0 (https://creativecommons.org/publicdomain/zero/1.0/).",
+    "sources": [
+      {
+        "label": "Eriksen un līdzautori, PLOS ONE (2023): augošs plastmasas smogs, pēc aplēsēm vairāk nekā 170 triljonu plastmasas daļiņu pasaules okeānu virsmā. Nepieciešami steidzami risinājumi",
+        "url": "https://doi.org/10.1371/journal.pone.0281596"
+      },
+      {
+        "label": "Eriksen un līdzautori, PLOS ONE (2014): plastmasas piesārņojums pasaules okeānos, vairāk nekā 5 triljoni plastmasas gabalu ar masu virs 250 000 tonnu jūras virsmā",
+        "url": "https://doi.org/10.1371/journal.pone.0111913"
+      },
+      {
+        "label": "Cottom, Cook un Velis, Nature (2024): makroplastmasas piesārņojuma emisiju inventarizācija no vietējā līdz pasaules līmenim",
+        "url": "https://www.nature.com/articles/s41586-024-07758-6"
+      },
+      {
+        "label": "Meijer un līdzautori, Science Advances (2021): vairāk nekā 1000 upju rada 80 procentus pasaules plastmasas emisiju no upēm okeānā",
+        "url": "https://www.science.org/doi/10.1126/sciadv.aaz5803"
+      },
+      {
+        "label": "Qin un līdzautori, Science (2026): hidroklimata izraisīta impulsveida bagātināšanās pastiprina upju mikroplastmasas eksportu jaunattīstības valstīs",
+        "url": "https://www.science.org/doi/10.1126/science.aeb4487"
+      },
+      {
+        "label": "Ekonomiskās sadarbības un attīstības organizācija (2022): plastmasas piesārņojums nepielūdzami pieaug, kamēr atkritumu apsaimniekošana un pārstrāde atpaliek (preses relīze par ziņojumu «Pasaules plastmasas izredzes»)",
+        "url": "https://www.oecd.org/en/about/news/press-releases/2022/02/plastic-pollution-is-growing-relentlessly-as-waste-management-and-recycling-fall-short.html"
+      },
+      {
+        "label": "ten Hietbrink un līdzautori, Nature (2025): nanoplastmasas koncentrācijas Atlantijas okeāna ziemeļdaļā",
+        "url": "https://www.nature.com/articles/s41586-025-09218-1"
+      },
+      {
+        "label": "Zhu, Law un Hoffman, Environmental Research Letters (2026): plastmasas krājumu aplēšu salīdzinājums dažādos pasaules jūras rezervuāros",
+        "url": "https://doi.org/10.1088/1748-9326/ae74e5"
+      },
+      {
+        "label": "Cózar un līdzautori, Nature Communications (2024): jauna sensora koncepcijas pierādījums jūras atkritumu novērošanai no kosmosa",
+        "url": "https://www.nature.com/articles/s41467-024-48674-7"
+      },
+      {
+        "label": "Uehara, Cordier un Lebreton, Communications Earth & Environment (2026): plastmasas ieplūdes jūrā apturēšana līdz 2050. gadam ir nepieciešama, bet nepietiekama, lai izvairītos no mikroplastmasas uzkrāšanās",
+        "url": "https://www.nature.com/articles/s43247-026-04054-1"
+      },
+      {
+        "label": "Apvienoto Nāciju Organizācijas Vides programma (2025. gada 15. augusts): sarunas par pasaules līgumu par plastmasas piesārņojumu beidzas bez vienprātības",
+        "url": "https://www.unep.org/en/news-and-stories/press-release/talks-global-plastic-pollution-treaty-adjourn-without-consensus"
+      },
+      {
+        "label": "Apvienoto Nāciju Organizācijas Vides programma: Starpvaldību sarunu komitejas par plastmasas piesārņojumu piektās sesijas trešā daļa (2026. gada 7. februāris)",
+        "url": "https://www.unep.org/en/inc-plastic-pollution/sessions/third-part-fifth-session"
+      },
+      {
+        "label": "Apvienoto Nāciju Organizācijas Vides programma: Starpvaldību sarunu komitejas par plastmasas piesārņojumu piektās sesijas ceturtā daļa (no 2027. gada 14. līdz 23. martam)",
+        "url": "https://www.unep.org/en/inc-plastic-pollution/sessions/fourth-part-fifth-session"
       }
     ]
   },

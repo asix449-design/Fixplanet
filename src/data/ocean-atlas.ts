@@ -12,6 +12,7 @@ export const oceanAtlasCoreSlugs = [
   'coral-reefs',
   'marine-fisheries',
   'marine-protected-areas',
+  'ocean-plastic',
 ] as const;
 
 export const oceanAtlasSlugs = [
@@ -387,6 +388,69 @@ export const oceanAtlasMeta: OceanAtlasMeta[] = [
       cite(
         'United Nations: BBNJ Agreement (Agreement on Marine Biological Diversity of Areas beyond National Jurisdiction)',
         'https://www.un.org/bbnjagreement/en',
+      ),
+    ],
+  },
+  {
+    slug: 'ocean-plastic',
+    preview: 'plastic-five-gyres-2014.png',
+    plate: '16x9',
+    sourceOrg: 'PLOS ONE / Nature / Science / OECD / UNEP',
+    sourceLabel: 'Eriksen et al. 2023',
+    sourceUrl: 'https://doi.org/10.1371/journal.pone.0281596',
+    usesCoastline: false,
+    sources: [
+      cite(
+        'Eriksen et al., PLOS ONE (2023): A growing plastic smog, now estimated to be over 170 trillion plastic particles afloat in the world’s oceans. Urgent solutions required',
+        'https://doi.org/10.1371/journal.pone.0281596',
+      ),
+      cite(
+        'Eriksen et al., PLOS ONE (2014): Plastic Pollution in the World’s Oceans: More than 5 Trillion Plastic Pieces Weighing over 250,000 Tons Afloat at Sea',
+        'https://doi.org/10.1371/journal.pone.0111913',
+      ),
+      cite(
+        'Cottom, Cook and Velis, Nature (2024): A local-to-global emissions inventory of macroplastic pollution',
+        'https://www.nature.com/articles/s41586-024-07758-6',
+      ),
+      cite(
+        'Meijer et al., Science Advances (2021): More than 1000 rivers account for 80% of global riverine plastic emissions into the ocean',
+        'https://www.science.org/doi/10.1126/sciadv.aaz5803',
+      ),
+      cite(
+        'Qin et al., Science (2026): Hydroclimatic-driven pulse enrichment amplifies riverine microplastic export in developing countries',
+        'https://www.science.org/doi/10.1126/science.aeb4487',
+      ),
+      cite(
+        'OECD (2022): Plastic pollution is growing relentlessly as waste management and recycling fall short (press release on the Global Plastics Outlook)',
+        'https://www.oecd.org/en/about/news/press-releases/2022/02/plastic-pollution-is-growing-relentlessly-as-waste-management-and-recycling-fall-short.html',
+      ),
+      cite(
+        'ten Hietbrink et al., Nature (2025): Nanoplastic concentrations across the North Atlantic',
+        'https://www.nature.com/articles/s41586-025-09218-1',
+      ),
+      cite(
+        'Zhu, Law and Hoffman, Environmental Research Letters (2026): Comparison of inventories of plastic in different global marine reservoirs',
+        'https://doi.org/10.1088/1748-9326/ae74e5',
+      ),
+      cite(
+        'Cózar et al., Nature Communications (2024): Proof of concept for a new sensor to monitor marine litter from space',
+        'https://www.nature.com/articles/s41467-024-48674-7',
+      ),
+      cite(
+        'Uehara, Cordier and Lebreton, Communications Earth & Environment (2026): Halting marine plastic inputs by 2050 is necessary but not sufficient to avoid microplastic accumulation',
+        'https://www.nature.com/articles/s43247-026-04054-1',
+      ),
+      cite(
+        'UNEP (15 August 2025): Talks on global plastic pollution treaty adjourn without consensus',
+        'https://www.unep.org/en/news-and-stories/press-release/talks-global-plastic-pollution-treaty-adjourn-without-consensus',
+      ),
+      cite(
+        'UNEP: Third Part of the Fifth Session of the Intergovernmental Negotiating Committee on plastic pollution (7 February 2026)',
+        'https://www.unep.org/en/inc-plastic-pollution/sessions/third-part-fifth-session',
+      ),
+      cite(
+        'UNEP: Fourth Part of the Fifth Session of the Intergovernmental Negotiating Committee on plastic pollution (14 to 23 March 2027)',
+        'https://www.unep.org/en/inc-plastic-pollution/sessions/fourth-part-fifth-session',
       ),
     ],
   },
