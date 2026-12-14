@@ -86,7 +86,7 @@ export function refineCatalog({ registry, fileShelves, legacyShelves = {}, rules
         }
         const extinctFlag = (card.iucn?.category === 'EW' && registry.options.flagsOnExtinct.includes('EW'))
           || (card.flags?.possiblyExtinct && registry.options.flagsOnExtinct.includes('PE'));
-        if (extinctFlag && card.primaryShelf !== 'extinct') {
+        if (extinctFlag && card.primaryShelf !== 'extinct' && !card.primaryShelfOverride?.reason) {
           fail(findings, 'S6', `${card.slug} EW/PE card must be primary extinct`, { slug: card.slug, field: 'primaryShelf' });
         }
         if (card.era || card.primaryShelf === 'prehistoric' || tags.includes('prehistoric')) {

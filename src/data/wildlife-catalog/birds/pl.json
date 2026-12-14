@@ -183,6 +183,18 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 3.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "spixs-macaw": {
+      "commonName": "Ara Spixa",
+      "hook": "Wymarła na wolności, potem mała reintrodukcja: wciąż nie samowystarczalna populacja Caatingi.",
+      "imageAlt": "Dwie niebieskie ary Spixa siedzą na siatce woliery w ośrodku ochrony",
+      "what": "Ara Spixa to mała niebieska papuga endemiczna galeriowego lasu wzdłuż dorzecza São Francisco w Bahii w Brazylii. BirdLife i Międzynarodowa Unia Ochrony Przyrody uznają ją za wymarłą na wolności. Ostatni przyjęty dziki ptak zniknął około 2000. Stada w niewoli w Niemczech, Brazylii i gdzie indziej utrzymały gatunek przy życiu. Wypuszczenia koło Curaçá zaczęły się w 2022; kilka piskląt wykluło się na wolności. Wolno latająca grupa liczyła niskie dziesiątki i wciąż zależy od dokarmiania: kategoria wymarłej na wolności na Czerwonej liście więc nadal obowiązuje.",
+      "range": "Historycznie wąski korytarz Caatingi w Bahii. Dziś: ośrodki hodowlane plus sporne stanowisko reintrodukcji w Curaçá.",
+      "story": "Odłów do handlu klatkowego i wycinanie lasu caraiba opróżniły dziką populację. Wypuszczenia 2022-24 pokazały, że gatunek znów potrafi latać i gniazdować. W 2025 wybuch cyrkowirusa i rozłam między brazylijskim Instytutem Ochrony Bioróżnorodności imienia Chico Mendesa a partnerami hodowlanymi naraża maleńką dziką grupę. Nie nazywaj tego odzyskaną dziką populacją.",
+      "when": "Status na Czerwonej liście: wymarła na wolności. Garść wypuszczonych ptaków, nie przywrócony gatunek.",
+      "humanRole": "Handel zwierzętami domowymi i utrata siedlisk ją usunęły; niewola zachowała pulę genów; reintrodukcja jest niedokończona i krucha.",
+      "sources": [],
+      "sourcesNote": "Międzynarodowa Unia Ochrony Przyrody i BirdLife (Cyanopsitta spixii, EW); Vercillo i in. 2024 (Diversity) o wypuszczeniach w Curaçá; prasa 2025 o kryzysie cyrkowirusa."
     }
   }
 }

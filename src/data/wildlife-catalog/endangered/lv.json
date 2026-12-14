@@ -834,6 +834,18 @@
           "url": "https://eur-lex.europa.eu/eli/reg/2007/1100/oj/eng"
         }
       ]
+    },
+    "baiji": {
+      "commonName": "Baidzi",
+      "hook": "Jandzi upes delfīns: nav apstiprinātas sastapšanas kopš 2002. gada; Starptautiskā dabas aizsardzības savienība joprojām saka „iespējams, izmiris”.",
+      "imageAlt": "Zinātniska ilustrācija: baidzi, garšnīpains upes delfīns, uz tumša fona",
+      "what": "Baidzi ir garšnīpains saldūdens delfīns Jandzi. 2006. gada areāla uzskaite nevienu neatradā. Starptautiskā dabas aizsardzības savienība pieskaita to kategorijai kritiski apdraudēta (iespējams, izmiris), nevis izmirušajām sugām, jo pēdējo īpatni nevar droši izslēgt.",
+      "range": "Jandzi vidustece un lejtece, Ķīna. Jūrā tas neizgāja.",
+      "story": "Āķu zveja, kuģu triecieni, aizsprosti un piesārņojums izņēma klusu ūdeni. Pēdējā apstiprinātā sastapšana ir 2002. gads. 2006. gada ekspedīcija baidzi neatrada. Dzīvnieka upē nav, un Starptautiskā dabas aizsardzības savienība pieskaita sugu kategorijai kritiski apdraudēta (iespējams, izmiris).",
+      "when": "Pēdējais apstiprinājums 2002. 2006. gada uzskaite nevienu neatrada; Starptautiskā dabas aizsardzības savienība pieskaita sugu kategorijai kritiski apdraudēta (iespējams, izmiris).",
+      "humanRole": "Jandzi rūpnieciskā izmantošana: piezveja, satiksme un aizsprosti: neatstāja vietu upes delfīnam.",
+      "sources": [],
+      "sourcesNote": "Starptautiskās dabas aizsardzības savienības Sarkanais saraksts (Lipotes vexillifer, CR, iespējams, izmiris); Turvey u. c. 2006. gada uzskaite."
     }
   }
 }

@@ -2,18 +2,6 @@
   "locale": "en",
   "shelf": "extinct",
   "cards": {
-    "spixs-macaw": {
-      "commonName": "Spix’s macaw",
-      "hook": "Extinct in the wild, then a small reintroduction: still not a self-sustaining Caatinga population.",
-      "imageAlt": "Two blue Spix’s macaws perched on aviary mesh in a conservation facility",
-      "what": "Spix’s macaw is a small blue parrot endemic to gallery woodland along the São Francisco drainage in Bahia, Brazil. BirdLife / IUCN list it as Extinct in the Wild. The last accepted wild bird disappeared around 2000. Captive flocks in Germany, Brazil, and elsewhere kept the species alive. Releases near Curaçá began in 2022; a few chicks hatched in the wild. The free-flying group has numbered in the low tens and still depends on supplemental feeding: IUCN EW therefore still applies.",
-      "range": "Historically a narrow Caatinga corridor in Bahia. Today: breeding centres plus a contested reintroduction site at Curaçá.",
-      "story": "Trapping for the cage-bird trade and the cutting of caraiba woodland emptied the wild. The 2022-24 releases showed the species can fly and nest again. In 2025 a circovirus outbreak and a breakdown between ICMBio and breeding partners put the tiny wild group at risk. Do not call this a recovered wild population.",
-      "when": "IUCN: Extinct in the Wild. A handful of released birds, not a restored species.",
-      "humanRole": "The pet trade and habitat loss removed it; captivity kept a gene pool; reintroduction is unfinished and fragile.",
-      "sources": [],
-      "sourcesNote": "IUCN / BirdLife (Cyanopsitta spixii, EW); Vercillo et al. 2024 (Diversity) on the Curaçá releases; 2025 press on the circovirus crisis."
-    },
     "woolly-mammoth": {
       "commonName": "Woolly mammoth",
       "hook": "A Late Pleistocene giant of the north: climate and people both belong in the ending.",
@@ -248,18 +236,6 @@
       "humanRole": "The horn trade: a twenty-first-century subspecies extinction.",
       "sources": [],
       "sourcesNote": "IUCN Red List (Diceros bicornis longipes, EX, 2011)."
-    },
-    "baiji": {
-      "commonName": "Baiji",
-      "hook": "The Yangtze river dolphin: no confirmed sighting since 2002; IUCN still says possibly extinct.",
-      "imageAlt": "Scientific illustration of a baiji, a long-beaked river dolphin, on a dark background",
-      "what": "The baiji was a long-beaked freshwater dolphin of the Yangtze. A 2006 range-wide survey found none, and the species is widely treated as functionally extinct. IUCN still lists it as Critically Endangered (Possibly Extinct), not as formal EX, because a last individual cannot be ruled out with certainty.",
-      "range": "The middle and lower Yangtze River, China. It did not occur at sea.",
-      "story": "Rolling-hook fisheries, ship strikes, dams, and pollution removed quiet water. The last confirmed sighting is 2002. The 2006 expedition is the main basis for calling the species gone. This entry sits in Extinct because the animal is missing from the river; the IUCN code is the more cautious one.",
-      "when": "Last confirmed 2002. Functionally extinct after the 2006 survey; IUCN CR (Possibly Extinct).",
-      "humanRole": "Industrial use of the Yangtze: bycatch, traffic, and dams: left no room for a river dolphin.",
-      "sources": [],
-      "sourcesNote": "IUCN Red List (Lipotes vexillifer, CR Possibly Extinct); Turvey et al. 2006 survey."
     },
     "moa": {
       "commonName": "South Island giant moa",

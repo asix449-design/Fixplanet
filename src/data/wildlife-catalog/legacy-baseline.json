@@ -2834,24 +2834,6 @@
     {
       "slug": "baiji",
       "locale": "ru",
-      "field": "what",
-      "rule": "C17",
-      "pattern": "iucn",
-      "count": 2,
-      "reason": "legacy text with IUCN code (CR, EX); translate to the category name in the RU / PL / LV cleanup"
-    },
-    {
-      "slug": "baiji",
-      "locale": "ru",
-      "field": "when",
-      "rule": "C17",
-      "pattern": "iucn",
-      "count": 1,
-      "reason": "legacy text with IUCN code (CR); translate to the category name in the RU / PL / LV cleanup"
-    },
-    {
-      "slug": "baiji",
-      "locale": "ru",
       "field": "sourcesNote",
       "rule": "C17",
       "pattern": "iucn",
@@ -2870,24 +2852,6 @@
     {
       "slug": "baiji",
       "locale": "pl",
-      "field": "what",
-      "rule": "C17",
-      "pattern": "iucn",
-      "count": 2,
-      "reason": "legacy text with IUCN code (CR, EX); translate to the category name in the RU / PL / LV cleanup"
-    },
-    {
-      "slug": "baiji",
-      "locale": "pl",
-      "field": "when",
-      "rule": "C17",
-      "pattern": "iucn",
-      "count": 1,
-      "reason": "legacy text with IUCN code (CR); translate to the category name in the RU / PL / LV cleanup"
-    },
-    {
-      "slug": "baiji",
-      "locale": "pl",
       "field": "sourcesNote",
       "rule": "C17",
       "pattern": "iucn",
@@ -2902,24 +2866,6 @@
       "pattern": "iucn",
       "count": 1,
       "reason": "legacy detail-page IUCN pill shows the Latin code; renderer switches to localized words in the RU / PL / LV cleanup"
-    },
-    {
-      "slug": "baiji",
-      "locale": "lv",
-      "field": "what",
-      "rule": "C17",
-      "pattern": "iucn",
-      "count": 2,
-      "reason": "legacy text with IUCN code (CR, EX); translate to the category name in the RU / PL / LV cleanup"
-    },
-    {
-      "slug": "baiji",
-      "locale": "lv",
-      "field": "when",
-      "rule": "C17",
-      "pattern": "iucn",
-      "count": 1,
-      "reason": "legacy text with IUCN code (CR); translate to the category name in the RU / PL / LV cleanup"
     },
     {
       "slug": "baiji",
@@ -4175,22 +4121,6 @@
       "slug": "amur-tiger",
       "locale": "ru",
       "field": "story",
-      "rule": "C3",
-      "count": 1,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "baiji",
-      "locale": "ru",
-      "field": "what",
-      "rule": "C3",
-      "count": 2,
-      "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"
-    },
-    {
-      "slug": "baiji",
-      "locale": "ru",
-      "field": "when",
       "rule": "C3",
       "count": 1,
       "reason": "legacy RU / PL / LV script mix; removed in the per-shelf copy cleanup"

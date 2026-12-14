@@ -2,18 +2,6 @@
   "locale": "lv",
   "shelf": "extinct",
   "cards": {
-    "spixs-macaw": {
-      "commonName": "Spiksa ara",
-      "hook": "Izmirusi savvaļā, tad maza reintrodukcija: joprojām nav pašpietiekama Kaatingas populācija.",
-      "imageAlt": "Divas zilas Spiksa aras sēž voljēra sietā aizsardzības iestādē",
-      "what": "Spiksa ara ir mazs zils papagailis, endēms galeriju mežam gar Sanfrancisko sateci Baijā, Brazīlijā. BirdLife un Starptautiskā dabas aizsardzības savienība to uzskata par izmirušu savvaļā. Pēdējais pieņemtais savvaļas putns izzuda ap 2000. gadu. Nebrīves bari Vācijā, Brazīlijā un citur sugu noturēja pie dzīvības. Izlaišana pie Kurasā sākās 2022. gadā; daži cāļi izšķīlās savvaļā. Brīvi lidojošā grupa skaitījusies zemajos desmitos un joprojām atkarīga no papildbarības: tādēļ Sarkanajā sarakstā joprojām spēkā statuss „izmirusi savvaļā”.",
-      "range": "Vēsturiski šaurs Kaatingas koridors Baijā. Šodien: vairošanas centri plus apstrīdēta reintrodukcijas vieta Kurasā.",
-      "story": "Ķeršana būru putnu tirdzniecībai un caraiba meža ciršana iztukšoja savvaļu. 2022.-24. gada izlaišana parādīja, ka suga atkal var lidot un ligzdot. 2025. gadā cirkovīrusa uzliesmojums un plīsums starp Brazīlijas Čiko Mendesa Bioloģiskās daudzveidības aizsardzības institūtu un vairošanas partneriem apdraudēja sīko savvaļas grupu. Nesauciet to par atgūtu savvaļas populāciju.",
-      "when": "Statuss Sarkanajā sarakstā: izmirusi savvaļā. Saujiņa izlaistu putnu, ne atjaunota suga.",
-      "humanRole": "Mājdzīvnieku tirdzniecība un dzīvotņu zudums to izņēma; nebrīve saglabāja gēnu fondu; reintrodukcija ir nepabeigta un trausla.",
-      "sources": [],
-      "sourcesNote": "Starptautiskā dabas aizsardzības savienība un BirdLife (Cyanopsitta spixii, EW); Vercillo u.c. 2024 (Diversity) par Kurasā izlaišanu; 2025. gada prese par cirkovīrusa krīzi."
-    },
     "woolly-mammoth": {
       "commonName": "Mamuts",
       "nameSource": {
@@ -259,18 +247,6 @@
       "humanRole": "Raga tirdzniecība: pasugas izzušana jau 21. gadsimtā.",
       "sources": [],
       "sourcesNote": "Starptautiskās dabas aizsardzības savienības Sarkanais saraksts (Diceros bicornis longipes, EX, 2011)."
-    },
-    "baiji": {
-      "commonName": "Baidzi",
-      "hook": "Jandzi upes delfīns: nav apstiprinātas sastapšanas kopš 2002. gada; Starptautiskā dabas aizsardzības savienība joprojām saka „iespējams, izmiris”.",
-      "imageAlt": "Zinātniska ilustrācija: baidzi, garšnīpains upes delfīns, uz tumša fona",
-      "what": "Baidzi bija garšnīpains saldūdens delfīns Jandzi. 2006. gada areāla uzskaite nevienu neatradā, un sugu plaši uzskata par funkcionāli izmirušu. Starptautiskā dabas aizsardzības savienība joprojām dod CR (iespējams, izmiris), ne formālo EX, jo pēdējo īpatni nevar droši izslēgt.",
-      "range": "Jandzi vidustece un lejtece, Ķīna. Jūrā tas neizgāja.",
-      "story": "Āķu zveja, kuģu triecieni, aizsprosti un piesārņojums izņēma klusu ūdeni. Pēdējā apstiprinātā sastapšana ir 2002. gads. 2006. gada ekspedīcija ir galvenais pamats, lai sugu sauktu par izzudušu. Šī karte ir sadaļā „Izmirušie”, jo dzīvnieka upē nav; kategorija Sarkanajā sarakstā ir piesardzīgāka.",
-      "when": "Pēdējais apstiprinājums 2002. Funkcionāli izmiris pēc 2006. gada uzskaites; Sarkanajā sarakstā CR (iespējams, izmiris).",
-      "humanRole": "Jandzi rūpnieciskā izmantošana: piezveja, satiksme un aizsprosti: neatstāja vietu upes delfīnam.",
-      "sources": [],
-      "sourcesNote": "Starptautiskās dabas aizsardzības savienības Sarkanais saraksts (Lipotes vexillifer, CR, iespējams, izmiris); Turvey u. c. 2006. gada uzskaite."
     },
     "moa": {
       "commonName": "Dienvidu salas milzu moa",

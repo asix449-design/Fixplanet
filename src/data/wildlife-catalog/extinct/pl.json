@@ -2,18 +2,6 @@
   "locale": "pl",
   "shelf": "extinct",
   "cards": {
-    "spixs-macaw": {
-      "commonName": "Ara Spixa",
-      "hook": "Wymarła na wolności, potem mała reintrodukcja: wciąż nie samowystarczalna populacja Caatingi.",
-      "imageAlt": "Dwie niebieskie ary Spixa siedzą na siatce woliery w ośrodku ochrony",
-      "what": "Ara Spixa to mała niebieska papuga endemiczna galeriowego lasu wzdłuż dorzecza São Francisco w Bahii w Brazylii. BirdLife i Międzynarodowa Unia Ochrony Przyrody uznają ją za wymarłą na wolności. Ostatni przyjęty dziki ptak zniknął około 2000. Stada w niewoli w Niemczech, Brazylii i gdzie indziej utrzymały gatunek przy życiu. Wypuszczenia koło Curaçá zaczęły się w 2022; kilka piskląt wykluło się na wolności. Wolno latająca grupa liczyła niskie dziesiątki i wciąż zależy od dokarmiania: kategoria wymarłej na wolności na Czerwonej liście więc nadal obowiązuje.",
-      "range": "Historycznie wąski korytarz Caatingi w Bahii. Dziś: ośrodki hodowlane plus sporne stanowisko reintrodukcji w Curaçá.",
-      "story": "Odłów do handlu klatkowego i wycinanie lasu caraiba opróżniły dziką populację. Wypuszczenia 2022-24 pokazały, że gatunek znów potrafi latać i gniazdować. W 2025 wybuch cyrkowirusa i rozłam między brazylijskim Instytutem Ochrony Bioróżnorodności imienia Chico Mendesa a partnerami hodowlanymi naraża maleńką dziką grupę. Nie nazywaj tego odzyskaną dziką populacją.",
-      "when": "Status na Czerwonej liście: wymarła na wolności. Garść wypuszczonych ptaków, nie przywrócony gatunek.",
-      "humanRole": "Handel zwierzętami domowymi i utrata siedlisk ją usunęły; niewola zachowała pulę genów; reintrodukcja jest niedokończona i krucha.",
-      "sources": [],
-      "sourcesNote": "Międzynarodowa Unia Ochrony Przyrody i BirdLife (Cyanopsitta spixii, EW); Vercillo i in. 2024 (Diversity) o wypuszczeniach w Curaçá; prasa 2025 o kryzysie cyrkowirusa."
-    },
     "woolly-mammoth": {
       "commonName": "Mamut włochaty",
       "nameSource": "https://pl.wikipedia.org/wiki/Mamut_w%C5%82ochaty",
@@ -256,18 +244,6 @@
       "humanRole": "Handel rogiem: wymarcie podgatunku już w XXI wieku.",
       "sources": [],
       "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Diceros bicornis longipes, EX, 2011)."
-    },
-    "baiji": {
-      "commonName": "Baiji",
-      "hook": "Delfin Jangcy: brak potwierdzonej obserwacji od 2002; Międzynarodowa Unia Ochrony Przyrody wciąż pisze „prawdopodobnie wymarły”.",
-      "imageAlt": "Ilustracja naukowa baiji, długodziobego delfina rzecznego, na ciemnym tle",
-      "what": "Baiji był długodziobym delfinem słodkowodnym Jangcy. Zasięgowy spis z 2006 nie znalazł nikogo i gatunek jest szeroko traktowany jako funkcjonalnie wymarły. Międzynarodowa Unia Ochrony Przyrody wciąż daje CR (prawdopodobnie wymarły), nie formalne EX, bo ostatniego osobnika nie da się wykluczyć pewnie.",
-      "range": "Środkowa i dolna Jangcy, Chiny. Nie wychodził w morze.",
-      "story": "Rybołówstwo na haki, zderzenia ze statkami, tamy i zanieczyszczenie zabrały cichą wodę. Ostatnia potwierdzona obserwacja: 2002. Wyprawa 2006 jest główną podstawą, by uznać gatunek za nieobecny. Ta karta jest w Wymarłych, bo zwierzęcia nie ma w rzece; kategoria na Czerwonej liście jest ostrożniejsza.",
-      "when": "Ostatnie potwierdzenie 2002. Funkcjonalnie wymarły po spisie 2006; na Czerwonej liście CR (prawdopodobnie wymarły).",
-      "humanRole": "Przemysłowe użycie Jangcy: przyłów, ruch i tamy: nie zostawiło miejsca dla delfina rzecznego.",
-      "sources": [],
-      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Lipotes vexillifer, CR, prawdopodobnie wymarły); spis Turvey i in., 2006."
     },
     "moa": {
       "commonName": "Moa olbrzymia z Wyspy Południowej",
