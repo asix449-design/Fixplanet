@@ -45,7 +45,7 @@ const credits: Record<string, Record<Locale, string>> = {
     en: 'Map: Fix Planet, from U.S. Geological Survey Mineral Resources Data System locations, public domain. Boundaries: Natural Earth, public domain.',
     ru: 'Карта: Fix Planet по точкам системы данных о минеральных ресурсах Геологической службы США, общественное достояние. Границы: Natural Earth, общественное достояние.',
     pl: 'Mapa: Fix Planet na podstawie lokalizacji w systemie danych o zasobach mineralnych Służby Geologicznej Stanów Zjednoczonych, domena publiczna. Granice: Natural Earth, domena publiczna.',
-    lv: 'Karte: Fix Planet pēc Amerikas Savienoto Valstu Ģeoloģijas dienesta minerālresursu datu sistēmas atrašanās vietām, publiskais īpašums. Robežas: Natural Earth, publiskais domēns.',
+    lv: 'Karte: Fix Planet pēc Amerikas Savienoto Valstu Ģeoloģijas dienesta minerālresursu datu sistēmas atrašanās vietām, publiskais domēns. Robežas: Natural Earth, publiskais domēns.',
   },
   'oil-gas-reserves': {
     en: 'Map: cropped from the U.S. Energy Information Administration public-domain map of assessed shale-gas basins.',
@@ -237,7 +237,7 @@ const credits: Record<string, Record<Locale, string>> = {
     en: 'Map: Fix Planet, drawn from the US Department of State, International Narcotics Control Strategy Report 2025, Volume 2: Money Laundering (public domain).',
     ru: 'Карта: Fix Planet по данным Государственного департамента США, «Доклад о международной стратегии контроля над наркотиками» 2025 года, том 2: отмывание денег (общественное достояние).',
     pl: 'Mapa: Fix Planet na podstawie danych Departamentu Stanu Stanów Zjednoczonych, „Raport o międzynarodowej strategii kontroli narkotyków” 2025, tom 2: pranie pieniędzy (domena publiczna).',
-    lv: 'Karte: Fix Planet pēc Amerikas Savienoto Valstu Valsts departamenta datiem, “Starptautiskās narkotiku kontroles stratēģijas ziņojums” 2025, 2. sējums: naudas atmazgāšana (publiskais īpašums).',
+    lv: 'Karte: Fix Planet pēc Amerikas Savienoto Valstu Valsts departamenta datiem, “Starptautiskās narkotiku kontroles stratēģijas ziņojums” 2025, 2. sējums: naudas atmazgāšana (publiskais domēns).',
   },
   'rule-of-law-index': {
     en: 'Map: Fix Planet, drawn from World Bank, Worldwide Governance Indicators, 2026 update (CC BY 4.0).',

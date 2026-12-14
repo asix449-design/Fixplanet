@@ -338,7 +338,7 @@ export const lv: Record<string, MapCopy> = {
     caveats:
       'Pilnība atšķiras pa valstīm un pēc tā, cik daudz valdība publicē. Tukšs laukums ir vieta, kur šajā pārskatā nav ierakstītas atradnes. Slānis fiksē atrašanās vietu un izejvielu.',
     licenseNote:
-      'Amerikas Savienoto Valstu Ģeoloģijas dienesta informācija ir publiskais īpašums. Priekšskats ir Fix Planet pārskats par zelta, vara, dzelzs, litija un retzemju metālu reģistrētajiem rajoniem pēc minerālresursu datu sistēmas.',
+      'Amerikas Savienoto Valstu Ģeoloģijas dienesta informācija ir publiskais domēns. Priekšskats ir Fix Planet pārskats par zelta, vara, dzelzs, litija un retzemju metālu reģistrētajiem rajoniem pēc minerālresursu datu sistēmas.',
     imageAlt:
       'Bēša pasaules karte ar krāsainiem punktiem reģistrētos minerālu rajonos: zelts, varš, dzelzs, litijs un retzemju metāli',
     gridSource: cite(
@@ -715,7 +715,7 @@ export const lv: Record<string, MapCopy> = {
     caveats:
       'Valsts kopsumma nav blīvuma režģis. Franču Gviāna, Gvadelupa, Martinika, Majota, Reinjona, Gibraltārs, Bonaire, Sinteistatiusa un Saba, kā arī Tokelau ir tabulā, bet šajā Natural Earth 1:50m krasta līnijā tiem nav atsevišķa daudzstūra. 8,16 miljardi ir tabulas rindas „pasaule” kopskaits, nevis krāsoto valstu summa.',
     licenseNote:
-      'ANO Ekonomikas un sociālo lietu departaments, „Pasaules iedzīvotāju perspektīvas 2024”, demogrāfiskie rādītāji, vidējais variants, iedzīvotāju skaits 2024. gada 1. jūlijā. Robežas: Natural Earth 1:50m, publiskais īpašums.',
+      'ANO Ekonomikas un sociālo lietu departaments, „Pasaules iedzīvotāju perspektīvas 2024”, demogrāfiskie rādītāji, vidējais variants, iedzīvotāju skaits 2024. gada 1. jūlijā. Robežas: Natural Earth 1:50m, publiskais domēns.',
     imageAlt:
       'Equal Earth karte ar ANO „Pasaules iedzīvotāju perspektīvu 2024” valstu iedzīvotāju skaitu 2024. gada 1. jūlijā: tumšāks brūns ir lielāka kopsumma, ar skaitļu skalu',
   },
@@ -766,7 +766,7 @@ export const lv: Record<string, MapCopy> = {
     caveats:
       'Skalas gali ir zīmēto valstu 2. un 98. procentile, tāpēc dažas ātrākas un lēnākas teritorijas dala galu krāsas. Tās pašas mazās teritorijas, kuru nav iedzīvotāju skaita platē, nav arī šeit. Šī nav karte gadam, kurā iedzīvotāju skaits sasniedza maksimumu.',
     licenseNote:
-      'ANO Ekonomikas un sociālo lietu departaments, „Pasaules iedzīvotāju perspektīvas 2024”, demogrāfiskie rādītāji, vidējais variants, 2024. gada iedzīvotāju skaita pieauguma temps. Robežas: Natural Earth 1:50m, publiskais īpašums.',
+      'ANO Ekonomikas un sociālo lietu departaments, „Pasaules iedzīvotāju perspektīvas 2024”, demogrāfiskie rādītāji, vidējais variants, 2024. gada iedzīvotāju skaita pieauguma temps. Robežas: Natural Earth 1:50m, publiskais domēns.',
     imageAlt:
       'Equal Earth karte ar ANO 2024. gada iedzīvotāju skaita pieauguma tempu: zils ir samazinājums, sarkans ir pieaugums, ar skaitļu skalu',
   },

@@ -266,7 +266,7 @@ export const lv = {
     },
     eia: {
       name: "Amerikas Savienoto Valstu Enerģētikas informācijas pārvalde: Jēlnaftas un naftas produktu tūlītējās piegādes cenas",
-      licence: "Amerikas Savienoto Valstu valdības publikācijas ir publiskais īpašums; avots jānorāda kopā ar publicēšanas datumu.",
+      licence: "Amerikas Savienoto Valstu valdības publikācijas ir publiskais domēns; avots jānorāda kopā ar publicēšanas datumu.",
       note: "Mēs pārrēķinājām mērvienības un noapaļojām vērtības, citu izmaiņu nav. Nosaukumu tulkojumu latviešu valodā veica Fix Planet komanda, un saite ved uz oriģinālu.",
     },
     wb_pink: {
