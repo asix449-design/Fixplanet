@@ -340,28 +340,28 @@
           "name": "Insects",
           "status": "Insects",
           "tile": "The six-legged majority: bees, beetles, and the rest of insect life.",
-          "lead": "Insects are most of animal life. This shelf is eleven named cases: a stick insect once written off, the world’s largest butterfly, a migrant whose listing changed with a model, two bumble bees, a carrion beetle, two European deadwood beetles, a fen dragonfly, a saline-wetland tiger beetle, and a giant wētā on predator-free islands.",
+          "lead": "Insects are most of animal life. This shelf is twelve named cases: a stick insect once written off, the world’s largest butterfly, a migrant whose listing changed with a model, two bumble bees, a carrion beetle, two European deadwood beetles, a fen dragonfly, a saline-wetland tiger beetle, a giant wētā on predator-free islands, and a clouded apollo.",
           "back": "Wildlife"
         },
         "ru": {
           "name": "Насекомые",
           "status": "Насекомые",
           "tile": "Шестиногие: пчёлы, жуки и остальная насекомая жизнь.",
-          "lead": "Насекомые: большая часть животной жизни. На этой полке одиннадцать названных случаев: палочник, которого уже считали вымершим, самая крупная бабочка мира, мигрант, чей статус сменился из‑за модели, два шмеля, жук-падальщик, два европейских жука гниющей древесины, стрекоза известковых болот, соляной жук-скакун и ветапунга на островах без хищников.",
+          "lead": "Насекомые: большая часть животной жизни. На этой полке двенадцать названных случаев: палочник, которого уже считали вымершим, самая крупная бабочка мира, мигрант, чей статус сменился из‑за модели, два шмеля, жук-падальщик, два европейских жука гниющей древесины, стрекоза известковых болот, соляной жук-скакун, ветапунга на островах без хищников и мнемозина.",
           "back": "Природа"
         },
         "pl": {
           "name": "Owady",
           "status": "Owady",
           "tile": "Sześcionogie: pszczoły, chrząszcze i reszta owadziego życia.",
-          "lead": "Owady to większość życia zwierzęcego. Ta półka to jedenaście nazwanych przypadków: straszyk uznany kiedyś za wymarły, największy motyl świata, wędrowiec, którego status zmienił model, dwa trzmiele, grabarz, dwa europejskie chrząszcze martwego drewna, ważka wapiennych mokradeł, trzyszcz słonych mokradeł i wetapunga na wyspach bez drapieżników.",
+          "lead": "Owady to większość życia zwierzęcego. Ta półka to dwanaście nazwanych przypadków: straszyk uznany kiedyś za wymarły, największy motyl świata, wędrowiec, którego status zmienił model, dwa trzmiele, grabarz, dwa europejskie chrząszcze martwego drewna, ważka wapiennych mokradeł, trzyszcz słonych mokradeł, wetapunga na wyspach bez drapieżników i niepylak mnemozyna.",
           "back": "Przyroda"
         },
         "lv": {
           "name": "Kukaiņi",
           "status": "Kukaiņi",
           "tile": "Seškāji: bites, vaboles un pārējā kukaiņu dzīve.",
-          "lead": "Kukaiņi ir lielākā daļa dzīvnieku dzīves. Šis plaukts ir vienpadsmit nosaukti gadījumi: kociņš, ko jau uzskatīja par izmirstu, pasaulē lielākais tauriņš, migrents, kura statusu mainīja modelis, divas kamenes, maitas vabole, divas Eiropas mirušās koksnes vaboles, kaļķaino avoksnāju spāre, sāļo mitrāju smilšvabole un vetapunga plēsēju brīvās salās.",
+          "lead": "Kukaiņi ir lielākā daļa dzīvnieku dzīves. Šis plaukts ir divpadsmit nosaukti gadījumi: kociņš, ko jau uzskatīja par izmirstu, pasaulē lielākais tauriņš, migrents, kura statusu mainīja modelis, divas kamenes, maitas vabole, divas Eiropas mirušās koksnes vaboles, kaļķaino avoksnāju spāre, sāļo mitrāju smilšvabole, vetapunga plēsēju brīvās salās un cīrulīšu dižtauriņš.",
           "back": "Savvaļa"
         }
       },

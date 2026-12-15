@@ -51,7 +51,7 @@ export const en: Record<string, GeoCopy> = {
     lessons:
       'You can build a river of pipes. You cannot replenish a fossil aquifer on a political timetable. Maintenance, power and peace are as binding as geology. Pair any remaining abstraction with demand cuts, reuse, and honest desalination, and do not sell the pipes as eternal.',
     sourcesNote:
-      'UNDP Libya National Water Security Strategy (2026); IGRAC Nubian Sandstone Aquifer System brief; FAO AQUASTAT country profiles for the groundwater context.',
+      'UNDP Libya National Water Security Strategy (2026); IGRAC groundwater country profile of Libya, which says that the Nubian Sandstone Aquifer System is the world’s largest transboundary aquifer; FAO AQUASTAT country profiles for the groundwater context.',
   },
   'aral-sea-diversion': {
     title: 'Aral Sea diversions',

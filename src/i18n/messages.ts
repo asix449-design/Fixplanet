@@ -193,7 +193,7 @@ const en = {
     extinctLead:
       'Gone. Most entries are clearly human-caused. A few Late Pleistocene megafauna include climate as a second, honestly stated cause.',
     insectsLead:
-      'Insects are most of animal life. This shelf is eleven named cases: a stick insect once written off, the world’s largest butterfly, a migrant whose listing changed with a model, two bumble bees, a carrion beetle, two European deadwood beetles, a fen dragonfly, a saline-wetland tiger beetle, and a giant wētā on predator-free islands.',
+      'Insects are most of animal life. This shelf is twelve named cases: a stick insect once written off, the world’s largest butterfly, a migrant whose listing changed with a model, two bumble bees, a carrion beetle, two European deadwood beetles, a fen dragonfly, a saline-wetland tiger beetle, a giant wētā on predator-free islands, and a clouded apollo.',
     domesticatesLead:
       'Animals people keep: livestock, companions, and working species. The Food and Agriculture Organization of the United Nations tracks breeds worldwide in its Domestic Animal Diversity Information System. Also here: the goat, kept for meat, milk, hides and hair; the cat, kept as a companion and to control pests; the donkey, which carries loads and people; the duck, raised for meat, eggs and feathers; and the rabbit, raised for meat, fur and wool.',
     birdsLead:
@@ -520,7 +520,7 @@ const ru: typeof en = {
     extinctLead:
       'Исчезли. Большинство карточек: явно по вине людей. У нескольких представителей мегафауны позднего плейстоцена климат назван вторым, честно оговорённым фактором.',
     insectsLead:
-      'Насекомые: большая часть животной жизни. На этой полке одиннадцать названных случаев: палочник, которого уже считали вымершим, самая крупная бабочка мира, мигрант, чей статус сменился из‑за модели, два шмеля, жук-падальщик, два европейских жука гниющей древесины, стрекоза известковых болот, соляной жук-скакун и ветапунга на островах без хищников.',
+      'Насекомые: большая часть животной жизни. На этой полке двенадцать названных случаев: палочник, которого уже считали вымершим, самая крупная бабочка мира, мигрант, чей статус сменился из‑за модели, два шмеля, жук-падальщик, два европейских жука гниющей древесины, стрекоза известковых болот, соляной жук-скакун, ветапунга на островах без хищников и мнемозина.',
     domesticatesLead:
       'Животные, которых держат люди: скот, компаньоны и рабочие виды. Продовольственная и сельскохозяйственная организация ООН ведёт учёт пород по всему миру в информационной системе по разнообразию домашних животных. Здесь также: коза, которую держат ради мяса, молока, шкур и шерсти; кошка, домашний компаньон и защита от вредителей; осёл, который перевозит грузы и людей; утка, которую разводят ради мяса, яиц и пера; и кролик, которого разводят ради мяса, меха и шерсти.',
     birdsLead:
@@ -850,7 +850,7 @@ const pl: typeof en = {
     extinctLead:
       'Zniknęły. Większość kart ma jasną przyczynę ludzką. Przy kilku przedstawicielach megafauny późnego plejstocenu klimat jest drugim, uczciwie nazwanym czynnikiem.',
     insectsLead:
-      'Owady to większość życia zwierzęcego. Ta półka to jedenaście nazwanych przypadków: straszyk uznany kiedyś za wymarły, największy motyl świata, wędrowiec, którego status zmienił model, dwa trzmiele, grabarz, dwa europejskie chrząszcze martwego drewna, ważka wapiennych mokradeł, trzyszcz słonych mokradeł i wetapunga na wyspach bez drapieżników.',
+      'Owady to większość życia zwierzęcego. Ta półka to dwanaście nazwanych przypadków: straszyk uznany kiedyś za wymarły, największy motyl świata, wędrowiec, którego status zmienił model, dwa trzmiele, grabarz, dwa europejskie chrząszcze martwego drewna, ważka wapiennych mokradeł, trzyszcz słonych mokradeł, wetapunga na wyspach bez drapieżników i niepylak mnemozyna.',
     domesticatesLead:
       'Zwierzęta, które trzymają ludzie: inwentarz, towarzysze i gatunki użytkowe. Organizacja Narodów Zjednoczonych do spraw Wyżywienia i Rolnictwa śledzi rasy na świecie w Systemie Informacji o Różnorodności Zwierząt Domowych. Znajdziesz tu także kozę, hodowaną dla mięsa, mleka, skór i włosia; kota, domowego towarzysza i obrońcę przed szkodnikami; osła, który nosi ładunki i ludzi; kaczkę, hodowaną dla mięsa, jaj i pierza; oraz królika, hodowanego dla mięsa, futra i wełny.',
     birdsLead:
@@ -1180,7 +1180,7 @@ const lv: typeof en = {
     extinctLead:
       'Izzuduši. Lielākā daļa karšu ir skaidri cilvēku izraisītas. Dažiem vēlā pleistocēna megafaunas pārstāvjiem klimats ir otrs, godīgi nosaukts cēlonis.',
     insectsLead:
-      'Kukaiņi ir lielākā daļa dzīvnieku dzīves. Šis plaukts ir vienpadsmit nosaukti gadījumi: kociņš, ko jau uzskatīja par izmirstu, pasaulē lielākais tauriņš, migrents, kura statusu mainīja modelis, divas kamenes, maitas vabole, divas Eiropas mirušās koksnes vaboles, kaļķaino avoksnāju spāre, sāļo mitrāju smilšvabole un vetapunga plēsēju brīvās salās.',
+      'Kukaiņi ir lielākā daļa dzīvnieku dzīves. Šis plaukts ir divpadsmit nosaukti gadījumi: kociņš, ko jau uzskatīja par izmirstu, pasaulē lielākais tauriņš, migrents, kura statusu mainīja modelis, divas kamenes, maitas vabole, divas Eiropas mirušās koksnes vaboles, kaļķaino avoksnāju spāre, sāļo mitrāju smilšvabole, vetapunga plēsēju brīvās salās un cīrulīšu dižtauriņš.',
     domesticatesLead:
       'Dzīvnieki, ko tur cilvēki: mājlopi, pavadoņi un darba sugas. Apvienoto Nāciju Organizācijas Pārtikas un lauksaimniecības organizācija uzskaita šķirnes pasaulē Mājas dzīvnieku daudzveidības informācijas sistēmā. Šeit arī kaza, ko tur gaļai, pienam, ādām un vilnai; kaķis, mājas pavadonis un kaitēkļu apkarotājs; ēzelis, kas nes kravas un cilvēkus; pīle, ko audzē gaļai, olām un spalvām; un trusis, ko audzē gaļai, kažokādām un vilnai.',
     birdsLead:

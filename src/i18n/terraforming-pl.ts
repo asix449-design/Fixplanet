@@ -51,7 +51,7 @@ export const pl: Record<string, GeoCopy> = {
     lessons:
       'Można zbudować rzekę z rur. Nie można uzupełnić kopalnego wodonośnego według politycznego harmonogramu. Konserwacja, energia i pokój wiążą tak samo jak geologia. Pozostały pobór łączcie z cięciem popytu, ponownym użyciem i uczciwym odsalaniem, i nie sprzedawajcie rur jako wiecznych.',
     sourcesNote:
-      'UNDP Libya National Water Security Strategy (2026); notatka IGRAC o Nubian Sandstone Aquifer System; profile krajowe FAO AQUASTAT dla kontekstu wód gruntowych.',
+      'UNDP Libya National Water Security Strategy (2026); profil kraju IGRAC dotyczący wód podziemnych Libii, który podaje, że system wodonośny piaskowców nubijskich jest największym transgranicznym poziomem wodonośnym na świecie; profile krajowe FAO AQUASTAT dla kontekstu wód gruntowych.',
   },
   'aral-sea-diversion': {
     title: 'Przerzuty Morza Aralskiego',

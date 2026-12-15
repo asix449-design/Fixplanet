@@ -51,7 +51,7 @@ export const lv: Record<string, GeoCopy> = {
     lessons:
       'Var uzbūvēt upi no caurulēm. Nevar papildināt fosilo ūdensnesēju pēc politiskā grafika. Uzturēšana, enerģija un miers saista tikpat kā ģeoloģija. Atlikušo ieguvi savienojiet ar pieprasījuma griešanu, atkārtotu izmantošanu un godīgu atsāļošanu, un nepārdodiet caurules kā mūžīgas.',
     sourcesNote:
-      'UNDP Libya National Water Security Strategy (2026); IGRAC Nubian Sandstone Aquifer System kopsavilkums; FAO AQUASTAT valstu profili pazemes ūdeņu kontekstam.',
+      'UNDP Libya National Water Security Strategy (2026); IGRAC Lībijas pazemes ūdeņu valsts profils, kurā teikts, ka Nūbijas smilšakmens ūdensnesēju sistēma ir pasaulē lielākais pārrobežu ūdensnesējs; FAO AQUASTAT valstu profili pazemes ūdeņu kontekstam.',
   },
   'aral-sea-diversion': {
     title: 'Arāla jūras novadīšana',

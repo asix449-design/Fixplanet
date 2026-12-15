@@ -150,8 +150,8 @@ export const geoMeta: GeoMeta[] = [
         url: 'https://www.undp.org/sites/g/files/zskgke326/files/2026-04/undp-ly-national-water-security-2026.pdf',
       },
       {
-        label: 'IGRAC: Nubian Sandstone Aquifer System',
-        url: 'https://www.un-igrac.org/special-project/nsas',
+        label: 'IGRAC: Libya, Groundwater Country Profile',
+        url: 'https://un-igrac.org/data/country-profiles/libya/',
       },
       {
         label: 'FAO AQUASTAT: country water profiles',
