@@ -849,6 +849,99 @@
       "humanRole": "Przemysłowe użycie Jangcy: przyłów, ruch i tamy: nie zostawiło miejsca dla delfina rzecznego.",
       "sources": [],
       "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Lipotes vexillifer, CR, prawdopodobnie wymarły); spis Turvey i in., 2006."
+    },
+    "european-mink": {
+      "commonName": "Norka europejska",
+      "nameSource": "https://www.lasy.gov.pl/pl/edukacja/lesnoteka-1/ssaki/norka-europejska",
+      "hook": "Mały drapieżnik rzeczny, ostatnio potwierdzony na Łotwie w 1993 roku, a dziś przetrwały tylko w kilku odizolowanych miejscach.",
+      "imageAlt": "Ciemnobrązowa norka europejska z białym pasem wokół pyska wygląda z dziupli w pniu drzewa",
+      "what": "Norka europejska (Mustela lutreola) to mały, smukły drapieżnik o długości ciała od 20 do 36 cm, z ogonem średniej długości i krótkimi łapami. Jej krótkie, gęste, wodoodporne futro jest rudobrązowe lub ciemnobrązowe, a wokół pyska biegnie wyraźnie odgraniczony biały pas. Dobrze pływa i nurkuje. Międzynarodowa Unia Ochrony Przyrody uznaje ją za gatunek krytycznie zagrożony.",
+      "range": "Dawniej była szeroko rozmieszczona w większości Europy, a dziś przetrwała w małych, izolowanych populacjach w Rosji, w delcie Dunaju w Rumunii i na Ukrainie oraz w północnej Hiszpanii i południowo zachodniej Francji. Wsiedlono ją ponownie na wyspie Hiiumaa w Estonii, na wyspie Kunaszyr na rosyjskim Dalekim Wschodzie i w Dolnej Saksonii w Niemczech. W Polsce wyginęła najprawdopodobniej jeszcze przed drugą wojną światową. Żyje nad brzegami bystrych leśnych strumieni oraz małych i średnich rzek z gęstą roślinnością przybrzeżną.",
+      "story": "Wzdłuż wody poluje na płazy, raki, ryby, drobne ssaki, owady i ptaki, a odpoczywa w norach wśród korzeni, wyścielonych miękkim materiałem. Samice rodzą pod koniec maja lub na początku czerwca od 4 do 5 ślepych, bezradnych młodych o masie od 7 do 15 g. W naturze norka żyje średnio około 3 lat.",
+      "when": "Krytycznie zagrożona w ocenie światowej z 2011 roku, a jej liczebność maleje. W ciągu ostatnich 150 lat zasięg skurczył się o 97 procent, a od początku dwudziestego wieku liczebność spadła o 90 procent i na wolności żyje mniej niż 5 000 osobników. Na Łotwie w ocenie z 2023 roku uznano ją za wymarłą w regionie: ostatnie potwierdzone stwierdzenie pochodzi z 1993 roku, gdy norkę odstrzelono w pobliżu Beji w gminie Alūksne.",
+      "humanRole": "Czerwona Księga Łotwy wymienia jako główne przyczyny spadku utratę siedlisk, intensywne polowania i inwazyjną norkę amerykańską. W pierwszej połowie dwudziestego wieku w Związku Radzieckim odławiano co roku od 40 000 do 60 000 norek ze względu na futro. Na Łotwie gatunek najprawdopodobniej wyniszczyło przekształcanie małych rzek pod osuszanie gruntów, rozprzestrzenianie się norki amerykańskiej mniej więcej od 1940 roku oraz spadek liczebności raka szlachetnego. Przywrócenie jej na Łotwie jest praktycznie niemożliwe, dopóki żyje tam norka amerykańska.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Czerwona Lista gatunków zagrożonych, norka europejska (International Union for Conservation of Nature: European Mink, The IUCN Red List of Threatened Species)",
+          "url": "https://www.iucnredlist.org/species/14018/4382176"
+        },
+        {
+          "label": "Projekt LIFE FOR SPECIES: Czerwona Księga Łotwy, norka europejska (LIFE FOR SPECIES project: Latvijas Sarkanā grāmata, Eiropas ūdele)",
+          "url": "https://sarkanagramata.lu.lv/suga/eiropas-udele/"
+        },
+        {
+          "label": "Lasy Państwowe: Norka europejska",
+          "url": "https://www.lasy.gov.pl/pl/edukacja/lesnoteka-1/ssaki/norka-europejska"
+        }
+      ],
+      "image": {
+        "caption": "Norka europejska wygląda z dziupli w pniu drzewa w zoo w Osnabrück w Niemczech.",
+        "credit": "Zdjęcie: zoofanatic, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa 2.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "freshwater-pearl-mussel": {
+      "commonName": "Skójka perłorodna",
+      "nameSource": "https://www.iop.krakow.pl/pckz/opisa758.html?id=127&je=pl",
+      "hook": "Małż, który żyje od 100 do 120 lat, a na Łotwie jego liczebność spadła z 25 000 do 18 700 osobników.",
+      "imageAlt": "Kilka ciemnych skójek perłorodnych stoi do połowy zagrzebanych w żwirowym dnie rzeki pod czystą wodą, a ich muszle są lekko uchylone",
+      "what": "Skójka perłorodna (Margaritifera margaritifera) to małż o nerkowatej, czarnej muszli, często pokrytej naroślami i osadami. Muszla może osiągać 160 mm długości. Najstarsza część muszli, jej wierzchołek, u starych osobników zwykle ulega starciu i odsłania białą warstwę wewnątrz. Żyje do połowy zagrzebana w dnie rzeki i filtruje z wody pokarm. Międzynarodowa Unia Ochrony Przyrody uznaje ją za gatunek zagrożony.",
+      "range": "Żyje w Europie, w północnej Azji i w północno wschodniej Ameryce Północnej, w bystrych rzekach o naturalnym dnie, najczęściej w lasach, gdzie dno jest żwirowe lub kamieniste i zacienione. Międzynarodowa Unia Ochrony Przyrody uznaje gatunek za wymarły w Polsce, gdzie próby jego odbudowy nie powiodły się. Według Czerwonej Księgi Rosji największe populacje przetrwały w Rosji: około 150 milionów osobników w rzekach obwodu murmańskiego i około 42 milionów w Karelii. Na Łotwie dawniej występowała w prawie całej Vidzeme i w północno wschodniej części Łatgalii.",
+      "story": "Jej larwy, zwane glochidiami, muszą trafić na skrzela ryb z rodziny łososiowatych, gdzie żyją jak pasożyty. Przeżywa tylko 0,1 procent larw i małych małży. Młode małże przez około 5 lat siedzą głęboko w podłożu i dorastają do 1 lub 2 cm. Dojrzałość osiągają mniej więcej w wieku od 15 do 20 lat, a średnio żyją od 100 do 120 lat.",
+      "when": "Zagrożona w ocenie światowej z 2010 roku, a jej liczebność maleje i populacje są mocno rozdrobnione. W Europie w ocenie z 2022 roku jest krytycznie zagrożona, a na Łotwie w ocenie z 2023 roku zagrożona. Badanie ponad 200 rzek i odcinków rzek w Vidzeme w latach od 1998 do 2009 wykazało ją tylko w 15, a w 7 z nich znaleziono jedynie puste muszle. Badanie z lat 2020 i 2021 znalazło żywe małże w 7 rzekach, a liczebność na Łotwie oszacowano na 18 700 osobników wobec 25 000 w latach od 2001 do 2004.",
+      "humanRole": "Perły na Łotwie zbierano przez wieki, zapisy sięgają 1612 roku, a dla jednej perły zabijano setki małży. Do połowy dziewiętnastego wieku z powodu nadmiernych zbiorów nie dało się już zdobywać pereł w Vidzeme. Czerwona Księga Łotwy wymienia wśród zagrożeń tamy i zbiorniki wodne, tamy bobrowe, ścieki, zanieczyszczenia z rolnictwa i leśnictwa oraz letnią suszę. Gatunek nie jest wykorzystywany komercyjnie, a do badań zbiera się tylko puste muszle.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Czerwona Lista gatunków zagrożonych, skójka perłorodna (International Union for Conservation of Nature: Freshwater Pearl Mussel, The IUCN Red List of Threatened Species)",
+          "url": "https://www.iucnredlist.org/species/12799/128686456"
+        },
+        {
+          "label": "Projekt LIFE FOR SPECIES: Czerwona Księga Łotwy, skójka perłorodna (LIFE FOR SPECIES project: Latvijas Sarkanā grāmata, Ziemeļu upespērlene)",
+          "url": "https://sarkanagramata.lu.lv/suga/ziemelu-upesperlene/"
+        },
+        {
+          "label": "Instytut Ochrony Przyrody Polskiej Akademii Nauk: Polska Czerwona Księga Zwierząt, bezkręgowce, skójka perłorodna (Institute of Nature Conservation, Polish Academy of Sciences: Margaritifera margaritifera, Polish Red Data Book of Animals, Invertebrates)",
+          "url": "https://www.iop.krakow.pl/pckz/opisa758.html?id=127&je=pl"
+        },
+        {
+          "label": "Czerwona Księga Rosji (biodat.ru): skójka perłorodna (Red Data Book of the Russian Federation, biodat.ru: Common Pearl Mussel, Margaritifera margaritifera)",
+          "url": "https://www.biodat.ru/db/rb/rb.php?src=1&vid=24"
+        }
+      ],
+      "image": {
+        "caption": "Grupa skójek perłorodnych w korycie rzeki z lekko uchylonymi muszlami.",
+        "credit": "Zdjęcie: Joel Berglund, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 3.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "thick-shelled-river-mussel": {
+      "commonName": "Skójka gruboskorupowa",
+      "nameSource": "https://www.iop.krakow.pl/pckz/opis6e7b.html?id=130&je=pl",
+      "hook": "Rzeczny małż o muszli długości od 40 do 70 mm, który zniknął z części Europy i dziś jest zagrożony.",
+      "imageAlt": "Zewnętrzna strona wytartej muszli skójki gruboskorupowej, ciemnobrązowa do czarnej z jednej strony i jasnokremowa z drugiej, na czarnym tle",
+      "what": "Skójka gruboskorupowa (Unio crassus) to małż o ciężkiej, owalnej lub nerkowatej muszli długości od 40 do 70 mm, w barwie od zielonkawobrązowej do czarnej. Kształt zależy od siedliska: w dużych rzekach muszla jest większa i owalna, a w małych niewielka i tępa. Małż filtruje z wody organizmy i detrytus. Międzynarodowa Unia Ochrony Przyrody uznaje go za gatunek zagrożony.",
+      "range": "Jego naturalny zasięg obejmuje zachodnią Palearktykę, czyli Europę i Azję Zachodnią z wyjątkiem skrajnej północy i południa. Żyje w bystrych rzekach o piaszczystym, żwirowym, kamienistym lub głazowym dnie z cienką warstwą mułu. Na Łotwie, na północnym skraju zasięgu, występuje w całym kraju, a około 80 procent znanych stanowisk leży na obszarach chronionej przyrody.",
+      "story": "Małże są rozdzielnopłciowe. Larwy, zwane glochidiami, przez od 3 do 5 tygodni żyją jak pasożyty na skrzelach ryb, na przykład kleni i okoni. Małż może żyć do 40 lat.",
+      "when": "Zagrożony w ocenach światowej i europejskiej z 2022 roku, a jego liczebność maleje. Zniknął z części zasięgu: w Holandii nie notowano go od 1968 roku, a w Niemczech regionalna populacja w ciągu 50 lat zmniejszyła się o 90 procent. Na Łotwie w ocenie z 2023 roku jest gatunkiem narażonym.",
+      "humanRole": "Czerwona Księga Łotwy przewiduje pogorszenie siedlisk i jakości wody z powodu eutrofizacji: larwy giną, gdy stężenie azotanów w wodzie przekracza 2 mg/l. Tamy bobrowe szkodzą niektórym populacjom w małych rzekach, a letnia susza uderza w małże żyjące poniżej małych elektrowni wodnych. Gatunek jest chroniony na Łotwie i w Unii Europejskiej, a jego stanowiska można obejmować mikrorezerwatami.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Czerwona Lista gatunków zagrożonych, skójka gruboskorupowa (International Union for Conservation of Nature: Thick Shelled River Mussel, The IUCN Red List of Threatened Species)",
+          "url": "https://www.iucnredlist.org/species/210291828/215467836"
+        },
+        {
+          "label": "Projekt LIFE FOR SPECIES: Czerwona Księga Łotwy, skójka gruboskorupowa (LIFE FOR SPECIES project: Latvijas Sarkanā grāmata, Biezā perlamutrene)",
+          "url": "https://sarkanagramata.lu.lv/suga/bieza-perlamutrene/"
+        }
+      ],
+      "image": {
+        "caption": "Prawa połówka muszli skójki gruboskorupowej o długości 5,1 cm, znalezionej w Niemczech. Zdjęcie jest przycięte.",
+        "credit": "Zdjęcie: H. Zell, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 3.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

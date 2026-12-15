@@ -364,7 +364,7 @@ export const forestEncyclopediaMeta: ForestEncyclopediaMeta[] = [
     sources: [
       cite(
         'FAO, Silviculture in Natural Forests, basic knowledge (PDF)',
-        'https://www.fao.org/sustainable-forest-management/toolbox/modules/silviculture-in-natural-forests/basic-knowledge/en/?type=111',
+        'https://www.fao.org/sustainable-forest-management-toolbox/modules/silviculture-in-natural-forests/en',
       ),
     ],
   },

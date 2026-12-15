@@ -175,7 +175,6 @@ export const detail: Record<ForestPackSlug, ForestEncyclopediaCopy> = {
     ],
     sources: [
       { label: 'Продовольственная и сельскохозяйственная организация Объединённых Наций: лесоводство в природных лесах, модуль Инструментария устойчивого лесопользования (Silviculture in Natural Forests)', url: 'https://www.fao.org/sustainable-forest-management-toolbox/modules/silviculture-in-natural-forests/en' },
-      { label: 'Продовольственная и сельскохозяйственная организация Объединённых Наций: лесоводство в природных лесах, основные знания, PDF (Silviculture in Natural Forests, Basic knowledge)', url: 'https://www.fao.org/sustainable-forest-management/toolbox/modules/silviculture-in-natural-forests/basic-knowledge/en/?type=111' },
       { label: 'Продовольственная и сельскохозяйственная организация Объединённых Наций: как помочь лесам восстановить покров, управление вторичными лесами и неучтённые возможности (Helping forests take cover, Secondary forest management: the unrecognised opportunities)', url: 'https://www.fao.org/4/ae945e/ae945e0c.htm' },
       { label: 'Викисклад: посадка сеянца сосны жёлтой, племя апачей Уайт-Маунтин, фото (White Mountain Apache Arizona-105)', url: commonsApache },
     ],

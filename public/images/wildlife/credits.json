@@ -1166,5 +1166,26 @@
     "artist": "jujurenoult / Wikimedia Commons",
     "license": "CC BY 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anguilla_anguilla_Corse.jpg"
+  },
+  {
+    "slug": "european-mink",
+    "file": "european-mink.webp",
+    "artist": "zoofanatic / Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:European_Mink_at_Osnabr%C3%BCck_Zoo_01.jpg"
+  },
+  {
+    "slug": "freshwater-pearl-mussel",
+    "file": "freshwater-pearl-mussel.webp",
+    "artist": "Joel Berglund / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Group_of_Margaritifera_margaritifera.jpg"
+  },
+  {
+    "slug": "thick-shelled-river-mussel",
+    "file": "thick-shelled-river-mussel.webp",
+    "artist": "H. Zell / Wikimedia Commons (cropped)",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Unio_crassus_01.jpg"
   }
 ]

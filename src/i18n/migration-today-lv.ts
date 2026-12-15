@@ -197,14 +197,14 @@ export const lvToday: TodayShelfCopy = {
     dadaab: {
       name: 'Dādāba',
       country: 'Kenija',
-      note: 'Dādābas nometņu komplekss Kenijas austrumos, pēc Kenijas statistikas paketes 2026. gada 31. oktobrī. Vairākas nometnes vienā operācijā.',
-      source: 'Kenijas statistikas pakete, 2026. gada 31. oktobris',
+      note: 'Dādābas nometņu komplekss Kenijas austrumos, pēc Kenijas statistikas paketes 2026. gada 30. novembrī. Vairākas nometnes vienā operācijā.',
+      source: 'Kenijas statistikas pakete, 2026. gada 30. novembris',
     },
     'kakuma-kalobeyei': {
       name: 'Kakuma un Kalobejeji',
       country: 'Kenija',
-      note: 'Kakuma 237 939, Kalobejeji 89 101 un Eldoreta 2 612, apvienotas vienā Kakumas apgabala operācijā Kenijas statistikas paketē, 2026. gada 31. oktobrī.',
-      source: 'Kenijas statistikas pakete, 2026. gada 31. oktobris',
+      note: 'Kakuma 239 804, Kalobejeji 89 478 un Eldoreta 2 599, apvienotas vienā Kakumas apgabala operācijā Kenijas statistikas paketē, 2026. gada 30. novembrī.',
+      source: 'Kenijas statistikas pakete, 2026. gada 30. novembris',
     },
     bidibidi: {
       name: 'Bidibidi',

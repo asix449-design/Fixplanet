@@ -631,7 +631,7 @@ export const innovationMeta: InnovationMeta[] = [
       ),
       cite(
         'European Space Agency: SOLARIS',
-        'https://www.esa.int/Enabling_Support/Space_Engineering_Technology/SOLARIS',
+        'https://www.esa.int/media/solaris-preparing-for-space-based-solar-power',
       ),
     ],
   },

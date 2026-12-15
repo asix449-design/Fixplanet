@@ -175,7 +175,6 @@ export const detail: Record<ForestPackSlug, ForestEncyclopediaCopy> = {
     ],
     sources: [
       { label: 'Organizacja Narodów Zjednoczonych do spraw Wyżywienia i Rolnictwa: hodowla lasu w lasach naturalnych, moduł Zestawu narzędzi zrównoważonej gospodarki leśnej (Silviculture in Natural Forests)', url: 'https://www.fao.org/sustainable-forest-management-toolbox/modules/silviculture-in-natural-forests/en' },
-      { label: 'Organizacja Narodów Zjednoczonych do spraw Wyżywienia i Rolnictwa: hodowla lasu w lasach naturalnych, podstawowa wiedza, PDF (Silviculture in Natural Forests, Basic knowledge)', url: 'https://www.fao.org/sustainable-forest-management/toolbox/modules/silviculture-in-natural-forests/basic-knowledge/en/?type=111' },
       { label: 'Organizacja Narodów Zjednoczonych do spraw Wyżywienia i Rolnictwa: jak pomóc lasom odzyskać okrywę, zarządzanie lasami wtórnymi, nierozpoznane możliwości (Helping forests take cover, Secondary forest management: the unrecognised opportunities)', url: 'https://www.fao.org/4/ae945e/ae945e0c.htm' },
       { label: 'Wikimedia Commons: sadzenie sadzonki sosny żółtej, plemię Apaczów Białych Gór, zdjęcie (White Mountain Apache Arizona-105)', url: commonsApache },
     ],

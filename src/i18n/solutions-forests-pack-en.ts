@@ -186,7 +186,6 @@ export const detail: Record<ForestPackSlug, ForestEncyclopediaCopy> = {
     ],
     sources: [
       { label: 'Food and Agriculture Organization of the United Nations: Silviculture in Natural Forests, module of the Sustainable Forest Management Toolbox', url: 'https://www.fao.org/sustainable-forest-management-toolbox/modules/silviculture-in-natural-forests/en' },
-      { label: 'Food and Agriculture Organization of the United Nations: Silviculture in Natural Forests, Basic knowledge (PDF)', url: 'https://www.fao.org/sustainable-forest-management/toolbox/modules/silviculture-in-natural-forests/basic-knowledge/en/?type=111' },
       { label: 'Food and Agriculture Organization of the United Nations: Helping forests take cover, Secondary forest management: the unrecognised opportunities', url: 'https://www.fao.org/4/ae945e/ae945e0c.htm' },
       { label: 'Wikimedia Commons: White Mountain Apache Arizona-105 (photo)', url: commonsApache },
     ],

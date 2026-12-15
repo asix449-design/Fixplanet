@@ -846,6 +846,99 @@
       "humanRole": "Jandzi rūpnieciskā izmantošana: piezveja, satiksme un aizsprosti: neatstāja vietu upes delfīnam.",
       "sources": [],
       "sourcesNote": "Starptautiskās dabas aizsardzības savienības Sarkanais saraksts (Lipotes vexillifer, CR, iespējams, izmiris); Turvey u. c. 2006. gada uzskaite."
+    },
+    "european-mink": {
+      "commonName": "Eiropas ūdele",
+      "nameSource": "https://sarkanagramata.lu.lv/suga/eiropas-udele/",
+      "hook": "Neliels upju plēsējs, pēdējo reizi Latvijā apstiprināts 1993. gadā un tagad saglabājies tikai dažās izolētās vietās.",
+      "imageAlt": "Tumši brūna Eiropas ūdele ar baltu joslu ap muti raugās ārā no koka stumbra dobuma",
+      "what": "Eiropas ūdele (Mustela lutreola) ir neliels slaids plēsējs, kura ķermeņa garums ir no 20 līdz 36 cm, aste vidēji gara un kājas īsas. Tās īsais, biezais, ūdensnecaurlaidīgais apmatojums ir rūsganbrūns vai tumšbrūns, un ap muti ir krasi norobežota balta josla. Tā labi peld un nirst. Starptautiskā dabas aizsardzības savienība to iekļauj kategorijā «kritiski apdraudēta suga».",
+      "range": "Agrāk tā bija plaši izplatīta lielākajā daļā Eiropas, bet tagad saglabājusies nelielās izolētās populācijās Krievijā, Donavas deltā Rumānijā un Ukrainā, kā arī Spānijas ziemeļos un Francijas dienvidrietumos. Tā ir atkārtoti ielaista Hījumā salā Igaunijā, Kunaširas salā Krievijas Tālajos Austrumos un Lejassaksijā Vācijā. Polijā tā, visticamāk, izzuda vēl pirms Otrā pasaules kara. Dzīvo gar straujiem meža strautiem, mazām un vidēji lielām upēm ar blīvu krastmalas veģetāciju.",
+      "story": "Gar ūdeni tā medī abiniekus, vēžus, zivis, sīkos zīdītājus, kukaiņus un putnus, bet atpūšas migās starp saknēm, kas izklātas ar mīkstu materiālu. Mātītes mazuļus dzemdē maija beigās vai jūnija sākumā, katrā metienā 4 līdz 5 akli, bezpalīdzīgi mazuļi, kas sver no 7 līdz 15 g. Savvaļā ūdele vidēji dzīvo apmēram 3 gadus.",
+      "when": "Pasaules 2011. gada novērtējumā kritiski apdraudēta, un tās skaits samazinās. Pēdējos 150 gados areāls ir samazinājies par 97 procentiem, bet kopš divdesmitā gadsimta sākuma populācija ir kritusies par 90 procentiem, un savvaļā ir mazāk nekā 5 000 īpatņu. Latvijā 2023. gada novērtējumā suga atzīta par reģionāli izzudušu: pēdējā apstiprinātā sastapšana ir 1993. gadā, kad ūdele tika nomedīta Bejas apkārtnē Alūksnes novadā.",
+      "humanRole": "Latvijas Sarkanā grāmata kā galvenos samazināšanās cēloņus min dzīvotņu zudumu, pārmērīgu medīšanu un invazīvo Amerikas ūdeli. Divdesmitā gadsimta pirmajā pusē Padomju Savienībā kažokādu dēļ katru gadu nomedīja no 40 000 līdz 60 000 ūdeļu. Latvijā sugu, visticamāk, iznīcināja mazo upju pārveidošana meliorācijas dēļ, Amerikas ūdeles izplatīšanās apmēram kopš 1940. gada un platspīļu vēžu skaita sarukums. Atgriezt ūdeli Latvijā praktiski nav iespējams, kamēr šeit dzīvo Amerikas ūdele.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: Apdraudēto sugu Sarkanais saraksts, Eiropas ūdele (International Union for Conservation of Nature: European Mink, The IUCN Red List of Threatened Species)",
+          "url": "https://www.iucnredlist.org/species/14018/4382176"
+        },
+        {
+          "label": "Projekts LIFE FOR SPECIES: Latvijas Sarkanā grāmata, Eiropas ūdele",
+          "url": "https://sarkanagramata.lu.lv/suga/eiropas-udele/"
+        },
+        {
+          "label": "Polijas valsts meži: Norka europejska (State Forests, Poland: Norka europejska)",
+          "url": "https://www.lasy.gov.pl/pl/edukacja/lesnoteka-1/ssaki/norka-europejska"
+        }
+      ],
+      "image": {
+        "caption": "Eiropas ūdele raugās ārā no koka stumbra dobuma zoodārzā Osnabrück Vācijā.",
+        "credit": "Foto: zoofanatic, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce 2.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "freshwater-pearl-mussel": {
+      "commonName": "Ziemeļu upespērlene",
+      "nameSource": "https://sarkanagramata.lu.lv/suga/ziemelu-upesperlene/",
+      "hook": "Gliemene, kas dzīvo no 100 līdz 120 gadiem, bet Latvijā tās skaits samazinājies no 25 000 līdz 18 700 īpatņu.",
+      "imageAlt": "Vairākas tumšas ziemeļu upespērlenes līdz pusei ierakušās grantainā upes gultnē zem dzidra ūdens, to čaulas ir nedaudz atvērtas",
+      "what": "Ziemeļu upespērlene (Margaritifera margaritifera) ir gliemene ar nierveida melnu čaulu, ko bieži klāj apaugumi un nosēdumi. Čaula var sasniegt 160 mm garumā. Čaulas vecākā daļa, virsotne, veciem īpatņiem parasti nodrūp un atsedz baltu iekšējo slāni. Gliemene dzīvo līdz pusei ierakusies upes gultnē un filtrē no ūdens barību. Starptautiskā dabas aizsardzības savienība to iekļauj kategorijā «stipri apdraudēta suga».",
+      "range": "Tā dzīvo Eiropā, Āzijas ziemeļos un Ziemeļamerikas ziemeļaustrumos, strauji tekošās upēs ar nepārveidotu gultni, galvenokārt mežos, kur gultne ir grantaina vai oļaina un noēnota. Starptautiskā dabas aizsardzības savienība uzskata sugu par izzudušu Polijā, kur mēģinājumi to atjaunot nav izdevušies. Pēc Krievijas Sarkanās grāmatas datiem lielākās populācijas saglabājušās Krievijā: apmēram 150 miljoni īpatņu Murmanskas apgabala upēs un apmēram 42 miljoni Karēlijā. Latvijā tā agrāk bija sastopama gandrīz visā Vidzemē un Latgales ziemeļaustrumos.",
+      "story": "Tās kāpuriem jeb glohīdijām jānokļūst uz lašu dzimtas zivju žaunām, kur tie dzīvo kā parazīti. Izdzīvo tikai 0,1 procents kāpuru un mazo gliemeņu. Jaunās gliemenes apmēram 5 gadus pavada dziļi substrātā un izaug līdz 1 vai 2 cm. Dzimumgatavību tās sasniedz apmēram 15 līdz 20 gadu vecumā, bet vidēji dzīvo no 100 līdz 120 gadiem.",
+      "when": "Pasaules 2010. gada novērtējumā stipri apdraudēta, tās skaits samazinās, un populācijas ir stipri sadrumstalotas. Eiropā 2022. gada novērtējumā tā ir kritiski apdraudēta, bet Latvijā 2023. gada novērtējumā stipri apdraudēta. Vidzemē no 1998. līdz 2009. gadam apsekojot vairāk nekā 200 upes vai to posmus, suga atrasta tikai 15, un 7 no tām bija tikai tukšas čaulas. 2020. un 2021. gada apsekojumā dzīvas gliemenes atrastas 7 upēs, un Latvijas populācija novērtēta uz 18 700 īpatņu, salīdzinot ar 25 000 laikā no 2001. līdz 2004. gadam.",
+      "humanRole": "Latvijā pērles ieguva gadsimtiem ilgi, ziņas ir kopš 1612. gada, un vienas pērles dēļ nogalināja simtiem gliemeņu. Līdz deviņpadsmitā gadsimta vidum pārmērīgas ieguves dēļ Vidzemē pērles vairs nebija iespējams iegūt. Latvijas Sarkanā grāmata starp draudiem min aizsprostus un ūdenskrātuves, bebru uzpludinājumus, notekūdeņus, lauksaimniecības un mežsaimniecības piesārņojumu un vasaras sausumu. Suga netiek izmantota komerciāli, un izpētei tiek ņemtas tikai tukšas čaulas.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: Apdraudēto sugu Sarkanais saraksts, ziemeļu upespērlene (International Union for Conservation of Nature: Freshwater Pearl Mussel, The IUCN Red List of Threatened Species)",
+          "url": "https://www.iucnredlist.org/species/12799/128686456"
+        },
+        {
+          "label": "Projekts LIFE FOR SPECIES: Latvijas Sarkanā grāmata, Ziemeļu upespērlene",
+          "url": "https://sarkanagramata.lu.lv/suga/ziemelu-upesperlene/"
+        },
+        {
+          "label": "Polijas Zinātņu akadēmijas Dabas aizsardzības institūts: Polijas dzīvnieku Sarkanā grāmata, bezmugurkaulnieki, ziemeļu upespērlene (Institute of Nature Conservation, Polish Academy of Sciences: Margaritifera margaritifera, Polish Red Data Book of Animals, Invertebrates)",
+          "url": "https://www.iop.krakow.pl/pckz/opisa758.html?id=127&je=pl"
+        },
+        {
+          "label": "Krievijas Sarkanā grāmata (biodat.ru): ziemeļu upespērlene (Red Data Book of the Russian Federation, biodat.ru: Common Pearl Mussel, Margaritifera margaritifera)",
+          "url": "https://www.biodat.ru/db/rb/rb.php?src=1&vid=24"
+        }
+      ],
+      "image": {
+        "caption": "Ziemeļu upespērlenu grupa upes gultnē ar nedaudz atvērtām čaulām.",
+        "credit": "Foto: Joel Berglund, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 3.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "thick-shelled-river-mussel": {
+      "commonName": "Biezā perlamutrene",
+      "nameSource": "https://sarkanagramata.lu.lv/suga/bieza-perlamutrene/",
+      "hook": "Upes gliemene ar 40 līdz 70 mm garu čaulu, kas izzudusi daļā Eiropas un tagad ir stipri apdraudēta.",
+      "imageAlt": "Nobrukāta biezās perlamutrenes čaulas ārpuse, tumši brūna līdz melna vienā malā un gaiši krēmkrāsas otrā, uz melna fona",
+      "what": "Biezā perlamutrene (Unio crassus) ir gliemene ar smagu, ovālu līdz nierveida čaulu, kas ir 40 līdz 70 mm gara un zaļganbrūna līdz melna. Čaulas forma atkarīga no biotopa: lielākās upēs tā ir lielāka un ovāla, bet mazajās nelielā un strupa. Gliemene filtrē no ūdens organismus un detrītu. Starptautiskā dabas aizsardzības savienība to iekļauj kategorijā «stipri apdraudēta suga».",
+      "range": "Tās dabiskais areāls ir Rietumpalearktika, proti, Eiropa un Rietumāzija, izņemot galējos ziemeļus un dienvidus. Tā dzīvo strauji tekošās upēs ar smilšainu, grantainu, oļainu vai akmeņainu gultni un nelielu dūņu kārtu. Latvijā, areāla ziemeļos, tā sastopama visā valstī, un aptuveni 80 procenti zināmo atradņu atrodas īpaši aizsargājamās dabas teritorijās.",
+      "story": "Gliemenes ir šķirtdzimuma dzīvnieki. Kāpuri jeb glohīdijas no 3 līdz 5 nedēļām dzīvo kā parazīti uz zivju, piemēram, sapaļu un asaru, žaunām. Gliemene var nodzīvot līdz 40 gadiem.",
+      "when": "Pasaules un Eiropas 2022. gada novērtējumā stipri apdraudēta, un tās skaits samazinās. Daļā areāla tā ir izzudusi: Nīderlandē tā nav konstatēta kopš 1968. gada, bet Vācijā reģionālā populācija 50 gados samazinājusies par 90 procentiem. Latvijā 2023. gada novērtējumā tā ir jutīga suga.",
+      "humanRole": "Latvijas Sarkanā grāmata prognozē dzīvotņu un ūdens kvalitātes pasliktināšanos eitrofikācijas dēļ: kāpuri iet bojā, ja nitrātu koncentrācija ūdenī pārsniedz 2 mg/l. Bebru uzpludinājumi kaitē dažām populācijām mazajās upēs, bet vasaras sausums skar gliemenes lejpus mazajām hidroelektrostacijām. Suga ir aizsargāta Latvijā un Eiropas Savienībā, un tās atradnēm var veidot mikroliegumus.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: Apdraudēto sugu Sarkanais saraksts, biezā perlamutrene (International Union for Conservation of Nature: Thick Shelled River Mussel, The IUCN Red List of Threatened Species)",
+          "url": "https://www.iucnredlist.org/species/210291828/215467836"
+        },
+        {
+          "label": "Projekts LIFE FOR SPECIES: Latvijas Sarkanā grāmata, Biezā perlamutrene",
+          "url": "https://sarkanagramata.lu.lv/suga/bieza-perlamutrene/"
+        }
+      ],
+      "image": {
+        "caption": "Biezās perlamutrenes čaulas labā puse, 5,1 cm gara, atrasta Vācijā. Foto ir apgriezts.",
+        "credit": "Foto: H. Zell, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 3.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }
