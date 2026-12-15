@@ -104,43 +104,43 @@
       },
       "modified": false,
       "changes": ["Layout only: the dates are listed once and each currency has one list of values in the same order.", "Values, decimals and series titles are as published by the ECB. Nothing is rounded, converted or computed. Rates computed by Fix Planet (cross rates, for example) never go into this file."],
-      "publisherDate": "2026-12-11",
-      "dataAsOf": "2026-12-11",
-      "retrievedAt": "2026-12-11T23:54:21.634Z",
+      "publisherDate": "2026-12-14",
+      "dataAsOf": "2026-12-14",
+      "retrievedAt": "2026-12-15T02:37:42.647Z",
       "status": "ok",
       "consecutiveFailures": 0,
       "lastError": null,
       "lastFailureAt": null,
       "checksums": {
         "algorithm": "sha256",
-        "output": "fd412141a1506d6e8fbfe5e4333cd8e5a337cb0b4128bc89b58a0b6e61a18aa7",
-        "outputBytes": 10731,
-        "source": "5594fca5287057a5c7d01776e45df1e209626fb1a6720d0341d27f277ade41af",
-        "sourceBytes": 166765
+        "output": "bdf0cbc70065a5bb3153e385460ef6fbc3db1508397c338353dd8c50a7389513",
+        "outputBytes": 10732,
+        "source": "ad7464bba53f6c109ab4a34851c6fedae4f8f81513eeaa1dfbf70a5c57c8932b",
+        "sourceBytes": 166766
       },
       "series": [
         {
           "id": "USD",
           "name": "US dollar/Euro ECB reference exchange rate",
           "unit": "USD",
-          "first": "2025-12-05",
-          "last": "2026-12-11",
+          "first": "2025-12-08",
+          "last": "2026-12-14",
           "count": 260
         },
         {
           "id": "GBP",
           "name": "Pound sterling/Euro ECB reference exchange rate",
           "unit": "GBP",
-          "first": "2025-12-05",
-          "last": "2026-12-11",
+          "first": "2025-12-08",
+          "last": "2026-12-14",
           "count": 260
         },
         {
           "id": "PLN",
           "name": "Polish zloty/Euro ECB reference exchange rate",
           "unit": "PLN",
-          "first": "2025-12-05",
-          "last": "2026-12-11",
+          "first": "2025-12-08",
+          "last": "2026-12-14",
           "count": 260
         }
       ]
