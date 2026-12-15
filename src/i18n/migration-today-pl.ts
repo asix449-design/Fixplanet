@@ -197,14 +197,14 @@ export const plToday: TodayShelfCopy = {
     dadaab: {
       name: 'Dadaab',
       country: 'Kenia',
-      note: 'Zespół obozów Dadaab we wschodniej Kenii, z pakietu statystycznego Kenii na 31 października 2026 roku. Kilka obozów w jednej operacji.',
-      source: 'Pakiet statystyczny Kenii, 31 października 2026',
+      note: 'Zespół obozów Dadaab we wschodniej Kenii, z pakietu statystycznego Kenii na 30 listopada 2026 roku. Kilka obozów w jednej operacji.',
+      source: 'Pakiet statystyczny Kenii, 30 listopada 2026',
     },
     'kakuma-kalobeyei': {
       name: 'Kakuma i Kalobeyei',
       country: 'Kenia',
-      note: 'Kakuma 237 939, Kalobeyei 89 101 i Eldoret 2 612, zebrane jako jedna operacja obszaru Kakumy w pakiecie statystycznym Kenii, 31 października 2026 roku.',
-      source: 'Pakiet statystyczny Kenii, 31 października 2026',
+      note: 'Kakuma 239 804, Kalobeyei 89 478 i Eldoret 2 599, zebrane jako jedna operacja obszaru Kakumy w pakiecie statystycznym Kenii, 30 listopada 2026 roku.',
+      source: 'Pakiet statystyczny Kenii, 30 listopada 2026',
     },
     bidibidi: {
       name: 'Bidibidi',

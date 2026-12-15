@@ -3508,6 +3508,288 @@
       "primaryShelfOverride": {
         "reason": "IUCN lists the baiji as Critically Endangered (Possibly Extinct); moved from Extinct to Under threat by the site owner's decision of 14 December 2026"
       }
+    },
+    {
+      "slug": "european-mink",
+      "scientificName": "Mustela lutreola",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "endangered",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Carnivora",
+        "family": "Mustelidae"
+      },
+      "iucn": {
+        "category": "CR",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-15",
+        "assessmentUrl": "https://www.iucnredlist.org/species/14018/4382176",
+        "iucnTaxonId": "14018"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial",
+          "freshwater"
+        ],
+        "current": {
+          "continents": [
+            "EU",
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.28,
+          "unit": "m",
+          "mean": 0.28,
+          "range": [
+            0.2,
+            0.36
+          ],
+          "confidence": "range_midpoint",
+          "basis": "body length as given in the Latvian Red Data Book",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "lsg-em-len",
+              "url": "https://sarkanagramata.lu.lv/suga/eiropas-udele/",
+              "title": "LIFE FOR SPECIES project: Latvijas Sarkanā grāmata, Eiropas ūdele (Latvian Red Data Book, European Mink)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                20,
+                36
+              ],
+              "quote": "neliels plēsējs ar 20–36 cm garu un slaidu ķermeni"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-15"
+        }
+      },
+      "image": {
+        "file": "european-mink.webp",
+        "kind": "photo",
+        "credit": "zoofanatic / Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:European_Mink_at_Osnabr%C3%BCck_Zoo_01.jpg",
+        "width": 1100,
+        "height": 734,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: European Mink, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/14018/4382176"
+        },
+        {
+          "label": "LIFE FOR SPECIES project: Latvijas Sarkanā grāmata, Eiropas ūdele (Latvian Red Data Book, European Mink)",
+          "url": "https://sarkanagramata.lu.lv/suga/eiropas-udele/"
+        },
+        {
+          "label": "State Forests, Poland: Norka europejska (European Mink)",
+          "url": "https://www.lasy.gov.pl/pl/edukacja/lesnoteka-1/ssaki/norka-europejska"
+        }
+      ],
+      "provenance": {
+        "batch": "daily-2026-12-15",
+        "added": "2026-12-15",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "freshwater-pearl-mussel",
+      "scientificName": "Margaritifera margaritifera",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "endangered",
+      "tags": [],
+      "group": "invertebrate",
+      "taxon": {
+        "class": "Bivalvia",
+        "order": "Unionida",
+        "family": "Margaritiferidae"
+      },
+      "iucn": {
+        "category": "EN",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-15",
+        "assessmentUrl": "https://www.iucnredlist.org/species/12799/128686456",
+        "iucnTaxonId": "12799"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "freshwater"
+        ],
+        "current": {
+          "continents": [
+            "EU",
+            "NA"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.16,
+          "unit": "m",
+          "mean": 0.16,
+          "confidence": "single_source",
+          "basis": "maximum shell length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "rrf-pm-len",
+              "url": "https://www.biodat.ru/db/rb/rb.php?src=1&vid=24",
+              "title": "Red Data Book of the Russian Federation (biodat.ru): Common Pearl Mussel, Margaritifera margaritifera",
+              "use": "counted",
+              "unit": "mm",
+              "value": 160,
+              "quote": "длина раковины до 160 мм"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-15"
+        }
+      },
+      "image": {
+        "file": "freshwater-pearl-mussel.webp",
+        "kind": "photo",
+        "credit": "Joel Berglund / Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Group_of_Margaritifera_margaritifera.jpg",
+        "width": 720,
+        "height": 540,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Freshwater Pearl Mussel, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/12799/128686456"
+        },
+        {
+          "label": "LIFE FOR SPECIES project: Latvijas Sarkanā grāmata, Ziemeļu upespērlene (Latvian Red Data Book, Freshwater Pearl Mussel)",
+          "url": "https://sarkanagramata.lu.lv/suga/ziemelu-upesperlene/"
+        },
+        {
+          "label": "Institute of Nature Conservation, Polish Academy of Sciences: Margaritifera margaritifera, Polish Red Data Book of Animals, Invertebrates",
+          "url": "https://www.iop.krakow.pl/pckz/opisa758.html?id=127&je=pl"
+        },
+        {
+          "label": "Red Data Book of the Russian Federation (biodat.ru): Common Pearl Mussel, Margaritifera margaritifera",
+          "url": "https://www.biodat.ru/db/rb/rb.php?src=1&vid=24"
+        }
+      ],
+      "provenance": {
+        "batch": "daily-2026-12-15",
+        "added": "2026-12-15",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "thick-shelled-river-mussel",
+      "scientificName": "Unio crassus",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "endangered",
+      "tags": [],
+      "group": "invertebrate",
+      "taxon": {
+        "class": "Bivalvia",
+        "order": "Unionida",
+        "family": "Unionidae"
+      },
+      "iucn": {
+        "category": "EN",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-15",
+        "assessmentUrl": "https://www.iucnredlist.org/species/210291828/215467836",
+        "iucnTaxonId": "210291828"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "freshwater"
+        ],
+        "current": {
+          "continents": [
+            "EU",
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.055,
+          "unit": "m",
+          "mean": 0.055,
+          "range": [
+            0.04,
+            0.07
+          ],
+          "confidence": "range_midpoint",
+          "basis": "shell length as given in the Latvian Red Data Book",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "lsg-uc-len",
+              "url": "https://sarkanagramata.lu.lv/suga/bieza-perlamutrene/",
+              "title": "LIFE FOR SPECIES project: Latvijas Sarkanā grāmata, Biezā perlamutrene (Latvian Red Data Book, Thick Shelled River Mussel)",
+              "use": "counted",
+              "unit": "mm",
+              "range": [
+                40,
+                70
+              ],
+              "quote": "čaula ir 40-70 mm gara"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-15"
+        }
+      },
+      "image": {
+        "file": "thick-shelled-river-mussel.webp",
+        "kind": "photo",
+        "credit": "H. Zell / Wikimedia Commons (cropped)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Unio_crassus_01.jpg",
+        "width": 1200,
+        "height": 732,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Thick Shelled River Mussel, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/210291828/215467836"
+        },
+        {
+          "label": "LIFE FOR SPECIES project: Latvijas Sarkanā grāmata, Biezā perlamutrene (Latvian Red Data Book, Thick Shelled River Mussel)",
+          "url": "https://sarkanagramata.lu.lv/suga/bieza-perlamutrene/"
+        }
+      ],
+      "provenance": {
+        "batch": "daily-2026-12-15",
+        "added": "2026-12-15",
+        "suppliedBy": []
+      }
     }
   ]
 }

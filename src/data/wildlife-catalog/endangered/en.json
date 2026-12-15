@@ -842,6 +842,96 @@
       "humanRole": "Industrial use of the Yangtze: bycatch, traffic, and dams: left no room for a river dolphin.",
       "sources": [],
       "sourcesNote": "IUCN Red List (Lipotes vexillifer, CR Possibly Extinct); Turvey et al. 2006 survey."
+    },
+    "european-mink": {
+      "commonName": "European mink",
+      "hook": "A small river predator last confirmed in Latvia in 1993 and now surviving only in a few isolated places.",
+      "imageAlt": "A dark brown European mink with a white band around its mouth looks out of a hollow in a tree trunk",
+      "what": "The European mink (Mustela lutreola) is a small, slim predator with a body 20 to 36 cm long, a medium long tail and short legs. Its short, thick, waterproof fur is reddish brown to dark brown, with a sharply bordered white band around the mouth. It swims and dives well. The International Union for Conservation of Nature lists it as Critically Endangered.",
+      "range": "It was once widespread across most of Europe, and now survives in small isolated populations in Russia, in the Danube delta in Romania and Ukraine, and in northern Spain and south western France. It has been reintroduced on Hiiumaa Island in Estonia, on Kunashir Island in the Russian Far East and in Lower Saxony in Germany. In Poland it most likely died out before the Second World War. It lives along fast flowing forest streams and small to medium rivers with dense bank vegetation.",
+      "story": "Along the water it hunts amphibians, crayfish, fish, small mammals, insects and birds, and it rests in dens among roots lined with soft material. Females give birth in late May or early June to 4 to 5 blind, helpless young that weigh 7 to 15 g. In the wild a mink lives about 3 years on average.",
+      "when": "Critically Endangered in the global assessment of 2011, and its population is decreasing. Over the last 150 years its range has shrunk by 97 percent, and since the early twentieth century the population has fallen by 90 percent to fewer than 5,000 animals in the wild. In Latvia it is assessed as Regionally Extinct in 2023: the last confirmed record is from 1993, when a mink was shot near Beja in the Alūksne municipality.",
+      "humanRole": "The Latvian Red Data Book names habitat loss, heavy hunting and the invasive American mink as the main causes of the decline. In the first half of the twentieth century 40,000 to 60,000 mink were taken every year in the Soviet Union for their fur. In Latvia the species was most likely wiped out by the reshaping of small rivers for land drainage, by the spread of the American mink since about 1940 and by a falling number of noble crayfish. Returning it to Latvia is practically impossible while the American mink lives there.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: European Mink, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/14018/4382176"
+        },
+        {
+          "label": "LIFE FOR SPECIES project: Latvijas Sarkanā grāmata, Eiropas ūdele (Latvian Red Data Book, European Mink)",
+          "url": "https://sarkanagramata.lu.lv/suga/eiropas-udele/"
+        },
+        {
+          "label": "State Forests, Poland: Norka europejska (European Mink)",
+          "url": "https://www.lasy.gov.pl/pl/edukacja/lesnoteka-1/ssaki/norka-europejska"
+        }
+      ],
+      "image": {
+        "caption": "A European mink looking out of a hollow in a tree trunk at Osnabrück Zoo in Germany.",
+        "credit": "Photo: zoofanatic, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution 2.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "freshwater-pearl-mussel": {
+      "commonName": "Freshwater pearl mussel",
+      "hook": "A mussel that lives for 100 to 120 years, and in Latvia its numbers fell from 25,000 to 18,700 animals.",
+      "imageAlt": "Several dark freshwater pearl mussels stand half buried in a gravel riverbed under clear water, their shells slightly open",
+      "what": "The freshwater pearl mussel (Margaritifera margaritifera) is a bivalve with a kidney shaped, black shell that is often covered in growths and deposits. Its shell can reach 160 mm in length. The oldest part of the shell, its tip, is usually worn away in old animals and shows the white layer inside. The mussel lives half buried in the riverbed and filters food from the water. The International Union for Conservation of Nature lists it as Endangered.",
+      "range": "It lives in Europe, northern Asia and north eastern North America, in fast flowing rivers with a natural bed, mostly in forest, where the bed is gravel or pebbles and shaded. The International Union for Conservation of Nature lists it as extinct in Poland, where attempts to restore it have failed. According to the Red Data Book of Russia, the largest populations remain in Russia: about 150 million animals in the rivers of the Murmansk region and about 42 million in Karelia. In Latvia it was once found across most of Vidzeme and the north east of Latgale.",
+      "story": "Its larvae, called glochidia, must reach the gills of fish of the salmon family, where they live as parasites. Only 0.1 percent of the larvae and small mussels survive. The young mussels spend about 5 years deep in the gravel and grow to 1 to 2 cm. A mussel matures at about 15 to 20 years of age and lives 100 to 120 years on average.",
+      "when": "Endangered in the global assessment of 2010, and its population is decreasing and severely fragmented. In Europe it is Critically Endangered in the assessment of 2022, and in Latvia Endangered in the assessment of 2023. A survey of more than 200 rivers or river sections in Vidzeme from 1998 to 2009 found it in only 15, and in 7 of those only empty shells. A survey in 2020 and 2021 found live mussels in 7 rivers and estimated the Latvian population at 18,700 animals, compared with 25,000 from 2001 to 2004.",
+      "humanRole": "Pearls were taken in Latvia for centuries, with records from 1612, and hundreds of mussels were killed to find a single pearl. By the middle of the nineteenth century pearls could no longer be found in Vidzeme because of excessive harvesting. The Latvian Red Data Book names dams and reservoirs, beaver ponds, wastewater, pollution from farming and forestry, and summer drought among the threats. The species is not used commercially, and only empty shells are collected for research.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Freshwater Pearl Mussel, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/12799/128686456"
+        },
+        {
+          "label": "LIFE FOR SPECIES project: Latvijas Sarkanā grāmata, Ziemeļu upespērlene (Latvian Red Data Book, Freshwater Pearl Mussel)",
+          "url": "https://sarkanagramata.lu.lv/suga/ziemelu-upesperlene/"
+        },
+        {
+          "label": "Institute of Nature Conservation, Polish Academy of Sciences: Margaritifera margaritifera, Polish Red Data Book of Animals, Invertebrates",
+          "url": "https://www.iop.krakow.pl/pckz/opisa758.html?id=127&je=pl"
+        },
+        {
+          "label": "Red Data Book of the Russian Federation (biodat.ru): Common Pearl Mussel, Margaritifera margaritifera",
+          "url": "https://www.biodat.ru/db/rb/rb.php?src=1&vid=24"
+        }
+      ],
+      "image": {
+        "caption": "A group of freshwater pearl mussels in a riverbed, with their shells slightly open.",
+        "credit": "Photo: Joel Berglund, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 3.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "thick-shelled-river-mussel": {
+      "commonName": "Thick shelled river mussel",
+      "hook": "A river mussel with a shell 40 to 70 mm long that has vanished from parts of Europe and is now Endangered.",
+      "imageAlt": "The outer side of a worn thick shelled river mussel shell, dark brown to black at one end and pale cream at the other, on a black background",
+      "what": "The thick shelled river mussel (Unio crassus) is a bivalve with a heavy, oval to kidney shaped shell that is 40 to 70 mm long and greenish brown to black. The shape depends on the habitat: in large rivers the shell is larger and oval, in small ones it is small and blunt. The mussel filters organisms and detritus from the water. The International Union for Conservation of Nature lists it as Endangered.",
+      "range": "Its natural range is the western Palearctic, Europe and western Asia except the far north and south. It lives in fast flowing rivers with a sandy, gravel, pebble or stony bed and a thin layer of silt. In Latvia, at the northern edge of its range, it occurs throughout the country, and about 80 percent of its known localities lie in protected nature areas.",
+      "story": "Males and females are separate animals. The larvae, called glochidia, live for 3 to 5 weeks as parasites on the gills of fish such as chub and perch. A mussel can live up to 40 years.",
+      "when": "Endangered in the global and European assessments of 2022, and its population is decreasing. It has disappeared from parts of its range: it has not been recorded in the Netherlands since 1968, and in Germany the regional population fell by 90 percent in 50 years. In Latvia it is assessed as Vulnerable in 2023.",
+      "humanRole": "The Latvian Red Data Book expects habitat and water quality to get worse through eutrophication: the larvae die when the nitrate concentration in the water exceeds 2 mg/l. Beaver ponds harm some populations in small rivers, and summer drought hits mussels living below small hydropower plants. The species is protected in Latvia and in the European Union, and its localities can be protected as micro reserves.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Thick Shelled River Mussel, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/210291828/215467836"
+        },
+        {
+          "label": "LIFE FOR SPECIES project: Latvijas Sarkanā grāmata, Biezā perlamutrene (Latvian Red Data Book, Thick Shelled River Mussel)",
+          "url": "https://sarkanagramata.lu.lv/suga/bieza-perlamutrene/"
+        }
+      ],
+      "image": {
+        "caption": "The right valve of a thick shelled river mussel shell, 5.1 cm long, found in Germany. The photo is cropped.",
+        "credit": "Photo: H. Zell, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 3.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

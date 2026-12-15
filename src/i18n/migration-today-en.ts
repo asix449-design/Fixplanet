@@ -198,14 +198,14 @@ export const enToday: TodayShelfCopy = {
     dadaab: {
       name: 'Dadaab',
       country: 'Kenya',
-      note: 'Dadaab camp complex in eastern Kenya, from the Kenya statistics package as of 31 October 2026. Several camps in one operation.',
-      source: 'Kenya statistics package, 31 October 2026',
+      note: 'Dadaab camp complex in eastern Kenya, from the Kenya statistics package as of 30 November 2026. Several camps in one operation.',
+      source: 'Kenya statistics package, 30 November 2026',
     },
     'kakuma-kalobeyei': {
       name: 'Kakuma and Kalobeyei',
       country: 'Kenya',
-      note: 'Kakuma 237,939, Kalobeyei 89,101, and Eldoret 2,612, grouped as one Kakuma area operation in the Kenya statistics package, 31 October 2026.',
-      source: 'Kenya statistics package, 31 October 2026',
+      note: 'Kakuma 239,804, Kalobeyei 89,478, and Eldoret 2,599, grouped as one Kakuma area operation in the Kenya statistics package, 30 November 2026.',
+      source: 'Kenya statistics package, 30 November 2026',
     },
     bidibidi: {
       name: 'Bidibidi',

@@ -175,7 +175,6 @@ export const detail: Record<ForestPackSlug, ForestEncyclopediaCopy> = {
     ],
     sources: [
       { label: 'Apvienoto Nāciju Organizācijas Pārtikas un lauksaimniecības organizācija: mežkopība dabiskajos mežos, Ilgtspējīgas mežsaimniecības rīkkopas modulis (Silviculture in Natural Forests)', url: 'https://www.fao.org/sustainable-forest-management-toolbox/modules/silviculture-in-natural-forests/en' },
-      { label: 'Apvienoto Nāciju Organizācijas Pārtikas un lauksaimniecības organizācija: mežkopība dabiskajos mežos, pamatzināšanas, PDF (Silviculture in Natural Forests, Basic knowledge)', url: 'https://www.fao.org/sustainable-forest-management/toolbox/modules/silviculture-in-natural-forests/basic-knowledge/en/?type=111' },
       { label: 'Apvienoto Nāciju Organizācijas Pārtikas un lauksaimniecības organizācija: kā palīdzēt mežiem atgūt segumu, sekundāro mežu apsaimniekošana, neatzītās iespējas (Helping forests take cover, Secondary forest management: the unrecognised opportunities)', url: 'https://www.fao.org/4/ae945e/ae945e0c.htm' },
       { label: 'Vikikrātuve: dzeltenās priedes stāda stādīšana, Balto kalnu apaču cilts, foto (White Mountain Apache Arizona-105)', url: commonsApache },
     ],

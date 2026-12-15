@@ -32,7 +32,7 @@ export const lvHumanEventAtlas: HumanEventAtlasCopy = {
   licenseLabel: 'Licence',
   vintageLabel: 'Datējums',
   schematicCredit:
-    'Shēmas pamats: NASA Blue Marble Next Generation (2004. gada decembris, publiskais īpašums): fiziskā Zeme, ne politiskā karte un ne iedzīvotāju rastrs.',
+    'Shēmas pamats: NASA Blue Marble Next Generation (2004. gada decembris, publiskais domēns): fiziskā Zeme, ne politiskā karte un ne iedzīvotāju rastrs.',
   greatMigrationsCta: 'Lielās migrācijas →',
   greatMigrationsNote:
     'Dzīvas masu kustības ir tajā plauktā. Šī plate ir reģionāla shēma 100.-500. g. Atilu tur nedublē.',
@@ -136,7 +136,7 @@ export const lvHumanEventAtlas: HumanEventAtlasCopy = {
       why: 'Karš, impērija, tirdzniecības ceļi un vēlāka pievēršanās. Arābu cilšu apmešanās ir reāla; lielāko daļu pavalstnieku neaizstāja no pussalas.',
       uncertainty:
         'Šī plate ir kalifāta izplešanās, ne musulmaņu tautas skaitīšana un ne katra pievērstā karte. Reliģiskā bēgšana un vēlākās turku kustības ir citi pulksteņi.',
-      caption: 'Izplešanās plate 622-750, publiskais īpašums. Iekarošana un apmešanās: ne «visi kļuva par arābiem».',
+      caption: 'Izplešanās plate 622-750, publiskais domēns. Iekarošana un apmešanās: ne «visi kļuva par arābiem».',
       imageAlt: 'Kalifāta izplešanās karte no 622. līdz 750. g. pāri Ziemeļāfrikai, Tuvajiem Austrumiem un Ibērijai',
     },
     mongol: {
@@ -170,7 +170,7 @@ export const lvHumanEventAtlas: HumanEventAtlasCopy = {
       why: 'Lēta zeme un algas aiz okeāna, bads (Īrija), 1848. gada politiskie satricinājumi un transporta izmaksu kritums. Kolonizācija un pirmiedzīvotāju zemes atņemšana ir tās pašas kuģu pieņemšanas puses cena.',
       uncertainty:
         'Minārs zīmēja vienu gadu. Hatton & Williamson apraksta garāko 19.: 20. gs. sākuma vilni. Tā nav tautas skaitīšana par katru aizbraukušo eiropieti un ne 20. gadsimta bēgļu karte.',
-      caption: '1858. gada plūsmu karte, publiskais īpašums. Viens gads, ne gadsimta režģis, un ne «kur visi bija».',
+      caption: '1858. gada plūsmu karte, publiskais domēns. Viens gads, ne gadsimta režģis, un ne «kur visi bija».',
       imageAlt: 'Mināra 1862. gada plūsmu karte par pasaules emigrantiem 1858. gadā',
     },
   },

@@ -346,7 +346,7 @@ export const detail: Record<CitiesEncyclopediaSlug, CitiesDetailCopy> = {
     imageAlt: 'Čikāgas šķērsiela, no jauna noklāta ar ūdenscaurlaidīgiem betona bruģakmeņiem, starp garāžām un atkritumu konteineriem',
     caption: 'Čikāgas šķērsiela, no jauna noklāta ar ūdenscaurlaidīgu bruģi, Amerikas Savienoto Valstu Vides aizsardzības aģentūras fotogrāfijā no 2008. gada decembra. Lietus iesūcas šuvēs un akmens pamatnē zem tām, nevis kanalizācijā.',
     credit: 'Foto: Amerikas Savienoto Valstu Vides aizsardzības aģentūra, Wikimedia Commons',
-    licenseLabel: 'publiskais īpašums (Amerikas Savienoto Valstu federālās valdības darbs)',
+    licenseLabel: 'publiskais domēns (Amerikas Savienoto Valstu federālās valdības darbs)',
     what: [
       'Šajā lapā ir divi dažādi risinājumi, jo abi maina zemi zem mūsu kājām. Vēss segums sakarst mazāk nekā parasts tumšs asfalts, visbiežāk tāpēc, ka tas ir gaišāks un atstaro vairāk saules, dažreiz tāpēc, ka tas notur ūdeni, kas iztvaiko. Ūdenscaurlaidīgs segums laiž lietu cauri. Porains asfalts, porains betons un betona bruģis ar grants šuvēm guļ uz bieza šķembu pamata, kas glabā ūdeni, līdz tas iesūcas gruntī vai lēnām aizplūst.',
       'Klātas virsmas aizņem lielu daļu jebkuras pilsētas. Fīniksā ceļi, ietves un stāvvietas veido aptuveni 40% pilsētas zemes. Tumšs segums uzkrāj dienas siltumu un atdod to vakarā un naktī, bet noslēgta zeme novada katru lietusgāzi kanalizācijā, kas var pārplūst un aiznest netīrumus, eļļu un metālus upēs.',
@@ -447,7 +447,7 @@ export const detail: Record<CitiesEncyclopediaSlug, CitiesDetailCopy> = {
     imageAlt: 'Neliels padziļināts lietus dārzs ar granti, zemiem augiem, jauniem kociņiem un kupolveida pārplūdes režģi akmens apmalē pie pilsētas ietves Šefīldā',
     caption: 'Neliels lietus dārzs pie ielas Šefīldā Anglijā 2024. gada martā. Kupolveida režģis vidū ir pārplūde ūdenim, ko dobe nevar noturēt.',
     credit: 'Foto: Gbgiinfras, Wikimedia Commons, apgriezis un samazinājis Fix Planet',
-    licenseLabel: 'publiskais īpašums (Creative Commons atteikšanās no tiesībām „Nulle 1.0 Universālā”)',
+    licenseLabel: 'publiskais domēns (Creative Commons atteikšanās no tiesībām „Nulle 1.0 Universālā”)',
     what: [
       'Lietus dārzs ir sekla, apstādīta ieplaka, kas savāc lietusūdeni no jumtiem, ietvēm un ielām. Ūdens tajā stāv dažas stundas, tad iesūcas lejup caur augsni, smiltīm vai granti, kur saknes un augsnes dzīvība aiztur lielāko daļu netīrumu, eļļas, metālu un barības vielu, ko tas nes. Kur grunts zem dārza labi laiž cauri ūdeni, tas iesūcas tajā. Kur nelaiž, perforēta caurule apakšā novada attīrīto ūdeni uz notekcauruli vai upi. Garus, šaurus variantus gar ceļiem sauc par bioloģiskajām grāvjveida ieplakām.',
       'Pēc Amerikas Savienoto Valstu Vides aizsardzības aģentūras datiem lietus dārzam parasti vajag platību, kas ir 5 līdz 10% no cietās virsmas, no kuras tajā notek ūdens. Katrs dārzs ir projektēts noteiktam lietus daudzumam. Merilendas štats, piemēram, projektē noteci no viena collas, aptuveni 25 milimetru, lietus. Stiprākas lietusgāzes ir retākas un veido nelielu daļu no gada nokrišņiem, norāda aģentūra, un, kad tās nāk, liekais ūdens pārplūst kanalizācijā.',
