@@ -18,6 +18,8 @@ interface Props {
   title?: string;
   description?: string;
   image?: string;
+  /** When false, the page is left out of the static search index. */
+  indexed?: boolean;
   /** Distinctive section backdrop. Map category pages keep their own Blue Marble hero. */
   theme?:
     | 'home'
@@ -46,6 +48,7 @@ const {
   title = ui.meta.defaultTitle,
   description = ui.meta.defaultDescription,
   image = '/images/og-meadow.jpg',
+  indexed = true,
   theme,
 } = Astro.props;
 
@@ -119,9 +122,9 @@ const pagePath = stripLocalePrefix(Astro.url.pathname);
     }
   </head>
   <body class={theme ? `theme-${theme}` : undefined}>
-    <a class="skip" href="#main">{ui.skip}</a>
+    <a class="skip" href="#main" data-pagefind-ignore="all">{ui.skip}</a>
     <Header />
-    <main id="main">
+    <main id="main" data-pagefind-body={indexed ? true : undefined}>
       <slot />
     </main>
     <Footer />

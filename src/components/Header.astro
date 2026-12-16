@@ -3,13 +3,14 @@ import { nav } from '../data/site';
 import { getUi, localizePath, resolveLocale, stripLocalePrefix } from '../i18n';
 import LanguageSwitcher from './LanguageSwitcher.astro';
 import Logo from './Logo.astro';
+import SiteSearch from './SiteSearch.astro';
 
 const locale = resolveLocale(Astro.currentLocale);
 const ui = getUi(locale);
 const current = stripLocalePrefix(Astro.url.pathname.replace(/\/$/, '') || '/');
 ---
 
-<header class="site-header">
+<header class="site-header" data-pagefind-ignore="all">
   <div class="wrap header-inner">
     <Logo />
     <nav id="site-nav" class="nav" aria-label={ui.primaryNav}>
@@ -32,6 +33,7 @@ const current = stripLocalePrefix(Astro.url.pathname.replace(/\/$/, '') || '/');
       </div>
     </nav>
     <div class="header-tools">
+      <SiteSearch />
       <a class="header-donate" href={localizePath('/donate', locale)}>
         {ui.nav.donate}
       </a>
@@ -66,5 +68,6 @@ const current = stripLocalePrefix(Astro.url.pathname.replace(/\/$/, '') || '/');
   toggle?.addEventListener('click', () => {
     const open = nav?.classList.toggle('is-open');
     toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (open) window.dispatchEvent(new CustomEvent('fp-menu-open'));
   });
 </script>
