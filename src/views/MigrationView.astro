@@ -80,7 +80,7 @@ const pageDescription = activeShelf ? page.shelfLeads[activeShelf] : page.metaDe
       </section>
       <section class="section-hub" aria-label={page.filterAria}>
         <div class="wrap home-hub-inner">
-          <p class="eyebrow">{page.eyebrow}</p>
+          <p class="eyebrow" data-pagefind-ignore="all">{page.eyebrow}</p>
           <h1 class="home-hub-kicker">{page.title}</h1>
           <div class="encyc-lede migration-hub-lede">
             {page.hubLead.map((para) => <p>{para}</p>)}
@@ -179,7 +179,7 @@ const pageDescription = activeShelf ? page.shelfLeads[activeShelf] : page.metaDe
               </figcaption>
             </figure>
             <div class="wildlife-copy-card">
-              <div class="eyebrow">{humans.heroEyebrow}</div>
+              <div class="eyebrow" data-pagefind-ignore="all">{humans.heroEyebrow}</div>
               <h2 id="our-species"><em>{humans.scientificName}</em></h2>
               <dl class="wildlife-stats">
                 <div>

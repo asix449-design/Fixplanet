@@ -32,9 +32,9 @@ const emphasizeCaption = (text: string) =>
     <div class="maps-hero-shade"></div>
     <div class="wrap maps-hero-copy">
       <p>
-        <a class="maps-back" href={localizePath('/maps', locale)}>{page.back}</a>
+        <a class="maps-back" href={localizePath('/maps', locale)} data-pagefind-ignore="all">{page.back}</a>
       </p>
-      <div class="eyebrow maps-eyebrow">{page.eyebrow}</div>
+      <div class="eyebrow maps-eyebrow" data-pagefind-ignore="all">{page.eyebrow}</div>
       <h1 id="religion-heading">{page.title}</h1>
       <p>{page.lead}</p>
     </div>
@@ -58,7 +58,7 @@ const emphasizeCaption = (text: string) =>
         </ul>
       </div>
 
-      <nav class="borders-scrubber" aria-label={page.scrubberAria}>
+      <nav class="borders-scrubber" aria-label={page.scrubberAria} data-pagefind-ignore="all">
         {
           frames.map((frame) => (
             <a class="borders-year" href={`#year-${frame.year}`}>
@@ -88,7 +88,7 @@ const emphasizeCaption = (text: string) =>
                   </figcaption>
                 </figure>
                 <div class="prose map-detail-copy">
-                  <div class="meta-row religion-honesty-pills">
+                  <div class="meta-row religion-honesty-pills" data-pagefind-ignore="all">
                     {honestyPills.map((pill) => (
                       <span class="pill">{pill}</span>
                     ))}

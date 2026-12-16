@@ -42,9 +42,9 @@ const backHref = localizePath(`/migration/${item.shelf}`, locale);
     <div class="wildlife-page-hero-shade"></div>
     <div class="wrap wildlife-page-hero-copy">
       <p>
-        <a class="maps-back" href={backHref}>{page.back}</a>
+        <a class="maps-back" href={backHref} data-pagefind-ignore="all">{page.back}</a>
       </p>
-      <div class="eyebrow wildlife-on-dark">{page.shelves[item.shelf]}</div>
+      <div class="eyebrow wildlife-on-dark" data-pagefind-ignore="all">{page.shelves[item.shelf]}</div>
       <h1 id="migration-heading">{item.title}</h1>
       {item.scientificName && <p class="scientific-kicker"><em>{item.scientificName}</em></p>}
     </div>
@@ -73,7 +73,7 @@ const backHref = localizePath(`/migration/${item.shelf}`, locale);
         </figcaption>
       </figure>
       <div class="prose wildlife-prose">
-        <div class="meta-row">
+        <div class="meta-row" data-pagefind-ignore="all">
           <span class="pill">{page.shelves[item.shelf]}</span>
           {item.scientificName && (
             <span class="pill"><em>{item.scientificName}</em></span>

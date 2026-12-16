@@ -53,11 +53,11 @@ const standard = Array.isArray(item.why) && Array.isArray(item.read);
     <div class="wildlife-page-hero-shade solutions-hero-shade"></div>
     <div class="wrap wildlife-page-hero-copy">
       <p>
-        <a class="maps-back" href={localizePath('/solutions', locale)}>{ui.solutionsPage.backPlain}</a>
+        <a class="maps-back" href={localizePath('/solutions', locale)} data-pagefind-ignore="all">{ui.solutionsPage.backPlain}</a>
         {' · '}
-        <a class="maps-back" href={forestsHref}>{ui.solutionsPage.tags.forests}</a>
+        <a class="maps-back" href={forestsHref} data-pagefind-ignore="all">{ui.solutionsPage.tags.forests}</a>
       </p>
-      <div class="eyebrow wildlife-on-dark">{ui.solutionsPage.tags.forests}</div>
+      <div class="eyebrow wildlife-on-dark" data-pagefind-ignore="all">{ui.solutionsPage.tags.forests}</div>
       <h1 id="forest-solution-heading">{item.title}</h1>
       <p>{item.hook}</p>
     </div>
@@ -109,7 +109,7 @@ const standard = Array.isArray(item.why) && Array.isArray(item.read);
         </figcaption>
       </figure>
       <div class="prose wildlife-prose solutions-prose">
-        <div class="meta-row">
+        <div class="meta-row" data-pagefind-ignore="all">
           <span class="pill">{ui.solutionsPage.tags.forests}</span>
         </div>
         <h2>{standard ? headings.what : ui.solutionsPage.what}</h2>

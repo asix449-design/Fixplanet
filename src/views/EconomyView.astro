@@ -261,7 +261,7 @@ const [boardMid, boardTail = ''] = boardRest.split('{sources}');
     isHub ? (
       <header class="shelf-page">
         <div class="wrap">
-          <p class="eyebrow">{page.hub.kicker}</p>
+          <p class="eyebrow" data-pagefind-ignore="all">{page.hub.kicker}</p>
           <h1>{page.hub.title}</h1>
           <p class="shelf-page-lede">{page.hub.lede}</p>
         </div>
@@ -275,7 +275,7 @@ const [boardMid, boardTail = ''] = boardRest.split('{sources}');
 
   <div class="economy-main">
     <div class="wrap">
-      <nav class="economy-tabs" aria-label={page.hub.tabsAria}>
+      <nav class="economy-tabs" aria-label={page.hub.tabsAria} data-pagefind-ignore="all">
         {
           tabs.map((item) => (
             <a href={economyTabPath(item.slug, locale)} aria-current={item.slug === slug ? 'page' : undefined}>

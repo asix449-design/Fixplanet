@@ -41,11 +41,11 @@ const shelfHref = localizePath(geoShelfPath(item.shelf), locale);
     <div class="wildlife-page-hero-shade geo-hero-shade"></div>
     <div class="wrap wildlife-page-hero-copy">
       <p>
-        <a class="maps-back" href={localizePath('/terraforming', locale)}>{page.back}</a>
+        <a class="maps-back" href={localizePath('/terraforming', locale)} data-pagefind-ignore="all">{page.back}</a>
         {' · '}
-        <a class="maps-back" href={shelfHref}>{page.shelves[item.shelf]}</a>
+        <a class="maps-back" href={shelfHref} data-pagefind-ignore="all">{page.shelves[item.shelf]}</a>
       </p>
-      <div class="eyebrow wildlife-on-dark">{page.shelves[item.shelf]}</div>
+      <div class="eyebrow wildlife-on-dark" data-pagefind-ignore="all">{page.shelves[item.shelf]}</div>
       <h1 id="geo-heading">{item.title}</h1>
       <p>{item.hook}</p>
     </div>
@@ -81,7 +81,7 @@ const shelfHref = localizePath(geoShelfPath(item.shelf), locale);
             <p class="geo-banner geo-banner-proposed">{page.proposedBanner}</p>
           ) : null
         }
-        <div class="meta-row">
+        <div class="meta-row" data-pagefind-ignore="all">
           <span class="pill">{page.shelves[item.shelf]}</span>
           <span class:list={['pill', `status-${item.status}`]}>
             {page.status[item.status]}

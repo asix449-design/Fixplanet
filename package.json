@@ -6,7 +6,7 @@
   "description": "Fix Planet — a living atlas of technologies that repair the planet.",
   "scripts": {
     "dev": "astro dev --host",
-    "build": "node scripts/wildlife-catalog/check.mjs && node scripts/copy-maplibre-worker.mjs && astro build && pagefind --site dist",
+    "build": "node scripts/wildlife-catalog/check.mjs && node scripts/copy-maplibre-worker.mjs && astro build && pagefind --site dist --exclude-selectors \"a.maps-back, .shelf-page-back, a.dg-back, .eyebrow, .forests-hero-kicker, .oceans-hero-kicker, nav, [role=tablist], .borders-scrubber, .forest-mode, .economy-tabs, .size-scale-nav, .meta-row, .innovation-badges\"",
     "check:wildlife": "node scripts/wildlife-catalog/check.mjs",
     "fetch:hazards": "node scripts/fetch-hazards.mjs",
     "fetch:economy": "node scripts/fetch-economy.mjs",

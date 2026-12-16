@@ -54,12 +54,14 @@ const searchAlias = searchAliases[species.slug]?.[locale];
     </div>
     <div class="wildlife-page-hero-shade"></div>
     <div class="wrap wildlife-page-hero-copy">
-      <p>
-        <a class="maps-back" href={localizePath('/wildlife', locale)}
-          >{ui.wildlifePage.back}</a
+      <p data-pagefind-ignore="all">
+        <a
+          class="maps-back"
+          href={localizePath('/wildlife', locale)}
+          data-pagefind-ignore="all">{ui.wildlifePage.back}</a
         >
       </p>
-      <div class="eyebrow wildlife-on-dark">{ui.wildlifePage.status[species.status]}</div>
+      <div class="eyebrow wildlife-on-dark" data-pagefind-ignore="all">{ui.wildlifePage.status[species.status]}</div>
       <h1 id="species-heading" data-pagefind-weight="10" data-pagefind-meta="title">
         {heading.titleItalic ? <em>{heading.title}</em> : heading.title}
       </h1>
@@ -137,7 +139,7 @@ const searchAlias = searchAliases[species.slug]?.[locale];
         </figcaption>
       </figure>
       <div class="prose wildlife-prose">
-        <div class="meta-row">
+        <div class="meta-row" data-pagefind-ignore="all">
           <span class:list={['pill', `status-${species.status}`]}>
             {ui.wildlifePage.status[species.status]}
           </span>

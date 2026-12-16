@@ -98,7 +98,7 @@ const pageTitle = activePanel
         <div class="wrap oceans-hero-inner">
           <div class="oceans-hero-stats">
             <div class="oceans-hero-panel">
-              <p class="oceans-hero-kicker">{page.eyebrow}</p>
+              <p class="oceans-hero-kicker" data-pagefind-ignore="all">{page.eyebrow}</p>
               <h1 class="oceans-hero-title">{page.panels.numbers}</h1>
               <p class="oceans-hero-note">{page.heroNote}</p>
             </div>
@@ -271,7 +271,7 @@ const pageTitle = activePanel
             <span class="pill" data-sal-source-pill>{initialSalinity.sourceShort}</span>
           </div>
 
-          <nav class="borders-scrubber forest-year-chips" aria-label={page.salinityAria} data-sal-chips>
+          <nav class="borders-scrubber forest-year-chips" aria-label={page.salinityAria} data-sal-chips data-pagefind-ignore="all">
             {
               salinityFrames.map((frame, index) => (
                 <button
@@ -325,7 +325,7 @@ const pageTitle = activePanel
         </div>
 
         <div class="forest-map" data-sst-map>
-          <div class="forest-mode" role="tablist" aria-label={page.scrubberAria}>
+          <div class="forest-mode" role="tablist" aria-label={page.scrubberAria} data-pagefind-ignore="all">
             <button type="button" class="forest-mode-btn is-active" data-sst-mode="sst" role="tab" aria-selected="true">
               {page.modeSst}
             </button>
@@ -369,7 +369,7 @@ const pageTitle = activePanel
             data-sst-range
           />
 
-          <nav class="borders-scrubber forest-year-chips" aria-label={page.scrubberAria} data-sst-chips>
+          <nav class="borders-scrubber forest-year-chips" aria-label={page.scrubberAria} data-sst-chips data-pagefind-ignore="all">
             {
               sstFrames.map((frame, index) => (
                 <button
@@ -437,7 +437,7 @@ const pageTitle = activePanel
                   />
                   <figcaption>{item.caption}</figcaption>
                 </figure>
-                <div class="meta-row">
+                <div class="meta-row" data-pagefind-ignore="all">
                   <span class="pill">{item.sourceShort}</span>
                   <span class="pill">{item.vintage}</span>
                 </div>

@@ -13,7 +13,7 @@ const ui = getUi(locale);
 >
   <header class="page-hero">
     <div class="wrap">
-      <div class="eyebrow">{ui.book.eyebrow}</div>
+      <div class="eyebrow" data-pagefind-ignore="all">{ui.book.eyebrow}</div>
       <h1>{ui.book.title}</h1>
       <p>{ui.book.by}</p>
     </div>
@@ -33,7 +33,7 @@ const ui = getUi(locale);
         <p>
           {ui.book.lead}
         </p>
-        <div class="meta-row">
+        <div class="meta-row" data-pagefind-ignore="all">
           <span class="pill">{ui.book.status}</span>
         </div>
         <h2>{ui.book.inside}</h2>

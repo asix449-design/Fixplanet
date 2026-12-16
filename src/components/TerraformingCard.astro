@@ -30,7 +30,7 @@ const primary = item.shelf === 'desert' ? geoPrimarySource(item.sources) : undef
       />
     </div>
     <div class="card-body">
-      <div class="innovation-badges">
+      <div class="innovation-badges" data-pagefind-ignore="all">
         <span class="tag">{item.jurisdiction}</span>
         <span class:list={['tag', `status-${item.status}`]}>
           {page.status[item.status]}

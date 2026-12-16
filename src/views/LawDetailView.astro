@@ -82,11 +82,11 @@ function linkedPlain(value: string): string {
     <div class="wildlife-page-hero-shade law-hero-shade"></div>
     <div class="wrap wildlife-page-hero-copy">
       <p>
-        <a class="maps-back" href={localizePath('/law', locale)}>{page.back}</a>
+        <a class="maps-back" href={localizePath('/law', locale)} data-pagefind-ignore="all">{page.back}</a>
         {' · '}
-        <a class="maps-back" href={categoryHref}>{page.categories[item.category]}</a>
+        <a class="maps-back" href={categoryHref} data-pagefind-ignore="all">{page.categories[item.category]}</a>
       </p>
-      <div class="eyebrow wildlife-on-dark">{page.categories[item.category]}</div>
+      <div class="eyebrow wildlife-on-dark" data-pagefind-ignore="all">{page.categories[item.category]}</div>
       <h1 id="law-heading">{item.title}</h1>
       <p set:html={linkedPlain(item.hook)} />
     </div>
@@ -151,7 +151,7 @@ function linkedPlain(value: string): string {
             <p class="law-banner law-banner-pending">{pendingBanner}</p>
           ) : null
         }
-        <div class="meta-row">
+        <div class="meta-row" data-pagefind-ignore="all">
           <span class="pill">{page.categories[item.category]}</span>
           <span class:list={['pill', `status-${item.status}`]}>
             {page.status[item.status]}

@@ -18,9 +18,9 @@ const maps = getMapsPage(locale);
     <div class="maps-hero-shade"></div>
     <div class="wrap maps-hero-copy">
       <p>
-        <a class="maps-back" href={localizePath('/maps', locale)}>{maps.back}</a>
+        <a class="maps-back" href={localizePath('/maps', locale)} data-pagefind-ignore="all">{maps.back}</a>
       </p>
-      <div class="eyebrow maps-eyebrow">{copy.eyebrow}</div>
+      <div class="eyebrow maps-eyebrow" data-pagefind-ignore="all">{copy.eyebrow}</div>
       <h1 id="live-world-heading">{copy.title}</h1>
       <p>{copy.lead}</p>
     </div>
