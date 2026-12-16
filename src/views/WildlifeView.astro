@@ -53,6 +53,7 @@ const tabLeads = {
   insects: ui.wildlifePage.insectsLead,
   domesticates: ui.wildlifePage.domesticatesLead,
   birds: ui.wildlifePage.birdsLead,
+  deserts: ui.wildlifePage.desertsLead,
 } as const;
 
 const pageTitle = isHumanShelf
@@ -122,6 +123,12 @@ const backdropHeight = hub ? wildlifeHubBackdrop.height : 1024;
             <p class="wildlife-sources shelf-page-source">
               <a href="https://www.fao.org/dad-is/en/" rel="noopener noreferrer">
                 {ui.wildlifePage.dadisSource}
+              </a>
+            </p>
+          ) : activeStatus === 'deserts' ? (
+            <p class="wildlife-sources shelf-page-source">
+              <a href="https://www.unccd.int/news-stories/press-releases/three-quarters-earths-land-became-permanently-drier-last-three-decades" rel="noopener noreferrer">
+                {ui.wildlifePage.desertsSource}
               </a>
             </p>
           ) : null

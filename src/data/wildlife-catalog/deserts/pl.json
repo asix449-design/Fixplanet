@@ -1,0 +1,163 @@
+{
+  "locale": "pl",
+  "shelf": "deserts",
+  "cards": {
+    "arabian-oryx": {
+      "commonName": "Oryks arabski",
+      "hook": "Na początku lat 70. uznany za wymarły na wolności, potem wrócił z hodowli; do oceny Międzynarodowej Unii Ochrony Przyrody z 2016 na wolności znów około 1220 (850 dorosłych): pierwszy gatunek, który wrócił z kategorii wymarłych na wolności do narażonych.",
+      "imageAlt": "Oryks arabski w pustynnych zaroślach rezerwatu Uruq Bani Ma’arid w Arabii Saudyjskiej",
+      "what": "Biała pustynna antylopa z długimi, niemal prostymi rogami: najmniejszy Oryx, rodzimy dla pustyń i stepów Półwyspu Arabskiego.",
+      "range": "Pustynie i stepy Półwyspu Arabskiego. Wypuszczenia od 1980 wróciły zwierzęta do Omanu, Arabii Saudyjskiej, Izraela, ZEA, Jordanii i miejsc pokrewnych.",
+      "story": "Myślistwo zmotoryzowane opróżniło stada. Hodowla w niewoli i wypuszczenia od 1980 wróciły zwierzęta ze stad hodowlanych. Nadal zagrożony (siedlisko, nielegalne polowania, małe dzikie sumy), ale udokumentowany powrót z kategorii wymarłych na wolności, nie CR bez ścieżki odzysku.",
+      "when": "Na początku lat 70. uznany za wymarły na wolności. Karta faktów Grupy Specjalistów od Antylop Międzynarodowej Unii Ochrony Przyrody (ocena 2016): około 1220 na wolności (850 dorosłych) i 6000-7000 w niewoli. Status: narażony: pierwszy gatunek, który wrócił z kategorii wymarłych na wolności do narażonych. Wiadomość Międzynarodowej Unii Ochrony Przyrody (2011) zapisała zejście z wyższej kategorii zagrożenia. Royal Society Open Science (2021) omawia genetykę reintrodukcji w Omanie.",
+      "humanRole": "Myślistwo zmotoryzowane opróżniło ostatnie dzikie stada. Hodowla w niewoli i wypuszczenia od 1980 wróciły gatunek.",
+      "sources": [],
+      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Oryx leucoryx, narażony); wiadomość Międzynarodowej Unii Ochrony Przyrody o powrocie oryksa (2011); karta faktów Grupy Specjalistów od Antylop Międzynarodowej Unii Ochrony Przyrody; Royal Society Open Science, 2021."
+    },
+    "saiga": {
+      "commonName": "Suhak stepowy",
+      "hook": "Stepowa antylopa z dużym, miękkim, opadającym nosem, uratowana w Kazachstanie.",
+      "imageAlt": "Suhak stepowy z dużym opadającym nosem stoi w suchej stepowej trawie",
+      "what": "Suhak stepowy (Saiga tatarica) to niewielka antylopa suchych stepów z dużym, miękkim nosem opadającym nad pyskiem. Rogi mają tylko samce, są jasne i pierścieniowane. Międzynarodowa Unia Ochrony Przyrody uznaje go za gatunek bliski zagrożenia.",
+      "range": "Suche stepy i półpustynie Azji Środkowej, głównie Kazachstan, mniejsze stada w Kałmucji w Rosji i w Mongolii.",
+      "story": "Stada suhaków gwałtownie się skurczyły i w 2005 roku w Kazachstanie zostało ich tylko około 39 000. Przez prawie dwadzieścia lat Kazachstan, sąsiednie kraje, naukowcy i organizacje ochrony przyrody zwalczali kłusownictwo, wzmacniali przestrzeganie prawa i tworzyli duże nowe obszary chronione, a stada urosły tam do ponad 1,9 miliona.",
+      "when": "Bliski zagrożenia od grudnia 2023 roku, gdy przeniesiono go z gatunków krytycznie zagrożonych.",
+      "humanRole": "Nadal zagrażają mu kłusownictwo, nielegalny handel, choroby, zmiana klimatu oraz nowe drogi, koleje i ogrodzenia.",
+      "sources": [
+        {
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: Suhak stepowy",
+          "url": "https://animaldiversity.org/accounts/Saiga_tatarica/"
+        },
+        {
+          "label": "Towarzystwo Ochrony Dzikiej Przyrody: suhak przeniesiony z krytycznie zagrożonych do bliskich zagrożenia",
+          "url": "https://newsroom.wcs.org/News-Releases/articleType/ArticleView/articleId/21627/Unprecedented-Conservation-Triumph-Saiga-Antelope-Reclassified-From-Critically-Endangered-to-Near-Threatened-in-the-IUCN-Red-List-of-Threatened-Species.aspx"
+        }
+      ]
+    },
+    "fennec-fox": {
+      "commonName": "Fenek",
+      "nameSource": "https://zoo.wroclaw.pl/zwierzeta/fenek/",
+      "hook": "Najmniejszy przedstawiciel psowatych, saharyjski lis o uszach długości około 15 cm, który może żyć bez wody do picia.",
+      "imageAlt": "Mały, jasnopiaskowy lis z ogromnymi spiczastymi uszami i puszystym ogonem z czarną końcówką stoi na ciemnym żwirze przed skałą",
+      "what": "Fenek (Vulpes zerda) to najmniejszy przedstawiciel rodziny psowatych. Dorosłe ważą od 0,8 kg u samic do 1,5 kg u samców, ciało ma od 30 do 40 cm długości, a ogon od 18 do 30 cm. Uszy długości około 15 cm pomagają mu słyszeć zdobycz i oddawać ciepło. Międzynarodowa Unia Ochrony Przyrody uznaje go za gatunek najmniejszej troski.",
+      "range": "Żyje na piaszczystych pustyniach i półpustyniach północnej Afryki, od Sahary Zachodniej i Mauretanii po północ Synaju, a na południe może sięgać mniej więcej do 14 stopnia szerokości północnej. Najlepiej służą mu stabilne wydmy, a żyje nawet w najodleglejszych morzach piasku, gdzie często jest jedynym przedstawicielem psowatych. Na północnym skraju zasięgu spada mniej niż 100 mm deszczu rocznie, a na południowym, w Sahelu, do 300 mm.",
+      "story": "Jest aktywny nocą, a dzień spędza w norach wykopanych w piasku, często pod roślinami. Zjada drobne gryzonie, jaszczurki, ptaki, jaja i owady, a także owoce, liście i korzenie, które dają mu prawie całą potrzebną wodę, więc może obywać się bez picia. Grupy rodzinne liczące do 10 zwierząt dzielą wspólne terytorium, a na wolności fenek żyje do 10 lat.",
+      "when": "W światowej ocenie z 2015 roku gatunek najmniejszej troski o stabilnej liczebności. Autorzy oceny zaznaczają, że wymaga ona aktualizacji. Fenek jest chroniony prawem w Maroku, Algierii, Tunezji i Egipcie i wpisany do drugiego załącznika Konwencji o międzynarodowym handlu dzikimi zwierzętami i roślinami gatunków zagrożonych wyginięciem.",
+      "humanRole": "W Maroku i Tunezji młode lisy łapie się na sprzedaż turystom i do pozowania do zdjęć, a dorosłe bywają zabijane dla futra. Nowe drogi, osady, badania sejsmiczne i pola naftowe docierają do dawniej odległych części Sahary i niosą ryzyko śmierci pod kołami, a wokół nowych stałych osad na południu Maroka fenki zniknęły. Gatunek żyje w wielu parkach narodowych Maroka, Algierii, Tunezji i Mauretanii.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Czerwona lista gatunków zagrożonych, fenek (International Union for Conservation of Nature: Fennec Fox, The IUCN Red List of Threatened Species)",
+          "url": "https://www.iucnredlist.org/species/41588/46173447"
+        },
+        {
+          "label": "Sieć Różnorodności Zwierząt, Muzeum Zoologii Uniwersytetu Michigan: fenek (Animal Diversity Web: Vulpes zerda)",
+          "url": "https://animaldiversity.org/accounts/Vulpes_zerda/"
+        },
+        {
+          "label": "Ogród Zoologiczny we Wrocławiu: Fenek",
+          "url": "https://zoo.wroclaw.pl/zwierzeta/fenek/"
+        },
+        {
+          "label": "Ryskie zoo: fenek (Riga Zoo: Feneklapsa)",
+          "url": "https://rigazoo.lv/dzivnieki/feneklapsa/"
+        },
+        {
+          "label": "Zoo w Nowosybirsku: fenek",
+          "url": "https://zoonovosib.ru/animals/mammalia/carnivora/canidae/vulpes-zerda/"
+        }
+      ],
+      "image": {
+        "caption": "Fenek na wybiegu w zoo.",
+        "credit": "Zdjęcie: Drew Avery, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa 2.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "meerkat": {
+      "commonName": "Surykatka",
+      "nameSource": "https://www.zoo.torun.pl/surykatka-suricata-suricatta",
+      "hook": "Mała mangusta suchego południowego zachodu Afryki, która żyje w stadach i wystawia wartownika, gdy reszta wykopuje pożywienie.",
+      "imageAlt": "Kilka smukłych szarobrązowych surykatek stoi wyprostowanych na tylnych łapach na piaszczystym kopczyku wśród suchej trawy i krzewów",
+      "what": "Surykatka (Suricata suricatta) to mały przedstawiciel rodziny mangustowatych. Dorosłe mają od 24,5 do 29 cm długości głowy i tułowia oraz ogon od 19 do 24 cm; samce ważą średnio 731 g, a samice 720 g. Ma smukłe ciało, spiczasty pysk, ciemne obwódki wokół oczu i mocne zakrzywione pazury na przednich łapach do kopania. Międzynarodowa Unia Ochrony Przyrody uznaje ją za gatunek najmniejszej troski.",
+      "range": "Żyje w zachodniej części południa Afryki: na zachodzie i południu Namibii, na południowym zachodzie Botswany oraz na północy i zachodzie Republiki Południowej Afryki, a skrajny południowy zachód Angoli zajmuje tylko na obrzeżach. Potrzebuje suchych, otwartych terenów z niską trawą i rzadkimi krzewami; nie ma jej na prawdziwej pustyni, w lasach ani w górach. W jej norach mieszkają czasem także afrykańskie wiewiórki ziemne i mangusty żółte.",
+      "story": "Surykatki żyją w stadach złożonych z dwóch lub trzech rodzin, z których każda to para dorosłych z młodymi, i są wrogie wobec innych stad. Są aktywne za dnia, wychodzą dopiero, gdy poranne słońce ogrzeje ziemię, a w zimne lub pochmurne dni zostają w norach. Gdy stado wykopuje pożywienie, jedno zwierzę wypatruje z kamienia lub pnia i wydaje różne sygnały alarmowe dla ptaków drapieżnych i dla drapieżników naziemnych. Większość pokarmu stanowią owady, a na terenach bez wody surykatki zdobywają ją, gryząc dzikie melony i wykopując korzenie.",
+      "when": "W światowej ocenie z 2015 roku gatunek najmniejszej troski o stabilnej liczebności. Jest szeroko rozpowszechniony i żyje na kilku dużych, dobrze zarządzanych obszarach chronionych, w tym w Transgranicznym Parku Kgalagadi na granicy Republiki Południowej Afryki i Botswany.",
+      "humanRole": "Autorzy oceny nie znaleźli poważnych zagrożeń i zaznaczają, że ludzie nie wykorzystują tego gatunku. Gruźlica może być częsta u dzikich surykatek, ale nie ma dowodów, że z jej powodu prześladuje się je na terenach rolniczych ani że niewielki handel surykatkami jako zwierzętami domowymi wpłynął na dzikie populacje. Południowoafrykański Narodowy Instytut Bioróżnorodności zauważa, że filmy i telewizja rozsławiły surykatki wśród widzów na całym świecie.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Czerwona lista gatunków zagrożonych, surykatka (International Union for Conservation of Nature: Meerkat, The IUCN Red List of Threatened Species)",
+          "url": "https://www.iucnredlist.org/species/41624/45209377"
+        },
+        {
+          "label": "Gatunki ssaków, numer 483: surykatka, Amerykańskie Towarzystwo Teriologiczne, 1994 (Mammalian Species No. 483: Suricata suricatta)",
+          "url": "https://archive.org/download/mammalianspecies-483/mammalianspecies-483_text.pdf"
+        },
+        {
+          "label": "Południowoafrykański Narodowy Instytut Bioróżnorodności: surykatka (South African National Biodiversity Institute: Meerkat)",
+          "url": "https://www.sanbi.org/animal-of-the-week/meerkat/"
+        },
+        {
+          "label": "Ryskie zoo: surykatka (Riga Zoo: Surikats)",
+          "url": "https://rigazoo.lv/dzivnieki/surikats/"
+        },
+        {
+          "label": "Moskiewskie zoo: surykatki",
+          "url": "https://zoo.mos.ru/surikat/"
+        },
+        {
+          "label": "Ogród Zoobotaniczny Toruń: Surykatka",
+          "url": "https://www.zoo.torun.pl/surykatka-suricata-suricatta"
+        }
+      ],
+      "image": {
+        "caption": "Surykatki stoją wyprostowane przy norze w Transgranicznym Parku Kgalagadi, Prowincja Przylądkowa Północna, Republika Południowej Afryki.",
+        "credit": "Zdjęcie: Derek Keats, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa 2.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "red-kangaroo": {
+      "commonName": "Kangur rudy",
+      "nameSource": "https://zoo.wroclaw.pl/zwierzeta/kangur-rudy/",
+      "hook": "Największy z żyjących torbaczy, roślinożerca suchego wnętrza Australii, który potrafi przewędrować ponad 200 km za deszczem.",
+      "imageAlt": "Wysoki rudobrązowy kangur i mniejszy młody stoją wyprostowane wśród niskich suchych krzewów na czerwonawej ziemi",
+      "what": "Kangur rudy (Osphranter rufus) to największy z żyjących torbaczy. Samce osiągają do 1,4 m długości ciała, a samice do 1,1 m, przy ogonie długości do 1 m; samce ważą do 92 kg, a samice do 39 kg. Samce są zwykle pomarańczoworude, a samice niebieskoszare, i obie płcie mają na policzkach czarne i białe plamy. Międzynarodowa Unia Ochrony Przyrody uznaje go za gatunek najmniejszej troski.",
+      "range": "Żyje tylko w Australii, na całych suchych i półsuchych obszarach kontynentu. Woli otwarte równiny z nielicznymi drzewami i występuje na trawiastych terenach, w zaroślach, na pustyniach i w widnych lasach.",
+      "story": "Pasie się głównie trawami, a zjada też zioła i liście krzewów, które dają mu większość potrzebnej wody. Jego liczebność idzie za zielonymi roślinami: spada w czasie suszy i odbudowuje się po deszczach, a kangury potrafią przewędrować ponad 200 km do miejsc, gdzie spadł deszcz. Po ciąży trwającej około 33 dni noworodek ma wielkość żelka; na dobre opuszcza torbę w wieku około 235 dni i ssie mleko do około 12 miesięcy. Samica może opóźnić narodziny kolejnego młodego, aż poprzednie opuści torbę.",
+      "when": "W światowej ocenie opublikowanej w 2016 roku gatunek najmniejszej troski o stabilnej liczebności. Według liczeń z 2023 roku na badanych obszarach pozyskania handlowego w Nowej Południowej Walii, Queenslandzie, Australii Południowej i Australii Zachodniej żyło prawie 12 milionów kangurów rudych.",
+      "humanRole": "Gatunek jest pozyskiwany handlowo dla mięsa i skór w ramach ustalonych limitów i żyje na wielu obszarach chronionych. W 2024 roku myśliwi w tych czterech stanach odstrzelili ponad pół miliona kangurów rudych, czyli około jednej czwartej zrównoważonego limitu, według danych zebranych przez rząd Australii. Ryskie zoo zauważa, że na terenach odgrodzonych od dingo kangurów jest więcej.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Czerwona lista gatunków zagrożonych, kangur rudy (International Union for Conservation of Nature: Red Kangaroo, The IUCN Red List of Threatened Species)",
+          "url": "https://www.iucnredlist.org/species/40567/21953534"
+        },
+        {
+          "label": "Muzeum Australijskie: kangur rudy (Australian Museum: Red Kangaroo)",
+          "url": "https://australian.museum/learn/animals/mammals/red-kangaroo/"
+        },
+        {
+          "label": "Ministerstwo Zmian Klimatu, Energii, Środowiska i Wody Australii: limity i pozyskanie kangurowatych na obszarach pozyskania handlowego, 2024",
+          "url": "https://www.dcceew.gov.au/sites/default/files/documents/kangaroo-statistics-states-2024.pdf"
+        },
+        {
+          "label": "Ryskie zoo: kangur rudy (Riga Zoo: Rudais ķengurs)",
+          "url": "https://rigazoo.lv/dzivnieki/rudais-kengurs/"
+        },
+        {
+          "label": "Ogród Zoologiczny we Wrocławiu: Kangur rudy",
+          "url": "https://zoo.wroclaw.pl/zwierzeta/kangur-rudy/"
+        },
+        {
+          "label": "Zoo Limpopo w Niżnym Nowogrodzie: kangur rudy",
+          "url": "https://nnzoo.ru/animal/bolshoy-ryzhiy-kenguru/"
+        }
+      ],
+      "image": {
+        "caption": "Dorosły i młody kangur rudy w Parku Narodowym Sturt, Nowa Południowa Walia, Australia.",
+        "credit": "Zdjęcie: PotMart186, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "locale": "en",
+  "shelf": "deserts",
+  "cards": {
+    "arabian-oryx": {
+      "commonName": "Arabian oryx",
+      "hook": "Declared extinct in the wild in the early 1970s, then returned from captive “world herds”; by the 2016 IUCN assessment about 1,220 animals lived wild again (850 mature), and the species became the first to move from Extinct in the Wild back to Vulnerable.",
+      "imageAlt": "An Arabian oryx standing in desert scrub at Uruq Bani Ma’arid, Saudi Arabia",
+      "what": "A white desert antelope with long, nearly straight horns: the smallest Oryx, native to Arabian Peninsula deserts and steppes.",
+      "range": "Arabian Peninsula deserts and steppes. Releases from 1980 onward put animals back in Oman, Saudi Arabia, Israel, the UAE, Jordan and related sites.",
+      "story": "Motorised hunting emptied the last wild herds. Captive breeding and releases from 1980 onward returned animals from captive “world herds.” It is still threatened (habitat, illegal hunting, small wild totals), but it is a documented return from Extinct in the Wild, not a Critically Endangered leftover with no recovery path.",
+      "when": "Declared extinct in the wild in the early 1970s. IUCN SSC Antelope Specialist Group fact sheet (assessment 2016): about 1,220 in the wild (850 mature) and 6,000-7,000 in captivity. Status: Vulnerable: the first species to move from Extinct in the Wild back to Vulnerable. IUCN news (2011) recorded the step down from a higher threat category. Royal Society Open Science (2021) reviews Oman reintroduction genetics.",
+      "humanRole": "Motorised hunting emptied the last wild herds. Captive breeding and releases from 1980 put the species back.",
+      "sources": [],
+      "sourcesNote": "IUCN Red List (Oryx leucoryx, Vulnerable); IUCN, “A grain of hope in the desert” (2011); IUCN SSC Antelope Specialist Group fact sheet; Royal Society Open Science, 2021."
+    },
+    "saiga": {
+      "commonName": "Saiga",
+      "hook": "A steppe antelope with a big soft drooping nose, brought back in Kazakhstan.",
+      "imageAlt": "A saiga antelope with a large drooping nose standing in dry steppe grass",
+      "what": "The saiga (Saiga tatarica) is a small antelope of the dry steppe with a large, soft nose that droops over its mouth. Only males carry horns, which are pale and ringed. The International Union for Conservation of Nature lists it as Near Threatened.",
+      "range": "Dry steppe and semi desert of Central Asia, mainly Kazakhstan, with smaller herds in Kalmykia in Russia and in Mongolia.",
+      "story": "Saiga herds crashed, and in 2005 only about 39,000 were left in Kazakhstan. Nearly two decades of work by Kazakhstan, its neighbours, scientists and conservation groups followed, with patrols against poaching, stronger law enforcement and large new protected areas, and the herds there grew to more than 1.9 million.",
+      "when": "Near Threatened since December 2023, when it was moved up from Critically Endangered.",
+      "humanRole": "Poaching, illegal trade, disease, climate change and new roads, railways and fences still threaten it.",
+      "sources": [
+        {
+          "label": "Animal Diversity Web: Saiga tatarica",
+          "url": "https://animaldiversity.org/accounts/Saiga_tatarica/"
+        },
+        {
+          "label": "Wildlife Conservation Society: Saiga antelope reclassified from Critically Endangered to Near Threatened",
+          "url": "https://newsroom.wcs.org/News-Releases/articleType/ArticleView/articleId/21627/Unprecedented-Conservation-Triumph-Saiga-Antelope-Reclassified-From-Critically-Endangered-to-Near-Threatened-in-the-IUCN-Red-List-of-Threatened-Species.aspx"
+        }
+      ]
+    },
+    "fennec-fox": {
+      "commonName": "Fennec fox",
+      "hook": "The smallest member of the dog family, a Saharan fox with ears about 15 cm long that can live without drinking water.",
+      "imageAlt": "A small pale sandy fox with huge pointed ears and a bushy black-tipped tail stands on dark gravel in front of a rock",
+      "what": "The fennec fox (Vulpes zerda) is the smallest member of the dog family. Adults weigh from 0.8 kg in females to 1.5 kg in males, and the body is 30 to 40 cm long, with a tail of 18 to 30 cm. Its ears are about 15 cm long and help it both to hear prey and to shed heat. The International Union for Conservation of Nature lists it as Least Concern.",
+      "range": "It lives in the sandy deserts and semi-deserts of northern Africa, from Western Sahara and Mauritania to northern Sinai, and may reach south to about 14 degrees north. Stable sand dunes suit it best, and it lives even in the remotest sand seas, where it is often the only member of the dog family. On the northern edge of its range less than 100 mm of rain falls in a year, and on the southern edge, in the Sahel, up to 300 mm.",
+      "story": "It is active at night and spends the day in burrows dug in the sand, often under plants. It eats small rodents, lizards, birds, eggs and insects, as well as fruit, leaves and roots, which give it almost all the water it needs, so it can go without drinking. Family groups of up to 10 animals share a territory, and in the wild a fennec lives for up to 10 years.",
+      "when": "Least Concern in the global assessment of 2015, with a stable population. The assessors note that the assessment needs updating. The fox is protected by law in Morocco, Algeria, Tunisia and Egypt and is listed in Appendix II of the Convention on International Trade in Endangered Species of Wild Fauna and Flora.",
+      "humanRole": "In Morocco and Tunisia young foxes are caught for sale to tourists and to pose for photographs, and adults are sometimes taken for their fur. New roads, settlements, seismic surveys and oil fields are reaching once remote parts of the Sahara and bring a risk of road deaths, and foxes have disappeared around new permanent settlements in southern Morocco. The species lives in a number of national parks in Morocco, Algeria, Tunisia and Mauritania.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Fennec Fox, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/41588/46173447"
+        },
+        {
+          "label": "Animal Diversity Web, University of Michigan Museum of Zoology: Vulpes zerda, fennec",
+          "url": "https://animaldiversity.org/accounts/Vulpes_zerda/"
+        },
+        {
+          "label": "Wrocław Zoo: Fenek (fennec fox)",
+          "url": "https://zoo.wroclaw.pl/zwierzeta/fenek/"
+        },
+        {
+          "label": "Riga Zoo: Feneklapsa (fennec fox)",
+          "url": "https://rigazoo.lv/dzivnieki/feneklapsa/"
+        },
+        {
+          "label": "Novosibirsk Zoo: Фенек (fennec fox)",
+          "url": "https://zoonovosib.ru/animals/mammalia/carnivora/canidae/vulpes-zerda/"
+        }
+      ],
+      "image": {
+        "caption": "A fennec fox in a zoo enclosure.",
+        "credit": "Photo: Drew Avery, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution 2.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "meerkat": {
+      "commonName": "Meerkat",
+      "hook": "A small mongoose of the dry south-west of Africa that lives in packs and keeps a guard on watch while the others dig for food.",
+      "imageAlt": "Several slim grey-brown meerkats stand upright on their hind legs on a sandy mound among dry grass and bushes",
+      "what": "The meerkat (Suricata suricatta) is a small member of the mongoose family. Adults have a head and body length of 24.5 to 29 cm and a tail of 19 to 24 cm; males weigh 731 g on average and females 720 g. It has a slim body, a pointed face, dark rings around the eyes and strong curved claws on the front feet for digging. The International Union for Conservation of Nature lists it as Least Concern.",
+      "range": "It lives in the western parts of southern Africa: western and southern Namibia, south-western Botswana and the north and west of South Africa, with a small edge in the far south-west of Angola. It needs arid open country with short grass and sparse bushes, and it is absent from true desert, forests and mountains. Its burrows sometimes also house ground squirrels and yellow mongooses.",
+      "story": "Meerkats live in packs of two or three families, each a pair of adults with their young, and they are hostile to other packs. They are active by day, come out only when the morning sun has warmed the ground and stay in their burrows on cold or overcast days. While the pack digs for food, one animal keeps watch from a rock or a stump and gives different alarm calls for birds of prey and for predators on the ground. Insects make up most of the diet, and in waterless areas meerkats get water by chewing wild melons and digging up roots.",
+      "when": "Least Concern in the global assessment of 2015, with a stable population. It is widespread and lives in several large, well-managed protected areas, including the Kgalagadi Transfrontier Park on the border of South Africa and Botswana.",
+      "humanRole": "The assessors found no major threats and note that the species is not used by people. Tuberculosis may be common in wild meerkats, but there is no evidence that it has led to persecution in farming areas, or that the small trade in meerkats as pets has affected wild populations. The South African National Biodiversity Institute notes that films and television have made meerkats famous with audiences around the world.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Meerkat, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/41624/45209377"
+        },
+        {
+          "label": "Mammalian Species No. 483: Suricata suricatta (van Staaden 1994, American Society of Mammalogists)",
+          "url": "https://archive.org/download/mammalianspecies-483/mammalianspecies-483_text.pdf"
+        },
+        {
+          "label": "South African National Biodiversity Institute: Meerkat",
+          "url": "https://www.sanbi.org/animal-of-the-week/meerkat/"
+        },
+        {
+          "label": "Riga Zoo: Surikats (meerkat)",
+          "url": "https://rigazoo.lv/dzivnieki/surikats/"
+        },
+        {
+          "label": "Moscow Zoo: Сурикаты (meerkats)",
+          "url": "https://zoo.mos.ru/surikat/"
+        },
+        {
+          "label": "Toruń Zoo: Surykatka (meerkat)",
+          "url": "https://www.zoo.torun.pl/surykatka-suricata-suricatta"
+        }
+      ],
+      "image": {
+        "caption": "Meerkats standing upright at their burrow in Kgalagadi Transfrontier Park, Northern Cape, South Africa.",
+        "credit": "Photo: Derek Keats, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution 2.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "red-kangaroo": {
+      "commonName": "Red kangaroo",
+      "hook": "The largest living marsupial, a grazer of the dry Australian interior that can travel more than 200 km to follow the rain.",
+      "imageAlt": "A tall reddish-brown kangaroo and a smaller young one stand upright among low dry shrubs on reddish ground",
+      "what": "The red kangaroo (Osphranter rufus) is the largest living marsupial. Males reach a body length of up to 1.4 m and females up to 1.1 m, with a tail of up to 1 m; males weigh up to 92 kg and females up to 39 kg. Males are usually orange-red and females blue-grey, and both have black and white patches on the cheeks. The International Union for Conservation of Nature lists it as Least Concern.",
+      "range": "It lives only in Australia, across the arid and semi-arid regions of the mainland. It prefers open plains with few trees and lives in grassland, shrubland, desert and open woodland.",
+      "story": "It grazes mainly on grasses and also eats herbs and the leaves of shrubs, which give it most of the water it needs. Its numbers follow the green plants: they fall during droughts and recover after rain, and kangaroos can travel more than 200 km towards places where rain has fallen. After a pregnancy of about 33 days the newborn is the size of a jellybean; it leaves the pouch for good at about 235 days and suckles until it is about 12 months old. A female can delay the birth of her next young until the previous one has left the pouch.",
+      "when": "Least Concern in the global assessment published in 2016, with a stable population. Surveys for 2023 put the number of red kangaroos in the surveyed commercial harvest areas of New South Wales, Queensland, South Australia and Western Australia at almost 12 million.",
+      "humanRole": "The species is hunted commercially for meat and hides under regulated quotas, and it lives in many protected areas. In 2024 hunters in those four states took more than half a million red kangaroos, about a quarter of the sustainable quota, according to figures collated by the Australian Government. Riga Zoo notes that kangaroos are more numerous in areas fenced against dingoes.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Red Kangaroo, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/40567/21953534"
+        },
+        {
+          "label": "Australian Museum: Red Kangaroo",
+          "url": "https://australian.museum/learn/animals/mammals/red-kangaroo/"
+        },
+        {
+          "label": "Australian Government Department of Climate Change, Energy, the Environment and Water: Macropod quotas and harvest for commercial harvest areas, 2024",
+          "url": "https://www.dcceew.gov.au/sites/default/files/documents/kangaroo-statistics-states-2024.pdf"
+        },
+        {
+          "label": "Riga Zoo: Rudais ķengurs (red kangaroo)",
+          "url": "https://rigazoo.lv/dzivnieki/rudais-kengurs/"
+        },
+        {
+          "label": "Wrocław Zoo: Kangur rudy (red kangaroo)",
+          "url": "https://zoo.wroclaw.pl/zwierzeta/kangur-rudy/"
+        },
+        {
+          "label": "Limpopo Zoo, Nizhny Novgorod: Большой рыжий кенгуру (red kangaroo)",
+          "url": "https://nnzoo.ru/animal/bolshoy-ryzhiy-kenguru/"
+        }
+      ],
+      "image": {
+        "caption": "An adult and a young red kangaroo in Sturt National Park, New South Wales, Australia.",
+        "credit": "Photo: PotMart186, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
+    }
+  }
+}

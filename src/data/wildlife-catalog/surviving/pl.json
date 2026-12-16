@@ -158,18 +158,6 @@
       "sources": [],
       "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Ceratotherium simum, bliski zagrożenia); komunikat Międzynarodowej Unii Ochrony Przyrody, 7 sie 2025; Międzynarodowa Fundacja na rzecz Nosorożców; raport przewodniczącego Grupy Specjalistów od Nosorożców Afrykańskich w czasopiśmie Pachyderm; plan zarządzania bioróżnorodnością RPA."
     },
-    "arabian-oryx": {
-      "commonName": "Oryks arabski",
-      "hook": "Na początku lat 70. uznany za wymarły na wolności, potem wrócił z hodowli; do oceny Międzynarodowej Unii Ochrony Przyrody z 2016 na wolności znów około 1220 (850 dorosłych): pierwszy gatunek, który wrócił z kategorii wymarłych na wolności do narażonych.",
-      "imageAlt": "Oryks arabski w pustynnych zaroślach rezerwatu Uruq Bani Ma’arid w Arabii Saudyjskiej",
-      "what": "Biała pustynna antylopa z długimi, niemal prostymi rogami: najmniejszy Oryx, rodzimy dla pustyń i stepów Półwyspu Arabskiego.",
-      "range": "Pustynie i stepy Półwyspu Arabskiego. Wypuszczenia od 1980 wróciły zwierzęta do Omanu, Arabii Saudyjskiej, Izraela, ZEA, Jordanii i miejsc pokrewnych.",
-      "story": "Myślistwo zmotoryzowane opróżniło stada. Hodowla w niewoli i wypuszczenia od 1980 wróciły zwierzęta ze stad hodowlanych. Nadal zagrożony (siedlisko, nielegalne polowania, małe dzikie sumy), ale udokumentowany powrót z kategorii wymarłych na wolności, nie CR bez ścieżki odzysku.",
-      "when": "Na początku lat 70. uznany za wymarły na wolności. Karta faktów Grupy Specjalistów od Antylop Międzynarodowej Unii Ochrony Przyrody (ocena 2016): około 1220 na wolności (850 dorosłych) i 6000-7000 w niewoli. Status: narażony: pierwszy gatunek, który wrócił z kategorii wymarłych na wolności do narażonych. Wiadomość Międzynarodowej Unii Ochrony Przyrody (2011) zapisała zejście z wyższej kategorii zagrożenia. Royal Society Open Science (2021) omawia genetykę reintrodukcji w Omanie.",
-      "humanRole": "Myślistwo zmotoryzowane opróżniło ostatnie dzikie stada. Hodowla w niewoli i wypuszczenia od 1980 wróciły gatunek.",
-      "sources": [],
-      "sourcesNote": "Czerwona lista Międzynarodowej Unii Ochrony Przyrody (Oryx leucoryx, narażony); wiadomość Międzynarodowej Unii Ochrony Przyrody o powrocie oryksa (2011); karta faktów Grupy Specjalistów od Antylop Międzynarodowej Unii Ochrony Przyrody; Royal Society Open Science, 2021."
-    },
     "iberian-lynx": {
       "commonName": "Ryś iberyjski",
       "hook": "W 2002 roku zostały tylko 94 rysie iberyjskie, co czyniło je najbardziej zagrożonym kotem na Ziemi. Spis z 2025 roku naliczył 2663 rysie w Hiszpanii i Portugalii.",
@@ -338,26 +326,6 @@
         {
           "label": "Narodowe Zoo Instytutu Smithsona: Koń Przewalskiego",
           "url": "https://nationalzoo.si.edu/animals/przewalskis-horse"
-        }
-      ]
-    },
-    "saiga": {
-      "commonName": "Suhak stepowy",
-      "hook": "Stepowa antylopa z dużym, miękkim, opadającym nosem, uratowana w Kazachstanie.",
-      "imageAlt": "Suhak stepowy z dużym opadającym nosem stoi w suchej stepowej trawie",
-      "what": "Suhak stepowy (Saiga tatarica) to niewielka antylopa suchych stepów z dużym, miękkim nosem opadającym nad pyskiem. Rogi mają tylko samce, są jasne i pierścieniowane. Międzynarodowa Unia Ochrony Przyrody uznaje go za gatunek bliski zagrożenia.",
-      "range": "Suche stepy i półpustynie Azji Środkowej, głównie Kazachstan, mniejsze stada w Kałmucji w Rosji i w Mongolii.",
-      "story": "Stada suhaków gwałtownie się skurczyły i w 2005 roku w Kazachstanie zostało ich tylko około 39 000. Przez prawie dwadzieścia lat Kazachstan, sąsiednie kraje, naukowcy i organizacje ochrony przyrody zwalczali kłusownictwo, wzmacniali przestrzeganie prawa i tworzyli duże nowe obszary chronione, a stada urosły tam do ponad 1,9 miliona.",
-      "when": "Bliski zagrożenia od grudnia 2023 roku, gdy przeniesiono go z gatunków krytycznie zagrożonych.",
-      "humanRole": "Nadal zagrażają mu kłusownictwo, nielegalny handel, choroby, zmiana klimatu oraz nowe drogi, koleje i ogrodzenia.",
-      "sources": [
-        {
-          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: Suhak stepowy",
-          "url": "https://animaldiversity.org/accounts/Saiga_tatarica/"
-        },
-        {
-          "label": "Towarzystwo Ochrony Dzikiej Przyrody: suhak przeniesiony z krytycznie zagrożonych do bliskich zagrożenia",
-          "url": "https://newsroom.wcs.org/News-Releases/articleType/ArticleView/articleId/21627/Unprecedented-Conservation-Triumph-Saiga-Antelope-Reclassified-From-Critically-Endangered-to-Near-Threatened-in-the-IUCN-Red-List-of-Threatened-Species.aspx"
         }
       ]
     },

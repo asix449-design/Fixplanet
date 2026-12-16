@@ -521,6 +521,73 @@
         "maxPerGroup": 20,
         "split": "auto"
       }
+    },
+    {
+      "id": "deserts",
+      "kind": "group",
+      "order": 8,
+      "icon": "sun",
+      "cssStatus": "deserts",
+      "labels": {
+        "en": {
+          "name": "Deserts and drylands",
+          "status": "Deserts and drylands",
+          "tile": "Animals of deserts and drylands, from the Sahara and Arabia to the Kalahari, the Asian steppes and inland Australia.",
+          "lead": "Animals of deserts and the dry lands around them: the Arabian oryx of the Arabian Peninsula, the fennec fox of the Sahara, the saiga of the steppes and semi-deserts of Central Asia, the meerkat of southern Africa and the red kangaroo of inland Australia. The United Nations Convention to Combat Desertification reports that drylands have grown in recent decades and now cover a large share of all land on Earth outside Antarctica.",
+          "back": "Wildlife"
+        },
+        "ru": {
+          "name": "Пустыни и засушливые земли",
+          "status": "Пустыни и засушливые земли",
+          "tile": "Животные пустынь и засушливых земель: от Сахары и Аравии до Калахари, азиатских степей и внутренних районов Австралии.",
+          "lead": "Животные пустынь и окружающих их засушливых земель: аравийский орикс Аравийского полуострова, фенек Сахары, сайга степей и полупустынь Центральной Азии, сурикат юга Африки и большой рыжий кенгуру внутренних районов Австралии. Конвенция Организации Объединённых Наций по борьбе с опустыниванием сообщает, что за последние десятилетия засушливые земли расширились и теперь занимают значительную долю всей суши Земли за пределами Антарктиды.",
+          "back": "Природа"
+        },
+        "pl": {
+          "name": "Pustynie i obszary suche",
+          "status": "Pustynie i obszary suche",
+          "tile": "Zwierzęta pustyń i obszarów suchych: od Sahary i Arabii po Kalahari, azjatyckie stepy i wnętrze Australii.",
+          "lead": "Zwierzęta pustyń i otaczających je obszarów suchych: oryks arabski z Półwyspu Arabskiego, fenek z Sahary, suhak stepowy ze stepów i półpustyń Azji Środkowej, surykatka z południa Afryki i kangur rudy z wnętrza Australii. Konwencja Narodów Zjednoczonych w sprawie zwalczania pustynnienia podaje, że obszary suche w ostatnich dziesięcioleciach się powiększyły i zajmują dziś znaczną część lądów Ziemi poza Antarktydą.",
+          "back": "Przyroda"
+        },
+        "lv": {
+          "name": "Tuksneši un sausie apgabali",
+          "status": "Tuksneši un sausie apgabali",
+          "tile": "Tuksnešu un sauso apgabalu dzīvnieki: no Sahāras un Arābijas līdz Kalahari, Āzijas stepēm un Austrālijas iekšzemei.",
+          "lead": "Tuksnešu un tiem apkārt esošo sauso apgabalu dzīvnieki: Arābijas orikss Arābijas pussalā, feneklapsa Sahārā, saiga Centrālāzijas stepēs un pustuksnešos, surikats Āfrikas dienvidos un rudais ķengurs Austrālijas iekšzemē. Apvienoto Nāciju Organizācijas Konvencija par cīņu pret pārtuksnešošanos ziņo, ka pēdējās desmitgadēs sausie apgabali ir paplašinājušies un tagad aizņem ievērojamu daļu no visas Zemes sauszemes ārpus Antarktīdas.",
+          "back": "Savvaļa"
+        }
+      },
+      "scale": {
+        "enabled": true,
+        "unit": "m",
+        "decimals": 1,
+        "horizontal": "length",
+        "groups": [
+          {
+            "id": "small",
+            "maxSortKey": 0.6
+          },
+          {
+            "id": "medium",
+            "maxSortKey": 1.3
+          },
+          {
+            "id": "large"
+          }
+        ],
+        "maxPerGroup": 20,
+        "split": "auto"
+      },
+      "shelfSource": {
+        "url": "https://www.unccd.int/news-stories/press-releases/three-quarters-earths-land-became-permanently-drier-last-three-decades",
+        "label": {
+          "en": "United Nations Convention to Combat Desertification: three-quarters of Earth’s land became permanently drier in the last three decades (2024)",
+          "ru": "Конвенция Организации Объединённых Наций по борьбе с опустыниванием: за последние три десятилетия три четверти суши Земли стали постоянно суше (2024)",
+          "pl": "Konwencja Narodów Zjednoczonych w sprawie zwalczania pustynnienia: trzy czwarte lądów Ziemi w ciągu ostatnich trzech dekad stało się trwale suchsze (2024)",
+          "lv": "Apvienoto Nāciju Organizācijas Konvencija par cīņu pret pārtuksnešošanos: pēdējās trīs desmitgadēs trīs ceturtdaļas Zemes sauszemes kļuvušas pastāvīgi sausākas (2024)"
+        }
+      }
     }
   ]
 }

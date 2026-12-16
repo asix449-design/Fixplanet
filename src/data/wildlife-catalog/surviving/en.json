@@ -159,18 +159,6 @@
       "sources": [],
       "sourcesNote": "IUCN Red List (Ceratotherium simum, Near Threatened); IUCN press release, 7 Aug 2025; International Rhino Foundation; Pachyderm AfRSG chair report; South Africa biodiversity management plan for the white rhinoceros."
     },
-    "arabian-oryx": {
-      "commonName": "Arabian oryx",
-      "hook": "Declared extinct in the wild in the early 1970s, then returned from captive “world herds”; by the 2016 IUCN assessment about 1,220 animals lived wild again (850 mature), and the species became the first to move from Extinct in the Wild back to Vulnerable.",
-      "imageAlt": "An Arabian oryx standing in desert scrub at Uruq Bani Ma’arid, Saudi Arabia",
-      "what": "A white desert antelope with long, nearly straight horns: the smallest Oryx, native to Arabian Peninsula deserts and steppes.",
-      "range": "Arabian Peninsula deserts and steppes. Releases from 1980 onward put animals back in Oman, Saudi Arabia, Israel, the UAE, Jordan and related sites.",
-      "story": "Motorised hunting emptied the last wild herds. Captive breeding and releases from 1980 onward returned animals from captive “world herds.” It is still threatened (habitat, illegal hunting, small wild totals), but it is a documented return from Extinct in the Wild, not a Critically Endangered leftover with no recovery path.",
-      "when": "Declared extinct in the wild in the early 1970s. IUCN SSC Antelope Specialist Group fact sheet (assessment 2016): about 1,220 in the wild (850 mature) and 6,000-7,000 in captivity. Status: Vulnerable: the first species to move from Extinct in the Wild back to Vulnerable. IUCN news (2011) recorded the step down from a higher threat category. Royal Society Open Science (2021) reviews Oman reintroduction genetics.",
-      "humanRole": "Motorised hunting emptied the last wild herds. Captive breeding and releases from 1980 put the species back.",
-      "sources": [],
-      "sourcesNote": "IUCN Red List (Oryx leucoryx, Vulnerable); IUCN, “A grain of hope in the desert” (2011); IUCN SSC Antelope Specialist Group fact sheet; Royal Society Open Science, 2021."
-    },
     "iberian-lynx": {
       "commonName": "Iberian lynx",
       "hook": "Only 94 Iberian lynx were left in 2002, which made it the most endangered cat on Earth. The 2025 census counted 2,663 in Spain and Portugal.",
@@ -339,26 +327,6 @@
         {
           "label": "Smithsonian's National Zoo and Conservation Biology Institute: Przewalski's horse",
           "url": "https://nationalzoo.si.edu/animals/przewalskis-horse"
-        }
-      ]
-    },
-    "saiga": {
-      "commonName": "Saiga",
-      "hook": "A steppe antelope with a big soft drooping nose, brought back in Kazakhstan.",
-      "imageAlt": "A saiga antelope with a large drooping nose standing in dry steppe grass",
-      "what": "The saiga (Saiga tatarica) is a small antelope of the dry steppe with a large, soft nose that droops over its mouth. Only males carry horns, which are pale and ringed. The International Union for Conservation of Nature lists it as Near Threatened.",
-      "range": "Dry steppe and semi desert of Central Asia, mainly Kazakhstan, with smaller herds in Kalmykia in Russia and in Mongolia.",
-      "story": "Saiga herds crashed, and in 2005 only about 39,000 were left in Kazakhstan. Nearly two decades of work by Kazakhstan, its neighbours, scientists and conservation groups followed, with patrols against poaching, stronger law enforcement and large new protected areas, and the herds there grew to more than 1.9 million.",
-      "when": "Near Threatened since December 2023, when it was moved up from Critically Endangered.",
-      "humanRole": "Poaching, illegal trade, disease, climate change and new roads, railways and fences still threaten it.",
-      "sources": [
-        {
-          "label": "Animal Diversity Web: Saiga tatarica",
-          "url": "https://animaldiversity.org/accounts/Saiga_tatarica/"
-        },
-        {
-          "label": "Wildlife Conservation Society: Saiga antelope reclassified from Critically Endangered to Near Threatened",
-          "url": "https://newsroom.wcs.org/News-Releases/articleType/ArticleView/articleId/21627/Unprecedented-Conservation-Triumph-Saiga-Antelope-Reclassified-From-Critically-Endangered-to-Near-Threatened-in-the-IUCN-Red-List-of-Threatened-Species.aspx"
         }
       ]
     },

@@ -10,6 +10,7 @@ export const wildlifeStatusKeys = [
   'insects',
   'domesticates',
   'birds',
+  'deserts',
 ] as const;
 
 export type WildlifeStatus = (typeof wildlifeStatusKeys)[number];
@@ -29,6 +30,7 @@ export const wildlifeHub = [
   { key: 'insects', icon: 'insect' },
   { key: 'domesticates', icon: 'horse' },
   { key: 'birds', icon: 'bird' },
+  { key: 'deserts', icon: 'sun' },
 ] as const satisfies ReadonlyArray<{
   key: WildlifeHubKey;
   icon: HubIconName;

@@ -1382,7 +1382,8 @@ a.wildlife-card:hover {
   color: #c8c8c0;
 }
 
-.status-insects {
+.status-insects,
+.status-deserts {
   background: rgba(255, 180, 40, 0.12);
   color: #e8c56a;
 }
