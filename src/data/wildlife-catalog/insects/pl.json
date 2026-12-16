@@ -161,6 +161,45 @@
           "url": "https://www.daba.gov.lv/lv/aizsargajamas-sugas"
         }
       ]
+    },
+    "broadest-diver": {
+      "commonName": "Pływak szerokobrzeżek",
+      "nameSource": "https://www.iop.krakow.pl/pckz/opis39a3.html?id=36&je=pl",
+      "hook": "Jeden z największych chrząszczy pływakowatych na świecie, którego jedna z najlepiej policzonych populacji żyje w jeziorze we wschodniej Łotwie.",
+      "imageAlt": "Duży ciemnozielony pływak z jasnożółtymi brzegami ciała i pomarańczowymi, owłosionymi odnóżami pływnymi trzyma się zatopionej gałęzi pod wodą",
+      "what": "Pływak szerokobrzeżek (Dytiscus latissimus) jest chrząszczem wodnym o długości ciała 44 mm, którego Federalny Urząd Ochrony Przyrody Niemiec nazywa drugim co do wielkości pływakiem na świecie. Ciało ma szerokie i płaskie, z szerokimi żółtymi brzegami. Może żyć do 3 lat. Międzynarodowa Unia Ochrony Przyrody uznaje go za gatunek narażony w ocenie z 1996 roku, oznaczonej jako wymagająca aktualizacji.",
+      "range": "Żyje w północnej, środkowej i wschodniej Europie, z wyjątkiem jej południowych krańców, oraz w zachodniej Syberii. Potrzebuje większych, czystych wód stojących, najlepiej ubogich w składniki odżywcze jezior i stawów o powierzchni co najmniej 1 hektara, z gęstą roślinnością przy brzegu i na płyciznach. W krajach bałtyckich i na Białorusi żyje też w starorzeczach. Badanie opublikowane w 2023 roku podaje, że Łotwa ma najwięcej potwierdzonych stanowisk wśród krajów bałtyckich.",
+      "story": "Drapieżne są zarówno dorosłe chrząszcze, jak i larwy. Chrząszcze jedzą głównie owady wodne, na przykład larwy chruścików i pluskwiaki wodne, a także padlinę i chore ryby, ale nie polują na zdrowe ryby. Pod koniec marca samice składają jaja do wnętrza żywych łodyg i liści roślin wodnych. Larwy przepoczwarczają się na lądzie po około 1,5 miesiąca, a dorosłe chrząszcze pojawiają się mniej więcej miesiąc później. Są aktywne nocą i potrafią latać.",
+      "when": "W światowej ocenie z 1996 roku gatunek narażony. W Niemczech uznaje się go za zagrożony wymarciem i od 1980 roku znaleziono go tam tylko w 8 miejscach, a we Włoszech i Luksemburgu wymarł. W 2018 roku badacze złowili 239 chrząszczy w jeziorze Glušonoks w Parku Narodowym Rāzna we wschodniej Łotwie i ponownie złowili 63 oznakowane, co razem z badaniem w Niemczech dało pierwsze pełne oszacowania liczebności gatunku.",
+      "humanRole": "Jako główne zagrożenia badacze wymieniają osuszanie jezior i gruntów rolnych, nawozy i pestycydy z intensywnego rolnictwa, rozrost miast, wycinanie lasów, zmianę klimatu i gatunki inwazyjne. Polska Czerwona Księga Zwierząt wskazuje jako główny czynnik ograniczający zanieczyszczenie wód powierzchniowych i gruntowych, bo sprzyja ono rozwojowi glonów i obniża zawartość tlenu w wodzie. Gatunek jest chroniony dyrektywą siedliskową Unii Europejskiej, a na Łotwie wymaga ścisłej ochrony. Łotewska Agencja Ochrony Przyrody i Uniwersytet w Dyneburgu opracowały nową metodę liczenia i pułapki, w których chrząszcze giną znacznie rzadziej.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Czerwona lista gatunków zagrożonych, pływak szerokobrzeżek (International Union for Conservation of Nature: Dytiscus latissimus, The IUCN Red List of Threatened Species)",
+          "url": "https://www.iucnredlist.org/species/6970/12817812"
+        },
+        {
+          "label": "Federalny Urząd Ochrony Przyrody Niemiec: pływak szerokobrzeżek, portret gatunku (Bundesamt für Naturschutz: Dytiscus latissimus, Breitrand)",
+          "url": "https://www.bfn.de/artenportraits/dytiscus-latissimus"
+        },
+        {
+          "label": "Balalaikins i współautorzy, Scientific Reports, 2023: pierwsze pełne oszacowania liczebności pływaka szerokobrzeżka w Europie (The first comprehensive population size estimations for the highly endangered largest diving beetle Dytiscus latissimus in Europe)",
+          "url": "https://www.nature.com/articles/s41598-023-36242-w"
+        },
+        {
+          "label": "Polska Czerwona Księga Zwierząt, bezkręgowce: Pływak szerokobrzeżek (Polish Red Data Book of Animals: Dytiscus latissimus)",
+          "url": "https://www.iop.krakow.pl/pckz/opis39a3.html?id=36&je=pl"
+        },
+        {
+          "label": "Łotewska Agencja Ochrony Przyrody: opracowano nową metodę monitoringu pływaka szerokobrzeżka, kreślinka dwupręgiego i pijawki lekarskiej (Dabas aizsardzības pārvalde: Izstrādāta jauna monitoringa metode platajai airvabolei, divjoslu airvabolei un medicīnas dēlei)",
+          "url": "https://www.daba.gov.lv/lv/jaunums/izstradata-jauna-monitoringa-metode-platajai-airvabolei-divjoslu-airvabolei-un-medicinas-delei"
+        }
+      ],
+      "image": {
+        "caption": "Samiec pływaka szerokobrzeżka na zatopionej gałęzi w akwarium.",
+        "credit": "Zdjęcie: Ikaruga1127, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

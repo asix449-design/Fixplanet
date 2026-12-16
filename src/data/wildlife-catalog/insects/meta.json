@@ -530,6 +530,95 @@
         "added": "2026-12-14",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "broadest-diver",
+      "scientificName": "Dytiscus latissimus",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "insects",
+      "tags": [],
+      "group": "insect",
+      "taxon": {
+        "class": "Insecta",
+        "order": "Coleoptera",
+        "family": "Dytiscidae"
+      },
+      "iucn": {
+        "category": "VU",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-16",
+        "assessmentUrl": "https://www.iucnredlist.org/species/6970/12817812",
+        "iucnTaxonId": "6970"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "freshwater"
+        ],
+        "current": {
+          "continents": [
+            "EU",
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 44,
+          "unit": "mm",
+          "mean": 44,
+          "confidence": "single_source",
+          "basis": "body length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "bfn-dl-len",
+              "url": "https://www.bfn.de/artenportraits/dytiscus-latissimus",
+              "title": "German Federal Agency for Nature Conservation (BfN): Dytiscus latissimus, Breitrand (species portrait)",
+              "use": "counted",
+              "unit": "mm",
+              "value": 44,
+              "quote": "Der Breitrand ist mit 44 mm Körperlänge der zweitgrößte Schwimmkäfer der Welt."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-16"
+        }
+      },
+      "image": {
+        "file": "broadest-diver.webp",
+        "kind": "photo",
+        "credit": "Ikaruga1127 / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E3%82%AA%E3%82%A6%E3%82%B5%E3%83%9E%E3%82%B2%E3%83%B3%E3%82%B4%E3%83%AD%E3%82%A6%E3%83%A2%E3%83%89%E3%82%AD%E2%99%82.jpg",
+        "width": 800,
+        "height": 600,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Dytiscus latissimus, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/6970/12817812"
+        },
+        {
+          "label": "German Federal Agency for Nature Conservation (BfN): Dytiscus latissimus, Breitrand (species portrait)",
+          "url": "https://www.bfn.de/artenportraits/dytiscus-latissimus"
+        },
+        {
+          "label": "Balalaikins et al., Scientific Reports (2023): The first comprehensive population size estimations for the highly endangered largest diving beetle Dytiscus latissimus in Europe",
+          "url": "https://www.nature.com/articles/s41598-023-36242-w"
+        }
+      ],
+      "provenance": {
+        "batch": "daily-2026-12-16",
+        "added": "2026-12-16",
+        "suppliedBy": []
+      }
     }
   ]
 }

@@ -161,6 +161,45 @@
           "url": "https://www.daba.gov.lv/lv/aizsargajamas-sugas"
         }
       ]
+    },
+    "broadest-diver": {
+      "commonName": "Platā airvabole",
+      "nameSource": "https://www.daba.gov.lv/lv/jaunums/izstradata-jauna-monitoringa-metode-platajai-airvabolei-divjoslu-airvabolei-un-medicinas-delei",
+      "hook": "Viena no lielākajām airvabolēm pasaulē, kuras viena no vislabāk saskaitītajām populācijām dzīvo ezerā Latvijas austrumos.",
+      "imageAlt": "Liela tumši zaļa airvabole ar gaiši dzeltenām ķermeņa malām un oranžām, matainām peldkājām turas pie nogrimuša zara zem ūdens",
+      "what": "Platā airvabole (Dytiscus latissimus) ir ūdens vabole ar 44 mm garu ķermeni, ko Vācijas Federālais dabas aizsardzības birojs sauc par otro lielāko airvaboli pasaulē. Tās ķermenis ir plats un plakans, ar platām dzeltenām malām. Tā var nodzīvot līdz 3 gadiem. Starptautiskā dabas aizsardzības savienība to iekļauj kategorijā «jutīga suga» 1996. gada novērtējumā, kas atzīmēts kā atjaunināms.",
+      "range": "Tā dzīvo Eiropas ziemeļos, centrālajā daļā un austrumos, izņemot tālos dienvidus, kā arī Rietumsibīrijā. Tai vajadzīgas lielākas, tīras stāvoša ūdens tilpes, vislabāk barības vielām nabadzīgi ezeri un dīķi, kas nav mazāki par 1 hektāru, ar blīvu augāju gar krastu un seklūdenī. Baltijas valstīs un Baltkrievijā tā dzīvo arī upju vecupēs. 2023. gadā publicētā pētījumā norādīts, ka Latvijā ir visvairāk apstiprinātu sugas atradņu starp Baltijas valstīm.",
+      "story": "Plēsēji ir gan pieaugušās vaboles, gan kāpuri. Vaboles ēd galvenokārt ūdens kukaiņus, piemēram, maksteņu kāpurus un ūdens blaktis, kā arī maitu un slimas zivis, bet veselas zivis nemedī. Marta beigās mātītes dēj olas dzīvu ūdensaugu stublājos un lapās. Kāpuri iekūņojas uz sauszemes apmēram pēc 1,5 mēnešiem, un pieaugušās vaboles parādās apmēram mēnesi vēlāk. Tās ir aktīvas naktī un spēj lidot.",
+      "when": "Pasaules 1996. gada novērtējumā jutīga suga. Vācijā tā atzīta par izmiršanas apdraudētu, kopš 1980. gada tur atrasta tikai 8 vietās, bet Itālijā un Luksemburgā tā ir izzudusi. 2018. gadā pētnieki Glušonoka ezerā Rāznas nacionālajā parkā Latvijas austrumos noķēra 239 vaboles un atkārtoti noķēra 63 iezīmētas, un kopā ar pētījumu Vācijā tas deva pirmos pilnos sugas populācijas lieluma aprēķinus.",
+      "humanRole": "Kā galvenos draudus pētnieki min ezeru un lauksaimniecības zemju nosusināšanu, intensīvās lauksaimniecības mēslojumu un pesticīdus, pilsētu paplašināšanos, mežu izciršanu, klimata pārmaiņas un invazīvas sugas. Polijas Sarkanā grāmata par galveno ierobežojošo faktoru sauc virszemes un gruntsūdeņu piesārņojumu, jo tas veicina aļģu augšanu un samazina skābekļa daudzumu ūdenī. Sugu aizsargā Eiropas Savienības Biotopu direktīva, un Latvijā tai nepieciešams stingrs aizsardzības režīms. Dabas aizsardzības pārvalde un Daugavpils Universitāte izstrādāja jaunu uzskaites metodi un lamatas, kurās vaboles iet bojā daudz retāk.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: Apdraudēto sugu Sarkanais saraksts, platā airvabole (International Union for Conservation of Nature: Dytiscus latissimus, The IUCN Red List of Threatened Species)",
+          "url": "https://www.iucnredlist.org/species/6970/12817812"
+        },
+        {
+          "label": "Vācijas Federālais dabas aizsardzības birojs: platā airvabole, sugas apraksts (Bundesamt für Naturschutz: Dytiscus latissimus, Breitrand)",
+          "url": "https://www.bfn.de/artenportraits/dytiscus-latissimus"
+        },
+        {
+          "label": "Balalaikins un līdzautori, Scientific Reports, 2023: pirmie pilnie platās airvaboles populāciju lieluma aprēķini Eiropā (The first comprehensive population size estimations for the highly endangered largest diving beetle Dytiscus latissimus in Europe)",
+          "url": "https://www.nature.com/articles/s41598-023-36242-w"
+        },
+        {
+          "label": "Polijas dzīvnieku Sarkanā grāmata, bezmugurkaulnieki: platā airvabole (Polska Czerwona Księga Zwierząt: Pływak szerokobrzeżek)",
+          "url": "https://www.iop.krakow.pl/pckz/opis39a3.html?id=36&je=pl"
+        },
+        {
+          "label": "Dabas aizsardzības pārvalde: Izstrādāta jauna monitoringa metode platajai airvabolei, divjoslu airvabolei un medicīnas dēlei (Nature Conservation Agency of Latvia: new monitoring method)",
+          "url": "https://www.daba.gov.lv/lv/jaunums/izstradata-jauna-monitoringa-metode-platajai-airvabolei-divjoslu-airvabolei-un-medicinas-delei"
+        }
+      ],
+      "image": {
+        "caption": "Platās airvaboles tēviņš uz nogrimuša zara akvārijā.",
+        "credit": "Foto: Ikaruga1127, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

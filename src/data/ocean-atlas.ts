@@ -13,6 +13,7 @@ export const oceanAtlasCoreSlugs = [
   'marine-fisheries',
   'marine-protected-areas',
   'ocean-plastic',
+  'phytoplankton',
 ] as const;
 
 export const oceanAtlasSlugs = [
@@ -451,6 +452,52 @@ export const oceanAtlasMeta: OceanAtlasMeta[] = [
       cite(
         'UNEP: Fourth Part of the Fifth Session of the Intergovernmental Negotiating Committee on plastic pollution (14 to 23 March 2027)',
         'https://www.unep.org/en/inc-plastic-pollution/sessions/fourth-part-fifth-session',
+      ),
+    ],
+  },
+  {
+    slug: 'phytoplankton',
+    preview: 'phytoplankton-pace-2025.webp',
+    sourceOrg: 'NASA PACE / Science / Nature / NOAA',
+    sourceLabel: 'NASA SVS, PACE OCI chlorophyll',
+    sourceUrl: 'https://svs.gsfc.nasa.gov/31345/',
+    usesCoastline: false,
+    sources: [
+      cite(
+        'NASA Scientific Visualization Studio: One Year of PACE OCI Chlorophyll (released 11 June 2025)',
+        'https://svs.gsfc.nasa.gov/31345/',
+      ),
+      cite(
+        'Field et al., Science (1998): Primary Production of the Biosphere: Integrating Terrestrial and Oceanic Components',
+        'https://doi.org/10.1126/science.281.5374.237',
+      ),
+      cite(
+        'NOAA National Ocean Service: How much oxygen comes from the ocean?',
+        'https://oceanservice.noaa.gov/facts/ocean-oxygen.html',
+      ),
+      cite(
+        'Cael et al., Nature (2023): Global climate-change trends detected in indicators of ocean ecology',
+        'https://doi.org/10.1038/s41586-023-06321-z',
+      ),
+      cite(
+        'Zhao et al., Science (2025): Greener green and bluer blue: Ocean poleward greening over the past two decades',
+        'https://doi.org/10.1126/science.adr9715',
+      ),
+      cite(
+        'Kudela, Science (2025): Poleward greening of the global oceans (Perspective)',
+        'https://doi.org/10.1126/science.ady6102',
+      ),
+      cite(
+        'Duke University via EurekAlert! (19 June 2025): Ocean ‘greening’ at poles could spell changes for fisheries',
+        'https://www.eurekalert.org/news-releases/1087565',
+      ),
+      cite(
+        'Hong et al., Science Advances (2025): Declining ocean greenness and phytoplankton blooms in low to mid-latitudes under a warming climate',
+        'https://doi.org/10.1126/sciadv.adx4857',
+      ),
+      cite(
+        'Cael et al., Geophysical Research Letters (2026): Surface Ocean Chlorophyll: Do the Green Get Greener and the Blue Bluer?',
+        'https://doi.org/10.1029/2025GL120527',
       ),
     ],
   },

@@ -942,6 +942,80 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 3.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "african-spurred-tortoise": {
+      "commonName": "Żółw pustynny",
+      "nameSource": "https://zoo.gdansk.pl/zwierzeta/zolw-pustynny/",
+      "hook": "Największy żółw lądowy kontynentalnej Afryki, który na południowym skraju Sahary kopie nory o długości do 15 m.",
+      "imageAlt": "Duży brązowy żółw z wysokim, żłobkowanym pancerzem i grubymi, łuskowatymi przednimi nogami leży na suchej słomie",
+      "what": "Żółw pustynny (Centrochelys sulcata) jest największym żółwiem lądowym Afryki i największym żyjącym żółwiem lądowym na kontynentach. Samce są większe od samic i mogą ważyć ponad 100 kg, a prosta długość pancerza sięga 86 cm u samców i 57,8 cm u samic. Przednie nogi pokrywają duże, grube łuski. Międzynarodowa Unia Ochrony Przyrody uznaje go za gatunek zagrożony.",
+      "range": "Żyje w Sahelu, suchym pasie między Saharą na północy a sawannami dalej na południe, od Senegalu i Mauretanii na zachodzie po Sudan, Erytreę i Etiopię na wschodzie, i dociera do południowego krańca Półwyspu Arabskiego w Arabii Saudyjskiej i Jemenie. Jego zasięg ma wiele luk, a z Kamerunu prawdopodobnie już zniknął. Najsilniej związany jest z sezonowymi strumieniami, które przez część roku wysychają i które miejscowi nazywają kori, a żyje też na utrwalonych wydmach i zboczach wzgórz.",
+      "story": "Najgorętsze i najzimniejsze okresy spędza w norach o długości do 15 m, a na powierzchni jest aktywny głównie wczesnym rankiem i w porze deszczowej w sierpniu. Je głównie rośliny, czasem padlinę. Samce są silnie terytorialne, a w walce zwykle wygrywa większy. Od września do maja samice składają od 2 do 3 lęgów, a w każdym od 14 do 40 jaj; młode osiągają dojrzałość w wieku od 10 do 15 lat.",
+      "when": "W światowej ocenie z 2020 roku gatunek zagrożony, a jego liczebność spada. Zagęszczenie jego populacji należy do najniższych wśród żółwi lądowych. Ryskie zoo pisze, że według prognoz z czasu oceny populacje mogły zmniejszyć się jeszcze o 50 do 75 procent w ciągu kolejnych trzech pokoleń, czyli 90 lat.",
+      "humanRole": "Specjaliści od żółwi z Międzynarodowej Unii Ochrony Przyrody wymieniają jako przyczyny szybkiego spadku utratę siedlisk, zbieranie jaj i polowanie dla mięsa, międzynarodowy handel zwierzętami domowymi oraz zmianę klimatu, a także zauważają, że gatunkowi szkodzi wypas bydła, zwłaszcza tam, gdzie pastwiska wypala się sezonowo. Ryskie zoo przytacza ocenę, według której około 60 procent szkód przypada na niszczenie siedlisk, 25 procent na zmianę klimatu, 10 procent na zbieranie dla pożywienia i 5 procent na handel. Żółw łatwo rozmnaża się w niewoli, dlatego specjaliści widzą szansę na jego reintrodukcję, a w Senegalu takie projekty już ruszyły.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Czerwona lista gatunków zagrożonych, żółw pustynny (International Union for Conservation of Nature: African Spurred Tortoise, The IUCN Red List of Threatened Species)",
+          "url": "https://www.iucnredlist.org/species/163423/1006958"
+        },
+        {
+          "label": "Grupa specjalistów ds. żółwi lądowych i słodkowodnych Międzynarodowej Unii Ochrony Przyrody: żółw pustynny, 2020 (IUCN/SSC Tortoise and Freshwater Turtle Specialist Group: Centrochelys sulcata)",
+          "url": "https://iucn-tftsg.org/centrochelys-sulcata-110/"
+        },
+        {
+          "label": "Ryskie zoo: żółw pustynny (Riga Zoo: Āfrikas piešrupucis)",
+          "url": "https://rigazoo.lv/dzivnieki/afrikas-piesrupucis/"
+        },
+        {
+          "label": "Gdański Ogród Zoologiczny: Żółw pustynny (Gdańsk Zoo: African spurred tortoise)",
+          "url": "https://zoo.gdansk.pl/zwierzeta/zolw-pustynny/"
+        }
+      ],
+      "image": {
+        "caption": "Żółw pustynny na słomie w parku Maroparque na wyspie La Palma na Wyspach Kanaryjskich w Hiszpanii.",
+        "credit": "Zdjęcie: H. Zell, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 3.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "northern-bald-ibis": {
+      "commonName": "Ibis grzywiasty",
+      "nameSource": "https://zoo.opole.pl/eep-i-esb/",
+      "hook": "Ibis pustyń i suchych klifów, którego ostatnie duże dzikie kolonie leżą na atlantyckim wybrzeżu Maroka.",
+      "imageAlt": "Ciemny ibis z nagą czerwoną głową, długim zakrzywionym czerwonym dziobem i kryzą z długich piór na szyi stoi na piasku",
+      "what": "Ibis grzywiasty (Geronticus eremita) jest ciemnym ibisem z nagą czerwoną skórą na głowie i długim, zakrzywionym czerwonym dziobem. Tierpark Bochum podaje długość jego ciała od 60 do 75 cm i rozpiętość skrzydeł do 125 cm. W przeciwieństwie do większości ibisów żyje w suchym terenie i prawie całkowicie obywa się bez wody. Międzynarodowa Unia Ochrony Przyrody uznaje go za gatunek zagrożony.",
+      "range": "Gniazduje tylko w kilku rozproszonych koloniach w Maroku i być może na Bliskim Wschodzie. Żyje na pustyniach, półpustyniach i górskich łąkach ze skałami do gniazdowania, a pokarmu szuka tam, gdzie roślinność jest rzadka, a trawa nie wyższa niż 25 cm. Populacje przywrócone utworzono w Hiszpanii, Austrii i Niemczech.",
+      "story": "Żywi się głównie owadami, takimi jak koniki polne, świerszcze i chrząszcze oraz ich larwy, a także łapie małe gady, skorpiony, ślimaki i dżdżownice. Gniazduje w koloniach na skalnych półkach i składa jaja w marcu i kwietniu. Młode ptaki długo zostają z rodzicami i uczą się od nich tras wędrówek. Ptaki są dojrzałe w wieku 3 lat, ale zwykle zaczynają gniazdować dopiero w wieku 6 lat i żyją około 25 lat.",
+      "when": "W światowej ocenie z 2018 roku gatunek zagrożony, po tym jak od 1994 roku był uznawany za krytycznie zagrożony; ta ocena podała od 200 do 249 dorosłych ptaków. W Maroku w 1975 roku gniazdowało 198 par w 13 koloniach, a w 1998 roku zostało tylko 59 par lęgowych. Marokańska grupa ochrony ptaków, krajowy partner międzynarodowej federacji organizacji ochrony ptaków, naliczyła w 2023 roku 147 par lęgowych i 708 ptaków.",
+      "humanRole": "Kolonia w Birecik w Turcji liczyła jeszcze 530 par w 1953 roku, ale w latach od 1956 do 1959 znaleziono tam martwych ponad 600 ptaków otrutych pestycydami. Ryskie zoo wymienia jako główne dzisiejsze zagrożenia nielegalne polowania, utratę siedlisk, zanieczyszczenie pestycydami i wojnę w Syrii. W Europie projekt Waldrappteam uczy młode ptaki wyhodowane w niewoli trasy wędrówki, prowadząc je za lekkim samolotem: w 2025 roku wyruszył z 29 młodymi ptakami w swoją osiemnastą wędrówkę prowadzoną przez ludzi, a w 2024 roku jego dziko gniazdujące ptaki wychowały 71 piskląt z 25 gniazd. 16 października 2025 roku dwa ptaki projektu zostały nielegalnie zastrzelone w północnych Włoszech.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Czerwona lista gatunków zagrożonych, ibis grzywiasty (International Union for Conservation of Nature: Northern Bald Ibis, The IUCN Red List of Threatened Species)",
+          "url": "https://www.iucnredlist.org/species/22697488/130895601"
+        },
+        {
+          "label": "Ryskie zoo: ibis grzywiasty (Riga Zoo: Ziemeļu kailgalvas ibiss)",
+          "url": "https://rigazoo.lv/dzivnieki/ziemelu-kailgalvas-ibiss/"
+        },
+        {
+          "label": "Projekt Waldrappteam: rok 2025, wyzwania i obiecujące zmiany (Waldrappteam: 2025, A Year of Challenges and Encouraging Developments)",
+          "url": "https://www.waldrapp.eu/category/2025-en/"
+        },
+        {
+          "label": "Le Vert: marokańska grupa ochrony ptaków nagrodzona za ochronę ibisa grzywiastego, 28 listopada 2025 (Le GREPOM/BirdLife-Maroc primé pour son rôle clé dans la protection de l’Ibis chauve)",
+          "url": "https://levert.ma/le-grepom-birdlife-maroc-prime-pour-son-role-cle-dans-la-protection-de-libis-chauve/"
+        },
+        {
+          "label": "Tierpark + Fossilium Bochum: ibis grzywiasty (Waldrapp)",
+          "url": "https://www.tierpark-bochum.de/unsere-tiere/tiere-von-a-bis-z/details/waldrapp"
+        }
+      ],
+      "image": {
+        "caption": "Ibis grzywiasty na piaszczystym gruncie w Maroku.",
+        "credit": "Zdjęcie: Christoph Moning, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

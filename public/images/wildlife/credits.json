@@ -1187,5 +1187,26 @@
     "artist": "H. Zell / Wikimedia Commons (cropped)",
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Unio_crassus_01.jpg"
+  },
+  {
+    "slug": "african-spurred-tortoise",
+    "file": "african-spurred-tortoise.webp",
+    "artist": "H. Zell / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Centrochelys_sulcata_-_Maroparque_01.jpg"
+  },
+  {
+    "slug": "northern-bald-ibis",
+    "file": "northern-bald-ibis.webp",
+    "artist": "Christoph Moning / Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geronticus_eremita_97487821_(cropped).jpg"
+  },
+  {
+    "slug": "broadest-diver",
+    "file": "broadest-diver.webp",
+    "artist": "Ikaruga1127 / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E3%82%AA%E3%82%A6%E3%82%B5%E3%83%9E%E3%82%B2%E3%83%B3%E3%82%B4%E3%83%AD%E3%82%A6%E3%83%A2%E3%83%89%E3%82%AD%E2%99%82.jpg"
   }
 ]
