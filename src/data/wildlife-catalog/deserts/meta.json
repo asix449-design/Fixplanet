@@ -1,0 +1,413 @@
+{
+  "shelf": "deserts",
+  "cards": [
+    {
+      "slug": "arabian-oryx",
+      "scientificName": "Oryx leucoryx",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "deserts",
+      "primaryShelfOverride": {
+        "reason": "IUCN lists the Arabian oryx as Vulnerable; moved from Surviving to Deserts and drylands with the new shelf of 16 December 2026, approved by the site owner, because Under threat takes only CR and EN and the oryx lives only in desert"
+      },
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Artiodactyla"
+      },
+      "iucn": {
+        "category": "VU",
+        "scope": "global",
+        "assessmentUrl": "https://www.iucnredlist.org/species/15569/50191626"
+      },
+      "flags": {},
+      "image": {
+        "file": "arabian-oryx.jpg",
+        "kind": "photo",
+        "credit": "Saudi Press Agency / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Uruq_Bani_Ma%27arid_Reserve,_Saudi_Arabia_(2025).jpg"
+      },
+      "primarySources": [
+        {
+          "label": "IUCN Red List: Oryx leucoryx",
+          "url": "https://www.iucnredlist.org/species/15569/50191626"
+        },
+        {
+          "label": "IUCN: A grain of hope in the desert (Arabian oryx, 2011)",
+          "url": "https://iucn.org/content/a-grain-hope-desert"
+        },
+        {
+          "label": "IUCN SSC Antelope Specialist Group: Arabian oryx",
+          "url": "https://antelopesg.org/arabian-oryx/"
+        },
+        {
+          "label": "Royal Society Open Science: Oman oryx genetics (2021)",
+          "url": "https://royalsocietypublishing.org/doi/10.1098/rsos.210558"
+        }
+      ],
+      "provenance": {
+        "added": "2026-10-08",
+        "migratedFrom": "speciesMeta",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "saiga",
+      "scientificName": "Saiga tatarica",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "deserts",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Artiodactyla",
+        "family": "Bovidae"
+      },
+      "iucn": {
+        "category": "NT",
+        "scope": "global",
+        "verifiedVia": "gbif",
+        "checkedAt": "2026-10-20",
+        "assessmentUrl": "https://www.iucnredlist.org/species/19832/233712210",
+        "iucnTaxonId": "19832"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AS",
+            "EU"
+          ],
+          "countries": [
+            "KZ",
+            "RU",
+            "MN"
+          ]
+        }
+      },
+      "size": {
+        "length": {
+          "value": 1.25,
+          "unit": "m",
+          "mean": 1.25,
+          "range": [
+            1.0,
+            1.5
+          ],
+          "confidence": "range_midpoint",
+          "basis": "body length",
+          "approx": false,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "st-adw-bl",
+              "url": "https://animaldiversity.org/accounts/Saiga_tatarica/",
+              "title": "Animal Diversity Web: Saiga tatarica",
+              "use": "counted",
+              "unit": "m",
+              "range": [
+                1.0,
+                1.5
+              ]
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-10-20"
+        }
+      },
+      "image": {
+        "file": "saiga.webp",
+        "kind": "photo",
+        "credit": "Andrey Giljov / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saiga_antelope_at_the_Stepnoi_Sanctuary.jpg",
+        "width": 1200,
+        "height": 1017,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "Animal Diversity Web: Saiga tatarica",
+          "url": "https://animaldiversity.org/accounts/Saiga_tatarica/"
+        },
+        {
+          "label": "Wildlife Conservation Society: Saiga antelope reclassified from Critically Endangered to Near Threatened",
+          "url": "https://newsroom.wcs.org/News-Releases/articleType/ArticleView/articleId/21627/Unprecedented-Conservation-Triumph-Saiga-Antelope-Reclassified-From-Critically-Endangered-to-Near-Threatened-in-the-IUCN-Red-List-of-Threatened-Species.aspx"
+        }
+      ],
+      "provenance": {
+        "batch": "surviving-02",
+        "added": "2026-10-20",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "fennec-fox",
+      "scientificName": "Vulpes zerda",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "deserts",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Carnivora",
+        "family": "Canidae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-16",
+        "assessmentUrl": "https://www.iucnredlist.org/species/41588/46173447",
+        "iucnTaxonId": "41588"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AF",
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.4,
+          "unit": "m",
+          "mean": 0.4,
+          "confidence": "single_source",
+          "basis": "upper head and body length of adults, 30 to 40 cm (tail 18 to 30 cm extra)",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-vz-len",
+              "url": "https://animaldiversity.org/accounts/Vulpes_zerda/",
+              "title": "Animal Diversity Web, University of Michigan Museum of Zoology: Vulpes zerda, fennec",
+              "use": "counted",
+              "unit": "cm",
+              "value": 40,
+              "quote": "Tail length is between 18 and 30 cm, and accounts for nearly 60 percent of the 30 to 40 cm body length."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-16"
+        }
+      },
+      "image": {
+        "file": "fennec-fox.webp",
+        "kind": "photo",
+        "credit": "Drew Avery / Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fennec_Fox_Vulpes_zerda.jpg",
+        "width": 1100,
+        "height": 853,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Fennec Fox, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/41588/46173447"
+        },
+        {
+          "label": "Animal Diversity Web, University of Michigan Museum of Zoology: Vulpes zerda, fennec",
+          "url": "https://animaldiversity.org/accounts/Vulpes_zerda/"
+        }
+      ],
+      "provenance": {
+        "batch": "deserts-2026-12-16",
+        "added": "2026-12-16",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "meerkat",
+      "scientificName": "Suricata suricatta",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "deserts",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Carnivora",
+        "family": "Herpestidae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-16",
+        "assessmentUrl": "https://www.iucnredlist.org/species/41624/45209377",
+        "iucnTaxonId": "41624"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AF"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.29,
+          "unit": "m",
+          "mean": 0.29,
+          "confidence": "single_source",
+          "basis": "upper head and body length of adults, 24.5 to 29 cm (tail 19 to 24 cm extra)",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "ms483-ss-len",
+              "url": "https://archive.org/download/mammalianspecies-483/mammalianspecies-483_text.pdf",
+              "title": "Mammalian Species No. 483: Suricata suricatta (van Staaden 1994, American Society of Mammalogists)",
+              "use": "counted",
+              "unit": "mm",
+              "value": 290,
+              "quote": "head and body length, 245-290 mm; tail length, 190-240 mm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-16"
+        }
+      },
+      "image": {
+        "file": "meerkat.webp",
+        "kind": "photo",
+        "credit": "Derek Keats / Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meerkat_(or_suricate),_Suricata_suricatta,_at_Kgalagadi_Transfrontier_Park,_Northern_Cape,_South_Africa_(35199206511).jpg",
+        "width": 950,
+        "height": 534,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Meerkat, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/41624/45209377"
+        },
+        {
+          "label": "Mammalian Species No. 483: Suricata suricatta (van Staaden 1994, American Society of Mammalogists)",
+          "url": "https://archive.org/download/mammalianspecies-483/mammalianspecies-483_text.pdf"
+        },
+        {
+          "label": "South African National Biodiversity Institute: Meerkat",
+          "url": "https://www.sanbi.org/animal-of-the-week/meerkat/"
+        }
+      ],
+      "provenance": {
+        "batch": "deserts-2026-12-16",
+        "added": "2026-12-16",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "red-kangaroo",
+      "scientificName": "Osphranter rufus",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "deserts",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Diprotodontia",
+        "family": "Macropodidae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-16",
+        "assessmentUrl": "https://www.iucnredlist.org/species/40567/21953534",
+        "iucnTaxonId": "40567"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "OC"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 1.4,
+          "unit": "m",
+          "mean": 1.4,
+          "confidence": "single_source",
+          "basis": "maximum head and body length of males (females up to 1.1 m; tail up to 1 m extra)",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "am-or-len",
+              "url": "https://australian.museum/learn/animals/mammals/red-kangaroo/",
+              "title": "Australian Museum: Red Kangaroo",
+              "use": "counted",
+              "unit": "m",
+              "value": 1.4,
+              "quote": "The Red Kangaroo is a large kangaroo with a body length of up to 1.4m and tail up to 1m."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-16"
+        }
+      },
+      "image": {
+        "file": "red-kangaroo.webp",
+        "kind": "photo",
+        "credit": "PotMart186 / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_Kangaroos_at_Sturt_National_Park_NSW.jpg",
+        "width": 1200,
+        "height": 800,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Red Kangaroo, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/40567/21953534"
+        },
+        {
+          "label": "Australian Museum: Red Kangaroo",
+          "url": "https://australian.museum/learn/animals/mammals/red-kangaroo/"
+        },
+        {
+          "label": "Australian Government Department of Climate Change, Energy, the Environment and Water: Macropod quotas and harvest for commercial harvest areas, 2024",
+          "url": "https://www.dcceew.gov.au/sites/default/files/documents/kangaroo-statistics-states-2024.pdf"
+        }
+      ],
+      "provenance": {
+        "batch": "deserts-2026-12-16",
+        "added": "2026-12-16",
+        "suppliedBy": []
+      }
+    }
+  ]
+}

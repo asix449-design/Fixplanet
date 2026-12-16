@@ -1208,5 +1208,26 @@
     "artist": "Ikaruga1127 / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E3%82%AA%E3%82%A6%E3%82%B5%E3%83%9E%E3%82%B2%E3%83%B3%E3%82%B4%E3%83%AD%E3%82%A6%E3%83%A2%E3%83%89%E3%82%AD%E2%99%82.jpg"
+  },
+  {
+    "slug": "fennec-fox",
+    "file": "fennec-fox.webp",
+    "artist": "Drew Avery / Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fennec_Fox_Vulpes_zerda.jpg"
+  },
+  {
+    "slug": "meerkat",
+    "file": "meerkat.webp",
+    "artist": "Derek Keats / Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meerkat_(or_suricate),_Suricata_suricatta,_at_Kgalagadi_Transfrontier_Park,_Northern_Cape,_South_Africa_(35199206511).jpg"
+  },
+  {
+    "slug": "red-kangaroo",
+    "file": "red-kangaroo.webp",
+    "artist": "PotMart186 / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_Kangaroos_at_Sturt_National_Park_NSW.jpg"
   }
 ]

@@ -158,18 +158,6 @@
       "sources": [],
       "sourcesNote": "Starptautiskās dabas aizsardzības savienības Sarkanais saraksts (Ceratotherium simum, gandrīz apdraudēta suga); Starptautiskās dabas aizsardzības savienības paziņojums presei, 2025. gada 7. aug.; Starptautiskais degunradžu fonds; Āfrikas degunradžu speciālistu grupas priekšsēdētāja ziņojums žurnālā Pachyderm; Dienvidāfrikas bioloģiskās daudzveidības pārvaldības plāns."
     },
-    "arabian-oryx": {
-      "commonName": "Arābijas orikss",
-      "hook": "1970. gadu sākumā atzīts par izzudušu savvaļā, pēc tam atgriezts no zoodārziem; līdz Starptautiskās dabas aizsardzības savienības 2016. gada novērtējumam savvaļā atkal aptuveni 1220 (850 pieaugušie): pirmā suga, kas atgriezās no izmirušas savvaļā uz jutīgu.",
-      "imageAlt": "Arābijas orikss tuksneša krūmājā Uruk Bani Maaridas rezervātā Saūda Arābijā",
-      "what": "Balta tuksneša antilope ar gariem, gandrīz taisniem ragiem: mazākais Oryx, dzimts Arābijas pussalas tuksnešiem un stepēm.",
-      "range": "Arābijas pussalas tuksneši un stepes. Izlaišanas no 1980. gada atgrieza dzīvniekus Omānā, Saūda Arābijā, Izraēlā, AAE, Jordānijā un radniecīgās vietās.",
-      "story": "Motorizēta medniecība iztukšoja ganāmpulkus. Vairošana nebrīvē un izlaišanas no 1980. gada atgrieza dzīvniekus no zoodārziem. Joprojām apdraudēta (dzīvotne, nelikumīgas medības, mazi savvaļas kopējie): bet dokumentēta atgriešanās no savvaļā izmirušo kategorijas, ne CR bez atjaunošanas ceļa.",
-      "when": "1970. gadu sākumā atzīts par izzudušu savvaļā. Starptautiskās dabas aizsardzības savienības Antilopu speciālistu grupas faktu lapa (2016. gada novērtējums): aptuveni 1220 savvaļā (850 pieaugušie) un 6000-7000 nebrīvē. Statuss: ievainojama: pirmā suga, kas atgriezās no savvaļā izmirušo kategorijas uz ievainojamo. Starptautiskās dabas aizsardzības savienības ziņa (2011) fiksēja soli uz leju no augstākas apdraudējuma kategorijas. Royal Society Open Science (2021) aplūko Omānas reintrodukcijas ģenētiku.",
-      "humanRole": "Motorizēta medniecība iztukšoja pēdējos savvaļas ganāmpulkus. Vairošana nebrīvē un izlaišanas no 1980. gada sugu atgrieza.",
-      "sources": [],
-      "sourcesNote": "Starptautiskās dabas aizsardzības savienības Sarkanais saraksts (Oryx leucoryx, jutīga); Starptautiskās dabas aizsardzības savienības ziņa par oriksa atgriešanos (2011); Starptautiskās dabas aizsardzības savienības Antilopu speciālistu grupas faktu lapa; Royal Society Open Science, 2021."
-    },
     "iberian-lynx": {
       "commonName": "Ibērijas lūsis",
       "hook": "2002. gadā palika tikai 94 Ibērijas lūši, un tas bija visvairāk apdraudētais kaķis uz Zemes. 2025. gada skaitīšanā Spānijā un Portugālē saskaitīja 2663 lūšus.",
@@ -338,26 +326,6 @@
         {
           "label": "Smitsona institūta Nacionālais zoodārzs: Prževaļska zirgs",
           "url": "https://nationalzoo.si.edu/animals/przewalskis-horse"
-        }
-      ]
-    },
-    "saiga": {
-      "commonName": "Saiga",
-      "hook": "Stepju antilope ar lielu, mīkstu, nokarenu degunu, izglābta Kazahstānā.",
-      "imageAlt": "Saiga ar lielu nokarenu degunu stāv sausā stepes zālē",
-      "what": "Saiga (Saiga tatarica) ir neliela sauso stepju antilope ar lielu, mīkstu degunu, kas nokarājas pār muti. Ragi ir tikai tēviņiem, tie ir gaiši un gredzenoti. Starptautiskā dabas aizsardzības savienība to iekļauj kategorijā «gandrīz apdraudēta suga».",
-      "range": "Centrālāzijas sausās stepes un pustuksneši, galvenokārt Kazahstāna, mazāki ganāmpulki Kalmikijā Krievijā un Mongolijā.",
-      "story": "Saigu ganāmpulki strauji saruka, un 2005. gadā Kazahstānā bija palikušas tikai apmēram 39 000. Gandrīz divdesmit gadus Kazahstāna, kaimiņvalstis, zinātnieki un dabas aizsardzības organizācijas cīnījās pret malumedniecību, stiprināja likumu ievērošanu un veidoja lielas jaunas aizsargājamās teritorijas, un ganāmpulki tur pieauga līdz vairāk nekā 1,9 miljoniem.",
-      "when": "Gandrīz apdraudēta kopš 2023. gada decembra, kad to pārcēla no kritiski apdraudēto sugu kategorijas.",
-      "humanRole": "To joprojām apdraud malumedniecība, nelegāla tirdzniecība, slimības, klimata pārmaiņas un jauni ceļi, dzelzceļi un žogi.",
-      "sources": [
-        {
-          "label": "Mičiganas Universitātes vietne Animal Diversity Web: Saiga",
-          "url": "https://animaldiversity.org/accounts/Saiga_tatarica/"
-        },
-        {
-          "label": "Savvaļas dzīvnieku aizsardzības biedrība: saigu pārceļ no kritiski apdraudētajām uz gandrīz apdraudētajām sugām",
-          "url": "https://newsroom.wcs.org/News-Releases/articleType/ArticleView/articleId/21627/Unprecedented-Conservation-Triumph-Saiga-Antelope-Reclassified-From-Critically-Endangered-to-Near-Threatened-in-the-IUCN-Red-List-of-Threatened-Species.aspx"
         }
       ]
     },

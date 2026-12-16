@@ -144,10 +144,10 @@ const en = {
   wildlifePage: {
     metaTitle: 'Wildlife: Fix Planet',
     metaDescription:
-      'An encyclopedia of animal populations: species still here, species under threat, species already gone, insects, domesticates, and birds, plus a page on our own species.',
+      'An encyclopedia of animal populations: species still here, species under threat, species already gone, insects, domesticates, birds, and animals of deserts and drylands, plus a page on our own species.',
     eyebrow: 'Encyclopedia',
     title: 'Wildlife',
-    lead: 'Living and lost animals: species still here, species under threat, species already gone, insects, the animals people keep, and birds, plus a page on our own species.',
+    lead: 'Living and lost animals: species still here, species under threat, species already gone, insects, the animals people keep, birds, and animals of deserts and drylands, plus a page on our own species.',
     heroEyebrow: 'Our species',
     appearedLabel: 'Appeared',
     appeared:
@@ -172,6 +172,7 @@ const en = {
     insects: 'Insects',
     domesticates: 'Domesticates',
     birds: 'Birds',
+    deserts: 'Deserts and drylands',
     journeyCta: 'Migration · Humans →',
     journeyNote:
       'The journey: routes, dates, and drivers: is told under Migration. This shelf keeps the species frame: origin, numbers, and what vanished after first arrival.',
@@ -185,6 +186,8 @@ const en = {
       domesticates: 'Animals people keep: livestock, companions, and working species.',
       birds:
         'Living birds of coasts, skies and recovery programmes, from condors and cranes to penguins, puffins and albatrosses.',
+      deserts:
+        'Animals of deserts and drylands, from the Sahara and Arabia to the Kalahari, the Asian steppes and inland Australia.',
     },
     survivingLead:
       'Still here, with ranges or numbers that shifted after people spread: hunting, farms, later recovery, or a boom. The dates differ by continent.',
@@ -198,6 +201,8 @@ const en = {
       'Animals people keep: livestock, companions, and working species. The Food and Agriculture Organization of the United Nations tracks breeds worldwide in its Domestic Animal Diversity Information System. Also here: the goat, kept for meat, milk, hides and hair; the cat, kept as a companion and to control pests; the donkey, which carries loads and people; the duck, raised for meat, eggs and feathers; and the rabbit, raised for meat, fur and wool.',
     birdsLead:
       'Six living birds and what has happened to their numbers: the California condor and the whooping crane of North America, the Atlantic puffin of the cold North Atlantic, the African penguin of the coasts of southern Africa, the wandering albatross of the Southern Ocean and Spix’s macaw of Brazil.',
+    desertsLead:
+      'Animals of deserts and the dry lands around them: the Arabian oryx of the Arabian Peninsula, the fennec fox of the Sahara, the saiga of the steppes and semi-deserts of Central Asia, the meerkat of southern Africa and the red kangaroo of inland Australia. The United Nations Convention to Combat Desertification reports that drylands have grown in recent decades and now cover a large share of all land on Earth outside Antarctica.',
     birdsHeadings: {
       what: 'What it is',
       range: 'Range',
@@ -207,6 +212,8 @@ const en = {
     },
     dadisSource:
       'Food and Agriculture Organization of the United Nations: Domestic Animal Diversity Information System',
+    desertsSource:
+      'United Nations Convention to Combat Desertification: three-quarters of Earth’s land became permanently drier in the last three decades (2024)',
     mapTitle: 'Where we went, and when',
     mapAria: 'World map of Homo sapiens dispersal with dated arrival steps',
     mapLead:
@@ -262,6 +269,7 @@ const en = {
       insects: 'Insects',
       domesticates: 'Domesticates',
       birds: 'Birds',
+      deserts: 'Deserts and drylands',
     },
   },
   about: {
@@ -471,10 +479,10 @@ const ru: typeof en = {
   wildlifePage: {
     metaTitle: 'Природа: Fix Planet',
     metaDescription:
-      'Энциклопедия популяций животных: виды, которые ещё здесь, виды под угрозой, виды, которых уже нет, насекомые, доместикаты и птицы, а также страница о нашем собственном виде.',
+      'Энциклопедия популяций животных: виды, которые ещё здесь, виды под угрозой, виды, которых уже нет, насекомые, доместикаты, птицы и животные пустынь и засушливых земель, а также страница о нашем собственном виде.',
     eyebrow: 'Энциклопедия',
     title: 'Природа',
-    lead: 'Живые и исчезнувшие животные: виды, которые ещё здесь, виды под угрозой, виды, которых уже нет, насекомые, животные, которых держат люди, и птицы, а также страница о нашем собственном виде.',
+    lead: 'Живые и исчезнувшие животные: виды, которые ещё здесь, виды под угрозой, виды, которых уже нет, насекомые, животные, которых держат люди, птицы и животные пустынь и засушливых земель, а также страница о нашем собственном виде.',
     heroEyebrow: 'Наш вид',
     appearedLabel: 'Появился',
     appeared:
@@ -499,6 +507,7 @@ const ru: typeof en = {
     insects: 'Насекомые',
     domesticates: 'Доместикаты',
     birds: 'Птицы',
+    deserts: 'Пустыни и засушливые земли',
     journeyCta: 'Миграция людей',
     journeyNote:
       'Путь: маршруты, даты и причины: рассказан в разделе «Миграция». Эта полка остаётся рамкой вида: происхождение, численность и то, что исчезло после первого прихода.',
@@ -512,6 +521,8 @@ const ru: typeof en = {
       domesticates: 'Животные, которых держат люди: скот, компаньоны и рабочие виды.',
       birds:
         'Живые птицы побережий, неба и программ восстановления: от кондоров и журавлей до пингвинов, тупиков и альбатросов.',
+      deserts:
+        'Животные пустынь и засушливых земель: от Сахары и Аравии до Калахари, азиатских степей и внутренних районов Австралии.',
     },
     survivingLead:
       'Всё ещё здесь, с ареалом или численностью, которые сдвинулись после расселения людей: охота, пашня, позднее восстановление или вспышка. Даты на континентах разные.',
@@ -525,6 +536,8 @@ const ru: typeof en = {
       'Животные, которых держат люди: скот, компаньоны и рабочие виды. Продовольственная и сельскохозяйственная организация ООН ведёт учёт пород по всему миру в информационной системе по разнообразию домашних животных. Здесь также: коза, которую держат ради мяса, молока, шкур и шерсти; кошка, домашний компаньон и защита от вредителей; осёл, который перевозит грузы и людей; утка, которую разводят ради мяса, яиц и пера; и кролик, которого разводят ради мяса, меха и шерсти.',
     birdsLead:
       'Шесть живых птиц и то, что происходит с их численностью: калифорнийский кондор и американский журавль Северной Америки, атлантический тупик холодной северной Атлантики, африканский пингвин побережий юга Африки, странствующий альбатрос Южного океана и голубой ара Спикса из Бразилии.',
+    desertsLead:
+      'Животные пустынь и окружающих их засушливых земель: аравийский орикс Аравийского полуострова, фенек Сахары, сайга степей и полупустынь Центральной Азии, сурикат юга Африки и большой рыжий кенгуру внутренних районов Австралии. Конвенция Организации Объединённых Наций по борьбе с опустыниванием сообщает, что за последние десятилетия засушливые земли расширились и теперь занимают значительную долю всей суши Земли за пределами Антарктиды.',
     birdsHeadings: {
       what: 'Что это',
       range: 'Ареал',
@@ -534,6 +547,8 @@ const ru: typeof en = {
     },
     dadisSource:
       'Продовольственная и сельскохозяйственная организация ООН: информационная система по разнообразию домашних животных',
+    desertsSource:
+      'Конвенция Организации Объединённых Наций по борьбе с опустыниванием: за последние три десятилетия три четверти суши Земли стали постоянно суше (2024)',
     mapTitle: 'Куда мы ушли и когда',
     mapAria: 'Карта расселения Homo sapiens с датированными шагами',
     mapLead:
@@ -589,6 +604,7 @@ const ru: typeof en = {
       insects: 'Насекомые',
       domesticates: 'Доместикаты',
       birds: 'Птицы',
+      deserts: 'Пустыни и засушливые земли',
     },
   },
   about: {
@@ -801,10 +817,10 @@ const pl: typeof en = {
   wildlifePage: {
     metaTitle: 'Przyroda: Fix Planet',
     metaDescription:
-      'Encyklopedia populacji zwierząt: gatunki, które wciąż tu są, gatunki zagrożone, gatunki, których już nie ma, owady, zwierzęta udomowione i ptaki, a także strona o naszym własnym gatunku.',
+      'Encyklopedia populacji zwierząt: gatunki, które wciąż tu są, gatunki zagrożone, gatunki, których już nie ma, owady, zwierzęta udomowione, ptaki i zwierzęta pustyń i obszarów suchych, a także strona o naszym własnym gatunku.',
     eyebrow: 'Encyklopedia',
     title: 'Przyroda',
-    lead: 'Żywe i utracone zwierzęta: gatunki, które wciąż tu są, gatunki zagrożone, gatunki, których już nie ma, owady, zwierzęta trzymane przez ludzi i ptaki, a także strona o naszym własnym gatunku.',
+    lead: 'Żywe i utracone zwierzęta: gatunki, które wciąż tu są, gatunki zagrożone, gatunki, których już nie ma, owady, zwierzęta trzymane przez ludzi, ptaki i zwierzęta pustyń i obszarów suchych, a także strona o naszym własnym gatunku.',
     heroEyebrow: 'Nasz gatunek',
     appearedLabel: 'Pojawił się',
     appeared:
@@ -829,6 +845,7 @@ const pl: typeof en = {
     insects: 'Owady',
     domesticates: 'Udomowione',
     birds: 'Ptaki',
+    deserts: 'Pustynie i obszary suche',
     journeyCta: 'Migracja ludzi',
     journeyNote:
       'Droga: trasy, daty i przyczyny: jest w dziale Migracja. Ta półka zostaje ramą gatunku: pochodzenie, liczebność i to, co zniknęło po pierwszym przybyciu.',
@@ -842,6 +859,8 @@ const pl: typeof en = {
       domesticates: 'Zwierzęta, które trzymają ludzie: inwentarz, towarzysze i gatunki użytkowe.',
       birds:
         'Żywe ptaki wybrzeży, nieba i programów odbudowy: od kondorów i żurawi po pingwiny, maskonury i albatrosy.',
+      deserts:
+        'Zwierzęta pustyń i obszarów suchych: od Sahary i Arabii po Kalahari, azjatyckie stepy i wnętrze Australii.',
     },
     survivingLead:
       'Wciąż tu są, z zasięgiem lub liczebnością, które przesunęły się po rozprzestrzenieniu ludzi: polowania, uprawa, późniejsza odbudowa albo wzrost. Daty różnią się kontynentami.',
@@ -855,6 +874,8 @@ const pl: typeof en = {
       'Zwierzęta, które trzymają ludzie: inwentarz, towarzysze i gatunki użytkowe. Organizacja Narodów Zjednoczonych do spraw Wyżywienia i Rolnictwa śledzi rasy na świecie w Systemie Informacji o Różnorodności Zwierząt Domowych. Znajdziesz tu także kozę, hodowaną dla mięsa, mleka, skór i włosia; kota, domowego towarzysza i obrońcę przed szkodnikami; osła, który nosi ładunki i ludzi; kaczkę, hodowaną dla mięsa, jaj i pierza; oraz królika, hodowanego dla mięsa, futra i wełny.',
     birdsLead:
       'Sześć żywych ptaków i to, co dzieje się z ich liczebnością: kondor kalifornijski i żuraw krzykliwy z Ameryki Północnej, maskonur zwyczajny z zimnego północnego Atlantyku, pingwin przylądkowy z wybrzeży południa Afryki, albatros wędrowny z Oceanu Południowego i ara Spixa z Brazylii.',
+    desertsLead:
+      'Zwierzęta pustyń i otaczających je obszarów suchych: oryks arabski z Półwyspu Arabskiego, fenek z Sahary, suhak stepowy ze stepów i półpustyń Azji Środkowej, surykatka z południa Afryki i kangur rudy z wnętrza Australii. Konwencja Narodów Zjednoczonych w sprawie zwalczania pustynnienia podaje, że obszary suche w ostatnich dziesięcioleciach się powiększyły i zajmują dziś znaczną część lądów Ziemi poza Antarktydą.',
     birdsHeadings: {
       what: 'Czym to jest',
       range: 'Zasięg',
@@ -864,6 +885,8 @@ const pl: typeof en = {
     },
     dadisSource:
       'Organizacja Narodów Zjednoczonych do spraw Wyżywienia i Rolnictwa: System Informacji o Różnorodności Zwierząt Domowych',
+    desertsSource:
+      'Konwencja Narodów Zjednoczonych w sprawie zwalczania pustynnienia: trzy czwarte lądów Ziemi w ciągu ostatnich trzech dekad stało się trwale suchsze (2024)',
     mapTitle: 'Dokąd poszliśmy i kiedy',
     mapAria: 'Mapa świata rozprzestrzeniania Homo sapiens z datowanymi krokami',
     mapLead:
@@ -919,6 +942,7 @@ const pl: typeof en = {
       insects: 'Owady',
       domesticates: 'Udomowione',
       birds: 'Ptaki',
+      deserts: 'Pustynie i obszary suche',
     },
   },
   about: {
@@ -1131,10 +1155,10 @@ const lv: typeof en = {
   wildlifePage: {
     metaTitle: 'Savvaļa: Fix Planet',
     metaDescription:
-      'Enciklopēdija par dzīvnieku populācijām: sugas, kas joprojām ir šeit, apdraudētas sugas, sugas, kuru vairs nav, kukaiņi, pieradinātie dzīvnieki un putni, kā arī lapa par mūsu pašu sugu.',
+      'Enciklopēdija par dzīvnieku populācijām: sugas, kas joprojām ir šeit, apdraudētas sugas, sugas, kuru vairs nav, kukaiņi, pieradinātie dzīvnieki, putni un tuksnešu un sauso apgabalu dzīvnieki, kā arī lapa par mūsu pašu sugu.',
     eyebrow: 'Enciklopēdija',
     title: 'Savvaļa',
-    lead: 'Dzīvie un zudušie dzīvnieki: sugas, kas joprojām ir šeit, apdraudētas sugas, sugas, kuru vairs nav, kukaiņi, dzīvnieki, ko tur cilvēki, un putni, kā arī lapa par mūsu pašu sugu.',
+    lead: 'Dzīvie un zudušie dzīvnieki: sugas, kas joprojām ir šeit, apdraudētas sugas, sugas, kuru vairs nav, kukaiņi, dzīvnieki, ko tur cilvēki, putni un tuksnešu un sauso apgabalu dzīvnieki, kā arī lapa par mūsu pašu sugu.',
     heroEyebrow: 'Mūsu suga',
     appearedLabel: 'Parādījās',
     appeared:
@@ -1159,6 +1183,7 @@ const lv: typeof en = {
     insects: 'Kukaiņi',
     domesticates: 'Pieradinātie',
     birds: 'Putni',
+    deserts: 'Tuksneši un sausie apgabali',
     journeyCta: 'Cilvēku migrācija',
     journeyNote:
       'Ceļš: maršruti, datumi un iemesli: ir sadaļā Migrācija. Šis plaukts paliek sugas rāmis: izcelsme, skaits un tas, kas izzuda pēc pirmās ierašanās.',
@@ -1172,6 +1197,8 @@ const lv: typeof en = {
       domesticates: 'Dzīvnieki, ko tur cilvēki: mājlopi, pavadoņi un darba sugas.',
       birds:
         'Dzīvie piekrastes, debesu un atjaunošanas programmu putni: no kondoriem un dzērvēm līdz pingvīniem, luņiem un albatrosiem.',
+      deserts:
+        'Tuksnešu un sauso apgabalu dzīvnieki: no Sahāras un Arābijas līdz Kalahari, Āzijas stepēm un Austrālijas iekšzemei.',
     },
     survivingLead:
       'Joprojām šeit, ar areālu vai skaitu, kas pārbīdījās pēc cilvēku izplatīšanās: medības, tīrumi, vēlāka atjaunošanās vai uzplaukums. Datumi pa kontinentiem atšķiras.',
@@ -1185,6 +1212,8 @@ const lv: typeof en = {
       'Dzīvnieki, ko tur cilvēki: mājlopi, pavadoņi un darba sugas. Apvienoto Nāciju Organizācijas Pārtikas un lauksaimniecības organizācija uzskaita šķirnes pasaulē Mājas dzīvnieku daudzveidības informācijas sistēmā. Šeit arī kaza, ko tur gaļai, pienam, ādām un vilnai; kaķis, mājas pavadonis un kaitēkļu apkarotājs; ēzelis, kas nes kravas un cilvēkus; pīle, ko audzē gaļai, olām un spalvām; un trusis, ko audzē gaļai, kažokādām un vilnai.',
     birdsLead:
       'Seši dzīvi putni un tas, kas notiek ar to skaitu: Kalifornijas kondors un amerikāņu dzērve Ziemeļamerikā, Atlantijas lunis aukstajā Atlantijas okeāna ziemeļu daļā, Āfrikas pingvīns Āfrikas dienvidu piekrastē, klejojošais albatross Dienvidu okeānā un Spiksa ara Brazīlijā.',
+    desertsLead:
+      'Tuksnešu un tiem apkārt esošo sauso apgabalu dzīvnieki: Arābijas orikss Arābijas pussalā, feneklapsa Sahārā, saiga Centrālāzijas stepēs un pustuksnešos, surikats Āfrikas dienvidos un rudais ķengurs Austrālijas iekšzemē. Apvienoto Nāciju Organizācijas Konvencija par cīņu pret pārtuksnešošanos ziņo, ka pēdējās desmitgadēs sausie apgabali ir paplašinājušies un tagad aizņem ievērojamu daļu no visas Zemes sauszemes ārpus Antarktīdas.',
     birdsHeadings: {
       what: 'Kas tas ir',
       range: 'Izplatība',
@@ -1194,6 +1223,8 @@ const lv: typeof en = {
     },
     dadisSource:
       'Apvienoto Nāciju Organizācijas Pārtikas un lauksaimniecības organizācija: Mājas dzīvnieku daudzveidības informācijas sistēma',
+    desertsSource:
+      'Apvienoto Nāciju Organizācijas Konvencija par cīņu pret pārtuksnešošanos: pēdējās trīs desmitgadēs trīs ceturtdaļas Zemes sauszemes kļuvušas pastāvīgi sausākas (2024)',
     mapTitle: 'Kur gājām un kad',
     mapAria: 'Homo sapiens izplatības pasaules karte ar datētiem soļiem',
     mapLead:
@@ -1249,6 +1280,7 @@ const lv: typeof en = {
       insects: 'Kukaiņi',
       domesticates: 'Pieradinātie',
       birds: 'Putni',
+      deserts: 'Tuksneši un sausie apgabali',
     },
   },
   about: {

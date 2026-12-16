@@ -1,0 +1,163 @@
+{
+  "locale": "lv",
+  "shelf": "deserts",
+  "cards": {
+    "arabian-oryx": {
+      "commonName": "Arābijas orikss",
+      "hook": "1970. gadu sākumā atzīts par izzudušu savvaļā, pēc tam atgriezts no zoodārziem; līdz Starptautiskās dabas aizsardzības savienības 2016. gada novērtējumam savvaļā atkal aptuveni 1220 (850 pieaugušie): pirmā suga, kas atgriezās no izmirušas savvaļā uz jutīgu.",
+      "imageAlt": "Arābijas orikss tuksneša krūmājā Uruk Bani Maaridas rezervātā Saūda Arābijā",
+      "what": "Balta tuksneša antilope ar gariem, gandrīz taisniem ragiem: mazākais Oryx, dzimts Arābijas pussalas tuksnešiem un stepēm.",
+      "range": "Arābijas pussalas tuksneši un stepes. Izlaišanas no 1980. gada atgrieza dzīvniekus Omānā, Saūda Arābijā, Izraēlā, AAE, Jordānijā un radniecīgās vietās.",
+      "story": "Motorizēta medniecība iztukšoja ganāmpulkus. Vairošana nebrīvē un izlaišanas no 1980. gada atgrieza dzīvniekus no zoodārziem. Joprojām apdraudēta (dzīvotne, nelikumīgas medības, mazi savvaļas kopējie): bet dokumentēta atgriešanās no savvaļā izmirušo kategorijas, ne CR bez atjaunošanas ceļa.",
+      "when": "1970. gadu sākumā atzīts par izzudušu savvaļā. Starptautiskās dabas aizsardzības savienības Antilopu speciālistu grupas faktu lapa (2016. gada novērtējums): aptuveni 1220 savvaļā (850 pieaugušie) un 6000-7000 nebrīvē. Statuss: ievainojama: pirmā suga, kas atgriezās no savvaļā izmirušo kategorijas uz ievainojamo. Starptautiskās dabas aizsardzības savienības ziņa (2011) fiksēja soli uz leju no augstākas apdraudējuma kategorijas. Royal Society Open Science (2021) aplūko Omānas reintrodukcijas ģenētiku.",
+      "humanRole": "Motorizēta medniecība iztukšoja pēdējos savvaļas ganāmpulkus. Vairošana nebrīvē un izlaišanas no 1980. gada sugu atgrieza.",
+      "sources": [],
+      "sourcesNote": "Starptautiskās dabas aizsardzības savienības Sarkanais saraksts (Oryx leucoryx, jutīga); Starptautiskās dabas aizsardzības savienības ziņa par oriksa atgriešanos (2011); Starptautiskās dabas aizsardzības savienības Antilopu speciālistu grupas faktu lapa; Royal Society Open Science, 2021."
+    },
+    "saiga": {
+      "commonName": "Saiga",
+      "hook": "Stepju antilope ar lielu, mīkstu, nokarenu degunu, izglābta Kazahstānā.",
+      "imageAlt": "Saiga ar lielu nokarenu degunu stāv sausā stepes zālē",
+      "what": "Saiga (Saiga tatarica) ir neliela sauso stepju antilope ar lielu, mīkstu degunu, kas nokarājas pār muti. Ragi ir tikai tēviņiem, tie ir gaiši un gredzenoti. Starptautiskā dabas aizsardzības savienība to iekļauj kategorijā «gandrīz apdraudēta suga».",
+      "range": "Centrālāzijas sausās stepes un pustuksneši, galvenokārt Kazahstāna, mazāki ganāmpulki Kalmikijā Krievijā un Mongolijā.",
+      "story": "Saigu ganāmpulki strauji saruka, un 2005. gadā Kazahstānā bija palikušas tikai apmēram 39 000. Gandrīz divdesmit gadus Kazahstāna, kaimiņvalstis, zinātnieki un dabas aizsardzības organizācijas cīnījās pret malumedniecību, stiprināja likumu ievērošanu un veidoja lielas jaunas aizsargājamās teritorijas, un ganāmpulki tur pieauga līdz vairāk nekā 1,9 miljoniem.",
+      "when": "Gandrīz apdraudēta kopš 2023. gada decembra, kad to pārcēla no kritiski apdraudēto sugu kategorijas.",
+      "humanRole": "To joprojām apdraud malumedniecība, nelegāla tirdzniecība, slimības, klimata pārmaiņas un jauni ceļi, dzelzceļi un žogi.",
+      "sources": [
+        {
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: Saiga",
+          "url": "https://animaldiversity.org/accounts/Saiga_tatarica/"
+        },
+        {
+          "label": "Savvaļas dzīvnieku aizsardzības biedrība: saigu pārceļ no kritiski apdraudētajām uz gandrīz apdraudētajām sugām",
+          "url": "https://newsroom.wcs.org/News-Releases/articleType/ArticleView/articleId/21627/Unprecedented-Conservation-Triumph-Saiga-Antelope-Reclassified-From-Critically-Endangered-to-Near-Threatened-in-the-IUCN-Red-List-of-Threatened-Species.aspx"
+        }
+      ]
+    },
+    "fennec-fox": {
+      "commonName": "Feneklapsa",
+      "nameSource": "https://rigazoo.lv/dzivnieki/feneklapsa/",
+      "hook": "Mazākā suņu dzimtas suga, Sahāras lapsa ar apmēram 15 cm garām ausīm, kas var dzīvot bez dzeramā ūdens.",
+      "imageAlt": "Maza, gaiši smilškrāsas lapsa ar milzīgām smailām ausīm un kuplu asti ar melnu galu stāv uz tumšas grants pie klints",
+      "what": "Feneklapsa (Vulpes zerda) ir mazākā suņu dzimtas suga. Pieauguši dzīvnieki sver no 0,8 kg mātītēm līdz 1,5 kg tēviņiem, ķermeņa garums ir no 30 līdz 40 cm, astes garums no 18 līdz 30 cm. Apmēram 15 cm garās ausis palīdz sadzirdēt medījumu un atdot lieko siltumu. Starptautiskā dabas aizsardzības savienība to vērtē kā vismazāk apdraudētu sugu.",
+      "range": "Tā dzīvo Ziemeļāfrikas smilšainajos tuksnešos un pustuksnešos no Rietumsahāras un Mauritānijas līdz Sinaja ziemeļiem, un dienvidos var sasniegt apmēram 14. ziemeļu platuma grādu. Vislabāk tai der stabilas smilšu kāpas, un tā dzīvo pat visattālākajās smilšu jūrās, kur bieži ir vienīgā suņu dzimtas suga. Areāla ziemeļu malā gadā nolīst mazāk par 100 mm nokrišņu, bet dienvidu malā, Sahelā, līdz 300 mm.",
+      "story": "Feneklapsa ir aktīva naktī, bet dienu pavada smiltīs izraktās alās, bieži zem augiem. Tā ēd sīkus grauzējus, ķirzakas, putnus, olas un kukaiņus, kā arī augļus, lapas un saknes, kas dod tai gandrīz visu vajadzīgo ūdeni, tāpēc tā var iztikt bez dzeršanas. Ģimenes grupas līdz 10 dzīvniekiem dala kopīgu teritoriju, un savvaļā feneklapsa dzīvo līdz 10 gadiem.",
+      "when": "Pasaules 2015. gada novērtējumā vismazāk apdraudēta suga ar stabilu skaitu. Novērtējuma autori norāda, ka to vajag atjaunināt. Feneklapsa ir aizsargāta ar likumu Marokā, Alžīrijā, Tunisijā un Ēģiptē un iekļauta Konvencijas par starptautisko tirdzniecību ar apdraudētajām savvaļas dzīvnieku un augu sugām otrajā pielikumā.",
+      "humanRole": "Marokā un Tunisijā jaunas lapsas ķer pārdošanai tūristiem un fotografēšanai, bet pieaugušas dažreiz nomedī kažokādas dēļ. Jauni ceļi, apmetnes, seismiskā izpēte un naftas atradnes sasniedz agrāk nomaļas Sahāras daļas un rada risku iet bojā uz ceļiem, bet ap jaunām pastāvīgām apmetnēm Marokas dienvidos feneklapsas ir izzudušas. Suga dzīvo vairākos nacionālajos parkos Marokā, Alžīrijā, Tunisijā un Mauritānijā.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: Apdraudēto sugu Sarkanais saraksts, feneklapsa (International Union for Conservation of Nature: Fennec Fox, The IUCN Red List of Threatened Species)",
+          "url": "https://www.iucnredlist.org/species/41588/46173447"
+        },
+        {
+          "label": "Dzīvnieku daudzveidības tīmeklis, Mičiganas Universitātes Zooloģijas muzejs: feneklapsa (Animal Diversity Web: Vulpes zerda)",
+          "url": "https://animaldiversity.org/accounts/Vulpes_zerda/"
+        },
+        {
+          "label": "Vroclavas zoodārzs: feneklapsa (Wrocław Zoo: Fenek)",
+          "url": "https://zoo.wroclaw.pl/zwierzeta/fenek/"
+        },
+        {
+          "label": "Rīgas zoodārzs: Feneklapsa",
+          "url": "https://rigazoo.lv/dzivnieki/feneklapsa/"
+        },
+        {
+          "label": "Novosibirskas zoodārzs: feneklapsa",
+          "url": "https://zoonovosib.ru/animals/mammalia/carnivora/canidae/vulpes-zerda/"
+        }
+      ],
+      "image": {
+        "caption": "Feneklapsa zoodārza aplokā.",
+        "credit": "Foto: Drew Avery, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce 2.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "meerkat": {
+      "commonName": "Surikats",
+      "nameSource": "https://rigazoo.lv/dzivnieki/surikats/",
+      "hook": "Mazs mangusts no Āfrikas sausajiem dienvidrietumiem, kas dzīvo bariem un izliek sargu, kamēr pārējie rok barību.",
+      "imageAlt": "Vairāki slaidi pelēkbrūni surikati stāv vertikāli uz pakaļkājām uz smilšaina pauguriņa starp sausu zāli un krūmiem",
+      "what": "Surikats (Suricata suricatta) ir mazs mangustu dzimtas dzīvnieks. Pieaugušo galvas un ķermeņa garums ir no 24,5 līdz 29 cm, astes garums no 19 līdz 24 cm; tēviņi vidēji sver 731 g, mātītes 720 g. Tam ir slaids ķermenis, smails purns, tumši loki ap acīm un spēcīgi, izliekti nagi uz priekškājām rakšanai. Starptautiskā dabas aizsardzības savienība to vērtē kā vismazāk apdraudētu sugu.",
+      "range": "Tas dzīvo Āfrikas dienvidu daļas rietumos: Namībijas rietumos un dienvidos, Botsvānas dienvidrietumos un Dienvidāfrikas Republikas ziemeļos un rietumos, bet Angolas tālākajos dienvidrietumos sastopams tikai malā. Tam vajadzīgi sausi, atklāti apvidi ar īsu zāli un retiem krūmiem; īstā tuksnesī, mežos un kalnos tā nav. Tā alās dažkārt dzīvo arī Āfrikas zemes vāveres un dzeltenie mangusti.",
+      "story": "Surikati dzīvo bariem no divām vai trim ģimenēm, kur katra ir pieaugušo pāris ar mazuļiem, un ir naidīgi pret citiem bariem. Tie ir aktīvi dienā, iznāk tikai tad, kad rīta saule ir sasildījusi zemi, un aukstās vai mākoņainās dienās paliek alās. Kamēr bars rok barību, viens dzīvnieks vēro no akmens vai celma un dod atšķirīgus trauksmes signālus plēsīgajiem putniem un sauszemes plēsējiem. Lielāko barības daļu veido kukaiņi, bet bezūdens apvidos surikati iegūst ūdeni, grauzdami savvaļas melones un izrakdami saknes.",
+      "when": "Pasaules 2015. gada novērtējumā vismazāk apdraudēta suga ar stabilu skaitu. Tā ir plaši izplatīta un dzīvo vairākās lielās, labi pārvaldītās aizsargājamās teritorijās, tostarp Kgalagadi pārrobežu parkā uz Dienvidāfrikas Republikas un Botsvānas robežas.",
+      "humanRole": "Novērtējuma autori nopietnus draudus nekonstatēja un norāda, ka cilvēki šo sugu neizmanto. Tuberkuloze savvaļas surikatiem var būt bieža, taču nav pierādījumu, ka tās dēļ tos vajātu lauksaimniecības apvidos vai ka nelielā surikatu tirdzniecība mājdzīvnieku vajadzībām būtu ietekmējusi savvaļas populācijas. Dienvidāfrikas Nacionālais bioloģiskās daudzveidības institūts norāda, ka filmas un televīzija surikatus padarījušas slavenus skatītāju vidū visā pasaulē.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: Apdraudēto sugu Sarkanais saraksts, surikats (International Union for Conservation of Nature: Meerkat, The IUCN Red List of Threatened Species)",
+          "url": "https://www.iucnredlist.org/species/41624/45209377"
+        },
+        {
+          "label": "Zīdītāju sugas, 483. numurs: surikats, Amerikas Teriologu biedrība, 1994 (Mammalian Species No. 483: Suricata suricatta)",
+          "url": "https://archive.org/download/mammalianspecies-483/mammalianspecies-483_text.pdf"
+        },
+        {
+          "label": "Dienvidāfrikas Nacionālais bioloģiskās daudzveidības institūts: surikats (South African National Biodiversity Institute: Meerkat)",
+          "url": "https://www.sanbi.org/animal-of-the-week/meerkat/"
+        },
+        {
+          "label": "Rīgas zoodārzs: Surikats",
+          "url": "https://rigazoo.lv/dzivnieki/surikats/"
+        },
+        {
+          "label": "Maskavas zoodārzs: surikati",
+          "url": "https://zoo.mos.ru/surikat/"
+        },
+        {
+          "label": "Toruņas zoodārzs: surikats (Toruń Zoo: Surykatka)",
+          "url": "https://www.zoo.torun.pl/surykatka-suricata-suricatta"
+        }
+      ],
+      "image": {
+        "caption": "Surikati stāv vertikāli pie savas alas Kgalagadi pārrobežu parkā, Ziemeļkapas provincē, Dienvidāfrikas Republikā.",
+        "credit": "Foto: Derek Keats, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce 2.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "red-kangaroo": {
+      "commonName": "Rudais ķengurs",
+      "nameSource": "https://rigazoo.lv/dzivnieki/rudais-kengurs/",
+      "hook": "Lielākais mūsdienu somainis, Austrālijas sausās iekšzemes zālēdājs, kas lietum līdzi var pārvietoties vairāk nekā 200 km.",
+      "imageAlt": "Garš sarkanbrūns ķengurs un mazāks jaunulis stāv vertikāli starp zemiem sausiem krūmiem uz sarkanīgas zemes",
+      "what": "Rudais ķengurs (Osphranter rufus) ir lielākais mūsdienu somainis. Tēviņu ķermeņa garums sasniedz 1,4 m, mātīšu 1,1 m, astes garums līdz 1 m; tēviņi sver līdz 92 kg, mātītes līdz 39 kg. Tēviņi parasti ir oranžsarkani, mātītes zilganpelēkas, un abiem dzimumiem uz vaigiem ir melni un balti plankumi. Starptautiskā dabas aizsardzības savienība to vērtē kā vismazāk apdraudētu sugu.",
+      "range": "Tas dzīvo tikai Austrālijā, visos kontinenta sausajos un pussausajos apgabalos. Tas dod priekšroku atklātiem līdzenumiem ar retiem kokiem un sastopams zālājos, krūmājos, tuksnešos un retos mežos.",
+      "story": "Tas ganās galvenokārt ar graudzālēm, bet ēd arī lakstaugus un krūmu lapas, kas dod tam lielāko daļu vajadzīgā ūdens. Tā skaits seko zaļajiem augiem: sausuma laikā tas krītas un pēc lietiem atjaunojas, un ķenguri var pārvietoties vairāk nekā 200 km uz vietām, kur lijis lietus. Pēc apmēram 33 dienas ilgas grūsnības mazulis piedzimst želejkonfektes lielumā; somu tas pamet pavisam apmēram 235 dienu vecumā un zīž pienu līdz apmēram 12 mēnešu vecumam. Mātīte var aizkavēt nākamā mazuļa dzimšanu, līdz iepriekšējais ir pametis somu.",
+      "when": "Pasaules novērtējumā, kas publicēts 2016. gadā, vismazāk apdraudēta suga ar stabilu skaitu. Pēc 2023. gada uzskaites apsekotajos komerciālās ieguves apgabalos Jaunajā Dienvidvelsā, Kvīnslendā, Dienvidaustrālijā un Rietumaustrālijā dzīvoja gandrīz 12 miljoni rudo ķenguru.",
+      "humanRole": "Sugu komerciāli medī gaļas un ādu ieguvei saskaņā ar noteiktām kvotām, un tā dzīvo daudzās aizsargājamās teritorijās. 2024. gadā mednieki šajos četros štatos nomedīja vairāk nekā pusmiljonu rudo ķenguru, apmēram ceturtdaļu no ilgtspējīgās kvotas, liecina Austrālijas valdības apkopotie dati. Rīgas zoodārzs norāda, ka apvidos, kas norobežoti pret dingo, ķenguru ir vairāk.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: Apdraudēto sugu Sarkanais saraksts, rudais ķengurs (International Union for Conservation of Nature: Red Kangaroo, The IUCN Red List of Threatened Species)",
+          "url": "https://www.iucnredlist.org/species/40567/21953534"
+        },
+        {
+          "label": "Austrālijas muzejs: rudais ķengurs (Australian Museum: Red Kangaroo)",
+          "url": "https://australian.museum/learn/animals/mammals/red-kangaroo/"
+        },
+        {
+          "label": "Austrālijas Klimata pārmaiņu, enerģētikas, vides un ūdens ministrija: ķenguru dzimtas dzīvnieku kvotas un ieguve komerciālās ieguves apgabalos, 2024",
+          "url": "https://www.dcceew.gov.au/sites/default/files/documents/kangaroo-statistics-states-2024.pdf"
+        },
+        {
+          "label": "Rīgas zoodārzs: Rudais ķengurs",
+          "url": "https://rigazoo.lv/dzivnieki/rudais-kengurs/"
+        },
+        {
+          "label": "Vroclavas zoodārzs: rudais ķengurs (Wrocław Zoo: Kangur rudy)",
+          "url": "https://zoo.wroclaw.pl/zwierzeta/kangur-rudy/"
+        },
+        {
+          "label": "Ņižņijnovgorodas zoodārzs «Limpopo»: rudais ķengurs",
+          "url": "https://nnzoo.ru/animal/bolshoy-ryzhiy-kenguru/"
+        }
+      ],
+      "image": {
+        "caption": "Pieaudzis un jauns rudais ķengurs Stērta nacionālajā parkā, Jaunajā Dienvidvelsā, Austrālijā.",
+        "credit": "Foto: PotMart186, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
+    }
+  }
+}
