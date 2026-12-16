@@ -236,6 +236,55 @@ const en: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       }
     ]
   },
+  'phytoplankton': {
+    "title": "Phytoplankton and ocean colour",
+    "meta": "Satellite records and studies from 2023 to 2026",
+    "blurb": "Where the ocean is green with microscopic algae and how that is changing. Phytoplankton make about half of the planet’s primary production, and a 2025 study of satellite records from 2003 to 2022 found the polar oceans growing greener while subtropical waters lost chlorophyll.",
+    "what": "Phytoplankton are microscopic algae and bacteria that drift in the sunlit surface layer of the sea and photosynthesise. Field and colleagues (Science, 1998) estimated global net primary production at 104.9 billion tonnes of carbon a year, with roughly equal contributions from land and ocean. The National Oceanic and Atmospheric Administration notes that roughly half of the oxygen production on Earth comes from the ocean, mostly from plankton, and that a single tiny bacterium, Prochlorococcus, produces up to 20 percent of the oxygen in the biosphere. Marine life uses about the same amount of oxygen again. Phytoplankton contain chlorophyll, a pigment that absorbs blue light and reflects green, so where they are abundant the water looks greener from space. Satellites measure this ocean colour, and the chlorophyll concentration worked out from it stands in for phytoplankton biomass.",
+    "why": "Phytoplankton sit at the base of the marine food web, so a change in where they grow can pass up to fish and to the fisheries and economies that depend on them. Zhao and colleagues (Science, 2025) analysed satellite chlorophyll over the open ocean from 2003 to 2022 and found a poleward greening: chlorophyll rose towards the poles, while the subtropical regions of the Northern Hemisphere lost it. Using the Gini index, a measure of inequality borrowed from economics, they found that the gap between greener and bluer waters had grown, especially in the Northern Hemisphere, and they name rising water temperatures as the most likely main driver. Hong and colleagues (Science Advances, 2025) built a chlorophyll record from 2001 to 2023 for the band between 45 degrees north and 45 degrees south and found a widespread decline, steeper in coastal waters, where the frequency of high chlorophyll events fell by 1.78 percent a year. They link the trend to warmer surface water, which strengthens the layering of the ocean and reduces the supply of nutrients from below.",
+    "howToRead": "The map is a 30 day average of chlorophyll concentration from 3 March to 1 April 2025, measured by the Ocean Color Instrument on the PACE satellite of the National Aeronautics and Space Administration, launched on 8 February 2024. Red and yellow show high concentrations, green medium ones and blue and purple low ones, on a scale from 0.01 to 20 milligrams per cubic metre. Land is dark grey. The large blue and purple areas lie in the subtropics, where chlorophyll is lowest, while coasts and the higher latitudes stand out in green, yellow and red. One map shows one season: chlorophyll follows a strong seasonal cycle, and the trends in the text come from records of 20 years or more, not from a single image. Other cards on this site cover related parts of the picture: Dissolved oxygen, Marine heatwaves, Ocean heat content, Ocean acidification and Marine fisheries.",
+    "limits": "Chlorophyll seen from space is a stand-in. It covers only the surface layer, clouds and sea ice block the view, and in coastal waters suspended sediments change the colour, which is why Zhao and colleagues left coastal waters out. Trends are hard to separate from natural variation. Cael and colleagues (Nature, 2023) note that more than 30 years of data were thought necessary to detect a climate trend in phytoplankton, but by using the full colour spectrum of 20 years of data from the MODIS sensor on the Aqua satellite they found significant trends in ocean colour over 40 percent of the global surface ocean, and on the whole the low-latitude oceans had become greener. A change in colour is not the same as a change in chlorophyll, and that result differs from the later chlorophyll studies. Method matters too. In 2026 Cael and colleagues (Geophysical Research Letters) tested the idea that green waters get greener and blue waters bluer and did not find strong evidence for it. Chlorophyll trends were instead much more strongly tied to warming of the sea surface, and ocean warming was associated with falling surface chlorophyll almost everywhere. The 2025 record built with deep learning covers only the band from 45 degrees north to 45 degrees south. PACE measures the whole spectrum of reflected sunlight, but its record began in 2024, so it cannot yet show long-term trends.",
+    "caption": "Chlorophyll concentration in the surface ocean, 30 day average from 3 March to 1 April 2025, from the Ocean Color Instrument on the PACE satellite. Red and yellow are high concentrations, green medium, blue and purple low.",
+    "credit": "Map: NASA Scientific Visualization Studio, data from the NASA Ocean Biology Processing Group, one frame of the visualisation One Year of PACE OCI Chlorophyll, released on 11 June 2025, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:One_Year_of_PACE_OCI_Chlorophyll_(SVS31345).png). Licence: public domain. The image was cropped at the bottom and sides to remove the title, the date bar and the colour scale, and scaled to 1100 by 550 pixels.",
+    "sources": [
+      {
+        "label": "NASA Scientific Visualization Studio: One Year of PACE OCI Chlorophyll (released 11 June 2025)",
+        "url": "https://svs.gsfc.nasa.gov/31345/"
+      },
+      {
+        "label": "Field et al., Science (1998): Primary Production of the Biosphere: Integrating Terrestrial and Oceanic Components",
+        "url": "https://doi.org/10.1126/science.281.5374.237"
+      },
+      {
+        "label": "NOAA National Ocean Service: How much oxygen comes from the ocean?",
+        "url": "https://oceanservice.noaa.gov/facts/ocean-oxygen.html"
+      },
+      {
+        "label": "Cael et al., Nature (2023): Global climate-change trends detected in indicators of ocean ecology",
+        "url": "https://doi.org/10.1038/s41586-023-06321-z"
+      },
+      {
+        "label": "Zhao et al., Science (2025): Greener green and bluer blue: Ocean poleward greening over the past two decades",
+        "url": "https://doi.org/10.1126/science.adr9715"
+      },
+      {
+        "label": "Kudela, Science (2025): Poleward greening of the global oceans (Perspective)",
+        "url": "https://doi.org/10.1126/science.ady6102"
+      },
+      {
+        "label": "Duke University via EurekAlert! (19 June 2025): Ocean ‘greening’ at poles could spell changes for fisheries",
+        "url": "https://www.eurekalert.org/news-releases/1087565"
+      },
+      {
+        "label": "Hong et al., Science Advances (2025): Declining ocean greenness and phytoplankton blooms in low to mid-latitudes under a warming climate",
+        "url": "https://doi.org/10.1126/sciadv.adx4857"
+      },
+      {
+        "label": "Cael et al., Geophysical Research Letters (2026): Surface Ocean Chlorophyll: Do the Green Get Greener and the Blue Bluer?",
+        "url": "https://doi.org/10.1029/2025GL120527"
+      }
+    ]
+  },
   ...oceanBlueCopy.en,
 };
 
@@ -406,6 +455,55 @@ const ru: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       {
         "label": "Программа Организации Объединённых Наций по окружающей среде: четвёртая часть пятой сессии Межправительственного переговорного комитета по пластиковому загрязнению (с 14 по 23 марта 2027 года)",
         "url": "https://www.unep.org/en/inc-plastic-pollution/sessions/fourth-part-fifth-session"
+      }
+    ]
+  },
+  'phytoplankton': {
+    "title": "Фитопланктон и цвет океана",
+    "meta": "Спутниковые ряды и исследования с 2023 по 2026 год",
+    "blurb": "Где океан зеленеет от микроскопических водорослей и как это меняется. Фитопланктон даёт около половины первичной продукции планеты, а исследование 2025 года по спутниковым данным с 2003 по 2022 год показало, что полярные океаны зеленеют, а субтропические воды теряют хлорофилл.",
+    "what": "Фитопланктон состоит из микроскопических водорослей и бактерий, которые дрейфуют в освещённом поверхностном слое моря и фотосинтезируют. Field с соавторами (Science, 1998) оценили мировую чистую первичную продукцию в 104,9 миллиарда тонн углерода в год, причём суша и океан вносят примерно равный вклад. Национальное управление океанических и атмосферных исследований США отмечает, что примерно половина производства кислорода на Земле приходится на океан, в основном на планктон, и что одна крошечная бактерия, Prochlorococcus, производит до 20 процентов кислорода в биосфере. Примерно столько же кислорода снова расходуют морские организмы. Фитопланктон содержит хлорофилл, пигмент, который поглощает синий свет и отражает зелёный, поэтому там, где его много, вода из космоса выглядит зеленее. Спутники измеряют этот цвет океана, а рассчитанная по нему концентрация хлорофилла служит заменой биомассы фитопланктона.",
+    "why": "Фитопланктон находится в основании морской пищевой сети, поэтому перемены в том, где он растёт, могут передаваться рыбе, а через неё рыболовству и экономике, которые от неё зависят. Zhao с соавторами (Science, 2025) проанализировали спутниковые данные о хлорофилле в открытом океане с 2003 по 2022 год и обнаружили позеленение в сторону полюсов: к полюсам хлорофилла становилось больше, а субтропические районы Северного полушария его теряли. С помощью индекса Джини, меры неравенства, заимствованной из экономики, они показали, что разрыв между более зелёными и более синими водами вырос, особенно в Северном полушарии, и называют вероятной главной причиной повышение температуры воды. Hong с соавторами (Science Advances, 2025) построили ряд данных о хлорофилле с 2001 по 2023 год для пояса между 45 градусами северной и 45 градусами южной широты и обнаружили широкое снижение, более резкое в прибрежных водах, где частота случаев высокой концентрации хлорофилла падала на 1,78 процента в год. Они связывают этот тренд с потеплением поверхностной воды, которое усиливает расслоение океана и уменьшает приток питательных веществ снизу.",
+    "howToRead": "Карта показывает концентрацию хлорофилла, усреднённую за 30 дней с 3 марта по 1 апреля 2025 года, по измерениям прибора для наблюдения за цветом океана на спутнике PACE Национального управления США по аэронавтике и исследованию космического пространства, запущенном 8 февраля 2024 года. Красный и жёлтый цвета означают высокую концентрацию, зелёный среднюю, синий и фиолетовый низкую, по шкале от 0,01 до 20 миллиграммов на кубический метр. Суша показана тёмно-серым. Большие синие и фиолетовые области лежат в субтропиках, где хлорофилла меньше всего, а побережья и высокие широты выделяются зелёным, жёлтым и красным. Одна карта показывает один сезон: у хлорофилла сильный сезонный цикл, а тренды в тексте получены по рядам длиной 20 лет и больше, а не по одному снимку. Другие карточки на этом сайте освещают связанные части картины: «Растворённый кислород», «Морские волны тепла», «Запас тепла океана», «Закисление океана» и «Морское рыболовство».",
+    "limits": "Хлорофилл, видимый из космоса, лишь заменяет прямые измерения. Он охватывает только поверхностный слой, облака и морской лёд закрывают обзор, а в прибрежных водах цвет меняют взвешенные наносы, поэтому Zhao с соавторами исключили прибрежные воды. Тренды трудно отделить от естественной изменчивости. Cael с соавторами (Nature, 2023) отмечают, что для обнаружения климатического тренда у фитопланктона считались нужными данные больше чем за 30 лет, но, используя весь цветовой спектр 20-летнего ряда прибора MODIS на спутнике Aqua, они нашли значимые тренды цвета океана на 40 процентах мировой поверхности океана, причём в целом океаны низких широт стали зеленее. Изменение цвета не равно изменению хлорофилла, и этот результат расходится с более поздними исследованиями хлорофилла. Важен и метод. В 2026 году Cael с соавторами (Geophysical Research Letters) проверили идею о том, что зелёные воды становятся зеленее, а синие синее, и не нашли для неё убедительных подтверждений. Тренды хлорофилла оказались гораздо сильнее связаны с потеплением поверхности моря, и потепление океана почти везде сопровождалось снижением поверхностного хлорофилла. Ряд 2025 года, построенный с помощью глубокого обучения, охватывает только пояс от 45 градусов северной до 45 градусов южной широты. PACE измеряет весь спектр отражённого солнечного света, но его ряд начался только в 2024 году, поэтому долгосрочных трендов он пока показать не может.",
+    "caption": "Концентрация хлорофилла в поверхностном слое океана, среднее за 30 дней с 3 марта по 1 апреля 2025 года, по данным прибора для наблюдения за цветом океана на спутнике PACE. Красный и жёлтый означают высокую концентрацию, зелёный среднюю, синий и фиолетовый низкую.",
+    "credit": "Карта: Студия научной визуализации Национального управления США по аэронавтике и исследованию космического пространства, данные группы обработки данных по биологии океана того же управления, один кадр визуализации «Год хлорофилла по данным PACE», опубликованной 11 июня 2025 года, через Викисклад (https://commons.wikimedia.org/wiki/File:One_Year_of_PACE_OCI_Chlorophyll_(SVS31345).png). Лицензия: общественное достояние. Изображение обрезано снизу и по бокам, чтобы убрать заголовок, шкалу дат и цветовую шкалу, и уменьшено до 1100 на 550 пикселей.",
+    "sources": [
+      {
+        "label": "Студия научной визуализации Национального управления США по аэронавтике и исследованию космического пространства: год хлорофилла по данным PACE, опубликовано 11 июня 2025 года",
+        "url": "https://svs.gsfc.nasa.gov/31345/"
+      },
+      {
+        "label": "Field и соавторы, Science (1998): первичная продукция биосферы, объединение наземной и океанической составляющих",
+        "url": "https://doi.org/10.1126/science.281.5374.237"
+      },
+      {
+        "label": "Национальная океаническая служба Национального управления океанических и атмосферных исследований США: сколько кислорода даёт океан?",
+        "url": "https://oceanservice.noaa.gov/facts/ocean-oxygen.html"
+      },
+      {
+        "label": "Cael и соавторы, Nature (2023): глобальные тренды изменения климата в показателях экологии океана",
+        "url": "https://doi.org/10.1038/s41586-023-06321-z"
+      },
+      {
+        "label": "Zhao и соавторы, Science (2025): зелёное зеленее, синее синее, позеленение океана в сторону полюсов за последние два десятилетия",
+        "url": "https://doi.org/10.1126/science.adr9715"
+      },
+      {
+        "label": "Kudela, Science (2025): позеленение мирового океана в сторону полюсов (обзорный комментарий)",
+        "url": "https://doi.org/10.1126/science.ady6102"
+      },
+      {
+        "label": "Университет Дьюка через EurekAlert! (19 июня 2025 года): позеленение океана у полюсов может изменить рыболовство",
+        "url": "https://www.eurekalert.org/news-releases/1087565"
+      },
+      {
+        "label": "Hong и соавторы, Science Advances (2025): снижение зелёности океана и цветения фитопланктона в низких и средних широтах при потеплении климата",
+        "url": "https://doi.org/10.1126/sciadv.adx4857"
+      },
+      {
+        "label": "Cael и соавторы, Geophysical Research Letters (2026): хлорофилл поверхности океана, становится ли зелёное зеленее, а синее синее?",
+        "url": "https://doi.org/10.1029/2025GL120527"
       }
     ]
   },
@@ -581,6 +679,55 @@ const pl: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       }
     ]
   },
+  'phytoplankton': {
+    "title": "Fitoplankton i barwa oceanu",
+    "meta": "Dane satelitarne i badania z lat od 2023 do 2026",
+    "blurb": "Gdzie ocean zielenieje od mikroskopijnych glonów i jak to się zmienia. Fitoplankton wytwarza około połowy produkcji pierwotnej planety, a badanie z 2025 roku oparte na danych satelitarnych z lat od 2003 do 2022 wykazało, że oceany polarne zielenieją, a wody subtropikalne tracą chlorofil.",
+    "what": "Fitoplankton to mikroskopijne glony i bakterie, które dryfują w oświetlonej warstwie powierzchniowej morza i prowadzą fotosyntezę. Field i współautorzy (Science, 1998) oszacowali światową produkcję pierwotną netto na 104,9 miliarda ton węgla rocznie, przy mniej więcej równym udziale lądu i oceanu. Narodowa Administracja Oceaniczna i Atmosferyczna Stanów Zjednoczonych zauważa, że mniej więcej połowa produkcji tlenu na Ziemi pochodzi z oceanu, głównie z planktonu, a jedna maleńka bakteria, Prochlorococcus, wytwarza do 20 procent tlenu w biosferze. Mniej więcej tyle samo tlenu zużywają z powrotem organizmy morskie. Fitoplankton zawiera chlorofil, barwnik, który pochłania światło niebieskie i odbija zielone, dlatego tam, gdzie jest go dużo, woda z kosmosu wygląda na bardziej zieloną. Satelity mierzą tę barwę oceanu, a obliczone z niej stężenie chlorofilu zastępuje pomiar biomasy fitoplanktonu.",
+    "why": "Fitoplankton stoi u podstawy morskiej sieci pokarmowej, więc zmiana miejsc, w których rośnie, może przenosić się na ryby, a przez nie na rybołówstwo i gospodarki od niego zależne. Zhao i współautorzy (Science, 2025) przeanalizowali satelitarne dane o chlorofilu nad otwartym oceanem z lat od 2003 do 2022 i stwierdzili zielenienie w kierunku biegunów: ku biegunom chlorofilu przybywało, a subtropikalne obszary półkuli północnej go traciły. Za pomocą współczynnika Giniego, miary nierówności zapożyczonej z ekonomii, wykazali, że różnica między wodami bardziej zielonymi i bardziej niebieskimi wzrosła, zwłaszcza na półkuli północnej, i jako najbardziej prawdopodobną główną przyczynę wskazują wzrost temperatury wody. Hong i współautorzy (Science Advances, 2025) zbudowali serię danych o chlorofilu z lat od 2001 do 2023 dla pasa między 45 stopniem szerokości północnej a 45 stopniem szerokości południowej i stwierdzili powszechny spadek, wyraźniejszy w wodach przybrzeżnych, gdzie częstość epizodów wysokiego stężenia chlorofilu malała o 1,78 procent rocznie. Wiążą ten trend z ocieplaniem się wody powierzchniowej, które wzmacnia uwarstwienie oceanu i ogranicza dopływ składników odżywczych z głębi.",
+    "howToRead": "Mapa pokazuje stężenie chlorofilu uśrednione z 30 dni, od 3 marca do 1 kwietnia 2025 roku, zmierzone przez instrument do obserwacji barwy oceanu na satelicie PACE Narodowej Agencji Aeronautyki i Przestrzeni Kosmicznej, wystrzelonym 8 lutego 2024 roku. Kolor czerwony i żółty oznacza wysokie stężenie, zielony średnie, a niebieski i fioletowy niskie, w skali od 0,01 do 20 miligramów na metr sześcienny. Ląd jest ciemnoszary. Duże niebieskie i fioletowe obszary leżą w strefie subtropikalnej, gdzie chlorofilu jest najmniej, a wybrzeża i wyższe szerokości geograficzne wyróżniają się zielenią, żółcią i czerwienią. Jedna mapa to jedna pora roku: chlorofil ma silny cykl sezonowy, a trendy opisane w tekście pochodzą z serii obejmujących 20 lat lub więcej, a nie z jednego obrazu. Inne karty na tej stronie opisują powiązane części obrazu: Tlen rozpuszczony, Morskie fale upałów, Zawartość ciepła oceanu, Zakwaszenie oceanu i Rybołówstwo morskie.",
+    "limits": "Chlorofil widziany z kosmosu jest tylko wskaźnikiem zastępczym. Obejmuje wyłącznie warstwę powierzchniową, chmury i lód morski zasłaniają widok, a w wodach przybrzeżnych barwę zmieniają zawieszone osady, dlatego Zhao i współautorzy pominęli wody przybrzeżne. Trendy trudno oddzielić od naturalnej zmienności. Cael i współautorzy (Nature, 2023) zauważają, że do wykrycia trendu klimatycznego u fitoplanktonu uważano za potrzebne ponad 30 lat danych, ale wykorzystując pełne widmo barw z 20 lat pomiarów instrumentu MODIS na satelicie Aqua, znaleźli istotne trendy barwy oceanu na 40 procentach światowej powierzchni oceanu, a w sumie oceany niskich szerokości stały się bardziej zielone. Zmiana barwy to nie to samo co zmiana chlorofilu, a ten wynik różni się od późniejszych badań chlorofilu. Liczy się też metoda. W 2026 roku Cael i współautorzy (Geophysical Research Letters) sprawdzili tezę, że zielone wody stają się bardziej zielone, a niebieskie bardziej niebieskie, i nie znaleźli na nią mocnych dowodów. Trendy chlorofilu były natomiast znacznie silniej powiązane z ocieplaniem się powierzchni morza, a ocieplenie oceanu prawie wszędzie szło w parze ze spadkiem chlorofilu przy powierzchni. Seria z 2025 roku zbudowana metodą uczenia głębokiego obejmuje tylko pas od 45 stopnia szerokości północnej do 45 stopnia szerokości południowej. PACE mierzy całe widmo odbitego światła słonecznego, ale jego seria zaczęła się dopiero w 2024 roku, więc nie może jeszcze pokazać trendów długoterminowych.",
+    "caption": "Stężenie chlorofilu w powierzchniowej warstwie oceanu, średnia z 30 dni od 3 marca do 1 kwietnia 2025 roku, według instrumentu do obserwacji barwy oceanu na satelicie PACE. Czerwień i żółć to wysokie stężenie, zieleń średnie, błękit i fiolet niskie.",
+    "credit": "Mapa: Studio Wizualizacji Naukowej Narodowej Agencji Aeronautyki i Przestrzeni Kosmicznej, dane grupy przetwarzania danych z biologii oceanu tej samej agencji, jedna klatka wizualizacji „Rok chlorofilu z satelity PACE”, opublikowanej 11 czerwca 2025 roku, za pośrednictwem Wikimedia Commons (https://commons.wikimedia.org/wiki/File:One_Year_of_PACE_OCI_Chlorophyll_(SVS31345).png). Licencja: domena publiczna. Obraz przycięto od dołu i po bokach, aby usunąć tytuł, pasek dat i skalę barw, oraz zmniejszono do 1100 na 550 pikseli.",
+    "sources": [
+      {
+        "label": "Studio Wizualizacji Naukowej Narodowej Agencji Aeronautyki i Przestrzeni Kosmicznej: rok chlorofilu z satelity PACE, opublikowano 11 czerwca 2025 roku",
+        "url": "https://svs.gsfc.nasa.gov/31345/"
+      },
+      {
+        "label": "Field i współautorzy, Science (1998): produkcja pierwotna biosfery, połączenie składowej lądowej i oceanicznej",
+        "url": "https://doi.org/10.1126/science.281.5374.237"
+      },
+      {
+        "label": "Narodowa Służba Oceaniczna Narodowej Administracji Oceanicznej i Atmosferycznej Stanów Zjednoczonych: ile tlenu pochodzi z oceanu?",
+        "url": "https://oceanservice.noaa.gov/facts/ocean-oxygen.html"
+      },
+      {
+        "label": "Cael i współautorzy, Nature (2023): globalne trendy zmiany klimatu wykryte we wskaźnikach ekologii oceanu",
+        "url": "https://doi.org/10.1038/s41586-023-06321-z"
+      },
+      {
+        "label": "Zhao i współautorzy, Science (2025): zielone bardziej zielone, niebieskie bardziej niebieskie, zielenienie oceanu w kierunku biegunów w ostatnich dwóch dekadach",
+        "url": "https://doi.org/10.1126/science.adr9715"
+      },
+      {
+        "label": "Kudela, Science (2025): zielenienie oceanów świata w kierunku biegunów (komentarz)",
+        "url": "https://doi.org/10.1126/science.ady6102"
+      },
+      {
+        "label": "Uniwersytet Duke’a za pośrednictwem EurekAlert! (19 czerwca 2025): zielenienie oceanu przy biegunach może zmienić rybołówstwo",
+        "url": "https://www.eurekalert.org/news-releases/1087565"
+      },
+      {
+        "label": "Hong i współautorzy, Science Advances (2025): malejąca zieleń oceanu i zakwity fitoplanktonu w niskich i średnich szerokościach w ocieplającym się klimacie",
+        "url": "https://doi.org/10.1126/sciadv.adx4857"
+      },
+      {
+        "label": "Cael i współautorzy, Geophysical Research Letters (2026): chlorofil na powierzchni oceanu, czy zielone staje się bardziej zielone, a niebieskie bardziej niebieskie?",
+        "url": "https://doi.org/10.1029/2025GL120527"
+      }
+    ]
+  },
   ...oceanBlueCopy.pl,
 };
 
@@ -751,6 +898,55 @@ const lv: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       {
         "label": "Apvienoto Nāciju Organizācijas Vides programma: Starpvaldību sarunu komitejas par plastmasas piesārņojumu piektās sesijas ceturtā daļa (no 2027. gada 14. līdz 23. martam)",
         "url": "https://www.unep.org/en/inc-plastic-pollution/sessions/fourth-part-fifth-session"
+      }
+    ]
+  },
+  'phytoplankton': {
+    "title": "Fitoplanktons un okeāna krāsa",
+    "meta": "Satelītu dati un pētījumi no 2023. līdz 2026. gadam",
+    "blurb": "Kur okeāns ir zaļš no mikroskopiskām aļģēm un kā tas mainās. Fitoplanktons rada apmēram pusi no planētas primārās produkcijas, un 2025. gada pētījums, kura pamatā ir satelītu dati no 2003. līdz 2022. gadam, atklāja, ka polārie okeāni kļūst zaļāki, bet subtropu ūdeņos hlorofila kļūst mazāk.",
+    "what": "Fitoplanktons ir mikroskopiskas aļģes un baktērijas, kas dreifē jūras saules apgaismotajā virsējā slānī un fotosintezē. Field un līdzautori (Science, 1998) aplēsa, ka pasaules neto primārā produkcija ir 104,9 miljardi tonnu oglekļa gadā un ka sauszemes un okeāna devums ir aptuveni vienāds. ASV Nacionālā okeānu un atmosfēras pārvalde norāda, ka aptuveni puse no skābekļa, kas rodas uz Zemes, nāk no okeāna, galvenokārt no planktona, un ka viena sīka baktērija, Prochlorococcus, rada līdz 20 procentiem skābekļa biosfērā. Aptuveni tikpat daudz skābekļa atkal patērē jūras organismi. Fitoplanktons satur hlorofilu, pigmentu, kas absorbē zilo gaismu un atstaro zaļo, tāpēc tur, kur tā ir daudz, ūdens no kosmosa izskatās zaļāks. Satelīti mēra šo okeāna krāsu, un no tās aprēķinātā hlorofila koncentrācija aizstāj fitoplanktona biomasu.",
+    "why": "Fitoplanktons ir jūras barības tīkla pamatā, tāpēc pārmaiņas tajā, kur tas aug, var nonākt līdz zivīm un caur tām līdz zvejniecībai un ekonomikām, kas no tās ir atkarīgas. Zhao un līdzautori (Science, 2025) analizēja satelītu datus par hlorofilu atklātajā okeānā no 2003. līdz 2022. gadam un atklāja zaļošanu polu virzienā: polu virzienā hlorofila kļuva vairāk, bet ziemeļu puslodes subtropu apgabalos to kļuva mazāk. Izmantojot Džini koeficientu, nevienlīdzības mēru, kas aizgūts no ekonomikas, viņi parādīja, ka atšķirība starp zaļākiem un zilākiem ūdeņiem ir pieaugusi, īpaši ziemeļu puslodē, un kā visticamāko galveno cēloni min ūdens temperatūras paaugstināšanos. Hong un līdzautori (Science Advances, 2025) izveidoja hlorofila datu rindu no 2001. līdz 2023. gadam joslai starp 45 grādiem ziemeļu un 45 grādiem dienvidu platuma un atklāja plašu samazināšanos, kas bija straujāka piekrastes ūdeņos, kur augstas hlorofila koncentrācijas gadījumu biežums samazinājās par 1,78 procentiem gadā. Viņi saista šo tendenci ar virszemes ūdens sasilšanu, kas pastiprina okeāna noslāņošanos un samazina barības vielu pieplūdi no dziļuma.",
+    "howToRead": "Karte rāda hlorofila koncentrāciju, kas vidējota 30 dienās no 2025. gada 3. marta līdz 1. aprīlim, pēc ASV Nacionālās aeronautikas un kosmosa pārvaldes satelīta PACE okeāna krāsas instrumenta mērījumiem; satelīts palaists 2024. gada 8. februārī. Sarkanā un dzeltenā krāsa nozīmē augstu koncentrāciju, zaļā vidēju, bet zilā un violetā zemu, skalā no 0,01 līdz 20 miligramiem kubikmetrā. Sauszeme ir tumši pelēka. Lielie zilie un violetie apgabali atrodas subtropos, kur hlorofila ir vismazāk, bet piekrastes un augstākie platuma grādi izceļas zaļā, dzeltenā un sarkanā krāsā. Viena karte rāda vienu sezonu: hlorofilam ir spēcīgs sezonālais cikls, un tekstā minētās tendences iegūtas no 20 gadu un garākām datu rindām, nevis no viena attēla. Citas kartītes šajā vietnē aplūko saistītas lietas: Izšķīdušais skābeklis, Jūras siltuma viļņi, Okeāna siltuma saturs, Okeāna paskābināšanās un Jūras zvejniecība.",
+    "limits": "No kosmosa redzamais hlorofils ir tikai aizstājējs. Tas aptver tikai virsējo slāni, mākoņi un jūras ledus aizsedz skatu, bet piekrastes ūdeņos krāsu maina suspendētās nogulsnes, tāpēc Zhao un līdzautori piekrastes ūdeņus neiekļāva. Tendences ir grūti atdalīt no dabiskām svārstībām. Cael un līdzautori (Nature, 2023) norāda, ka klimata tendences noteikšanai fitoplanktonā uzskatīja par vajadzīgiem vairāk nekā 30 gadu datus, bet, izmantojot pilnu krāsu spektru no 20 gadu ilgiem satelīta Aqua instrumenta MODIS datiem, viņi atrada būtiskas okeāna krāsas tendences 40 procentos pasaules okeāna virsmas, un kopumā zemo platuma grādu okeāni bija kļuvuši zaļāki. Krāsas pārmaiņas nav tas pats, kas hlorofila pārmaiņas, un šis rezultāts atšķiras no vēlākajiem hlorofila pētījumiem. Svarīga ir arī metode. 2026. gadā Cael un līdzautori (Geophysical Research Letters) pārbaudīja ideju, ka zaļie ūdeņi kļūst zaļāki un zilie zilāki, un neatrada tai spēcīgus pierādījumus. Hlorofila tendences daudz ciešāk bija saistītas ar jūras virsmas sasilšanu, un okeāna sasilšana gandrīz visur bija saistīta ar virszemes hlorofila samazināšanos. 2025. gada datu rinda, kas veidota ar dziļās mācīšanās metodi, aptver tikai joslu no 45 grādiem ziemeļu līdz 45 grādiem dienvidu platuma. PACE mēra visu atstarotās saules gaismas spektru, taču tā datu rinda sākās tikai 2024. gadā, tāpēc ilgtermiņa tendences tā vēl nevar parādīt.",
+    "caption": "Hlorofila koncentrācija okeāna virsējā slānī, 30 dienu vidējais no 2025. gada 3. marta līdz 1. aprīlim, pēc satelīta PACE okeāna krāsas instrumenta datiem. Sarkanā un dzeltenā ir augsta koncentrācija, zaļā vidēja, zilā un violetā zema.",
+    "credit": "Karte: ASV Nacionālās aeronautikas un kosmosa pārvaldes Zinātniskās vizualizācijas studija, tās pašas pārvaldes okeāna bioloģijas datu apstrādes grupas dati, viens kadrs no vizualizācijas «Gads ar PACE hlorofila datiem», kas publicēta 2025. gada 11. jūnijā, caur Vikikrātuvi (https://commons.wikimedia.org/wiki/File:One_Year_of_PACE_OCI_Chlorophyll_(SVS31345).png). Licence: publiskais domēns. Attēls apgriezts apakšā un sānos, lai noņemtu virsrakstu, datumu joslu un krāsu skalu, un samazināts līdz 1100 reiz 550 pikseļiem.",
+    "sources": [
+      {
+        "label": "ASV Nacionālās aeronautikas un kosmosa pārvaldes Zinātniskās vizualizācijas studija: gads ar PACE hlorofila datiem, publicēts 2025. gada 11. jūnijā",
+        "url": "https://svs.gsfc.nasa.gov/31345/"
+      },
+      {
+        "label": "Field un līdzautori, Science (1998): biosfēras primārā produkcija, sauszemes un okeāna daļas apvienojums",
+        "url": "https://doi.org/10.1126/science.281.5374.237"
+      },
+      {
+        "label": "ASV Nacionālās okeānu un atmosfēras pārvaldes Nacionālais okeāna dienests: cik daudz skābekļa nāk no okeāna?",
+        "url": "https://oceanservice.noaa.gov/facts/ocean-oxygen.html"
+      },
+      {
+        "label": "Cael un līdzautori, Nature (2023): globālas klimata pārmaiņu tendences okeāna ekoloģijas rādītājos",
+        "url": "https://doi.org/10.1038/s41586-023-06321-z"
+      },
+      {
+        "label": "Zhao un līdzautori, Science (2025): zaļais zaļāks un zilais zilāks, okeāna zaļošana polu virzienā pēdējās divās desmitgadēs",
+        "url": "https://doi.org/10.1126/science.adr9715"
+      },
+      {
+        "label": "Kudela, Science (2025): pasaules okeānu zaļošana polu virzienā (komentārs)",
+        "url": "https://doi.org/10.1126/science.ady6102"
+      },
+      {
+        "label": "Djūka universitāte ar EurekAlert! starpniecību (2025. gada 19. jūnijs): okeāna zaļošana pie poliem var mainīt zvejniecību",
+        "url": "https://www.eurekalert.org/news-releases/1087565"
+      },
+      {
+        "label": "Hong un līdzautori, Science Advances (2025): okeāna zaļuma un fitoplanktona ziedēšanas samazināšanās zemajos un vidējos platuma grādos klimatam sasilstot",
+        "url": "https://doi.org/10.1126/sciadv.adx4857"
+      },
+      {
+        "label": "Cael un līdzautori, Geophysical Research Letters (2026): okeāna virsmas hlorofils, vai zaļais kļūst zaļāks un zilais zilāks?",
+        "url": "https://doi.org/10.1029/2025GL120527"
       }
     ]
   },

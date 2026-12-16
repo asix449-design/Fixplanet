@@ -161,6 +161,45 @@
           "url": "https://www.daba.gov.lv/lv/aizsargajamas-sugas"
         }
       ]
+    },
+    "broadest-diver": {
+      "commonName": "Broadest diver",
+      "nameSource": "https://www.gbif.org/species/4470292",
+      "hook": "One of the largest diving beetles in the world, with one of its best counted populations in a lake in eastern Latvia.",
+      "imageAlt": "A large dark green diving beetle with pale yellow edges and orange, fringed swimming legs clings to a sunken branch under water",
+      "what": "The broadest diver (Dytiscus latissimus) is a water beetle with a body length of 44 mm, which the German Federal Agency for Nature Conservation calls the second largest diving beetle in the world. Its body is broad and flat, with wide yellow edges. It can live for up to 3 years. The International Union for Conservation of Nature lists it as Vulnerable, in an assessment from 1996 that is marked as needing an update.",
+      "range": "It lives in northern, central and eastern Europe, apart from the far south, and in western Siberia. It needs larger, clean standing waters, ideally lakes and ponds poor in nutrients and no smaller than 1 hectare, with dense plants along the shore and in the shallows. In the Baltic states and Belarus it also lives in old river arms. A study published in 2023 notes that Latvia has the largest number of confirmed sites in the Baltic states.",
+      "story": "Both the adults and the larvae are predators. The beetles mostly eat water insects such as caddisfly larvae and water bugs, as well as carrion and sick fish, and they do not prey on healthy fish stocks. At the end of March the females lay their eggs inside the living stems and leaves of water plants. The larvae pupate on land after about 1.5 months, and the adults appear about a month later. They are active at night and can fly.",
+      "when": "Vulnerable in the global assessment of 1996. In Germany it is listed as threatened with extinction and has been found at only 8 sites since 1980, and it has died out in Italy and Luxembourg. In 2018 researchers caught 239 beetles in Lake Glušonoks in Rāzna National Park in eastern Latvia and recaught 63 marked ones, which together with a study in Germany gave the first full population estimates for the species.",
+      "humanRole": "The main threats named by researchers are the drainage of lakes and farmland, fertilisers and pesticides from intensive farming, urban growth, forest clearing, climate change and invasive species. The Polish Red Data Book names pollution of surface and ground water as the main limiting factor, because it feeds the growth of algae and lowers the oxygen in the water. The species is protected under the European Union Habitats Directive, and in Latvia it needs strict protection. The Nature Conservation Agency of Latvia and Daugavpils University have developed a new counting method and traps that are less likely to kill the beetles.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Dytiscus latissimus, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/6970/12817812"
+        },
+        {
+          "label": "German Federal Agency for Nature Conservation (BfN): Dytiscus latissimus, Breitrand (species portrait)",
+          "url": "https://www.bfn.de/artenportraits/dytiscus-latissimus"
+        },
+        {
+          "label": "Balalaikins et al., Scientific Reports (2023): The first comprehensive population size estimations for the highly endangered largest diving beetle Dytiscus latissimus in Europe",
+          "url": "https://www.nature.com/articles/s41598-023-36242-w"
+        },
+        {
+          "label": "Polish Red Data Book of Animals, Invertebrates: Dytiscus latissimus, Pływak szerokobrzeżek",
+          "url": "https://www.iop.krakow.pl/pckz/opis39a3.html?id=36&je=pl"
+        },
+        {
+          "label": "Nature Conservation Agency of Latvia: Izstrādāta jauna monitoringa metode platajai airvabolei, divjoslu airvabolei un medicīnas dēlei (new monitoring method for the broadest diver, the two-banded diving beetle and the medicinal leech)",
+          "url": "https://www.daba.gov.lv/lv/jaunums/izstradata-jauna-monitoringa-metode-platajai-airvabolei-divjoslu-airvabolei-un-medicinas-delei"
+        }
+      ],
+      "image": {
+        "caption": "A male broadest diver on a sunken branch in an aquarium.",
+        "credit": "Photo: Ikaruga1127, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

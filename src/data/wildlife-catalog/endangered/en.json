@@ -932,6 +932,79 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 3.0",
         "filePageLabel": "File page"
       }
+    },
+    "african-spurred-tortoise": {
+      "commonName": "African spurred tortoise",
+      "hook": "The largest tortoise of mainland Africa, which digs burrows up to 15 m long along the southern edge of the Sahara.",
+      "imageAlt": "A large brown tortoise with a high, ridged shell and thick, scaly front legs rests on dry straw",
+      "what": "The African spurred tortoise (Centrochelys sulcata) is the largest tortoise in Africa and the largest living tortoise found on a continent. Males are larger than females and can weigh more than 100 kg, with a straight shell length of up to 86 cm in males and 57.8 cm in females. Its front legs are covered with large, thick scales. The International Union for Conservation of Nature lists it as Endangered.",
+      "range": "It lives in the Sahel, the dry belt between the Sahara in the north and the savannas further south, from Senegal and Mauritania in the west to Sudan, Eritrea and Ethiopia in the east, and it reaches the southern tip of the Arabian Peninsula in Saudi Arabia and Yemen. Its range has many gaps, and it has probably disappeared from Cameroon. It is most closely tied to seasonal streams that dry out for part of the year, called kori by local people, and it also lives on stabilised dunes and on hill slopes.",
+      "story": "It spends the hottest and coldest times in burrows that can be up to 15 m long, and above ground it is active mainly in the early morning and in the wet season in August. It eats mostly plants and sometimes carrion. Males are strongly territorial, and the larger male usually wins a fight. Females lay 2 to 3 clutches of 14 to 40 eggs between September and May, and the young become mature at 10 to 15 years.",
+      "when": "Endangered in the global assessment of 2020, and its population is decreasing. Its population density is among the lowest recorded in land tortoises. Riga Zoo writes that forecasts at the time of the assessment expected the populations to shrink by a further 50 to 75 percent over the next three generations, or 90 years.",
+      "humanRole": "The tortoise specialists of the International Union for Conservation of Nature name habitat loss, the taking of eggs and meat, the international pet trade and climate change as causes of the rapid decline, and they note that cattle grazing harms the species, especially where grazing land is opened with seasonal fires. Riga Zoo cites an assessment that puts habitat destruction at about 60 percent of the harm, climate change at 25 percent, collection for food at 10 percent and trade at 5 percent. Because the tortoise breeds easily in captivity, the specialists see room for reintroduction, and some projects have already started in Senegal.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: African Spurred Tortoise, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/163423/1006958"
+        },
+        {
+          "label": "IUCN/SSC Tortoise and Freshwater Turtle Specialist Group: Centrochelys sulcata, Conservation Biology of Freshwater Turtles and Tortoises (2020)",
+          "url": "https://iucn-tftsg.org/centrochelys-sulcata-110/"
+        },
+        {
+          "label": "Riga Zoo: Āfrikas piešrupucis (African spurred tortoise)",
+          "url": "https://rigazoo.lv/dzivnieki/afrikas-piesrupucis/"
+        },
+        {
+          "label": "Gdańsk Zoo: Żółw pustynny (African spurred tortoise)",
+          "url": "https://zoo.gdansk.pl/zwierzeta/zolw-pustynny/"
+        }
+      ],
+      "image": {
+        "caption": "An African spurred tortoise on straw at Maroparque on La Palma in the Canary Islands, Spain.",
+        "credit": "Photo: H. Zell, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 3.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "northern-bald-ibis": {
+      "commonName": "Northern bald ibis",
+      "nameSource": "https://www.iucnredlist.org/species/22697488/130895601",
+      "hook": "An ibis of deserts and dry cliffs whose last large wild colonies are on the Atlantic coast of Morocco.",
+      "imageAlt": "A dark ibis with a bare red face, a long curved red bill and a ruff of long feathers on its neck stands on sand",
+      "what": "The northern bald ibis (Geronticus eremita) is a dark ibis with a bare red face and a long, curved red bill. Tierpark Bochum gives its body length as 60 to 75 cm and its wingspan as up to 125 cm. Unlike most ibises, it lives in dry country and can manage almost entirely without water. The International Union for Conservation of Nature lists it as Endangered.",
+      "range": "It breeds in only a few scattered colonies in Morocco and possibly in the Middle East. It lives in desert, semi desert and mountain grassland with cliffs for nesting, and it looks for food where plants are sparse and the grass is no higher than 25 cm. Reintroduced populations have been set up in Spain, Austria and Germany.",
+      "story": "It feeds mainly on insects such as grasshoppers, crickets and beetles and their larvae, and it also takes small reptiles, scorpions, snails and earthworms. It nests in colonies on cliff ledges and lays its eggs in March and April. Young birds stay with their parents for a long time and learn the migration routes from them. The birds are mature at 3 years but usually start to breed only at 6, and they live for about 25 years.",
+      "when": "Endangered in the global assessment of 2018, after being listed as Critically Endangered since 1994; that assessment counted 200 to 249 mature birds. In Morocco 198 pairs bred in 13 colonies in 1975, and only 59 breeding pairs were left in 1998. The Moroccan bird conservation group that is the national partner of BirdLife International counted 147 breeding pairs and 708 birds in 2023.",
+      "humanRole": "The colony at Birecik in Turkey still held 530 pairs in 1953, but from 1956 to 1959 more than 600 birds were found dead, poisoned by pesticides. Riga Zoo names illegal hunting, habitat loss, pesticide pollution and the war in Syria as the main threats today. In Europe the Waldrappteam project teaches young birds raised in captivity a migration route by leading them behind a light aircraft: in 2025 it set off with 29 young birds on its eighteenth human-led migration, and in 2024 its wild breeding birds raised 71 chicks from 25 nests. On 16 October 2025 two of the project birds were shot illegally in northern Italy.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Northern Bald Ibis, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/22697488/130895601"
+        },
+        {
+          "label": "Riga Zoo: Ziemeļu kailgalvas ibiss (Northern bald ibis)",
+          "url": "https://rigazoo.lv/dzivnieki/ziemelu-kailgalvas-ibiss/"
+        },
+        {
+          "label": "Waldrappteam: 2025, A Year of Challenges and Encouraging Developments (project news)",
+          "url": "https://www.waldrapp.eu/category/2025-en/"
+        },
+        {
+          "label": "Le Vert: Le GREPOM/BirdLife-Maroc primé pour son rôle clé dans la protection de l’Ibis chauve (28 November 2025)",
+          "url": "https://levert.ma/le-grepom-birdlife-maroc-prime-pour-son-role-cle-dans-la-protection-de-libis-chauve/"
+        },
+        {
+          "label": "Tierpark + Fossilium Bochum: Waldrapp (Northern bald ibis)",
+          "url": "https://www.tierpark-bochum.de/unsere-tiere/tiere-von-a-bis-z/details/waldrapp"
+        }
+      ],
+      "image": {
+        "caption": "A northern bald ibis on sandy ground in Morocco.",
+        "credit": "Photo: Christoph Moning, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

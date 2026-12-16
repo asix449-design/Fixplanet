@@ -939,6 +939,80 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 3.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "african-spurred-tortoise": {
+      "commonName": "Āfrikas piešrupucis",
+      "nameSource": "https://rigazoo.lv/dzivnieki/afrikas-piesrupucis/",
+      "hook": "Lielākais kontinentālās Āfrikas sauszemes bruņrupucis, kas Sahāras dienvidu malā rok līdz 15 m garas alas.",
+      "imageAlt": "Liels brūns bruņrupucis ar augstām, rievotām bruņām un resnām, zvīņainām priekškājām guļ uz sausiem salmiem",
+      "what": "Āfrikas piešrupucis (Centrochelys sulcata) ir lielākais Āfrikas bruņrupucis un lielākais mūsdienās dzīvojošais kontinentālais sauszemes bruņrupucis. Tēviņi ir lielāki par mātītēm un var svērt vairāk nekā 100 kg, un bruņu garums, mērot taisni, sasniedz 86 cm tēviņiem un 57,8 cm mātītēm. Priekškājas klāj lielas, biezas zvīņas. Starptautiskā dabas aizsardzības savienība to iekļauj kategorijā «stipri apdraudēta suga».",
+      "range": "Tas dzīvo Sāhelā, sausajā joslā starp Sahāru ziemeļos un savannām tālāk dienvidos, no Senegālas un Mauritānijas rietumos līdz Sudānai, Eritrejai un Etiopijai austrumos, un sasniedz Arābijas pussalas dienvidu galu Saūda Arābijā un Jemenā. Tā areālā ir daudz robu, un no Kamerūnas tas, iespējams, jau ir izzudis. Visciešāk tas saistīts ar sezonāliem strautiem, kas daļu gada izžūst un ko vietējie sauc par kori, bet dzīvo arī uz nostiprinātām kāpām un pakalnu nogāzēs.",
+      "story": "Karstāko un aukstāko laiku tas pavada alās, kas var būt līdz 15 m garas, bet virszemē ir aktīvs galvenokārt agri no rīta un lietus sezonā augustā. Tas ēd galvenokārt augus, dažreiz arī maitu. Tēviņi ir izteikti teritoriāli, un cīņā parasti uzvar lielākais. No septembra līdz maijam mātītes izdēj no 2 līdz 3 dējumiem, katrā no 14 līdz 40 olām, un jaunie bruņrupuči kļūst dzimumgatavi no 10 līdz 15 gadu vecumā.",
+      "when": "Pasaules 2020. gada novērtējumā stipri apdraudēta suga, un tās skaits samazinās. Tās populāciju blīvums ir viens no zemākajiem sauszemes bruņrupuču vidū. Rīgas zoodārzs raksta, ka novērtējuma laikā prognozes paredzēja populāciju sarukumu vēl par 50 līdz 75 procentiem nākamo trīs paaudžu jeb 90 gadu laikā.",
+      "humanRole": "Starptautiskās dabas aizsardzības savienības bruņrupuču speciālisti kā straujā sarukuma cēloņus min dzīvotņu zudumu, olu vākšanu un medības gaļas dēļ, starptautisko mājdzīvnieku tirdzniecību un klimata pārmaiņas, kā arī norāda, ka sugai kaitē lopu ganīšana, īpaši tur, kur ganības atbrīvo ar sezonāliem ugunsgrēkiem. Rīgas zoodārzs atsaucas uz novērtējumu, pēc kura apmēram 60 procentus kaitējuma rada dzīves vides izpostīšana, 25 procentus klimata pārmaiņas, 10 procentus ievākšana pārtikai un 5 procentus tirdzniecība. Bruņrupucis viegli vairojas nebrīvē, tāpēc speciālisti saskata iespējas to reintroducēt, un Senegālā šādi projekti jau ir sākti.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: Apdraudēto sugu Sarkanais saraksts, Āfrikas piešrupucis (International Union for Conservation of Nature: African Spurred Tortoise, The IUCN Red List of Threatened Species)",
+          "url": "https://www.iucnredlist.org/species/163423/1006958"
+        },
+        {
+          "label": "Starptautiskās dabas aizsardzības savienības sauszemes un saldūdens bruņrupuču speciālistu grupa: Āfrikas piešrupucis, 2020 (IUCN/SSC Tortoise and Freshwater Turtle Specialist Group: Centrochelys sulcata)",
+          "url": "https://iucn-tftsg.org/centrochelys-sulcata-110/"
+        },
+        {
+          "label": "Rīgas zoodārzs: Āfrikas piešrupucis (Riga Zoo: African spurred tortoise)",
+          "url": "https://rigazoo.lv/dzivnieki/afrikas-piesrupucis/"
+        },
+        {
+          "label": "Gdaņskas zoodārzs: Āfrikas piešrupucis (Gdańsk Zoo: Żółw pustynny)",
+          "url": "https://zoo.gdansk.pl/zwierzeta/zolw-pustynny/"
+        }
+      ],
+      "image": {
+        "caption": "Āfrikas piešrupucis uz salmiem Maroparque parkā Lapalmas salā Kanāriju salās, Spānijā.",
+        "credit": "Foto: H. Zell, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 3.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "northern-bald-ibis": {
+      "commonName": "Ziemeļu kailgalvas ibiss",
+      "nameSource": "https://rigazoo.lv/dzivnieki/ziemelu-kailgalvas-ibiss/",
+      "hook": "Tuksnešu un sausu klinšu ibiss, kura pēdējās lielās savvaļas kolonijas atrodas Marokas Atlantijas okeāna piekrastē.",
+      "imageAlt": "Tumšs ibiss ar kailu sarkanu galvu, garu izliektu sarkanu knābi un garu spalvu apkakli uz kakla stāv smiltīs",
+      "what": "Ziemeļu kailgalvas ibiss (Geronticus eremita) ir tumšs ibiss ar kailu sarkanu ādu uz galvas un garu, izliektu sarkanu knābi. Bohumas zoodārzs norāda, ka tā ķermeņa garums ir no 60 līdz 75 cm un spārnu plētums līdz 125 cm. Atšķirībā no vairuma ibisu tas dzīvo sausā vidē un gandrīz pilnībā iztiek bez ūdens. Starptautiskā dabas aizsardzības savienība to iekļauj kategorijā «stipri apdraudēta suga».",
+      "range": "Tas ligzdo tikai dažās izkaisītās kolonijās Marokā un, iespējams, Tuvajos Austrumos. Tas dzīvo tuksnesī, pustuksnesī un kalnu pļavās, kur ir ligzdošanai piemērotas klintis, un barību meklē vietās, kur veģetācija ir reta un zāle nav augstāka par 25 cm. Reintroducētas populācijas izveidotas Spānijā, Austrijā un Vācijā.",
+      "story": "Tas barojas galvenokārt ar kukaiņiem, piemēram, sienāžiem, circeņiem un vabolēm un to kāpuriem, kā arī ķer nelielus rāpuļus, skorpionus, gliemežus un sliekas. Tas ligzdo kolonijās uz klinšu dzegām un dēj olas martā un aprīlī. Jaunie putni ilgi paliek kopā ar vecākiem un no tiem apgūst migrācijas maršrutus. Putni dzimumgatavību sasniedz 3 gadu vecumā, bet parasti ligzdot sāk tikai 6 gadu vecumā, un dzīvo ap 25 gadiem.",
+      "when": "Pasaules 2018. gada novērtējumā stipri apdraudēta suga, bet kopš 1994. gada tā bija kritiski apdraudēta suga; šajā novērtējumā saskaitīti no 200 līdz 249 pieaugušiem putniem. Marokā 1975. gadā ligzdoja 198 pāri 13 kolonijās, bet 1998. gadā bija palikuši tikai 59 ligzdojoši pāri. Marokas putnu aizsardzības grupa, kas ir starptautiskās putnu aizsardzības organizāciju apvienības partneris šajā valstī, 2023. gadā saskaitīja 147 ligzdojošus pārus un 708 putnus.",
+      "humanRole": "Biredžikas kolonijā Turcijā 1953. gadā vēl ligzdoja 530 pāri, bet no 1956. līdz 1959. gadam tur atrada beigtus vairāk nekā 600 putnu, kas bija saindējušies ar pesticīdiem. Rīgas zoodārzs kā galvenos mūsdienu draudus min malumedības, dzīves vides samazināšanos, piesārņojumu ar pesticīdiem un karu Sīrijā. Eiropā projekts Waldrappteam māca nebrīvē izaudzētiem jaunajiem putniem migrācijas ceļu, vedot tos aiz viegla lidaparāta: 2025. gadā tas devās savā astoņpadsmitajā cilvēku vadītajā migrācijā ar 29 jaunajiem putniem, bet 2024. gadā tā savvaļā ligzdojošie putni no 25 ligzdām izaudzēja 71 mazuli. 2025. gada 16. oktobrī divi projekta putni tika nelikumīgi nošauti Itālijas ziemeļos.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: Apdraudēto sugu Sarkanais saraksts, ziemeļu kailgalvas ibiss (International Union for Conservation of Nature: Northern Bald Ibis, The IUCN Red List of Threatened Species)",
+          "url": "https://www.iucnredlist.org/species/22697488/130895601"
+        },
+        {
+          "label": "Rīgas zoodārzs: Ziemeļu kailgalvas ibiss (Riga Zoo: Northern bald ibis)",
+          "url": "https://rigazoo.lv/dzivnieki/ziemelu-kailgalvas-ibiss/"
+        },
+        {
+          "label": "Projekts Waldrappteam: 2025. gads, grūtības un iepriecinošas pārmaiņas (Waldrappteam: 2025, A Year of Challenges and Encouraging Developments)",
+          "url": "https://www.waldrapp.eu/category/2025-en/"
+        },
+        {
+          "label": "Le Vert: Marokas putnu aizsardzības grupa apbalvota par kailgalvas ibisa aizsardzību, 2025. gada 28. novembris (Le GREPOM/BirdLife-Maroc primé pour son rôle clé dans la protection de l’Ibis chauve)",
+          "url": "https://levert.ma/le-grepom-birdlife-maroc-prime-pour-son-role-cle-dans-la-protection-de-libis-chauve/"
+        },
+        {
+          "label": "Bohumas zoodārzs: ziemeļu kailgalvas ibiss (Tierpark + Fossilium Bochum: Waldrapp)",
+          "url": "https://www.tierpark-bochum.de/unsere-tiere/tiere-von-a-bis-z/details/waldrapp"
+        }
+      ],
+      "image": {
+        "caption": "Ziemeļu kailgalvas ibiss uz smilšainas zemes Marokā.",
+        "credit": "Foto: Christoph Moning, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

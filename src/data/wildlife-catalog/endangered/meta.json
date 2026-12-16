@@ -3790,6 +3790,194 @@
         "added": "2026-12-15",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "african-spurred-tortoise",
+      "scientificName": "Centrochelys sulcata",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "endangered",
+      "tags": [],
+      "group": "reptile",
+      "taxon": {
+        "class": "Reptilia",
+        "order": "Testudines",
+        "family": "Testudinidae"
+      },
+      "iucn": {
+        "category": "EN",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-16",
+        "assessmentUrl": "https://www.iucnredlist.org/species/163423/1006958",
+        "iucnTaxonId": "163423"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AF",
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.86,
+          "unit": "m",
+          "mean": 0.86,
+          "confidence": "single_source",
+          "basis": "maximum straight carapace length of males (females up to 0.578 m)",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "tftsg-cs-len",
+              "url": "https://iucn-tftsg.org/centrochelys-sulcata-110/",
+              "title": "IUCN/SSC Tortoise and Freshwater Turtle Specialist Group: Centrochelys sulcata, Conservation Biology of Freshwater Turtles and Tortoises (2020)",
+              "use": "counted",
+              "unit": "cm",
+              "value": 86,
+              "quote": "with a straight carapace length of up to 86.0 cm in males and 57.8 cm in females"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-16"
+        }
+      },
+      "image": {
+        "file": "african-spurred-tortoise.webp",
+        "kind": "photo",
+        "credit": "H. Zell / Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Centrochelys_sulcata_-_Maroparque_01.jpg",
+        "width": 720,
+        "height": 480,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: African Spurred Tortoise, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/163423/1006958"
+        },
+        {
+          "label": "IUCN/SSC Tortoise and Freshwater Turtle Specialist Group: Centrochelys sulcata, Conservation Biology of Freshwater Turtles and Tortoises (2020)",
+          "url": "https://iucn-tftsg.org/centrochelys-sulcata-110/"
+        },
+        {
+          "label": "Riga Zoo: Āfrikas piešrupucis (African spurred tortoise)",
+          "url": "https://rigazoo.lv/dzivnieki/afrikas-piesrupucis/"
+        }
+      ],
+      "provenance": {
+        "batch": "daily-2026-12-16",
+        "added": "2026-12-16",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "northern-bald-ibis",
+      "scientificName": "Geronticus eremita",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "endangered",
+      "tags": [
+        "birds"
+      ],
+      "group": "bird",
+      "taxon": {
+        "class": "Aves",
+        "order": "Pelecaniformes",
+        "family": "Threskiornithidae"
+      },
+      "iucn": {
+        "category": "EN",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-16",
+        "assessmentUrl": "https://www.iucnredlist.org/species/22697488/130895601",
+        "iucnTaxonId": "22697488"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AF",
+            "EU",
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.68,
+          "unit": "m",
+          "mean": 0.675,
+          "range": [
+            0.6,
+            0.75
+          ],
+          "confidence": "range_midpoint",
+          "basis": "body length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "bochum-nbi-len",
+              "url": "https://www.tierpark-bochum.de/unsere-tiere/tiere-von-a-bis-z/details/waldrapp",
+              "title": "Tierpark + Fossilium Bochum: Waldrapp (Northern bald ibis)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                60,
+                75
+              ],
+              "quote": "Körperlänge 60 bis 75 Zentimeter, Flügelspannweite bis 125 Zentimeter"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-16"
+        }
+      },
+      "image": {
+        "file": "northern-bald-ibis.webp",
+        "kind": "photo",
+        "credit": "Christoph Moning / Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geronticus_eremita_97487821_(cropped).jpg",
+        "width": 1100,
+        "height": 689,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Northern Bald Ibis, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/22697488/130895601"
+        },
+        {
+          "label": "Riga Zoo: Ziemeļu kailgalvas ibiss (Northern bald ibis)",
+          "url": "https://rigazoo.lv/dzivnieki/ziemelu-kailgalvas-ibiss/"
+        },
+        {
+          "label": "Waldrappteam: 2025, A Year of Challenges and Encouraging Developments (project news)",
+          "url": "https://www.waldrapp.eu/category/2025-en/"
+        }
+      ],
+      "provenance": {
+        "batch": "daily-2026-12-16",
+        "added": "2026-12-16",
+        "suppliedBy": []
+      }
     }
   ]
 }

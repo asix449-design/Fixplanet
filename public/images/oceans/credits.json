@@ -309,5 +309,15 @@
     "license": "No open licence; IPCC copyright terms apply (https://www.ipcc.ch/copyright/); only the published numbers are used",
     "kind": "rendered-from-source",
     "note": "Three bars in billion tonnes of carbon. 1920 by 1080 JPEG, no text in the bitmap."
+  },
+  {
+    "file": "phytoplankton-pace-2025.webp",
+    "title": "Ocean surface chlorophyll concentration, 30-day average 3 March to 1 April 2025, PACE OCI",
+    "source": "NASA Scientific Visualization Studio, One Year of PACE OCI Chlorophyll (SVS 31345), data from NASA Ocean Biology Processing Group",
+    "url": "https://svs.gsfc.nasa.gov/31345/",
+    "figure": "https://commons.wikimedia.org/wiki/File:One_Year_of_PACE_OCI_Chlorophyll_(SVS31345).png",
+    "license": "Public domain (NASA)",
+    "kind": "hosted-original",
+    "note": "One frame of the visualisation, taken from the Wikimedia Commons copy (4320 by 2160 PNG). Cropped at the bottom and sides to remove the title, date bar and colour scale, scaled to 1100 by 550 WebP. No text in the bitmap."
   }
 ]
