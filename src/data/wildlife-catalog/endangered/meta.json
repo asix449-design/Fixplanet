@@ -3919,12 +3919,12 @@
       },
       "size": {
         "length": {
-          "value": 0.68,
+          "value": 0.75,
           "unit": "m",
-          "mean": 0.675,
+          "mean": 0.75,
           "range": [
-            0.6,
-            0.75
+            0.7,
+            0.8
           ],
           "confidence": "range_midpoint",
           "basis": "body length",
@@ -3932,16 +3932,16 @@
           "kind": "measured",
           "sources": [
             {
-              "id": "bochum-nbi-len",
-              "url": "https://www.tierpark-bochum.de/unsere-tiere/tiere-von-a-bis-z/details/waldrapp",
-              "title": "Tierpark + Fossilium Bochum: Waldrapp (Northern bald ibis)",
+              "id": "aewa-issap-nbi-len",
+              "url": "https://www.unep-aewa.org/sites/default/files/document/aewa_nbi_iwg4_inf_1_nbi_issap.pdf",
+              "title": "AEWA: International Single Species Action Plan for the Conservation of the Northern Bald Ibis, Revision 1 (November 2015)",
               "use": "counted",
               "unit": "cm",
               "range": [
-                60,
-                75
+                70,
+                80
               ],
-              "quote": "Körperlänge 60 bis 75 Zentimeter, Flügelspannweite bis 125 Zentimeter"
+              "quote": "The Northern Bald Ibis or Waldrapp Ibis (Geronticus eremita) is about 70-80 cm long"
             }
           ],
           "suppliedBy": "bob",
