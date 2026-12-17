@@ -394,7 +394,7 @@ export const entries: Record<string, MigrationEntryCopy> = {
     timing:
       'LGM ~26-19 ka; Bølling-Allerød ~14.7 ka; early Holocene filling of northern Europe. One Arctic-Norwegian cave: Nygrotta (Boilard et al. 2024): already has freshwater fish, brown bear, Norwegian lemming, and mountain hare in a layer about 9,500 years old: colonization close behind local ice. By about 5,800 years the later layer in that cave records cold-adapted species leaving that section. Those are dated layers in one cave, not a European census.',
     pressure:
-      'The Holocene forest is itself now cut, warmed, and fenced. This card is the ice-out migration. Later human landscape change belongs on other shelves. Do not fold Pleistocene Humans (Out of Africa) into this biotic return.',
+      'The Holocene forest is itself now cut, warmed, and fenced. This card is the ice-out migration. Later human landscape change belongs on other shelves. The Pleistocene dispersal of humans (Out of Africa) is a separate story from this biotic return.',
     sourcesNote:
       'Hewitt 1999 and 2000 for refugia and suture zones. Sommer & Zachos 2009 for the deer clock. Loog et al. 2020 for the wolf expansion. Payette et al. 2022 for two named North American tree rates. Alsos et al. 2022 for Fennoscandian trait stability from ~8 ka. Boilard et al. 2024 for Nygrotta. Heintzman et al. 2016 for the North American corridor clock.',
   },

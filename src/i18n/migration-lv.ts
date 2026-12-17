@@ -219,7 +219,7 @@ export const entries: Record<string, MigrationEntryCopy> = {
     timing:
       'Pēdējais leduslaikmeta maksimums aptuveni pirms 26-19 tūkstošiem gadu; Bēlings-Allerēds aptuveni pirms 14,7 tūkstošiem gadu; agrā holocēna ziemeļu Eiropas aizpildīšana. Viena Arktikas Norvēģijas ala: Nygrotta (Boilard u.c. 2024): jau dod saldūdens zivis, brūno lāci, norvēģu lemmingu un balto zaķi slānī ap 9500 gadiem: kolonizācija tūlīt aiz vietējā ledus. Ap 5800 gadiem vēlākais slānis tajā pašā alā fiksē aukstumam piemērotu sugu aiziešanu no šī griezuma. Tie ir datēti horizoni vienā alā, ne Eiropas tautas skaitīšana.',
     pressure:
-      'Holocēna mežs pats tagad ir cirsts, sildīts un nožogots. Šī kartīte ir migrācija pēc ledus. Vēlākā cilvēku ainavas maiņa pieder citiem plauktiem. Nesalieciet pleistocēna Cilvēkus (no Āfrikas) šajā biotas atgriešanā.',
+      'Holocēna mežs pats tagad ir cirsts, sildīts un nožogots. Šī kartīte ir migrācija pēc ledus. Vēlākā cilvēku ainavas maiņa pieder citiem plauktiem. Pleistocēna cilvēku izplatīšanās (no Āfrikas) ir atsevišķs stāsts, ne šī biotas atgriešanās.',
     sourcesNote:
       'Hewitt 1999 un 2000 par refūgijiem un šuvju joslām. Sommer & Zachos 2009 par briežu pulksteni. Loog u.c. 2020 par vilka ekspansiju. Payette u.c. 2022 par diviem nosauktiem Ziemeļamerikas koku ātrumiem. Alsos u.c. 2022 par Fennoskandijas pazīmju stabilitāti no ~8 ka. Boilard u.c. 2024 par Nygrottu. Heintzman u.c. 2016 par Ziemeļamerikas koridora pulksteni.',
   },

@@ -219,7 +219,7 @@ export const entries: Record<string, MigrationEntryCopy> = {
     timing:
       'Ostatnie maksimum glacjalne około 26-19 tysięcy lat temu; Bølling-Allerød około 14,7 tysiąca lat temu; wczesnoholoceńskie wypełnianie północnej Europy. Jedna jaskinia arktyczno-norweska: Nygrotta (Boilard i in. 2024): ma już słodkowodne ryby, niedźwiedzia brunatnego, leminga norweskiego i zająca bielaka w warstwie sprzed około 9500 lat: kolonizacja tuż za lokalnym lodem. Około 5800 lat późniejsza warstwa tej jaskini zapisuje odejście gatunków zimnolubnych z tego profilu. To datowane poziomy jednej jaskini, nie spis Europy.',
     pressure:
-      'Holoceński las sam jest dziś cięty, ogrzewany i ogrodzony. Ta karta to migracja po zejściu lodu. Późniejsza zmiana krajobrazu przez ludzi należy na inne półki. Nie wkładajcie plejstoceńskich Ludzi (z Afryki) w ten powrót bioty.',
+      'Holoceński las sam jest dziś cięty, ogrzewany i ogrodzony. Ta karta to migracja po zejściu lodu. Późniejsza zmiana krajobrazu przez ludzi należy na inne półki. Plejstoceńskie rozprzestrzenienie ludzi (z Afryki) to osobna historia, a nie ten powrót bioty.',
     sourcesNote:
       'Hewitt 1999 i 2000 o refugiach i strefach szwu. Sommer & Zachos 2009 o zegarze jeleni. Loog i in. 2020 o ekspansji wilka. Payette i in. 2022 o dwóch nazwanych prędkościach drzew Ameryki Północnej. Alsos i in. 2022 o stabilizacji cech Fennoskandii od ~8 ka. Boilard i in. 2024 o Nygrottcie. Heintzman i in. 2016 o zegarze korytarza północnoamerykańskiego.',
   },

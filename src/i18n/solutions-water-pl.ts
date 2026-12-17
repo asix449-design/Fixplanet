@@ -188,7 +188,7 @@ export const pl: Record<WaterEncyclopediaSlug, WaterEncyclopediaCopy> = {
       'Destylator MIT-SJTU z 2020 roku testowano na dachu budynku MIT. W zespole byli badacze Shanghai Jiao Tong University. Opisali możliwą konfigurację pływającą albo domową i oszacowali, że około jednego metra kwadratowego mogłoby pokryć dzienne zapotrzebowanie pitne jednej osoby w ich ramie. To szacunek laboratoryjny, nie kontrakt miejski.',
     ],
     limits: [
-      'Plon destylatora idzie za słońcem i powierzchnią; nie zastępuje odsalania membranowego dla miasta. Noc, chmura i mały dach znaczą małą butelkę. Miejski zakład odwróconej osmozy to inna maszyna: ciśnienie, membrany, wyloty solanki i megawatowe pompy. Nie reklamujcie dachowego prototypu jako Perth albo Carlsbad.',
+      'Plon destylatora idzie za słońcem i powierzchnią; nie zastępuje odsalania membranowego dla miasta. Noc, chmura i mały dach znaczą małą butelkę. Miejski zakład odwróconej osmozy to inna maszyna: ciśnienie, membrany, wyloty solanki i megawatowe pompy. Dachowy prototyp to nie to samo co instalacje w Perth albo Carlsbad.',
       'Destylatory nie są komunalne. Nie nawadniają gospodarstwa. Sól i kamień i tak zbierają się w wielu konstrukcjach tacowych; zespół MIT twierdził, że ich układ knota może zrzucać sól w nocy: to twierdzenie badawcze do śledzenia, nie skończony produkt. Traktujcie destylator słoneczny jako pozasieciową wodę pitną pod czystym niebem: nie jako zamiennik zakładu odsalania.',
     ],
   },
