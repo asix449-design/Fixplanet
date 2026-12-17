@@ -158,6 +158,49 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "pallass-sandgrouse": {
+      "commonName": "Stepes smilšvistiņa",
+      "nameSource": "https://enciklopedija.lv/skirklis/121012-smil%C5%A1visti%C5%86veid%C4%ABgie-putni-Latvij%C4%81",
+      "hook": "Centrālāzijas stepju un pustuksnešu smilšvistiņa, kuras neregulārie masveida ielidojumi to aiznesuši tālu Eiropā, līdz pat Īrijai un Latvijai.",
+      "imageAlt": "Drukns smilškrāsas putns ar oranžu rīkli un tumši plankumainu, smalki svītrotu muguru iet pa pelēku granti",
+      "what": "Stepes smilšvistiņa (Syrrhaptes paradoxus) ir atklātu, sausu apvidu zemes putns, kas pēc Britu Ornitoloģijas fonda datiem parasti sver apmēram 265 g. Tā barojas ar sēklām un arī ar daudzu dažādu augu zaļajiem dzinumiem. Tā ir daļēji gājputns: daļa putnu ziemā pamet ligzdošanas vietas, citi paliek. Starptautiskā dabas aizsardzības savienība to vērtē kā neapdraudētu sugu.",
+      "range": "Tā dzīvo stepēs un pustuksnešos ar zemu, retu zāli vai krūmiem, kā arī atmatās un pamestos laukos. Šķiet, tā dod priekšroku māla, smilšainām vai akmeņainām augsnēm līdzenumos, pauguraines apvidos un kalnu ielejās, līdz 3250 m augstumam. Visu gadu tā dzīvo Kazahstānā, Uzbekistānā, Kirgizstānā, Mongolijā, Ķīnā un daļā Krievijas, ligzdo Krievijas Āzijas austrumos un ziemo Tadžikistānā un Turkmenistānā.",
+      "story": "Olas tiek dētas no aprīļa vidus līdz jūnijam. Ligzda ir uz zemes, dažreiz krūma vai zāles aizsegā un bieži tuvu citiem pāriem, un dējumā parasti ir trīs olas, dažreiz divas.",
+      "when": "Pasaules 2024. gada novērtējumā neapdraudēta suga. Pasaules populācija nav saskaitīta, bet to uzskata par stabilu, jo nav pierādījumu par samazināšanos vai nopietniem draudiem. Ķīnā to lēš apmēram 100 līdz 10 000 ligzdojošu pāru, Eiropā 0 līdz 10 pāru. Suga ir iekļauta Bernes konvencijas II pielikumā.",
+      "humanRole": "Milzīgais, attālais un reti apdzīvotais areāls, iespējams, padara to mazāk pakļautu draudiem, un 2024. gada pārskats to atrada tikai vienā no septiņām savvaļas dzīvnieku tirdzniecības datu kopām. Neregulārie masveida ielidojumi to aiznesa uz Rietumeiropu, īpaši 1863., 1888. un 1908. gadā, uz Ķīnas ziemeļiem 1860. gadā un uz Mandžūriju 1912. līdz 1913. un 1922. līdz 1923. gadā. Kā klejotājs tā novērota daudzās valstīs, arī Latvijā, Polijā, Īrijā un Lielbritānijā, un Zviedrijā klejojoši putni ir ligzdojuši.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: stepes smilšvistiņa, Apdraudēto sugu Sarkanais saraksts (The IUCN Red List of Threatened Species, 2024)",
+          "url": "https://www.iucnredlist.org/species/22692980/263662143"
+        },
+        {
+          "label": "Latvijas Ornitoloģijas biedrība: Latvijas putnu saraksts",
+          "url": "https://www.latvijasputni.lv/en/birdlist-latvia.html"
+        },
+        {
+          "label": "Britu Ornitoloģijas fonds: putnu fakti, stepes smilšvistiņa (British Trust for Ornithology, BirdFacts)",
+          "url": "https://www.bto.org/understanding-birds/birdfacts/pallass-sandgrouse"
+        },
+        {
+          "label": "Krievijas Ornitoloģijas žurnāls (2026): stepes smilšvistiņa Aizbaikālā (krieviski, CyberLeninka)",
+          "url": "https://cyberleninka.ru/article/n/sadzha-syrrhaptes-paradoxus-v-zabaykalie"
+        },
+        {
+          "label": "Polijas Likumu vēstnesis 2016, 2183. pozīcija: Vides ministra 2016. gada 16. decembra rīkojums par dzīvnieku sugu aizsardzību (Dziennik Ustaw 2016 poz. 2183)",
+          "url": "https://dziennikustaw.gov.pl/D2016000218301.pdf"
+        },
+        {
+          "label": "Nacionālā enciklopēdija: Smilšvistiņveidīgie putni Latvijā",
+          "url": "https://enciklopedija.lv/skirklis/121012-smil%C5%A1visti%C5%86veid%C4%ABgie-putni-Latvij%C4%81"
+        }
+      ],
+      "image": {
+        "caption": "Stepes smilšvistiņa uz kailas, akmeņainas zemes.",
+        "credit": "Foto: Kudaibergen Amirekul, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

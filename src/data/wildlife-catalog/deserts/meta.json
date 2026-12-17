@@ -408,6 +408,95 @@
         "added": "2026-12-16",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "pallass-sandgrouse",
+      "scientificName": "Syrrhaptes paradoxus",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "deserts",
+      "tags": [],
+      "group": "bird",
+      "taxon": {
+        "class": "Aves",
+        "order": "Pterocliformes",
+        "family": "Pteroclidae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-17",
+        "assessmentUrl": "https://www.iucnredlist.org/species/22692980/263662143",
+        "iucnTaxonId": "22692980"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AS",
+            "EU"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "mass": {
+          "value": 265,
+          "unit": "g",
+          "mean": 265,
+          "confidence": "single_source",
+          "basis": "body weight",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "bto-ps-mass",
+              "url": "https://www.bto.org/understanding-birds/birdfacts/pallass-sandgrouse",
+              "title": "British Trust for Ornithology: BirdFacts, Pallas’s Sandgrouse",
+              "use": "counted",
+              "unit": "g",
+              "value": 265,
+              "quote": "Key Stats Status Very rare Weight 265g"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-17"
+        }
+      },
+      "image": {
+        "file": "pallass-sandgrouse.webp",
+        "kind": "photo",
+        "credit": "Kudaibergen Amirekul / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Syrrhaptes_paradoxus_332693418.jpg",
+        "width": 851,
+        "height": 568,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Pallas’s Sandgrouse, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/22692980/263662143"
+        },
+        {
+          "label": "Latvian Ornithological Society: Birds of Latvia, official list",
+          "url": "https://www.latvijasputni.lv/en/birdlist-latvia.html"
+        },
+        {
+          "label": "British Trust for Ornithology: BirdFacts, Pallas’s Sandgrouse",
+          "url": "https://www.bto.org/understanding-birds/birdfacts/pallass-sandgrouse"
+        }
+      ],
+      "provenance": {
+        "batch": "daily-2026-12-17",
+        "added": "2026-12-17",
+        "suppliedBy": []
+      }
     }
   ]
 }

@@ -319,5 +319,14 @@
     "license": "Public domain (NASA)",
     "kind": "hosted-original",
     "note": "One frame of the visualisation, taken from the Wikimedia Commons copy (4320 by 2160 PNG). Cropped at the bottom and sides to remove the title, date bar and colour scale, scaled to 1100 by 550 WebP. No text in the bitmap."
+  },
+  {
+    "file": "el-nino-sst-anomaly-2026-11.webp",
+    "title": "Sea surface temperature anomaly, mean of 1-30 November 2026, NOAA OISST v2.1",
+    "source": "Fix Planet map from NOAA NCEI daily Optimum Interpolation Sea Surface Temperature v2.1 anomalies, mean of the 30 daily fields for 1-30 November 2026 on the 0.25 degree grid, anomaly against the 1971-2000 climatology. Land mask from the same dataset.",
+    "url": "https://www.ncei.noaa.gov/products/optimum-interpolation-sst",
+    "license": "Public domain (NOAA).",
+    "kind": "rendered-from-source",
+    "note": "Diverging scale, red warmer and blue colder. The daily files for 15, 29 and 30 November were preliminary. No text in the image."
   }
 ]

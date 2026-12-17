@@ -3978,6 +3978,105 @@
         "added": "2026-12-16",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "saker-falcon",
+      "scientificName": "Falco cherrug",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "endangered",
+      "tags": [
+        "birds"
+      ],
+      "group": "bird",
+      "taxon": {
+        "class": "Aves",
+        "order": "Falconiformes",
+        "family": "Falconidae"
+      },
+      "iucn": {
+        "category": "EN",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-17",
+        "assessmentUrl": "https://www.iucnredlist.org/species/22696495/204182473",
+        "iucnTaxonId": "22696495"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "EU",
+            "AS",
+            "AF"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.51,
+          "unit": "m",
+          "mean": 0.51,
+          "range": [
+            0.45,
+            0.57
+          ],
+          "confidence": "range_midpoint",
+          "basis": "body length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "tpf-saker-len",
+              "url": "https://www.peregrinefund.org/explore-raptors-species/falcons/saker-falcon",
+              "title": "The Peregrine Fund: Saker Falcon (species profile)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                45,
+                57
+              ],
+              "quote": "Body length: 45-57 cm (17.7-22 in). Wingspan: 97-126 cm (38-49.6 in)"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-17"
+        }
+      },
+      "image": {
+        "file": "saker-falcon.webp",
+        "kind": "photo",
+        "credit": "Oleg Andreyenkov / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BC%D0%BA%D0%B0_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B1%D0%B0%D0%BD%D0%B0.jpg",
+        "width": 852,
+        "height": 1200,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Saker Falcon, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/22696495/204182473"
+        },
+        {
+          "label": "Order of the Ministry of Natural Resources of Russia No. 162 of 24 March 2020: List of animal species in the Red Data Book of the Russian Federation",
+          "url": "https://sudact.ru/law/prikaz-minprirody-rossii-ot-24032020-n-162/"
+        },
+        {
+          "label": "The Peregrine Fund: Saker Falcon (species profile)",
+          "url": "https://www.peregrinefund.org/explore-raptors-species/falcons/saker-falcon"
+        }
+      ],
+      "provenance": {
+        "batch": "daily-2026-12-17",
+        "added": "2026-12-17",
+        "suppliedBy": []
+      }
     }
   ]
 }

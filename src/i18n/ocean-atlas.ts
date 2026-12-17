@@ -285,6 +285,47 @@ const en: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       }
     ]
   },
+  'el-nino': {
+    "title": "El Niño and La Niña",
+    "meta": "NOAA records from 1950 to 2026 and studies",
+    "blurb": "How the tropical Pacific swings between warm El Niño and cool La Niña years. From September to November 2026 the Oceanic Niño Index reached 2.73 °C, its highest three-month value since the record began in 1950, and forecasters expect a strong to very strong El Niño to continue through January to March 2027.",
+    "what": "El Niño is an unusual warming of the surface waters of the central and eastern equatorial Pacific, and La Niña is the opposite, an unusual cooling of the same waters. Together with the swings in air pressure, winds and rainfall above them they make up the El Niño Southern Oscillation. In normal years the trade winds blow west along the equator from South America towards Asia and pile up warm surface water off Asia, so the sea surface is about half a metre higher at Indonesia than at Ecuador and about 8 °C warmer than in the eastern Pacific, where cold, nutrient-rich water wells up from below. During El Niño the trade winds relax, the warm water spreads east, the layer of cold water sinks deeper in the east and upwelling brings up less of it, so the surface warms further. The National Oceanic and Atmospheric Administration of the United States tracks these events with the Oceanic Niño Index, the sea surface temperature anomaly in the Niño 3.4 region of the central equatorial Pacific averaged over three months.",
+    "why": "The effects of El Niño and La Niña reach far beyond the Pacific. During El Niño, rainfall follows the warm water east, with floods in Peru and drought in Indonesia and Australia, and the shift of the main heat source of the tropical atmosphere changes the weather in regions far from the Pacific. Weaker upwelling cuts the supply of nutrients to the sunlit layer, primary production falls and the losses pass up the food chain to the commercial fisheries of the eastern Pacific, which links this card to the Phytoplankton and ocean colour and Marine fisheries cards in this atlas. The ocean also hands heat to the atmosphere. The World Meteorological Organization confirmed 2024 as the warmest year on record, at about 1.55 °C above the pre-industrial level, and noted that short-term spikes in long-term warming can come from natural events such as the El Niño that lasted from mid-2023 to May 2024.",
+    "howToRead": "The map shows the average sea surface temperature anomaly from 1 to 30 November 2026. Fix Planet drew it from the daily Optimum Interpolation Sea Surface Temperature analysis, version 2.1, of the National Centers for Environmental Information of the United States, on a grid of a quarter of a degree, centred on the Pacific. Red is warmer than the 1971 to 2000 average for the same days and blue is colder; the darker the colour, the larger the difference. Land is grey. The long dark red tongue along the equator, from the date line to the coast of South America, is the El Niño. In its discussion of 10 December 2026 the Climate Prediction Center of the United States gave November values of +2.3 °C for the Niño 3.4 index, +3.6 °C for Niño 3 further east and +5.0 °C for Niño 1+2 off South America, and said the event already rivals the strongest on record.",
+    "limits": "An anomaly depends on its baseline. The analysis behind the map compares each day with the 1971 to 2000 average, and because the oceans have warmed since then, much of the map looks warm even far from the Pacific. A fixed baseline also makes it harder to tell El Niño apart from that general warming, so in February 2026 the Climate Prediction Center moved to a Relative Oceanic Niño Index, which compares the central Pacific with the whole tropics instead. On that index the chance of the event reaching +2.5 °C in November to January had fallen to 1 in 4 by December 2026. The traditional index begins in 1950, so the record holds only a few very strong events: before 2026 its highest values came in late 2015 (2.59 °C) and late 1997 (2.37 °C). How El Niño will change as the climate warms is still being studied. Cai and colleagues (Nature Climate Change, 2014) found in climate models a doubling in how often extreme El Niño events occur in response to greenhouse warming.",
+    "caption": "Average sea surface temperature anomaly from 1 to 30 November 2026, against the 1971 to 2000 average. Red is warmer, blue is colder, land is grey. The warm tongue along the equatorial Pacific is the El Niño.",
+    "credit": "Map: Fix Planet, drawn from daily Optimum Interpolation Sea Surface Temperature data, version 2.1, of the National Centers for Environmental Information of the United States National Oceanic and Atmospheric Administration (https://www.ncei.noaa.gov/products/optimum-interpolation-sst). Licence: public domain.",
+    "sources": [
+      {
+        "label": "NOAA Climate Prediction Center: ENSO Diagnostic Discussion, 10 December 2026",
+        "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.shtml"
+      },
+      {
+        "label": "NOAA Climate Prediction Center: Oceanic Niño Index (ONI), data from 1950",
+        "url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt"
+      },
+      {
+        "label": "NOAA Climate Prediction Center: CPC adopts Relative Oceanic Niño Index (RONI) for reliable, responsive monitoring and tracking of ENSO (February 2026)",
+        "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/announcement.php"
+      },
+      {
+        "label": "NOAA Pacific Marine Environmental Laboratory: What is El Niño?",
+        "url": "https://www.pmel.noaa.gov/elnino/what-is-el-nino"
+      },
+      {
+        "label": "NOAA National Centers for Environmental Information: Optimum Interpolation Sea Surface Temperature (OISST) v2.1",
+        "url": "https://www.ncei.noaa.gov/products/optimum-interpolation-sst"
+      },
+      {
+        "label": "World Meteorological Organization (10 January 2025): WMO confirms 2024 as warmest year on record at about 1.55°C above pre-industrial level",
+        "url": "https://wmo.int/media/press-release/wmo-confirms-2024-warmest-year-record-about-155degc-above-pre-industrial-level"
+      },
+      {
+        "label": "Cai et al., Nature Climate Change (2014): Increasing frequency of extreme El Niño events due to greenhouse warming",
+        "url": "https://doi.org/10.1038/nclimate2100"
+      }
+    ]
+  },
   ...oceanBlueCopy.en,
 };
 
@@ -504,6 +545,47 @@ const ru: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       {
         "label": "Cael и соавторы, Geophysical Research Letters (2026): хлорофилл поверхности океана, становится ли зелёное зеленее, а синее синее?",
         "url": "https://doi.org/10.1029/2025GL120527"
+      }
+    ]
+  },
+  'el-nino': {
+    "title": "Эль-Ниньо и Ла-Нинья",
+    "meta": "Данные Национального управления океанических и атмосферных исследований США с 1950 по 2026 год и исследования",
+    "blurb": "Как тропическая часть Тихого океана колеблется между тёплыми годами Эль-Ниньо и холодными годами Ла-Нинья. С сентября по ноябрь 2026 года океанический индекс Эль-Ниньо достиг 2,73 °C, самого высокого трёхмесячного значения с начала ряда в 1950 году, а прогнозисты ожидают, что сильное или очень сильное Эль-Ниньо продлится с января по март 2027 года.",
+    "what": "Эль-Ниньо называют необычное потепление поверхностных вод в центральной и восточной части экваториального Тихого океана, а Ла-Нинья противоположное явление, необычное похолодание тех же вод. Вместе с колебаниями атмосферного давления, ветров и осадков над ними они составляют Эль-Ниньо и Южное колебание. В обычные годы пассаты дуют вдоль экватора на запад, от Южной Америки к Азии, и нагоняют тёплую поверхностную воду к берегам Азии, поэтому уровень моря у Индонезии примерно на полметра выше, чем у Эквадора, а поверхность моря примерно на 8 °C теплее, чем на востоке Тихого океана, где из глубины поднимается холодная, богатая питательными веществами вода. Во время Эль-Ниньо пассаты ослабевают, тёплая вода растекается на восток, слой холодной воды на востоке опускается глубже и подъём глубинных вод приносит её меньше, поэтому поверхность прогревается ещё сильнее. Национальное управление океанических и атмосферных исследований США следит за этими событиями по океаническому индексу Эль-Ниньо, аномалии температуры поверхности моря в районе Ниньо 3.4 в центральной части экваториального Тихого океана, усреднённой за три месяца.",
+    "why": "Влияние Эль-Ниньо и Ла-Нинья выходит далеко за пределы Тихого океана. Во время Эль-Ниньо дожди смещаются на восток вслед за тёплой водой: в Перу случаются наводнения, а в Индонезии и Австралии засухи, и смещение главного источника тепла тропической атмосферы меняет погоду в районах, далёких от Тихого океана. Ослабленный подъём глубинных вод сокращает поступление питательных веществ в освещённый слой, первичная продукция падает, и потери передаются вверх по пищевой цепи, вплоть до промыслового рыболовства на востоке Тихого океана; поэтому эта карточка связана с карточками «Фитопланктон и цвет океана» и «Морское рыболовство» в этом атласе. Океан также отдаёт тепло атмосфере. Всемирная метеорологическая организация подтвердила, что 2024 год стал самым тёплым за историю наблюдений, примерно на 1,55 °C выше доиндустриального уровня, и отметила, что кратковременные скачки на фоне долгосрочного потепления могут вызывать природные явления, такие как Эль-Ниньо, длившееся с середины 2023 года до мая 2024 года.",
+    "howToRead": "Карта показывает среднюю аномалию температуры поверхности моря с 1 по 30 ноября 2026 года. Fix Planet построил её по ежедневному анализу оптимальной интерполяции температуры поверхности моря, версия 2.1, Национальных центров экологической информации США, на сетке в четверть градуса, с Тихим океаном в центре. Красный цвет означает воду теплее среднего за период с 1971 по 2000 год для тех же дней, синий холоднее; чем темнее цвет, тем больше разница. Суша серая. Длинный тёмно-красный язык вдоль экватора, от линии перемены дат до берегов Южной Америки, и есть Эль-Ниньо. В обсуждении от 10 декабря 2026 года Центр прогнозирования климата США привёл ноябрьские значения: +2,3 °C для индекса Ниньо 3.4, +3,6 °C для района Ниньо 3 восточнее и +5,0 °C для района Ниньо 1+2 у Южной Америки, и отметил, что событие уже соперничает с сильнейшими за историю наблюдений.",
+    "limits": "Аномалия зависит от базового периода. Анализ, по которому построена карта, сравнивает каждый день со средним за период с 1971 по 2000 год, а поскольку океаны с тех пор потеплели, большая часть карты выглядит тёплой даже вдали от Тихого океана. Неподвижная база также мешает отличить Эль-Ниньо от этого общего потепления, поэтому в феврале 2026 года Центр прогнозирования климата перешёл на относительный океанический индекс Эль-Ниньо, который сравнивает центральную часть Тихого океана со всеми тропиками. По этому индексу к декабрю 2026 года вероятность того, что событие достигнет +2,5 °C в ноябре, декабре и январе, снизилась до 1 из 4. Традиционный индекс начинается в 1950 году, поэтому в ряду мало очень сильных событий: до 2026 года самые высокие значения приходились на конец 2015 года (2,59 °C) и конец 1997 года (2,37 °C). Как Эль-Ниньо изменится при потеплении климата, ещё изучают. Cai с соавторами (Nature Climate Change, 2014) обнаружили в климатических моделях удвоение частоты экстремальных Эль-Ниньо в ответ на парниковое потепление.",
+    "caption": "Средняя аномалия температуры поверхности моря с 1 по 30 ноября 2026 года относительно среднего за период с 1971 по 2000 год. Красный теплее, синий холоднее, суша серая. Тёплый язык вдоль экваториальной части Тихого океана и есть Эль-Ниньо.",
+    "credit": "Карта: Fix Planet, по ежедневным данным оптимальной интерполяции температуры поверхности моря, версия 2.1, Национальных центров экологической информации Национального управления океанических и атмосферных исследований США (https://www.ncei.noaa.gov/products/optimum-interpolation-sst). Лицензия: общественное достояние.",
+    "sources": [
+      {
+        "label": "Центр прогнозирования климата Национального управления океанических и атмосферных исследований США: диагностическое обсуждение Эль-Ниньо и Южного колебания, 10 декабря 2026 года",
+        "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.shtml"
+      },
+      {
+        "label": "Центр прогнозирования климата Национального управления океанических и атмосферных исследований США: океанический индекс Эль-Ниньо, данные с 1950 года",
+        "url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt"
+      },
+      {
+        "label": "Центр прогнозирования климата Национального управления океанических и атмосферных исследований США: переход на относительный океанический индекс Эль-Ниньо (февраль 2026 года)",
+        "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/announcement.php"
+      },
+      {
+        "label": "Тихоокеанская лаборатория морской среды Национального управления океанических и атмосферных исследований США: что такое Эль-Ниньо?",
+        "url": "https://www.pmel.noaa.gov/elnino/what-is-el-nino"
+      },
+      {
+        "label": "Национальные центры экологической информации США: оптимальная интерполяция температуры поверхности моря, версия 2.1",
+        "url": "https://www.ncei.noaa.gov/products/optimum-interpolation-sst"
+      },
+      {
+        "label": "Всемирная метеорологическая организация (10 января 2025 года): ВМО подтверждает, что 2024 год стал самым тёплым за историю наблюдений, примерно на 1,55 °C выше доиндустриального уровня",
+        "url": "https://wmo.int/media/press-release/wmo-confirms-2024-warmest-year-record-about-155degc-above-pre-industrial-level"
+      },
+      {
+        "label": "Cai и соавторы, Nature Climate Change (2014): учащение экстремальных Эль-Ниньо из-за парникового потепления",
+        "url": "https://doi.org/10.1038/nclimate2100"
       }
     ]
   },
@@ -728,6 +810,47 @@ const pl: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       }
     ]
   },
+  'el-nino': {
+    "title": "El Niño i La Niña",
+    "meta": "Dane Narodowej Administracji Oceanicznej i Atmosferycznej Stanów Zjednoczonych z lat 1950 do 2026 i badania",
+    "blurb": "Jak tropikalny Pacyfik waha się między ciepłymi latami El Niño a chłodnymi latami La Niña. Od września do listopada 2026 roku oceaniczny indeks El Niño osiągnął 2,73 °C, najwyższą trzymiesięczną wartość od początku pomiarów w 1950 roku, a prognostycy oczekują, że silne lub bardzo silne El Niño potrwa od stycznia do marca 2027 roku.",
+    "what": "El Niño to niezwykłe ocieplenie wód powierzchniowych środkowego i wschodniego równikowego Pacyfiku, a La Niña to zjawisko odwrotne, niezwykłe ochłodzenie tych samych wód. Razem z wahaniami ciśnienia powietrza, wiatrów i opadów nad nimi tworzą El Niño i Oscylację Południową. W zwykłych latach pasaty wieją wzdłuż równika na zachód, od Ameryki Południowej ku Azji, i spiętrzają ciepłą wodę powierzchniową u wybrzeży Azji, więc powierzchnia morza jest przy Indonezji o około pół metra wyżej niż przy Ekwadorze i o około 8 °C cieplejsza niż na wschodnim Pacyfiku, gdzie z głębin wypływa zimna, bogata w składniki odżywcze woda. W czasie El Niño pasaty słabną, ciepła woda rozlewa się na wschód, warstwa zimnej wody na wschodzie opada głębiej, a wypływ głębinowy wynosi jej mniej, więc powierzchnia nagrzewa się jeszcze bardziej. Narodowa Administracja Oceaniczna i Atmosferyczna Stanów Zjednoczonych śledzi te zjawiska za pomocą oceanicznego indeksu El Niño, czyli anomalii temperatury powierzchni morza w regionie Niño 3.4 na środkowym równikowym Pacyfiku, uśrednionej z trzech miesięcy.",
+    "why": "Skutki El Niño i La Niña sięgają daleko poza Pacyfik. W czasie El Niño opady przesuwają się na wschód za ciepłą wodą, z powodziami w Peru i suszą w Indonezji i Australii, a przesunięcie głównego źródła ciepła tropikalnej atmosfery zmienia pogodę w regionach odległych od Pacyfiku. Słabszy wypływ głębinowy ogranicza dopływ składników odżywczych do oświetlonej warstwy, produkcja pierwotna spada, a straty przechodzą w górę łańcucha pokarmowego aż do rybołówstwa przemysłowego na wschodnim Pacyfiku, co łączy tę kartę z kartami «Fitoplankton i barwa oceanu» i «Rybołówstwo morskie» w tym atlasie. Ocean oddaje też ciepło atmosferze. Światowa Organizacja Meteorologiczna potwierdziła, że rok 2024 był najcieplejszy w historii pomiarów, o około 1,55 °C powyżej poziomu przedprzemysłowego, i zauważyła, że krótkotrwałe skoki na tle długotrwałego ocieplenia mogą wywoływać zjawiska naturalne, takie jak El Niño, które trwało od połowy 2023 roku do maja 2024 roku.",
+    "howToRead": "Mapa pokazuje średnią anomalię temperatury powierzchni morza od 1 do 30 listopada 2026 roku. Fix Planet narysował ją na podstawie dziennej analizy optymalnej interpolacji temperatury powierzchni morza, wersja 2.1, Narodowych Centrów Informacji o Środowisku Stanów Zjednoczonych, na siatce co ćwierć stopnia, z Pacyfikiem w środku. Czerwień oznacza wodę cieplejszą od średniej z lat 1971 do 2000 dla tych samych dni, błękit chłodniejszą; im ciemniejszy kolor, tym większa różnica. Ląd jest szary. Długi ciemnoczerwony jęzor wzdłuż równika, od linii zmiany daty do wybrzeży Ameryki Południowej, to właśnie El Niño. W dyskusji z 10 grudnia 2026 roku Centrum Prognoz Klimatycznych Stanów Zjednoczonych podało listopadowe wartości +2,3 °C dla indeksu Niño 3.4, +3,6 °C dla regionu Niño 3 dalej na wschód i +5,0 °C dla regionu Niño 1+2 u wybrzeży Ameryki Południowej, i stwierdziło, że zjawisko już dorównuje najsilniejszym w historii pomiarów.",
+    "limits": "Anomalia zależy od okresu odniesienia. Analiza, z której powstała mapa, porównuje każdy dzień ze średnią z lat 1971 do 2000, a ponieważ oceany od tego czasu się ociepliły, duża część mapy wygląda na ciepłą nawet daleko od Pacyfiku. Stały okres odniesienia utrudnia też odróżnienie El Niño od tego ogólnego ocieplenia, dlatego w lutym 2026 roku Centrum Prognoz Klimatycznych przeszło na względny oceaniczny indeks El Niño, który porównuje środkowy Pacyfik z całymi tropikami. Według tego indeksu szansa, że zjawisko osiągnie +2,5 °C w listopadzie, grudniu i styczniu, spadła do grudnia 2026 roku do 1 na 4. Tradycyjny indeks zaczyna się w 1950 roku, więc w zapisie jest niewiele bardzo silnych zjawisk: przed 2026 rokiem najwyższe wartości przypadły na koniec 2015 roku (2,59 °C) i koniec 1997 roku (2,37 °C). Jak El Niño zmieni się wraz z ocieplaniem klimatu, wciąż się bada. Cai i współautorzy (Nature Climate Change, 2014) stwierdzili w modelach klimatu podwojenie częstości ekstremalnych El Niño w odpowiedzi na ocieplenie cieplarniane.",
+    "caption": "Średnia anomalia temperatury powierzchni morza od 1 do 30 listopada 2026 roku względem średniej z lat 1971 do 2000. Czerwień jest cieplejsza, błękit chłodniejszy, ląd szary. Ciepły jęzor wzdłuż równikowego Pacyfiku to El Niño.",
+    "credit": "Mapa: Fix Planet, na podstawie dziennych danych optymalnej interpolacji temperatury powierzchni morza, wersja 2.1, Narodowych Centrów Informacji o Środowisku Narodowej Administracji Oceanicznej i Atmosferycznej Stanów Zjednoczonych (https://www.ncei.noaa.gov/products/optimum-interpolation-sst). Licencja: domena publiczna.",
+    "sources": [
+      {
+        "label": "Centrum Prognoz Klimatycznych Narodowej Administracji Oceanicznej i Atmosferycznej Stanów Zjednoczonych: dyskusja diagnostyczna El Niño i Oscylacji Południowej, 10 grudnia 2026",
+        "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.shtml"
+      },
+      {
+        "label": "Centrum Prognoz Klimatycznych Narodowej Administracji Oceanicznej i Atmosferycznej Stanów Zjednoczonych: oceaniczny indeks El Niño, dane od 1950 roku",
+        "url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt"
+      },
+      {
+        "label": "Centrum Prognoz Klimatycznych Narodowej Administracji Oceanicznej i Atmosferycznej Stanów Zjednoczonych: przejście na względny oceaniczny indeks El Niño (luty 2026)",
+        "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/announcement.php"
+      },
+      {
+        "label": "Pacyficzne Laboratorium Środowiska Morskiego Narodowej Administracji Oceanicznej i Atmosferycznej Stanów Zjednoczonych: czym jest El Niño?",
+        "url": "https://www.pmel.noaa.gov/elnino/what-is-el-nino"
+      },
+      {
+        "label": "Narodowe Centra Informacji o Środowisku Stanów Zjednoczonych: optymalna interpolacja temperatury powierzchni morza, wersja 2.1",
+        "url": "https://www.ncei.noaa.gov/products/optimum-interpolation-sst"
+      },
+      {
+        "label": "Światowa Organizacja Meteorologiczna (10 stycznia 2025): potwierdzenie, że rok 2024 był najcieplejszy w historii pomiarów, o około 1,55 °C powyżej poziomu przedprzemysłowego",
+        "url": "https://wmo.int/media/press-release/wmo-confirms-2024-warmest-year-record-about-155degc-above-pre-industrial-level"
+      },
+      {
+        "label": "Cai i współautorzy, Nature Climate Change (2014): coraz częstsze ekstremalne El Niño z powodu ocieplenia cieplarnianego",
+        "url": "https://doi.org/10.1038/nclimate2100"
+      }
+    ]
+  },
   ...oceanBlueCopy.pl,
 };
 
@@ -947,6 +1070,47 @@ const lv: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       {
         "label": "Cael un līdzautori, Geophysical Research Letters (2026): okeāna virsmas hlorofils, vai zaļais kļūst zaļāks un zilais zilāks?",
         "url": "https://doi.org/10.1029/2025GL120527"
+      }
+    ]
+  },
+  'el-nino': {
+    "title": "El Ninjo un La Ninja",
+    "meta": "ASV Nacionālās okeānu un atmosfēras pārvaldes dati no 1950. līdz 2026. gadam un pētījumi",
+    "blurb": "Kā Klusā okeāna tropiskā daļa svārstās starp siltajiem El Ninjo un vēsajiem La Ninja gadiem. No 2026. gada septembra līdz novembrim okeāna El Ninjo indekss sasniedza 2,73 °C, augstāko trīs mēnešu vērtību kopš datu rindas sākuma 1950. gadā, un prognozētāji sagaida, ka spēcīgs vai ļoti spēcīgs El Ninjo turpināsies no 2027. gada janvāra līdz martam.",
+    "what": "El Ninjo ir neparasta virszemes ūdeņu sasilšana Klusā okeāna ekvatoriālās daļas centrā un austrumos, bet La Ninja ir pretēja parādība, to pašu ūdeņu neparasta atdzišana. Kopā ar gaisa spiediena, vēju un nokrišņu svārstībām virs tiem tie veido El Ninjo un Dienvidu oscilāciju. Parastos gados pasāti pūš gar ekvatoru uz rietumiem, no Dienvidamerikas uz Āziju, un sadzen silto virszemes ūdeni pie Āzijas krastiem, tāpēc jūras virsma pie Indonēzijas ir apmēram par pusmetru augstāka nekā pie Ekvadoras un apmēram par 8 °C siltāka nekā Klusā okeāna austrumos, kur no dziļuma paceļas auksts, barības vielām bagāts ūdens. El Ninjo laikā pasāti pavājinās, siltais ūdens izplūst uz austrumiem, aukstā ūdens slānis austrumos nolaižas dziļāk un dziļūdens pacelšanās to atnes mazāk, tāpēc virsma sasilst vēl vairāk. ASV Nacionālā okeānu un atmosfēras pārvalde šos notikumus seko ar okeāna El Ninjo indeksu, kas ir jūras virsmas temperatūras anomālija Ninjo 3.4 apgabalā Klusā okeāna ekvatoriālās daļas centrā, vidējota trīs mēnešos.",
+    "why": "El Ninjo un La Ninja ietekme sniedzas tālu ārpus Klusā okeāna. El Ninjo laikā nokrišņi seko siltajam ūdenim uz austrumiem, ar plūdiem Peru un sausumu Indonēzijā un Austrālijā, un tropiskās atmosfēras galvenā siltuma avota nobīde maina laikapstākļus apgabalos tālu no Klusā okeāna. Vājāka dziļūdens pacelšanās samazina barības vielu pieplūdi apgaismotajam slānim, primārā produkcija krītas, un zaudējumi pāriet augšup pa barības ķēdi līdz pat rūpnieciskajai zvejai Klusā okeāna austrumos, kas saista šo karti ar šī atlanta kartēm «Fitoplanktons un okeāna krāsa» un «Jūras zvejniecība». Okeāns arī atdod siltumu atmosfērai. Pasaules Meteoroloģijas organizācija apstiprināja, ka 2024. gads bija siltākais novērojumu vēsturē, apmēram par 1,55 °C virs pirmsindustriālā līmeņa, un norādīja, ka īslaicīgus lēcienus ilgtermiņa sasilšanas fonā var izraisīt dabas parādības, piemēram, El Ninjo, kas ilga no 2023. gada vidus līdz 2024. gada maijam.",
+    "howToRead": "Karte rāda vidējo jūras virsmas temperatūras anomāliju no 2026. gada 1. līdz 30. novembrim. Fix Planet to uzzīmēja pēc ASV Nacionālo vides informācijas centru ikdienas jūras virsmas temperatūras optimālās interpolācijas analīzes, 2.1. versija, ceturtdaļgrāda režģī, ar Kluso okeānu centrā. Sarkanā krāsa ir siltāka par 1971. līdz 2000. gada vidējo tajās pašās dienās, zilā vēsāka; jo tumšāka krāsa, jo lielāka atšķirība. Sauszeme ir pelēka. Garā tumšsarkanā mēle gar ekvatoru, no datumu maiņas līnijas līdz Dienvidamerikas krastam, ir El Ninjo. 2026. gada 10. decembra diskusijā ASV Klimata prognožu centrs norādīja novembra vērtības: +2,3 °C Ninjo 3.4 indeksam, +3,6 °C Ninjo 3 apgabalam tālāk uz austrumiem un +5,0 °C Ninjo 1+2 apgabalam pie Dienvidamerikas, un minēja, ka notikums jau līdzinās spēcīgākajiem novērojumu vēsturē.",
+    "limits": "Anomālija ir atkarīga no bāzes perioda. Analīze, pēc kuras veidota karte, salīdzina katru dienu ar 1971. līdz 2000. gada vidējo, un, tā kā okeāni kopš tā laika ir sasiluši, liela daļa kartes izskatās silta pat tālu no Klusā okeāna. Nemainīgs bāzes periods arī apgrūtina El Ninjo atšķiršanu no šīs vispārējās sasilšanas, tāpēc 2026. gada februārī Klimata prognožu centrs pārgāja uz relatīvo okeāna El Ninjo indeksu, kas Klusā okeāna centrālo daļu salīdzina ar visiem tropiem. Pēc šī indeksa līdz 2026. gada decembrim iespēja, ka notikums sasniegs +2,5 °C novembrī, decembrī un janvārī, bija sarukusi līdz 1 no 4. Tradicionālais indekss sākas 1950. gadā, tāpēc datu rindā ir maz ļoti spēcīgu notikumu: pirms 2026. gada augstākās vērtības bija 2015. gada beigās (2,59 °C) un 1997. gada beigās (2,37 °C). Kā El Ninjo mainīsies, klimatam sasilstot, vēl tiek pētīts. Cai un līdzautori (Nature Climate Change, 2014) klimata modeļos konstatēja ekstrēmu El Ninjo notikumu biežuma divkāršošanos kā atbildi uz siltumnīcefekta sasilšanu.",
+    "caption": "Vidējā jūras virsmas temperatūras anomālija no 2026. gada 1. līdz 30. novembrim attiecībā pret 1971. līdz 2000. gada vidējo. Sarkanā ir siltāka, zilā vēsāka, sauszeme pelēka. Siltā mēle gar Klusā okeāna ekvatoriālo daļu ir El Ninjo.",
+    "credit": "Karte: Fix Planet, pēc ASV Nacionālās okeānu un atmosfēras pārvaldes Nacionālo vides informācijas centru ikdienas jūras virsmas temperatūras optimālās interpolācijas datiem, 2.1. versija (https://www.ncei.noaa.gov/products/optimum-interpolation-sst). Licence: publiskais domēns.",
+    "sources": [
+      {
+        "label": "ASV Nacionālās okeānu un atmosfēras pārvaldes Klimata prognožu centrs: El Ninjo un Dienvidu oscilācijas diagnostiskā diskusija, 2026. gada 10. decembris",
+        "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.shtml"
+      },
+      {
+        "label": "ASV Nacionālās okeānu un atmosfēras pārvaldes Klimata prognožu centrs: okeāna El Ninjo indekss, dati kopš 1950. gada",
+        "url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt"
+      },
+      {
+        "label": "ASV Nacionālās okeānu un atmosfēras pārvaldes Klimata prognožu centrs: pāreja uz relatīvo okeāna El Ninjo indeksu (2026. gada februāris)",
+        "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/announcement.php"
+      },
+      {
+        "label": "ASV Nacionālās okeānu un atmosfēras pārvaldes Klusā okeāna jūras vides laboratorija: kas ir El Ninjo?",
+        "url": "https://www.pmel.noaa.gov/elnino/what-is-el-nino"
+      },
+      {
+        "label": "ASV Nacionālie vides informācijas centri: jūras virsmas temperatūras optimālā interpolācija, 2.1. versija",
+        "url": "https://www.ncei.noaa.gov/products/optimum-interpolation-sst"
+      },
+      {
+        "label": "Pasaules Meteoroloģijas organizācija (2025. gada 10. janvāris): apstiprināts, ka 2024. gads bijis siltākais novērojumu vēsturē, apmēram par 1,55 °C virs pirmsindustriālā līmeņa",
+        "url": "https://wmo.int/media/press-release/wmo-confirms-2024-warmest-year-record-about-155degc-above-pre-industrial-level"
+      },
+      {
+        "label": "Cai un līdzautori, Nature Climate Change (2014): ekstrēmu El Ninjo notikumu biežuma pieaugums siltumnīcefekta sasilšanas dēļ",
+        "url": "https://doi.org/10.1038/nclimate2100"
       }
     ]
   },
