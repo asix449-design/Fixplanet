@@ -32,9 +32,9 @@ const title = `${map.title}: Fix Planet`;
     <div class="maps-hero-shade"></div>
     <div class="wrap maps-hero-copy">
       <p>
-        <a class="maps-back" href={localizePath('/maps', locale)}>{page.back}</a>
+        <a class="maps-back" href={localizePath('/maps', locale)} data-pagefind-ignore="all">{page.back}</a>
       </p>
-      <div class="eyebrow maps-eyebrow">{page.categories[map.category]}</div>
+      <div class="eyebrow maps-eyebrow" data-pagefind-ignore="all">{page.categories[map.category]}</div>
       <h1 id="map-detail-heading">{map.title}</h1>
       <p>{map.hook}</p>
     </div>
@@ -85,7 +85,7 @@ const title = `${map.title}: Fix Planet`;
           </figcaption>
         </figure>
         <div class="prose map-detail-copy">
-          <div class="meta-row">
+          <div class="meta-row" data-pagefind-ignore="all">
             <span class="pill">{page.categories[map.category]}</span>
             <span class="pill">{map.year}</span>
             <span class="pill">{map.sourceShort}</span>

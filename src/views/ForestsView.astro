@@ -82,7 +82,7 @@ const pageTitle = activePanel
         <div class="wrap forests-hero-inner">
           <div class="forests-hero-stats">
             <div class="forests-hero-panel">
-              <p class="forests-hero-kicker">{page.eyebrow}</p>
+              <p class="forests-hero-kicker" data-pagefind-ignore="all">{page.eyebrow}</p>
               <h1 class="forests-hero-title">{page.panels.numbers}</h1>
               <p class="forests-hero-note">{page.heroNote}</p>
             </div>
@@ -171,7 +171,7 @@ const pageTitle = activePanel
         </div>
 
         <div class="forest-map" data-forest-map>
-          <div class="forest-mode" role="tablist" aria-label={page.scrubberAria}>
+          <div class="forest-mode" role="tablist" aria-label={page.scrubberAria} data-pagefind-ignore="all">
             <button type="button" class="forest-mode-btn is-active" data-forest-mode="satellite" role="tab" aria-selected="true">
               {page.modeSatellite}
             </button>
@@ -215,7 +215,7 @@ const pageTitle = activePanel
             data-forest-range
           />
 
-          <nav class="borders-scrubber forest-year-chips" aria-label={page.scrubberAria} data-forest-chips>
+          <nav class="borders-scrubber forest-year-chips" aria-label={page.scrubberAria} data-forest-chips data-pagefind-ignore="all">
             {
               satelliteFrames.map((frame, index) => (
                 <button
@@ -286,7 +286,7 @@ const pageTitle = activePanel
                     {frame.sourceOrg}. {page.vintageLabel}: {frame.vintage}.
                   </figcaption>
                 </figure>
-                <div class="meta-row">
+                <div class="meta-row" data-pagefind-ignore="all">
                   <span class="pill">{page.fidelityReconstruction}</span>
                   <span class="pill">{frame.label}</span>
                   <span class="pill">{frame.sourceShort}</span>

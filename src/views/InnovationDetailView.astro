@@ -66,9 +66,9 @@ if (item.figureCredit && item.licenseLabel && item.figureCredit.includes(item.li
     <div class="wildlife-page-hero-shade innovations-hero-shade"></div>
     <div class="wrap wildlife-page-hero-copy">
       <p>
-        <a class="maps-back" href={localizePath('/innovations', locale)}>{backLabel}</a>
+        <a class="maps-back" href={localizePath('/innovations', locale)} data-pagefind-ignore="all">{backLabel}</a>
       </p>
-      <div class="eyebrow wildlife-on-dark">{page.areas[item.area]}</div>
+      <div class="eyebrow wildlife-on-dark" data-pagefind-ignore="all">{page.areas[item.area]}</div>
       <h1 id="innovation-heading">{item.title}</h1>
     </div>
   </header>
@@ -116,7 +116,7 @@ if (item.figureCredit && item.licenseLabel && item.figureCredit.includes(item.li
         </figcaption>
       </figure>
       <div class="prose wildlife-prose innovations-prose">
-        <div class="meta-row">
+        <div class="meta-row" data-pagefind-ignore="all">
           <span class="pill">{page.areas[item.area]}</span>
           <span class:list={['pill', `status-${item.status}`]}>
             {page.status[item.status]}

@@ -51,11 +51,11 @@ const urlPattern = /(https?:\/\/[^\s)]+)/g;
     <div class="wildlife-page-hero-shade solutions-hero-shade"></div>
     <div class="wrap wildlife-page-hero-copy">
       <p>
-        <a class="maps-back" href={localizePath('/solutions', locale)}>{ui.solutionsPage.back}</a>
+        <a class="maps-back" href={localizePath('/solutions', locale)} data-pagefind-ignore="all">{ui.solutionsPage.back}</a>
         {' · '}
-        <a class="maps-back" href={energyHref}>{ui.solutionsPage.tags.energy}</a>
+        <a class="maps-back" href={energyHref} data-pagefind-ignore="all">{ui.solutionsPage.tags.energy}</a>
       </p>
-      <div class="eyebrow wildlife-on-dark">{ui.solutionsPage.tags.energy}</div>
+      <div class="eyebrow wildlife-on-dark" data-pagefind-ignore="all">{ui.solutionsPage.tags.energy}</div>
       <h1 id="energy-solution-heading">{item.title}</h1>
       <p>{item.hook}</p>
     </div>
@@ -86,7 +86,7 @@ const urlPattern = /(https?:\/\/[^\s)]+)/g;
         </figcaption>
       </figure>
       <div class="prose wildlife-prose solutions-prose">
-        <div class="meta-row">
+        <div class="meta-row" data-pagefind-ignore="all">
           <span class="pill">{ui.solutionsPage.tags.energy}</span>
         </div>
         <h2>{headings.what}</h2>

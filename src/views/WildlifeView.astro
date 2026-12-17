@@ -90,7 +90,7 @@ const backdropHeight = hub ? wildlifeHubBackdrop.height : 1024;
         <div class="wrap wildlife-hub-hero-inner">
           <div class="wildlife-hub-hero-panel">
             <p class="visually-hidden">{ui.wildlifePage.hubHeroAlt}</p>
-            <p class="forests-hero-kicker">{ui.wildlifePage.eyebrow}</p>
+            <p class="forests-hero-kicker" data-pagefind-ignore="all">{ui.wildlifePage.eyebrow}</p>
             <h1 class="forests-hero-title">{ui.wildlifePage.title}</h1>
             <p class="forests-hero-note">{ui.wildlifePage.lead}</p>
             <p class="oceans-hero-credit">{ui.wildlifePage.photoCredit}</p>
@@ -137,8 +137,8 @@ const backdropHeight = hub ? wildlifeHubBackdrop.height : 1024;
     ) : isHumanShelf ? (
       <div class="shelf-page">
         <div class="wrap">
-          <p class="shelf-page-back">
-            <a class="maps-back" href={wildlifeHref}>{ui.wildlifePage.back}</a>
+          <p class="shelf-page-back" data-pagefind-ignore="all">
+            <a class="maps-back" href={wildlifeHref} data-pagefind-ignore="all">{ui.wildlifePage.back}</a>
           </p>
         </div>
       </div>
@@ -159,7 +159,7 @@ const backdropHeight = hub ? wildlifeHubBackdrop.height : 1024;
               />
             </figure>
             <div class="wildlife-copy-card">
-              <div class="eyebrow">{ui.wildlifePage.heroEyebrow}</div>
+              <div class="eyebrow" data-pagefind-ignore="all">{ui.wildlifePage.heroEyebrow}</div>
               <h1 id="our-species"><em>{ui.wildlifePage.scientificName}</em></h1>
               <dl class="wildlife-stats">
                 <div>

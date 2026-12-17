@@ -46,7 +46,7 @@ function share(part: number): string {
 
     {
       scale.tabs.length > 1 && (
-        <div class="size-scale-nav value-scale-tabs" role="tablist" aria-label={scale.title} data-value-switch>
+        <div class="size-scale-nav value-scale-tabs" role="tablist" aria-label={scale.title} data-value-switch data-pagefind-ignore="all">
           {
             scale.tabs.map((tab) => {
               const selected = tab.id === scale.defaultTab;

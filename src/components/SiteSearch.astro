@@ -1,0 +1,262 @@
+---
+import { getUi, resolveLocale } from '../i18n';
+
+const locale = resolveLocale(Astro.currentLocale);
+const ui = getUi(locale);
+const copy = ui.search;
+---
+
+<div class="site-search" data-site-search data-pagefind-ignore="all">
+  <button
+    class="search-toggle"
+    type="button"
+    data-search-open
+    aria-expanded="false"
+    aria-controls="site-search-panel"
+    aria-label={copy.open}
+  >
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <circle cx="10.5" cy="10.5" r="6.25" fill="none" stroke="currentColor" stroke-width="2"></circle>
+      <path d="M15.2 15.2 L20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+    </svg>
+  </button>
+  <div id="site-search-panel" class="search-panel" data-search-panel hidden>
+    <div class="search-panel-inner">
+      <form class="search-form" role="search" data-search-form action="">
+        <label class="visually-hidden" for="site-search-input">{copy.placeholder}</label>
+        <input
+          id="site-search-input"
+          class="search-input"
+          data-search-input
+          type="search"
+          name="q"
+          placeholder={copy.placeholder}
+          autocomplete="off"
+          autocapitalize="off"
+          spellcheck="false"
+          enterkeyhint="search"
+          aria-autocomplete="list"
+          aria-controls="site-search-results"
+        />
+        <button class="search-submit" type="submit">{copy.submit}</button>
+        <button class="search-clear" type="button" data-search-clear hidden>{copy.clear}</button>
+        <button class="search-close" type="button" data-search-close aria-label={copy.close}>
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M6 6 L18 18 M18 6 L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+          </svg>
+        </button>
+      </form>
+      <p class="search-hint" data-search-hint>{copy.hint}</p>
+      <p id="site-search-status" class="search-status" data-search-status role="status"></p>
+      <ul id="site-search-results" class="search-results" data-search-results aria-labelledby="site-search-status"></ul>
+    </div>
+  </div>
+</div>
+
+<script is:inline define:vars={{ copy }}>
+  (function () {
+    var root = document.querySelector('[data-site-search]');
+    if (!root || root.dataset.ready === '1') return;
+    root.dataset.ready = '1';
+
+    var toggle = root.querySelector('[data-search-open]');
+    var panel = root.querySelector('[data-search-panel]');
+    var form = root.querySelector('[data-search-form]');
+    var input = root.querySelector('[data-search-input]');
+    var clearBtn = root.querySelector('[data-search-clear]');
+    var closeBtn = root.querySelector('[data-search-close]');
+    var hint = root.querySelector('[data-search-hint]');
+    var status = root.querySelector('[data-search-status]');
+    var list = root.querySelector('[data-search-results]');
+    var pending = null;
+    var requestId = 0;
+    var warned = false;
+
+    function closeMenu() {
+      var nav = document.querySelector('#site-nav');
+      var menu = document.querySelector('.menu-toggle');
+      if (nav) nav.classList.remove('is-open');
+      if (menu) menu.setAttribute('aria-expanded', 'false');
+    }
+
+    function setOpen(open, restoreFocus) {
+      panel.hidden = !open;
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.setAttribute('aria-label', open ? copy.close : copy.open);
+      if (open) {
+        closeMenu();
+        input.focus();
+        ensure();
+      } else if (restoreFocus) {
+        toggle.focus();
+      }
+    }
+
+    function ensure() {
+      if (pending) return pending;
+      pending = import('/pagefind/pagefind.js')
+        .then(function (mod) {
+          var ready = mod.init ? mod.init() : null;
+          return Promise.resolve(ready).then(function () {
+            return mod;
+          });
+        })
+        .catch(function (error) {
+          pending = null;
+          if (!warned) {
+            warned = true;
+            console.warn('Search index is unavailable', error);
+          }
+          throw error;
+        });
+      return pending;
+    }
+
+    function countLabel(total) {
+      var lang = document.documentElement.lang || 'en';
+      var category = 'other';
+      try {
+        category = new Intl.PluralRules(lang).select(total);
+      } catch (error) {
+        category = 'other';
+      }
+      var forms = copy.count || {};
+      var template = forms[category] || forms.other || '';
+      return String(template).replaceAll('{count}', String(total));
+    }
+
+    function fillQuery(template, query) {
+      return String(template).replaceAll('{query}', query);
+    }
+
+    function excerptHtml(raw) {
+      return String(raw || '').replace(/<(?!\/?mark\b)[^>]*>/gi, '');
+    }
+
+    function titleText(meta) {
+      var value = meta && meta.title;
+      if (Array.isArray(value)) value = value[0];
+      return value ? String(value) : '';
+    }
+
+    function showHint() {
+      hint.hidden = false;
+      status.textContent = '';
+      list.replaceChildren();
+      clearBtn.hidden = input.value.length === 0;
+    }
+
+    function paint(query, search, id) {
+      var total = search.results.length;
+      hint.hidden = total > 0;
+      clearBtn.hidden = false;
+      list.replaceChildren();
+      if (!total) {
+        status.textContent = fillQuery(copy.empty, query);
+        return;
+      }
+      status.textContent = countLabel(total);
+      var slice = search.results.slice(0, 8);
+      Promise.all(
+        slice.map(function (result) {
+          return result.data();
+        }),
+      ).then(function (rows) {
+        if (id !== requestId) return;
+        list.replaceChildren();
+        rows.forEach(function (data) {
+          var item = document.createElement('li');
+          var link = document.createElement('a');
+          link.href = data.url;
+          var title = document.createElement('span');
+          title.className = 'search-result-title';
+          title.textContent = titleText(data.meta) || data.url;
+          var excerpt = document.createElement('span');
+          excerpt.className = 'search-result-excerpt';
+          excerpt.innerHTML = excerptHtml(data.excerpt);
+          link.append(title, excerpt);
+          item.append(link);
+          list.append(item);
+        });
+      });
+    }
+
+    function failQuietly() {
+      hint.hidden = false;
+      status.textContent = '';
+    }
+
+    function run(query, immediate) {
+      var id = ++requestId;
+      var text = query.trim();
+      clearBtn.hidden = text.length === 0;
+      if (!text) {
+        showHint();
+        return;
+      }
+      hint.hidden = true;
+      status.textContent = copy.loading;
+      ensure()
+        .then(function (pagefind) {
+          if (id !== requestId) return null;
+          if (!immediate && pagefind.preload) pagefind.preload(text);
+          return immediate ? pagefind.search(text) : pagefind.debouncedSearch(text, {}, 250);
+        })
+        .then(function (search) {
+          if (id !== requestId || !search) return;
+          paint(text, search, id);
+        })
+        .catch(function () {
+          if (id !== requestId) return;
+          failQuietly();
+        });
+    }
+
+    toggle.addEventListener('click', function () {
+      setOpen(panel.hidden, false);
+    });
+
+    closeBtn.addEventListener('click', function () {
+      setOpen(false, true);
+    });
+
+    clearBtn.addEventListener('click', function () {
+      input.value = '';
+      requestId += 1;
+      showHint();
+      input.focus();
+    });
+
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      run(input.value, true);
+    });
+
+    input.addEventListener('input', function () {
+      run(input.value, false);
+    });
+
+    document.addEventListener('keydown', function (event) {
+      if (event.key !== 'Escape' || panel.hidden) return;
+      event.preventDefault();
+      if (input.value) {
+        input.value = '';
+        requestId += 1;
+        showHint();
+        input.focus();
+        return;
+      }
+      setOpen(false, true);
+    });
+
+    document.addEventListener('click', function (event) {
+      if (panel.hidden) return;
+      if (event.target instanceof Node && root.contains(event.target)) return;
+      setOpen(false, false);
+    });
+
+    window.addEventListener('fp-menu-open', function () {
+      if (!panel.hidden) setOpen(false, false);
+    });
+  })();
+</script>

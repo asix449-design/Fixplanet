@@ -35,9 +35,9 @@ const firstPreview = borderHistoryPreviewSrc(frames[0]?.preview ?? 'y0001.png');
     <div class="maps-hero-shade"></div>
     <div class="wrap maps-hero-copy">
       <p>
-        <a class="maps-back" href={localizePath('/maps', locale)}>{page.back}</a>
+        <a class="maps-back" href={localizePath('/maps', locale)} data-pagefind-ignore="all">{page.back}</a>
       </p>
-      <div class="eyebrow maps-eyebrow">{page.eyebrow}</div>
+      <div class="eyebrow maps-eyebrow" data-pagefind-ignore="all">{page.eyebrow}</div>
       <h1 id="borders-heading">{page.title}</h1>
       <p>{page.lead}</p>
     </div>
@@ -57,7 +57,7 @@ const firstPreview = borderHistoryPreviewSrc(frames[0]?.preview ?? 'y0001.png');
     <div class="wrap">
       <p class="source-note">{page.honesty}</p>
 
-      <nav class="borders-scrubber" aria-label={page.scrubberAria}>
+      <nav class="borders-scrubber" aria-label={page.scrubberAria} data-pagefind-ignore="all">
         {
           frames.map((frame) => (
             <a class="borders-year" href={`#year-${frame.year}`}>
@@ -82,7 +82,7 @@ const firstPreview = borderHistoryPreviewSrc(frames[0]?.preview ?? 'y0001.png');
                   </figcaption>
                 </figure>
                 <div class="prose map-detail-copy">
-                  <div class="meta-row">
+                  <div class="meta-row" data-pagefind-ignore="all">
                     <span class="pill">{page.yearLabel}: {frame.label}</span>
                     <span class="pill">{frame.sourceShort}</span>
                     {frame.nearest ? <span class="pill">{page.nearestNote}</span> : null}

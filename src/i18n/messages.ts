@@ -1,6 +1,16 @@
 import type { Locale } from './config';
 import type { TagKey } from '../data/solutions';
 
+/** Intl.PluralRules categories. `other` is the fallback for a missing category. */
+type SearchCountForms = {
+  zero?: string;
+  one?: string;
+  two?: string;
+  few?: string;
+  many?: string;
+  other: string;
+};
+
 /**
  * All user-facing UI strings.
  *
@@ -19,6 +29,21 @@ const en = {
   primaryNav: 'Primary',
   homeAria: 'Fix Planet home',
   language: 'Language',
+  // Reviewed search UI copy. Keep this block together.
+  search: {
+    placeholder: 'Search the site',
+    submit: 'Search',
+    open: 'Open search',
+    close: 'Close search',
+    clear: 'Clear',
+    loading: 'Searching…',
+    empty: 'Nothing found for “{query}”',
+    count: {
+      one: '{count} result',
+      other: '{count} results',
+    } as SearchCountForms,
+    hint: 'Try a common or Latin name',
+  },
   location: 'England, UK',
   basedIn: 'Based in {location}',
   meta: {
@@ -354,6 +379,22 @@ const ru: typeof en = {
   primaryNav: 'Основная навигация',
   homeAria: 'На главную Fix Planet',
   language: 'Язык',
+  search: {
+    placeholder: 'Поиск по сайту',
+    submit: 'Найти',
+    open: 'Открыть поиск',
+    close: 'Закрыть поиск',
+    clear: 'Очистить',
+    loading: 'Ищем…',
+    empty: 'По запросу «{query}» ничего не найдено',
+    count: {
+      one: '{count} результат',
+      few: '{count} результата',
+      many: '{count} результатов',
+      other: '{count} результата',
+    },
+    hint: 'Попробуйте обычное или латинское название',
+  },
   location: 'Англия, Великобритания',
   basedIn: 'База: {location}',
   meta: {
@@ -692,6 +733,22 @@ const pl: typeof en = {
   primaryNav: 'Menu główne',
   homeAria: 'Strona główna Fix Planet',
   language: 'Język',
+  search: {
+    placeholder: 'Szukaj w witrynie',
+    submit: 'Szukaj',
+    open: 'Otwórz wyszukiwanie',
+    close: 'Zamknij wyszukiwanie',
+    clear: 'Wyczyść',
+    loading: 'Szukam…',
+    empty: 'Nic nie znaleziono dla „{query}”',
+    count: {
+      one: '{count} wynik',
+      few: '{count} wyniki',
+      many: '{count} wyników',
+      other: '{count} wyniku',
+    },
+    hint: 'Spróbuj nazwy zwyczajowej lub łacińskiej',
+  },
   location: 'Anglia, Wielka Brytania',
   basedIn: 'Siedziba: {location}',
   meta: {
@@ -1030,6 +1087,21 @@ const lv: typeof en = {
   primaryNav: 'Galvenā navigācija',
   homeAria: 'Fix Planet sākums',
   language: 'Valoda',
+  search: {
+    placeholder: 'Meklēt vietnē',
+    submit: 'Meklēt',
+    open: 'Atvērt meklēšanu',
+    close: 'Aizvērt meklēšanu',
+    clear: 'Notīrīt',
+    loading: 'Meklē…',
+    empty: 'Pēc vaicājuma „{query}” nekas netika atrasts',
+    count: {
+      zero: '{count} rezultātu',
+      one: '{count} rezultāts',
+      other: '{count} rezultāti',
+    },
+    hint: 'Mēģiniet ierasto vai latīnisko nosaukumu',
+  },
   location: 'Anglija, Apvienotā Karaliste',
   basedIn: 'Bāze: {location}',
   meta: {
