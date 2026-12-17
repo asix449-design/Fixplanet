@@ -210,16 +210,16 @@ export const pack: Record<Locale, Record<string, InnovationCopy>> = {
       hook: 'Europe’s operational AI forecast, updated in August 2025 with physics bounds so rain cannot go negative: running beside, not instead of, the physics model.',
       imageAlt:
         'The European Centre for Medium-Range Weather Forecasts building in Reading: home of AIFS, not a screenshot of a forecast chart',
-      what: 'ECMWF’s Artificial Intelligence Forecasting System (AIFS) is a machine-learned global forecast that runs in production next to the physics-based IFS. AIFS Single 1.1.0 went operational on 27 August 2025. A 2026 Geoscientific Model Development paper describes a bounding layer that enforces physical limits (no negative rain, consistent cloud and precipitation fields) and reports about 4-6 percent better upper-air and near-surface skill, with the largest precipitation gains: up to 12 percent and about a day’s advantage on a categorical score. ECMWF later superseded 1.1 with AIFS v2 in May 2026; this card keeps the 1.1 line the founder asked for, labeled as that vintage. AIFS is operational software, not a demo.',
+      what: 'ECMWF’s Artificial Intelligence Forecasting System (AIFS) is a machine-learned global forecast that runs in production next to the physics-based IFS. AIFS Single 1.1.0 went operational on 27 August 2025. A 2026 Geoscientific Model Development paper describes a bounding layer that enforces physical limits (no negative rain, consistent cloud and precipitation fields) and reports about 4-6 percent better upper-air and near-surface skill, with the largest precipitation gains: up to 12 percent and about a day’s advantage on a categorical score. ECMWF later superseded 1.1 with AIFS v2 in May 2026; this card describes version 1.1. AIFS is operational software, not a demo.',
       problem:
         'Physics models are accurate and expensive. A fast learned model can fill the gap if it stays physically sane and is scored against the same observations.',
-      how: 'A graph-neural-network encoder, transformer processor, and decoder, trained on ERA5 and ECMWF analyses, steps the atmosphere in six-hour leaps. Four runs a day. Ten-day fields in minutes on a GPU is the operational selling point; the VAST Data essay the founder cited is a secondary telling of that shift. The legal and scientific record is the GMD paper and ECMWF’s version history.',
+      how: 'A graph-neural-network encoder, transformer processor, and decoder, trained on ERA5 and ECMWF analyses, steps the atmosphere in six-hour leaps. Four runs a day. Ten-day fields in minutes on a GPU is the operational selling point; the VAST Data essay is a secondary telling of that shift. The legal and scientific record is the GMD paper and ECMWF’s version history.',
       players:
         'ECMWF; EuroHPC training machines (Leonardo, MareNostrum 5). Neighbor card: GraphCast and WeatherNext 3. IFS ensembles still handle spread and long coupling.',
       risks:
         'Learned models can invent polite extremes or break conservation if unconstrained: that is why 1.1 added bounds. GPU non-determinism means you cannot bit-reproduce an official run at home. AI weather still needs the satellites.',
       sourcesNote:
-        'Founder link: VAST Data essay on AIFS 1.1. Skill numbers follow Moldovan et al., GMD, 2026. ECMWF superseded 1.1 with v2 in May 2026.',
+        'VAST Data essay on AIFS 1.1. Skill numbers follow Moldovan et al., GMD, 2026. ECMWF superseded 1.1 with v2 in May 2026.',
     },
     'esa-biomass': {
       title: 'ESA Biomass',

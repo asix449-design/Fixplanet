@@ -245,7 +245,7 @@ const en: Record<OceanAtlasSlug, OceanAtlasCopy> = {
     "howToRead": "The map is a 30 day average of chlorophyll concentration from 3 March to 1 April 2025, measured by the Ocean Color Instrument on the PACE satellite of the National Aeronautics and Space Administration, launched on 8 February 2024. Red and yellow show high concentrations, green medium ones and blue and purple low ones, on a scale from 0.01 to 20 milligrams per cubic metre. Land is dark grey. The large blue and purple areas lie in the subtropics, where chlorophyll is lowest, while coasts and the higher latitudes stand out in green, yellow and red. One map shows one season: chlorophyll follows a strong seasonal cycle, and the trends in the text come from records of 20 years or more, not from a single image. Other cards on this site cover related parts of the picture: Dissolved oxygen, Marine heatwaves, Ocean heat content, Ocean acidification and Marine fisheries.",
     "limits": "Chlorophyll seen from space is a stand-in. It covers only the surface layer, clouds and sea ice block the view, and in coastal waters suspended sediments change the colour, which is why Zhao and colleagues left coastal waters out. Trends are hard to separate from natural variation. Cael and colleagues (Nature, 2023) note that more than 30 years of data were thought necessary to detect a climate trend in phytoplankton, but by using the full colour spectrum of 20 years of data from the MODIS sensor on the Aqua satellite they found significant trends in ocean colour over 40 percent of the global surface ocean, and on the whole the low-latitude oceans had become greener. A change in colour is not the same as a change in chlorophyll, and that result differs from the later chlorophyll studies. Method matters too. In 2026 Cael and colleagues (Geophysical Research Letters) tested the idea that green waters get greener and blue waters bluer and did not find strong evidence for it. Chlorophyll trends were instead much more strongly tied to warming of the sea surface, and ocean warming was associated with falling surface chlorophyll almost everywhere. The 2025 record built with deep learning covers only the band from 45 degrees north to 45 degrees south. PACE measures the whole spectrum of reflected sunlight, but its record began in 2024, so it cannot yet show long-term trends.",
     "caption": "Chlorophyll concentration in the surface ocean, 30 day average from 3 March to 1 April 2025, from the Ocean Color Instrument on the PACE satellite. Red and yellow are high concentrations, green medium, blue and purple low.",
-    "credit": "Map: NASA Scientific Visualization Studio, data from the NASA Ocean Biology Processing Group, one frame of the visualisation One Year of PACE OCI Chlorophyll, released on 11 June 2025, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:One_Year_of_PACE_OCI_Chlorophyll_(SVS31345).png). Licence: public domain. The image was cropped at the bottom and sides to remove the title, the date bar and the colour scale, and scaled to 1100 by 550 pixels.",
+    "credit": "Map: NASA Scientific Visualization Studio, data from the NASA Ocean Biology Processing Group, one frame of the visualisation One Year of PACE OCI Chlorophyll, released on 11 June 2025, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:One_Year_of_PACE_OCI_Chlorophyll_%28SVS31345%29.png). Licence: public domain. The image was cropped at the bottom and sides to remove the title, the date bar and the colour scale, and scaled to 1100 by 550 pixels.",
     "sources": [
       {
         "label": "NASA Scientific Visualization Studio: One Year of PACE OCI Chlorophyll (released 11 June 2025)",
@@ -282,6 +282,47 @@ const en: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       {
         "label": "Cael et al., Geophysical Research Letters (2026): Surface Ocean Chlorophyll: Do the Green Get Greener and the Blue Bluer?",
         "url": "https://doi.org/10.1029/2025GL120527"
+      }
+    ]
+  },
+  'el-nino': {
+    "title": "El Niño and La Niña",
+    "meta": "NOAA records from 1950 to 2026 and studies",
+    "blurb": "How the tropical Pacific swings between warm El Niño and cool La Niña years. From September to November 2026 the Oceanic Niño Index reached 2.73 °C, its highest three-month value since the record began in 1950, and forecasters expect a strong to very strong El Niño to continue through January to March 2027.",
+    "what": "El Niño is an unusual warming of the surface waters of the central and eastern equatorial Pacific, and La Niña is the opposite, an unusual cooling of the same waters. Together with the swings in air pressure, winds and rainfall above them they make up the El Niño Southern Oscillation. In normal years the trade winds blow west along the equator from South America towards Asia and pile up warm surface water off Asia, so the sea surface is about half a metre higher at Indonesia than at Ecuador and about 8 °C warmer than in the eastern Pacific, where cold, nutrient-rich water wells up from below. During El Niño the trade winds relax, the warm water spreads east, the layer of cold water sinks deeper in the east and upwelling brings up less of it, so the surface warms further. The National Oceanic and Atmospheric Administration of the United States tracks these events with the Oceanic Niño Index, the sea surface temperature anomaly in the Niño 3.4 region of the central equatorial Pacific averaged over three months.",
+    "why": "The effects of El Niño and La Niña reach far beyond the Pacific. During El Niño, rainfall follows the warm water east, with floods in Peru and drought in Indonesia and Australia, and the shift of the main heat source of the tropical atmosphere changes the weather in regions far from the Pacific. Weaker upwelling cuts the supply of nutrients to the sunlit layer, primary production falls and the losses pass up the food chain to the commercial fisheries of the eastern Pacific, which links this card to the Phytoplankton and ocean colour and Marine fisheries cards in this atlas. The ocean also hands heat to the atmosphere. The World Meteorological Organization confirmed 2024 as the warmest year on record, at about 1.55 °C above the pre-industrial level, and noted that short-term spikes in long-term warming can come from natural events such as the El Niño that lasted from mid-2023 to May 2024.",
+    "howToRead": "The map shows the average sea surface temperature anomaly from 1 to 30 November 2026. Fix Planet drew it from the daily Optimum Interpolation Sea Surface Temperature analysis, version 2.1, of the National Centers for Environmental Information of the United States, on a grid of a quarter of a degree, centred on the Pacific. Red is warmer than the 1971 to 2000 average for the same days and blue is colder; the darker the colour, the larger the difference. Land is grey. The long dark red tongue along the equator, from the date line to the coast of South America, is the El Niño. In its discussion of 10 December 2026 the Climate Prediction Center of the United States gave November values of +2.3 °C for the Niño 3.4 index, +3.6 °C for Niño 3 further east and +5.0 °C for Niño 1+2 off South America, and said the event already rivals the strongest on record.",
+    "limits": "An anomaly depends on its baseline. The analysis behind the map compares each day with the 1971 to 2000 average, and because the oceans have warmed since then, much of the map looks warm even far from the Pacific. A fixed baseline also makes it harder to tell El Niño apart from that general warming, so in February 2026 the Climate Prediction Center moved to a Relative Oceanic Niño Index, which compares the central Pacific with the whole tropics instead. On that index the chance of the event reaching +2.5 °C in November to January had fallen to 1 in 4 by December 2026. The traditional index begins in 1950, so the record holds only a few very strong events: before 2026 its highest values came in late 2015 (2.59 °C) and late 1997 (2.37 °C). How El Niño will change as the climate warms is still being studied. Cai and colleagues (Nature Climate Change, 2014) found in climate models a doubling in how often extreme El Niño events occur in response to greenhouse warming.",
+    "caption": "Average sea surface temperature anomaly from 1 to 30 November 2026, against the 1971 to 2000 average. Red is warmer, blue is colder, land is grey. The warm tongue along the equatorial Pacific is the El Niño.",
+    "credit": "Map: Fix Planet, drawn from daily Optimum Interpolation Sea Surface Temperature data, version 2.1, of the National Centers for Environmental Information of the United States National Oceanic and Atmospheric Administration (https://www.ncei.noaa.gov/products/optimum-interpolation-sst). Licence: public domain.",
+    "sources": [
+      {
+        "label": "NOAA Climate Prediction Center: ENSO Diagnostic Discussion, 10 December 2026",
+        "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.shtml"
+      },
+      {
+        "label": "NOAA Climate Prediction Center: Oceanic Niño Index (ONI), data from 1950",
+        "url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt"
+      },
+      {
+        "label": "NOAA Climate Prediction Center: CPC adopts Relative Oceanic Niño Index (RONI) for reliable, responsive monitoring and tracking of ENSO (February 2026)",
+        "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/announcement.php"
+      },
+      {
+        "label": "NOAA Pacific Marine Environmental Laboratory: What is El Niño?",
+        "url": "https://www.pmel.noaa.gov/elnino/what-is-el-nino"
+      },
+      {
+        "label": "NOAA National Centers for Environmental Information: Optimum Interpolation Sea Surface Temperature (OISST) v2.1",
+        "url": "https://www.ncei.noaa.gov/products/optimum-interpolation-sst"
+      },
+      {
+        "label": "World Meteorological Organization (10 January 2025): WMO confirms 2024 as warmest year on record at about 1.55°C above pre-industrial level",
+        "url": "https://wmo.int/media/press-release/wmo-confirms-2024-warmest-year-record-about-155degc-above-pre-industrial-level"
+      },
+      {
+        "label": "Cai et al., Nature Climate Change (2014): Increasing frequency of extreme El Niño events due to greenhouse warming",
+        "url": "https://doi.org/10.1038/nclimate2100"
       }
     ]
   },
@@ -467,7 +508,7 @@ const ru: Record<OceanAtlasSlug, OceanAtlasCopy> = {
     "howToRead": "Карта показывает концентрацию хлорофилла, усреднённую за 30 дней с 3 марта по 1 апреля 2025 года, по измерениям прибора для наблюдения за цветом океана на спутнике PACE Национального управления США по аэронавтике и исследованию космического пространства, запущенном 8 февраля 2024 года. Красный и жёлтый цвета означают высокую концентрацию, зелёный среднюю, синий и фиолетовый низкую, по шкале от 0,01 до 20 миллиграммов на кубический метр. Суша показана тёмно-серым. Большие синие и фиолетовые области лежат в субтропиках, где хлорофилла меньше всего, а побережья и высокие широты выделяются зелёным, жёлтым и красным. Одна карта показывает один сезон: у хлорофилла сильный сезонный цикл, а тренды в тексте получены по рядам длиной 20 лет и больше, а не по одному снимку. Другие карточки на этом сайте освещают связанные части картины: «Растворённый кислород», «Морские волны тепла», «Запас тепла океана», «Закисление океана» и «Морское рыболовство».",
     "limits": "Хлорофилл, видимый из космоса, лишь заменяет прямые измерения. Он охватывает только поверхностный слой, облака и морской лёд закрывают обзор, а в прибрежных водах цвет меняют взвешенные наносы, поэтому Zhao с соавторами исключили прибрежные воды. Тренды трудно отделить от естественной изменчивости. Cael с соавторами (Nature, 2023) отмечают, что для обнаружения климатического тренда у фитопланктона считались нужными данные больше чем за 30 лет, но, используя весь цветовой спектр 20-летнего ряда прибора MODIS на спутнике Aqua, они нашли значимые тренды цвета океана на 40 процентах мировой поверхности океана, причём в целом океаны низких широт стали зеленее. Изменение цвета не равно изменению хлорофилла, и этот результат расходится с более поздними исследованиями хлорофилла. Важен и метод. В 2026 году Cael с соавторами (Geophysical Research Letters) проверили идею о том, что зелёные воды становятся зеленее, а синие синее, и не нашли для неё убедительных подтверждений. Тренды хлорофилла оказались гораздо сильнее связаны с потеплением поверхности моря, и потепление океана почти везде сопровождалось снижением поверхностного хлорофилла. Ряд 2025 года, построенный с помощью глубокого обучения, охватывает только пояс от 45 градусов северной до 45 градусов южной широты. PACE измеряет весь спектр отражённого солнечного света, но его ряд начался только в 2024 году, поэтому долгосрочных трендов он пока показать не может.",
     "caption": "Концентрация хлорофилла в поверхностном слое океана, среднее за 30 дней с 3 марта по 1 апреля 2025 года, по данным прибора для наблюдения за цветом океана на спутнике PACE. Красный и жёлтый означают высокую концентрацию, зелёный среднюю, синий и фиолетовый низкую.",
-    "credit": "Карта: Студия научной визуализации Национального управления США по аэронавтике и исследованию космического пространства, данные группы обработки данных по биологии океана того же управления, один кадр визуализации «Год хлорофилла по данным PACE», опубликованной 11 июня 2025 года, через Викисклад (https://commons.wikimedia.org/wiki/File:One_Year_of_PACE_OCI_Chlorophyll_(SVS31345).png). Лицензия: общественное достояние. Изображение обрезано снизу и по бокам, чтобы убрать заголовок, шкалу дат и цветовую шкалу, и уменьшено до 1100 на 550 пикселей.",
+    "credit": "Карта: Студия научной визуализации Национального управления США по аэронавтике и исследованию космического пространства, данные группы обработки данных по биологии океана того же управления, один кадр визуализации «Год хлорофилла по данным PACE», опубликованной 11 июня 2025 года, через Викисклад (https://commons.wikimedia.org/wiki/File:One_Year_of_PACE_OCI_Chlorophyll_%28SVS31345%29.png). Лицензия: общественное достояние. Изображение обрезано снизу и по бокам, чтобы убрать заголовок, шкалу дат и цветовую шкалу, и уменьшено до 1100 на 550 пикселей.",
     "sources": [
       {
         "label": "Студия научной визуализации Национального управления США по аэронавтике и исследованию космического пространства: год хлорофилла по данным PACE, опубликовано 11 июня 2025 года",
@@ -504,6 +545,47 @@ const ru: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       {
         "label": "Cael и соавторы, Geophysical Research Letters (2026): хлорофилл поверхности океана, становится ли зелёное зеленее, а синее синее?",
         "url": "https://doi.org/10.1029/2025GL120527"
+      }
+    ]
+  },
+  'el-nino': {
+    "title": "Эль-Ниньо и Ла-Нинья",
+    "meta": "Данные Национального управления океанических и атмосферных исследований США с 1950 по 2026 год и исследования",
+    "blurb": "Как тропическая часть Тихого океана колеблется между тёплыми годами Эль-Ниньо и холодными годами Ла-Нинья. С сентября по ноябрь 2026 года океанический индекс Эль-Ниньо достиг 2,73 °C, самого высокого трёхмесячного значения с начала ряда в 1950 году, а прогнозисты ожидают, что сильное или очень сильное Эль-Ниньо продлится с января по март 2027 года.",
+    "what": "Эль-Ниньо называют необычное потепление поверхностных вод в центральной и восточной части экваториального Тихого океана, а Ла-Нинья противоположное явление, необычное похолодание тех же вод. Вместе с колебаниями атмосферного давления, ветров и осадков над ними они составляют Эль-Ниньо и Южное колебание. В обычные годы пассаты дуют вдоль экватора на запад, от Южной Америки к Азии, и нагоняют тёплую поверхностную воду к берегам Азии, поэтому уровень моря у Индонезии примерно на полметра выше, чем у Эквадора, а поверхность моря примерно на 8 °C теплее, чем на востоке Тихого океана, где из глубины поднимается холодная, богатая питательными веществами вода. Во время Эль-Ниньо пассаты ослабевают, тёплая вода растекается на восток, слой холодной воды на востоке опускается глубже и подъём глубинных вод приносит её меньше, поэтому поверхность прогревается ещё сильнее. Национальное управление океанических и атмосферных исследований США следит за этими событиями по океаническому индексу Эль-Ниньо, аномалии температуры поверхности моря в районе Ниньо 3.4 в центральной части экваториального Тихого океана, усреднённой за три месяца.",
+    "why": "Влияние Эль-Ниньо и Ла-Нинья выходит далеко за пределы Тихого океана. Во время Эль-Ниньо дожди смещаются на восток вслед за тёплой водой: в Перу случаются наводнения, а в Индонезии и Австралии засухи, и смещение главного источника тепла тропической атмосферы меняет погоду в районах, далёких от Тихого океана. Ослабленный подъём глубинных вод сокращает поступление питательных веществ в освещённый слой, первичная продукция падает, и потери передаются вверх по пищевой цепи, вплоть до промыслового рыболовства на востоке Тихого океана; поэтому эта карточка связана с карточками «Фитопланктон и цвет океана» и «Морское рыболовство» в этом атласе. Океан также отдаёт тепло атмосфере. Всемирная метеорологическая организация подтвердила, что 2024 год стал самым тёплым за историю наблюдений, примерно на 1,55 °C выше доиндустриального уровня, и отметила, что кратковременные скачки на фоне долгосрочного потепления могут вызывать природные явления, такие как Эль-Ниньо, длившееся с середины 2023 года до мая 2024 года.",
+    "howToRead": "Карта показывает среднюю аномалию температуры поверхности моря с 1 по 30 ноября 2026 года. Fix Planet построил её по ежедневному анализу оптимальной интерполяции температуры поверхности моря, версия 2.1, Национальных центров экологической информации США, на сетке в четверть градуса, с Тихим океаном в центре. Красный цвет означает воду теплее среднего за период с 1971 по 2000 год для тех же дней, синий холоднее; чем темнее цвет, тем больше разница. Суша серая. Длинный тёмно-красный язык вдоль экватора, от линии перемены дат до берегов Южной Америки, и есть Эль-Ниньо. В обсуждении от 10 декабря 2026 года Центр прогнозирования климата США привёл ноябрьские значения: +2,3 °C для индекса Ниньо 3.4, +3,6 °C для района Ниньо 3 восточнее и +5,0 °C для района Ниньо 1+2 у Южной Америки, и отметил, что событие уже соперничает с сильнейшими за историю наблюдений.",
+    "limits": "Аномалия зависит от базового периода. Анализ, по которому построена карта, сравнивает каждый день со средним за период с 1971 по 2000 год, а поскольку океаны с тех пор потеплели, большая часть карты выглядит тёплой даже вдали от Тихого океана. Неподвижная база также мешает отличить Эль-Ниньо от этого общего потепления, поэтому в феврале 2026 года Центр прогнозирования климата перешёл на относительный океанический индекс Эль-Ниньо, который сравнивает центральную часть Тихого океана со всеми тропиками. По этому индексу к декабрю 2026 года вероятность того, что событие достигнет +2,5 °C в ноябре, декабре и январе, снизилась до 1 из 4. Традиционный индекс начинается в 1950 году, поэтому в ряду мало очень сильных событий: до 2026 года самые высокие значения приходились на конец 2015 года (2,59 °C) и конец 1997 года (2,37 °C). Как Эль-Ниньо изменится при потеплении климата, ещё изучают. Cai с соавторами (Nature Climate Change, 2014) обнаружили в климатических моделях удвоение частоты экстремальных Эль-Ниньо в ответ на парниковое потепление.",
+    "caption": "Средняя аномалия температуры поверхности моря с 1 по 30 ноября 2026 года относительно среднего за период с 1971 по 2000 год. Красный теплее, синий холоднее, суша серая. Тёплый язык вдоль экваториальной части Тихого океана и есть Эль-Ниньо.",
+    "credit": "Карта: Fix Planet, по ежедневным данным оптимальной интерполяции температуры поверхности моря, версия 2.1, Национальных центров экологической информации Национального управления океанических и атмосферных исследований США (https://www.ncei.noaa.gov/products/optimum-interpolation-sst). Лицензия: общественное достояние.",
+    "sources": [
+      {
+        "label": "Центр прогнозирования климата Национального управления океанических и атмосферных исследований США: диагностическое обсуждение Эль-Ниньо и Южного колебания, 10 декабря 2026 года",
+        "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.shtml"
+      },
+      {
+        "label": "Центр прогнозирования климата Национального управления океанических и атмосферных исследований США: океанический индекс Эль-Ниньо, данные с 1950 года",
+        "url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt"
+      },
+      {
+        "label": "Центр прогнозирования климата Национального управления океанических и атмосферных исследований США: переход на относительный океанический индекс Эль-Ниньо (февраль 2026 года)",
+        "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/announcement.php"
+      },
+      {
+        "label": "Тихоокеанская лаборатория морской среды Национального управления океанических и атмосферных исследований США: что такое Эль-Ниньо?",
+        "url": "https://www.pmel.noaa.gov/elnino/what-is-el-nino"
+      },
+      {
+        "label": "Национальные центры экологической информации США: оптимальная интерполяция температуры поверхности моря, версия 2.1",
+        "url": "https://www.ncei.noaa.gov/products/optimum-interpolation-sst"
+      },
+      {
+        "label": "Всемирная метеорологическая организация (10 января 2025 года): ВМО подтверждает, что 2024 год стал самым тёплым за историю наблюдений, примерно на 1,55 °C выше доиндустриального уровня",
+        "url": "https://wmo.int/media/press-release/wmo-confirms-2024-warmest-year-record-about-155degc-above-pre-industrial-level"
+      },
+      {
+        "label": "Cai и соавторы, Nature Climate Change (2014): учащение экстремальных Эль-Ниньо из-за парникового потепления",
+        "url": "https://doi.org/10.1038/nclimate2100"
       }
     ]
   },
@@ -688,7 +770,7 @@ const pl: Record<OceanAtlasSlug, OceanAtlasCopy> = {
     "howToRead": "Mapa pokazuje stężenie chlorofilu uśrednione z 30 dni, od 3 marca do 1 kwietnia 2025 roku, zmierzone przez instrument do obserwacji barwy oceanu na satelicie PACE Narodowej Agencji Aeronautyki i Przestrzeni Kosmicznej, wystrzelonym 8 lutego 2024 roku. Kolor czerwony i żółty oznacza wysokie stężenie, zielony średnie, a niebieski i fioletowy niskie, w skali od 0,01 do 20 miligramów na metr sześcienny. Ląd jest ciemnoszary. Duże niebieskie i fioletowe obszary leżą w strefie subtropikalnej, gdzie chlorofilu jest najmniej, a wybrzeża i wyższe szerokości geograficzne wyróżniają się zielenią, żółcią i czerwienią. Jedna mapa to jedna pora roku: chlorofil ma silny cykl sezonowy, a trendy opisane w tekście pochodzą z serii obejmujących 20 lat lub więcej, a nie z jednego obrazu. Inne karty na tej stronie opisują powiązane części obrazu: Tlen rozpuszczony, Morskie fale upałów, Zawartość ciepła oceanu, Zakwaszenie oceanu i Rybołówstwo morskie.",
     "limits": "Chlorofil widziany z kosmosu jest tylko wskaźnikiem zastępczym. Obejmuje wyłącznie warstwę powierzchniową, chmury i lód morski zasłaniają widok, a w wodach przybrzeżnych barwę zmieniają zawieszone osady, dlatego Zhao i współautorzy pominęli wody przybrzeżne. Trendy trudno oddzielić od naturalnej zmienności. Cael i współautorzy (Nature, 2023) zauważają, że do wykrycia trendu klimatycznego u fitoplanktonu uważano za potrzebne ponad 30 lat danych, ale wykorzystując pełne widmo barw z 20 lat pomiarów instrumentu MODIS na satelicie Aqua, znaleźli istotne trendy barwy oceanu na 40 procentach światowej powierzchni oceanu, a w sumie oceany niskich szerokości stały się bardziej zielone. Zmiana barwy to nie to samo co zmiana chlorofilu, a ten wynik różni się od późniejszych badań chlorofilu. Liczy się też metoda. W 2026 roku Cael i współautorzy (Geophysical Research Letters) sprawdzili tezę, że zielone wody stają się bardziej zielone, a niebieskie bardziej niebieskie, i nie znaleźli na nią mocnych dowodów. Trendy chlorofilu były natomiast znacznie silniej powiązane z ocieplaniem się powierzchni morza, a ocieplenie oceanu prawie wszędzie szło w parze ze spadkiem chlorofilu przy powierzchni. Seria z 2025 roku zbudowana metodą uczenia głębokiego obejmuje tylko pas od 45 stopnia szerokości północnej do 45 stopnia szerokości południowej. PACE mierzy całe widmo odbitego światła słonecznego, ale jego seria zaczęła się dopiero w 2024 roku, więc nie może jeszcze pokazać trendów długoterminowych.",
     "caption": "Stężenie chlorofilu w powierzchniowej warstwie oceanu, średnia z 30 dni od 3 marca do 1 kwietnia 2025 roku, według instrumentu do obserwacji barwy oceanu na satelicie PACE. Czerwień i żółć to wysokie stężenie, zieleń średnie, błękit i fiolet niskie.",
-    "credit": "Mapa: Studio Wizualizacji Naukowej Narodowej Agencji Aeronautyki i Przestrzeni Kosmicznej, dane grupy przetwarzania danych z biologii oceanu tej samej agencji, jedna klatka wizualizacji „Rok chlorofilu z satelity PACE”, opublikowanej 11 czerwca 2025 roku, za pośrednictwem Wikimedia Commons (https://commons.wikimedia.org/wiki/File:One_Year_of_PACE_OCI_Chlorophyll_(SVS31345).png). Licencja: domena publiczna. Obraz przycięto od dołu i po bokach, aby usunąć tytuł, pasek dat i skalę barw, oraz zmniejszono do 1100 na 550 pikseli.",
+    "credit": "Mapa: Studio Wizualizacji Naukowej Narodowej Agencji Aeronautyki i Przestrzeni Kosmicznej, dane grupy przetwarzania danych z biologii oceanu tej samej agencji, jedna klatka wizualizacji „Rok chlorofilu z satelity PACE”, opublikowanej 11 czerwca 2025 roku, za pośrednictwem Wikimedia Commons (https://commons.wikimedia.org/wiki/File:One_Year_of_PACE_OCI_Chlorophyll_%28SVS31345%29.png). Licencja: domena publiczna. Obraz przycięto od dołu i po bokach, aby usunąć tytuł, pasek dat i skalę barw, oraz zmniejszono do 1100 na 550 pikseli.",
     "sources": [
       {
         "label": "Studio Wizualizacji Naukowej Narodowej Agencji Aeronautyki i Przestrzeni Kosmicznej: rok chlorofilu z satelity PACE, opublikowano 11 czerwca 2025 roku",
@@ -725,6 +807,47 @@ const pl: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       {
         "label": "Cael i współautorzy, Geophysical Research Letters (2026): chlorofil na powierzchni oceanu, czy zielone staje się bardziej zielone, a niebieskie bardziej niebieskie?",
         "url": "https://doi.org/10.1029/2025GL120527"
+      }
+    ]
+  },
+  'el-nino': {
+    "title": "El Niño i La Niña",
+    "meta": "Dane Narodowej Administracji Oceanicznej i Atmosferycznej Stanów Zjednoczonych z lat 1950 do 2026 i badania",
+    "blurb": "Jak tropikalny Pacyfik waha się między ciepłymi latami El Niño a chłodnymi latami La Niña. Od września do listopada 2026 roku oceaniczny indeks El Niño osiągnął 2,73 °C, najwyższą trzymiesięczną wartość od początku pomiarów w 1950 roku, a prognostycy oczekują, że silne lub bardzo silne El Niño potrwa od stycznia do marca 2027 roku.",
+    "what": "El Niño to niezwykłe ocieplenie wód powierzchniowych środkowego i wschodniego równikowego Pacyfiku, a La Niña to zjawisko odwrotne, niezwykłe ochłodzenie tych samych wód. Razem z wahaniami ciśnienia powietrza, wiatrów i opadów nad nimi tworzą El Niño i Oscylację Południową. W zwykłych latach pasaty wieją wzdłuż równika na zachód, od Ameryki Południowej ku Azji, i spiętrzają ciepłą wodę powierzchniową u wybrzeży Azji, więc powierzchnia morza jest przy Indonezji o około pół metra wyżej niż przy Ekwadorze i o około 8 °C cieplejsza niż na wschodnim Pacyfiku, gdzie z głębin wypływa zimna, bogata w składniki odżywcze woda. W czasie El Niño pasaty słabną, ciepła woda rozlewa się na wschód, warstwa zimnej wody na wschodzie opada głębiej, a wypływ głębinowy wynosi jej mniej, więc powierzchnia nagrzewa się jeszcze bardziej. Narodowa Administracja Oceaniczna i Atmosferyczna Stanów Zjednoczonych śledzi te zjawiska za pomocą oceanicznego indeksu El Niño, czyli anomalii temperatury powierzchni morza w regionie Niño 3.4 na środkowym równikowym Pacyfiku, uśrednionej z trzech miesięcy.",
+    "why": "Skutki El Niño i La Niña sięgają daleko poza Pacyfik. W czasie El Niño opady przesuwają się na wschód za ciepłą wodą, z powodziami w Peru i suszą w Indonezji i Australii, a przesunięcie głównego źródła ciepła tropikalnej atmosfery zmienia pogodę w regionach odległych od Pacyfiku. Słabszy wypływ głębinowy ogranicza dopływ składników odżywczych do oświetlonej warstwy, produkcja pierwotna spada, a straty przechodzą w górę łańcucha pokarmowego aż do rybołówstwa przemysłowego na wschodnim Pacyfiku, co łączy tę kartę z kartami «Fitoplankton i barwa oceanu» i «Rybołówstwo morskie» w tym atlasie. Ocean oddaje też ciepło atmosferze. Światowa Organizacja Meteorologiczna potwierdziła, że rok 2024 był najcieplejszy w historii pomiarów, o około 1,55 °C powyżej poziomu przedprzemysłowego, i zauważyła, że krótkotrwałe skoki na tle długotrwałego ocieplenia mogą wywoływać zjawiska naturalne, takie jak El Niño, które trwało od połowy 2023 roku do maja 2024 roku.",
+    "howToRead": "Mapa pokazuje średnią anomalię temperatury powierzchni morza od 1 do 30 listopada 2026 roku. Fix Planet narysował ją na podstawie dziennej analizy optymalnej interpolacji temperatury powierzchni morza, wersja 2.1, Narodowych Centrów Informacji o Środowisku Stanów Zjednoczonych, na siatce co ćwierć stopnia, z Pacyfikiem w środku. Czerwień oznacza wodę cieplejszą od średniej z lat 1971 do 2000 dla tych samych dni, błękit chłodniejszą; im ciemniejszy kolor, tym większa różnica. Ląd jest szary. Długi ciemnoczerwony jęzor wzdłuż równika, od linii zmiany daty do wybrzeży Ameryki Południowej, to właśnie El Niño. W dyskusji z 10 grudnia 2026 roku Centrum Prognoz Klimatycznych Stanów Zjednoczonych podało listopadowe wartości +2,3 °C dla indeksu Niño 3.4, +3,6 °C dla regionu Niño 3 dalej na wschód i +5,0 °C dla regionu Niño 1+2 u wybrzeży Ameryki Południowej, i stwierdziło, że zjawisko już dorównuje najsilniejszym w historii pomiarów.",
+    "limits": "Anomalia zależy od okresu odniesienia. Analiza, z której powstała mapa, porównuje każdy dzień ze średnią z lat 1971 do 2000, a ponieważ oceany od tego czasu się ociepliły, duża część mapy wygląda na ciepłą nawet daleko od Pacyfiku. Stały okres odniesienia utrudnia też odróżnienie El Niño od tego ogólnego ocieplenia, dlatego w lutym 2026 roku Centrum Prognoz Klimatycznych przeszło na względny oceaniczny indeks El Niño, który porównuje środkowy Pacyfik z całymi tropikami. Według tego indeksu szansa, że zjawisko osiągnie +2,5 °C w listopadzie, grudniu i styczniu, spadła do grudnia 2026 roku do 1 na 4. Tradycyjny indeks zaczyna się w 1950 roku, więc w zapisie jest niewiele bardzo silnych zjawisk: przed 2026 rokiem najwyższe wartości przypadły na koniec 2015 roku (2,59 °C) i koniec 1997 roku (2,37 °C). Jak El Niño zmieni się wraz z ocieplaniem klimatu, wciąż się bada. Cai i współautorzy (Nature Climate Change, 2014) stwierdzili w modelach klimatu podwojenie częstości ekstremalnych El Niño w odpowiedzi na ocieplenie cieplarniane.",
+    "caption": "Średnia anomalia temperatury powierzchni morza od 1 do 30 listopada 2026 roku względem średniej z lat 1971 do 2000. Czerwień jest cieplejsza, błękit chłodniejszy, ląd szary. Ciepły jęzor wzdłuż równikowego Pacyfiku to El Niño.",
+    "credit": "Mapa: Fix Planet, na podstawie dziennych danych optymalnej interpolacji temperatury powierzchni morza, wersja 2.1, Narodowych Centrów Informacji o Środowisku Narodowej Administracji Oceanicznej i Atmosferycznej Stanów Zjednoczonych (https://www.ncei.noaa.gov/products/optimum-interpolation-sst). Licencja: domena publiczna.",
+    "sources": [
+      {
+        "label": "Centrum Prognoz Klimatycznych Narodowej Administracji Oceanicznej i Atmosferycznej Stanów Zjednoczonych: dyskusja diagnostyczna El Niño i Oscylacji Południowej, 10 grudnia 2026",
+        "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.shtml"
+      },
+      {
+        "label": "Centrum Prognoz Klimatycznych Narodowej Administracji Oceanicznej i Atmosferycznej Stanów Zjednoczonych: oceaniczny indeks El Niño, dane od 1950 roku",
+        "url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt"
+      },
+      {
+        "label": "Centrum Prognoz Klimatycznych Narodowej Administracji Oceanicznej i Atmosferycznej Stanów Zjednoczonych: przejście na względny oceaniczny indeks El Niño (luty 2026)",
+        "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/announcement.php"
+      },
+      {
+        "label": "Pacyficzne Laboratorium Środowiska Morskiego Narodowej Administracji Oceanicznej i Atmosferycznej Stanów Zjednoczonych: czym jest El Niño?",
+        "url": "https://www.pmel.noaa.gov/elnino/what-is-el-nino"
+      },
+      {
+        "label": "Narodowe Centra Informacji o Środowisku Stanów Zjednoczonych: optymalna interpolacja temperatury powierzchni morza, wersja 2.1",
+        "url": "https://www.ncei.noaa.gov/products/optimum-interpolation-sst"
+      },
+      {
+        "label": "Światowa Organizacja Meteorologiczna (10 stycznia 2025): potwierdzenie, że rok 2024 był najcieplejszy w historii pomiarów, o około 1,55 °C powyżej poziomu przedprzemysłowego",
+        "url": "https://wmo.int/media/press-release/wmo-confirms-2024-warmest-year-record-about-155degc-above-pre-industrial-level"
+      },
+      {
+        "label": "Cai i współautorzy, Nature Climate Change (2014): coraz częstsze ekstremalne El Niño z powodu ocieplenia cieplarnianego",
+        "url": "https://doi.org/10.1038/nclimate2100"
       }
     ]
   },
@@ -910,7 +1033,7 @@ const lv: Record<OceanAtlasSlug, OceanAtlasCopy> = {
     "howToRead": "Karte rāda hlorofila koncentrāciju, kas vidējota 30 dienās no 2025. gada 3. marta līdz 1. aprīlim, pēc ASV Nacionālās aeronautikas un kosmosa pārvaldes satelīta PACE okeāna krāsas instrumenta mērījumiem; satelīts palaists 2024. gada 8. februārī. Sarkanā un dzeltenā krāsa nozīmē augstu koncentrāciju, zaļā vidēju, bet zilā un violetā zemu, skalā no 0,01 līdz 20 miligramiem kubikmetrā. Sauszeme ir tumši pelēka. Lielie zilie un violetie apgabali atrodas subtropos, kur hlorofila ir vismazāk, bet piekrastes un augstākie platuma grādi izceļas zaļā, dzeltenā un sarkanā krāsā. Viena karte rāda vienu sezonu: hlorofilam ir spēcīgs sezonālais cikls, un tekstā minētās tendences iegūtas no 20 gadu un garākām datu rindām, nevis no viena attēla. Citas kartītes šajā vietnē aplūko saistītas lietas: Izšķīdušais skābeklis, Jūras siltuma viļņi, Okeāna siltuma saturs, Okeāna paskābināšanās un Jūras zvejniecība.",
     "limits": "No kosmosa redzamais hlorofils ir tikai aizstājējs. Tas aptver tikai virsējo slāni, mākoņi un jūras ledus aizsedz skatu, bet piekrastes ūdeņos krāsu maina suspendētās nogulsnes, tāpēc Zhao un līdzautori piekrastes ūdeņus neiekļāva. Tendences ir grūti atdalīt no dabiskām svārstībām. Cael un līdzautori (Nature, 2023) norāda, ka klimata tendences noteikšanai fitoplanktonā uzskatīja par vajadzīgiem vairāk nekā 30 gadu datus, bet, izmantojot pilnu krāsu spektru no 20 gadu ilgiem satelīta Aqua instrumenta MODIS datiem, viņi atrada būtiskas okeāna krāsas tendences 40 procentos pasaules okeāna virsmas, un kopumā zemo platuma grādu okeāni bija kļuvuši zaļāki. Krāsas pārmaiņas nav tas pats, kas hlorofila pārmaiņas, un šis rezultāts atšķiras no vēlākajiem hlorofila pētījumiem. Svarīga ir arī metode. 2026. gadā Cael un līdzautori (Geophysical Research Letters) pārbaudīja ideju, ka zaļie ūdeņi kļūst zaļāki un zilie zilāki, un neatrada tai spēcīgus pierādījumus. Hlorofila tendences daudz ciešāk bija saistītas ar jūras virsmas sasilšanu, un okeāna sasilšana gandrīz visur bija saistīta ar virszemes hlorofila samazināšanos. 2025. gada datu rinda, kas veidota ar dziļās mācīšanās metodi, aptver tikai joslu no 45 grādiem ziemeļu līdz 45 grādiem dienvidu platuma. PACE mēra visu atstarotās saules gaismas spektru, taču tā datu rinda sākās tikai 2024. gadā, tāpēc ilgtermiņa tendences tā vēl nevar parādīt.",
     "caption": "Hlorofila koncentrācija okeāna virsējā slānī, 30 dienu vidējais no 2025. gada 3. marta līdz 1. aprīlim, pēc satelīta PACE okeāna krāsas instrumenta datiem. Sarkanā un dzeltenā ir augsta koncentrācija, zaļā vidēja, zilā un violetā zema.",
-    "credit": "Karte: ASV Nacionālās aeronautikas un kosmosa pārvaldes Zinātniskās vizualizācijas studija, tās pašas pārvaldes okeāna bioloģijas datu apstrādes grupas dati, viens kadrs no vizualizācijas «Gads ar PACE hlorofila datiem», kas publicēta 2025. gada 11. jūnijā, caur Vikikrātuvi (https://commons.wikimedia.org/wiki/File:One_Year_of_PACE_OCI_Chlorophyll_(SVS31345).png). Licence: publiskais domēns. Attēls apgriezts apakšā un sānos, lai noņemtu virsrakstu, datumu joslu un krāsu skalu, un samazināts līdz 1100 reiz 550 pikseļiem.",
+    "credit": "Karte: ASV Nacionālās aeronautikas un kosmosa pārvaldes Zinātniskās vizualizācijas studija, tās pašas pārvaldes okeāna bioloģijas datu apstrādes grupas dati, viens kadrs no vizualizācijas «Gads ar PACE hlorofila datiem», kas publicēta 2025. gada 11. jūnijā, caur Vikikrātuvi (https://commons.wikimedia.org/wiki/File:One_Year_of_PACE_OCI_Chlorophyll_%28SVS31345%29.png). Licence: publiskais domēns. Attēls apgriezts apakšā un sānos, lai noņemtu virsrakstu, datumu joslu un krāsu skalu, un samazināts līdz 1100 reiz 550 pikseļiem.",
     "sources": [
       {
         "label": "ASV Nacionālās aeronautikas un kosmosa pārvaldes Zinātniskās vizualizācijas studija: gads ar PACE hlorofila datiem, publicēts 2025. gada 11. jūnijā",
@@ -947,6 +1070,47 @@ const lv: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       {
         "label": "Cael un līdzautori, Geophysical Research Letters (2026): okeāna virsmas hlorofils, vai zaļais kļūst zaļāks un zilais zilāks?",
         "url": "https://doi.org/10.1029/2025GL120527"
+      }
+    ]
+  },
+  'el-nino': {
+    "title": "El Ninjo un La Ninja",
+    "meta": "ASV Nacionālās okeānu un atmosfēras pārvaldes dati no 1950. līdz 2026. gadam un pētījumi",
+    "blurb": "Kā Klusā okeāna tropiskā daļa svārstās starp siltajiem El Ninjo un vēsajiem La Ninja gadiem. No 2026. gada septembra līdz novembrim okeāna El Ninjo indekss sasniedza 2,73 °C, augstāko trīs mēnešu vērtību kopš datu rindas sākuma 1950. gadā, un prognozētāji sagaida, ka spēcīgs vai ļoti spēcīgs El Ninjo turpināsies no 2027. gada janvāra līdz martam.",
+    "what": "El Ninjo ir neparasta virszemes ūdeņu sasilšana Klusā okeāna ekvatoriālās daļas centrā un austrumos, bet La Ninja ir pretēja parādība, to pašu ūdeņu neparasta atdzišana. Kopā ar gaisa spiediena, vēju un nokrišņu svārstībām virs tiem tie veido El Ninjo un Dienvidu oscilāciju. Parastos gados pasāti pūš gar ekvatoru uz rietumiem, no Dienvidamerikas uz Āziju, un sadzen silto virszemes ūdeni pie Āzijas krastiem, tāpēc jūras virsma pie Indonēzijas ir apmēram par pusmetru augstāka nekā pie Ekvadoras un apmēram par 8 °C siltāka nekā Klusā okeāna austrumos, kur no dziļuma paceļas auksts, barības vielām bagāts ūdens. El Ninjo laikā pasāti pavājinās, siltais ūdens izplūst uz austrumiem, aukstā ūdens slānis austrumos nolaižas dziļāk un dziļūdens pacelšanās to atnes mazāk, tāpēc virsma sasilst vēl vairāk. ASV Nacionālā okeānu un atmosfēras pārvalde šos notikumus seko ar okeāna El Ninjo indeksu, kas ir jūras virsmas temperatūras anomālija Ninjo 3.4 apgabalā Klusā okeāna ekvatoriālās daļas centrā, vidējota trīs mēnešos.",
+    "why": "El Ninjo un La Ninja ietekme sniedzas tālu ārpus Klusā okeāna. El Ninjo laikā nokrišņi seko siltajam ūdenim uz austrumiem, ar plūdiem Peru un sausumu Indonēzijā un Austrālijā, un tropiskās atmosfēras galvenā siltuma avota nobīde maina laikapstākļus apgabalos tālu no Klusā okeāna. Vājāka dziļūdens pacelšanās samazina barības vielu pieplūdi apgaismotajam slānim, primārā produkcija krītas, un zaudējumi pāriet augšup pa barības ķēdi līdz pat rūpnieciskajai zvejai Klusā okeāna austrumos, kas saista šo karti ar šī atlanta kartēm «Fitoplanktons un okeāna krāsa» un «Jūras zvejniecība». Okeāns arī atdod siltumu atmosfērai. Pasaules Meteoroloģijas organizācija apstiprināja, ka 2024. gads bija siltākais novērojumu vēsturē, apmēram par 1,55 °C virs pirmsindustriālā līmeņa, un norādīja, ka īslaicīgus lēcienus ilgtermiņa sasilšanas fonā var izraisīt dabas parādības, piemēram, El Ninjo, kas ilga no 2023. gada vidus līdz 2024. gada maijam.",
+    "howToRead": "Karte rāda vidējo jūras virsmas temperatūras anomāliju no 2026. gada 1. līdz 30. novembrim. Fix Planet to uzzīmēja pēc ASV Nacionālo vides informācijas centru ikdienas jūras virsmas temperatūras optimālās interpolācijas analīzes, 2.1. versija, ceturtdaļgrāda režģī, ar Kluso okeānu centrā. Sarkanā krāsa ir siltāka par 1971. līdz 2000. gada vidējo tajās pašās dienās, zilā vēsāka; jo tumšāka krāsa, jo lielāka atšķirība. Sauszeme ir pelēka. Garā tumšsarkanā mēle gar ekvatoru, no datumu maiņas līnijas līdz Dienvidamerikas krastam, ir El Ninjo. 2026. gada 10. decembra diskusijā ASV Klimata prognožu centrs norādīja novembra vērtības: +2,3 °C Ninjo 3.4 indeksam, +3,6 °C Ninjo 3 apgabalam tālāk uz austrumiem un +5,0 °C Ninjo 1+2 apgabalam pie Dienvidamerikas, un minēja, ka notikums jau līdzinās spēcīgākajiem novērojumu vēsturē.",
+    "limits": "Anomālija ir atkarīga no bāzes perioda. Analīze, pēc kuras veidota karte, salīdzina katru dienu ar 1971. līdz 2000. gada vidējo, un, tā kā okeāni kopš tā laika ir sasiluši, liela daļa kartes izskatās silta pat tālu no Klusā okeāna. Nemainīgs bāzes periods arī apgrūtina El Ninjo atšķiršanu no šīs vispārējās sasilšanas, tāpēc 2026. gada februārī Klimata prognožu centrs pārgāja uz relatīvo okeāna El Ninjo indeksu, kas Klusā okeāna centrālo daļu salīdzina ar visiem tropiem. Pēc šī indeksa līdz 2026. gada decembrim iespēja, ka notikums sasniegs +2,5 °C novembrī, decembrī un janvārī, bija sarukusi līdz 1 no 4. Tradicionālais indekss sākas 1950. gadā, tāpēc datu rindā ir maz ļoti spēcīgu notikumu: pirms 2026. gada augstākās vērtības bija 2015. gada beigās (2,59 °C) un 1997. gada beigās (2,37 °C). Kā El Ninjo mainīsies, klimatam sasilstot, vēl tiek pētīts. Cai un līdzautori (Nature Climate Change, 2014) klimata modeļos konstatēja ekstrēmu El Ninjo notikumu biežuma divkāršošanos kā atbildi uz siltumnīcefekta sasilšanu.",
+    "caption": "Vidējā jūras virsmas temperatūras anomālija no 2026. gada 1. līdz 30. novembrim attiecībā pret 1971. līdz 2000. gada vidējo. Sarkanā ir siltāka, zilā vēsāka, sauszeme pelēka. Siltā mēle gar Klusā okeāna ekvatoriālo daļu ir El Ninjo.",
+    "credit": "Karte: Fix Planet, pēc ASV Nacionālās okeānu un atmosfēras pārvaldes Nacionālo vides informācijas centru ikdienas jūras virsmas temperatūras optimālās interpolācijas datiem, 2.1. versija (https://www.ncei.noaa.gov/products/optimum-interpolation-sst). Licence: publiskais domēns.",
+    "sources": [
+      {
+        "label": "ASV Nacionālās okeānu un atmosfēras pārvaldes Klimata prognožu centrs: El Ninjo un Dienvidu oscilācijas diagnostiskā diskusija, 2026. gada 10. decembris",
+        "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.shtml"
+      },
+      {
+        "label": "ASV Nacionālās okeānu un atmosfēras pārvaldes Klimata prognožu centrs: okeāna El Ninjo indekss, dati kopš 1950. gada",
+        "url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt"
+      },
+      {
+        "label": "ASV Nacionālās okeānu un atmosfēras pārvaldes Klimata prognožu centrs: pāreja uz relatīvo okeāna El Ninjo indeksu (2026. gada februāris)",
+        "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/announcement.php"
+      },
+      {
+        "label": "ASV Nacionālās okeānu un atmosfēras pārvaldes Klusā okeāna jūras vides laboratorija: kas ir El Ninjo?",
+        "url": "https://www.pmel.noaa.gov/elnino/what-is-el-nino"
+      },
+      {
+        "label": "ASV Nacionālie vides informācijas centri: jūras virsmas temperatūras optimālā interpolācija, 2.1. versija",
+        "url": "https://www.ncei.noaa.gov/products/optimum-interpolation-sst"
+      },
+      {
+        "label": "Pasaules Meteoroloģijas organizācija (2025. gada 10. janvāris): apstiprināts, ka 2024. gads bijis siltākais novērojumu vēsturē, apmēram par 1,55 °C virs pirmsindustriālā līmeņa",
+        "url": "https://wmo.int/media/press-release/wmo-confirms-2024-warmest-year-record-about-155degc-above-pre-industrial-level"
+      },
+      {
+        "label": "Cai un līdzautori, Nature Climate Change (2014): ekstrēmu El Ninjo notikumu biežuma pieaugums siltumnīcefekta sasilšanas dēļ",
+        "url": "https://doi.org/10.1038/nclimate2100"
       }
     ]
   },

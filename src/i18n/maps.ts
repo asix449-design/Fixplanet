@@ -512,7 +512,7 @@ const en: Record<string, MapCopy> = {
     description:
       'The Global Initiative against Transnational Organized Crime (GI-TOC) rates 193 UN member states on criminality, criminal markets and criminal actors, and on resilience. The public tool is ocindex.net. The 2025 edition is the third; its assessment year is 2024. This card is a doorway to that expert composite, not a police-recorded crime rate and not a second UNODC homicide map.',
     whyOnShelf:
-      'Organized-crime criminality and resilience are a different object from intentional homicide rates. Do not fold this Index into the homicide card, and do not treat a dark country as a high homicide rate.',
+      'Organized-crime criminality and resilience are a different object from intentional homicide rates. This Index is separate from the homicide card, and a dark country does not mean a high homicide rate.',
     howToRead:
       'A country score is an expert composite, not a police-recorded rate and not a UNODC homicide figure. Criminal markets, criminal actors, and resilience are separate pillars. Open the official heatmap on ocindex.net for the current layer.',
     caveats:
@@ -931,7 +931,7 @@ const en: Record<string, MapCopy> = {
     title: 'Freshwater resources (AQUASTAT)',
     hook: 'Country-level renewable water and withdrawals from FAO’s global water information system, statistics and country profiles, not a single stress raster.',
     description:
-      'FAO AQUASTAT compiles renewable water resources, withdrawals, and irrigation statistics, plus country and basin profiles. It is a ledger of national water accounts, not a basin-scale risk model and not a well log. Do not confuse it with WRI Aqueduct (the Water stress card) or with a groundwater-level map. IGRAC is a different product and is not this card.',
+      'FAO AQUASTAT compiles renewable water resources, withdrawals, and irrigation statistics, plus country and basin profiles. It is a ledger of national water accounts, not a basin-scale risk model and not a well log. It is distinct from WRI Aqueduct (the Water stress card) and from a groundwater-level map. IGRAC is a different product and is not this card.',
     howToRead:
       'A country mean hides cities that import water and farms that run dry. Transboundary rivers are shared; AQUASTAT records national accounts. Open the AQUASTAT portal for tables and profiles. The preview is an Our World in Data country map of renewable freshwater per person (AQUASTAT via World Bank), not Aqueduct basins.',
     caveats:
@@ -977,7 +977,7 @@ const en: Record<string, MapCopy> = {
     whyOnShelf:
       'The live Glottolog card shows relatedness; Ethnologue’s living-languages insight shows inventory size. This card answers a different question: which languages the UN cultural agency treated as endangered, and at what degree. It belongs next to family and count cards, not under Conflicts or Political.',
     howToRead:
-      'Degrees (vulnerable, definitely/severely/critically endangered, extinct) are expert judgements from the Atlas framework, not court findings and not DNA. A pin or shade means “this language was coded endangered in that edition,” not “this land belongs to one people.” Prefer the UNESDOC edition as the citable source of record; do not invent a live interactive UNESCO URL that no longer resolves.',
+      'Degrees (vulnerable, definitely/severely/critically endangered, extinct) are expert judgements from the Atlas framework, not court findings and not DNA. A pin or shade means “this language was coded endangered in that edition,” not “this land belongs to one people.” Prefer the UNESDOC edition as the citable source of record; the older live interactive UNESCO page no longer resolves.',
     caveats:
       'Many speakers are multilingual; colonial borders cut across speech communities. Languages are not peoples and not states. A pin is not a claim about blood, loyalty, or territory.',
     licenseNote:
@@ -1025,9 +1025,9 @@ const en: Record<string, MapCopy> = {
     whyOnShelf:
       'UNESCO’s 2010 Atlas is the citable historical UN edition. ELP is the current public catalogue/map many educators and communities actually open. Together with Glottolog (families) and WALS (structure), the shelf covers relatedness, structure, printed UN endangerment, and a living endangerment catalogue: without opening Religions or Political ethnicity.',
     howToRead:
-      'Vitality labels and map points change as communities and researchers update entries. “Endangered” here is about language use and transmission, not about race or statehood. Cross-check important claims against UNESCO Atlas, Ethnologue EGIDS, or primary community sources. Do not caption ELP as “the UN map” (that is the UNESCO Atlas card).',
+      'Vitality labels and map points change as communities and researchers update entries. “Endangered” here is about language use and transmission, not about race or statehood. Cross-check important claims against UNESCO Atlas, Ethnologue EGIDS, or primary community sources. ELP is not “the UN map” (that is the UNESCO Atlas card).',
     caveats:
-      '“Endangered” here is about language use and transmission, not about race or statehood. Languages are not peoples and not states. Do not caption ELP as the UN map.',
+      '“Endangered” here is about language use and transmission, not about race or statehood. Languages are not peoples and not states. ELP is not the UN map.',
     licenseNote:
       'Endangered Languages Project. The preview is a Fix Planet schematic of a living catalogue map, distinct from UNESCO Atlas degrees and from Ethnologue EGIDS pins, and not a political map.',
     imageAlt:
@@ -1117,7 +1117,7 @@ const en: Record<string, MapCopy> = {
     description:
       'The map is Global Mangrove Watch version 3 extent for 2020: the share of mangrove pixels on a 0.02° grid (Bunting et al., CC BY 4.0). Later versions, including the v4.1 annual series from 1985 through 2025, are published by JAXA and on Zenodo. This plate is the 2020 v3 extent, not that later time series. The public platform shows habitat extent, net change, and alerts.',
     howToRead:
-      'Darker green is a higher share of mangrove pixels in 2020. It is tidal forest in the GMW classifier, not a coral reef, not a salt marsh, and not a protected area. Do not mix this extent with Hansen tree-cover totals.',
+      'Darker green is a higher share of mangrove pixels in 2020. It is tidal forest in the GMW classifier, not a coral reef, not a salt marsh, and not a protected area. This extent is not comparable with Hansen tree-cover totals.',
     caveats:
       'Mangrove maps struggle at muddy edges, aquaculture ponds, and sparse fringes. Annual change is not the same as legal deforestation. Carbon and species layers are separate products on the same platform. Accuracy varies by country and turbidity. Restoration plantings may lag in the classifier. Treat alerts as screening, then check local imagery.',
     licenseNote:

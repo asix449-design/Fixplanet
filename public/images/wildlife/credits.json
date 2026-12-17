@@ -1229,5 +1229,26 @@
     "artist": "PotMart186 / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_Kangaroos_at_Sturt_National_Park_NSW.jpg"
+  },
+  {
+    "slug": "red-flat-bark-beetle",
+    "file": "red-flat-bark-beetle.webp",
+    "artist": "Siga / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cucujus_cinnaberinus_side.jpg"
+  },
+  {
+    "slug": "saker-falcon",
+    "file": "saker-falcon.webp",
+    "artist": "Oleg Andreyenkov / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BC%D0%BA%D0%B0_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B1%D0%B0%D0%BD%D0%B0.jpg"
+  },
+  {
+    "slug": "pallass-sandgrouse",
+    "file": "pallass-sandgrouse.webp",
+    "artist": "Kudaibergen Amirekul / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Syrrhaptes_paradoxus_332693418.jpg"
   }
 ]

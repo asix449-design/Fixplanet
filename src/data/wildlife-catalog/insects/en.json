@@ -54,7 +54,7 @@
       "commonName": "American burying beetle",
       "hook": "A carrion specialist with remnant U.S. populations, listed under the Endangered Species Act.",
       "imageAlt": "An American burying beetle, orange-and-black, on pale ground",
-      "what": "The American burying beetle (Nicrophorus americanus) is a carrion specialist: adults bury small vertebrate carcasses as food for their larvae. It is listed under the U.S. Endangered Species Act. Remnant populations persist in a few states. This card does not invent a global IUCN assessment: the pack has no IUCN slug for the species.",
+      "what": "The American burying beetle (Nicrophorus americanus) is a carrion specialist: adults bury small vertebrate carcasses as food for their larvae. It is listed under the U.S. Endangered Species Act. Remnant populations persist in a few states. This card does not give a global IUCN assessment for the species.",
       "range": "Once much of the eastern and central United States. Today, scattered remnants (including parts of the Great Plains and New England) and reintroduction sites. Not a Eurasian burying beetle.",
       "story": "As forests and grasslands were converted and carcasses became scarce or toxic, the beetle vanished from most of its former map. ESA listing, captive rearing, and releases have kept a few populations on the books. Recovery is local, not a restored continent.",
       "when": "Federally listed in the United States. Remnant and managed populations only.",
@@ -66,7 +66,7 @@
       "commonName": "Hine’s emerald",
       "hook": "A dragonfly of calcareous fens in the U.S. Midwest: federally listed, groundwater-dependent.",
       "imageAlt": "A Hine’s emerald dragonfly with a metallic green thorax, perched",
-      "what": "Hine’s emerald (Somatochlora hineana) is a dragonfly of calcareous fens: groundwater-fed wetlands on limestone or dolomite: in the U.S. Midwest. It is federally listed under the Endangered Species Act. The pack has no global IUCN slug; this card does not invent one.",
+      "what": "Hine’s emerald (Somatochlora hineana) is a dragonfly of calcareous fens: groundwater-fed wetlands on limestone or dolomite: in the U.S. Midwest. It is federally listed under the Endangered Species Act. This card does not give a global IUCN assessment.",
       "range": "Scattered fen systems in the Midwest, historically including parts of Illinois, Wisconsin, Michigan, Missouri, and nearby states. Larvae need the cool, mineral-rich water of those fens.",
       "story": "Fens were drained, quarried, or cut off from groundwater. A dragonfly that cannot use a farm pond disappears when the fen goes. Listing and fen protection are the remaining tools. This is not a pond-skimmer of every county wetland.",
       "when": "Federally listed in the United States. Tied to a rare wetland type.",
@@ -198,6 +198,45 @@
         "caption": "A male broadest diver on a sunken branch in an aquarium.",
         "credit": "Photo: Ikaruga1127, via Wikimedia Commons, licence",
         "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "red-flat-bark-beetle": {
+      "commonName": "Red flat bark beetle",
+      "nameSource": "https://www.metsa.fi/wp-content/uploads/2023/07/lajikortti_cucujus_cinnaberinus_en.pdf",
+      "hook": "A bright red, very flat beetle of freshly dead trees whose global listing has moved from Endangered to Least Concern as more and more sites were found.",
+      "imageAlt": "A bright red, very flat beetle with black legs and long black antennae walks over pale dead wood",
+      "what": "The red flat bark beetle (Cucujus cinnaberinus) is 11 to 15 mm long and has a very flat body. Its upper side is orange red from the head to the wing cases, and its legs and antennae are black. The pale yellow brown larvae are flattened too. The International Union for Conservation of Nature lists it as Least Concern.",
+      "range": "It is found through much of Europe, though largely absent from the south, west and north, and east into European Russia, western Siberia and eastern Kazakhstan. In Latvia it occurs locally across most of the country at about 20 known sites, the population is small and most sites lie within nature conservation areas. There it clearly prefers aspen but has also been found on Norway maple and oak.",
+      "story": "Larvae develop under wet, firmly attached bark of fallen or standing trees that died about two seasons earlier, both broadleaved trees and conifers. Larvae and adults feed mainly on fungi in the rotting wood but also eat dead animals and catch small prey. Eggs are laid in May or June, and the larvae take at least two years to develop. Adults are mostly active at night. In Latvia they are active mainly in spring and spend the winter as adults.",
+      "when": "Least Concern in the global assessment of 2025, with an increasing population. Earlier assessments listed it as Endangered from 1986 to 1994, Vulnerable in 1996 and Near Threatened in 2010. The number of known sites in Europe rose markedly over the past two decades, which the assessment links to protection under the European Union Habitats Directive and to the abandonment of many poplar plantations in central and western Europe. National red lists still rate it Critically Endangered in Finland and Endangered in Estonia, Latvia, Lithuania and Sweden.",
+      "humanRole": "The main threat is a break in the supply of suitable rotting trees: managed forests are kept younger, so there is less deadwood and an age gap opens between old trees and young ones. It is listed in Annex II of the Bern Convention and in Annexes II and IV of the European Union Habitats Directive. In Latvia it is a specially protected species, and in 2012 the Nature Conservation Agency reported a new site in state forest in Ape municipality, at a time when it had been known in Latvia from only five places: Ābeļi, the Pededze area, Slītere, Moricsala and the Gruzdova forests.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Cucujus cinnaberinus, The IUCN Red List of Threatened Species (2025)",
+          "url": "https://www.iucnredlist.org/species/5935/274180752"
+        },
+        {
+          "label": "Metsähallitus: Red flat bark beetle (Cucujus cinnaberinus), species card",
+          "url": "https://www.metsa.fi/wp-content/uploads/2023/07/lajikortti_cucujus_cinnaberinus_en.pdf"
+        },
+        {
+          "label": "Nature Conservation Agency of Latvia: Jauna atradne retai vaboļu sugai (A new site for a rare beetle species)",
+          "url": "https://www.daba.gov.lv/lv/jauna-atradne-retai-vabolu-sugai"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Polish Journal of Laws 2016, item 2183: Regulation of the Minister of the Environment of 16 December 2016 on the protection of animal species",
+          "url": "https://dziennikustaw.gov.pl/D2016000218301.pdf"
+        }
+      ],
+      "image": {
+        "caption": "A red flat bark beetle on dead poplar wood in Hungary.",
+        "credit": "Photo: Siga, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 3.0",
         "filePageLabel": "File page"
       }
     }

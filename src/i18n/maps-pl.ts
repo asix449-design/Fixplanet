@@ -459,7 +459,7 @@ export const pl: Record<string, MapCopy> = {
     title: 'Zasoby wody słodkiej (AQUASTAT)',
     hook: 'Krajowe odnawialne zasoby i pobory z globalnego systemu informacji wodnej Organizacji Narodów Zjednoczonych do spraw Wyżywienia i Rolnictwa, statystyka i profile krajów, nie jeden raster presji.',
     description:
-      'Baza AQUASTAT Organizacji Narodów Zjednoczonych do spraw Wyżywienia i Rolnictwa zbiera odnawialne zasoby wodne, pobory i statystykę nawodnień oraz profile krajów i zlewni. To księga krajowych rachunków wodnych, nie basenowy model ryzyka i nie dziennik studni. Nie mylcie z Aqueduct Instytutu Zasobów Światowych (karta Presja na wodę) ani z mapą poziomu wód gruntowych. Międzynarodowe Centrum Oceny Zasobów Wód Podziemnych to inny produkt, nie ta karta.',
+      'Baza AQUASTAT Organizacji Narodów Zjednoczonych do spraw Wyżywienia i Rolnictwa zbiera odnawialne zasoby wodne, pobory i statystykę nawodnień oraz profile krajów i zlewni. To księga krajowych rachunków wodnych, nie basenowy model ryzyka i nie dziennik studni. To nie jest Aqueduct Instytutu Zasobów Światowych (karta Presja na wodę) ani mapa poziomu wód gruntowych. Międzynarodowe Centrum Oceny Zasobów Wód Podziemnych to inny produkt, nie ta karta.',
     howToRead:
       'Średnia krajowa ukrywa miasta, które wożą wodę, i gospodarstwa, które wysychają. Rzeki transgraniczne są wspólne; AQUASTAT zapisuje rachunki krajowe. Tabele i profile są na portalu AQUASTAT. Podgląd to mapa krajowa Our World in Data odnawialnej wody słodkiej na osobę (AQUASTAT przez Bank Światowy), nie zlewnie Aqueduct.',
     caveats:
@@ -667,7 +667,7 @@ export const pl: Record<string, MapCopy> = {
     description:
       'Mapa to zasięg Global Mangrove Watch wersji 3 na rok 2020: udział pikseli namorzynu na siatce 0,02° (Bunting i in., CC BY 4.0). Późniejsze wersje, w tym roczny szereg v4.1 od 1985 do 2025, publikują Japońska Agencja Badań Kosmicznych i Zenodo. Ta płyta to zasięg v3 z 2020 roku, nie ten późniejszy szereg.',
     howToRead:
-      'Ciemniejsza zieleń to większy udział pikseli namorzynu w 2020 roku. To las pływowy klasyfikatora GMW, nie rafa, nie solnisko i nie status ochrony. Nie mieszaj tego zasięgu z sumami Hansena.',
+      'Ciemniejsza zieleń to większy udział pikseli namorzynu w 2020 roku. To las pływowy klasyfikatora GMW, nie rafa, nie solnisko i nie status ochrony. Ten zasięg nie jest porównywalny z sumami Hansena.',
     caveats:
       'Mapy namorzyn słabiej radzą sobie na mulistych krawędziach, stawach akwakultury i rzadkiej frędzli. Zmiana roczna to nie to samo co prawne wylesienie. Węgiel i gatunki to osobne produkty tej samej platformy. Dokładność zależy od kraju i zmętnienia. Nasadzenia odtworzeniowe mogą spóźniać się w klasyfikatorze. Alerty to przesiew, potem lokalny obraz.',
     licenseNote:

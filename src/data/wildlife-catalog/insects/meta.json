@@ -619,6 +619,102 @@
         "added": "2026-12-16",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "red-flat-bark-beetle",
+      "scientificName": "Cucujus cinnaberinus",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "insects",
+      "tags": [],
+      "group": "insect",
+      "taxon": {
+        "class": "Insecta",
+        "order": "Coleoptera",
+        "family": "Cucujidae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-17",
+        "assessmentUrl": "https://www.iucnredlist.org/species/5935/274180752",
+        "iucnTaxonId": "5935"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "EU",
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 13,
+          "unit": "mm",
+          "mean": 13,
+          "range": [
+            11,
+            15
+          ],
+          "confidence": "range_midpoint",
+          "basis": "body length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "metsa-cc-len",
+              "url": "https://www.metsa.fi/wp-content/uploads/2023/07/lajikortti_cucujus_cinnaberinus_en.pdf",
+              "title": "Metsähallitus: Red flat bark beetle (Cucujus cinnaberinus), species card",
+              "use": "counted",
+              "unit": "mm",
+              "range": [
+                11,
+                15
+              ],
+              "quote": "Red flat bark beetle (Cucujus cinnaberinus) is 11 to 15 mm in length and has a very flat body."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-17"
+        }
+      },
+      "image": {
+        "file": "red-flat-bark-beetle.webp",
+        "kind": "photo",
+        "credit": "Siga / Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cucujus_cinnaberinus_side.jpg",
+        "width": 993,
+        "height": 646,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Cucujus cinnaberinus, The IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/5935/274180752"
+        },
+        {
+          "label": "Metsähallitus: Red flat bark beetle (Cucujus cinnaberinus), species card",
+          "url": "https://www.metsa.fi/wp-content/uploads/2023/07/lajikortti_cucujus_cinnaberinus_en.pdf"
+        },
+        {
+          "label": "Nature Conservation Agency of Latvia: Jauna atradne retai vaboļu sugai (A new site for a rare beetle species)",
+          "url": "https://www.daba.gov.lv/lv/jauna-atradne-retai-vabolu-sugai"
+        }
+      ],
+      "provenance": {
+        "batch": "daily-2026-12-17",
+        "added": "2026-12-17",
+        "suppliedBy": []
+      }
     }
   ]
 }

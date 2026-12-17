@@ -221,13 +221,13 @@ const en = {
     extinctLead:
       'Gone. Most entries are clearly human-caused. A few Late Pleistocene megafauna include climate as a second, honestly stated cause.',
     insectsLead:
-      'Insects are most of animal life. This shelf is thirteen named cases: a stick insect once written off, the world’s largest butterfly, a migrant whose listing changed with a model, two bumble bees, a carrion beetle, two European deadwood beetles, a fen dragonfly, a saline-wetland tiger beetle, a giant wētā on predator-free islands, a clouded apollo, and a large diving beetle of clean lakes.',
+      'Insects are most of animal life. This shelf is fourteen named cases: a stick insect once written off, the world’s largest butterfly, a migrant whose listing changed with a model, two bumble bees, a carrion beetle, three European deadwood beetles, a fen dragonfly, a saline-wetland tiger beetle, a giant wētā on predator-free islands, a clouded apollo, and a large diving beetle of clean lakes.',
     domesticatesLead:
       'Animals people keep: livestock, companions, and working species. The Food and Agriculture Organization of the United Nations tracks breeds worldwide in its Domestic Animal Diversity Information System. Also here: the goat, kept for meat, milk, hides and hair; the cat, kept as a companion and to control pests; the donkey, which carries loads and people; the duck, raised for meat, eggs and feathers; and the rabbit, raised for meat, fur and wool.',
     birdsLead:
       'Six living birds and what has happened to their numbers: the California condor and the whooping crane of North America, the Atlantic puffin of the cold North Atlantic, the African penguin of the coasts of southern Africa, the wandering albatross of the Southern Ocean and Spix’s macaw of Brazil.',
     desertsLead:
-      'Animals of deserts and the dry lands around them: the Arabian oryx of the Arabian Peninsula, the fennec fox of the Sahara, the saiga of the steppes and semi-deserts of Central Asia, the meerkat of southern Africa and the red kangaroo of inland Australia. The United Nations Convention to Combat Desertification reports that drylands have grown in recent decades and now cover a large share of all land on Earth outside Antarctica.',
+      'Animals of deserts and the dry lands around them: the Arabian oryx of the Arabian Peninsula, the fennec fox of the Sahara, the saiga of the steppes and semi-deserts of Central Asia, the meerkat of southern Africa, the red kangaroo of inland Australia and Pallas’s sandgrouse of the dry steppes from Kazakhstan to China. The United Nations Convention to Combat Desertification reports that drylands have grown in recent decades and now cover a large share of all land on Earth outside Antarctica.',
     birdsHeadings: {
       what: 'What it is',
       range: 'Range',
@@ -572,13 +572,13 @@ const ru: typeof en = {
     extinctLead:
       'Исчезли. Большинство карточек: явно по вине людей. У нескольких представителей мегафауны позднего плейстоцена климат назван вторым, честно оговорённым фактором.',
     insectsLead:
-      'Насекомые: большая часть животной жизни. На этой полке тринадцать названных случаев: палочник, которого уже считали вымершим, самая крупная бабочка мира, мигрант, чей статус сменился из‑за модели, два шмеля, жук-падальщик, два европейских жука гниющей древесины, стрекоза известковых болот, соляной жук-скакун, ветапунга на островах без хищников, мнемозина и плавунец широчайший.',
+      'Насекомые: большая часть животной жизни. На этой полке четырнадцать названных случаев: палочник, которого уже считали вымершим, самая крупная бабочка мира, мигрант, чей статус сменился из‑за модели, два шмеля, жук-падальщик, три европейских жука гниющей древесины, стрекоза известковых болот, соляной жук-скакун, ветапунга на островах без хищников, мнемозина и плавунец широчайший.',
     domesticatesLead:
       'Животные, которых держат люди: скот, компаньоны и рабочие виды. Продовольственная и сельскохозяйственная организация ООН ведёт учёт пород по всему миру в информационной системе по разнообразию домашних животных. Здесь также: коза, которую держат ради мяса, молока, шкур и шерсти; кошка, домашний компаньон и защита от вредителей; осёл, который перевозит грузы и людей; утка, которую разводят ради мяса, яиц и пера; и кролик, которого разводят ради мяса, меха и шерсти.',
     birdsLead:
       'Шесть живых птиц и то, что происходит с их численностью: калифорнийский кондор и американский журавль Северной Америки, атлантический тупик холодной северной Атлантики, африканский пингвин побережий юга Африки, странствующий альбатрос Южного океана и голубой ара Спикса из Бразилии.',
     desertsLead:
-      'Животные пустынь и окружающих их засушливых земель: аравийский орикс Аравийского полуострова, фенек Сахары, сайга степей и полупустынь Центральной Азии, сурикат юга Африки и большой рыжий кенгуру внутренних районов Австралии. Конвенция Организации Объединённых Наций по борьбе с опустыниванием сообщает, что за последние десятилетия засушливые земли расширились и теперь занимают значительную долю всей суши Земли за пределами Антарктиды.',
+      'Животные пустынь и окружающих их засушливых земель: аравийский орикс Аравийского полуострова, фенек Сахары, сайга степей и полупустынь Центральной Азии, сурикат юга Африки, большой рыжий кенгуру внутренних районов Австралии и саджа сухих степей от Казахстана до Китая. Конвенция Организации Объединённых Наций по борьбе с опустыниванием сообщает, что за последние десятилетия засушливые земли расширились и теперь занимают значительную долю всей суши Земли за пределами Антарктиды.',
     birdsHeadings: {
       what: 'Что это',
       range: 'Ареал',
@@ -926,13 +926,13 @@ const pl: typeof en = {
     extinctLead:
       'Zniknęły. Większość kart ma jasną przyczynę ludzką. Przy kilku przedstawicielach megafauny późnego plejstocenu klimat jest drugim, uczciwie nazwanym czynnikiem.',
     insectsLead:
-      'Owady to większość życia zwierzęcego. Ta półka to trzynaście nazwanych przypadków: straszyk uznany kiedyś za wymarły, największy motyl świata, wędrowiec, którego status zmienił model, dwa trzmiele, grabarz, dwa europejskie chrząszcze martwego drewna, ważka wapiennych mokradeł, trzyszcz słonych mokradeł, wetapunga na wyspach bez drapieżników, niepylak mnemozyna i pływak szerokobrzeżek.',
+      'Owady to większość życia zwierzęcego. Ta półka to czternaście nazwanych przypadków: straszyk uznany kiedyś za wymarły, największy motyl świata, wędrowiec, którego status zmienił model, dwa trzmiele, grabarz, trzy europejskie chrząszcze martwego drewna, ważka wapiennych mokradeł, trzyszcz słonych mokradeł, wetapunga na wyspach bez drapieżników, niepylak mnemozyna i pływak szerokobrzeżek.',
     domesticatesLead:
       'Zwierzęta, które trzymają ludzie: inwentarz, towarzysze i gatunki użytkowe. Organizacja Narodów Zjednoczonych do spraw Wyżywienia i Rolnictwa śledzi rasy na świecie w Systemie Informacji o Różnorodności Zwierząt Domowych. Znajdziesz tu także kozę, hodowaną dla mięsa, mleka, skór i włosia; kota, domowego towarzysza i obrońcę przed szkodnikami; osła, który nosi ładunki i ludzi; kaczkę, hodowaną dla mięsa, jaj i pierza; oraz królika, hodowanego dla mięsa, futra i wełny.',
     birdsLead:
       'Sześć żywych ptaków i to, co dzieje się z ich liczebnością: kondor kalifornijski i żuraw krzykliwy z Ameryki Północnej, maskonur zwyczajny z zimnego północnego Atlantyku, pingwin przylądkowy z wybrzeży południa Afryki, albatros wędrowny z Oceanu Południowego i ara Spixa z Brazylii.',
     desertsLead:
-      'Zwierzęta pustyń i otaczających je obszarów suchych: oryks arabski z Półwyspu Arabskiego, fenek z Sahary, suhak stepowy ze stepów i półpustyń Azji Środkowej, surykatka z południa Afryki i kangur rudy z wnętrza Australii. Konwencja Narodów Zjednoczonych w sprawie zwalczania pustynnienia podaje, że obszary suche w ostatnich dziesięcioleciach się powiększyły i zajmują dziś znaczną część lądów Ziemi poza Antarktydą.',
+      'Zwierzęta pustyń i otaczających je obszarów suchych: oryks arabski z Półwyspu Arabskiego, fenek z Sahary, suhak stepowy ze stepów i półpustyń Azji Środkowej, surykatka z południa Afryki, kangur rudy z wnętrza Australii i pustynnik z suchych stepów od Kazachstanu po Chiny. Konwencja Narodów Zjednoczonych w sprawie zwalczania pustynnienia podaje, że obszary suche w ostatnich dziesięcioleciach się powiększyły i zajmują dziś znaczną część lądów Ziemi poza Antarktydą.',
     birdsHeadings: {
       what: 'Czym to jest',
       range: 'Zasięg',
@@ -1279,13 +1279,13 @@ const lv: typeof en = {
     extinctLead:
       'Izzuduši. Lielākā daļa karšu ir skaidri cilvēku izraisītas. Dažiem vēlā pleistocēna megafaunas pārstāvjiem klimats ir otrs, godīgi nosaukts cēlonis.',
     insectsLead:
-      'Kukaiņi ir lielākā daļa dzīvnieku dzīves. Šis plaukts ir trīspadsmit nosaukti gadījumi: kociņš, ko jau uzskatīja par izmirstu, pasaulē lielākais tauriņš, migrents, kura statusu mainīja modelis, divas kamenes, maitas vabole, divas Eiropas mirušās koksnes vaboles, kaļķaino avoksnāju spāre, sāļo mitrāju smilšvabole, vetapunga plēsēju brīvās salās, cīrulīšu dižtauriņš un platā airvabole.',
+      'Kukaiņi ir lielākā daļa dzīvnieku dzīves. Šis plaukts ir četrpadsmit nosaukti gadījumi: kociņš, ko jau uzskatīja par izmirstu, pasaulē lielākais tauriņš, migrents, kura statusu mainīja modelis, divas kamenes, maitas vabole, trīs Eiropas mirušās koksnes vaboles, kaļķaino avoksnāju spāre, sāļo mitrāju smilšvabole, vetapunga plēsēju brīvās salās, cīrulīšu dižtauriņš un platā airvabole.',
     domesticatesLead:
       'Dzīvnieki, ko tur cilvēki: mājlopi, pavadoņi un darba sugas. Apvienoto Nāciju Organizācijas Pārtikas un lauksaimniecības organizācija uzskaita šķirnes pasaulē Mājas dzīvnieku daudzveidības informācijas sistēmā. Šeit arī kaza, ko tur gaļai, pienam, ādām un vilnai; kaķis, mājas pavadonis un kaitēkļu apkarotājs; ēzelis, kas nes kravas un cilvēkus; pīle, ko audzē gaļai, olām un spalvām; un trusis, ko audzē gaļai, kažokādām un vilnai.',
     birdsLead:
       'Seši dzīvi putni un tas, kas notiek ar to skaitu: Kalifornijas kondors un amerikāņu dzērve Ziemeļamerikā, Atlantijas lunis aukstajā Atlantijas okeāna ziemeļu daļā, Āfrikas pingvīns Āfrikas dienvidu piekrastē, klejojošais albatross Dienvidu okeānā un Spiksa ara Brazīlijā.',
     desertsLead:
-      'Tuksnešu un tiem apkārt esošo sauso apgabalu dzīvnieki: Arābijas orikss Arābijas pussalā, feneklapsa Sahārā, saiga Centrālāzijas stepēs un pustuksnešos, surikats Āfrikas dienvidos un rudais ķengurs Austrālijas iekšzemē. Apvienoto Nāciju Organizācijas Konvencija par cīņu pret pārtuksnešošanos ziņo, ka pēdējās desmitgadēs sausie apgabali ir paplašinājušies un tagad aizņem ievērojamu daļu no visas Zemes sauszemes ārpus Antarktīdas.',
+      'Tuksnešu un tiem apkārt esošo sauso apgabalu dzīvnieki: Arābijas orikss Arābijas pussalā, feneklapsa Sahārā, saiga Centrālāzijas stepēs un pustuksnešos, surikats Āfrikas dienvidos, rudais ķengurs Austrālijas iekšzemē un stepes smilšvistiņa sausajās stepēs no Kazahstānas līdz Ķīnai. Apvienoto Nāciju Organizācijas Konvencija par cīņu pret pārtuksnešošanos ziņo, ka pēdējās desmitgadēs sausie apgabali ir paplašinājušies un tagad aizņem ievērojamu daļu no visas Zemes sauszemes ārpus Antarktīdas.',
     birdsHeadings: {
       what: 'Kas tas ir',
       range: 'Izplatība',

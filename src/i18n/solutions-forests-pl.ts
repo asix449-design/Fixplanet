@@ -85,7 +85,7 @@ export const pl: Record<string, ForestEncyclopediaCopy> = {
     ],
     limits: [
       'Cień sam z siebie nie zatrzymuje wylesiania, jeśli ceny pchają nową karczowiznę na krawędzi lasu. Certyfikacja jest tak uczciwa, jak audyt. Pieczęć Bird Friendly to standard farmy, nie krajowy plan użytkowania ziemi. Intensyfikacja na pełnym słońcu istnieje, bo może podnieść krótki plon na danym hektarze; ta strona nie wymyśla wielkości tej luki.',
-      'To nie druga karta agroleśnictwa. Trzy typy systemów według Organizacji Narodów Zjednoczonych do spraw Wyżywienia i Rolnictwa: drzewa z uprawami, drzewa ze zwierzętami, drzewa z jednymi i drugimi: to szersza rodzina. Kawa i kakao w cieniu to jedna praktyka towaru pod okapem z normami Instytutu Smithsona. Nie łączcie dwóch slugów. Traktujcie kawę i kakao w cieniu jako roboczy okap nad uprawą napoju, badaną przez 25 lat w Meksyku i Gwatemali: nie jako ogólny offset sadzenia drzew i nie jako każdy system agroleśny na Ziemi.',
+      'To nie druga karta agroleśnictwa. Trzy typy systemów według Organizacji Narodów Zjednoczonych do spraw Wyżywienia i Rolnictwa: drzewa z uprawami, drzewa ze zwierzętami, drzewa z jednymi i drugimi: to szersza rodzina. Kawa i kakao w cieniu to jedna praktyka towaru pod okapem z normami Instytutu Smithsona. Traktujcie kawę i kakao w cieniu jako roboczy okap nad uprawą napoju, badaną przez 25 lat w Meksyku i Gwatemali: nie jako ogólny offset sadzenia drzew i nie jako każdy system agroleśny na Ziemi.',
     ],
   },
   agroforestry: {

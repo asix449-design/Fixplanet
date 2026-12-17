@@ -188,7 +188,7 @@ export const lv: Record<WaterEncyclopediaSlug, WaterEncyclopediaCopy> = {
       'MIT-SJTU 2020. gada destilatoru pārbaudīja uz MIT ēkas jumta. Komandā bija pētnieki no Šanhajas Dzjaotunas universitātes. Viņi aprakstīja iespējamu peldošu vai mājsaimniecības konfigurāciju un lēsa, ka ap vienu kvadrātmetru viņu rāmī varētu segt viena cilvēka dienas dzeramo vajadzību. Tas ir laboratorijas novērtējums, ne pilsētas līgums.',
     ],
     limits: [
-      'Destilatora iznākums seko saulei un laukumam; tas neaizstāj membrānu atsāļošanu pilsētai. Nakts, mākonis un mazs jumts nozīmē mazu pudeli. Pašvaldības reversās osmozes stacija ir cita mašīna: spiediens, membrānas, sālījuma izplūdes un megavatu sūkņi. Nereklamējiet jumta prototipu kā Pērtu vai Carlsbad.',
+      'Destilatora iznākums seko saulei un laukumam; tas neaizstāj membrānu atsāļošanu pilsētai. Nakts, mākonis un mazs jumts nozīmē mazu pudeli. Pašvaldības reversās osmozes stacija ir cita mašīna: spiediens, membrānas, sālījuma izplūdes un megavatu sūkņi. Jumta prototips nav tas pats, kas Pērtas vai Carlsbad stacijas.',
       'Destilatori nav pašvaldību. Tie neapūdeņo saimniecību. Sāls un katlakmens tik un tā krājas daudzās paplāšu konstrukcijās; MIT komanda apgalvoja, ka viņu dakts konfigurācija var naktī nokratīt sāli: tas ir pētniecības apgalvojums, ko vērot, ne gatavs produkts. Uzskatiet saules destilatoru par ārpus tīkla dzeramo ūdeni zem skaidrām debesīm: ne par atsāļošanas rūpnīcas aizstājēju.',
     ],
   },

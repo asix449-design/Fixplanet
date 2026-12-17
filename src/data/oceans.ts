@@ -326,7 +326,7 @@ export const pollutionStills: OceanPollutionMeta[] = [
     sourceShort: 'NASA EO / Diaz',
     sourceUrl: 'https://earthobservatory.nasa.gov/images/44677/aquatic-dead-zones',
     license: 'Public domain (NASA)',
-    licenseUrl: 'https://earthobservatory.nasa.gov/image-use-policy',
+    licenseUrl: 'https://www.nasa.gov/nasa-brand-center/images-and-media/',
     vintage: '2008 compilation',
   },
 ];

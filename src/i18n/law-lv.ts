@@ -15,8 +15,8 @@ export const lv: Record<string, LawCopy> = {
     where: 'Pieņemts Parīzē 12.12.2015; spēkā no 04.11.2016. Pušu saraksts: ANO depozitārijs / UNFCCC.',
     effects:
       'Iecerētais efekts: savietot nacionālos klimata plānus vienā līguma arhitektūrā, piecu gadu ambīciju ciklu un iestrādāt 1,5°C daudzpusējās tiesībās. Iznākumi atkarīgi no NDC satura un iekšējās īstenošanas: līgums pats neaizver elektrostaciju.',
-    caveats: 'NDC saturu nosaka valstis; līgums pats neaizver elektrostaciju. Nejauc ar Kioto protokolu.',
-    sourcesNote: 'Tie paši trīs URL: UNFCCC lapa; nolīguma angļu PDF; ANO depozitārijs.',
+    caveats: 'NDC saturu nosaka valstis; līgums pats neaizver elektrostaciju. Parīzes nolīgums atšķiras no Kioto protokola.',
+    sourcesNote: 'UNFCCC lapa; nolīguma angļu PDF; ANO depozitārijs.',
   },
   'montreal-protocol': {
     title: 'Monreālas protokols par ozona slāni noārdošām vielām',
@@ -32,8 +32,8 @@ export const lv: Record<string, LawCopy> = {
     where: 'Gandrīz universāla dalība; Kigali spēkā no 01.01.2019 pēc ratifikācijas sliekšņiem.',
     effects:
       'Dokumentētie protokola panākumi ir ODS izslēgšanas grafiki un ozona slāņa atjaunošanās rādītāji (sekretariāta / WMO-UNEP izvērtējumi, ne mārketings). Kigali iecerētais klimata ieguvums ir novērstā HFC sasilšana; izpilde seko nacionālajiem samazināšanas grafikiem.',
-    caveats: 'Ozona panākumi ≠ CO₂/metāna kontrole (tas ir Parīze/UNFCCC). Nekartē kā «galveno klimata līgumu».',
-    sourcesNote: 'Tie paši trīs URL: ozona sekretariāts: protokols un grozījumi; ANO depozitārijs: Kigali.',
+    caveats: 'Ozona panākumi ≠ CO₂/metāna kontrole (tas ir Parīze/UNFCCC). Tas nav «galvenais klimata līgums»: tas ir Parīzes nolīgums.',
+    sourcesNote: 'Ozona sekretariāts: protokols un grozījumi; ANO depozitārijs: Kigali.',
   },
   'eu-deforestation-regulation': {
     title: 'ES regula par produktiem bez mežu izciršanas (EUDR)',
@@ -47,11 +47,11 @@ export const lv: Record<string, LawCopy> = {
       'Regula spēkā; piemērošana lielajiem/vidējiem no 30.12.2026, mikro/mazajiem no 30.06.2027 (ar atrunām bijušajiem EUTR).',
     what: 'Due diligence un ģeolokācija liellopiem, kakao, kafijai, palmu eļļai, kaučukam, sojai, kokmateriāliem un atvasinājumiem; atceļ EUTR pārklājumā.',
     where:
-      'Regula spēkā; piemērošana lielajiem/vidējiem no 30.12.2026, mikro/mazajiem no 30.06.2027 (ar atrunām bijušajiem EUTR). Nelikt «izskatīšanā».',
+      'Regula spēkā; piemērošana lielajiem/vidējiem no 30.12.2026, mikro/mazajiem no 30.06.2027 (ar atrunām bijušajiem EUTR). Tā ir spēkā esoša regula, ko piemēro pakāpeniski.',
     effects:
       'Statūtu mērķi: mazināt ES pieprasījuma dzīto mežu izciršanu/degradāciju un saistītās emisijas un bioloģiskās daudzveidības zudumu. Komisijas ietekmes novērtējuma emisiju aplēses: iecerētas/modelētas, ne izmērīti 2026. gada iznākumi.',
     caveats: 'Noplūde citos tirgos; atlikšana ≠ «jau bloķē visu šodien».',
-    sourcesNote: 'Tie paši divi URL: EUR-Lex: Regula (ES) 2023/1115; Komisijas lapa par produktiem bez mežu izciršanas.',
+    sourcesNote: 'EUR-Lex: Regula (ES) 2023/1115; Komisijas lapa par produktiem bez mežu izciršanas.',
   },
   'eu-ets': {
     title: 'ES emisiju kvotu tirdzniecības sistēma (EU ETS)',
@@ -65,9 +65,9 @@ export const lv: Record<string, LawCopy> = {
     what: 'Kvotu tirgus aptvertajām iekārtām (un aviācijai / tālākiem sektoriem pēc grozījumiem); kvotu nodošana pret verificētām emisijām.',
     where: 'Spēkā ES; pamats: Direktīva 2003/87/EK ar grozījumiem.',
     effects:
-      'Iecerētais: uzlikt cenu aptvertajām SEG emisijām un tās samazināt zem krītoša griesta. Dokumentētie sistēmas iznākumi ir EEA/Komisijas ETS ziņojumos: tonnas no turienes, ne izdomātas.',
+      'Iecerētais: uzlikt cenu aptvertajām SEG emisijām un tās samazināt zem krītoša griesta. Dokumentētie sistēmas iznākumi ir EEA/Komisijas ETS ziņojumos: tonnu skaitļi nāk no tiem.',
     caveats: 'Ne visa ekonomika; ne Parīze un ne EUDR. Tonnu skaitļi: tikai no EEA/Komisijas ziņojumiem.',
-    sourcesNote: 'Tie paši trīs URL: Komisijas EU ETS centrs; lapa «What is the EU ETS»; EUR-Lex: Direktīva 2003/87/EK.',
+    sourcesNote: 'Komisijas EU ETS centrs; lapa «What is the EU ETS»; EUR-Lex: Direktīva 2003/87/EK.',
   },
   'nature-restoration': {
     title: 'ES dabas atjaunošanas likums',
@@ -144,7 +144,7 @@ export const lv: Record<string, LawCopy> = {
     what: 'Preambulā teikts, ka katra Turkmenistānas pilsoņa pienākums ir katru gadu iestādīt divus kokus: vienu par godu jaundzimušam pilsonim, otru mirušā piemiņai. Operatīvie panti tad izsludina ikgadējos rudens un pavasara stādīšanas mēnešus, uzdod velajatu, Ašhabadas un etrapu hjakimiem organizēt masveida stādījumus (arī gar nosauktiem ceļiem) un prasa, lai dabas apsaimniekošanas ministrija piegādā stādāmo materiālu. Tas ir prezidenta постановление, ne Medžlisa likums un ne kriminālkodekss tiem, kas koku neiestāda.',
     where: 'Turkmenistāna. Vēlākas valsts stādīšanas kampaņas (piemēram, Kopetdaga parku dekrēti 1998. gadā vai vēlākas nacionālās meža programmas darbības) ir atsevišķi akti. Šī kartīte ir tikai par 1992. gada tekstu.',
     effects: 'Iecerētais efekts: atdzīvināt dārzkopību un organizēt sezonālu masveida stādīšanu ar publisku stādu piegādi. Šī lapa neizdomā izpildes rādītājus, ieaugšanas rādītājus vai hektāru kopsummu, kas piedēvēta 1992. gada dekrētam.',
-    caveats: 'Pilsoniskā pienākuma valoda preambulā nav tas pats, kas individuāli vajāta kvota. FAOLEX atzīmē, ka atsauces numurs nav pieejams. Nepārdēvē to par «iestādi trīs kokus», par Tadžikistānas personīgo kvotu vai par Filipīnu izlaiduma likumprojektu: tās ir citas vai nepārbaudītas stāsti.',
+    caveats: 'Pilsoniskā pienākuma valoda preambulā nav tas pats, kas individuāli vajāta kvota. FAOLEX atzīmē, ka atsauces numurs nav pieejams. Tas nav tas pats, kas «iestādi trīs kokus», Tadžikistānas personīgā kvota vai Filipīnu izlaiduma likumprojekts: tie ir citi vai nepārbaudīti stāsti.',
     sourcesNote:
       'Primārais krievu teksts FAOLEX (tuk80588.pdf); UNEP LEAP kataloga kopsavilkums tam pašam dekrētam.',
   },
@@ -641,7 +641,7 @@ export const lv: Record<string, LawCopy> = {
     what: 'Iesniegtais teksts uzdotu federālajai zinātnei kartēt koridorus, uzlabot sadarbību uz federālās zemes un ūdens un izveidot grantu programmu koridoru darbam uz nefederālās zemes: tostarp norādītu līdzekļu rezervāciju lielo medījumu migrācijas ceļiem. Autorizācijas iesniegtajā tekstā ir priekšlikumi, ne piešķirti dolāri.',
     where: 'Piemērotos, ja pieņemtu, kā ASV federālās tiesības. Līdz tam tas nepiemērojas nekur.',
     effects: 'Iecerētais efekts: uzskatīt sasaisti par aizsardzības objektu ar karti un budžeta rindu. Pieņemta 2026. gada koridoru akta, ko izvērtēt, nav.',
-    caveats: 'Nodošana komitejā nav balsojums zālē. Iepriekšējie koridoru likumprojekti agrākos Kongresos arī nekļuva par likumu. Neapraksti pārejas, ko jau uzcēluši štati vai Parks Canada, it kā šis likumprojekts tās būvētu.',
+    caveats: 'Nodošana komitejā nav balsojums zālē. Iepriekšējie koridoru likumprojekti agrākos Kongresos arī nekļuva par likumu. Pārejas, ko jau uzcēluši štati vai Parks Canada, nav būvētas saskaņā ar šo likumprojektu.',
     sourcesNote: 'Congress.gov H.R. 8438; GovInfo iesniegtais PDF.',
   },
   'recovering-americas-wildlife': {

@@ -85,7 +85,7 @@ export const lv: Record<string, ForestEncyclopediaCopy> = {
     ],
     limits: [
       'Ēna pati par sevi neaptur meža ciršanu, ja cenas stumj jaunu tīrīšanu meža malā. Sertifikācija ir tik godīga, cik audits. Bird Friendly zīmogs ir saimniecības standarts, ne nacionāls zemes lietojuma plāns. Pilnas saules intensifikācija pastāv, jo tā var celt īstermiņa ražu uz dota hektāra; šī lapa neizdomā tās plaisas lielumu.',
-      'Tā nav otra agromežsaimniecības karte. ANO Pārtikas un lauksaimniecības organizācijas trīs sistēmu tipi: koki ar kultūrām, koki ar lopiem, koki ar abiem: ir plašāka saime. Ēnas kafija un kakao ir viena prece-zem-vainaga prakse ar Smithsona normām. Nesajauciet abus slugus. Uzskatiet ēnas kafiju un kakao par darba vainagu virs dzēriena kultūras, pētītu 25 gadus Meksikā un Gvatemalā, ne par vispārīgu koku stādīšanas ofsetu un ne par katru agromeža sistēmu uz Zemes.',
+      'Tā nav otra agromežsaimniecības karte. ANO Pārtikas un lauksaimniecības organizācijas trīs sistēmu tipi: koki ar kultūrām, koki ar lopiem, koki ar abiem: ir plašāka saime. Ēnas kafija un kakao ir viena prece-zem-vainaga prakse ar Smithsona normām. Uzskatiet ēnas kafiju un kakao par darba vainagu virs dzēriena kultūras, pētītu 25 gadus Meksikā un Gvatemalā, ne par vispārīgu koku stādīšanas ofsetu un ne par katru agromeža sistēmu uz Zemes.',
     ],
   },
   agroforestry: {

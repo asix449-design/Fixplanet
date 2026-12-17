@@ -190,7 +190,7 @@ export const en: Record<WaterEncyclopediaSlug, WaterEncyclopediaCopy> = {
       'The MIT-SJTU 2020 still was tested on an MIT building rooftop. The team included researchers at Shanghai Jiao Tong University. They described a possible floating or household configuration and estimated that about one square metre could meet one person’s daily drinking need in their framework. That is a lab estimate, not a city contract.',
     ],
     limits: [
-      'Still output follows sun and area; it does not replace membrane desalination for a city. Night, cloud, and a small roof mean a small bottle. A municipal reverse-osmosis plant is a different machine: pressure, membranes, brine outfalls, and megawatt pumps. Do not advertise a rooftop prototype as Perth or Carlsbad.',
+      'Still output follows sun and area; it does not replace membrane desalination for a city. Night, cloud, and a small roof mean a small bottle. A municipal reverse-osmosis plant is a different machine: pressure, membranes, brine outfalls, and megawatt pumps. A rooftop prototype is not the same as the Perth or Carlsbad plants.',
       'Stills are not municipal. They do not irrigate a farm. Salt and scale still accumulate in many tray designs; the MIT team argued their wicking configuration could shed salt at night, which is a research claim to watch, not a finished product. Treat the solar still as off-grid drinking water under a clear sky: not as a substitute for a desalination works.',
     ],
   },

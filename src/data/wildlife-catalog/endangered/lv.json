@@ -372,7 +372,7 @@
       "commonName": "Raisa vaļis",
       "hook": "Meksikas līča baleenvalis, nosaukts 2021. gadā: ASV Nacionālās okeāna un atmosfēras pārvaldes labākais vērtējums ir ap 51.",
       "imageAlt": "Raisa vaļis pie virsmas Meksikas līcī, ASV Nacionālās okeāna un atmosfēras pārvaldes foto",
-      "what": "Raisa vaļis ir nesen aprakstīts baleenvalis (Balaenoptera ricei, 2021), atdalīts no Brīda vaļa. Statuss Sarkanajā sarakstā: kritiski apdraudēts. ASV Nacionālās okeāna un atmosfēras pārvaldes krājuma vērtējums joprojām izmanto 2017. un 2018. gada vasaras okeāna uzskaites: labākā bagātība 51 (variācijas koeficients 0,50), minimums 34. Jaunāki uzskaites dati tiek analizēti; neizdomā augstāku kopsummu.",
+      "what": "Raisa vaļis ir nesen aprakstīts baleenvalis (Balaenoptera ricei, 2021), atdalīts no Brīda vaļa. Statuss Sarkanajā sarakstā: kritiski apdraudēts. ASV Nacionālās okeāna un atmosfēras pārvaldes krājuma vērtējums joprojām izmanto 2017. un 2018. gada vasaras okeāna uzskaites: labākā bagātība 51 (variācijas koeficients 0,50), minimums 34. Jaunāki uzskaites dati tiek analizēti; jaunāks vērtējums vēl nav publicēts.",
       "range": "Šaura josla Meksikas līča ziemeļaustrumos, galvenokārt pie Floridas pussalas starp aptuveni 100 un 400 metru izobatām. Gadījuma ieraksti tālāk rietumos nedara otru populāciju.",
       "story": "Kuģu triecieni, naftas un gāzes troksnis un noplūdes (tostarp Deepwater Horizon) un sīks gēnu fonds ir dokumentētie spiedieni. Suga slēpās acīmredzamībā kā „līča Brīda vaļi”, līdz ģenētika un galvaskausi to atdalīja.",
       "when": "Tagad kritiski apdraudēts. Ap piecdesmit dzīvnieku kārtā.",
@@ -1011,6 +1011,45 @@
         "caption": "Ziemeļu kailgalvas ibiss uz smilšainas zemes Marokā.",
         "credit": "Foto: Christoph Moning, caur Vikikrātuvi, licence",
         "licenseLabel": "Creative Commons Atsauce 4.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "saker-falcon": {
+      "commonName": "Stepes piekūns",
+      "nameSource": "https://likumi.lv/ta/id/155227",
+      "hook": "Liels stepju un tuksnešu malu piekūns, ko tūkstošiem ķer medībām ar piekūniem un kas iet bojā uz elektrolīnijām, bet Mongolijā tagad ligzdo tūkstošos mākslīgo ligzdu.",
+      "imageAlt": "Liels brūns piekūns ar gaišām, brūni plankumainām krūtīm sēž uz kaila zara pret pelēkām debesīm",
+      "what": "Stepes piekūns (Falco cherrug) ir liels piekūns, 45 līdz 57 cm garš, ar spārnu plētumu no 97 līdz 126 cm, kas pielāgots medīšanai tuvu zemei atklātā apvidū un apvieno strauju paātrinājumu ar lielu veiklību. Tas specializējas uz vidēja lieluma dienas grauzējiem, īpaši susliķiem, bet dažviet, sevišķi pie ūdens un pat pilsētās, galvenais laupījums kļūst putni, un daļā Eiropas tas pārgājis uz mājas baložiem. Starptautiskā dabas aizsardzības savienība to vērtē kā stipri apdraudētu sugu.",
+      "range": "Tas ligzdo visā Palearktikā no Austrumeiropas līdz Ķīnas rietumiem, tuksnešu malās, pustuksnešos, stepēs, lauksaimniecības zemēs un sausos kalnos. Daļa putnu paliek uz vietas visu gadu, citi aizlido ziemot uz Austrumāfriku, Dienvideiropu un Dienvidāziju, un 25 līdz 50 procenti pasaules populācijas ziemo Cinhai-Tibetas plakankalnē. Caur Latviju un Poliju tas pārlido migrācijas laikā.",
+      "story": "Tas ligzdo koku puduros vai uz klintīm, dažreiz pat uz zemes, un ieņem citu putnu vecās ligzdas. Dējumā ir trīs līdz piecas olas, izņēmuma gadījumos divas līdz sešas. Ligzdošanas sekmes mainās no gada uz gadu, īpaši tur, kur grauzēju skaits cikliski pieaug un krītas. Stepes piekūni parasti dzīvo pa vienam vai pāros. Gājputni parasti pamet ligzdošanas vietas septembrī un oktobrī un atgriežas no februāra līdz maijam.",
+      "when": "Pasaules 2021. gada novērtējumā stipri apdraudēta suga ar sarūkošu skaitu. Visos novērtējumos kopš 2012. gada tā ir stipri apdraudēta, bet 2010. gadā tika vērtēta kā jutīga. Novērtējums pasaules populāciju 2013. gadā lēš 6100 līdz 14 900 pāru jeb 12 200 līdz 29 800 pieaugušu putnu, salīdzinot ar 17 400 līdz 28 800 pāriem 1990. gadā. Eiropā ir tikai 430 līdz 630 pāri. 2014. gadā sugai sagatavots pasaules rīcības plāns.",
+      "humanRole": "Galvenie draudi ir elektrotrieciens uz elektrolīnijām, ķeršana medībām ar piekūniem un stepju un sauso zālāju izzušana. Senākos aprēķinos Tuvo Austrumu piekūnu medniekiem katru gadu noķēra 6825 līdz 8400 putnu, lai gan citi pētījumi min daudz mazākus skaitļus. Mongolijā vairāk nekā 5000 mākslīgo ligzdu, ko finansēja Abū Dabī Vides aģentūra, līdz 2014. gadam deva ligzdošanas vietas 766 pāriem, un kopš 2011. gada tajās izšķīlušies vairāk nekā 10 000 mazuļu. Bulgārijā, kur ligzdojošie stepes piekūni bija izzuduši, no 2015. līdz 2020. gadam izlaida 80 putnus, un 2018. gadā apstiprināja pirmo sekmīgo ligzdošanu savvaļā. Ungārijā pastiprinātas aizsardzības un apsaimniekošanas dēļ populācija pastāvīgi pieaug.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: stepes piekūns, Apdraudēto sugu Sarkanais saraksts (The IUCN Red List of Threatened Species, 2021)",
+          "url": "https://www.iucnredlist.org/species/22696495/204182473"
+        },
+        {
+          "label": "Peregrīnu fonds: stepes piekūns, sugas profils (The Peregrine Fund, species profile)",
+          "url": "https://www.peregrinefund.org/explore-raptors-species/falcons/saker-falcon"
+        },
+        {
+          "label": "Krievijas Federācijas Dabas resursu un ekoloģijas ministrijas 2020. gada 24. marta rīkojums Nr. 162: Krievijas Federācijas Sarkanajā grāmatā iekļauto dzīvnieku sugu saraksts",
+          "url": "https://sudact.ru/law/prikaz-minprirody-rossii-ot-24032020-n-162/"
+        },
+        {
+          "label": "Polijas Likumu vēstnesis 2016, 2183. pozīcija: Vides ministra 2016. gada 16. decembra rīkojums par dzīvnieku sugu aizsardzību (Dziennik Ustaw 2016 poz. 2183)",
+          "url": "https://dziennikustaw.gov.pl/D2016000218301.pdf"
+        },
+        {
+          "label": "Ministru kabineta noteikumi par putnu sugu sarakstu, kurām piemēro īpašus dzīvotņu aizsardzības pasākumus",
+          "url": "https://likumi.lv/ta/id/155227"
+        }
+      ],
+      "image": {
+        "caption": "Stepes piekūna mātīte pie ligzdas.",
+        "credit": "Foto: Oleg Andreyenkov, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
         "filePageLabel": "Faila lapa"
       }
     }
