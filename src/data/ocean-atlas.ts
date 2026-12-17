@@ -14,6 +14,7 @@ export const oceanAtlasCoreSlugs = [
   'marine-protected-areas',
   'ocean-plastic',
   'phytoplankton',
+  'el-nino',
 ] as const;
 
 export const oceanAtlasSlugs = [
@@ -494,6 +495,44 @@ export const oceanAtlasMeta: OceanAtlasMeta[] = [
       cite(
         'Cael et al., Geophysical Research Letters (2026): Surface Ocean Chlorophyll: Do the Green Get Greener and the Blue Bluer?',
         'https://doi.org/10.1029/2025GL120527',
+      ),
+    ],
+  },
+  {
+    slug: 'el-nino',
+    preview: 'el-nino-sst-anomaly-2026-11.webp',
+    sourceOrg: 'NOAA / WMO / Nature Climate Change',
+    sourceLabel: 'NOAA NCEI OISST v2.1, November 2026',
+    sourceUrl: 'https://www.ncei.noaa.gov/products/optimum-interpolation-sst',
+    usesCoastline: false,
+    sources: [
+      cite(
+        'NOAA Climate Prediction Center: ENSO Diagnostic Discussion, 10 December 2026',
+        'https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.shtml',
+      ),
+      cite(
+        'NOAA Climate Prediction Center: Oceanic Niño Index (ONI), data from 1950',
+        'https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt',
+      ),
+      cite(
+        'NOAA Climate Prediction Center: CPC adopts Relative Oceanic Niño Index (RONI) for reliable, responsive monitoring and tracking of ENSO (February 2026)',
+        'https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/announcement.php',
+      ),
+      cite(
+        'NOAA Pacific Marine Environmental Laboratory: What is El Niño?',
+        'https://www.pmel.noaa.gov/elnino/what-is-el-nino',
+      ),
+      cite(
+        'NOAA National Centers for Environmental Information: Optimum Interpolation Sea Surface Temperature (OISST) v2.1',
+        'https://www.ncei.noaa.gov/products/optimum-interpolation-sst',
+      ),
+      cite(
+        'World Meteorological Organization (10 January 2025): WMO confirms 2024 as warmest year on record at about 1.55°C above pre-industrial level',
+        'https://wmo.int/media/press-release/wmo-confirms-2024-warmest-year-record-about-155degc-above-pre-industrial-level',
+      ),
+      cite(
+        'Cai et al., Nature Climate Change (2014): Increasing frequency of extreme El Niño events due to greenhouse warming',
+        'https://doi.org/10.1038/nclimate2100',
       ),
     ],
   },

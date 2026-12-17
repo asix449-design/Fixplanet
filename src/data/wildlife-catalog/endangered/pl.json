@@ -1016,6 +1016,45 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "saker-falcon": {
+      "commonName": "Raróg",
+      "nameSource": "https://dziennikustaw.gov.pl/D2016000218301.pdf",
+      "hook": "Duży sokół stepów i skrajów pustyń, łapany tysiącami do sokolnictwa i ginący na liniach energetycznych, który w Mongolii gniazduje dziś w tysiącach sztucznych gniazd.",
+      "imageAlt": "Duży brązowy sokół z jasną piersią w brązowe plamy siedzi na nagiej gałęzi na tle szarego nieba",
+      "what": "Raróg (Falco cherrug) to duży sokół o długości od 45 do 57 cm i rozpiętości skrzydeł od 97 do 126 cm, przystosowany do polowania tuż nad ziemią w otwartym terenie, łączący szybkie przyspieszenie z dużą zwrotnością. Specjalizuje się w średniej wielkości gryzoniach aktywnych za dnia, zwłaszcza susłach, ale na niektórych obszarach, szczególnie przy wodzie, a nawet w miastach, główną zdobyczą stają się ptaki, a w części Europy przerzucił się na gołębie domowe. Międzynarodowa Unia Ochrony Przyrody uznaje go za gatunek zagrożony.",
+      "range": "Gniazduje w całej Palearktyce od Europy Wschodniej po zachodnie Chiny, na skrajach pustyń, w półpustyniach, na stepach, polach uprawnych i w suchych górach. Część ptaków jest osiadła, inne odlatują na zimę do Afryki Wschodniej, Europy Południowej i Azji Południowej, a od 25 do 50 procent światowej populacji zimuje na Wyżynie Tybetańsko-Qinghajskiej. Przez Łotwę i Polskę przelatuje w czasie wędrówek.",
+      "story": "Gniazduje w zadrzewieniach lub na urwiskach, czasem nawet na ziemi, i zajmuje stare gniazda innych ptaków. W zniesieniu jest od trzech do pięciu jaj, wyjątkowo od dwóch do sześciu. Sukces lęgowy zmienia się z roku na rok, zwłaszcza tam, gdzie liczebność gryzoni cyklicznie rośnie i spada. Rarogi żyją zwykle pojedynczo lub w parach. Ptaki wędrowne zwykle opuszczają lęgowiska we wrześniu i październiku i wracają od lutego do maja.",
+      "when": "W światowej ocenie z 2021 roku gatunek zagrożony o malejącej liczebności. We wszystkich ocenach od 2012 roku figuruje jako zagrożony, a w 2010 roku uznano go za narażony. Ocena szacuje światową populację w 2013 roku na 6100 do 14 900 par, czyli od 12 200 do 29 800 dorosłych ptaków, wobec 17 400 do 28 800 par w 1990 roku. W Europie jest tylko od 430 do 630 par. W 2014 roku przygotowano dla gatunku światowy plan działań.",
+      "humanRole": "Główne zagrożenia to porażenia prądem na liniach energetycznych, odłów do sokolnictwa i utrata stepów i suchych muraw. Starsze szacunki mówiły o 6825 do 8400 ptakach odławianych co roku dla sokolników z Bliskiego Wschodu, choć inne badania podają znacznie mniejsze liczby. W Mongolii ponad 5000 sztucznych gniazd, sfinansowanych przez Agencję Środowiska Abu Zabi, dało miejsca lęgowe 766 parom do 2014 roku, a od 2011 roku wykluło się w nich ponad 10 000 piskląt. W Bułgarii, gdzie lęgowe rarogi zniknęły, w latach 2015 do 2020 wypuszczono 80 ptaków, a w 2018 roku potwierdzono pierwszy udany lęg na wolności. Na Węgrzech dzięki intensywnej ochronie i zarządzaniu populacja stale rośnie.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: raróg, Czerwona lista gatunków zagrożonych (The IUCN Red List of Threatened Species, 2021)",
+          "url": "https://www.iucnredlist.org/species/22696495/204182473"
+        },
+        {
+          "label": "Fundacja Peregrine: raróg, profil gatunku (The Peregrine Fund, species profile)",
+          "url": "https://www.peregrinefund.org/explore-raptors-species/falcons/saker-falcon"
+        },
+        {
+          "label": "Rozporządzenie Ministerstwa Zasobów Naturalnych i Ekologii Federacji Rosyjskiej nr 162 z 24 marca 2020: wykaz gatunków zwierząt wpisanych do Czerwonej księgi Federacji Rosyjskiej",
+          "url": "https://sudact.ru/law/prikaz-minprirody-rossii-ot-24032020-n-162/"
+        },
+        {
+          "label": "Dziennik Ustaw 2016 poz. 2183: Rozporządzenie Ministra Środowiska z dnia 16 grudnia 2016 r. w sprawie ochrony gatunkowej zwierząt",
+          "url": "https://dziennikustaw.gov.pl/D2016000218301.pdf"
+        },
+        {
+          "label": "Rozporządzenie Gabinetu Ministrów Łotwy w sprawie wykazu gatunków ptaków, wobec których stosuje się szczególne środki ochrony siedlisk",
+          "url": "https://likumi.lv/ta/id/155227"
+        }
+      ],
+      "image": {
+        "caption": "Samica raroga przy gnieździe.",
+        "credit": "Zdjęcie: Oleg Andreyenkov, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

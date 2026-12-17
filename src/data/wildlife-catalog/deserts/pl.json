@@ -158,6 +158,49 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "pallass-sandgrouse": {
+      "commonName": "Pustynnik",
+      "nameSource": "https://dziennikustaw.gov.pl/D2016000218301.pdf",
+      "hook": "Ptak stepów i półpustyń Azji Środkowej, którego nieregularne masowe wędrówki zanosiły daleko w głąb Europy, aż do Irlandii i na Łotwę.",
+      "imageAlt": "Krępy, piaskowy ptak z pomarańczowym gardłem i grzbietem w ciemne plamy i drobne prążki idzie po szarym żwirze",
+      "what": "Pustynnik (Syrrhaptes paradoxus) to ptak naziemny otwartych, suchych terenów, który według Brytyjskiego Towarzystwa Ornitologicznego waży zwykle około 265 g. Żywi się nasionami, a także zielonymi pędami wielu różnych roślin. Jest gatunkiem częściowo wędrownym: część ptaków opuszcza na zimę lęgowiska, a inne zostają. Międzynarodowa Unia Ochrony Przyrody uznaje go za gatunek najmniejszej troski.",
+      "range": "Żyje na stepach i półpustyniach z niską, rzadką trawą lub krzewami, a także na ugorach i porzuconych polach. Najwyraźniej woli gleby gliniaste, piaszczyste lub kamieniste na równinach, w terenie pagórkowatym i w dolinach górskich, do wysokości 3250 m. Przez cały rok żyje w Kazachstanie, Uzbekistanie, Kirgistanie, Mongolii, Chinach i części Rosji, gniazduje na azjatyckim wschodzie Rosji, a zimuje w Tadżykistanie i Turkmenistanie.",
+      "story": "Jaja są składane od połowy kwietnia do czerwca. Gniazdo jest na ziemi, czasem osłonięte krzewem lub trawą i często blisko innych par, a w zniesieniu są zwykle trzy jaja, czasem dwa.",
+      "when": "W światowej ocenie z 2024 roku gatunek najmniejszej troski. Światowej liczebności nie policzono, ale uważa się ją za stabilną, bo brak dowodów na spadki czy poważne zagrożenia. W Chinach szacuje się ją na około 100 do 10 000 par lęgowych, a w Europie na 0 do 10 par. Gatunek jest wpisany do załącznika II konwencji berneńskiej.",
+      "humanRole": "Ogromny, odległy i słabo zaludniony zasięg może czynić go mniej narażonym na zagrożenia, a przegląd z 2024 roku znalazł go tylko w jednym z siedmiu zbiorów danych o handlu dzikimi zwierzętami. Nieregularne masowe wędrówki zanosiły go do Europy Zachodniej, zwłaszcza w latach 1863, 1888 i 1908, do północnych Chin w 1860 roku i do Mandżurii w latach 1912 do 1913 i 1922 do 1923. Jako ptak zalatujący pojawiał się w wielu krajach, w tym na Łotwie, w Polsce, Irlandii i Wielkiej Brytanii, a w Szwecji zalatujące ptaki gniazdowały.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: pustynnik, Czerwona lista gatunków zagrożonych (The IUCN Red List of Threatened Species, 2024)",
+          "url": "https://www.iucnredlist.org/species/22692980/263662143"
+        },
+        {
+          "label": "Łotewskie Towarzystwo Ornitologiczne: lista ptaków Łotwy (Latvijas Ornitoloģijas biedrība)",
+          "url": "https://www.latvijasputni.lv/en/birdlist-latvia.html"
+        },
+        {
+          "label": "Brytyjskie Towarzystwo Ornitologiczne: fakty o ptakach, pustynnik (British Trust for Ornithology, BirdFacts)",
+          "url": "https://www.bto.org/understanding-birds/birdfacts/pallass-sandgrouse"
+        },
+        {
+          "label": "Rosyjski Dziennik Ornitologiczny (2026): pustynnik w Zabajkalu (po rosyjsku, przez CyberLeninka)",
+          "url": "https://cyberleninka.ru/article/n/sadzha-syrrhaptes-paradoxus-v-zabaykalie"
+        },
+        {
+          "label": "Dziennik Ustaw 2016 poz. 2183: Rozporządzenie Ministra Środowiska z dnia 16 grudnia 2016 r. w sprawie ochrony gatunkowej zwierząt",
+          "url": "https://dziennikustaw.gov.pl/D2016000218301.pdf"
+        },
+        {
+          "label": "Łotewska Encyklopedia Narodowa: stepówki na Łotwie (Smilšvistiņveidīgie putni Latvijā)",
+          "url": "https://enciklopedija.lv/skirklis/121012-smil%C5%A1visti%C5%86veid%C4%ABgie-putni-Latvij%C4%81"
+        }
+      ],
+      "image": {
+        "caption": "Pustynnik na nagiej, kamienistej ziemi.",
+        "credit": "Zdjęcie: Kudaibergen Amirekul, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }
