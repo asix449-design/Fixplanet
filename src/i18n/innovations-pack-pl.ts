@@ -205,16 +205,16 @@ export const packPl: Record<string, InnovationCopy> = {
     hook: 'Operacyjna prognoza SI Europy, zaktualizowana w sierpniu 2025 o granice fizyki, by deszcz nie szedł na minus: obok modelu fizycznego, nie zamiast niego.',
     imageAlt:
       'Budynek Europejskiego Centrum Prognoz Średnioterminowych w Reading: dom AIFS, nie zrzut mapy prognozy',
-    what: 'Artificial Intelligence Forecasting System (AIFS) ECMWF to wyuczona globalna prognoza, która chodzi w eksploatacji obok fizycznej IFS. AIFS Single 1.1.0 weszła do eksploatacji 27 sierpnia 2025. Artykuł z 2026 r. w Geoscientific Model Development opisuje warstwę ograniczającą, która pilnuje granic fizycznych (deszcz nieujemny, spójne chmury i opad) i podaje ok. 4-6% lepszą sprawność w górnej atmosferze i przy ziemi, z największym zyskiem na opadzie: do 12% i około dnia przewagi na mierze kategorycznej. ECMWF później zastąpił 1.1 przez AIFS v2 w maju 2026; ta karta trzyma linię 1.1, o którą prosił założyciel, z etykietą vintage. AIFS to oprogramowanie operacyjne, nie demo.',
+    what: 'Artificial Intelligence Forecasting System (AIFS) ECMWF to wyuczona globalna prognoza, która chodzi w eksploatacji obok fizycznej IFS. AIFS Single 1.1.0 weszła do eksploatacji 27 sierpnia 2025. Artykuł z 2026 r. w Geoscientific Model Development opisuje warstwę ograniczającą, która pilnuje granic fizycznych (deszcz nieujemny, spójne chmury i opad) i podaje ok. 4-6% lepszą sprawność w górnej atmosferze i przy ziemi, z największym zyskiem na opadzie: do 12% i około dnia przewagi na mierze kategorycznej. ECMWF później zastąpił 1.1 przez AIFS v2 w maju 2026; ta karta opisuje wersję 1.1. AIFS to oprogramowanie operacyjne, nie demo.',
     problem:
       'Modele fizyczne są dokładne i drogie. Szybki model wyuczony zapełnia lukę, jeśli zostaje fizycznie przytomny i jest oceniany wobec tych samych obserwacji.',
-    how: 'Koder sieci grafowej, procesor transformer i dekoder, trenowane na ERA5 i analizach ECMWF, kroczą atmosferę skokami sześciogodzinnymi. Cztery przebiegi dziennie. Pola dziesięciodniowe w minuty na GPU to argument eksploatacyjny; esej VAST Data, który wskazał założyciel, to wtórne opowiedzenie tego przesunięcia. Zapis prawny i naukowy to artykuł GMD i historia wersji ECMWF.',
+    how: 'Koder sieci grafowej, procesor transformer i dekoder, trenowane na ERA5 i analizach ECMWF, kroczą atmosferę skokami sześciogodzinnymi. Cztery przebiegi dziennie. Pola dziesięciodniowe w minuty na GPU to argument eksploatacyjny; esej VAST Data to wtórne opowiedzenie tego przesunięcia. Zapis prawny i naukowy to artykuł GMD i historia wersji ECMWF.',
     players:
       'ECMWF; maszyny treningowe EuroHPC (Leonardo, MareNostrum 5). Karty sąsiednie: GraphCast i WeatherNext 3. Ensemble IFS nadal trzymają rozrzut i długie sprzężenie.',
     risks:
       'Modele wyuczone potrafią wymyślać grzeczne ekstremum albo łamać zachowanie bez więzów: dlatego 1.1 dodał granice. Nondeterminizm GPU znaczy, że oficjalnego przebiegu nie odtworzysz w domu bit w bit. Pogodowe SI nadal potrzebuje satelit.',
     sourcesNote:
-      'Link założyciela: esej VAST Data o AIFS 1.1. Liczby sprawności za Moldovan i in., GMD, 2026. ECMWF zastąpił 1.1 przez v2 w maju 2026.',
+      'Esej VAST Data o AIFS 1.1. Liczby sprawności za Moldovan i in., GMD, 2026. ECMWF zastąpił 1.1 przez v2 w maju 2026.',
   },
   'esa-biomass': {
     title: 'ESA Biomass',

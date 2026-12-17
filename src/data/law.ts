@@ -1227,7 +1227,7 @@ export const lawMeta: LawMeta[] = [
       },
       {
         label: 'GovInfo: MMPA compiled PDF',
-        url: 'https://www.govinfo.gov/content/pkg/COMPS-1675/pdf/COMPS-1675.pdf',
+        url: 'https://www.govinfo.gov/content/pkg/COMPS-1679/pdf/COMPS-1679.pdf',
       },
     ],
   },

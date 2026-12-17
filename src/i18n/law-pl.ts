@@ -16,8 +16,8 @@ export const pl: Record<string, LawCopy> = {
     effects:
       'Zamierzony skutek: zebrać krajowe plany klimatyczne w jedną architekturę traktatową, pięcioletni cykl ambicji i wpisać 1,5°C w prawo wielostronne. Wyniki zależą od treści NDC i wdrożenia krajowego: traktat sam nie zamyka elektrowni.',
     caveats:
-      'Treść NDC ustalają same państwa; traktat sam nie zamyka elektrowni. Nie mylić z Protokołem z Kioto.',
-    sourcesNote: 'Te same trzy URL: strona UNFCCC; angielski PDF porozumienia; depozytariusz ONZ.',
+      'Treść NDC ustalają same państwa; traktat sam nie zamyka elektrowni. Porozumienie paryskie różni się od Protokołu z Kioto.',
+    sourcesNote: 'Strona UNFCCC; angielski PDF porozumienia; depozytariusz ONZ.',
   },
   'montreal-protocol': {
     title: 'Protokół montrealski w sprawie substancji zubożających warstwę ozonową',
@@ -35,8 +35,8 @@ export const pl: Record<string, LawCopy> = {
     effects:
       'Udokumentowany sukces protokołu to harmonogramy wycofywania ODS i metryki odbudowy warstwy ozonowej (oceny sekretariatu / WMO-UNEP, nie marketing). Zamierzony skutek klimatyczny Kigali to uniknięte ocieplenie od HFC; dostawa idzie według krajowych harmonogramów obniżania.',
     caveats:
-      'Sukces ozonu ≠ kontrola CO₂/metanu (to Paryż/UNFCCC). Nie podpisywać karty jako „główny traktat klimatyczny”.',
-    sourcesNote: 'Te same trzy URL: sekretariat ozonowy: protokół i poprawki; depozytariusz ONZ: Kigali.',
+      'Sukces ozonu ≠ kontrola CO₂/metanu (to Paryż/UNFCCC). To nie jest „główny traktat klimatyczny”: jest nim Porozumienie paryskie.',
+    sourcesNote: 'Sekretariat ozonowy: protokół i poprawki; depozytariusz ONZ: Kigali.',
   },
   'eu-deforestation-regulation': {
     title: 'Rozporządzenie UE o produktach wolnych od wylesiania (EUDR)',
@@ -50,11 +50,11 @@ export const pl: Record<string, LawCopy> = {
       'Rozporządzenie w mocy; stosowanie dużych/średnich od 30.12.2026, mikro/małych od 30.06.2027 (z zastrzeżeniami dla byłych EUTR).',
     what: 'Due diligence i geolokalizacja dla bydła, kakao, kawy, oleju palmowego, kauczuku, soi, drewna i pochodnych; uchyla EUTR w zakresie pokrycia.',
     where:
-      'Rozporządzenie w mocy; stosowanie dużych/średnich od 30.12.2026, mikro/małych od 30.06.2027 (z zastrzeżeniami dla byłych EUTR). Nie wrzucać do «pod rozwagą».',
+      'Rozporządzenie w mocy; stosowanie dużych/średnich od 30.12.2026, mikro/małych od 30.06.2027 (z zastrzeżeniami dla byłych EUTR). To obowiązujące rozporządzenie ze stosowaniem etapowym.',
     effects:
       'Cele statutowe: ograniczyć wylesianie/degradację napędzane popytem UE oraz związane emisje i utratę bioróżnorodności. Szacunki cięcia emisji z oceny skutków Komisji: zamierzone/modelowane, nie zmierzone wyniki 2026.',
     caveats: 'Wyciek na inne rynki; odroczenie ≠ «już blokuje wszystko dziś».',
-    sourcesNote: 'Te same dwa URL: EUR-Lex: Rozporządzenie (UE) 2023/1115; strona Komisji o produktach wolnych od wylesiania.',
+    sourcesNote: 'EUR-Lex: Rozporządzenie (UE) 2023/1115; strona Komisji o produktach wolnych od wylesiania.',
   },
   'eu-ets': {
     title: 'Unijny system handlu uprawnieniami do emisji (EU ETS)',
@@ -69,9 +69,9 @@ export const pl: Record<string, LawCopy> = {
     what: 'Rynek uprawnień dla objętych instalacji (i lotnictwa / dalszych sektorów według nowelizacji); zwrot uprawnień wobec zweryfikowanych emisji.',
     where: 'Obowiązuje w UE; rdzeń: Dyrektywa 2003/87/WE ze zmianami.',
     effects:
-      'Zamierzony skutek: dać cenę objętym emisjom GHG i ciąć je pod kurczącym się pułapem. Udokumentowane wyniki systemu: w raportach EEA/Komisji o ETS; tony stamtąd, nie z głowy.',
+      'Zamierzony skutek: dać cenę objętym emisjom GHG i ciąć je pod kurczącym się pułapem. Udokumentowane wyniki systemu: w raportach EEA/Komisji o ETS; tony pochodzą z nich.',
     caveats: 'Nie cała gospodarka; nie Paryż i nie EUDR. Tony: tylko z raportów EEA/Komisji.',
-    sourcesNote: 'Te same trzy URL: hub Komisji o EU ETS; strona „What is the EU ETS”; EUR-Lex: Dyrektywa 2003/87/WE.',
+    sourcesNote: 'Hub Komisji o EU ETS; strona „What is the EU ETS”; EUR-Lex: Dyrektywa 2003/87/WE.',
   },
   'nature-restoration': {
     title: 'Unijne prawo odbudowy przyrody',
@@ -148,7 +148,7 @@ export const pl: Record<string, LawCopy> = {
     what: 'Preambuła stanowi, że obowiązkiem każdego obywatela Turkmenistanu jest sadzić dwa drzewa rocznie: jedno na cześć nowo narodzonego obywatela, drugie w pamięci zmarłego. Artykuły operacyjne ogłaszają potem jesienne i wiosenne miesiące sadzenia, nakazują hyakimom welajatów, Aszchabadu i etrapów organizować masowe nasadzenia (w tym wzdłuż nazwanych dróg) oraz wymagają, by ministerstwo odpowiedzialne za gospodarkę przyrodą dostarczało materiał sadzeniowy. To prezydenckie постановление, nie ustawa Medżlisu i nie kodeks karny dla osób, które nie posadzą drzewa.',
     where: 'Turkmenistan. Późniejsze państwowe kampanie sadzenia (na przykład dekrety o parkach Kopet-Dag z 1998 albo późniejsze działania narodowego programu leśnego) to osobne akty. Ta karta dotyczy tylko tekstu z 1992.',
     effects: 'Zamierzone skutki: ożywić ogrodnictwo i zorganizować sezonowe masowe sadzenie z publiczną dostawą sadzonek. Ta strona nie wymyśla wskaźników wykonania, przeżywalności ani sumy hektarów przypisanej dekretowi z 1992.',
-    caveats: 'Język obywatelskiego obowiązku w preambule to nie to samo co indywidualnie ścigany limit. FAOLEX zaznacza, że numer referencyjny jest niedostępny. Nie przemianowuj tego na „posadź trzy drzewa”, na tadżycką osobistą kwotę ani na filipiński projekt o maturze: to inne albo niezweryfikowane historie.',
+    caveats: 'Język obywatelskiego obowiązku w preambule to nie to samo co indywidualnie ścigany limit. FAOLEX zaznacza, że numer referencyjny jest niedostępny. To nie to samo co „posadź trzy drzewa”, tadżycka osobista kwota ani filipiński projekt o maturze: to inne albo niezweryfikowane historie.',
     sourcesNote:
       'Pierwotny tekst rosyjski na FAOLEX (tuk80588.pdf); abstrakt katalogowy UNEP LEAP tego samego dekretu.',
   },
@@ -646,7 +646,7 @@ export const pl: Record<string, LawCopy> = {
     what: 'Wniesiony tekst poleciłby federalnej nauce mapowanie korytarzy, poprawił współpracę na federalnej ziemi i wodzie oraz stworzył program grantów na pracę korytarzową na gruncie niefederalnym: w tym zadeklarowaną rezerwę środków na szlaki migracji dużej zwierzyny. Autoryzacje we wniesionym tekście to propozycje, nie przyznane dolary.',
     where: 'Obowiązywałyby, gdyby uchwalono, jako federalne prawo USA. Do tego czasu nie obowiązuje nigdzie.',
     effects: 'Zamierzony skutek: traktować spójność jako przedmiot ochrony z mapą i pozycją budżetową. Nie ma uchwalonej ustawy korytarzowej 2026 do oceny.',
-    caveats: 'Skierowanie do komisji to nie głosowanie na sali. Poprzednie projekty korytarzowe we wcześniejszych Kongresach też nie stały się prawem. Nie opisuj przejazdów już zbudowanych przez stany albo Parks Canada tak, jakby ten projekt je zbudował.',
+    caveats: 'Skierowanie do komisji to nie głosowanie na sali. Poprzednie projekty korytarzowe we wcześniejszych Kongresach też nie stały się prawem. Przejścia już zbudowane przez stany albo Parks Canada nie powstały na mocy tego projektu.',
     sourcesNote: 'Congress.gov H.R. 8438; wniesiony PDF na GovInfo.',
   },
   'recovering-americas-wildlife': {

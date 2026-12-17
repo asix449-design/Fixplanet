@@ -17,7 +17,7 @@ export const en: Record<string, LawCopy> = {
     effects:
       'Intended effects: align national climate plans under one treaty architecture, create a five-year ambition cycle, and put 1.5°C into multilateral law. Outcomes depend on NDC content and domestic implementation: the treaty does not itself shut a power plant.',
     caveats:
-      'NDCs are nationally determined; the Agreement does not prescribe identical economy-wide caps for every Party. Temperature goals are collective aims, not a court-enforceable global carbon budget inside the text. Do not confuse Paris with the Kyoto Protocol’s earlier Annex-I quantified targets.',
+      'NDCs are nationally determined; the Agreement does not prescribe identical economy-wide caps for every Party. Temperature goals are collective aims, not a court-enforceable global carbon budget inside the text. Paris is distinct from the Kyoto Protocol with its earlier Annex-I quantified targets.',
     sourcesNote:
       'UNFCCC page on the Paris Agreement; UNFCCC English PDF of the Agreement; UN Treaty Depositary record.',
   },
@@ -38,7 +38,7 @@ export const en: Record<string, LawCopy> = {
     effects:
       'Ozone-layer recovery metrics and ODS phase-out schedules are the Protocol’s documented success track: use Ozone Secretariat / WMO-UNEP scientific assessments, not marketing. Kigali’s intended climate benefit is avoided HFC warming; delivery follows national phase-down schedules.',
     caveats:
-      'Success on ODS is not automatic success on every climate gas. HFCs are under Montreal via Kigali; CO₂ and methane stay under UNFCCC/Paris. Illegal trade and exemptions still matter. Do not caption this card as “the climate treaty”: that is Paris.',
+      'Success on ODS is not automatic success on every climate gas. HFCs are under Montreal via Kigali; CO₂ and methane stay under UNFCCC/Paris. Illegal trade and exemptions still matter. This is not “the climate treaty”: that is Paris.',
     sourcesNote:
       'Ozone Secretariat Montreal Protocol page; Ozone Secretariat amendments page (including Kigali); UN Treaty Depositary record for the Kigali Amendment.',
   },
@@ -55,11 +55,11 @@ export const en: Record<string, LawCopy> = {
       'Enacted 31 May 2023. In force as EU regulation. Application: large and medium operators 30 December 2026; micro and small operators 30 June 2027 (micro/small already under EUTR: 30 December 2026).',
     what: 'Operators and traders placing in-scope commodities (cattle, cocoa, coffee, oil palm, rubber, soya, wood, and listed derived products) on the EU market, or exporting them, must show the goods are deforestation-free (cut-off 31 December 2020) and produced legally, with due diligence and geolocation. Repeals the EU Timber Regulation for the overlapping wood pathway. Country benchmarking and an Information System support checks.',
     where:
-      'In force as EU regulation. Commission pages (checked 19 Sep 2026) state application dates: large and medium operators 30 December 2026; micro and small operators 30 June 2027 (micro/small already under EUTR: 30 December 2026). Later delegated additions can have a further delayed product start. Status = enacted law with phased application: do not file under “Under consideration.”',
+      'In force as EU regulation. Commission pages state application dates: large and medium operators 30 December 2026; micro and small operators 30 June 2027 (micro/small already under EUTR: 30 December 2026). Later delegated additions can have a further delayed product start. It is enacted law with phased application.',
     effects:
-      'Statutory aims: cut EU-driven deforestation/degradation and related emissions and biodiversity loss. Commission materials cite order-of-magnitude emission-cut estimates from the impact assessment: label those as intended/modelled, not measured 2026 outcomes.',
+      'Statutory aims: cut EU-driven deforestation/degradation and related emissions and biodiversity loss. Commission materials cite order-of-magnitude emission-cut estimates from the impact assessment; those are intended or modelled estimates, not measured 2026 outcomes.',
     caveats:
-      'Due diligence shifts costs onto supply chains; leakage to other markets is a real risk. Delayed application means shelves must not say “already blocking every shipment today.” Not a substitute for producer-country land law or for Paris NDCs.',
+      'Due diligence shifts costs onto supply chains; leakage to other markets is a real risk. Because application is delayed, the regulation is not already blocking every shipment today. Not a substitute for producer-country land law or for Paris NDCs.',
     sourcesNote:
       'EUR-Lex official text of Regulation (EU) 2023/1115; Commission deforestation-free products page.',
   },
@@ -75,9 +75,9 @@ export const en: Record<string, LawCopy> = {
     yearStatus: 'In force. Legal spine: Directive 2003/87/EC as amended.',
     what: 'Creates a Union-wide market in emission allowances for covered installations and aviation (and, under later reforms, further sectors as amended). The cap falls over time; operators surrender allowances against verified emissions. Links and neighbouring systems are policy choices around the Directive, not automatic global coverage.',
     where:
-      'In force across the EU (and linked arrangements where agreed). Legal spine: Directive 2003/87/EC as amended; Commission “What is the EU ETS” hub summarises current design. Use EUR-Lex consolidated text for citation hygiene when amending packages land.',
+      'In force across the EU (and linked arrangements where agreed). Legal spine: Directive 2003/87/EC as amended; Commission “What is the EU ETS” hub summarises current design. The EUR-Lex consolidated text shows the Directive as amended.',
     effects:
-      'Intended: put a price on covered GHG emissions and cut them under a falling cap. Documented system outcomes belong in EEA/Commission ETS reports: cite those for tonne figures; do not invent.',
+      'Intended: put a price on covered GHG emissions and cut them under a falling cap. Documented system outcomes are in EEA/Commission ETS reports, which are the source for tonne figures.',
     caveats:
       'Coverage is sector-limited; free allocation, carbon leakage rules, and price volatility are design features under debate. EU ETS is not the Paris Agreement and not a household fuel duty.',
     sourcesNote:
@@ -158,7 +158,7 @@ export const en: Record<string, LawCopy> = {
     what: 'The preamble states that it is the duty of every citizen of Turkmenistan to plant two trees each year: one in honour of a newborn citizen, one in memory of the deceased. The operative articles then declare annual autumn and spring planting months, order velayat, Ashgabat, and etrap khyakims to organise mass plantings (including along named roads), and require the ministry responsible for nature management to supply planting material. It is a presidential постановление, not an act of the Mejlis and not a criminal code for people who fail to plant.',
     where: 'Turkmenistan. Later state planting campaigns (for example Kopet Dag parkland decrees in 1998, or later national forest-programme actions) are separate instruments. This card is only the 1992 text.',
     effects: 'Intended effects: revive horticulture and organise seasonal mass planting with a public supply of seedlings. This page does not invent compliance rates, survival rates, or a hectare total attributable to the 1992 decree.',
-    caveats: 'Civic-duty language in a preamble is not the same as an individually prosecuted quota. FAOLEX notes that a reference number is unavailable. Do not retitle this as “plant three trees,” as a Tajikistan personal quota, or as a Philippines graduation bill: those are different or unverified stories.',
+    caveats: 'Civic-duty language in a preamble is not the same as an individually prosecuted quota. FAOLEX notes that a reference number is unavailable. It should not be confused with “plant three trees”, a Tajikistan personal quota or a Philippines graduation bill: those are different or unverified stories.',
     sourcesNote:
       'Primary Russian text on FAOLEX (tuk80588.pdf); UNEP LEAP catalogue abstract of the same decree.',
   },
@@ -584,7 +584,7 @@ export const en: Record<string, LawCopy> = {
     what: 'The introduced text would direct federal science and mapping of corridors, improve collaboration on federal land and water, and create a grant programme for corridor work on non-federal land: including a stated reservation of funds for big-game migration routes. Authorizations in the introduced text are proposals, not appropriated dollars.',
     where: 'Would apply, if enacted, as U.S. federal law. Until then it applies nowhere.',
     effects: 'Intended effect: treat connectivity as a conservation object with a map and a budget line. There is no enacted 2026 corridor act to evaluate.',
-    caveats: 'Committee referral is not a floor vote. Previous corridor bills in earlier Congresses also failed to become law. Do not describe overpasses already built by states or Parks Canada as if this bill built them.',
+    caveats: 'Committee referral is not a floor vote. Previous corridor bills in earlier Congresses also failed to become law. Overpasses already built by states or Parks Canada were not built under this bill.',
     sourcesNote: 'Congress.gov H.R. 8438; GovInfo introduced PDF.',
   },
   'recovering-americas-wildlife': {

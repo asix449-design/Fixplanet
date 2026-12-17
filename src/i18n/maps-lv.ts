@@ -457,7 +457,7 @@ export const lv: Record<string, MapCopy> = {
     title: 'Saldūdens resursi (AQUASTAT)',
     hook: 'Valstu atjaunojamais ūdens un izņemšana no ANO Pārtikas un lauksaimniecības organizācijas globālās ūdens informācijas sistēmas, statistika un valstu profili, ne viens stresa rastrs.',
     description:
-      'ANO Pārtikas un lauksaimniecības organizācijas datubāze AQUASTAT vāc atjaunojamos ūdens resursus, izņemšanu un apūdeņošanas statistiku, plus valstu un baseinu profilus. Tā ir nacionālo ūdens rēķinu grāmata, ne baseina mēroga riska modelis un ne aku žurnāls. Nesajauc ar Pasaules resursu institūta Aqueduct (kartīte Ūdens stress) un ne ar gruntsūdens līmeņa karti. Starptautiskais gruntsūdeņu resursu novērtēšanas centrs ir cits produkts, ne šī kartīte.',
+      'ANO Pārtikas un lauksaimniecības organizācijas datubāze AQUASTAT vāc atjaunojamos ūdens resursus, izņemšanu un apūdeņošanas statistiku, plus valstu un baseinu profilus. Tā ir nacionālo ūdens rēķinu grāmata, ne baseina mēroga riska modelis un ne aku žurnāls. Tas nav Pasaules resursu institūta Aqueduct (kartīte Ūdens stress) un nav gruntsūdens līmeņa karte. Starptautiskais gruntsūdeņu resursu novērtēšanas centrs ir cits produkts, ne šī kartīte.',
     howToRead:
       'Valsts vidējais slēpj pilsētas, kas ved ūdeni, un saimniecības, kas izžūst. Pārrobežu upes ir kopīgas; AQUASTAT raksta nacionālos rēķinus. Tabulas un profili ir AQUASTAT portālā. Priekšskats ir Our World in Data valstu karte par atjaunojamo saldūdeni uz cilvēku (AQUASTAT caur Pasaules Banku), ne Aqueduct baseini.',
     caveats:
@@ -666,7 +666,7 @@ export const lv: Record<string, MapCopy> = {
     description:
       'Karte ir Global Mangrove Watch 3. versijas 2020. gada izplatība: mangrovju pikseļu daļa uz 0,02° režģa (Bunting u.c., CC BY 4.0). Vēlākās versijas, tostarp v4.1 gada rinda no 1985. līdz 2025. gadam, publicē Japānas Aerokosmosa izpētes aģentūra un Zenodo. Šī plate ir 2020. gada v3 izplatība, ne šī vēlākā rinda.',
     howToRead:
-      'Tumšāks zaļš ir lielāka mangrovju pikseļu daļa 2020. gadā. Tas ir GMW klasifikatora paisuma mežs, ne koraļļu rifs, ne sāls purvs un ne aizsardzības statuss. Nejaukt šo platību ar Hansen kopsummām.',
+      'Tumšāks zaļš ir lielāka mangrovju pikseļu daļa 2020. gadā. Tas ir GMW klasifikatora paisuma mežs, ne koraļļu rifs, ne sāls purvs un ne aizsardzības statuss. Šī platība nav salīdzināma ar Hansen kopsummām.',
     caveats:
       'Mangrovju kartes vājāk darbojas dubļainās malās, akvakultūras dīķos un retā apmalē. Ikgadējā izmaiņa nav tas pats, kas likumīga meža izciršana. Ogleklis un sugas ir atsevišķi produkti tajā pašā platformā. Precizitāte atšķiras pa valstīm un duļķainību. Atjaunošanas stādījumi klasifikatorā var kavēties. Brīdinājumi ir atlase, tad vietējais attēls.',
     licenseNote:

@@ -94,11 +94,11 @@ export const oceanAtlasMeta: OceanAtlasMeta[] = [
         'https://www.ncei.noaa.gov/access/oads/',
       ),
       cite(
-        'Copernicus Marine: data access (optional secondary)',
+        'Copernicus Marine: data access',
         'https://marine.copernicus.eu/access-data',
       ),
       cite(
-        'Copernicus Marine: product catalogue (optional)',
+        'Copernicus Marine: product catalogue',
         'https://data.marine.copernicus.eu/products',
       ),
     ],
@@ -256,11 +256,11 @@ export const oceanAtlasMeta: OceanAtlasMeta[] = [
         'https://psl.noaa.gov/marine-heatwaves/overview.html',
       ),
       cite(
-        'marineheatwaves.org (optional secondary)',
+        'marineheatwaves.org',
         'https://www.marineheatwaves.org/',
       ),
       cite(
-        'marineheatwaves.org tracker (optional secondary)',
+        'marineheatwaves.org tracker',
         'https://www.marineheatwaves.org/tracker.html',
       ),
     ],
@@ -278,17 +278,13 @@ export const oceanAtlasMeta: OceanAtlasMeta[] = [
         'NOAA NCEI: Ocean Heat Content, Salt Content, and Sea Level Anomalies',
         'https://www.ncei.noaa.gov/products/ocean-heat-salt-sea-level',
       ),
-      cite('NASA: Ocean heat vital signs', 'https://climate.nasa.gov/vital-signs/ocean-heat/'),
-      cite(
-        'NASA: Ocean heat content vital signs (alternate path)',
-        'https://climate.nasa.gov/vital-signs/ocean-heat-content/',
-      ),
+      cite('NASA: Ocean Warming, Earth Indicator', 'https://science.nasa.gov/earth/explore/earth-indicators/ocean-warming/'),
       cite(
         'Climate.gov: Ocean heat content explainer',
         'https://www.climate.gov/news-features/understanding-climate/climate-change-ocean-heat-content',
       ),
       cite(
-        'Mercator Ocean: Ocean heat content (optional secondary)',
+        'Mercator Ocean: Ocean heat content',
         'https://www.mercator-ocean.eu/en/ocean-heat-content/',
       ),
       cite('IPCC SROCC hub (assessment framing)', 'https://www.ipcc.ch/srocc/'),
@@ -348,7 +344,7 @@ export const oceanAtlasMeta: OceanAtlasMeta[] = [
       ),
       cite('FAO Fishery hub', 'https://www.fao.org/fishery/en'),
       cite(
-        'FAO FishStat data (optional secondary)',
+        'FAO FishStat data',
         'https://www.fao.org/fishery/en/fishstat/data',
       ),
     ],

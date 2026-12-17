@@ -205,16 +205,16 @@ export const packLv: Record<string, InnovationCopy> = {
     hook: 'Eiropas operatīvā MI prognoze, 2025. gada augustā atjaunināta ar fizikas robežām, lai lietus neietu mīnusā: blakus fizikas modelim, ne tā vietā.',
     imageAlt:
       'Eiropas vidēja termiņa laikapstākļu prognožu centra ēka Rīdingā: AIFS mājas, ne prognozes kartes ekrānuzņēmums',
-    what: 'ECMWF Artificial Intelligence Forecasting System (AIFS) ir iemācīta globālā prognoze, kas iet ekspluatācijā blakus fizikas IFS. AIFS Single 1.1.0 sāka darbu 2025. gada 27. augustā. 2026. gada Geoscientific Model Development raksts apraksta ierobežojošo slāni, kas tur fizikas robežas (lietus nav negatīvs, saskanīgi mākoņi un nokrišņi) un ziņo ap 4-6% labāku prasmi augšējā atmosfērā un pie zemes, ar lielāko ieguvumu nokrišņos: līdz 12% un ap dienas priekšrocību kategoriskā mērā. ECMWF vēlāk 1.1 nomainīja ar AIFS v2 2026. gada maijā; šī kartīte tur 1.1 līniju, ko lūdza dibinātājs, ar vintāžas etiķeti. AIFS ir operatīva programmatūra, ne demo.',
+    what: 'ECMWF Artificial Intelligence Forecasting System (AIFS) ir iemācīta globālā prognoze, kas iet ekspluatācijā blakus fizikas IFS. AIFS Single 1.1.0 sāka darbu 2025. gada 27. augustā. 2026. gada Geoscientific Model Development raksts apraksta ierobežojošo slāni, kas tur fizikas robežas (lietus nav negatīvs, saskanīgi mākoņi un nokrišņi) un ziņo ap 4-6% labāku prasmi augšējā atmosfērā un pie zemes, ar lielāko ieguvumu nokrišņos: līdz 12% un ap dienas priekšrocību kategoriskā mērā. ECMWF vēlāk 1.1 nomainīja ar AIFS v2 2026. gada maijā; šī kartīte apraksta 1.1 versiju. AIFS ir operatīva programmatūra, ne demo.',
     problem:
       'Fizikas modeļi ir precīzi un dārgi. Ātrs iemācīts modelis aizpilda robu, ja paliek fizikāli pie skaidra prāta un tiek vērtēts pret tiem pašiem novērojumiem.',
-    how: 'Grafu neironu tīkla kodētājs, transformera procesors un dekodētājs, mācīti uz ERA5 un ECMWF analīzēm, soļo atmosfēru sešu stundu lēcienos. Četri skrējieni dienā. Desmit dienu lauki minūtēs uz GPU ir operatīvais arguments; VAST Data eseja, ko norādīja dibinātājs, ir šīs pārbīdes sekundārs stāsts. Juridiskais un zinātniskais ieraksts ir GMD raksts un ECMWF versiju vēsture.',
+    how: 'Grafu neironu tīkla kodētājs, transformera procesors un dekodētājs, mācīti uz ERA5 un ECMWF analīzēm, soļo atmosfēru sešu stundu lēcienos. Četri skrējieni dienā. Desmit dienu lauki minūtēs uz GPU ir operatīvais arguments; VAST Data eseja ir šīs pārbīdes sekundārs stāsts. Juridiskais un zinātniskais ieraksts ir GMD raksts un ECMWF versiju vēsture.',
     players:
       'ECMWF; EuroHPC mācību mašīnas (Leonardo, MareNostrum 5). Kaimiņu kartītes: GraphCast un WeatherNext 3. IFS ansambļi joprojām tur izkliedi un garo saiti.',
     risks:
       'Iemācīti modeļi var izdomāt pieklājīgus ekstrēmus vai lauzt saglabāšanu bez važām: tāpēc 1.1 pievienoja robežas. GPU nedeterminisms nozīmē, ka oficiālo skrējienu mājās pa bitiem neatkārtosi. Laikapstākļu MI joprojām vajag satelītus.',
     sourcesNote:
-      'Dibinātāja saite: VAST Data eseja par AIFS 1.1. Prasmes skaitļi pēc Moldovan u.c., GMD, 2026. ECMWF 1.1 nomainīja ar v2 2026. gada maijā.',
+      'VAST Data eseja par AIFS 1.1. Prasmes skaitļi pēc Moldovan u.c., GMD, 2026. ECMWF 1.1 nomainīja ar v2 2026. gada maijā.',
   },
   'esa-biomass': {
     title: 'ESA Biomass',

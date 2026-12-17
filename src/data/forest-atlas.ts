@@ -72,11 +72,11 @@ export const forestAtlasMeta: ForestAtlasMeta[] = [
       cite('GEDI mission hub (UMD)', 'https://gedi.umd.edu/'),
       cite('GEDI data page (UMD)', 'https://gedi.umd.edu/data/'),
       cite(
-        'Potapov et al. Nature Ecol Evol 2021 (optional secondary)',
+        'Potapov et al. Nature Ecol Evol 2021',
         'https://www.nature.com/articles/s41559-021-01415-1',
       ),
       cite(
-        'GLAD: GEDI canopy height (optional secondary)',
+        'GLAD: GEDI canopy height',
         'https://glad.umd.edu/dataset/gedi',
       ),
     ],
@@ -206,7 +206,7 @@ export const forestAtlasMeta: ForestAtlasMeta[] = [
         'https://zenodo.org/records/5879022',
       ),
       cite(
-        'WRI: Spatial Database of Planted Trees (SDPT) PDF (optional secondary)',
+        'WRI: Spatial Database of Planted Trees (SDPT) PDF',
         'https://files.wri.org/s3fs-public/spatial-database-planted-trees.pdf',
       ),
     ],
@@ -303,13 +303,13 @@ export const forestAtlasMeta: ForestAtlasMeta[] = [
         'https://wedocs.unep.org/bitstreams/a8e29acd-26e2-4b12-b2a8-2c44a414e5b7/download',
       ),
       cite(
-        'UNEP press: peatlands as a climate solution (optional secondary)',
+        'UNEP press: peatlands as a climate solution',
         'https://www.unep.org/news-and-stories/press-release/global-assessment-reveals-huge-potential-peatlands-climate-solution',
       ),
       cite('FAO: Peatlands home', 'https://www.fao.org/peatlands/en/'),
       cite('FAO: Peatlands overview', 'https://www.fao.org/peatlands/overview/en'),
       cite(
-        'Greifswald Mire Centre: Global Peatland Database (optional secondary)',
+        'Greifswald Mire Centre: Global Peatland Database',
         'https://www.greifswaldmoor.de/global-peatland-database-en.html',
       ),
     ],
