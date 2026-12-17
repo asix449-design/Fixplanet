@@ -73,6 +73,9 @@ export type HumanEraAtlasCopy = HumanEventAtlasCopy;
 export type HumanMapLinkCardCopy = {
   title: string;
   hook: string;
+  imageAlt: string;
+  /** Changes made to the photo, written for the credit line. */
+  imageChange: string;
 };
 
 export type HumanMapLinksCopy = {

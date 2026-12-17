@@ -119,16 +119,25 @@ export const page: MigrationPage = {
       cards: {
         'human-odyssey': {
           title: 'Mapa „Ludzka odyseja”',
+          imageAlt:
+            'Replika czaszki z Omo Kibisz, wczesnego Homo sapiens z Etiopii, w gablocie muzealnej',
+          imageChange: 'Przycięto.',
           hook:
             'Interaktywna mapa Kalifornijskiej Akademii Nauk: zarys archeologiczny, genetyczny i klimatyczny rozprzestrzeniania Homo sapiens z Afryki, z osią klimatu. Mapa pulpitu Akademii; zaznaczają, że nie jest zbudowana na telefony.',
         },
         'early-fossils': {
           title: 'Wczesne stanowiska skamieniałości Homo sapiens',
+          imageAlt:
+            'Odlew czaszki Skhul 5, wczesnego człowieka współczesnego, widok z przodu',
+          imageChange: 'Przycięto; rozszerzono czarne tło.',
           hook:
             'Globalne miejsca wczesnych znalezisk, ze źródeł Wikipedii.',
         },
         'hominid-evolution': {
           title: 'Mapy ewolucji hominidów (~7 mln lat)',
+          imageAlt:
+            'Model szkieletu Lucy, Australopithecus afarensis, w gablocie muzealnej',
+          imageChange: 'Przycięto.',
           hook:
             '„Atlas ewolucji człowieka”: trzy mapy epok: australopiteki, Homo erectus i Homo sapiens: z własnymi etykietami atlasu.',
         },

@@ -1,6 +1,8 @@
 ---
 import type { HumanMapLinkCard } from '../i18n/migration';
+import { migrationImageSrc } from '../data/migration';
 import { getMigrationPage, resolveLocale } from '../i18n';
+import { licenseCaption } from '../i18n/license-caption';
 
 interface Props {
   item: HumanMapLinkCard;
@@ -21,6 +23,15 @@ const extras = page.humans.mapLinks.extraLabels;
     href={item.href}
     rel="noopener noreferrer"
   >
+    <div class="card-art">
+      <img
+        src={migrationImageSrc(item.image)}
+        alt={item.imageAlt}
+        width="640"
+        height="400"
+        loading="lazy"
+      />
+    </div>
     <div class="card-body">
       <div class="innovation-badges" data-pagefind-ignore="all">
         <span class="tag">{page.shelves.humans}</span>
@@ -47,5 +58,8 @@ const extras = page.humans.mapLinks.extraLabels;
     <a href={item.source.url} rel="noopener noreferrer">
       {page.primarySource}: {item.source.label}
     </a>
+  </p>
+  <p class="innovation-card-source">
+    {page.imageCredit}: {item.image.credit} (<a href={item.image.sourceUrl} rel="noopener noreferrer">{licenseCaption(item.image.license, locale)}</a>). {item.imageChange}
   </p>
 </article>

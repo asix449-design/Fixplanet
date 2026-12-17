@@ -119,16 +119,25 @@ export const page: MigrationPage = {
       cards: {
         'human-odyssey': {
           title: 'Human Odyssey Map',
+          imageAlt:
+            'Replica of the Omo Kibish skull, an early Homo sapiens from Ethiopia, in a museum case',
+          imageChange: 'Cropped.',
           hook:
             'California Academy of Sciences interactive: archaeological, genetic, and climate outline of Homo sapiens dispersal from Africa, with a climate timeline. The Academy’s desktop map; they note it is not built for phones.',
         },
         'early-fossils': {
           title: 'Early Homo sapiens fossil sites',
+          imageAlt:
+            'Cast of the Skhul 5 skull, an early modern human, seen from the front',
+          imageChange: 'Cropped; black background extended.',
           hook:
             'Global early fossil find spots, Wikipedia-sourced.',
         },
         'hominid-evolution': {
           title: 'Hominid evolution maps (~7 Myr)',
+          imageAlt:
+            'Model skeleton of Lucy, an Australopithecus afarensis, in a museum case',
+          imageChange: 'Cropped.',
           hook:
             'Atlas of Human Evolution: three era maps: australopithecines, Homo erectus, and Homo sapiens: using the atlas’s own period labels.',
         },

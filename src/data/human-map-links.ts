@@ -1,3 +1,4 @@
+import type { ImageCredit } from './migration';
 import { cite, type PrimarySource } from './sources';
 
 export const humanMapLinkIds = [
@@ -20,6 +21,8 @@ export type HumanMapLinkMeta = {
   href: string;
   extras: ReadonlyArray<{ id: HumanMapExtraId; href: string }>;
   source: PrimarySource;
+  /** Open-licence photo shown on the card. Credit and file page stay with the file. */
+  image: ImageCredit;
 };
 
 /** Cartetika listed these maps — attribution only, not a primary paper. */
@@ -35,6 +38,12 @@ export const cartetikaRoundup = cite(
 export const humanMapLinkMeta: readonly HumanMapLinkMeta[] = [
   {
     id: 'human-odyssey',
+    image: {
+      file: 'human-odyssey.webp',
+      credit: 'GuillaumeG / Wikimedia Commons',
+      license: 'CC BY-SA 4.0',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Omo_Kibish_-_MCN_4152.jpg',
+    },
     href: 'https://legacy.calacademy.org/human-odyssey/map/',
     extras: [
       {
@@ -49,6 +58,12 @@ export const humanMapLinkMeta: readonly HumanMapLinkMeta[] = [
   },
   {
     id: 'early-fossils',
+    image: {
+      file: 'early-fossils.webp',
+      credit: 'Rama / Wikimedia Commons',
+      license: 'CC BY-SA 3.0 FR',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Skhul_5_cast,_norma_frontalis.jpg',
+    },
     href: 'https://googlemapsmania.blogspot.com/2020/03/out-of-africa-story-of-human-migration.html',
     extras: [
       {
@@ -63,6 +78,12 @@ export const humanMapLinkMeta: readonly HumanMapLinkMeta[] = [
   },
   {
     id: 'hominid-evolution',
+    image: {
+      file: 'hominid-evolution.webp',
+      credit: 'Erik Drost / Wikimedia Commons',
+      license: 'CC BY 2.0',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Lucy_(30826226995).jpg',
+    },
     href: 'http://atlasofhumanevolution.com/Maps.asp',
     extras: [
       {
