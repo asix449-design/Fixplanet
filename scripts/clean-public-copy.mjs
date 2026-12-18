@@ -1,8 +1,8 @@
 // Post-build copy cleanup: licence codes in words, no "(Site asset)",
-// localized image credits on RU/PL/LV. See src/lib/public-copy.ts.
+// localized image credits on RU/PL/LV. See public-copy.mjs.
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { cleanBuiltPage } from '../src/lib/public-copy.ts';
+import { cleanBuiltPage } from './public-copy.mjs';
 
 const root = path.resolve('dist');
 let changed = 0;

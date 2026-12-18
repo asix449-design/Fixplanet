@@ -1,5 +1,3 @@
-import type { Locale } from '../i18n/config';
-
 /**
  * Reader-facing copy cleanup applied to the rendered page body.
  * 1. Licence codes such as "CC BY 4.0" are written in words, in the page language.
@@ -9,9 +7,7 @@ import type { Locale } from '../i18n/config';
  * as they are. Missing Migrants, remittances and black rhino pages are not changed.
  */
 
-type Lang = Locale;
-
-const NAMES: Record<Lang, { by: string; sa: string; zero: string; igo: string; countries: Record<string, string> }> = {
+const NAMES = {
   en: {
     by: 'Creative Commons Attribution',
     sa: 'Creative Commons Attribution-ShareAlike',
@@ -44,7 +40,7 @@ const NAMES: Record<Lang, { by: string; sa: string; zero: string; igo: string; c
 
 const CODE = String.raw`CC(?:0(?:\s+1\.0(?:\s+Universal(?:\s+public\s+domain\s+dedication)?)?)?|[\s-]BY(?:-SA|-IGO)?(?:\s+\d\.\d)?(?:\s+(?:IGO|AU|BR|CL|FR))?)`;
 
-export function licenceWords(code: string, locale: Lang): string {
+export function licenceWords(code, locale) {
   const n = NAMES[locale] ?? NAMES.en;
   const text = code.replace(/\s+/g, ' ').trim();
   if (/^CC0/i.test(text)) {
@@ -65,15 +61,15 @@ export function licenceWords(code: string, locale: Lang): string {
   return out;
 }
 
-function expandCodes(text: string, locale: Lang): string {
+function expandCodes(text, locale) {
   const paren = new RegExp(String.raw`\s*\(\s*(${CODE})\s*\)`, 'g');
-  text = text.replace(paren, (whole, code: string, offset: number, full: string) => {
+  text = text.replace(paren, (whole, code, offset, full) => {
     const before = full.slice(Math.max(0, offset - 90), offset);
     return /Creative Commons[^()]{0,80}$/.test(before) ? '' : whole;
   });
   text = text.replace(
     new RegExp(String.raw`(Creative Commons Attribution)\s+(CC[\s-]BY(?:-SA|-IGO)?(?:\s+\d\.\d)?(?:\s+IGO)?)`, 'g'),
-    (_m, lead: string, code: string) => {
+    (_m, lead, code) => {
       const words = licenceWords(code, 'en').replace(/^Creative Commons Attribution/, '').trim();
       return words ? `${lead} ${words}` : lead;
     },
@@ -84,10 +80,9 @@ function expandCodes(text: string, locale: Lang): string {
 
 const SITE_ASSET = /\s*\(\s*Site asset\s*\)/g;
 
-type Triple = { ru: string; pl: string; lv: string };
 
 /** English credit text to localized credit text. Keys are matched exactly. */
-const CREDITS: Record<string, Triple> = {
+const CREDITS = {
   'Generated naturalistic Arctic terns over a northern coast for Fix Planet: not a named colony': {
     ru: 'Сгенерированные натуралистичные полярные крачки над северным берегом для Fix Planet: не названная колония',
     pl: 'Wygenerowane naturalistyczne rybitwy popielate nad północnym brzegiem dla Fix Planet: nie nazwana kolonia',
@@ -271,7 +266,7 @@ const CREDITS: Record<string, Triple> = {
  * source titles stay as they are. Whole JSON values match exactly; text matches
  * only the listed phrases.
  */
-const LABELS: Record<string, Triple> = {
+const LABELS = {
   'Historical natural-history plate / Wikimedia Commons': {
     ru: 'Историческая естественно-научная иллюстрация / Wikimedia Commons',
     pl: 'Historyczna plansza przyrodnicza / Wikimedia Commons',
@@ -400,14 +395,14 @@ const LABELS: Record<string, Triple> = {
   },
 };
 
-const MONTHS: Record<string, Triple> = {
+const MONTHS = {
   July: { ru: 'июль', pl: 'lipiec', lv: 'jūlijs' },
 };
-const MONTHS_GEN: Record<string, Triple> = {
+const MONTHS_GEN = {
   July: { ru: 'июля', pl: 'lipca', lv: 'jūlijs' },
 };
 
-function dateWords(value: string, locale: 'ru' | 'pl' | 'lv'): string | null {
+function dateWords(value, locale) {
   let m = value.match(/^(July) (\d{4})$/);
   if (m) return locale === 'lv' ? m[2] + '. gada ' + MONTHS[m[1]].lv : MONTHS[m[1]][locale] + ' ' + m[2];
   m = value.match(/^1 (July) (\d{4})$/);
@@ -415,52 +410,52 @@ function dateWords(value: string, locale: 'ru' | 'pl' | 'lv'): string | null {
   return null;
 }
 
-function labelWords(value: string, locale: Lang): string | null {
+function labelWords(value, locale) {
   if (locale === 'en') return null;
   const hit = LABELS[value];
-  if (hit) return hit[locale as 'ru' | 'pl' | 'lv'];
-  return dateWords(value, locale as 'ru' | 'pl' | 'lv');
+  if (hit) return hit[locale];
+  return dateWords(value, locale);
 }
 
 const EXACT_TEXT_LABELS = new Set(['2007-2013 surveys; 2014 model', 'August 2015 model', '24 May 2010', 'October 2019', '2008 compilation']);
 
 const LABEL_KEYS = Object.keys(LABELS).sort((a, b) => b.length - a.length);
 
-function translateLabels(text: string, locale: Lang): string {
+function translateLabels(text, locale) {
   if (locale === 'en') return text;
   // Text nodes keep HTML entities, so keys with "&" are matched in both forms.
   const whole = text.trim();
   const wholeWords = labelWords(whole, locale);
   if (wholeWords && EXACT_TEXT_LABELS.has(whole)) return text.replace(whole, wholeWords);
   for (const key of LABEL_KEYS) {
-    const value = LABELS[key][locale as 'ru' | 'pl' | 'lv'];
+    const value = LABELS[key][locale];
     for (const form of new Set([key, key.replace(/&/g, '&amp;')])) {
       if (text.includes(form)) text = text.split(form).join(value.replace(/&/g, form.includes('&amp;') ? '&amp;' : '&'));
     }
   }
   // Vintage dates are shown after a localized label such as "Gads:".
-  text = text.replace(/(?<=(?:Gads|Datējums|Винтаж|Датировка|Rocznik|Zakres dat|Datowanie):\s?)(?:1 )?July \d{4}(?![\d])/g, (v) => dateWords(v, locale as 'ru' | 'pl' | 'lv') ?? v);
+  text = text.replace(/(?<=(?:Gads|Datējums|Винтаж|Датировка|Rocznik|Zakres dat|Datowanie):\s?)(?:1 )?July \d{4}(?![\d])/g, (v) => dateWords(v, locale) ?? v);
   return text;
 }
 
-function translateJsonValue(inner: string, locale: Lang): string {
+function translateJsonValue(inner, locale) {
   if (locale === 'en') return inner;
   return labelWords(inner, locale) ?? inner;
 }
 
 const CREDIT_KEYS = Object.keys(CREDITS).sort((a, b) => b.length - a.length);
 
-function translateCredits(text: string, locale: Lang): string {
+function translateCredits(text, locale) {
   if (locale === 'en') return text;
   for (const key of CREDIT_KEYS) {
-    if (text.includes(key)) text = text.split(key).join(CREDITS[key][locale as 'ru' | 'pl' | 'lv']);
+    if (text.includes(key)) text = text.split(key).join(CREDITS[key][locale]);
   }
   return text;
 }
 
 const EXCLUDED_PATH = /\/migration\/(missing-migrants|remittances)(\/|$|-)|\/wildlife\/black-rhino\/?$/;
 
-function cleanText(text: string, locale: Lang): string {
+function cleanText(text, locale) {
   let out = text.replace(SITE_ASSET, '');
   out = translateCredits(out, locale);
   out = translateLabels(out, locale);
@@ -468,9 +463,9 @@ function cleanText(text: string, locale: Lang): string {
   return out;
 }
 
-function maskProtected(html: string): { masked: string; blocks: string[] } {
-  const blocks: string[] = [];
-  const keep = (s: string) => {
+function maskProtected(html) {
+  const blocks = [];
+  const keep = (s) => {
     blocks.push(s);
     return `\u0000${blocks.length - 1}\u0000`;
   };
@@ -484,7 +479,7 @@ function maskProtected(html: string): { masked: string; blocks: string[] } {
     tag.lastIndex = start + open[0].length;
     let depth = 1;
     let end = out.length;
-    let t: RegExpExecArray | null;
+    let t;
     while ((t = tag.exec(out))) {
       depth += t[0].startsWith('</') ? -1 : 1;
       if (depth === 0) {
@@ -500,14 +495,14 @@ function maskProtected(html: string): { masked: string; blocks: string[] } {
   return { masked: out, blocks };
 }
 
-function transformHtml(html: string, locale: Lang): string {
+function transformHtml(html, locale) {
   const { masked, blocks } = maskProtected(html);
   const out = masked.replace(/<[^>]+>|[^<]+/g, (chunk) => {
     if (chunk.startsWith('<')) {
       if (/\sdata-copy="/.test(chunk)) {
-        return chunk.replace(/(\sdata-copy=")([^"]*)(")/, (_m, a: string, v: string, b: string) => {
+        return chunk.replace(/(\sdata-copy=")([^"]*)(")/, (_m, a, v, b) => {
           const decoded = v.replace(/&#34;/g, '"').replace(/&quot;/g, '"');
-          const cleaned = decoded.replace(/"(pillBy|pillIgo)":"([^"]*)"/g, (_x, k: string, val: string) => `"${k}":"${expandCodes(val, locale)}"`);
+          const cleaned = decoded.replace(/"(pillBy|pillIgo)":"([^"]*)"/g, (_x, k, val) => `"${k}":"${expandCodes(val, locale)}"`);
           return a + cleaned.replace(/"/g, '&#34;') + b;
         });
       }
@@ -515,9 +510,9 @@ function transformHtml(html: string, locale: Lang): string {
     }
     return cleanText(chunk, locale);
   });
-  const restore = (block: string): string =>
-    block.replace(/\u0000(\d+)\u0000/g, (_m, i: string) => restore(blocks[Number(i)]));
-  return out.replace(/\u0000(\d+)\u0000/g, (_m, i: string) => {
+  const restore = (block) =>
+    block.replace(/\u0000(\d+)\u0000/g, (_m, i) => restore(blocks[Number(i)]));
+  return out.replace(/\u0000(\d+)\u0000/g, (_m, i) => {
     const block = restore(blocks[Number(i)]);
     if (/^<script\b/i.test(block) && !/data-size-config/.test(block)) return cleanScriptStrings(block, locale);
     return block;
@@ -525,8 +520,8 @@ function transformHtml(html: string, locale: Lang): string {
 }
 
 /** Licence codes and English caption labels inside JSON strings of a page script. */
-function cleanScriptStrings(block: string, locale: Lang): string {
-  return block.replace(/"((?:[^"\\]|\\.)*)"/g, (whole, inner: string) => {
+function cleanScriptStrings(block, locale) {
+  return block.replace(/"((?:[^"\\]|\\.)*)"/g, (whole, inner) => {
     let out = inner;
     if (/\bCC[ -]?(BY|0)\b/.test(out)) out = expandCodes(out, locale);
     out = translateJsonValue(out, locale);
@@ -534,12 +529,12 @@ function cleanScriptStrings(block: string, locale: Lang): string {
   });
 }
 
-export function cleanPublicCopy(html: string, locale: Lang, pathname: string): string {
+export function cleanPublicCopy(html, locale, pathname) {
   if (EXCLUDED_PATH.test(pathname)) return html;
   return transformHtml(html, locale);
 }
 
-function localeFromPath(pathname: string): Lang {
+function localeFromPath(pathname) {
   const first = pathname.split('/').filter(Boolean)[0];
   return first === 'ru' || first === 'pl' || first === 'lv' ? first : 'en';
 }
@@ -548,7 +543,7 @@ function localeFromPath(pathname: string): Lang {
  * Cleans one built HTML page: the <main> body, plus page scripts placed after
  * </main> that feed frame captions. Header and footer are not touched.
  */
-export function cleanBuiltPage(html: string, pathname: string): string {
+export function cleanBuiltPage(html, pathname) {
   if (EXCLUDED_PATH.test(pathname)) return html;
   const locale = localeFromPath(pathname);
   const start = html.search(/<main\b[^>]*>/i);
