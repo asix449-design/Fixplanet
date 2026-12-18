@@ -97,6 +97,11 @@ const searchAlias = searchAliases[species.slug]?.[locale];
                       {' '}
                       <a href={species.licenseUrl} rel="noopener noreferrer">{licenseLabel}</a>.
                     </>
+                  ) : species.filePageLabel && licenseLabel ? (
+                    <>
+                      {' '}
+                      {licenseLabel}.
+                    </>
                   ) : species.filePageLabel || !licenseLabel || !species.image.sourceUrl ? null : (
                     <>
                       {' '}

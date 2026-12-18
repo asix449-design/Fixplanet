@@ -316,7 +316,7 @@ export const waterEncyclopediaMeta: WaterEncyclopediaMeta[] = [
     sources: [
       cite(
         'Practical Action: Sand dams',
-        'https://www.practicalaction.org/knowledge-centre/resources/sand-dams/',
+        'https://hdl.handle.net/11283/366142',
       ),
       cite(
         'IWMI GRIPP: Community sand dams in Kenya',
