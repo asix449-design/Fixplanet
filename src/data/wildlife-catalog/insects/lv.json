@@ -239,6 +239,41 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 3.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "green-snaketail": {
+      "commonName": "Zaļā upjuspāre",
+      "nameSource": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu",
+      "hook": "Spilgti zaļa tīru Eiropas smilšaino upju spāre, kas agrāk tika iekļauta apdraudēto sugu sarakstā, bet atkopās līdz ar ūdens kvalitātes uzlabošanos.",
+      "imageAlt": "Spilgti zaļa spāre ar melni dzeltenu vēderu sēž uz zariņa virs saulainas smilšainas upes gultnes",
+      "what": "Zaļā upjuspāre (Ophiogomphus cecilia) ir vidēja lieluma upjuspāru dzimtas spāre ar ķermeņa garumu no 50 līdz 60 mm un spārnu plētumu no 60 līdz 75 mm. Tās galva, krūtis un pirmie vēdera posmi ir spilgti zaļi ar šaurām melnām līnijām, pārējais vēders ir melns ar dzelteniem plankumiem, un acis ir plaši atstatu cita no citas. Starptautiskā dabas aizsardzības savienība pasaules mērogā to iekļāvusi zema riska kategorijā.",
+      "range": "Sugai ir palearktisks izplatības areāls no Francijas rietumos cauri Centrāleiropai un Austrumeiropai, tostarp Latvijai, Lietuvai, Igaunijai un Polijai, uz austrumiem līdz Rietumsibīrijai un Centrālsibīrijai pie Baikāla ezera. Spēcīgākās populācijas ir Centrāleiropā un Austrumeiropā, Rietumsibīrijā suga sastopama retāk, bet Francijā tā galvenokārt sastopama Luāras un Vjennas baseinos un valsts ziemeļaustrumu malā.",
+      "story": "Zaļā upjuspāre apdzīvo tīras, nepiesārņotas upes un upītes, galvenokārt ar smilšainu gultni. Pieaugušie kukaiņi izlido vasarā un medī citus kukaiņus gar saulainiem krastiem, bet ūdenī dzīvojošie kāpuri ierokas tīrā smiltī un grantī upes dibenā. Tā kā suga ir atkarīga no dabiskas gultnes struktūras un tīra tekoša ūdens, tās klātbūtne ir drošs veselīgu līdzenumu upju rādītājs.",
+      "when": "Zema riska suga 2020. gada globālajā novērtējumā ar kopumā stabilu populācijas tendenci. Agrākajos globālajos novērtējumos no 1986. līdz 1994. gadam suga bija novērtēta kā stipri apdraudēta, 1996. gadā kā zemāka riska suga, bet kopš 2009. gada kā zema riska suga. Centrāleiropas populācijas pagājušā gadsimta astoņdesmitajos gados saruka, taču kopš deviņdesmito gadu vidus pieaug, uzlabojoties upju ūdens kvalitātei un gultņu stāvoklim.",
+      "humanRole": "Pagātnē galvenie draudi bija upju taisnošana, noteces regulēšana un ūdens piesārņojums; nākotnē sugu var apdraudēt piesārņojums, gultnes nogulumu ieguve un ūdens ņemšana. Suga ir iekļauta Bernes konvencijas II pielikumā un Eiropas Savienības Biotopu direktīvā. Latvijā tā ir īpaši aizsargājama suga saskaņā ar Ministru kabineta noteikumiem Nr. 396, bet Polijā tā tiek aizsargāta un uzraudzīta 76 tīkla Natura 2000 vietās.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: zaļā upjuspāre, Apdraudēto sugu Sarkanais saraksts (2020)",
+          "url": "https://www.iucnredlist.org/species/15364/140552175"
+        },
+        {
+          "label": "Polijas Galvenā vides aizsardzības inspekcija: zaļā upjuspāre, tīkla Natura 2000 monitorings",
+          "url": "https://siedliska.gios.gov.pl/monitoring-zwierzat?view=article&id=334"
+        },
+        {
+          "label": "Latvijas Ministru kabineta noteikumi Nr. 396: noteikumi par īpaši aizsargājamo sugu un ierobežoti izmantojamo īpaši aizsargājamo sugu sarakstu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Pleskavas apgabala Sarkanā grāmata: zaļā upjuspāre",
+          "url": "https://pskoviana.ru/redbook/redkie-nasekomye-pskovskoj-oblasti/4487-dedka-rogatyj"
+        }
+      ],
+      "image": {
+        "caption": "Zaļās upjuspāres tēviņš pie Muldes upes Eilenburgā, Saksijā, Vācijā.",
+        "credit": "Foto: Andreas Eichler, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

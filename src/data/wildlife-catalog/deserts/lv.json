@@ -201,6 +201,45 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "caracal": {
+      "commonName": "Karakals",
+      "nameSource": "https://tezaurs.lv/karakals:1",
+      "hook": "Slaids savvaļas kaķis ar melniem ausu pušķiem Āfrikas un Āzijas sausajos apgabalos: parasts Dienvidāfrikā, bet rets un apdraudēts Ziemeļāfrikā un Centrālāzijā.",
+      "imageAlt": "Dzeltenbrūns karakals ar gariem melniem ausu pušķiem modri raugās cauri sausai zālei",
+      "what": "Karakals (Caracal caracal) ir vidēja lieluma, slaids un garām kājām apveltīts savvaļas kaķis ar galvas un ķermeņa garumu no 80 līdz 100 cm, astes garumu no 20 līdz 34 cm un svaru no 6 līdz 18 kg. Īsais kažoks ir dzeltenbrūns līdz ķieģeļsarkans bez plankumiem, uz purna pie acīm un deguna ir tumšas līnijas un balti laukumi, bet trīsstūrveida ausis aizmugurē ir melnas un galos rotātas ar 4 līdz 5 cm gariem melniem spalvu pušķiem. Starp ķepu spilventiņiem aug stīvi mati pārvietošanai pa smiltīm. Starptautiskā dabas aizsardzības savienība pasaules mērogā to iekļāvusi zema riska kategorijā.",
+      "range": "Suga plaši izplatīta Āfrikā, izņemot ekvatoriālo mežu joslu un lielāko daļu centrālās Sahāras, un sniedzas pāri Arābijas pussalai, Tuvajiem Austrumiem un Centrālāzijai līdz ziemeļrietumu Indijai. Dienvidāfrikas Republikā un Namībijas dienvidos tā ir parasta un pat paplašina areālu, turpretim areāla ziemeļu un Āzijas malās, Ziemeļāfrikā, Centrālāzijas republikās un Pakistānā, populācijas ir retas un raisa bažas.",
+      "story": "Karakals apdzīvo pustuksnešus, sausās savannas, sausus krūmājus un akmeņainus pakalnus, dodot priekšroku sausām atklātām ainavām ar nelielu augu segumu, nevis pilnīgi kailiem smilšu tuksnešiem. Tam ir teicama redze un dzirde, un tas medī grauzējus, citus sīkus zīdītājus, putnus un nelielus nagaiņus, karstajos reģionos bieži naktī. Mātītes dzemdē no 1 līdz 6 mazuļiem, un dzīves ilgums sasniedz 16 līdz 19 gadus.",
+      "when": "Zema riska suga 2016. gada globālajā novērtējumā, taču reģionālā situācija krasi atšķiras. Dienvidāfrikas Republikā, Svatini un Lesoto suga novērtēta kā zema riska, turpretim Ziemeļāfrikā tā klasificēta kā apdraudēta, Marokā kā kritiski apdraudēta un Izraēlā kā jutīga. Atšķirīgo reģionālo tendenču dēļ globālajā novērtējumā norādīts, ka tas ir jāatjaunina.",
+      "humanRole": "Tā kā karakali spēj uzbrukt sīkajiem mājlopiem, lopkopji tos bieži vajā. Vēsturiskie dati no Karū reģiona Dienvidāfrikas Republikā liecina, ka no 1931. līdz 1952. gadam apkarošanas pasākumos vidēji gadā tika nogalināti 2219 karakali, bet 1981. gada aptaujā Namībijā ziņots par līdz pat 2800 nogalinātiem dzīvniekiem. Āzijas populācijas ir iekļautas Konvencijas par starptautisko tirdzniecību ar apdraudētajām savvaļas dzīvnieku un augu sugām I pielikumā, Āfrikas populācijas II pielikumā, un lielākajā daļā Ziemeļāfrikas un Āzijas valstu medības ir aizliegtas.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: karakals, Apdraudēto sugu Sarkanais saraksts (2016)",
+          "url": "https://www.iucnredlist.org/species/3847/102424310"
+        },
+        {
+          "label": "Starptautiskās dabas aizsardzības savienības Kaķu dzimtas speciālistu grupa: karakals",
+          "url": "https://www.catsg.org/living-species-caracal"
+        },
+        {
+          "label": "Eiropas Komisijas Regula (EK) Nr. 1497/2003 par savvaļas dzīvnieku un augu sugu aizsardzību",
+          "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:32003R1497"
+        },
+        {
+          "label": "Latvijas Universitātes Tēzaurs: karakals",
+          "url": "https://tezaurs.lv/karakals:1"
+        },
+        {
+          "label": "Eirāzijas Ekonomikas komisijas kolēģijas lēmums Nr. 45: Konvencijas par starptautisko tirdzniecību ar apdraudētajām sugām saraksts (tiesību portāls Adilet)",
+          "url": "https://adilet.zan.kz/rus/docs/H20EK000045"
+        }
+      ],
+      "image": {
+        "caption": "Savvaļas karakals Kalnu zebras nacionālajā parkā, Austrumkāpas provincē, Dienvidāfrikas Republikā.",
+        "credit": "Foto: Leo za1, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 3.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

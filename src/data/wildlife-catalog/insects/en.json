@@ -239,6 +239,41 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 3.0",
         "filePageLabel": "File page"
       }
+    },
+    "green-snaketail": {
+      "commonName": "Green snaketail",
+      "nameSource": "https://www.iucnredlist.org/species/15364/140552175",
+      "hook": "A vivid green dragonfly of clean, sandy-bedded European rivers that was once listed as Endangered and recovered as water quality improved.",
+      "imageAlt": "A bright green dragonfly with a black and yellow patterned abdomen perched on a twig above a sunlit sandy river bed",
+      "what": "The green snaketail (Ophiogomphus cecilia) is a medium-sized dragonfly in the clubtail family, with a body length of 50 to 60 mm and a wingspan of 60 to 75 mm. Its head, thorax and the first segments of its abdomen are bright green with narrow black markings, while the rest of the abdomen is black with yellow spots, and its eyes are widely separated. The International Union for Conservation of Nature lists it globally as Least Concern.",
+      "range": "It has a Palaearctic distribution stretching from western Europe in France across central and eastern Europe, including Latvia, Lithuania, Estonia and Poland, eastwards into western and central Siberia as far as Lake Baikal. Populations are strongest in central and eastern Europe and sparser in western Siberia, while in France they are largely confined to the Loire and Vienne basins and the far northeast.",
+      "story": "The green snaketail inhabits clean, unpolluted rivers and streams, mostly with sandy beds. Adults emerge in summer and hunt insects along sunny riverbanks, while the aquatic larvae burrow into clean sand and gravel on the river floor. Because the species depends on natural riverbed structure and clean flowing water, its presence serves as a reliable indicator of healthy lowland rivers.",
+      "when": "Least Concern in the global assessment of 2020, with a stable population trend overall. Earlier global assessments listed it as Endangered from 1986 to 1994, then Lower Risk in 1996 and Least Concern from 2009 onward. Central European populations declined during the eighties of the last century but have been increasing since the mid-nineties as river water quality and riverbed management improved across much of Europe.",
+      "humanRole": "Historical river channelisation, flow regulation and water pollution were major pressures on the species, and future pollution, riverbed sediment extraction and water abstraction remain potential threats. It is listed in Annex II of the Bern Convention and under the European Union Habitats Directive. In Latvia it is a specially protected species under Cabinet of Ministers Regulation No. 396, and in Poland it is protected and monitored across 76 Natura 2000 sites.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Ophiogomphus cecilia, The IUCN Red List of Threatened Species (2020)",
+          "url": "https://www.iucnredlist.org/species/15364/140552175"
+        },
+        {
+          "label": "Chief Inspectorate of Environmental Protection of Poland: Trzepla zielona (Ophiogomphus cecilia), Natura 2000 monitoring",
+          "url": "https://siedliska.gios.gov.pl/monitoring-zwierzat?view=article&id=334"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Red Data Book of Pskov Oblast: Ophiogomphus cecilia",
+          "url": "https://pskoviana.ru/redbook/redkie-nasekomye-pskovskoj-oblasti/4487-dedka-rogatyj"
+        }
+      ],
+      "image": {
+        "caption": "A male green snaketail beside the Mulde river in Eilenburg, Saxony, Germany.",
+        "credit": "Photo: Andreas Eichler, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

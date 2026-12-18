@@ -201,6 +201,45 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "caracal": {
+      "commonName": "Karakal",
+      "nameSource": "https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:32003R1497",
+      "hook": "Smukły dziki kot z czarnymi pędzelkami na uszach z suchych obszarów Afryki i Azji: liczny na południu Afryki, ale rzadki w Afryce Północnej i Azji Środkowej.",
+      "imageAlt": "Płowobrązowy karakal z długimi czarnymi pędzelkami na uszach patrzący czujnie przez suchą trawę",
+      "what": "Karakal (Caracal caracal) to średniej wielkości, smukły i długonogi dziki kot o długości głowy i tułowia od 80 do 100 cm, ogonie długości od 20 do 34 cm i masie ciała od 6 do 18 kg. Krótka sierść jest płowobrązowa do ceglastoczerwonej, bez plam, na pysku koło oczu i nosa widnieją ciemne linie i białe znaczenia, a trójkątne uszy są czarne z tyłu i zakończone czarnymi pędzelkami o długości od 4 do 5 cm. Między opuszkami łap rosną sztywne włosy ułatwiające poruszanie się po piasku. Międzynarodowa Unia Ochrony Przyrody zalicza go globalnie do gatunków najmniejszej troski.",
+      "range": "Gatunek występuje szeroko w całej Afryce, z wyjątkiem pasa lasów równikowych i większości środkowej Sahary, oraz ciągnie się przez Półwysep Arabski, Bliski Wschód i Azję Środkową po północno-zachodnie Indie. W Południowej Afryce i południowej Namibii jest pospolity i nawet rozszerza zasięg, natomiast na północnych i azjatyckich obrzeżach, w Afryce Północnej, republikach Azji Środkowej i Pakistanie, populacje są nieliczne i budzą niepokój.",
+      "story": "Karakal zasiedla półpustynie, suche sawanny, zarośla obszarów suchych i skaliste wzgórza, wybierając suche tereny otwarte z pewną osłoną roślinności zamiast zupełnie pustych wydm. Ma doskonały wzrok i słuch, poluje na gryzonie, inne małe ssaki, ptaki i niewielkie kopytne, a w gorących regionach często żeruje nocą. Samice rodzą od 1 do 6 młodych, a długość życia wynosi od 16 do 19 lat.",
+      "when": "Gatunek najmniejszej troski w globalnej ocenie z 2016 roku, jednak sytuacja w poszczególnych regionach mocno się różni. W Południowej Afryce, Eswatini i Lesotho ma status najmniejszej troski, natomiast w Afryce Północnej jest klasyfikowany jako zagrożony, w Maroku jako krytycznie zagrożony, a w Izraelu jako narażony. Ze względu na różne trendy regionalne globalna ocena wymaga aktualizacji.",
+      "humanRole": "Ponieważ karakale potrafią polować na drobny inwentarz, są często zwalczane przez hodowców. Dane historyczne z regionu Karru w Południowej Afryce wskazują, że w latach 1931 do 1952 zabijano średnio 2219 karakali rocznie w ramach akcji redukcyjnych, a ankieta w Namibii z 1981 roku wykazała do 2800 zabitych osobników. Populacje azjatyckie są ujęte w Załączniku I Konwencji o międzynarodowym handlu dzikimi zwierzętami i roślinami gatunków zagrożonych wyginięciem, populacje afrykańskie w Załączniku II, a w większości państw Afryki Północnej i Azji polowania są zakazane.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: karakal, Czerwona lista gatunków zagrożonych (2016)",
+          "url": "https://www.iucnredlist.org/species/3847/102424310"
+        },
+        {
+          "label": "Grupa Specjalistów do spraw Kotowatych Międzynarodowej Unii Ochrony Przyrody: karakal",
+          "url": "https://www.catsg.org/living-species-caracal"
+        },
+        {
+          "label": "Rozporządzenie Komisji (WE) nr 1497/2003 w sprawie ochrony gatunków dzikiej fauny i flory",
+          "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:32003R1497"
+        },
+        {
+          "label": "Słownik Uniwersytetu Łotewskiego Tēzaurs: karakal",
+          "url": "https://tezaurs.lv/karakals:1"
+        },
+        {
+          "label": "Decyzja Kolegium Euroazjatyckiej Komisji Gospodarczej nr 45: wykaz gatunków Konwencji waszyngtońskiej (portal prawny Adilet)",
+          "url": "https://adilet.zan.kz/rus/docs/H20EK000045"
+        }
+      ],
+      "image": {
+        "caption": "Dziki karakal w Parku Narodowym Mountain Zebra w Prowincji Przylądkowej Wschodniej w Południowej Afryce.",
+        "credit": "Zdjęcie: Leo za1, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 3.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

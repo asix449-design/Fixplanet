@@ -198,6 +198,45 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
         "filePageLabel": "File page"
       }
+    },
+    "caracal": {
+      "commonName": "Caracal",
+      "nameSource": "https://www.iucnredlist.org/species/3847/102424310",
+      "hook": "A slender, tufted-eared wild cat of African and Asian drylands that thrives across southern Africa yet is rare and threatened across North Africa and Central Asia.",
+      "imageAlt": "A tawny brown caracal with long black ear tufts looking alertly through dry scrub grass",
+      "what": "The caracal (Caracal caracal) is a medium-sized, slender, long-legged wild cat with a head-body length of 80 to 100 cm, a tail of 20 to 34 cm and a weight of 6 to 18 kg. Its short coat is tawny brown to brick red without spots, its face has dark lines and white patches near the eyes and nose, and its triangular black-backed ears carry black hair tufts 4 to 5 cm long. Stiff hairs grow between its foot pads for travelling over sand. The International Union for Conservation of Nature lists it globally as Least Concern.",
+      "range": "It is widely distributed across Africa, absent only from the equatorial forest belt and much of the central Sahara, and extends across the Arabian Peninsula, the Middle East and Central Asia into northwestern India. While it is common and even expanding in South Africa and southern Namibia, populations are sparse and declining at the northern and Asian edges of its range, including North Africa, the Central Asian republics and Pakistan.",
+      "story": "The caracal lives in semi-deserts, dry savannas, arid scrublands and rocky hills, preferring dry open country with some vegetation cover rather than barren sand seas. It has keen sight and hearing and hunts small mammals, rodents, birds and small ungulates, often operating at night in hot regions. Females raise litters of 1 to 6 kittens, and individuals can live 16 to 19 years.",
+      "when": "Least Concern in the global assessment of 2016, though with sharply different regional fortunes. In South Africa, Eswatini and Lesotho it is listed as Least Concern, whereas in North Africa it is classified as Threatened, in Morocco as Critically Endangered and in Israel as Vulnerable. Because regional pressures differ widely, the global assessment notes that the species needs updating.",
+      "humanRole": "Because caracals can prey on small domestic livestock, they face heavy persecution by farmers. Historical records from the Karoo in South Africa show an average of 2,219 caracals killed per year in control operations between 1931 and 1952, and a 1981 survey in Namibia recorded up to 2,800 killed. Asian populations are listed in Appendix I of the Convention on International Trade in Endangered Species of Wild Fauna and Flora, while African populations are in Appendix II, and hunting is prohibited across most North African and Asian range states.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Caracal caracal, The IUCN Red List of Threatened Species (2016)",
+          "url": "https://www.iucnredlist.org/species/3847/102424310"
+        },
+        {
+          "label": "IUCN/SSC Cat Specialist Group: Caracal (Caracal caracal)",
+          "url": "https://www.catsg.org/living-species-caracal"
+        },
+        {
+          "label": "Commission Regulation (EC) No 1497/2003 on the protection of species of wild fauna and flora (Polish text)",
+          "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:32003R1497"
+        },
+        {
+          "label": "University of Latvia Tēzaurs: karakals (Caracal caracal)",
+          "url": "https://tezaurs.lv/karakals:1"
+        },
+        {
+          "label": "Decision of the Board of the Eurasian Economic Commission No. 45: CITES species list (Kazakhstan legal portal Adilet)",
+          "url": "https://adilet.zan.kz/rus/docs/H20EK000045"
+        }
+      ],
+      "image": {
+        "caption": "A wild caracal in Mountain Zebra National Park, Eastern Cape, South Africa.",
+        "credit": "Photo: Leo za1, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 3.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

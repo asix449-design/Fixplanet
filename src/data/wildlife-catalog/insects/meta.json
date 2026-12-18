@@ -715,6 +715,107 @@
         "added": "2026-12-17",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "green-snaketail",
+      "scientificName": "Ophiogomphus cecilia",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "insects",
+      "tags": [],
+      "group": "insect",
+      "taxon": {
+        "class": "Insecta",
+        "order": "Odonata",
+        "family": "Gomphidae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-18",
+        "assessmentUrl": "https://www.iucnredlist.org/species/15364/140552175",
+        "iucnTaxonId": "15364"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial",
+          "freshwater"
+        ],
+        "current": {
+          "continents": [
+            "EU",
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 55,
+          "unit": "mm",
+          "mean": 55,
+          "range": [
+            50,
+            60
+          ],
+          "confidence": "range_midpoint",
+          "basis": "body length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "gios-oc-len",
+              "url": "https://siedliska.gios.gov.pl/monitoring-zwierzat?view=article&id=334",
+              "title": "Chief Inspectorate of Environmental Protection of Poland: Trzepla zielona (Ophiogomphus cecilia), Natura 2000 monitoring",
+              "use": "counted",
+              "unit": "mm",
+              "range": [
+                50,
+                60
+              ],
+              "quote": "Długość ciała osobników tego gatunku waha się od 50 do 60 mm, a rozpiętość skrzydeł od 60 do 75 mm."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-18"
+        }
+      },
+      "image": {
+        "file": "green-snaketail.webp",
+        "kind": "photo",
+        "credit": "Andreas Eichler / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015.07.07.-01-Mulde_Eilenburg--Gruene_Flussjungfer-Maennchen.jpg",
+        "width": 1200,
+        "height": 956,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Ophiogomphus cecilia, The IUCN Red List of Threatened Species (2020)",
+          "url": "https://www.iucnredlist.org/species/15364/140552175"
+        },
+        {
+          "label": "Chief Inspectorate of Environmental Protection of Poland: Trzepla zielona (Ophiogomphus cecilia), Natura 2000 monitoring",
+          "url": "https://siedliska.gios.gov.pl/monitoring-zwierzat?view=article&id=334"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Red Data Book of Pskov Oblast: Ophiogomphus cecilia",
+          "url": "https://pskoviana.ru/redbook/redkie-nasekomye-pskovskoj-oblasti/4487-dedka-rogatyj"
+        }
+      ],
+      "provenance": {
+        "batch": "daily-2026-12-18",
+        "added": "2026-12-18",
+        "suppliedBy": []
+      }
     }
   ]
 }

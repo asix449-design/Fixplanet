@@ -497,6 +497,110 @@
         "added": "2026-12-17",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "caracal",
+      "scientificName": "Caracal caracal",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "deserts",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Carnivora",
+        "family": "Felidae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-18",
+        "assessmentUrl": "https://www.iucnredlist.org/species/3847/102424310",
+        "iucnTaxonId": "3847"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AF",
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.9,
+          "unit": "m",
+          "mean": 0.9,
+          "range": [
+            0.8,
+            1
+          ],
+          "confidence": "range_midpoint",
+          "basis": "head-body length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "catsg-caracal-len",
+              "url": "https://www.catsg.org/living-species-caracal",
+              "title": "IUCN/SSC Cat Specialist Group: Caracal (Caracal caracal)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                80,
+                100
+              ],
+              "quote": "Body Length: 80 - 100 cm. Weight: 6 - 18 kg."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-18"
+        }
+      },
+      "image": {
+        "file": "caracal.webp",
+        "kind": "photo",
+        "credit": "Leo za1 / Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caracal_Caracal-001.jpg",
+        "width": 1200,
+        "height": 800,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Caracal caracal, The IUCN Red List of Threatened Species (2016)",
+          "url": "https://www.iucnredlist.org/species/3847/102424310"
+        },
+        {
+          "label": "IUCN/SSC Cat Specialist Group: Caracal (Caracal caracal)",
+          "url": "https://www.catsg.org/living-species-caracal"
+        },
+        {
+          "label": "Commission Regulation (EC) No 1497/2003 on the protection of species of wild fauna and flora (Polish text)",
+          "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:32003R1497"
+        },
+        {
+          "label": "University of Latvia Tēzaurs: karakals (Caracal caracal)",
+          "url": "https://tezaurs.lv/karakals:1"
+        },
+        {
+          "label": "Decision of the Board of the Eurasian Economic Commission No. 45: CITES species list (Kazakhstan legal portal Adilet)",
+          "url": "https://adilet.zan.kz/rus/docs/H20EK000045"
+        }
+      ],
+      "provenance": {
+        "batch": "daily-2026-12-18",
+        "added": "2026-12-18",
+        "suppliedBy": []
+      }
     }
   ]
 }

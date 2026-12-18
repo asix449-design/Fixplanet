@@ -1044,6 +1044,45 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
         "filePageLabel": "File page"
       }
+    },
+    "blue-whale": {
+      "commonName": "Blue whale",
+      "nameSource": "https://www.iucnredlist.org/species/2477/156923585",
+      "hook": "The largest animal ever known to live on Earth, reduced by industrial whaling from roughly 140,000 mature individuals in 1926 to an estimated 5,000 to 15,000 today.",
+      "imageAlt": "An aerial view of a blue whale swimming just below the dark ocean surface with a mist of breath rising from its blowhole",
+      "what": "The blue whale (Balaenoptera musculus) is a baleen whale and the largest animal ever known to have lived on Earth. Most adults reach 24 to 27 m in length and weigh about 120 to 130 tonnes, with the largest measured individual reaching 33.4 m and roughly 190 tonnes. Its lifespan is estimated at 80 to 90 years. The International Union for Conservation of Nature lists it globally as Endangered.",
+      "range": "It is a cosmopolitan marine species found in all major oceans except the Arctic Ocean, though it is absent from several enclosed or marginal seas such as the Mediterranean, Okhotsk and Bering seas. Five subspecies are currently recognized, spanning the North Atlantic, North Pacific, Indian Ocean and Southern Hemisphere.",
+      "story": "Blue whales feed almost exclusively on krill, engulfing huge volumes of seawater and straining out the tiny crustaceans through baleen plates hanging from the upper jaw. They forage both at the surface and down to depths of 300 m, and the largest individuals can consume up to about 5 to 6 tonnes of krill in a single day. Their low-frequency calls carry over long distances and have become a key tool for tracking their seasonal movements.",
+      "when": "Endangered in the global assessment of 2018, with an increasing global population trend. Over the three-generation window from 1926 to 2018, assuming a 31-year generation time, the global mature population fell from roughly 140,000 to an estimated 5,000 to 15,000 mature individuals. Both the Antarctic and North Atlantic populations were depleted to the low hundreds by the time commercial whaling ended in the sixties and seventies of the last century, and have been slowly recovering since.",
+      "humanRole": "Industrial whaling with deck-mounted harpoon cannons drove the collapse after starting in the North Atlantic in 1868. The International Whaling Commission protected blue whales from commercial hunting in 1966, though illegal Soviet catches continued until 1972 and no deliberate catches have been reported since 1978. The species is listed in Appendix I of both the Convention on International Trade in Endangered Species of Wild Fauna and Flora and the Convention on the Conservation of Migratory Species of Wild Animals. Today its primary threats are vessel strikes, entanglement in fishing gear and ocean noise.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Balaenoptera musculus, The IUCN Red List of Threatened Species (2018)",
+          "url": "https://www.iucnredlist.org/species/2477/156923585"
+        },
+        {
+          "label": "National Oceanic and Atmospheric Administration Fisheries: Blue Whale (Balaenoptera musculus)",
+          "url": "https://www.fisheries.noaa.gov/species/blue-whale"
+        },
+        {
+          "label": "Natural History Museum of the University of Wrocław: Blue whale (Balaenoptera musculus)",
+          "url": "https://muzeum-przyrodnicze.uwr.edu.pl/dla-zwiedzajacych/ciekawe-eksponaty/pletwal-blekitny/"
+        },
+        {
+          "label": "Red Data Book of the Russian Federation: Northern blue whale (Balaenoptera musculus musculus)",
+          "url": "https://redbookrf.ru/severnyy-siniy-kit-balaenoptera-musculus-musculus/"
+        },
+        {
+          "label": "University of Latvia Tēzaurs: zilais valis (Balaenoptera musculus)",
+          "url": "https://tezaurs.lv/mwe:348599"
+        }
+      ],
+      "image": {
+        "caption": "An aerial view of a blue whale surfacing in the eastern Pacific Ocean.",
+        "credit": "Photo: National Oceanic and Atmospheric Administration Photo Library, via Wikimedia Commons, licence",
+        "licenseLabel": "Public domain",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

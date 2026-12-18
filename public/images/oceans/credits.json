@@ -328,5 +328,15 @@
     "license": "Public domain (NOAA).",
     "kind": "rendered-from-source",
     "note": "Diverging scale, red warmer and blue colder. The daily files for 15, 29 and 30 November were preliminary. No text in the image."
+  },
+  {
+    "file": "ocean-currents-ecco2.webp",
+    "title": "Global ocean currents at all depths, Perpetual Ocean 2 (ECCO-2 model, 2021-2023)",
+    "source": "NASA Scientific Visualization Studio, Perpetual Ocean 2: Equirectangular (SVS 5505), using output from the NASA/JPL and MIT ECCO-2 ocean circulation model",
+    "url": "https://svs.gsfc.nasa.gov/5505/",
+    "figure": "https://svs.gsfc.nasa.gov/vis/a000000/a005500/a005505/preview_1280x640.png",
+    "license": "Public domain (NASA)",
+    "kind": "hosted-original",
+    "note": "Equirectangular preview frame (1280 by 640 PNG) scaled to 1100 by 550 WebP. Surface currents above 600 m depth appear white; deeper currents below 600 m appear in darker shades of blue. No text in the bitmap."
   }
 ]
