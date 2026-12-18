@@ -15,6 +15,7 @@ export const oceanAtlasCoreSlugs = [
   'ocean-plastic',
   'phytoplankton',
   'el-nino',
+  'ocean-currents',
 ] as const;
 
 export const oceanAtlasSlugs = [
@@ -533,6 +534,44 @@ export const oceanAtlasMeta: OceanAtlasMeta[] = [
       cite(
         'Cai et al., Nature Climate Change (2014): Increasing frequency of extreme El Niño events due to greenhouse warming',
         'https://doi.org/10.1038/nclimate2100',
+      ),
+    ],
+  },
+  {
+    slug: 'ocean-currents',
+    preview: "ocean-currents-ecco2.webp",
+    sourceOrg: "NASA / NOC RAPID / IPCC / NOAA",
+    sourceLabel: "NASA SVS Perpetual Ocean 2 (ECCO-2, 2021-2023)",
+    sourceUrl: "https://svs.gsfc.nasa.gov/5505/",
+    usesCoastline: false,
+    sources: [
+      cite(
+        "NASA Scientific Visualization Studio (2024): Perpetual Ocean 2: Equirectangular (SVS 5505)",
+        "https://svs.gsfc.nasa.gov/5505/",
+      ),
+      cite(
+        "NASA/JPL and MIT: Estimating the Circulation and Climate of the Ocean (ECCO)",
+        "https://ecco-group.org/",
+      ),
+      cite(
+        "National Oceanography Centre (20 October 2026): Latest AMOC data continues to show a weakening trend",
+        "https://www.noc.ac.uk/news/latest-amoc-data-continues-show-weakening-trend",
+      ),
+      cite(
+        "RAPID 26°N array: Atlantic Meridional Overturning Circulation observations",
+        "https://rapid.ac.uk/rapid-26degn-array",
+      ),
+      cite(
+        "IPCC Sixth Assessment Report, Working Group I, Chapter 9: Ocean, Cryosphere and Sea Level Change",
+        "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-9",
+      ),
+      cite(
+        "Lozier et al., Science (2019): A sea change in our view of overturning in the subpolar North Atlantic (NERC Open Research Archive)",
+        "https://nora.nerc.ac.uk/id/eprint/522282/",
+      ),
+      cite(
+        "NOAA National Ocean Service: What is the Atlantic Meridional Overturning Circulation (AMOC)?",
+        "https://oceanservice.noaa.gov/facts/amoc.html",
       ),
     ],
   },

@@ -326,6 +326,47 @@ const en: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       }
     ]
   },
+  'ocean-currents': {
+    "title": "Ocean currents and overturning",
+    "meta": "NASA ECCO-2, RAPID 26°N array and IPCC AR6",
+    "blurb": "How wind-driven surface streams and deep density-driven overturning move heat, salt and nutrients around the planet. Twenty years of direct mooring observations across the Atlantic at 26°N show the overturning circulation weakening by about 0.7 sverdrups per decade.",
+    "what": "Ocean water moves continuously in two linked systems. Near the surface, prevailing winds and the rotation of the Earth drive fast boundary currents such as the Gulf Stream in the North Atlantic and the Kuroshio in the North Pacific, together with vast gyres and the Antarctic Circumpolar Current. Below them, slower currents running from the surface to the seafloor are driven by differences in temperature and salinity, a process called thermohaline circulation. In the North Atlantic, warm salty surface water flows north, loses heat to the atmosphere, becomes dense enough to sink and returns southwards at depth. This Atlantic Meridional Overturning Circulation carries about 1.2 petawatts of heat northwards, roughly a quarter of the combined poleward heat transport of the atmosphere and ocean.",
+    "why": "Global circulation shapes regional climates, coastal sea level and marine ecosystems. Heat carried northwards by the Atlantic overturning moderates winters in northwestern Europe, while multi-decadal swings in its strength are linked to Sahel rainfall, Atlantic hurricane activity and sea level along the eastern coast of the United States, connecting this card to the Ocean heat content, Sea ice extent and Sea level cards in this atlas. Deep overturning also ventilates the abyssal ocean with oxygen and returns nutrients to sunlit waters where phytoplankton grow, linking circulation to the Dissolved oxygen and Phytoplankton and ocean colour cards.",
+    "howToRead": "The map shows a frame from Perpetual Ocean 2, produced by the Scientific Visualization Studio of the National Aeronautics and Space Administration from the Estimating the Circulation and Climate of the Ocean model, version 2, covering 2021 to 2023. The model blends satellite measurements with buoys and other in-water observations. White filaments trace currents shallower than 600 m, where bright ribbons mark the Gulf Stream off eastern North America, the Kuroshio off Japan, spinning eddies shedding off southern Africa and the continuous ring of currents around Antarctica. Darker blue bands show deeper flows below 600 m.",
+    "limits": "Direct continuous measurements of full-depth overturning are still young. The longest mooring array, across 26°N in the Atlantic, began in April 2004, and its October 2026 update reports a weakening trend of 0.7 plus or minus 0.6 sverdrups per decade over twenty years. Scientists at the National Oceanography Centre note that observations must continue at least to 2034 to separate human-driven decline from natural multi-decadal variability. In the subpolar North Atlantic, the Overturning in the Subpolar North Atlantic Program showed that most overturning happens in the eastern basins rather than the Labrador Sea. The Intergovernmental Panel on Climate Change assesses that the Atlantic overturning is very likely to weaken over the 21st century, with medium confidence that it will not collapse abruptly before 2100.",
+    "caption": "Global ocean currents at all depths from the NASA/JPL and MIT ECCO-2 model (2021 to 2023); shallower currents above 600 m are white and deeper currents below 600 m are darker blue.",
+    "credit": "Visualisation: NASA Scientific Visualization Studio (SVS 5505, Perpetual Ocean 2: Equirectangular), Public domain",
+    "sources": [
+      {
+        "label": "NASA Scientific Visualization Studio (2024): Perpetual Ocean 2: Equirectangular (SVS 5505)",
+        "url": "https://svs.gsfc.nasa.gov/5505/"
+      },
+      {
+        "label": "NASA/JPL and MIT: Estimating the Circulation and Climate of the Ocean (ECCO)",
+        "url": "https://ecco-group.org/"
+      },
+      {
+        "label": "National Oceanography Centre (20 October 2026): Latest AMOC data continues to show a weakening trend",
+        "url": "https://www.noc.ac.uk/news/latest-amoc-data-continues-show-weakening-trend"
+      },
+      {
+        "label": "RAPID 26°N array: Atlantic Meridional Overturning Circulation observations",
+        "url": "https://rapid.ac.uk/rapid-26degn-array"
+      },
+      {
+        "label": "IPCC Sixth Assessment Report, Working Group I, Chapter 9: Ocean, Cryosphere and Sea Level Change",
+        "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-9"
+      },
+      {
+        "label": "Lozier et al., Science (2019): A sea change in our view of overturning in the subpolar North Atlantic (NERC Open Research Archive)",
+        "url": "https://nora.nerc.ac.uk/id/eprint/522282/"
+      },
+      {
+        "label": "NOAA National Ocean Service: What is the Atlantic Meridional Overturning Circulation (AMOC)?",
+        "url": "https://oceanservice.noaa.gov/facts/amoc.html"
+      }
+    ]
+  },
   ...oceanBlueCopy.en,
 };
 
@@ -586,6 +627,47 @@ const ru: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       {
         "label": "Cai и соавторы, Nature Climate Change (2014): учащение экстремальных Эль-Ниньо из-за парникового потепления",
         "url": "https://doi.org/10.1038/nclimate2100"
+      }
+    ]
+  },
+  'ocean-currents': {
+    "title": "Океанические течения и меридиональная циркуляция",
+    "meta": "Модель ECCO-2, наблюдения на 26° с. ш. и доклад МГЭИК",
+    "blurb": "Как ветровые поверхностные течения и глубинная плотностная циркуляция переносят тепло, соль и питательные вещества по всей планете. Двадцать лет прямых измерений через Атлантику на 26° северной широты показывают ослабление меридиональной циркуляции примерно на 0,7 свердрупа за десятилетие.",
+    "what": "Воды океана непрерывно движутся в двух связанных системах. У поверхности господствующие ветры и вращение Земли создают быстрые пограничные течения, такие как Гольфстрим в Северной Атлантике и Куросио в северной части Тихого океана, а также гигантские круговороты и Антарктическое циркумполярное течение. Глубже, от поверхности до дна, действуют более медленные течения, вызванные различиями температуры и солёности, так называемая термохалинная циркуляция. В Северной Атлантике тёплая солёная поверхностная вода течёт на север, отдаёт тепло атмосфере, становится достаточно плотной, чтобы опуститься вниз, и возвращается на юг на глубине. Эта Атлантическая меридиональная опрокидывающая циркуляция переносит на север около 1,2 петаватта тепла, примерно четверть всего переноса тепла к полюсам в системе атмосферы и океана.",
+    "why": "Глобальная циркуляция формирует региональный климат, прибрежный уровень моря и морские экосистемы. Тепло, переносимое на север атлантической циркуляцией, смягчает зимы в северо-западной Европе, а её многодесятилетние колебания связаны с осадками в Сахеле, активностью атлантических ураганов и уровнем моря у восточного побережья Соединённых Штатов, что связывает эту карточку с карточками «Теплосодержание океана», «Площадь морского льда» и «Уровень моря» в этом атласе. Глубинное перемешивание также насыщает глубинные воды кислородом и возвращает питательные вещества в освещённый слой, где растёт фитопланктон, связывая течения с карточками «Растворённый кислород» и «Фитопланктон и цвет океана».",
+    "howToRead": "На карте показан кадр визуализации «Вечный океан 2», созданной Научной студией визуализации Национального управления по аэронавтике и исследованию космического пространства США по модели оценки циркуляции и климата океана версии 2 за 2021 до 2023 год. Модель объединяет спутниковые измерения с данными буёв и судовых наблюдений. Белые нити показывают течения выше глубины 600 м: яркими лентами выделяются Гольфстрим у восточного побережья Северной Америки, Куросио у Японии, вихри у юга Африки и сплошное кольцо течений вокруг Антарктиды. Более тёмные синие полосы отражают глубинные потоки ниже 600 м.",
+    "limits": "Прямые непрерывные измерения циркуляции на всю глубину океана ещё молоды. Самый длинный ряд буйковых станций вдоль 26° северной широты в Атлантике ведётся с апреля 2004 года, и его обновление от октября 2026 года фиксирует тренд ослабления на 0,7 плюс-минус 0,6 свердрупа за десятилетие за двадцать лет. Исследователи Национального океанографического центра Великобритании подчёркивают, что наблюдения нужно продолжать как минимум до 2034 года, чтобы отделить антропогенное ослабление от естественных многодесятилетних колебаний. В субполярной Северной Атлантике программа прямых измерений показала, что основная часть опускания вод происходит в восточных бассейнах, а не в море Лабрадор. Межправительственная группа экспертов по изменению климата оценивает, что атлантическая циркуляция с очень высокой вероятностью ослабнет в XXI веке, при средней уверенности в том, что резкого обрушения до 2100 года не произойдёт.",
+    "caption": "Мировые океанические течения на всех глубинах по модели циркуляции и климата океана за 2021 до 2023 год; течения выше 600 м показаны белым, более глубокие ниже 600 м тёмно-синим.",
+    "credit": "Визуализация: Научная студия визуализации Национального управления по аэронавтике и исследованию космического пространства США, общественное достояние",
+    "sources": [
+      {
+        "label": "Научная студия визуализации Национального управления по аэронавтике и исследованию космического пространства США (2024): «Вечный океан 2», равнопромежуточная проекция",
+        "url": "https://svs.gsfc.nasa.gov/5505/"
+      },
+      {
+        "label": "Лаборатория реактивного движения и Массачусетский технологический институт: оценка циркуляции и климата океана",
+        "url": "https://ecco-group.org/"
+      },
+      {
+        "label": "Национальный океанографический центр Великобритании (20 октября 2026 года): новые данные по атлантической циркуляции продолжают показывать тренд ослабления",
+        "url": "https://www.noc.ac.uk/news/latest-amoc-data-continues-show-weakening-trend"
+      },
+      {
+        "label": "Наблюдательный разрез на 26° северной широты: измерения Атлантической меридиональной опрокидывающей циркуляции",
+        "url": "https://rapid.ac.uk/rapid-26degn-array"
+      },
+      {
+        "label": "Шестой оценочный доклад Межправительственной группы экспертов по изменению климата, рабочая группа I, глава 9: океан, криосфера и изменение уровня моря",
+        "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-9"
+      },
+      {
+        "label": "Lozier и соавторы, Science (2019): пересмотр представлений о меридиональной циркуляции в субполярной Северной Атлантике",
+        "url": "https://nora.nerc.ac.uk/id/eprint/522282/"
+      },
+      {
+        "label": "Национальная океаническая служба США: что такое Атлантическая меридиональная опрокидывающая циркуляция?",
+        "url": "https://oceanservice.noaa.gov/facts/amoc.html"
       }
     ]
   },
@@ -851,6 +933,47 @@ const pl: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       }
     ]
   },
+  'ocean-currents': {
+    "title": "Prądy oceaniczne i cyrkulacja południkowa",
+    "meta": "Model ECCO-2, przekrój na 26° N i szósty raport IPCC",
+    "blurb": "Jak wiatrowe prądy powierzchniowe i głęboka cyrkulacja gęstościowa przenoszą ciepło, sól i substancje odżywcze wokół Ziemi. Dwadzieścia lat bezpośrednich pomiarów w poprzek Atlantyku na 26° szerokości północnej wskazuje na słabnięcie cyrkulacji o około 0,7 swerdrupa na dekadę.",
+    "what": "Wody oceanów poruszają się nieustannie w dwóch powiązanych układach. Przy powierzchni przeważające wiatry i ruch obrotowy Ziemi napędzają szybkie prądy brzegowe, takie jak Prąd Zatokowy na północnym Atlantyku i Prąd Kuro Siwo na północnym Pacyfiku, a także wielkie wiry oceaniczne i Antarktyczny Prąd Okołobiegunowy. Głębiej, od powierzchni aż po dno, działają wolniejsze prądy wywołane różnicami temperatury i zasolenia, nazywane cyrkulacją termohalinową. Na północnym Atlantyku ciepła, słona woda powierzchniowa płynie na północ, oddaje ciepło atmosferze, staje się na tyle gęsta, że opada w głąb i wraca na południe na dużych głębokościach. Ta Atlantycka Południkowa Cyrkulacja Wymienna przenosi na północ około 1,2 petawata ciepła, czyli mniej więcej jedną czwartą całego transportu ciepła ku biegunom w atmosferze i oceanach.",
+    "why": "Globalna cyrkulacja kształtuje klimat regionów, poziom morza przy wybrzeżach i ekosystemy morskie. Ciepło przenoszone na północ przez cyrkulację atlantycką łagodzi zimy w północno-zachodniej Europie, a jej wielodekadowe wahania wiążą się z opadami w Sahelu, aktywnością huraganów na Atlantyku i poziomem morza u wschodnich wybrzeży Stanów Zjednoczonych, co łączy tę kartę z kartami «Zawartość ciepła w oceanie», «Zasięg lodu morskiego» i «Poziom morza» w tym atlasie. Głębokie mieszanie dostarcza także tlen do głębin i przywraca substancje odżywcze do wód oświetlonych, gdzie rośnie fitoplankton, łącząc prądy z kartami «Tlen rozpuszczony» oraz «Fitoplankton i barwa oceanu».",
+    "howToRead": "Mapa przedstawia kadr z wizualizacji «Wieczny ocean 2», przygotowanej przez Naukowe Studio Wizualizacji Narodowej Agencji Aeronautyki i Przestrzeni Kosmicznej Stanów Zjednoczonych na podstawie modelu oceny cyrkulacji i klimatu oceanu w wersji 2 za lata 2021 do 2023. Model łączy pomiary satelitarne z danymi z boi i pomiarów bezpośrednich w wodzie. Białe pasma oznaczają prądy płytsze niż 600 m: jasne wstęgi uwydatniają Prąd Zatokowy u wschodnich wybrzeży Ameryki Północnej, Prąd Kuro Siwo u wybrzeży Japonii, wiry odrywające się na południe od Afryki oraz ciągły pierścień prądów wokół Antarktydy. Ciemnoniebieskie pasma pokazują głębsze przepływy poniżej 600 m.",
+    "limits": "Bezpośrednie, ciągłe pomiary cyrkulacji w całej głębokości oceanu są wciąż stosunkowo krótkie. Najdłuższa linia boi zakotwiczonych wzdłuż 26° szerokości północnej na Atlantyku działa od kwietnia 2004 roku, a jej aktualizacja z października 2026 roku wykazuje trend słabnięcia o 0,7 plus minus 0,6 swerdrupa na dekadę w ciągu dwudziestu lat. Badacze Narodowego Centrum Oceanograficznego Wielkiej Brytanii podkreślają, że obserwacje trzeba prowadzić co najmniej do 2034 roku, aby odróżnić spadek spowodowany przez człowieka od naturalnej zmienności wielodekadowej. W subpolarnym północnym Atlantyku program pomiarów bezpośrednich wykazał, że większość opadania wód zachodzi we wschodnich basenach, a nie w Morzu Labradorskim. Międzyrządowy Zespół do spraw Zmian Klimatu ocenia, że cyrkulacja atlantycka bardzo prawdopodobnie osłabnie w XXI wieku, przy średniej pewności, że nie załamie się gwałtownie przed 2100 rokiem.",
+    "caption": "Globalne prądy oceaniczne na wszystkich głębokościach według modelu cyrkulacji i klimatu oceanu za lata 2021 do 2023; prądy powyżej 600 m są białe, a głębsze poniżej 600 m ciemnoniebieskie.",
+    "credit": "Wizualizacja: Naukowe Studio Wizualizacji Narodowej Agencji Aeronautyki i Przestrzeni Kosmicznej Stanów Zjednoczonych, domena publiczna",
+    "sources": [
+      {
+        "label": "Naukowe Studio Wizualizacji Narodowej Agencji Aeronautyki i Przestrzeni Kosmicznej Stanów Zjednoczonych (2024): Wieczny ocean 2, odwzorowanie równoodległościowe",
+        "url": "https://svs.gsfc.nasa.gov/5505/"
+      },
+      {
+        "label": "Laboratorium Napędu Odrzutowego i Instytut Technologiczny w Massachusetts: ocena cyrkulacji i klimatu oceanu",
+        "url": "https://ecco-group.org/"
+      },
+      {
+        "label": "Narodowe Centrum Oceanograficzne Wielkiej Brytanii (20 października 2026 roku): najnowsze dane o cyrkulacji atlantyckiej nadal pokazują trend słabnięcia",
+        "url": "https://www.noc.ac.uk/news/latest-amoc-data-continues-show-weakening-trend"
+      },
+      {
+        "label": "Przekrój pomiarowy na 26° szerokości północnej: obserwacje Atlantyckiej Południkowej Cyrkulacji Wymiennej",
+        "url": "https://rapid.ac.uk/rapid-26degn-array"
+      },
+      {
+        "label": "Szósty raport oceniający Międzyrządowego Zespołu do spraw Zmian Klimatu, grupa robocza I, rozdział 9: ocean, kriosfera i zmiana poziomu morza",
+        "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-9"
+      },
+      {
+        "label": "Lozier i współautorzy, Science (2019): nowe spojrzenie na cyrkulację południkową w subpolarnym północnym Atlantyku",
+        "url": "https://nora.nerc.ac.uk/id/eprint/522282/"
+      },
+      {
+        "label": "Narodowa Służba Oceaniczna Stanów Zjednoczonych: czym jest Atlantycka Południkowa Cyrkulacja Wymienna?",
+        "url": "https://oceanservice.noaa.gov/facts/amoc.html"
+      }
+    ]
+  },
   ...oceanBlueCopy.pl,
 };
 
@@ -1111,6 +1234,47 @@ const lv: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       {
         "label": "Cai un līdzautori, Nature Climate Change (2014): ekstrēmu El Ninjo notikumu biežuma pieaugums siltumnīcefekta sasilšanas dēļ",
         "url": "https://doi.org/10.1038/nclimate2100"
+      }
+    ]
+  },
+  'ocean-currents': {
+    "title": "Okeāna straumes un meridiānā cirkulācija",
+    "meta": "ECCO-2 modelis, 26° Z mērījumi un klimata ziņojums",
+    "blurb": "Kā vēja virzītās virsmas straumes un dziļūdens blīvuma cirkulācija pārnēsā siltumu, sāli un barības vielas ap Zemi. Divdesmit gadu tiešie mērījumi pāri Atlantijas okeānam pie 26° ziemeļu platuma rāda cirkulācijas vājināšanos par aptuveni 0,7 sverdrupiem desmitgadē.",
+    "what": "Okeāna ūdens nepārtraukti pārvietojas divās savstarpēji saistītās sistēmās. Pie virsmas valdošie vēji un Zemes griešanās virza ātras piekrastes straumes, piemēram, Golfa straumi Ziemeļatlantijā un Kurosio straumi Klusā okeāna ziemeļdaļā, kā arī milzīgus virpuļus un Antarktīdas cirkumpolāro straumi. Dziļāk, no virsmas līdz dibenam, lēnākas straumes izraisa temperatūras un sāļuma atšķirības, ko sauc par termohalīno cirkulāciju. Ziemeļatlantijā silts, sāļš virsmas ūdens plūst uz ziemeļiem, atdod siltumu atmosfērai, kļūst pietiekami blīvs, lai nogrimtu, un dziļumā atgriežas uz dienvidiem. Šī Atlantijas meridiānā apmaiņas cirkulācija uz ziemeļiem pārnes aptuveni 1,2 petavatus siltuma, kas ir apmēram ceturtā daļa no kopējās atmosfēras un okeāna siltuma pārneses polu virzienā.",
+    "why": "Globālā cirkulācija veido reģionu klimatu, piekrastes jūras līmeni un jūras ekosistēmas. Siltums, ko uz ziemeļiem pārnes Atlantijas cirkulācija, mīkstina ziemas Ziemeļrietumeiropā, bet tās vairāku desmitgažu svārstības ir saistītas ar nokrišņiem Sāhelā, Atlantijas viesuļvētru aktivitāti un jūras līmeni pie Amerikas Savienoto Valstu austrumu krasta, saistot šo kartīti ar šī atlanta kartītēm «Okeāna siltuma saturs», «Jūras ledus platība» un «Jūras līmenis». Dziļā apmaiņa arī piegādā skābekli dziļūdenim un atgriež barības vielas apgaismotajā slānī, kur aug fitoplanktons, saistot straumes ar kartītēm «Izšķīdušais skābeklis» un «Fitoplanktons un okeāna krāsa».",
+    "howToRead": "Kartē redzams kadrs no vizualizācijas «Mūžīgais okeāns 2», ko izveidojusi Amerikas Savienoto Valstu Nacionālās aeronautikas un kosmosa pārvaldes Zinātniskās vizualizācijas studija pēc okeāna cirkulācijas un klimata novērtēšanas modeļa otrās versijas datiem par 2021. līdz 2023. gadu. Modelis apvieno satelītu mērījumus ar boju un citiem tiešajiem ūdens novērojumiem. Baltās šķiedras rāda straumes seklāk par 600 m: spilgtas lentes iezīmē Golfa straumi pie Ziemeļamerikas austrumu krasta, Kurosio pie Japānas, virpuļus uz dienvidiem no Āfrikas un nepārtrauktu straumju gredzenu ap Antarktīdu. Tumšāk zilas joslas attēlo dziļākās plūsmas zem 600 m.",
+    "limits": "Tiešie nepārtrauktie cirkulācijas mērījumi visā okeāna dziļumā joprojām ir salīdzinoši jauni. Garākā noenkuroto boju līnija pāri Atlantijas okeānam pie 26° ziemeļu platuma darbojas kopš 2004. gada aprīļa, un tās 2026. gada oktobra atjauninājums rāda vājināšanās tendenci par 0,7 plus mīnus 0,6 sverdrupiem desmitgadē divdesmit gadu laikā. Lielbritānijas Nacionālā okeanogrāfijas centra zinātnieki norāda, ka novērojumi jāturpina vismaz līdz 2034. gadam, lai atdalītu cilvēka izraisītu pavājināšanos no dabiskām vairāku desmitgažu svārstībām. Subpolārajā Ziemeļatlantijā tiešo mērījumu programma parādīja, ka lielākā daļa ūdens nogrimšanas notiek austrumu baseinos, nevis Labradoras jūrā. Starpvaldību klimata pārmaiņu padome vērtē, ka Atlantijas cirkulācija 21. gadsimtā ļoti ticami pavājināsies, ar vidēju pārliecību, ka tā pēkšņi nesabruks pirms 2100. gada.",
+    "caption": "Pasaules okeāna straumes visos dziļumos pēc okeāna cirkulācijas un klimata modeļa par 2021. līdz 2023. gadu; straumes virs 600 m ir baltas, bet dziļākās zem 600 m tumši zilas.",
+    "credit": "Vizualizācija: Amerikas Savienoto Valstu Nacionālās aeronautikas un kosmosa pārvaldes Zinātniskās vizualizācijas studija, publiskais domēns",
+    "sources": [
+      {
+        "label": "Amerikas Savienoto Valstu Nacionālās aeronautikas un kosmosa pārvaldes Zinātniskās vizualizācijas studija (2024): Mūžīgais okeāns 2, taisnleņķa projekcija",
+        "url": "https://svs.gsfc.nasa.gov/5505/"
+      },
+      {
+        "label": "Reaktīvās kustības laboratorija un Masačūsetsas Tehnoloģiju institūts: okeāna cirkulācijas un klimata novērtēšana",
+        "url": "https://ecco-group.org/"
+      },
+      {
+        "label": "Lielbritānijas Nacionālais okeanogrāfijas centrs (2026. gada 20. oktobris): jaunākie Atlantijas cirkulācijas dati turpina rādīt vājināšanās tendenci",
+        "url": "https://www.noc.ac.uk/news/latest-amoc-data-continues-show-weakening-trend"
+      },
+      {
+        "label": "26° ziemeļu platuma mērījumu līnija: Atlantijas meridiānās apmaiņas cirkulācijas novērojumi",
+        "url": "https://rapid.ac.uk/rapid-26degn-array"
+      },
+      {
+        "label": "Starpvaldību klimata pārmaiņu padomes Sestais novērtējuma ziņojums, I darba grupa, 9. nodaļa: okeāns, kriosfēra un jūras līmeņa izmaiņas",
+        "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-9"
+      },
+      {
+        "label": "Lozier un līdzautori, Science (2019): jauns skatījums uz meridiāno cirkulāciju subpolārajā Ziemeļatlantijā",
+        "url": "https://nora.nerc.ac.uk/id/eprint/522282/"
+      },
+      {
+        "label": "Amerikas Savienoto Valstu Nacionālais okeāna dienests: kas ir Atlantijas meridiānā apmaiņas cirkulācija?",
+        "url": "https://oceanservice.noaa.gov/facts/amoc.html"
       }
     ]
   },

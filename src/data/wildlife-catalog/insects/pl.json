@@ -239,6 +239,41 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 3.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "green-snaketail": {
+      "commonName": "Trzepla zielona",
+      "nameSource": "https://siedliska.gios.gov.pl/monitoring-zwierzat?view=article&id=334",
+      "hook": "Jaskrawozielona ważka czystych europejskich rzek o piaszczystym dnie, niegdyś uznawana za zagrożoną, która odbudowała się wraz z poprawą jakości wód.",
+      "imageAlt": "Jaskrawozielona ważka z czarno-żółtym odwłokiem siedząca na gałązce nad nasłonecznionym piaszczystym dnem rzeki",
+      "what": "Trzepla zielona (Ophiogomphus cecilia) to średniej wielkości ważka z rodziny gadziogłówkowatych o długości ciała od 50 do 60 mm i rozpiętości skrzydeł od 60 do 75 mm. Głowa, tułów i pierwsze segmenty odwłoka są intensywnie zielone z wąskimi czarnymi elementami, pozostałe segmenty odwłoka są czarne z żółtymi plamami, a oczy są szeroko rozstawione. Międzynarodowa Unia Ochrony Przyrody zalicza ją globalnie do gatunków najmniejszej troski.",
+      "range": "Gatunek ma zasięg palearktyczny, rozciągający się od Francji przez Europę Środkową i Wschodnią, w tym Łotwę, Litwę, Estonię i Polskę, aż po zachodnią i środkową Syberię nad jeziorem Bajkał. Najliczniejsze populacje występują w Europie Środkowej i Wschodniej, na zachodniej Syberii jest rzadsza, a we Francji ogranicza się głównie do dorzeczy Loary i Vienne oraz północno-wschodniego krańca kraju.",
+      "story": "Trzepla zielona zasiedla czyste, niezanieczyszczone rzeki i strumienie, przeważnie o piaszczystym dnie. Osobniki dorosłe pojawiają się latem i polują na owady wzdłuż nasłonecznionych brzegów, podczas gdy wodne larwy zagrzebują się w czystym piasku i żwirze na dnie rzeki. Ponieważ gatunek wymaga naturalnej struktury koryta i czystej płynącej wody, jego obecność jest wiarygodnym wskaźnikiem zdrowych rzek nizinnych.",
+      "when": "Gatunek najmniejszej troski w globalnej ocenie z 2020 roku przy ogólnie stabilnym trendzie liczebności. Wcześniejsze oceny globalne z lat 1986 do 1994 klasyfikowały ją jako gatunek zagrożony, w 1996 roku jako gatunek niższego ryzyka, a od 2009 roku jako gatunek najmniejszej troski. Populacje środkowoeuropejskie malały w latach osiemdziesiątych ubiegłego wieku, ale od połowy lat dziewięćdziesiątych rosną dzięki poprawie jakości wód i gospodarki rzecznej.",
+      "humanRole": "W przeszłości głównymi zagrożeniami były regulacja rzek, zmiana przepływu i zanieczyszczenie wód; w przyszłości zagrażać mogą zanieczyszczenia, wydobycie osadów dennych oraz pobór wody. Gatunek figuruje w Załączniku II Konwencji berneńskiej oraz w Dyrektywie siedliskowej Unii Europejskiej. Na Łotwie jest gatunkiem ściśle chronionym na mocy rozporządzenia Rady Ministrów nr 396, a w Polsce podlega ochronie i monitoringowi na 76 stanowiskach sieci Natura 2000.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: trzepla zielona, Czerwona lista gatunków zagrożonych (2020)",
+          "url": "https://www.iucnredlist.org/species/15364/140552175"
+        },
+        {
+          "label": "Główny Inspektorat Ochrony Środowiska: trzepla zielona, monitoring sieci Natura 2000",
+          "url": "https://siedliska.gios.gov.pl/monitoring-zwierzat?view=article&id=334"
+        },
+        {
+          "label": "Rozporządzenie Rady Ministrów Łotwy nr 396: wykaz gatunków objętych ochroną ścisłą i ochroną ograniczoną",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Czerwona księga obwodu pskowskiego: trzepla zielona",
+          "url": "https://pskoviana.ru/redbook/redkie-nasekomye-pskovskoj-oblasti/4487-dedka-rogatyj"
+        }
+      ],
+      "image": {
+        "caption": "Samiec trzepli zielonej nad rzeką Muldą w Eilenburgu w Saksonii w Niemczech.",
+        "credit": "Zdjęcie: Andreas Eichler, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

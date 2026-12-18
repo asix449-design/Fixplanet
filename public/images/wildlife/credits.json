@@ -1250,5 +1250,26 @@
     "artist": "Kudaibergen Amirekul / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Syrrhaptes_paradoxus_332693418.jpg"
+  },
+  {
+    "slug": "green-snaketail",
+    "file": "green-snaketail.webp",
+    "artist": "Andreas Eichler / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015.07.07.-01-Mulde_Eilenburg--Gruene_Flussjungfer-Maennchen.jpg"
+  },
+  {
+    "slug": "caracal",
+    "file": "caracal.webp",
+    "artist": "Leo za1 / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caracal_Caracal-001.jpg"
+  },
+  {
+    "slug": "blue-whale",
+    "file": "blue-whale.webp",
+    "artist": "NOAA Photo Library / Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg"
   }
 ]

@@ -1052,6 +1052,45 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "blue-whale": {
+      "commonName": "Zilais valis",
+      "nameSource": "https://tezaurs.lv/mwe:348599",
+      "hook": "Lielākais dzīvnieks, kāds jebkad dzīvojis uz Zemes: rūpnieciskā vaļu medniecība tā skaitu samazināja no aptuveni 140 000 pieaugušu īpatņu 1926. gadā līdz lēstiem 5000 līdz 15 000 mūsdienās.",
+      "imageAlt": "Skats no gaisa uz zilo vali, kas peld tieši zem tumšās okeāna virsmas ar izelpas migliņu",
+      "what": "Zilais valis (Balaenoptera musculus) ir plātņvalis un lielākais dzīvnieks, kāds jebkad dzīvojis uz Zemes. Lielākā daļa pieaugušo īpatņu sasniedz 24 līdz 27 m garumu un sver aptuveni 120 līdz 130 tonnas, bet lielākais izmērītais īpatnis bija 33,4 m garš un svēra ap 190 tonnām. Dzīves ilgumu lēš uz 80 līdz 90 gadiem. Starptautiskā dabas aizsardzības savienība pasaules mērogā to iekļāvusi stipri apdraudēto sugu kategorijā.",
+      "range": "Tā ir kosmopolītiska jūras suga, kas sastopama visos lielākajos okeānos, izņemot Ziemeļu Ledus okeānu, lai gan tā nav sastopama dažās noslēgtās vai malējās jūrās, piemēram, Vidusjūrā, Ohotskas un Beringa jūrā. Pašlaik atzīst piecas pasugas, kas apdzīvo Ziemeļatlantiju, Klusā okeāna ziemeļdaļu, Indijas okeānu un Dienvidu puslodi.",
+      "story": "Zilie vaļi barojas gandrīz vienīgi ar kriliem, uzņemot milzīgus jūras ūdens tilpumus un izkāšot sīkos vēžveidīgos caur vaļu bārdas plātnēm. Tie barojas gan pie virsmas, gan līdz 300 m dziļumā, un lielākie īpatņi dienā spēj apēst aptuveni 5 līdz 6 tonnas krilu. To zemfrekvences saucieni izplatās lielos attālumos un kļuvuši par būtisku rīku sezonālo migrāciju izsekošanai.",
+      "when": "Stipri apdraudēta suga 2018. gada globālajā novērtējumā ar pieaugošu globālās populācijas tendenci. Triju paaudžu laikā no 1926. līdz 2018. gadam, pieņemot 31 gada paaudzes garumu, pieaugušo īpatņu skaits pasaulē saruka no aptuveni 140 000 līdz lēstiem 5000 līdz 15 000. Līdz komerciālo medību beigām pagājušā gadsimta sešdesmitajos un septiņdesmitajos gados gan Antarktikas, gan Ziemeļatlantijas populācijas bija samazinātas līdz dažiem simtiem īpatņu, un kopš tā laika tās lēnām atkopjas.",
+      "humanRole": "Skaita sabrukumu izraisīja rūpnieciskā vaļu medniecība ar harpūnu lielgabaliem, kas sākās Ziemeļatlantijā 1868. gadā. Starptautiskā vaļu medību komisija aizliedza komerciālās zilo vaļu medības 1966. gadā, lai gan nelegālās padomju flotes medības turpinājās līdz 1972. gadam, bet kopš 1978. gada par apzinātu nomedīšanu nav ziņots. Suga ir iekļauta Konvencijas par starptautisko tirdzniecību ar apdraudētajām savvaļas dzīvnieku un augu sugām un Migrējošo savvaļas dzīvnieku sugu aizsardzības konvencijas I pielikumā. Mūsdienās galvenie draudi ir sadursmes ar kuģiem, sapīšanās zvejas rīkos un zemūdens troksnis.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: zilais valis, Apdraudēto sugu Sarkanais saraksts (2018)",
+          "url": "https://www.iucnredlist.org/species/2477/156923585"
+        },
+        {
+          "label": "Amerikas Savienoto Valstu Nacionālās okeānu un atmosfēras pārvaldes Zivsaimniecības dienests: zilais valis",
+          "url": "https://www.fisheries.noaa.gov/species/blue-whale"
+        },
+        {
+          "label": "Vroclavas Universitātes Dabas muzejs: zilais valis",
+          "url": "https://muzeum-przyrodnicze.uwr.edu.pl/dla-zwiedzajacych/ciekawe-eksponaty/pletwal-blekitny/"
+        },
+        {
+          "label": "Krievijas Federācijas Sarkanā grāmata: ziemeļu zilais valis",
+          "url": "https://redbookrf.ru/severnyy-siniy-kit-balaenoptera-musculus-musculus/"
+        },
+        {
+          "label": "Latvijas Universitātes Tēzaurs: zilais valis",
+          "url": "https://tezaurs.lv/mwe:348599"
+        }
+      ],
+      "image": {
+        "caption": "Skats no gaisa uz zilo vali, kas uznirst Klusā okeāna austrumu daļā.",
+        "credit": "Foto: Amerikas Savienoto Valstu Nacionālās okeānu un atmosfēras pārvaldes fototēka, caur Vikikrātuvi, licence",
+        "licenseLabel": "publiskais domēns",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

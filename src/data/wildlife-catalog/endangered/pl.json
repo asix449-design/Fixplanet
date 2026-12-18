@@ -1055,6 +1055,45 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "blue-whale": {
+      "commonName": "Płetwal błękitny",
+      "nameSource": "https://muzeum-przyrodnicze.uwr.edu.pl/dla-zwiedzajacych/ciekawe-eksponaty/pletwal-blekitny/",
+      "hook": "Największe zwierzę, jakie kiedykolwiek żyło na Ziemi, zdziesiątkowane przez przemysłowe wielorybnictwo z około 140 000 dorosłych osobników w 1926 roku do szacowanych 5000 do 15 000 dzisiaj.",
+      "imageAlt": "Widok z powietrza na płetwala błękitnego płynącego tuż pod ciemną powierzchnią oceanu z mgiełką wydechu",
+      "what": "Płetwal błękitny (Balaenoptera musculus) to fiszbinowiec i największe zwierzę, jakie kiedykolwiek żyło na Ziemi. Większość dorosłych osobników osiąga długość od 24 do 27 m i masę około 120 do 130 ton, a największy zmierzony osobnik miał 33,4 m długości i ważył około 190 ton. Długość życia szacuje się na 80 do 90 lat. Międzynarodowa Unia Ochrony Przyrody zalicza go globalnie do gatunków zagrożonych.",
+      "range": "Jest to kosmopolityczny gatunek morski, występujący we wszystkich oceanach z wyjątkiem Oceanu Arktycznego, choć nie zasiedla niektórych mórz zamkniętych i przybrzeżnych, takich jak Morze Śródziemne, Ochockie i Beringa. Obecnie wyróżnia się pięć podgatunków, żyjących na północnym Atlantyku, północnym Pacyfiku, Oceanie Indyjskim i półkuli południowej.",
+      "story": "Płetwale błękitne żywią się prawie wyłącznie krylem, nabierając ogromne ilości wody morskiej i odcedzając drobne skorupiaki przez płyty fiszbinowe. Żerują zarówno przy powierzchni, jak i na głębokości do 300 m, a największe osobniki mogą zjadać około 5 do 6 ton kryla dziennie. Ich niskoczęstotliwościowe dźwięki niosą się na duże odległości i stały się ważnym narzędziem śledzenia sezonowych wędrówek.",
+      "when": "Gatunek zagrożony w globalnej ocenie z 2018 roku przy rosnącym globalnym trendzie liczebności. W okresie trzech pokoleń od 1926 do 2018 roku, przy długości pokolenia 31 lat, światowa liczba dojrzałych osobników spadła z około 140 000 do szacowanych 5000 do 15 000. Do zakończenia połowów komercyjnych w latach sześćdziesiątych i siedemdziesiątych ubiegłego wieku populacje antarktyczna i północnoatlantycka zostały zredukowane do kilkuset osobników i od tego czasu powoli się odbudowują.",
+      "humanRole": "Załamanie liczebności wywołało przemysłowe wielorybnictwo z użyciem dział harpunniczych, zapoczątkowane na północnym Atlantyku w 1868 roku. Międzynarodowa Komisja Wielorybnicza objęła płetwala błękitnego zakazem połowów komercyjnych w 1966 roku, choć nielegalne połowy radzieckie trwały do 1972 roku, a od 1978 roku nie odnotowano celowych odłowów. Gatunek znajduje się w Załączniku I Konwencji o międzynarodowym handlu dzikimi zwierzętami i roślinami gatunków zagrożonych wyginięciem oraz Konwencji o ochronie wędrownych gatunków dzikich zwierząt. Dziś głównymi zagrożeniami są zderzenia ze statkami, zaplątywanie się w sieci rybackie i hałas podwodny.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: płetwal błękitny, Czerwona lista gatunków zagrożonych (2018)",
+          "url": "https://www.iucnredlist.org/species/2477/156923585"
+        },
+        {
+          "label": "Służba Rybołówstwa Narodowej Administracji Oceanicznej i Atmosferycznej Stanów Zjednoczonych: płetwal błękitny",
+          "url": "https://www.fisheries.noaa.gov/species/blue-whale"
+        },
+        {
+          "label": "Muzeum Przyrodnicze Uniwersytetu Wrocławskiego: płetwal błękitny",
+          "url": "https://muzeum-przyrodnicze.uwr.edu.pl/dla-zwiedzajacych/ciekawe-eksponaty/pletwal-blekitny/"
+        },
+        {
+          "label": "Czerwona księga Federacji Rosyjskiej: północny płetwal błękitny",
+          "url": "https://redbookrf.ru/severnyy-siniy-kit-balaenoptera-musculus-musculus/"
+        },
+        {
+          "label": "Słownik Uniwersytetu Łotewskiego Tēzaurs: płetwal błękitny",
+          "url": "https://tezaurs.lv/mwe:348599"
+        }
+      ],
+      "image": {
+        "caption": "Widok z powietrza na płetwala błękitnego wynurzającego się we wschodniej części Oceanu Spokojnego.",
+        "credit": "Zdjęcie: biblioteka fotograficzna Narodowej Administracji Oceanicznej i Atmosferycznej Stanów Zjednoczonych, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Domena publiczna",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

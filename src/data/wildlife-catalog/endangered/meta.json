@@ -4077,6 +4077,114 @@
         "added": "2026-12-17",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "blue-whale",
+      "scientificName": "Balaenoptera musculus",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "endangered",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Artiodactyla",
+        "family": "Balaenopteridae"
+      },
+      "iucn": {
+        "category": "EN",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-18",
+        "assessmentUrl": "https://www.iucnredlist.org/species/2477/156923585",
+        "iucnTaxonId": "2477"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "marine"
+        ],
+        "current": {
+          "continents": [
+            "NA",
+            "SA",
+            "EU",
+            "AF",
+            "AS",
+            "OC",
+            "AN"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 25.5,
+          "unit": "m",
+          "mean": 25.5,
+          "range": [
+            24,
+            27
+          ],
+          "confidence": "range_midpoint",
+          "basis": "total length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "uwr-bw-len",
+              "url": "https://muzeum-przyrodnicze.uwr.edu.pl/dla-zwiedzajacych/ciekawe-eksponaty/pletwal-blekitny/",
+              "title": "Natural History Museum of the University of Wrocław: Blue whale (Balaenoptera musculus)",
+              "use": "counted",
+              "unit": "m",
+              "range": [
+                24,
+                27
+              ],
+              "quote": "Większość osobników płetwala błękitnego osiąga długość od 24 do 27 metrów i masę ciała około 120 do 130 ton."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-18"
+        }
+      },
+      "image": {
+        "file": "blue-whale.webp",
+        "kind": "photo",
+        "credit": "NOAA Photo Library / Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg",
+        "width": 1200,
+        "height": 831,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Balaenoptera musculus, The IUCN Red List of Threatened Species (2018)",
+          "url": "https://www.iucnredlist.org/species/2477/156923585"
+        },
+        {
+          "label": "National Oceanic and Atmospheric Administration Fisheries: Blue Whale (Balaenoptera musculus)",
+          "url": "https://www.fisheries.noaa.gov/species/blue-whale"
+        },
+        {
+          "label": "Natural History Museum of the University of Wrocław: Blue whale (Balaenoptera musculus)",
+          "url": "https://muzeum-przyrodnicze.uwr.edu.pl/dla-zwiedzajacych/ciekawe-eksponaty/pletwal-blekitny/"
+        },
+        {
+          "label": "Red Data Book of the Russian Federation: Northern blue whale (Balaenoptera musculus musculus)",
+          "url": "https://redbookrf.ru/severnyy-siniy-kit-balaenoptera-musculus-musculus/"
+        },
+        {
+          "label": "University of Latvia Tēzaurs: zilais valis (Balaenoptera musculus)",
+          "url": "https://tezaurs.lv/mwe:348599"
+        }
+      ],
+      "provenance": {
+        "batch": "daily-2026-12-18",
+        "added": "2026-12-18",
+        "suppliedBy": []
+      }
     }
   ]
 }
