@@ -237,6 +237,41 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 3.0",
         "filePageLabel": "File page"
       }
+    },
+    "gila-monster": {
+      "commonName": "Gila monster",
+      "nameSource": "https://www.iucnredlist.org/species/9865/13022716",
+      "hook": "The largest lizard native to the United States and one of the world’s few venomous lizards, spending most of its life underground in the deserts of the American Southwest and northwestern Mexico.",
+      "imageAlt": "A heavy-bodied Gila monster covered in bead-like black and pale orange scales resting on desert gravel beside sparse scrub",
+      "what": "The Gila monster (Heloderma suspectum) is a stout, slow-moving venomous lizard of the beaded-lizard family, growing from 40 to 56 cm in total length and weighing over 450 g. Its upper body is armoured with bead-like scales patterned in black and pink, orange or yellow, and its thick tail serves as a fat reserve. The International Union for Conservation of Nature lists it globally as Near Threatened.",
+      "range": "It inhabits arid scrubland, desert foothills and rocky washes across the Mojave, Sonoran and Chihuahuan deserts of the southwestern United States and northwestern Mexico, including Arizona, southern Nevada, southwestern Utah, southern New Mexico and Sonora.",
+      "story": "To survive extreme desert heat and dryness, Gila monsters spend most of their lives underground in burrows and rock crevices, emerging mainly in spring mornings and warm summer nights. Unlike venomous snakes, they lack hollow fangs and instead chew venom into wounds through grooved lower teeth. They hunt nestling rodents, young rabbits, lizards and the eggs of birds and tortoises, and can eat up to 35% of their own body weight in a single meal, or over 50% in young individuals.",
+      "when": "Assessed as Near Threatened on the 2007 global Red List with a decreasing population trend. Although still widespread across parts of the Sonoran Desert, local numbers have fallen where suburban expansion, highways and irrigated farmland fragment desert scrub.",
+      "humanRole": "Urban housing, road mortality, agricultural conversion, invasive grasses that alter desert fire regimes and illegal collection for the wildlife trade are the main threats. The species is listed under Appendix II of the Convention on International Trade in Endangered Species of Wild Fauna and Flora and has been legally protected in Arizona since 1952, the first venomous reptile in North America to receive state protection.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Heloderma suspectum, The IUCN Red List of Threatened Species (2007)",
+          "url": "https://www.iucnredlist.org/species/9865/13022716"
+        },
+        {
+          "label": "U.S. National Park Service, Saguaro National Park: Gila Monster",
+          "url": "https://www.nps.gov/sagu/learn/nature/gila-monster.htm"
+        },
+        {
+          "label": "Dziennik Ustaw 2006 nr 43 poz. 309: List of animals dangerous to human life and health",
+          "url": "https://www.dziennikustaw.gov.pl/D2006043030901.pdf"
+        },
+        {
+          "label": "University of Latvia, Tēzaurs: heloderma",
+          "url": "https://tezaurs.lv/heloderma:1"
+        }
+      ],
+      "image": {
+        "caption": "A Gila monster on gravelly desert ground in Arizona, United States.",
+        "credit": "Photo: Josh Olander, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

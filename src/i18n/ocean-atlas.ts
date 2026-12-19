@@ -367,6 +367,47 @@ const en: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       }
     ]
   },
+  'sea-surface-salinity': {
+    "title": "Sea surface salinity",
+    "meta": "NASA Aquarius and SMAP, Argo and IPCC AR6",
+    "blurb": "How evaporation, rainfall, rivers and polar ice shape the saltiness of the ocean surface. Averaging about 35 grams of dissolved salt per kilogram of seawater, surface salinity acts as a global rain gauge and helps steer deep ocean circulation.",
+    "what": "Seawater contains an average of about 35 grams of dissolved salts per kilogram, or roughly 3.5% by weight, with chloride and sodium ions accounting for about 85% of the dissolved total and magnesium and sulfate making up another 10%. Because salt stays behind when surface water evaporates and is diluted when rain falls, rivers discharge or ice melts, sea surface salinity maps the balance between evaporation and freshwater input across the planet. The saltiest open-ocean waters sit in the warm subtropical gyres of the North and South Atlantic, while the freshest regions lie under the rainy equatorial Pacific, off the Amazon and Congo river mouths, in the Bay of Bengal and along polar margins.",
+    "why": "Salinity is half of what determines seawater density alongside temperature, so changes in surface saltiness directly influence where dense water sinks and how deep overturning runs, connecting this card to the Ocean currents and overturning and Sea ice extent cards in this atlas. Surface salinity also tracks changes in Earth’s water cycle over the ocean, where direct rain-gauge coverage is sparse. Multi-decade ship and float records from 1950 to 2000 and satellite observations since 2011 show that salty, evaporation-dominated subtropical regions have generally become saltier while fresher, rain-dominated tropical and subpolar regions have grown fresher, linking this layer to Ocean heat content and El Niño and La Niña.",
+    "howToRead": "The map shows a global equirectangular frame from A Decade of Sea Surface Salinity, produced by the Scientific Visualization Studio of the National Aeronautics and Space Administration from satellite microwave radiometer measurements covering 2011 to 2021. Warm yellow and orange tones highlight saltier waters in the subtropical Atlantic, the Mediterranean outflow region and the Arabian Sea. Cooler purple and blue tones trace fresher surface waters under the tropical rain belts, in major river plumes such as the Amazon and Ganges-Brahmaputra, and around melting sea ice at high latitudes.",
+    "limits": "Satellite L-band radiometers such as Aquarius (from 2011 to 2015) and the Soil Moisture Active Passive mission (since 2015) sense only the top centimetre of the sea and lose accuracy near coastlines, sea ice and strong radio-frequency interference, as well as in very cold polar waters. To measure the ocean interior, scientists combine satellite maps with the international Argo network of autonomous profiling floats, which sample temperature and salinity down to 2,000 m depth. Regional salinity changes also shift local water density and regional sea level, even though global mean halosteric sea level change is small, as assessed in the Sixth Assessment Report of the Intergovernmental Panel on Climate Change.",
+    "caption": "Global sea surface salinity from NASA Aquarius and SMAP satellite observations (2011 to 2021); warm yellow and orange tones show saltier waters and purple and blue tones show fresher waters.",
+    "credit": "Visualisation: NASA Scientific Visualization Studio (SVS 5017, A Decade of Sea Surface Salinity), Public domain",
+    "sources": [
+      {
+        "label": "NASA Scientific Visualization Studio (2022): A Decade of Sea Surface Salinity (SVS 5017)",
+        "url": "https://svs.gsfc.nasa.gov/5017/"
+      },
+      {
+        "label": "NASA Salinity: Salinity Explained",
+        "url": "https://salinity.oceansciences.org/science-salinity.htm"
+      },
+      {
+        "label": "NASA Salinity: RSS SMAP Sea Surface Salinity V6",
+        "url": "https://salinity.oceansciences.org/data-smap-v6.htm"
+      },
+      {
+        "label": "NOAA National Ocean Service: Why is the ocean salty?",
+        "url": "https://oceanservice.noaa.gov/facts/whysalty.html"
+      },
+      {
+        "label": "Argo International Program: About Argo",
+        "url": "https://argo.ucsd.edu/about/"
+      },
+      {
+        "label": "Durack, Wijffels and Matear, Science (2012): Ocean Salinities Reveal Strong Global Water Cycle Intensification During 1950 to 2000",
+        "url": "https://www.science.org/doi/10.1126/science.1212222"
+      },
+      {
+        "label": "IPCC Sixth Assessment Report, Working Group I, Chapter 9: Ocean, Cryosphere and Sea Level Change",
+        "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-9"
+      }
+    ]
+  },
   ...oceanBlueCopy.en,
 };
 
@@ -668,6 +709,47 @@ const ru: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       {
         "label": "Национальная океаническая служба США: что такое Атлантическая меридиональная опрокидывающая циркуляция?",
         "url": "https://oceanservice.noaa.gov/facts/amoc.html"
+      }
+    ]
+  },
+  'sea-surface-salinity': {
+    "title": "Солёность поверхности океана",
+    "meta": "Спутники Aquarius и SMAP, программа Argo и доклад МГЭИК",
+    "blurb": "Как испарение, осадки, речной сток и полярные льды формируют солёность поверхностных вод океана. При средней концентрации около 35 граммов солей на килограмм воды солёность служит глобальным дождемером и управляет глубинной циркуляцией.",
+    "what": "Морская вода содержит в среднем около 35 граммов растворённых солей на килограмм, или примерно 3,5% по массе; около 85% растворённых ионов приходится на хлор и натрий, ещё около 10% на магний и сульфаты. Поскольку при испарении соль остаётся в океане, а дожди, речной сток и таяние льдов разбавляют воду, солёность поверхности отражает баланс испарения и притока пресной воды на планете. Наиболее солёные воды открытого океана находятся в тёплых субтропических круговоротах Северной и Южной Атлантики, а наиболее пресные под дождливым экваториальным поясом Тихого океана, у устьев Амазонки и Конго, в Бенгальском заливе и у полярных окраин.",
+    "why": "Наряду с температурой солёность определяет плотность морской воды, поэтому её изменения напрямую влияют на опускание плотных вод и работу глубинной циркуляции, связывая эту карточку с материалами об океанических течениях и площади морского льда в этом атласе. Поверхностная солёность также фиксирует сдвиги в глобальном круговороте воды над океаном, где прямых осадкометрических станций почти нет. Многолетние судовые и буйковые наблюдения с 1950 по 2000 год и спутниковые ряды с 2011 года показывают, что солёные субтропические районы с преобладанием испарения в целом становятся ещё более солёными, а более пресные дождливые тропические и субполярные зоны опресняются, что связывает этот слой с теплосодержанием океана и Эль-Ниньо.",
+    "howToRead": "На карте показан глобальный кадр в равнопромежуточной проекции из визуализации «Десятилетие солёности поверхности океана», подготовленной Студией научной визуализации Национального управления по аэронавтике и исследованию космического пространства США по спутниковым микроволновым наблюдениям с 2011 по 2021 год. Тёплые жёлтые и оранжевые оттенки выделяют более солёные воды субтропической Атлантики, района стока Средиземного моря и Аравийского моря. Холодные фиолетовые и синие оттенки прослеживают более пресные воды в тропических поясах дождей, шлейфах крупных рек вроде Амазонки и Ганга с Брахмапутрой и у тающего морского льда в высоких широтах.",
+    "limits": "Спутниковые радиометры L-диапазона на аппаратах Aquarius (с 2011 по 2015 год) и миссии по измерению влажности почв и солёности SMAP (с 2015 года) измеряют лишь верхний сантиметр воды и теряют точность у берегов, рядом с морским льдом, при сильных радиопомехах и в очень холодных полярных водах. Чтобы наблюдать толщу океана, учёные объединяют спутниковые карты с данными международной сети автономных буёв Argo, которые измеряют температуру и солёность до глубины 2000 м. Региональные сдвиги солёности меняют локальную плотность и уровень моря, хотя вклад солёности в средний глобальный уровень океана невелик, как отмечается в Шестом оценочном докладе Межправительственной группы экспертов по изменению климата.",
+    "caption": "Глобальная солёность поверхности океана по спутниковым данным Aquarius и SMAP с 2011 по 2021 год; жёлтые и оранжевые оттенки соответствуют более солёным водам, фиолетовые и синие более пресным.",
+    "credit": "Визуализация: Студия научной визуализации Национального управления по аэронавтике и исследованию космического пространства США (SVS 5017), Общественное достояние",
+    "sources": [
+      {
+        "label": "Студия научной визуализации НАСА (2022): десятилетие солёности поверхности океана (SVS 5017)",
+        "url": "https://svs.gsfc.nasa.gov/5017/"
+      },
+      {
+        "label": "Портал солёности НАСА: объяснение солёности океана",
+        "url": "https://salinity.oceansciences.org/science-salinity.htm"
+      },
+      {
+        "label": "Портал солёности НАСА: набор данных солёности поверхности океана SMAP шестой версии",
+        "url": "https://salinity.oceansciences.org/data-smap-v6.htm"
+      },
+      {
+        "label": "Национальная океаническая служба США: почему океан солёный",
+        "url": "https://oceanservice.noaa.gov/facts/whysalty.html"
+      },
+      {
+        "label": "Международная программа Argo: о сети профилирующих буёв",
+        "url": "https://argo.ucsd.edu/about/"
+      },
+      {
+        "label": "Дьюрак, Вейффелс и Матир, журнал Science (2012): солёность океана показывает усиление глобального круговорота воды с 1950 по 2000 год",
+        "url": "https://www.science.org/doi/10.1126/science.1212222"
+      },
+      {
+        "label": "Межправительственная группа экспертов по изменению климата, Шестой оценочный доклад, Рабочая группа I, глава 9",
+        "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-9"
       }
     ]
   },
@@ -974,6 +1056,47 @@ const pl: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       }
     ]
   },
+  'sea-surface-salinity': {
+    "title": "Zasolenie powierzchni oceanu",
+    "meta": "Satelity Aquarius i SMAP, sieć Argo i szósty raport IPCC",
+    "blurb": "Jak parowanie, opady, rzeki i lód polarny kształtują zasolenie wód powierzchniowych oceanu. Przy średniej około 35 gramów rozpuszczonych soli na kilogram wody zasolenie działa jak globalny deszczomierz i współsteruje głęboką cyrkulacją.",
+    "what": "Woda morska zawiera średnio około 35 gramów rozpuszczonych soli na kilogram, czyli około 3,5% masy; jony chlorkowe i sodowe stanowią około 85% wszystkich rozpuszczonych jonów, a magnez i siarczany kolejne 10%. Ponieważ podczas parowania sól pozostaje w oceanie, a opady deszczu, dopływ rzek i topnienie lodu ją rozcieńczają, zasolenie powierzchniowe odwzorowuje bilans parowania i dopływu wody słodkiej na planecie. Najbardziej słone wody otwartego oceanu występują w ciepłych wirach podzwrotnikowych północnego i południowego Atlantyku, natomiast najmniej zasolone pod deszczowym pasem równikowym Pacyfiku, u ujść Amazonki i Konga, w Zatoce Bengalskiej oraz w strefach polarnych.",
+    "why": "Zasolenie obok temperatury decyduje o gęstości wody morskiej, więc zmiany zasolenia powierzchniowego bezpośrednio wpływają na opadanie gęstych wód i tempo głębokiej cyrkulacji, łącząc tę kartę z kartami o prądach oceanicznych oraz zasięgu lodu morskiego w tym atlasie. Zasolenie powierzchniowe rejestruje też zmiany obiegu wody nad oceanem, gdzie brakuje bezpośrednich deszczomierzy. Wielodekadowe pomiary statkowe i bojowe od 1950 do 2000 roku oraz obserwacje satelitarne od 2011 roku pokazują, że słone obszary podzwrotnikowe z przewagą parowania stają się na ogół jeszcze bardziej słone, a wysłodzone strefy deszczowe w tropikach i szerokościach subpolarnych stają się słodsze, co łączy tę warstwę z zasobem ciepła oceanów oraz zjawiskiem El Niño.",
+    "howToRead": "Mapa przedstawia globalny kadr w odwzorowaniu równoodległościowym z wizualizacji przygotowanej przez Studio Wizualizacji Naukowej Narodowej Agencji Aeronautyki i Przestrzeni Kosmicznej Stanów Zjednoczonych na podstawie satelitarnych pomiarów mikrofalowych od 2011 do 2021 roku. Ciepłe odcienie żółci i pomarańczu zaznaczają bardziej słone wody podzwrotnikowego Atlantyku, rejonu wypływu z Morza Śródziemnego oraz Morza Arabskiego. Chłodniejsze odcienie fioletu i błękitu wskazują wody słodsze pod tropikalnymi pasami deszczów, w smugach wielkich rzek takich jak Amazonka oraz Ganges z Brahmaputrą i w sąsiedztwie topniejącego lodu morskiego w wysokich szerokościach geograficznych.",
+    "limits": "Satelitarne radiometry pasma L na pokładzie misji Aquarius (od 2011 do 2015 roku) oraz satelity badającego wilgotność gleby i zasolenie SMAP (od 2015 roku) mierzą jedynie górny centymetr oceanu i tracą dokładność przy wybrzeżach, w pobliżu lodu morskiego, przy silnych zakłóceniach radiowych oraz w bardzo zimnych wodach polarnych. Aby badać głębsze warstwy, naukowcy łączą mapy satelitarne z danymi międzynarodowej sieci autonomicznych pływaków Argo, które mierzą temperaturę i zasolenie do głębokości 2000 m. Regionalne zmiany zasolenia wpływają na lokalną gęstość i poziom morza, choć udział zasolenia w średnim globalnym poziomie oceanu jest niewielki, jak wskazuje szósty raport Międzyrządowego Zespołu do spraw Zmian Klimatu.",
+    "caption": "Globalne zasolenie powierzchni oceanu z obserwacji satelitarnych Aquarius i SMAP od 2011 do 2021 roku; odcienie żółte i pomarańczowe pokazują wody bardziej słone, a fioletowe i niebieskie słodsze.",
+    "credit": "Wizualizacja: Studio Wizualizacji Naukowej Narodowej Agencji Aeronautyki i Przestrzeni Kosmicznej Stanów Zjednoczonych (SVS 5017), Domena publiczna",
+    "sources": [
+      {
+        "label": "Studio Wizualizacji Naukowej NASA (2022): dekada zasolenia powierzchni oceanu (SVS 5017)",
+        "url": "https://svs.gsfc.nasa.gov/5017/"
+      },
+      {
+        "label": "Portal zasolenia NASA: czym jest zasolenie oceanu",
+        "url": "https://salinity.oceansciences.org/science-salinity.htm"
+      },
+      {
+        "label": "Portal zasolenia NASA: zbiór danych zasolenia powierzchni oceanu SMAP w wersji 6",
+        "url": "https://salinity.oceansciences.org/data-smap-v6.htm"
+      },
+      {
+        "label": "Narodowa Służba Oceaniczna Stanów Zjednoczonych: dlaczego ocean jest słony",
+        "url": "https://oceanservice.noaa.gov/facts/whysalty.html"
+      },
+      {
+        "label": "Międzynarodowy program Argo: o sieci pływaków profilujących",
+        "url": "https://argo.ucsd.edu/about/"
+      },
+      {
+        "label": "Durack, Wijffels i Matear, czasopismo Science (2012): zasolenie oceanów ujawnia silne nasilenie globalnego obiegu wody od 1950 do 2000 roku",
+        "url": "https://www.science.org/doi/10.1126/science.1212222"
+      },
+      {
+        "label": "Międzyrządowy Zespół do spraw Zmian Klimatu, Szósty Raport Oceniający, Grupa Robocza I, rozdział 9",
+        "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-9"
+      }
+    ]
+  },
   ...oceanBlueCopy.pl,
 };
 
@@ -1275,6 +1398,47 @@ const lv: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       {
         "label": "Amerikas Savienoto Valstu Nacionālais okeāna dienests: kas ir Atlantijas meridiānā apmaiņas cirkulācija?",
         "url": "https://oceanservice.noaa.gov/facts/amoc.html"
+      }
+    ]
+  },
+  'sea-surface-salinity': {
+    "title": "Okeāna virsmas sāļums",
+    "meta": "Aquarius un SMAP satelīti, Argo tīkls un klimata ziņojums",
+    "blurb": "Kā iztvaikošana, nokrišņi, upju notece un polārais ledus veido okeāna virsmas sāļumu. Ar vidēji aptuveni 35 gramiem izšķīdušu sāļu uz kilogramu ūdens sāļums darbojas kā globāls lietus mērītājs un palīdz virzīt dziļūdens cirkulāciju.",
+    "what": "Jūras ūdens vidēji satur ap 35 gramiem izšķīdušu sāļu uz kilogramu jeb aptuveni 3,5% no masas; hlora un nātrija joni veido ap 85% no visiem izšķīdušajiem joniem, bet magnijs un sulfāti vēl 10%. Tā kā iztvaikošanas laikā sāls paliek okeānā, bet lietus, upju notece un ledus kušana ūdeni atšķaida, virsmas sāļums atspoguļo iztvaikošanas un saldūdens pieplūdes bilanci uz Zemes. Sāļākie atklātā okeāna ūdeņi atrodas siltajos subtropu virpuļos Ziemeļatlantijā un Dienvidatlantijā, savukārt saldākie zem lietainās Klusā okeāna ekvatoriālās joslas, pie Amazones un Kongo grīvām, Bengālijas līcī un polārajās malās.",
+    "why": "Līdzās temperatūrai sāļums nosaka jūras ūdens blīvumu, tāpēc virsmas sāļuma pārmaiņas tieši ietekmē blīvo ūdeņu grimšanu un dziļūdens cirkulāciju, savienojot šo karti ar okeāna straumju un jūras ledus platības kartēm šajā atlantā. Virsmas sāļums arī parāda Zemes ūdens cikla pārmaiņas virs okeāna, kur tiešu lietus mērījumu ir maz. Vairāku desmitgažu kuģu un boju mērījumi no 1950. līdz 2000. gadam un satelītnovērojumi kopš 2011. gada liecina, ka sāļie subtropu reģioni ar spēcīgu iztvaikošanu kopumā kļuvuši vēl sāļāki, bet lietainie tropu un subpolārie ūdeņi saldāki, sasaistot šo slāni ar okeāna siltumsaturu un El Ninjo.",
+    "howToRead": "Kartē redzams globāls kadrs vienādatāluma projekcijā no Amerikas Savienoto Valstu Nacionālās aeronautikas un kosmosa pārvaldes Zinātniskās vizualizācijas studijas sagatavotās sērijas pēc satelītu mikroviļņu mērījumiem no 2011. līdz 2021. gadam. Siltie dzeltenie un oranžie toņi izceļ sāļākos ūdeņus subtropu Atlantijā, Vidusjūras izplūdes apgabalā un Arābijas jūrā. Vēsākie violetie un zilie toņi parāda saldākus virsmas ūdeņus tropu lietus joslās, lielo upju, piemēram, Amazones un Gangas ar Brahmaputru, ieplūdēs un pie kūstoša jūras ledus augstajos platuma grādos.",
+    "limits": "Satelītu L joslas radiometri uz aparāta Aquarius (no 2011. līdz 2015. gadam) un augsnes mitruma un sāļuma misijas SMAP (kopš 2015. gada) uztver tikai augšējo ūdens centimetru un zaudē precizitāti piekrastē, jūras ledus tuvumā, spēcīgu radiotraucējumu apstākļos un ļoti aukstos polārajos ūdeņos. Lai pētītu okeāna dziļumu, zinātnieki apvieno satelītkartes ar starptautiskā autonomo boju tīkla Argo datiem, kas mēra temperatūru un sāļumu līdz 2000 m dziļumam. Reģionālas sāļuma svārstības maina vietējo ūdens blīvumu un jūras līmeni, lai gan sāļuma tiešā ietekme uz vidējo globālo jūras līmeni ir neliela, kā norādīts Klimata pārmaiņu starpvaldību padomes Sestajā novērtējuma ziņojumā.",
+    "caption": "Globālais okeāna virsmas sāļums pēc Aquarius un SMAP satelītnovērojumiem no 2011. līdz 2021. gadam; dzeltenie un oranžie toņi rāda sāļākus, bet violetie un zilie saldākus ūdeņus.",
+    "credit": "Vizualizācija: Amerikas Savienoto Valstu Nacionālās aeronautikas un kosmosa pārvaldes Zinātniskās vizualizācijas studija (SVS 5017), publiskais domēns",
+    "sources": [
+      {
+        "label": "ASV Nacionālās aeronautikas un kosmosa pārvaldes Zinātniskās vizualizācijas studija (2022): okeāna virsmas sāļuma desmitgade (SVS 5017)",
+        "url": "https://svs.gsfc.nasa.gov/5017/"
+      },
+      {
+        "label": "ASV kosmosa pārvaldes sāļuma portāls: okeāna sāļuma skaidrojums",
+        "url": "https://salinity.oceansciences.org/science-salinity.htm"
+      },
+      {
+        "label": "ASV kosmosa pārvaldes sāļuma portāls: SMAP sestās versijas virsmas sāļuma dati",
+        "url": "https://salinity.oceansciences.org/data-smap-v6.htm"
+      },
+      {
+        "label": "ASV Nacionālais okeānu dienests: kāpēc okeāns ir sāļš",
+        "url": "https://oceanservice.noaa.gov/facts/whysalty.html"
+      },
+      {
+        "label": "Starptautiskā programma Argo: par profilējošo boju tīklu",
+        "url": "https://argo.ucsd.edu/about/"
+      },
+      {
+        "label": "Djuraks, Veifelss un Matīrs, žurnāls Science (2012): okeāna sāļums parāda globālā ūdens cikla pastiprināšanos no 1950. līdz 2000. gadam",
+        "url": "https://www.science.org/doi/10.1126/science.1212222"
+      },
+      {
+        "label": "Klimata pārmaiņu starpvaldību padome, Sestais novērtējuma ziņojums, Pirmā darba grupa, 9. nodaļa",
+        "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-9"
       }
     ]
   },

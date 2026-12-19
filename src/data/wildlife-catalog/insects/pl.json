@@ -274,6 +274,41 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "large-copper": {
+      "commonName": "Czerwończyk nieparek",
+      "nameSource": "https://www.iop.krakow.pl/pckz/opis5fbe.html?id=87&je=pl",
+      "hook": "Ognistopomarańczowy motyl mokradeł, którego brytyjski podgatunek wyginął po osuszeniu torfowisk, podczas gdy populacje kontynentalne wciąż utrzymują się w dolinach rzek i na torfowiskach niskich Europy oraz umiarkowanej Azji.",
+      "imageAlt": "Samiec czerwończyka nieparka o jaskrawych miedzianopomarańczowych skrzydłach z ciemną obwódką siedzący na zielonych źdźbłach trawy",
+      "what": "Czerwończyk nieparek (Lycaena dispar) to wyrazisty motyl dzienny z rodziny modraszkowatych o rozpiętości skrzydeł od 32 do 44 mm. Samce mają lśniące miedzianopomarańczowe skrzydła z ciemną obwódką, natomiast samice noszą rzędy ciemnych plamek na przednich skrzydłach i przyciemnione skrzydła tylne. Międzynarodowa Unia Ochrony Przyrody zalicza gatunek w skali świata do kategorii bliskich zagrożenia.",
+      "range": "Zasięg obejmuje strefę umiarkowaną Europy i Azji od Francji i Niderlandów przez Polskę, Łotwę i Rosję po Mongolię i Azję Wschodnią. W Wielkiej Brytanii podgatunek nominatywny wymarł, a w Europie Zachodniej i Środkowej występowanie ma charakter wyspowy i wiąże się z dolinami rzek, wilgotnymi łąkami oraz torfowiskami niskimi.",
+      "story": "Gąsienice czerwończyka nieparka rozwijają się na okazałych gatunkach szczawiu rosnących wzdłuż rowów melioracyjnych, brzegów jezior i rozlewisk. Samice składają jasne jaja pojedynczo na liściach roślin żywicielskich, a podrośnięte larwy zimują w suchej ściółce przy gruncie i kończą rozwój wiosną. Dorosłe motyle spijają nektar z kwiatów łąkowych od późnej wiosny do końca lata.",
+      "when": "W światowej ocenie z 1996 roku gatunek wpisano do kategorii bliskich zagrożenia ze wskazaniem na postępujący spadek powierzchni i jakości siedlisk. Brytyjski podgatunek torfowiskowy wyginął w połowie dziewiętnastego wieku po szeroko zakrojonym osuszaniu, natomiast w części Europy Środkowej i Wschodniej, w tym w Polsce i na Łotwie, populacje utrzymują się i lokalnie rozszerzają zasięg wzdłuż dolin rzecznych i rowów.",
+      "humanRole": "Głównymi zagrożeniami pozostają osuszanie torfowisk, regulacja rzek, intensywne koszenie oraz zaorywanie wilgotnych łąk. Gatunek jest objęty ścisłą ochroną na mocy załączników II i IV dyrektywy siedliskowej Unii Europejskiej, widnieje w rozporządzeniu Rady Ministrów Łotwy nr 396, podlega ochronie prawnej w Polsce oraz figuruje w regionalnych czerwonych księgach w Rosji. Pozostawianie niekoszonych pasów ze szczawiami wzdłuż rowów i mokradeł wspiera rozród motyla.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: czerwończyk nieparek, Czerwona Księga Gatunków Zagrożonych (1996)",
+          "url": "https://www.iucnredlist.org/species/12433/3347854"
+        },
+        {
+          "label": "Instytut Ochrony Przyrody Polskiej Akademii Nauk: Polska Czerwona Księga Zwierząt, Bezkręgowce, czerwończyk nieparek",
+          "url": "https://www.iop.krakow.pl/pckz/opis5fbe.html?id=87&je=pl"
+        },
+        {
+          "label": "Rada Ministrów Łotwy, rozporządzenie nr 396: lista gatunków szczególnie chronionych",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Czerwona Księga Obwodu Pskowskiego: czerwończyk nieparek",
+          "url": "https://pskoviana.ru/redbook/redkie-nasekomye-pskovskoj-oblasti/4520-chervonets-neparnyj"
+        }
+      ],
+      "image": {
+        "caption": "Samiec czerwończyka nieparka na wilgotnej łące w Bytomiu w Polsce.",
+        "credit": "Zdjęcie: Adrian Tync, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

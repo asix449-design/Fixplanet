@@ -97,7 +97,7 @@
           "unit": "m",
           "mean": 1.25,
           "range": [
-            1.0,
+            1,
             1.5
           ],
           "confidence": "range_midpoint",
@@ -112,7 +112,7 @@
               "use": "counted",
               "unit": "m",
               "range": [
-                1.0,
+                1,
                 1.5
               ]
             }
@@ -599,6 +599,105 @@
       "provenance": {
         "batch": "daily-2026-12-18",
         "added": "2026-12-18",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "gila-monster",
+      "scientificName": "Heloderma suspectum",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "deserts",
+      "tags": [],
+      "group": "reptile",
+      "taxon": {
+        "class": "Reptilia",
+        "order": "Squamata",
+        "family": "Helodermatidae"
+      },
+      "iucn": {
+        "category": "NT",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-19",
+        "assessmentUrl": "https://www.iucnredlist.org/species/9865/13022716",
+        "iucnTaxonId": "9865"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "NA"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.48,
+          "unit": "m",
+          "mean": 0.48,
+          "range": [
+            0.4,
+            0.56
+          ],
+          "confidence": "range_midpoint",
+          "basis": "total length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "nps-hs-len",
+              "url": "https://www.nps.gov/sagu/learn/nature/gila-monster.htm",
+              "title": "U.S. National Park Service, Saguaro National Park: Gila Monster",
+              "use": "counted",
+              "unit": "m",
+              "range": [
+                0.4,
+                0.56
+              ],
+              "quote": "It grows to 22 inches (560 millimeters) long and can weigh over a pound (450 grams)."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-19"
+        }
+      },
+      "image": {
+        "file": "gila-monster.webp",
+        "kind": "photo",
+        "credit": "Josh Olander / Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:AZ_Gila_Monster_01.jpg",
+        "width": 709,
+        "height": 399,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Heloderma suspectum, The IUCN Red List of Threatened Species (2007)",
+          "url": "https://www.iucnredlist.org/species/9865/13022716"
+        },
+        {
+          "label": "U.S. National Park Service, Saguaro National Park: Gila Monster",
+          "url": "https://www.nps.gov/sagu/learn/nature/gila-monster.htm"
+        },
+        {
+          "label": "Dziennik Ustaw 2006 nr 43 poz. 309: Lista zwierząt niebezpiecznych dla życia i zdrowia ludzi",
+          "url": "https://www.dziennikustaw.gov.pl/D2006043030901.pdf"
+        },
+        {
+          "label": "University of Latvia, Tēzaurs: heloderma",
+          "url": "https://tezaurs.lv/heloderma:1"
+        }
+      ],
+      "provenance": {
+        "batch": "daily-2026-12-19",
+        "added": "2026-12-19",
         "suppliedBy": []
       }
     }

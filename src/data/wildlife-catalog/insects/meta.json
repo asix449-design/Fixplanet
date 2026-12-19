@@ -816,6 +816,106 @@
         "added": "2026-12-18",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "large-copper",
+      "scientificName": "Lycaena dispar",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "insects",
+      "tags": [],
+      "group": "insect",
+      "taxon": {
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Lycaenidae"
+      },
+      "iucn": {
+        "category": "NT",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-19",
+        "assessmentUrl": "https://www.iucnredlist.org/species/12433/3347854",
+        "iucnTaxonId": "12433"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "EU",
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 38,
+          "unit": "mm",
+          "mean": 38,
+          "range": [
+            32,
+            44
+          ],
+          "confidence": "range_midpoint",
+          "basis": "wingspan",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "pskov-ld-span",
+              "url": "https://pskoviana.ru/redbook/redkie-nasekomye-pskovskoj-oblasti/4520-chervonets-neparnyj",
+              "title": "Red Data Book of Pskov Oblast: Lycaena dispar",
+              "use": "counted",
+              "unit": "mm",
+              "range": [
+                32,
+                44
+              ],
+              "quote": "Размах крыльев 32–44 мм."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-19"
+        }
+      },
+      "image": {
+        "file": "large-copper.webp",
+        "kind": "photo",
+        "credit": "Adrian Tync / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lycaena_dispar_Bytom.jpg",
+        "width": 1200,
+        "height": 800,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Lycaena dispar, The IUCN Red List of Threatened Species (1996)",
+          "url": "https://www.iucnredlist.org/species/12433/3347854"
+        },
+        {
+          "label": "Institute of Nature Conservation, Polish Academy of Sciences: Polska Czerwona Księga Zwierząt, Lycaena dispar",
+          "url": "https://www.iop.krakow.pl/pckz/opis5fbe.html?id=87&je=pl"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Red Data Book of Pskov Oblast: Lycaena dispar",
+          "url": "https://pskoviana.ru/redbook/redkie-nasekomye-pskovskoj-oblasti/4520-chervonets-neparnyj"
+        }
+      ],
+      "provenance": {
+        "batch": "daily-2026-12-19",
+        "added": "2026-12-19",
+        "suppliedBy": []
+      }
     }
   ]
 }

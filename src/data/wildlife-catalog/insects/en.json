@@ -274,6 +274,41 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
         "filePageLabel": "File page"
       }
+    },
+    "large-copper": {
+      "commonName": "Large copper",
+      "nameSource": "https://www.iucnredlist.org/species/12433/3347854",
+      "hook": "A fiery orange wetland butterfly whose British subspecies vanished when the English fens were drained, while continental populations still hold on in river valleys and low fens across Europe and temperate Asia.",
+      "imageAlt": "A male large copper butterfly with bright metallic orange wings edged in black resting on green grass stems",
+      "what": "The large copper (Lycaena dispar) is a striking butterfly in the gossamer-winged family, with a wingspan of 32 to 44 mm. Males have brilliant copper-orange upper wings bordered in dark brown, while females carry rows of dark spots across the forewings and shaded hindwings. The International Union for Conservation of Nature lists the species globally as Near Threatened.",
+      "range": "Its range stretches across temperate Europe and Asia from France and the Netherlands through Poland, Latvia and Russia to Mongolia and East Asia. In the United Kingdom the nominate subspecies is extinct, and across Western and Central Europe its distribution is patchy and tied to unimproved river valleys, wet meadows and low fens.",
+      "story": "Large copper caterpillars depend on large water and meadow docks growing along ditch banks, lakeshores and floodplain marshes. Females lay their pale eggs singly on the leaves of these host plants, and partly grown larvae overwinter in dry plant litter near the ground before completing development in spring. Adults feed on wetland nectar flowers from late spring into late summer.",
+      "when": "Listed globally as Near Threatened in the 1996 assessment, which notes continuing decline in habitat area and quality. The British fenland subspecies died out in the mid-nineteenth century after extensive drainage, while in parts of Central and Eastern Europe, including Poland and Latvia, populations persist and have locally expanded along river valleys and drainage ditches.",
+      "humanRole": "Drainage of fens, river canalisation, intensive mowing and conversion of wet meadows to cropland remain the main threats. The species is strictly protected under Annexes II and IV of the European Union Habitats Directive, is listed in Latvia under Cabinet of Ministers Regulation No. 396, and is protected by law in Poland and in regional Red Data Books in Russia. Maintaining unmown strips of dock plants along ditches and marshes supports breeding populations.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Lycaena dispar, The IUCN Red List of Threatened Species (1996)",
+          "url": "https://www.iucnredlist.org/species/12433/3347854"
+        },
+        {
+          "label": "Institute of Nature Conservation, Polish Academy of Sciences: Polish Red Data Book of Animals, Lycaena dispar",
+          "url": "https://www.iop.krakow.pl/pckz/opis5fbe.html?id=87&je=pl"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Red Data Book of Pskov Oblast: Lycaena dispar",
+          "url": "https://pskoviana.ru/redbook/redkie-nasekomye-pskovskoj-oblasti/4520-chervonets-neparnyj"
+        }
+      ],
+      "image": {
+        "caption": "A male large copper resting on wetland grass in Bytom, Poland.",
+        "credit": "Photo: Adrian Tync, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }
