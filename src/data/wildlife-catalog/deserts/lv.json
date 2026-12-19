@@ -240,6 +240,41 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 3.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "gila-monster": {
+      "commonName": "Hilas briesmonis",
+      "nameSource": "https://tezaurs.lv/heloderma:1",
+      "hook": "Lielākā Amerikas Savienoto Valstu vietējā ķirzaka un viena no nedaudzajām indīgajām ķirzakām pasaulē, kas lielāko dzīves daļu pavada pazemē Ziemeļamerikas dienvidrietumu tuksnešos.",
+      "imageAlt": "Masīvs Hilas briesmonis ar pērlītēm līdzīgām melnām un gaiši oranžām zvīņām uz tuksneša grants pie retiem krūmiem",
+      "what": "Hilas briesmonis (Heloderma suspectum) ir drukna, lēna indesķirzaku dzimtas ķirzaka, kuras kopējais garums sasniedz no 40 līdz 56 cm un masa pārsniedz 450 g. Mugurpusi sedz pērlītēm līdzīgas zvīņas ar melnu un rozā, oranžu vai dzeltenu rakstu, bet resnajā astē uzkrājas tauku rezerves. Starptautiskā dabas aizsardzības savienība pasaules mērogā to ierindojusi gandrīz apdraudēto sugu kategorijā.",
+      "range": "Suga apdzīvo sausos krūmājus, tuksneša priekškalnes un akmeņainas gultnes Mohaves, Sonoras un Čivavas tuksnešos Amerikas Savienoto Valstu dienvidrietumos un Meksikas ziemeļrietumos, tostarp Arizonā, Nevadas dienvidos, Jūtas dienvidrietumos, Ņūmeksikas dienvidos un Sonoras štatā.",
+      "story": "Lai pārdzīvotu tuksneša karstumu un sausumu, Hilas briesmoņi lielāko dzīves daļu pavada pazemē alās un klinšu spraugās, virszemē iznākot galvenokārt pavasara rītos un siltās vasaras naktīs. Atšķirībā no indīgajām čūskām tiem nav dobu indeszobu, un inde brūcē iekļūst pa apakšžokļa zobu rieviņām košanas laikā. Tie barojas ar grauzēju un trušu mazuļiem, ķirzakām, kā arī putnu un bruņurupuču olām, vienā ēdienreizē spējot apēst līdz 35% no paša ķermeņa masas, bet jauni īpatņi vairāk par 50%.",
+      "when": "2007. gada globālajā Sarkanajā sarakstā suga novērtēta kā gandrīz apdraudēta ar sarūkošu populācijas tendenci. Lai gan daļā Sonoras tuksneša tā joprojām ir plaši izplatīta, vietējās populācijas samazinās tur, kur piepilsētu apbūve, ceļi un apūdeņotie lauki sadrumstalo tuksneša dzīvotnes.",
+      "humanRole": "Galvenie draudi ir pilsētu apbūve, bojāeja uz ceļiem, zemes pārvēršana lauksaimniecības platībās, invazīvas graudzāles, kas maina tuksneša ugunsgrēku režīmu, un nelegāla ķeršana dzīvnieku tirdzniecībai. Suga ir iekļauta Konvencijas par starptautisko tirdzniecību ar apdraudētajām savvaļas dzīvnieku un augu sugām II pielikumā un kopš 1952. gada ir aizsargāta ar likumu Arizonā.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: Hilas briesmonis, Apdraudēto sugu Sarkanais saraksts (2007)",
+          "url": "https://www.iucnredlist.org/species/9865/13022716"
+        },
+        {
+          "label": "Amerikas Savienoto Valstu Nacionālo parku dienests, Saguaro nacionālais parks: Hilas briesmonis",
+          "url": "https://www.nps.gov/sagu/learn/nature/gila-monster.htm"
+        },
+        {
+          "label": "Polijas Likumu vēstnesis 2006 nr. 43 poz. 309: cilvēka dzīvībai un veselībai bīstamo dzīvnieku saraksts",
+          "url": "https://www.dziennikustaw.gov.pl/D2006043030901.pdf"
+        },
+        {
+          "label": "Latvijas Universitātes vārdnīca Tēzaurs: heloderma",
+          "url": "https://tezaurs.lv/heloderma:1"
+        }
+      ],
+      "image": {
+        "caption": "Hilas briesmonis uz grants tuksneša augsnes Arizonā, Amerikas Savienotajās Valstīs.",
+        "credit": "Foto: Josh Olander, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

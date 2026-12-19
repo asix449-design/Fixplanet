@@ -338,5 +338,15 @@
     "license": "Public domain (NASA)",
     "kind": "hosted-original",
     "note": "Equirectangular preview frame (1280 by 640 PNG) scaled to 1100 by 550 WebP. Surface currents above 600 m depth appear white; deeper currents below 600 m appear in darker shades of blue. No text in the bitmap."
+  },
+  {
+    "file": "sea-surface-salinity-nasa.webp",
+    "title": "A Decade of Sea Surface Salinity (2011 to 2021)",
+    "source": "NASA Scientific Visualization Studio (SVS 5017), compiled from Aquarius and SMAP satellite observations",
+    "url": "https://svs.gsfc.nasa.gov/5017/",
+    "figure": "https://svs.gsfc.nasa.gov/vis/a000000/a005000/a005017/salinity_v48_8k-4653_print.jpg",
+    "license": "Public domain (NASA)",
+    "kind": "hosted-original",
+    "note": "Equirectangular global map (1024 by 512) of sea surface salinity from NASA SVS 5017. Warm yellow and orange tones show saltier waters in the subtropical gyres; purple and blue tones show fresher waters near rainy tropics, large river plumes and polar margins. No text in the bitmap."
   }
 ]

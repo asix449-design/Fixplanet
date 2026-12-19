@@ -4185,6 +4185,104 @@
         "added": "2026-12-18",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "whale-shark",
+      "scientificName": "Rhincodon typus",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "endangered",
+      "tags": [],
+      "group": "fish",
+      "taxon": {
+        "class": "Chondrichthyes",
+        "order": "Orectolobiformes",
+        "family": "Rhincodontidae"
+      },
+      "iucn": {
+        "category": "EN",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-19",
+        "assessmentUrl": "https://www.iucnredlist.org/species/19488/126673248",
+        "iucnTaxonId": "19488"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "marine"
+        ],
+        "current": {
+          "continents": [
+            "OC"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 13,
+          "unit": "m",
+          "mean": 13,
+          "range": [
+            10,
+            18
+          ],
+          "confidence": "range_midpoint",
+          "basis": "total length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "cms-rt-len",
+              "url": "https://www.cms.int/en/species/rhincodon-typus",
+              "title": "Convention on the Conservation of Migratory Species of Wild Animals: Rhincodon typus",
+              "use": "counted",
+              "unit": "m",
+              "range": [
+                10,
+                18
+              ],
+              "quote": "Adult specimens measure up to 13 metres in length, though accounts of individuals of up to 18 metres exist."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-19"
+        }
+      },
+      "image": {
+        "file": "whale-shark.webp",
+        "kind": "photo",
+        "credit": "Flower Garden Banks National Marine Sanctuary, NOAA (Eckert) / Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhincodon_typus_fgbnms.jpg",
+        "width": 1200,
+        "height": 800,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Rhincodon typus, The IUCN Red List of Threatened Species (2025)",
+          "url": "https://www.iucnredlist.org/species/19488/126673248"
+        },
+        {
+          "label": "Convention on the Conservation of Migratory Species of Wild Animals: Rhincodon typus",
+          "url": "https://www.cms.int/en/species/rhincodon-typus"
+        },
+        {
+          "label": "Florida Museum of Natural History: Whale Shark (Rhincodon typus)",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/whale-shark/"
+        },
+        {
+          "label": "Regulation (EU) 2018/975 of the European Parliament and of the Council (LV / PL official texts)",
+          "url": "https://data.consilium.europa.eu/doc/document/PE-17-2018-REV-1/LV/pdf"
+        }
+      ],
+      "provenance": {
+        "batch": "daily-2026-12-19",
+        "added": "2026-12-19",
+        "suppliedBy": []
+      }
     }
   ]
 }

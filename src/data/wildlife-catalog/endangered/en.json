@@ -1083,6 +1083,41 @@
         "licenseLabel": "Public domain",
         "filePageLabel": "File page"
       }
+    },
+    "whale-shark": {
+      "commonName": "Whale shark",
+      "nameSource": "https://www.iucnredlist.org/species/19488/126673248",
+      "hook": "The largest living fish on Earth, a slow-growing ocean filter feeder whose numbers have fallen steeply under fishing pressure and ship strikes.",
+      "imageAlt": "A whale shark with a grid of pale white spots and vertical stripes gliding over a deep blue coral reef",
+      "what": "The whale shark (Rhincodon typus) is the world’s largest living shark and largest living fish. Adults commonly measure from 10 to 13 m in length, with confirmed accounts up to 18 m, and its dark grey-blue back is marked with a checkerboard of pale spots and stripes unique to each individual. The International Union for Conservation of Nature lists the species globally as Endangered.",
+      "range": "It is a circumglobal marine species found across tropical and warm temperate waters of the Atlantic, Indian and Pacific oceans, using both coastal shelf waters and the open ocean, and undertaking long-distance migrations between seasonal feeding areas.",
+      "story": "Despite its immense size, the whale shark is a harmless filter feeder. Swimming with its wide terminal mouth open near the surface or in productive upwelling zones, it strains plankton, fish spawn, small crustaceans and schooling fish through spongy filter pads across its gill arches. It grows slowly and matures late, with an estimated generation length of 40 years, leaving populations slow to recover from losses.",
+      "when": "Listed as Endangered in the March 2025 global assessment, with a decreasing population trend. The Green Status assessment classifies the species as Largely Depleted with a recovery score of 29%. Targeted harpoon fisheries in parts of the Indo-Pacific and widespread incidental capture have driven major declines over recent generations.",
+      "humanRole": "Targeted and incidental fisheries, vessel strikes in busy shipping lanes, oil and gas activity and coastal disturbance are the principal threats. The whale shark was listed on Appendix II of the Convention on the Conservation of Migratory Species of Wild Animals in 1999, on Appendix II of the Convention on International Trade in Endangered Species of Wild Fauna and Flora in 2002, and on Appendix I of the Migratory Species convention in 2017. National fishing bans and regulated marine tourism now protect key aggregation sites, though ship strikes remain a growing concern.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Rhincodon typus, The IUCN Red List of Threatened Species (2025)",
+          "url": "https://www.iucnredlist.org/species/19488/126673248"
+        },
+        {
+          "label": "Convention on the Conservation of Migratory Species of Wild Animals: Rhincodon typus",
+          "url": "https://www.cms.int/en/species/rhincodon-typus"
+        },
+        {
+          "label": "Florida Museum of Natural History: Whale Shark (Rhincodon typus)",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/whale-shark/"
+        },
+        {
+          "label": "Regulation (EU) 2018/975 of the European Parliament and of the Council (LV official text)",
+          "url": "https://data.consilium.europa.eu/doc/document/PE-17-2018-REV-1/LV/pdf"
+        }
+      ],
+      "image": {
+        "caption": "A whale shark swimming in Flower Garden Banks National Marine Sanctuary in the northwestern Gulf.",
+        "credit": "Photo: Flower Garden Banks National Marine Sanctuary, National Oceanic and Atmospheric Administration (Eckert), via Wikimedia Commons, licence",
+        "licenseLabel": "Public domain",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

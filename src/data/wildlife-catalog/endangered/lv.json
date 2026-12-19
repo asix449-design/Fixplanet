@@ -1091,6 +1091,41 @@
         "licenseLabel": "publiskais domēns",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "whale-shark": {
+      "commonName": "Vaļhaizivs",
+      "nameSource": "https://data.consilium.europa.eu/doc/document/PE-17-2018-REV-1/LV/pdf",
+      "hook": "Lielākā mūsdienās dzīvojošā zivs uz Zemes: lēni augoša okeāna filtrētāja, kuras skaits strauji samazinājies zvejas un sadursmju ar kuģiem dēļ.",
+      "imageAlt": "Vaļhaizivs ar gaišu plankumu un vertikālu svītru rakstu peld dziļi zilā ūdenī virs koraļļu rifa",
+      "what": "Vaļhaizivs (Rhincodon typus) ir pasaulē lielākā mūsdienās dzīvojošā haizivs un lielākā zivs. Pieauguši īpatņi parasti sasniedz no 10 līdz 13 m garumu, bet apstiprināti novērojumi sniedzas līdz 18 m; tumši pelēkzilo muguru rotā katram īpatnim unikāls gaišu plankumu un svītru raksts. Starptautiskā dabas aizsardzības savienība pasaules mērogā sugu iekļāvusi stipri apdraudēto sugu kategorijā.",
+      "range": "Tā ir kosmopolītiska jūras suga, kas sastopama Atlantijas, Indijas un Klusā okeāna tropiskajos un siltajos mērenajos ūdeņos. Vaļhaizivis uzturas gan piekrastes šelfā, gan atklātā okeānā un veic tālas migrācijas starp sezonālajām barošanās vietām.",
+      "story": "Neraugoties uz milzīgajiem izmēriem, vaļhaizivs ir nekaitīga filtrētāja. Peldot ar plaši atvērtu muti pie virsmas vai barības vielām bagātu straumju zonās, tā izkāš planktonu, zivju ikrus, sīkus vēžveidīgos un baru zivis caur porainām filtrēšanas plātnēm uz žaunu lokiem. Suga aug lēni un vēlu sasniedz dzimumgatavību, ar lēstu paaudzes garumu 40 gadi, tāpēc populācijas pēc zaudējumiem atjaunojas ļoti lēni.",
+      "when": "2025. gada marta globālajā novērtējumā suga iekļauta stipri apdraudēto sugu kategorijā ar sarūkošu populācijas tendenci. Zaļā statusa novērtējums to raksturo kā stipri izsīkušu ar atjaunošanās rādītāju 29%. Mērķtiecīga harpūnzveja daļā Indo-Klusā okeāna reģiona un plaša piezveja pēdējās paaudzēs izraisījušas krasu skaita kritumu.",
+      "humanRole": "Galvenie draudi ir mērķtiecīga zveja un piezveja, sadursmes ar kuģiem intensīvās kuģošanas trasēs, naftas un gāzes ieguve un traucējumi piekrastē. Vaļhaizivs tika iekļauta Migrējošo savvaļas dzīvnieku sugu aizsardzības konvencijas II pielikumā 1999. gadā, Konvencijas par starptautisko tirdzniecību ar apdraudētajām savvaļas dzīvnieku un augu sugām II pielikumā 2002. gadā un Migrējošo sugu konvencijas I pielikumā 2017. gadā. Valstu zvejas aizliegumi un regulēts tūrisms palīdz sargāt galvenās pulcēšanās vietas, taču sadursmes ar kuģiem joprojām ir augošs risks.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: vaļhaizivs, Apdraudēto sugu Sarkanais saraksts (2025)",
+          "url": "https://www.iucnredlist.org/species/19488/126673248"
+        },
+        {
+          "label": "Migrējošo savvaļas dzīvnieku sugu aizsardzības konvencija: vaļhaizivs",
+          "url": "https://www.cms.int/en/species/rhincodon-typus"
+        },
+        {
+          "label": "Floridas Dabas vēstures muzejs: vaļhaizivs",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/whale-shark/"
+        },
+        {
+          "label": "Eiropas Parlamenta un Padomes Regula (ES) 2018/975: jūras sugu saraksts",
+          "url": "https://data.consilium.europa.eu/doc/document/PE-17-2018-REV-1/LV/pdf"
+        }
+      ],
+      "image": {
+        "caption": "Vaļhaizivs Flauergārdenbenksas nacionālajā jūras rezervātā.",
+        "credit": "Foto: Flauergārdenbenksas nacionālais jūras rezervāts, Amerikas Savienoto Valstu Nacionālā okeānu un atmosfēras pārvalde (Eckert), caur Vikikrātuvi, licence",
+        "licenseLabel": "publiskais domēns",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

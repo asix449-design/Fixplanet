@@ -1094,6 +1094,41 @@
         "licenseLabel": "Domena publiczna",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "whale-shark": {
+      "commonName": "Rekin wielorybi",
+      "nameSource": "https://data.consilium.europa.eu/doc/document/PE-17-2018-REV-1/PL/pdf",
+      "hook": "Największa żyjąca ryba na Ziemi, wolno rosnący oceaniczny filtrator, którego liczebność gwałtownie spadła wskutek połowów i kolizji ze statkami.",
+      "imageAlt": "Rekin wielorybi z siatką jasnych plamek i pionowych pasów płynący w błękitnej wodzie nad rafą koralową",
+      "what": "Rekin wielorybi (Rhincodon typus) jest największym żyjącym rekinem i największą rybą na Ziemi. Dorosłe osobniki osiągają zwykle od 10 do 13 m długości, a potwierdzone obserwacje sięgają 18 m; ciemny szaroniebieski grzbiet pokrywa niepowtarzalny dla każdego osobnika wzór jasnych plam i pasów. Międzynarodowa Unia Ochrony Przyrody zalicza gatunek w skali świata do zagrożonych wyginięciem.",
+      "range": "Jest to gatunek morski o zasięgu wokółziemskim, występujący w tropikalnych i ciepłych umiarkowanych wodach oceanów Atlantyckiego, Indyjskiego i Spokojnego. Przebywa zarówno nad szelfem przybrzeżnym, jak i na otwartym oceanie, odbywając dalekie wędrówki między sezonowymi żerowiskami.",
+      "story": "Mimo ogromnych rozmiarów rekin wielorybi jest niegroźnym filtratorem. Płynąc z szeroko otwartym pyskiem przy powierzchni lub w strefach wynoszenia wód głębinowych, odcedza plankton, ikrę, drobne skorupiaki i ławicowe ryby przez gąbczaste płytki filtracyjne na łukach skrzelowych. Rośnie powoli i późno dojrzewa, przy szacowanej długości pokolenia 40 lat, przez co populacje bardzo wolno odrabiają straty.",
+      "when": "W światowej ocenie z marca 2025 roku gatunek wpisano do kategorii zagrożonych wyginięciem przy spadkowym trendzie liczebności. Ocena Zielonego Statusu klasyfikuje gatunek jako silnie uszczuplony ze wskaźnikiem odbudowy 29%. Ukierunkowane połowy harpunnicze w części regionu Indo-Pacyfiku oraz powszechny przyłów spowodowały głębokie spadki w ostatnich pokoleniach.",
+      "humanRole": "Głównymi zagrożeniami są połowy ukierunkowane i przyłów, kolizje ze statkami na ruchliwych szlakach żeglugowych, wydobycie ropy i gazu oraz zakłócenia w strefie przybrzeżnej. Rekin wielorybi został wpisany do załącznika II Konwencji o ochronie wędrownych gatunków dzikich zwierząt w 1999 roku, do załącznika II Konwencji o międzynarodowym handlu dzikimi zwierzętami i roślinami gatunków zagrożonych wyginięciem w 2002 roku oraz do załącznika I Konwencji o gatunkach wędrownych w 2017 roku. Krajowe zakazy połowów i uregulowana turystyka chronią kluczowe miejsca skupisk, lecz kolizje ze statkami pozostają poważnym problemem.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: rekin wielorybi, Czerwona Księga Gatunków Zagrożonych (2025)",
+          "url": "https://www.iucnredlist.org/species/19488/126673248"
+        },
+        {
+          "label": "Konwencja o ochronie wędrownych gatunków dzikich zwierząt: rekin wielorybi",
+          "url": "https://www.cms.int/en/species/rhincodon-typus"
+        },
+        {
+          "label": "Muzeum Historii Naturalnej Florydy: rekin wielorybi",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/whale-shark/"
+        },
+        {
+          "label": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2018/975: wykaz gatunków morskich",
+          "url": "https://data.consilium.europa.eu/doc/document/PE-17-2018-REV-1/LV/pdf"
+        }
+      ],
+      "image": {
+        "caption": "Rekin wielorybi w narodowym rezerwacie morskim Flower Garden Banks.",
+        "credit": "Zdjęcie: Narodowy Rezerwat Morski Flower Garden Banks, Narodowa Administracja Oceaniczna i Atmosferyczna Stanów Zjednoczonych (Eckert), za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Domena publiczna",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

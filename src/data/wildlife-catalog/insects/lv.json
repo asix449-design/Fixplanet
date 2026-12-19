@@ -274,6 +274,41 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "large-copper": {
+      "commonName": "Zirgskābeņu zilenītis",
+      "nameSource": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu",
+      "hook": "Ugunīgi oranžs mitrāju tauriņš, kura Lielbritānijas pasuga izmira pēc purvu nosusināšanas, kamēr kontinentālās populācijas joprojām saglabājas upju ielejās un zāļu purvos Eiropā un mērenajā Āzijā.",
+      "imageAlt": "Zirgskābeņu zilenīša tēviņš ar spilgti oranžiem spārniem un tumšu apmali sēž uz zaļiem zāles stiebriem",
+      "what": "Zirgskābeņu zilenītis (Lycaena dispar) ir košs zilenīšu dzimtas dienas tauriņš ar spārnu plētumu no 32 līdz 44 mm. Tēviņu spārnu virspuse ir mirdzoši vara oranža ar tumšu apmali, savukārt mātītēm uz priekšspārniem ir tumšu plankumu rindas un aptumšoti pakaļspārni. Starptautiskā dabas aizsardzības savienība pasaules mērogā sugu ierindojusi gandrīz apdraudēto sugu kategorijā.",
+      "range": "Izplatības areāls aptver Eiropas un Āzijas mēreno joslu no Francijas un Nīderlandes caur Poliju, Latviju un Krieviju līdz Mongolijai un Austrumāzijai. Lielbritānijā nominālā pasuga ir izmirusi, bet Rietumeiropā un Centrāleiropā izplatība ir sadrumstalota un cieši saistīta ar upju palienēm, mitrām pļavām un zāļu purviem.",
+      "story": "Zirgskābeņu zilenīša kāpuri barojas ar lielajām ūdens un pļavu skābenēm, kas aug gar grāvjiem, ezeru krastiem un palieņu purvos. Mātītes dēj gaišas olas pa vienai uz barības augu lapām, bet paaugušies kāpuri pārziemo sausā augu nobiru slānī pie zemes un pavasarī pabeidz attīstību. Pieaugušie tauriņi barojas ar pļavu ziedu nektāru no vēla pavasara līdz vasaras beigām.",
+      "when": "1996. gada globālajā novērtējumā suga iekļauta gandrīz apdraudēto sugu kategorijā, norādot uz dzīvotņu platības un kvalitātes turpmāku samazināšanos. Lielbritānijas purvu pasuga izmira deviņpadsmitā gadsimta vidū pēc plašas nosusināšanas, turpretī daļā Centrāleiropas un Austrumeiropas, tostarp Polijā un Latvijā, populācijas saglabājas un vietām izplešas gar upju ielejām un novadgrāvjiem.",
+      "humanRole": "Galvenie draudi joprojām ir purvu nosusināšana, upju iztaisnošana, intensīva pļaušana un mitro pļavu uzaršana. Suga ir stingri aizsargāta Eiropas Savienības Dzīvotņu direktīvas II un IV pielikumā, iekļauta Latvijas Ministru kabineta noteikumos Nr. 396, aizsargāta ar likumu Polijā un iekļauta Krievijas reģionālajās Sarkanajās grāmatās. Nepļautu joslu saglabāšana ar skābeņu audzēm gar grāvjiem un mitrājiem palīdz nodrošināt sugas vairošanos.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: zirgskābeņu zilenītis, Apdraudēto sugu Sarkanais saraksts (1996)",
+          "url": "https://www.iucnredlist.org/species/12433/3347854"
+        },
+        {
+          "label": "Polijas Zinātņu akadēmijas Dabas aizsardzības institūts: Polijas Dzīvnieku Sarkanā grāmata, zirgskābeņu zilenītis",
+          "url": "https://www.iop.krakow.pl/pckz/opis5fbe.html?id=87&je=pl"
+        },
+        {
+          "label": "Latvijas Ministru kabineta noteikumi Nr. 396: īpaši aizsargājamo sugu saraksts",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Pleskavas apgabala Sarkanā grāmata: zirgskābeņu zilenītis",
+          "url": "https://pskoviana.ru/redbook/redkie-nasekomye-pskovskoj-oblasti/4520-chervonets-neparnyj"
+        }
+      ],
+      "image": {
+        "caption": "Zirgskābeņu zilenīša tēviņš uz mitras pļavas zāles Bitomā, Polijā.",
+        "credit": "Foto: Adrian Tync, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

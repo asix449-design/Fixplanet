@@ -240,6 +240,41 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 3.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "gila-monster": {
+      "commonName": "Heloderma arizońska",
+      "nameSource": "https://www.dziennikustaw.gov.pl/D2006043030901.pdf",
+      "hook": "Największa jaszczurka rodzima dla Stanów Zjednoczonych i jedna z nielicznych jadowitych jaszczurek świata, spędzająca większość życia pod ziemią na pustyniach południowo-zachodniej Ameryki Północnej.",
+      "imageAlt": "Masywna heloderma arizońska pokryta paciorkowatymi czarnymi i pomarańczowymi łuskami na pustynnym żwirze wśród rzadkiej roślinności",
+      "what": "Heloderma arizońska (Heloderma suspectum) to krępa, powolna jadowita jaszczurka z rodziny helodermowatych o długości całkowitej od 40 do 56 cm i masie przekraczającej 450 g. Grzbiet pokrywają paciorkowate łuski w czarno-różowy, pomarańczowy lub żółty wzór, a gruby ogon magazynuje zapasy tłuszczu. Międzynarodowa Unia Ochrony Przyrody zalicza ją w skali świata do gatunków bliskich zagrożenia.",
+      "range": "Zamieszkuje suche zarośla, podgórza i skaliste koryta na pustyniach Mojave, Sonora i Chihuahua na południowym zachodzie Stanów Zjednoczonych oraz północnym zachodzie Meksyku, w tym w Arizonie, południowej Nevadzie, południowo-zachodnim Utah, południowym Nowym Meksyku i stanie Sonora.",
+      "story": "Aby przetrwać pustynny upał i suszę, helodermy arizońskie spędzają większość życia pod ziemią w norach i szczelinach skalnych, wychodząc głównie wiosennymi porankami oraz ciepłymi letnimi nocami. W przeciwieństwie do jadowitych węży nie mają pustych kłów, lecz wprowadzają jad do rany przez bruzdowane zęby żuchwy. Polują na młode gryzonie, króliczęta, jaszczurki oraz jaja ptaków i żółwi, potrafiąc zjeść w jednym posiłku do 35% własnej masy ciała, a u młodych osobników ponad 50%.",
+      "when": "W globalnej Czerwonej Księdze z 2007 roku gatunek oceniono jako bliski zagrożenia ze spadkowym trendem liczebności. Choć w części pustyni Sonora pozostaje szeroko rozpowszechniony, lokalne populacje maleją tam, gdzie rozrost przedmieść, drogi i nawadniane pola rozcinają pustynne siedliska.",
+      "humanRole": "Główne zagrożenia to zabudowa miejska, śmiertelność na drogach, przekształcanie terenów pod uprawy, inwazyjne trawy zmieniające rytm pożarów pustynnych oraz nielegalny odłów na potrzeby handlu zwierzętami. Gatunek jest objęty załącznikiem II Konwencji o międzynarodowym handlu dzikimi zwierzętami i roślinami gatunków zagrożonych wyginięciem oraz prawną ochroną w Arizonie od 1952 roku.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: heloderma arizońska, Czerwona Księga Gatunków Zagrożonych (2007)",
+          "url": "https://www.iucnredlist.org/species/9865/13022716"
+        },
+        {
+          "label": "Służba Parków Narodowych Stanów Zjednoczonych, Park Narodowy Saguaro: heloderma arizońska",
+          "url": "https://www.nps.gov/sagu/learn/nature/gila-monster.htm"
+        },
+        {
+          "label": "Dziennik Ustaw 2006 nr 43 poz. 309: wykaz zwierząt niebezpiecznych dla życia i zdrowia ludzi",
+          "url": "https://www.dziennikustaw.gov.pl/D2006043030901.pdf"
+        },
+        {
+          "label": "Słownik Uniwersytetu Łotewskiego Tēzaurs: heloderma",
+          "url": "https://tezaurs.lv/heloderma:1"
+        }
+      ],
+      "image": {
+        "caption": "Heloderma arizońska na żwirowym podłożu pustynnym w Arizonie w Stanach Zjednoczonych.",
+        "credit": "Zdjęcie: Josh Olander, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

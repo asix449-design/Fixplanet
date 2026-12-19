@@ -1271,5 +1271,26 @@
     "artist": "NOAA Photo Library / Wikimedia Commons",
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg"
+  },
+  {
+    "slug": "large-copper",
+    "file": "large-copper.webp",
+    "artist": "Adrian Tync / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lycaena_dispar_Bytom.jpg"
+  },
+  {
+    "slug": "gila-monster",
+    "file": "gila-monster.webp",
+    "artist": "Josh Olander / Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AZ_Gila_Monster_01.jpg"
+  },
+  {
+    "slug": "whale-shark",
+    "file": "whale-shark.webp",
+    "artist": "Flower Garden Banks National Marine Sanctuary, NOAA (Eckert) / Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhincodon_typus_fgbnms.jpg"
   }
 ]

@@ -16,6 +16,7 @@ export const oceanAtlasCoreSlugs = [
   'phytoplankton',
   'el-nino',
   'ocean-currents',
+  'sea-surface-salinity',
 ] as const;
 
 export const oceanAtlasSlugs = [
@@ -572,6 +573,44 @@ export const oceanAtlasMeta: OceanAtlasMeta[] = [
       cite(
         "NOAA National Ocean Service: What is the Atlantic Meridional Overturning Circulation (AMOC)?",
         "https://oceanservice.noaa.gov/facts/amoc.html",
+      ),
+    ],
+  },
+  {
+    slug: 'sea-surface-salinity',
+    preview: "sea-surface-salinity-nasa.webp",
+    sourceOrg: "NASA SVS / SMAP / NOAA / Argo / IPCC",
+    sourceLabel: "NASA SVS A Decade of Sea Surface Salinity (2011 to 2021)",
+    sourceUrl: "https://svs.gsfc.nasa.gov/5017/",
+    usesCoastline: false,
+    sources: [
+      cite(
+        "NASA Scientific Visualization Studio (2022): A Decade of Sea Surface Salinity (SVS 5017)",
+        "https://svs.gsfc.nasa.gov/5017/",
+      ),
+      cite(
+        "NASA Salinity: Salinity Explained",
+        "https://salinity.oceansciences.org/science-salinity.htm",
+      ),
+      cite(
+        "NASA Salinity: RSS SMAP Sea Surface Salinity V6",
+        "https://salinity.oceansciences.org/data-smap-v6.htm",
+      ),
+      cite(
+        "NOAA National Ocean Service: Why is the ocean salty?",
+        "https://oceanservice.noaa.gov/facts/whysalty.html",
+      ),
+      cite(
+        "Argo International Program: About Argo",
+        "https://argo.ucsd.edu/about/",
+      ),
+      cite(
+        "Durack, Wijffels and Matear, Science (2012): Ocean Salinities Reveal Strong Global Water Cycle Intensification During 1950 to 2000",
+        "https://www.science.org/doi/10.1126/science.1212222",
+      ),
+      cite(
+        "IPCC Sixth Assessment Report, Working Group I, Chapter 9: Ocean, Cryosphere and Sea Level Change",
+        "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-9",
       ),
     ],
   },
