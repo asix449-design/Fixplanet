@@ -309,6 +309,41 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "scarce-fritillary": {
+      "commonName": "Przeplatka maturna",
+      "nameSource": "https://www.iop.krakow.pl/pckz/opisd108.html?id=97&je=pl",
+      "hook": "Barwny motyl wilgotnych, nasłonecznionych polan leśnych, którego gąsienice zaczynają życie w oprzędach na jesionach, a po przezimowaniu żerują na roślinach runa.",
+      "imageAlt": "Motyl przeplatka maturna z ceglastopomarańczowymi i kremowymi plamami na spodzie skrzydeł siedzący na żółtych kwiatach",
+      "what": "Przeplatka maturna (Euphydryas maturna) to motyl dzienny z rodziny rusałkowatych o rozpiętości skrzydeł od 35 do 50 mm. Wierzch skrzydeł ma rudopomarańczowy z wyrazistą kratką ciemnych żyłek i jasnych przepasek, a spód zdobią ostre ceglastoczerwone i kremowobiałe pasy. W europejskiej ocenie Międzynarodowej Unii Ochrony Przyrody gatunek ma kategorię narażonego na wyginięcie.",
+      "range": "Zasięg obejmuje strefę umiarkowaną Eurazji od Europy Środkowej i Wschodniej, w tym Łotwy, Polski i Rosji, dalej na wschód przez Syberię aż po Mongolię. W Europie Zachodniej i Środkowej areał silnie się skurczył, a zachowane stanowiska wiążą się z wilgotnymi lasami liściastymi, nasłonecznionymi polanami i podmokłymi łąkami śródleśnymi.",
+      "story": "Samice składają złoża jaj na liściach jesionu wyniosłego i innych drzewiastych roślin żywicielskich rosnących na nasłonecznionych skrajach lasu. Młode gąsienice przędą wspólne gniazda z jedwabnej nici i żerują gromadnie do końca lata, po czym zimują w opadłych liściach, a wiosną kończą rozwój na bylinach runa i niskich krzewach.",
+      "when": "W europejskiej ocenie Międzynarodowej Unii Ochrony Przyrody przeprowadzonej w kwietniu 2023 roku i opublikowanej w 2025 roku gatunek zaklasyfikowano jako narażony, ze spadkowym trendem liczebności. Motyl zanikł w wielu częściach Europy Zachodniej i Środkowej, w tym na dawnych stanowiskach na Mazurach, lecz utrzymuje się lokalnie w Europie Wschodniej i krajach bałtyckich.",
+      "humanRole": "Osuszanie wilgotnych lasów, zastępowanie prześwietlonych drzewostanów liściastych gęstymi uprawami iglastymi, zanik tradycyjnego użytkowania polan oraz zamieranie jesionu stanowią główne zagrożenia. Gatunek jest chroniony prawem Unii Europejskiej, wpisany na Łotwie do rozporządzenia Rady Ministrów nr 396, objęty ochroną prawną w Polsce oraz ujęty w regionalnych Czerwonych Księgach w Rosji. Utrzymywanie nasłonecznionych polan i zróżnicowanych wilgotnych skrajów lasu sprzyja przetrwaniu kolonii.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Euphydryas maturna, Czerwona Lista Gatunków Zagrożonych (ocena europejska, 2025)",
+          "url": "https://www.iucnredlist.org/species/10713/211379250"
+        },
+        {
+          "label": "Instytut Ochrony Przyrody Polskiej Akademii Nauk: Polska Czerwona Księga Zwierząt, Euphydryas maturna",
+          "url": "https://www.iop.krakow.pl/pckz/opisd108.html?id=97&je=pl"
+        },
+        {
+          "label": "Rozporządzenie Rady Ministrów Łotwy nr 396: lista gatunków szczególnie chronionych",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Czerwona Księga Obwodu Pskowskiego: Euphydryas maturna",
+          "url": "https://pskoviana.ru/redbook/redkie-nasekomye-pskovskoj-oblasti/4512-shashechnitsa-bolshaya-maturna"
+        }
+      ],
+      "image": {
+        "caption": "Przeplatka maturna żerująca na żółtych kwiatach w Rezerwacie Tigiriekskim w zachodnim Ałtaju.",
+        "credit": "Zdjęcie: Evgeny Boginsky, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

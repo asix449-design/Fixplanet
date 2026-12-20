@@ -275,6 +275,45 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "dorcas-gazelle": {
+      "commonName": "Gazela dorkas",
+      "nameSource": "https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:32019R2117",
+      "hook": "Smukła, długonoga antylopa Sahary i Sahelu, która potrafi obejść się bez picia wody powierzchniowej, czerpiąc wilgoć z liści akacji i pustynnych krzewów.",
+      "imageAlt": "Trzy gazele dorkas stojące na kamienistej pustyni wśród rzadkich krzewów w południowej Tunezji",
+      "what": "Gazela dorkas (Gazella dorcas) należy do najmniejszych gazel: długość ciała z głową wynosi od 90 do 110 cm, wysokość w kłębie od 55 do 65 cm, a masa dorosłych osobników od 15 do 20 kg. Jasnopiaskowe ubarwienie maskuje ją wśród żwirowych równin i wydm, a lirowate, pierścieniowane rogi występują u obu płci. Międzynarodowa Unia Ochrony Przyrody zalicza gatunek w skali świata do kategorii narażonych na wyginięcie.",
+      "range": "Występuje w Afryce Północnej i Sahelu od Maroka, Algierii i Tunezji przez Egipt, Czad, Niger i Sudan po Róg Afryki oraz południowy Lewant. Zasiedla żwirowe równiny, suche doliny uedów, piaszczyste wydmy i półpustynne stepy z rozproszonymi akacjami i krzewami pustynnymi.",
+      "story": "Przystosowana do skrajnej suszy gazela dorkas zaspokaja niemal całe zapotrzebowanie na wodę z soczystych roślin pustynnych, liści, strąków i porannej rosy, ograniczając utratę płynów. W najgorętszych miesiącach żeruje głównie o świcie, o zmierzchu i nocą, odpoczywając w południe w cieniu krzewów w małych grupach rodzinnych lub luźnych stadach.",
+      "when": "W ocenie Międzynarodowej Unii Ochrony Przyrody przeprowadzonej w kwietniu 2016 roku i opublikowanej w 2017 roku gatunek otrzymał globalny status narażonego przy malejącej liczebności. Globalna ocena Zielonego Statusu opublikowana w 2026 roku klasyfikuje gatunek jako znacznie uszczuplony ze wskaźnikiem odbudowy 50%.",
+      "humanRole": "Nielegalne polowania z pojazdów terenowych, rozszerzanie wypasu bydła, grodzenie terenów i degradacja siedlisk zmniejszyły liczebność na większości obszaru Sahary i Sahelu. Gatunek podlega ochronie prawnej w krajach występowania, został wpisany do załącznika III Konwencji o międzynarodowym handlu dzikimi zwierzętami i roślinami dla Algierii i Tunezji oraz jest chroniony w pustynnych rezerwatach, takich jak Ued Dekuk w Tunezji i Sus-Massa w Maroku.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Gazella dorcas, Czerwona Lista Gatunków Zagrożonych (2017)",
+          "url": "https://www.iucnredlist.org/species/8969/50186334"
+        },
+        {
+          "label": "Rozporządzenie Komisji (UE) 2019/2117 w sprawie handlu gatunkami dzikiej fauny i flory",
+          "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:32019R2117"
+        },
+        {
+          "label": "Rozporządzenie Komisji (UE) 2019/2117 w sprawie handlu gatunkami dzikiej fauny i flory (wydanie łotewskie)",
+          "url": "https://eur-lex.europa.eu/legal-content/LV/TXT/HTML/?uri=CELEX:32019R2117"
+        },
+        {
+          "label": "Decyzja Kolegium Euroazjatyckiej Komisji Gospodarczej nr 92 (2017): wykaz gatunków CITES",
+          "url": "https://adilet.zan.kz/rus/docs/H17EK000092"
+        },
+        {
+          "label": "Muzeum Zoologii Uniwersytetu Michigan, Animal Diversity Web: Gazella dorcas",
+          "url": "https://animaldiversity.org/accounts/Gazella_dorcas/"
+        }
+      ],
+      "image": {
+        "caption": "Trzy gazele dorkas na kamienistej pustyni w rezerwacie przyrody Ued Dekuk w Tunezji.",
+        "credit": "Zdjęcie: Slim Alileche, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

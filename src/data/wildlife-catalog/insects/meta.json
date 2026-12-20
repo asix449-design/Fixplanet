@@ -916,6 +916,106 @@
         "added": "2026-12-19",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "scarce-fritillary",
+      "scientificName": "Euphydryas maturna",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "insects",
+      "tags": [],
+      "group": "insect",
+      "taxon": {
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Nymphalidae"
+      },
+      "iucn": {
+        "category": "VU",
+        "scope": "europe",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-20",
+        "assessmentUrl": "https://www.iucnredlist.org/species/10713/211379250",
+        "iucnTaxonId": "10713"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "EU",
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 42.5,
+          "unit": "mm",
+          "mean": 42.5,
+          "range": [
+            35,
+            50
+          ],
+          "confidence": "range_midpoint",
+          "basis": "wingspan",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "pskov-em-span",
+              "url": "https://pskoviana.ru/redbook/redkie-nasekomye-pskovskoj-oblasti/4512-shashechnitsa-bolshaya-maturna",
+              "title": "Red Data Book of Pskov Oblast: Euphydryas maturna",
+              "use": "counted",
+              "unit": "mm",
+              "range": [
+                35,
+                50
+              ],
+              "quote": "Размах крыльев 35-50 мм."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-20"
+        }
+      },
+      "image": {
+        "file": "scarce-fritillary.webp",
+        "kind": "photo",
+        "credit": "Evgeny Boginsky / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSC_0531_Euphydryas_maturna.jpg",
+        "width": 1200,
+        "height": 800,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Euphydryas maturna, The IUCN Red List of Threatened Species (Europe assessment, 2025)",
+          "url": "https://www.iucnredlist.org/species/10713/211379250"
+        },
+        {
+          "label": "Institute of Nature Conservation, Polish Academy of Sciences: Polska Czerwona Księga Zwierząt, Euphydryas maturna",
+          "url": "https://www.iop.krakow.pl/pckz/opisd108.html?id=97&je=pl"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Red Data Book of Pskov Oblast: Euphydryas maturna",
+          "url": "https://pskoviana.ru/redbook/redkie-nasekomye-pskovskoj-oblasti/4512-shashechnitsa-bolshaya-maturna"
+        }
+      ],
+      "provenance": {
+        "batch": "daily-2026-12-20",
+        "added": "2026-12-20",
+        "suppliedBy": []
+      }
     }
   ]
 }

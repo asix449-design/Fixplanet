@@ -1129,6 +1129,45 @@
         "licenseLabel": "Domena publiczna",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "african-wild-ass": {
+      "commonName": "Osioł afrykański",
+      "nameSource": "https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:32019R2117",
+      "hook": "Dziki przodek osła domowego, którego dzika populacja skurczyła się szacunkowo do przedziału od 23 do 200 dorosłych osobników na kamienistych, suchych wzgórzach Erytrei i Etiopii.",
+      "imageAlt": "Osioł somalijski kroczący po kamienistym półpustynnym terenie z jasnoszarą sierścią i ciemnymi poziomymi pręgami na nogach",
+      "what": "Osioł afrykański (Equus africanus) to przystosowany do pustyni przedstawiciel koniowatych o długości ciała z głową około 200 cm, wysokości w kłębie od 125 do 145 cm i masie około 275 kg. Jego krótka jasnoszara sierść przechodzi w białą na brzuchu i nogach, a podgatunek somalijski ma wyraźne ciemne pręgi poprzeczne na kończynach. Międzynarodowa Unia Ochrony Przyrody zalicza gatunek w skali świata do krytycznie zagrożonych, szacując dziką populację na zaledwie od 23 do 200 dorosłych osobników.",
+      "range": "Dawniej szeroko rozpowszechniony w Afryce Północnej i Rogu Afryki, dziś potwierdzony jako gatunek osiadły wyłącznie na fragmentach obszaru Erytrei i Etiopii, podczas gdy jego obecność w Dżibuti, Somalii, Sudanie i Egipcie pozostaje niepewna. Zasiedla kamieniste wzgórza pustynne, suche zarośla i półpustynne trawiaste równiny.",
+      "story": "Przystosowany do skąpej roślinności pustynnej i wysokich temperatur osioł afrykański żywi się suchymi trawami, ziołami i kolczastymi krzewami oraz potrafi przetrwać kilka dni bez picia wody. Ogiery bronią rozległych terytoriów w pobliżu okresowych wodopojów, natomiast klacze ze źrebiętami przemieszczają się w niewielkich, zmiennych grupach.",
+      "when": "W ocenie przeprowadzonej we wrześniu 2014 roku i opublikowanej w 2015 roku Międzynarodowa Unia Ochrony Przyrody zaklasyfikowała gatunek jako krytycznie zagrożony przy malejącej liczebności oraz szacunkach od 23 do 200 dorosłych osobników na wolności.",
+      "humanRole": "Polowania dla mięsa i tradycyjnej medycyny, konkurencja ze zwierzętami gospodarskimi o pastwiska i wodę, utrudniony dostęp do wodopojów oraz krzyżowanie się z osłami domowymi doprowadziły gatunek na skraj wyginięcia. Gatunek figuruje w załączniku I Konwencji o międzynarodowym handlu dzikimi zwierzętami i roślinami, podlega ochronie prawnej w Erytrei i Etiopii oraz jest objęty programami hodowli zachowawczej i ochroną na obszarach chronionych Rogu Afryki.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Equus africanus, Czerwona Lista Gatunków Zagrożonych (2015)",
+          "url": "https://www.iucnredlist.org/species/7949/45170994"
+        },
+        {
+          "label": "Rozporządzenie Komisji (UE) 2019/2117 w sprawie handlu gatunkami dzikiej fauny i flory",
+          "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:32019R2117"
+        },
+        {
+          "label": "Rozporządzenie Komisji (UE) 2019/2117 w sprawie handlu gatunkami dzikiej fauny i flory (wydanie łotewskie)",
+          "url": "https://eur-lex.europa.eu/legal-content/LV/TXT/HTML/?uri=CELEX:32019R2117"
+        },
+        {
+          "label": "Decyzja Kolegium Euroazjatyckiej Komisji Gospodarczej nr 92 (2017): wykaz gatunków CITES",
+          "url": "https://adilet.zan.kz/rus/docs/H17EK000092"
+        },
+        {
+          "label": "Ultimate Ungulate: karta gatunku Equus asinus / Equus africanus",
+          "url": "https://www.ultimateungulate.com/Perissodactyla/Equus_asinus.html"
+        }
+      ],
+      "image": {
+        "caption": "Osioł somalijski pochodzenia erytrejskiego w rezerwacie przyrody Chaj-Bar Jotwata w Izraelu.",
+        "credit": "Zdjęcie: C. Smeenk, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa 3.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

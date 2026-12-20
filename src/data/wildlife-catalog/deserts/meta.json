@@ -700,6 +700,113 @@
         "added": "2026-12-19",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "dorcas-gazelle",
+      "scientificName": "Gazella dorcas",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "deserts",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Artiodactyla",
+        "family": "Bovidae"
+      },
+      "primaryShelfOverride": {
+        "reason": "IUCN lists the Dorcas gazelle as Vulnerable; placed on Deserts and drylands because Under threat takes only CR and EN and the species is a core desert antelope of the Sahara and Sahel"
+      },
+      "iucn": {
+        "category": "VU",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-20",
+        "assessmentUrl": "https://www.iucnredlist.org/species/8969/50186334",
+        "iucnTaxonId": "8969"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AF",
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 1.0,
+          "unit": "m",
+          "mean": 1.0,
+          "range": [
+            0.9,
+            1.1
+          ],
+          "confidence": "range_midpoint",
+          "basis": "head-body length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "uu-dorcas-len",
+              "url": "https://www.ultimateungulate.com/Artiodactyla/Gazella_dorcas.html",
+              "title": "Ultimate Ungulate: Gazella dorcas (species profile)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                90,
+                110
+              ],
+              "quote": "Body Length: 90-110 cm / 3-3.6 ft. Shoulder Height: 55-65cm / 1.8-2.1 ft."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-20"
+        }
+      },
+      "image": {
+        "file": "dorcas-gazelle.webp",
+        "kind": "photo",
+        "credit": "Slim Alileche / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gazelle_dorcas_1.jpg",
+        "width": 991,
+        "height": 661,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Gazella dorcas, The IUCN Red List of Threatened Species (2017)",
+          "url": "https://www.iucnredlist.org/species/8969/50186334"
+        },
+        {
+          "label": "European Union, Commission Regulation (EU) 2019/2117 amending Council Regulation (EC) No 338/97 on trade in wild fauna and flora",
+          "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:32019R2117"
+        },
+        {
+          "label": "European Union, Commission Regulation (EU) 2019/2117 on trade in wild fauna and flora (Latvian edition)",
+          "url": "https://eur-lex.europa.eu/legal-content/LV/TXT/HTML/?uri=CELEX:32019R2117"
+        },
+        {
+          "label": "Eurasian Economic Commission, Decision No. 92 (2017): CITES list of regulated species",
+          "url": "https://adilet.zan.kz/rus/docs/H17EK000092"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Gazella dorcas",
+          "url": "https://animaldiversity.org/accounts/Gazella_dorcas/"
+        }
+      ],
+      "provenance": {
+        "batch": "daily-2026-12-20",
+        "added": "2026-12-20",
+        "suppliedBy": []
+      }
     }
   ]
 }

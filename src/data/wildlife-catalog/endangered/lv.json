@@ -1126,6 +1126,45 @@
         "licenseLabel": "publiskais domēns",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "african-wild-ass": {
+      "commonName": "Āfrikas savvaļas ēzelis",
+      "nameSource": "https://eur-lex.europa.eu/legal-content/LV/TXT/HTML/?uri=CELEX:32019R2117",
+      "hook": "Mājas ēzeļa savvaļas priekštecis, kura populācija dabā sarukusi līdz aptuveni no 23 līdz 200 pieaugušiem īpatņiem Eritrejas un Etiopijas akmeņainajos sausajos apgabalos.",
+      "imageAlt": "Somālijas savvaļas ēzelis akmeņainā tuksneša līdzenumā ar gaiši pelēku apmatojumu un tumšām šķērssvītrām uz kājām",
+      "what": "Āfrikas savvaļas ēzelis (Equus africanus) ir tuksnesim pielāgots zirgu dzimtas dzīvnieks ar ķermeņa garumu ar galvu apmēram 200 cm, augstumu skaustā no 125 līdz 145 cm un masu ap 275 kg. Īsais gaiši pelēkais apmatojums pāriet baltā uz vēdera un kājām, bet Somālijas pasugai kājas rotā tumšas horizontālas svītras. Starptautiskā dabas aizsardzības savienība pasaules mērogā sugu ierindojusi kritiski apdraudēto sugu kategorijā, lēšot savvaļas populāciju vien no 23 līdz 200 pieaugušiem īpatņiem.",
+      "range": "Vēsturiski plaši izplatīts Ziemeļāfrikā un Āfrikas ragā, mūsdienās Āfrikas savvaļas ēzelis droši sastopams vienīgi atsevišķos Eritrejas un Etiopijas apvidos, bet tā klātbūtne Džibutijā, Somālijā, Sudānā un Ēģiptē ir neskaidra. Dzīvnieki apdzīvo akmeņainus tuksneša pakalnus, sausus krūmājus un pustuksneša zālājus.",
+      "story": "Pielāgots trūcīgai tuksneša barībai un lielam karstumam, Āfrikas savvaļas ēzelis pārtiek no sausas zāles, lakstaugiem un ērkšķainiem krūmiem un spēj vairākas dienas iztikt bez dzeršanas. Ērzeļi aizsargā plašas teritorijas pie sezonālām ūdenskrātuvēm, bet ķēves ar kumeļiem pārvietojas nelielās, mainīgās grupās.",
+      "when": "2014. gada septembrī veiktajā un 2015. gadā publicētajā Starptautiskās dabas aizsardzības savienības novērtējumā sugai piešķirts kritiski apdraudētas sugas statuss ar sarūkošu populācijas tendenci un aplēsi no 23 līdz 200 pieaugušiem īpatņiem savvaļā.",
+      "humanRole": "Medības gaļai un tautas medicīnai, konkurence ar mājlopiem par ganībām un ūdeni, ierobežota piekļuve ūdens avotiem un krustošanās ar mājas ēzeļiem ir noveduši sugu pie izmiršanas robežas. Suga ir iekļauta Konvencijas par starptautisko tirdzniecību ar apdraudētajām savvaļas dzīvnieku un augu sugām I pielikumā, ar likumu aizsargāta Eritrejā un Etiopijā, un to atbalsta vairošanas programmas un aizsargājamās teritorijas Āfrikas ragā.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: Equus africanus, Apdraudēto sugu Sarkanais saraksts (2015)",
+          "url": "https://www.iucnredlist.org/species/7949/45170994"
+        },
+        {
+          "label": "Eiropas Komisijas Regula (ES) 2019/2117 par tirdzniecību ar savvaļas dzīvnieku un augu sugām",
+          "url": "https://eur-lex.europa.eu/legal-content/LV/TXT/HTML/?uri=CELEX:32019R2117"
+        },
+        {
+          "label": "Eiropas Komisijas Regula (ES) 2019/2117 par tirdzniecību ar savvaļas dzīvnieku un augu sugām (poļu valodas izdevums)",
+          "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:32019R2117"
+        },
+        {
+          "label": "Eirāzijas Ekonomiskās komisijas kolēģijas lēmums Nr. 92 (2017): CITES sugu saraksts",
+          "url": "https://adilet.zan.kz/rus/docs/H17EK000092"
+        },
+        {
+          "label": "Ultimate Ungulate: sugas profils Equus asinus / Equus africanus",
+          "url": "https://www.ultimateungulate.com/Perissodactyla/Equus_asinus.html"
+        }
+      ],
+      "image": {
+        "caption": "Eritrejas izcelsmes Somālijas savvaļas ēzelis Haibaras Jotvatas dabas rezervātā Izraēlā.",
+        "credit": "Foto: C. Smeenk, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce 3.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

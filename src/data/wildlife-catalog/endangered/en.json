@@ -1118,6 +1118,45 @@
         "licenseLabel": "Public domain",
         "filePageLabel": "File page"
       }
+    },
+    "african-wild-ass": {
+      "commonName": "African wild ass",
+      "nameSource": "https://www.iucnredlist.org/species/7949/45170994",
+      "hook": "The wild ancestor of the domestic donkey, now reduced to an estimated 23 to 200 mature individuals in arid rocky hills and plains of Eritrea and Ethiopia.",
+      "imageAlt": "A Somali wild ass walking across stony arid scrubland showing pale grey coat and dark horizontal stripes on its legs",
+      "what": "The African wild ass (Equus africanus) is a desert-adapted equid with a head-body length of about 200 cm, a shoulder height of 125 to 145 cm and an adult weight of about 275 kg. Its short pale grey coat turns white on the belly and legs, with dark horizontal leg stripes in the Somali subspecies. The International Union for Conservation of Nature lists the species globally as Critically Endangered, with only 23 to 200 mature individuals estimated in the wild.",
+      "range": "Historically widespread across North Africa and the Horn of Africa, the African wild ass is now confirmed as resident only in parts of Eritrea and Ethiopia, while its presence in Djibouti, Somalia, Sudan and Egypt is uncertain. It occupies hilly stony deserts, arid bushland and semi-arid grasslands.",
+      "story": "Adapted to sparse desert forage and extreme heat, the African wild ass feeds on dry grasses, herbs and thorny shrubs and can survive several days without drinking water. Stallions defend large territories near seasonal water points, while mares and foals move in small, flexible groups across rocky plains.",
+      "when": "Assessed in September 2014 and published in 2015 as Critically Endangered on the Red List of the International Union for Conservation of Nature, with a decreasing population trend and an estimated 23 to 200 mature individuals remaining in the wild.",
+      "humanRole": "Hunting for food and traditional medicine, competition with domestic livestock for scarce grazing and water, restricted access to waterholes and interbreeding with domestic donkeys have driven the species to the brink of extinction. It is listed in Appendix I of the Convention on International Trade in Endangered Species, protected by law in Eritrea and Ethiopia, and backed by conservation breeding programmes and protected areas in the Horn of Africa.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Equus africanus, The IUCN Red List of Threatened Species (2015)",
+          "url": "https://www.iucnredlist.org/species/7949/45170994"
+        },
+        {
+          "label": "European Union, Commission Regulation (EU) 2019/2117 on trade in wild fauna and flora",
+          "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:32019R2117"
+        },
+        {
+          "label": "European Union, Commission Regulation (EU) 2019/2117 on trade in wild fauna and flora (Latvian edition)",
+          "url": "https://eur-lex.europa.eu/legal-content/LV/TXT/HTML/?uri=CELEX:32019R2117"
+        },
+        {
+          "label": "Eurasian Economic Commission, Decision No. 92 (2017): CITES list of regulated species",
+          "url": "https://adilet.zan.kz/rus/docs/H17EK000092"
+        },
+        {
+          "label": "Ultimate Ungulate: African wild ass (Equus asinus / Equus africanus)",
+          "url": "https://www.ultimateungulate.com/Perissodactyla/Equus_asinus.html"
+        }
+      ],
+      "image": {
+        "caption": "A Somali wild ass of Eritrean origin photographed in Hai-Bar Yotvata nature reserve, Israel.",
+        "credit": "Photo: C. Smeenk, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution 3.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

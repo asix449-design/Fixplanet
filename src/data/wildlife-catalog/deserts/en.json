@@ -272,6 +272,45 @@
         "licenseLabel": "Creative Commons Attribution 4.0",
         "filePageLabel": "File page"
       }
+    },
+    "dorcas-gazelle": {
+      "commonName": "Dorcas gazelle",
+      "nameSource": "https://www.iucnredlist.org/species/8969/50186334",
+      "hook": "A slight, long-legged desert antelope of the Sahara and Sahel that can go without drinking surface water by extracting moisture from desert shrubs and acacia leaves.",
+      "imageAlt": "Three Dorcas gazelles standing on rocky desert ground among sparse scrub in southern Tunisia",
+      "what": "The Dorcas gazelle (Gazella dorcas) is one of the smallest gazelles, with a head-body length of 90 to 110 cm, a shoulder height of 55 to 65 cm and an adult weight of 15 to 20 kg. Its pale sandy coat blends into gravel plains and dunes, while both sexes grow lyre-shaped ridged horns. The International Union for Conservation of Nature lists the species globally as Vulnerable.",
+      "range": "It ranges across North Africa and the Sahel from Morocco, Algeria and Tunisia through Egypt, Chad, Niger and Sudan to the Horn of Africa and parts of the southern Levant. It inhabits gravel plains, wadis, sand dunes and semi-desert grasslands where sparse acacia trees and desert shrubs grow.",
+      "story": "Built for extreme aridity, the Dorcas gazelle meets most of its water needs from succulent desert plants, leaves, pods and morning dew, concentrating its urine to minimise fluid loss. During the hottest months it feeds mostly at dawn, dusk and night, resting in the shade of bushes during midday heat and moving in small family groups or loose herds.",
+      "when": "Assessed in April 2016 and published in 2017 as Vulnerable on the Red List of the International Union for Conservation of Nature, with a decreasing population trend. A global Green Status assessment published in 2026 classifies the species as Largely Depleted, with a recovery score of 50%.",
+      "humanRole": "Illegal hunting from vehicles, expansion of livestock grazing, fencing and habitat degradation have reduced numbers across much of the Sahara and Sahel. The species is protected by national laws in range states, listed in Appendix III of the Convention on International Trade in Endangered Species for Algeria and Tunisia, and supported by protected desert reserves such as Oued Dekouk in Tunisia and Souss-Massa in Morocco.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Gazella dorcas, The IUCN Red List of Threatened Species (2017)",
+          "url": "https://www.iucnredlist.org/species/8969/50186334"
+        },
+        {
+          "label": "European Union, Commission Regulation (EU) 2019/2117 on trade in wild fauna and flora",
+          "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:32019R2117"
+        },
+        {
+          "label": "European Union, Commission Regulation (EU) 2019/2117 on trade in wild fauna and flora (Latvian edition)",
+          "url": "https://eur-lex.europa.eu/legal-content/LV/TXT/HTML/?uri=CELEX:32019R2117"
+        },
+        {
+          "label": "Eurasian Economic Commission, Decision No. 92 (2017): CITES list of regulated species",
+          "url": "https://adilet.zan.kz/rus/docs/H17EK000092"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Gazella dorcas",
+          "url": "https://animaldiversity.org/accounts/Gazella_dorcas/"
+        }
+      ],
+      "image": {
+        "caption": "Three Dorcas gazelles on stony desert terrain in Oued Dekouk Nature Reserve, Tunisia.",
+        "credit": "Photo: Slim Alileche, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }
