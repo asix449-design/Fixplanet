@@ -68,7 +68,7 @@ export const pl: ForestsPage = {
     'NDVI to nie powierzchnia lasu i nie las pierwotny. Uprawy i mokre lata też są zielone. Lipiec sprzyja latu na północy, więc różnica rok do roku w tej rozdzielczości jest mała. Ostatnie maksimum lodowcowe to około 18 000 lat temu, starsze i zimniejsze niż 10 000 p.n.e. Płyta biomów to analog niedawnego klimatu; w środkowym holocenie Sahara bywała bardziej zielona.',
   distinguishTitle: 'Las borealny, las tropikalny i las sadzony',
   distinguish:
-    'Około 45 procent zaraportowanego lasu leży w strefie tropikalnej. Reszta to głównie las borealny i umiarkowany, według oceny z 2025 roku. Straty borealne często biorą się z pożaru, owadów albo wyrębu, a grunt może znów liczyć się jako las w sensie użytkowania ziemi. Tropikalna strata lasu pierwotnego zwykle jest przekształceniem: na miejscu starego lasu staje soja albo olejowiec. Las wtórny i plantacje mogą zwiększać łączną powierzchnię lasu, gdy powierzchnia lasu pierwotnego maleje. Las sadzony zajmuje 312 milionów hektarów, 8 procent sumy, obok 1,18 miliarda hektarów lasu pierwotnego. Strata netto 4,12 miliona hektarów rocznie w latach 2015 do 2025 to wylesienie 10,9 miliona hektarów rocznie minus ekspansja. Nienaruszone krajobrazy leśne obejmują 1086 milionów hektarów w 2025 roku na własnej mapie. Utrata tropikalnego lasu pierwotnego wyniosła 6,7 miliona hektarów w 2024 roku i 4,3 miliona hektarów w 2025 roku w zapisie Global Forest Watch.',
+    'Około 45 procent zaraportowanego lasu leży w strefie tropikalnej. Reszta to głównie las borealny i umiarkowany, według oceny z 2025 roku. Straty borealne często biorą się z pożaru, owadów albo wyrębu, a grunt może znów liczyć się jako las w sensie użytkowania ziemi. Tropikalna strata lasu pierwotnego zwykle jest przekształceniem: na miejscu starego lasu staje soja albo olejowiec. Las wtórny i plantacje mogą zwiększać łączną powierzchnię lasu, gdy powierzchnia lasu pierwotnego maleje. Las sadzony zajmuje 312 milionów hektarów, 8 procent sumy, obok 1,18 miliarda hektarów lasu pierwotnego. Strata netto 4,12 miliona hektarów rocznie w latach od 2015 do 2025 to wylesienie 10,9 miliona hektarów rocznie minus ekspansja. Nienaruszone krajobrazy leśne obejmują 1086 milionów hektarów w 2025 roku na własnej mapie. Utrata tropikalnego lasu pierwotnego wyniosła 6,7 miliona hektarów w 2024 roku i 4,3 miliona hektarów w 2025 roku w zapisie Global Forest Watch.',
   numbersNote:
     'Każda liczba jest przepisana z cytowanej publikacji wraz z rokiem tej publikacji. Powierzchnia lasu, korona i liczba drzew pochodzą od własnych wydawców.',
   trendTitle: 'Długi widok, potem lata, które da się zmierzyć',
@@ -287,17 +287,17 @@ export const pl: ForestsPage = {
     },
     netLossRecent: {
       label: 'Strata netto powierzchni lasu',
-      text: '4,12 miliona hektarów rocznie w latach 2015 do 2025, wobec 10,7 miliona hektarów rocznie w latach 1990 do 2000. Zmiana netto to wylesienie minus ekspansja z odnowienia, nasadzeń i innego przyrostu.',
+      text: '4,12 miliona hektarów rocznie w latach od 2015 do 2025, wobec 10,7 miliona hektarów rocznie w latach od 1990 do 2000. Zmiana netto to wylesienie minus ekspansja z odnowienia, nasadzeń i innego przyrostu.',
       sourceLine: 'Organizacja Narodów Zjednoczonych do spraw Wyżywienia i Rolnictwa, komunikat o ocenie lasów 2025',
     },
     grossDeforestation: {
       label: 'Tempo wylesienia brutto',
-      text: '10,9 miliona hektarów rocznie w latach 2015 do 2025, wobec 17,6 miliona hektarów rocznie w latach 1990 do 2000. Ekspansja też zwolniła, do 6,78 miliona hektarów rocznie w ostatniej dekadzie. Wylesianie oznacza przekształcenie lasu w inny sposób użytkowania gruntów.',
+      text: '10,9 miliona hektarów rocznie w latach od 2015 do 2025, wobec 17,6 miliona hektarów rocznie w latach od 1990 do 2000. Ekspansja też zwolniła, do 6,78 miliona hektarów rocznie w ostatniej dekadzie. Wylesianie oznacza przekształcenie lasu w inny sposób użytkowania gruntów.',
       sourceLine: 'Organizacja Narodów Zjednoczonych do spraw Wyżywienia i Rolnictwa, komunikat o ocenie lasów 2025',
     },
     primaryRemaining: {
       label: 'Lasy pierwotne',
-      text: 'Co najmniej 1,18 miliarda hektarów, 29 procent zaraportowanego lasu. Powierzchnia spadła o 110 milionów hektarów od 1990 roku. Niedawna strata lasu pierwotnego to 1,61 miliona hektarów rocznie w latach 2015 do 2025, mniej niż połowa tempa z lat 2000 do 2015. Suma obejmuje pierwotny las borealny i las deszczowy.',
+      text: 'Co najmniej 1,18 miliarda hektarów, 29 procent zaraportowanego lasu. Powierzchnia spadła o 110 milionów hektarów od 1990 roku. Niedawna strata lasu pierwotnego to 1,61 miliona hektarów rocznie w latach od 2015 do 2025, mniej niż połowa tempa z lat od 2000 do 2015. Suma obejmuje pierwotny las borealny i las deszczowy.',
       sourceLine: 'Globalna Ocena Zasobów Leśnych 2025, lasy pierwotne',
     },
     tropicalPrimary2024: {

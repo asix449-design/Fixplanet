@@ -21,7 +21,7 @@ export const lv: Record<string, MapCopy> = {
     whyOnShelf:
       'Vidēji visā pasaulē 2023. gads bija par 1,17 °C siltāks nekā vidējais no 1951. līdz 1980. gadam, 2024. gads par 1,29 °C siltāks un 2025. gads par 1,19 °C siltāks. Kosmosa aģentūra apraksta 2025. gadu kā vienlīdzīgu ar 2023. gadu kļūdas robežās, un siltākais gads novērojumu vēsturē joprojām ir 2024. gads. 2025. gadā ziemeļu puslode bija par 1,49 °C siltāka, bet dienvidu puslode par 0,89 °C siltāka; josla no 64 grādiem ziemeļu platuma līdz polam bija par 2,99 °C siltāka.',
     howToRead:
-      'Katrs kvadrāts 2 reiz 2 grādi rāda 2025. gada divpadsmit mēneša anomāliju vidējo. Oranžie un sarkanie toņi ir siltāki par 1951. līdz 1980. gada vidējo, gaiši zilais ir vēsāks, bet pelēkajiem kvadrātiem vērtības nav. Gandrīz visi kvadrāti ir siltāki, un visstiprākā sasilšana ir tālajos ziemeļos.',
+      'Katrs kvadrāts 2 reiz 2 grādi rāda 2025. gada divpadsmit mēneša anomāliju vidējo. Oranžie un sarkanie toņi ir siltāki par laikposma no 1951. līdz 1980. gadam vidējo, gaiši zilais ir vēsāks, bet pelēkajiem kvadrātiem vērtības nav. Gandrīz visi kvadrāti ir siltāki, un visstiprākā sasilšana ir tālajos ziemeļos.',
     caveats:
       'Vērtības ir izlīdzinātas 1200 kilometru rādiusā, tāpēc vietas ar maz stacijām balstās uz attālām, bet virs okeāna izmantotas jūras virsmas temperatūras analīzes. Dažiem kvadrātiem vērtības nav. Attiecībā pret citu bāzes laikposmu, piemēram, pirmsindustriālo, skaitļi mainās.',
     licenseNote: realMapCredit('lv', 'surface-temperature-anomalies') ?? '',
@@ -193,7 +193,7 @@ export const lv: Record<string, MapCopy> = {
     whyOnShelf:
       '2025. gadā 50% zemeslodes sauszemes, neskaitot Antarktīdu, bija vairāk dienu nekā vidēji ar vismaz spēcīgu siltuma stresu. ASV dienvidu daļās un Austrumāzijā šādu dienu bija līdz 45 vairāk nekā vidēji, bet Centrālāfrikā līdz aptuveni 110 dienām vairāk ar ļoti spēcīgu siltuma stresu, proti, sajūtamo temperatūru 38 °C vai vairāk. Lielākajā daļā Austrālijas un daļās Ziemeļāfrikas un Arābijas pussalas bija vairāk dienu ar ārkārtēju siltuma stresu nekā vidēji. Līdz trešdaļai zemeslodes, tostarp Āfrikas dienvidos un Dienvidāzijā, bija mazāk siltuma stresa dienu nekā vidēji.',
     howToRead:
-      'Katra krāsa rāda, par cik dienām vairāk vai mazāk nekā 1991. līdz 2020. gada vidējā 2025. gadā bija vismaz spēcīgs siltuma stress. Brūns un oranžs nozīmē vairāk dienu, gandrīz balts tuvu vidējam, bet violets mazāk dienu. Jo spēcīgāka krāsa, jo lielāka starpība. Okeāns un Antarktīda atstāti tukši.',
+      'Katra krāsa rāda, par cik dienām vairāk vai mazāk nekā laikposma no 1991. līdz 2020. gadam vidējā 2025. gadā bija vismaz spēcīgs siltuma stress. Brūns un oranžs nozīmē vairāk dienu, gandrīz balts tuvu vidējam, bet violets mazāk dienu. Jo spēcīgāka krāsa, jo lielāka starpība. Okeāns un Antarktīda atstāti tukši.',
     caveats:
       'Sajūtamā temperatūra aprēķināta no reanalīzes datiem 0,25 grāda režģī, un Antarktīda atrodas ārpus datu kopas. Karte rāda tikai dienu skaita izmaiņas salīdzinājumā ar vidējo no 1991. līdz 2020. gadam. Siltuma stresa kategorijas sākas ar 26 °C mērenam, 32 °C spēcīgam, 38 °C ļoti spēcīgam un 46 °C ārkārtējam. Lai lejupielādētu režģa datus, vajadzīgs bezmaksas Copernicus klimata datu krātuves konts.',
     licenseNote: realMapCredit('lv', 'outdoor-heat-stress') ?? '',
@@ -208,14 +208,14 @@ export const lv: Record<string, MapCopy> = {
           'Krāsas rāda dienu ar vismaz spēcīgu siltuma stresu skaita izmaiņas 2025. gadā salīdzinājumā ar vidējo no 1991. līdz 2020. gadam.',
         items: [
           { swatch: sw.heat.fewer50, label: 'Tumši violets, vismaz par 50 dienām mazāk' },
-          { swatch: sw.heat.fewer25, label: 'Violets, par 25 līdz 50 dienām mazāk' },
-          { swatch: sw.heat.fewer10, label: 'Ceriņkrāsa, par 10 līdz 25 dienām mazāk' },
-          { swatch: sw.heat.fewer1, label: 'Bāla ceriņkrāsa, par 1 līdz 10 dienām mazāk' },
+          { swatch: sw.heat.fewer25, label: 'Violets, par intervālu no 25 līdz 50 dienām mazāk' },
+          { swatch: sw.heat.fewer10, label: 'Ceriņkrāsa, par intervālu no 10 līdz 25 dienām mazāk' },
+          { swatch: sw.heat.fewer1, label: 'Bāla ceriņkrāsa, par intervālu no 1 līdz 10 dienām mazāk' },
           { swatch: sw.heat.nearFewer, label: 'Gandrīz balts, mazāk, bet ne vairāk kā par 1 dienu' },
           { swatch: sw.heat.nearMore, label: 'Krēmkrāsa, vairāk, bet ne vairāk kā par 1 dienu' },
-          { swatch: sw.heat.more1, label: 'Gaiši oranžs, par 1 līdz 10 dienām vairāk' },
-          { swatch: sw.heat.more10, label: 'Oranžs, par 10 līdz 25 dienām vairāk' },
-          { swatch: sw.heat.more25, label: 'Brūns, par 25 līdz 50 dienām vairāk' },
+          { swatch: sw.heat.more1, label: 'Gaiši oranžs, par intervālu no 1 līdz 10 dienām vairāk' },
+          { swatch: sw.heat.more10, label: 'Oranžs, par intervālu no 10 līdz 25 dienām vairāk' },
+          { swatch: sw.heat.more25, label: 'Brūns, par intervālu no 25 līdz 50 dienām vairāk' },
           { swatch: sw.heat.more50, label: 'Tumši brūns, vismaz par 50 dienām vairāk' },
           { swatch: sw.heat.ocean, label: 'Pelēkzils, okeāns un Antarktīda, vērtības nav' },
         ],

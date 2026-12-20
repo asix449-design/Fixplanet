@@ -299,7 +299,7 @@ const LABELS = {
   '2000 reconstruction': { ru: 'Реконструкция 2000 года', pl: 'Rekonstrukcja z 2000 roku', lv: '2000. gada rekonstrukcija' },
   '1943 schematic': { ru: 'Схема 1943 года', pl: 'Schemat z 1943 roku', lv: '1943. gada shēma' },
   'US Army 1943 schematic': { ru: 'Схема армии США 1943 года', pl: 'Schemat armii USA z 1943 roku', lv: 'ASV armijas 1943. gada shēma' },
-  '25 Aug-11 Sep 2011': { ru: '25 августа по 11 сентября 2011', pl: '25 sierpnia do 11 września 2011', lv: '2011. gada 25. augusts līdz 11. septembris' },
+  '25 Aug-11 Sep 2011': { ru: 'с 25 августа по 11 сентября 2011', pl: 'od 25 sierpnia do 11 września 2011', lv: 'no 2011. gada 25. augusta līdz 11. septembrim' },
   '2007-2013 surveys; 2014 model': {
     ru: 'исследования 2007-2013; модель 2014',
     pl: 'badania 2007-2013; model 2014',
@@ -332,7 +332,7 @@ const LABELS = {
   '100-500 CE (schematic)': { ru: '100-500 нашей эры (схема)', pl: '100-500 naszej ery (schemat)', lv: '100-500 mūsu ērā (shēma)' },
   '622-750 CE': { ru: '622-750 нашей эры', pl: '622-750 naszej ery', lv: '622-750 mūsu ērā' },
   'c. 1206-1294 CE': { ru: 'ок. 1206-1294 нашей эры', pl: 'ok. 1206-1294 naszej ery', lv: 'ap 1206-1294 mūsu ērā' },
-  'c. 1500-1860s CE': { ru: 'ок. 1500-1860-е нашей эры', pl: 'ok. 1500 do lat 60. XIX wieku', lv: 'ap 1500-1860. gadiem mūsu ērā' },
+  'c. 1500-1860s CE': { ru: 'ок. 1500-1860-е нашей эры', pl: 'od ok. 1500 do lat 60. XIX wieku', lv: 'ap 1500-1860. gadiem mūsu ērā' },
   '1858 (one year); mass emigration ~1840-1914': {
     ru: '1858 (один год); массовая эмиграция ~1840-1914',
     pl: '1858 (jeden rok); masowa emigracja ~1840-1914',
