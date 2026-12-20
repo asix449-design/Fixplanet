@@ -68,6 +68,12 @@ const rangeWord: Record<Locale, string> = {
   lv: 'līdz',
 };
 
+const rangeFromWord: Partial<Record<Locale, string>> = {
+  ru: 'от',
+  pl: 'od',
+  lv: 'no',
+};
+
 function isQualifier(value: string | null): value is Qualifier {
   return value === 'about' || value === 'more_than' || value === 'up_to' || value === 'can_be';
 }
@@ -377,10 +383,10 @@ function loadScale(entry: RegistryScale, locale: Locale): ValueScaleView {
     let markTicks: ValueScaleItem['markTicks'] = [];
     if (bar) {
       if (marks != null) {
-        spanLabel = marks.map((n) => formatScaleValue(n, format)).join(` ${rangeWord[locale]} `);
+        spanLabel = (rangeFromWord[locale] ? `${rangeFromWord[locale]} ` : '') + marks.map((n) => formatScaleValue(n, format)).join(` ${rangeWord[locale]} `);
         markTicks = marks.map((n) => ({ label: formatScaleValue(n, format), share: n / axisMax }));
       } else if (high != null) {
-        spanLabel = `${formattedValue} ${rangeWord[locale]} ${formatScaleValue(high, format)}`;
+        spanLabel = `${rangeFromWord[locale] ? `${rangeFromWord[locale]} ` : ''}${formattedValue} ${rangeWord[locale]} ${formatScaleValue(high, format)}`;
         solidShare = item.value / axisMax;
         bandShare = (high - item.value) / axisMax;
       } else {

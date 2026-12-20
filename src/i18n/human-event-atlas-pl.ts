@@ -153,7 +153,7 @@ export const plHumanEventAtlas: HumanEventAtlasCopy = {
     'atlantic-slave': {
       label: 'Atlantycki handel niewolnikami',
       title: 'Atlantycki handel niewolnikami: migracja przymusowa',
-      when: 'Około 1500 do lat 1860. Szczytowe stulecia zależą od celu; prawne zniesienie nie od razu kończyło cały przymus.',
+      when: 'Od około 1500 do lat 1860. Szczytowe stulecia zależą od celu; prawne zniesienie nie od razu kończyło cały przymus.',
       where:
         'Afryka Zachodnia i zachodnio-środkowa na Karaiby, do Brazylii i Ameryki Północnej. Handel wewnątrzafrykański i indyjskooceaniczny jest spokrewniony, ale nie całą historią tej płyty.',
       why: 'Europejski kolonialny popyt na pracę plantacyjną, afrykańska przemoc polityczna i podaż oraz system handlowy, który traktował ludzi jak ładunek. To migracja przymusowa, nie „emigracja”.',

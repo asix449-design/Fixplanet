@@ -153,7 +153,7 @@ export const lvHumanEventAtlas: HumanEventAtlasCopy = {
     'atlantic-slave': {
       label: 'Atlantijas vergu tirdzniecība',
       title: 'Atlantijas vergu tirdzniecība: piespiedu migrācija',
-      when: 'Ap 1500. līdz 1860. gadiem. Virsotnes gadsimti atšķiras pēc galamērķa; juridiskā atcelšana uzreiz neizbeidza visu piespiešanu.',
+      when: 'Apmēram no 1500. līdz 1860. gadiem. Virsotnes gadsimti atšķiras pēc galamērķa; juridiskā atcelšana uzreiz neizbeidza visu piespiešanu.',
       where:
         'Rietumāfrika un Rietumcentrālā Āfrika uz Karībām, Brazīliju un Ziemeļameriku. Iekšāfrikas un Indijas okeāna tirdzniecība ir saistīta, bet nav visas šīs plates stāsts.',
       why: 'Eiropas koloniālais pieprasījums pēc plantāciju darba, Āfrikas politiskā vardarbība un piedāvājums, tirdzniecības sistēma, kas cilvēkus veda kā kravu. Tā ir piespiedu migrācija, ne «emigrācija».',

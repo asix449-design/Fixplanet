@@ -8,9 +8,9 @@
   "items": {
     "cool-roof-indoor": {
       "name": "Chłodne dachy",
-      "valueLine": "o 1,2 do 3,3 °C niższa najwyższa temperatura w domu",
-      "hook": "W domach bez klimatyzacji dach odbijający światło słoneczne może obniżyć najwyższą temperaturę w pomieszczeniach o 1,2 do 3,3 °C.",
-      "detail": "Chłodny dach odbija więcej energii słonecznej niż ciemny dzięki jasnej powłoce, membranie, dachówce albo gontowi. W domach z klimatyzacją, według agencji, może obniżyć szczytowe zapotrzebowanie na chłodzenie o 11 do 27 procent. W zimnym klimacie może nieco zwiększyć zimą koszty ogrzewania, ale zdaniem agencji letnie oszczędności zwykle to przewyższają.",
+      "valueLine": "o wartość od 1,2 do 3,3 °C niższa najwyższa temperatura w domu",
+      "hook": "W domach bez klimatyzacji dach odbijający światło słoneczne może obniżyć najwyższą temperaturę w pomieszczeniach o wartość od 1,2 do 3,3 °C.",
+      "detail": "Chłodny dach odbija więcej energii słonecznej niż ciemny dzięki jasnej powłoce, membranie, dachówce albo gontowi. W domach z klimatyzacją, według agencji, może obniżyć szczytowe zapotrzebowanie na chłodzenie o wartość od 11 do 27 procent. W zimnym klimacie może nieco zwiększyć zimą koszty ogrzewania, ale zdaniem agencji letnie oszczędności zwykle to przewyższają.",
       "caption": "Białe schodkowe dachy domu na wybrzeżu Bermudów, zdjęcie z maja 1994 roku.",
       "credit": "Zdjęcie: Acroterion, za pośrednictwem Wikimedia Commons, licencja Creative Commons Uznanie autorstwa na tych samych warunkach 3.0. Zmniejszono.",
       "sources": [
