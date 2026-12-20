@@ -1347,6 +1347,33 @@ export const innovationMeta: InnovationMeta[] = [
       ),
     ],
   },
+  {
+    slug: 'ai-animal-communication',
+    gridSourceLabel: 'Nature',
+    area: 'ai',
+    status: 'research',
+    image: img(
+      'ai-animal-communication.webp',
+      'Gabriel Barathieu',
+      'CC BY-SA 2.0',
+      'https://commons.wikimedia.org/wiki/File:Mother_and_baby_sperm_whale.jpg',
+      { width: 1200, height: 675 },
+    ),
+    sources: [
+      cite(
+        'Nature Ecology & Evolution: African elephants address one another with individually specific name-like calls (10 June 2024)',
+        'https://www.nature.com/articles/s41559-024-02420-w',
+      ),
+      cite(
+        'Nature Communications: Contextual and combinatorial structure in sperm whale vocalisations (7 May 2024)',
+        'https://www.nature.com/articles/s41467-024-47221-8',
+      ),
+      cite(
+        'Springer Nature: Automatic Deep-Learning-Based Classification of Bottlenose Dolphin Signature Whistles (4 October 2024)',
+        'https://link.springer.com/rwe/10.1007/978-3-031-50256-9_143',
+      ),
+    ],
+  },
 ];
 
 export function isInnovationArea(value: string | undefined): value is InnovationArea {

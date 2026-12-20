@@ -35,6 +35,12 @@ const cfsAlliance =
 const cfsPlasma =
   'https://blog.cfs.energy/why-cfs-is-confident-well-demonstrate-net-fusion-energy-q1/';
 const toraxCode = 'https://github.com/google-deepmind/torax';
+const ccBySa20 = 'https://creativecommons.org/licenses/by-sa/2.0/';
+const elephantPaper = 'https://www.nature.com/articles/s41559-024-02420-w';
+const elephantCorrection = 'https://www.nature.com/articles/s41559-025-02823-3';
+const whalePaper = 'https://www.nature.com/articles/s41467-024-47221-8';
+const dolphinChapter = 'https://link.springer.com/rwe/10.1007/978-3-031-50256-9_143';
+const whalePhoto = 'https://commons.wikimedia.org/wiki/File:Mother_and_baby_sperm_whale.jpg';
 const tearingPaper = 'https://www.nature.com/articles/s41586-024-07024-9';
 
 export const aiScienceLv: Record<string, InnovationCopy> = {
@@ -207,6 +213,46 @@ export const aiScienceLv: Record<string, InnovationCopy> = {
       cite(
         'Vikikrātuve: 2017 TOCAMAC Fusion Chamber N0689, DIII-D vakuuma kameras foto (2017 TOCAMAC Fusion Chamber N0689, photo of the DIII-D vacuum vessel)',
         diiid,
+      ),
+    ],
+  }),
+  'ai-animal-communication': card({
+    title: 'Mākslīgais intelekts un dzīvnieku saziņa',
+    hook: 'Trīs 2024. gadā publicēti pētījumi rāda, kā ieraksti un skaitļošanas analīze palīdz zinātniekiem pētīt ziloņu, kašalotu un delfīnu skaņas. Mašīnmācīšanās modelis paredzēja, kuram zilonim adresēta skaņa, detalizēta kašalotu klikšķu analīze atklāja to kodu, proti, īsu klikšķu virkņu, kombinatorisko uzbūvi, bet dziļais neironu tīkls pēc pudeļdeguna delfīnu atpazīšanas svilpieniem noteica, kurš indivīds tos izdevis. Neviens no šiem rezultātiem nav tulkotājs starp dzīvniekiem un cilvēkiem.',
+    imageAlt:
+      'Ilustratīva fotogrāfija ar kašalota mātīti un mazuli, kas peld zem ūdens pie Maurīcijas krastiem.',
+    caption:
+      'Ilustratīva fotogrāfija ar kašalota mātīti un mazuli, kas peld zem ūdens pie Maurīcijas krastiem. Kad kašaloti sazinās savā starpā, tie apmainās ar īsām klikšķu virknēm, ko sauc par kodām.',
+    figureCredit:
+      'Foto: Gabriel Barathieu, caur Vikikrātuvi, licence Creative Commons Atsauce, tādi paši noteikumi 2.0 (https://creativecommons.org/licenses/by-sa/2.0/). Faila lapa: https://commons.wikimedia.org/wiki/File:Mother_and_baby_sperm_whale.jpg',
+    licenseLabel: 'Creative Commons Atsauce, tādi paši noteikumi 2.0',
+    licenseUrl: ccBySa20,
+    what: 'Bioakustika pēta skaņas, ko izdod dzīvnieki. Mašīnmācīšanās, proti, metožu kopums, kurā datorprogramma atrod likumsakarības datos, palīdz kārtot lielas ierakstu kolekcijas un pārbaudīt, vai skaņa nes informāciju par to, kas to izdevis, kam tā bija adresēta vai kā tā uzbūvēta. 2024. gada 10. jūnijā žurnāls Nature Ecology & Evolution publicēja Maikla Pārdo un kolēģu pētījumu par savvaļas Āfrikas savannas ziloņiem Kenijā. Viņi analizēja 469 skaņas, ko 101 zilonis adresēja 117 saņēmējiem. Nejaušā meža modelis, kas apvieno daudzu lēmumu koku atbildes, pareizi noteica paredzēto saņēmēju 27,5 procentiem skaņu, savukārt modeļi, kuriem deva nejauši sajauktas akustiskās pazīmes, vidēji to izdarīja 8,0 procentos gadījumu. 2024. gada 7. maijā žurnāls Nature Communications publicēja Pratjušas Šarmas un kolēģu pētījumu no projekta Project CETI, kas veltīts kašalotu saziņai. Tajā analizētas 8719 Austrumkarību klana kašalotu kodas. 2024. gada 4. oktobrī Frantsa Jensena, Leilas Sejas un viņu kolēģu nodaļa grāmatā par trokšņa ietekmi uz ūdens dzīvi aprakstīja dziļo konvolūcijas neironu tīklu, modeļu veidu, ko bieži izmanto attēliem; to apmācīja noteikt, kurš pudeļdeguna delfīns izdevis atpazīšanas svilpienu.',
+    problem:
+      'Dzīvnieku skaņas ir grūti pētīt, jo pats ieraksts reti parāda, kas izdevis skaņu un kam tā bija jādzird. Šo kontekstu dod ilgi lauka pētījumi. Ziloņu ieraksti veikti Samburu un Buffalo Springs rezervātos un Amboseli nacionālajā parkā Kenijā, kur ziloņus novēro jau gadu desmitiem. Delfīnu modelis izmantoja ierakstus no veselības pārbaudēm Sarasotā Floridā, kur ir zināms atsevišķu delfīnu vecums, dzimums un radniecība; 37 gadu laikā šajā ierakstu bibliotēkā bija uzkrātas 930 ierakstu sesijas ar 296 delfīniem. Skaitļošanas metodes ļauj pārbaudīt jautājumus, ko lēni izšķirt pēc dzirdes, piemēram, vai skaņa norāda uz konkrētu klausītāju vai vai klikšķu virknes veidotas no mazākām daļām. Ziloņu pētījumā pārbaudīja arī to, vai paši dzīvnieki reaģē uz šādām iezīmēm. Ierakstus atskaņoja 17 savvaļas ziloņiem. Kad zilonis dzirdēja skaņu, kas sākotnēji bija adresēta viņam, tas ātrāk piegāja pie skaļruņa, ātrāk atbildēja un izdeva vairāk skaņu nekā tad, kad dzirdēja tā paša ziloņa skaņu, kas adresēta citam zilonim.',
+    how: 'Ziloņu rādītājs 27,5 procenti ikdienas izpratnē ir zems, taču tas ir daudz augstāks par 8,0 procentiem, ko gaidītu nejaušas minēšanas gadījumā, un tieši šo salīdzinājumu autori pārbauda. Viņu rezultāti arī liecina, ka ziloņi neuzrunā cits citu, atdarinot saņēmēja skaņas, atšķirībā no pudeļdeguna delfīniem un dažiem papagaiļiem, kas kopē tā dzīvnieka atpazīšanas signālu, kuru uzrunā. Kašalotu pētījums ir anotētu klikšķu uzbūves analīze, nevis mašīnmācīšanās klasifikators. Iepriekš visas 8719 kodas, kas ierakstītas no 2005. līdz 2018. gadam, bija sadalītas 21 tipā. Autori apraksta četras pazīmes, kas savstarpēji kombinējas: ritmu, proti, intervālu rakstu starp klikšķiem, ar 18 ritma tipiem; tempu, proti, kopējo ilgumu, ar 5 tempa tipiem; rubato, pakāpeniskas ilguma izmaiņas blakus esošās kodās; un ornamentāciju, papildu klikšķi beigās, kas sastopams 4 procentos kodu. Šo kopumu viņi sauc par kašalotu fonētisko alfabētu un lēš, ka informācijas daudzums, ko var nest viena koda, var būt līdz divām reizēm lielāks, nekā pieļāva agrākie apraksti. Delfīnu tīklu apmācīja ar 200 atpazīšanas svilpieniem no katra no 70 pudeļdeguna delfīniem, un tas pieskīra svilpienu pareizajam indivīdam ar 95,8 procentu precizitāti. Versija, kas apmācīta ar izstieptiem, augstumā nobīdītiem un ar troksni sajauktiem piemēriem, sasniedza 94,5 procentus tīros ierakstos un 92,6 procentus, kad svilpieni bija sajaukti ar dabisku fona troksni.',
+    risks:
+      'Mašīnmācīšanās atrod statistiskas saiknes starp skaņu rakstiem, uzvedību un sociālo kontekstu. Tas nav tas pats, kas atšifrēt cilvēku valodai līdzīgu valodu, un tas nav divvirzienu tulkotājs. Ziloņu pētījuma autori raksta, ka balss iezīmes izskaidro tikai nelielu daļu atšķirību starp skaņām, bet modelis, kas apmācīts ar dažu ziloņu skaņām, nespēja noteikt citu ziloņu skaņu saņēmēju labāk par nejaušu minēšanu. 2025. gada 17. jūlijā publicēts labojums izlaboja vērtēšanas kļūdas ziloņu ierakstu atskaņošanas eksperimentu datos un norādīja, ka neviens no rezultātiem pēc būtības nav mainījies. Kašalotu pētījuma autori raksta, ka daudzu kodu saziņas funkcija joprojām ir atklāts jautājums un ka nozīmes pārbaudei būtu vajadzīgi ierakstu atskaņošanas eksperimenti; pret šādiem eksperimentiem viņi izturas piesardzīgi, jo kašaloti ir jutīga suga. Delfīnu klasifikators nosaka, kurš pudeļdeguna delfīns izdevis atpazīšanas svilpienu, vienā labi izpētītā populācijā; tas nepasaka, ko šis svilpiens nozīmē.',
+    sources: [
+      cite(
+        'Nature Ecology & Evolution: Āfrikas ziloņi uzrunā cits citu ar individuāli specifiskām, vārdiem līdzīgām skaņām, 2024. gada 10. jūnijs (African elephants address one another with individually specific name-like calls)',
+        elephantPaper,
+      ),
+      cite(
+        'Nature Ecology & Evolution: autoru labojums rakstam par Āfrikas ziloņiem, 2025. gada 17. jūlijs (Author Correction: African elephants address one another with individually specific name-like calls)',
+        elephantCorrection,
+      ),
+      cite(
+        'Nature Communications: kontekstuālā un kombinatoriskā struktūra kašalotu skaņās, 2024. gada 7. maijs (Contextual and combinatorial structure in sperm whale vocalisations)',
+        whalePaper,
+      ),
+      cite(
+        'Springer Nature: automātiska pudeļdeguna delfīnu atpazīšanas svilpienu klasifikācija ar dziļo mācīšanos, nodaļa grāmatā par trokšņa ietekmi uz ūdens dzīvi, 2024. gada 4. oktobris (Automatic Deep-Learning-Based Classification of Bottlenose Dolphin Signature Whistles, The Effects of Noise on Aquatic Life)',
+        dolphinChapter,
+      ),
+      cite(
+        'Vikikrātuve: kašalota mātīte ar mazuli, foto (Mother and baby sperm whale, photo)',
+        whalePhoto,
       ),
     ],
   }),
