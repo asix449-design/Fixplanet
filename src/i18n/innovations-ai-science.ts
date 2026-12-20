@@ -44,6 +44,12 @@ const cfsAlliance =
 const cfsPlasma =
   'https://blog.cfs.energy/why-cfs-is-confident-well-demonstrate-net-fusion-energy-q1/';
 const toraxCode = 'https://github.com/google-deepmind/torax';
+const ccBySa20 = 'https://creativecommons.org/licenses/by-sa/2.0/';
+const elephantPaper = 'https://www.nature.com/articles/s41559-024-02420-w';
+const elephantCorrection = 'https://www.nature.com/articles/s41559-025-02823-3';
+const whalePaper = 'https://www.nature.com/articles/s41467-024-47221-8';
+const dolphinChapter = 'https://link.springer.com/rwe/10.1007/978-3-031-50256-9_143';
+const whalePhoto = 'https://commons.wikimedia.org/wiki/File:Mother_and_baby_sperm_whale.jpg';
 const tearingPaper = 'https://www.nature.com/articles/s41586-024-07024-9';
 
 export const aiScience: Record<Locale, Record<string, InnovationCopy>> = {
@@ -202,6 +208,46 @@ export const aiScience: Record<Locale, Record<string, InnovationCopy>> = {
         cite(
           'Wikimedia Commons: 2017 TOCAMAC Fusion Chamber N0689 (photo of the DIII-D vacuum vessel)',
           diiid,
+        ),
+      ],
+    }),
+    'ai-animal-communication': card({
+      title: 'Artificial intelligence and animal communication',
+      hook: 'Three studies published in 2024 show how recordings and computational analysis help researchers study the sounds of elephants, sperm whales and dolphins. A machine learning model predicted which elephant a call was addressed to, a detailed analysis of sperm whale clicks found a combinatorial structure in their codas, and a deep neural network matched dolphin signature whistles to the individual that made them. None of these results is a translator between animals and people.',
+      imageAlt:
+        'Illustrative photograph of a mother sperm whale and her calf swimming underwater off Mauritius.',
+      caption:
+        'Illustrative photograph of a mother sperm whale and her calf swimming underwater off Mauritius. Sperm whales exchange sequences of clicks called codas when they socialise.',
+      figureCredit:
+        'Photo: Gabriel Barathieu, via Wikimedia Commons, licence Creative Commons Attribution-ShareAlike 2.0 (https://creativecommons.org/licenses/by-sa/2.0/). File page: https://commons.wikimedia.org/wiki/File:Mother_and_baby_sperm_whale.jpg',
+      licenseLabel: 'Creative Commons Attribution-ShareAlike 2.0',
+      licenseUrl: ccBySa20,
+      what: 'Bioacoustics is the study of the sounds that animals make. Machine learning, a set of methods in which a computer program finds patterns in data, can sort large collections of recordings and test whether a sound carries information about who made it, who it was aimed at, or how it is built. On 10 June 2024 the journal Nature Ecology and Evolution published a study of wild African savannah elephants in Kenya by Michael Pardo and colleagues. They analysed 469 calls made by 101 callers to 117 receivers. A random forest model, which combines the answers of many decision trees, correctly identified the intended receiver for 27.5 percent of the calls, against an average of 8.0 percent for models given randomly shuffled acoustic features. On 7 May 2024 the journal Nature Communications published a study by Pratyusha Sharma and colleagues from Project CETI, a research effort on sperm whale communication. It analysed 8719 codas, short sequences of clicks, from the Eastern Caribbean clan of sperm whales. On 4 October 2024 a chapter by Frants Jensen, Laela Sayigh and colleagues in the book The Effects of Noise on Aquatic Life described a deep convolutional neural network, a type of model often used for images, trained to tell which bottlenose dolphin produced a signature whistle.',
+      problem:
+        'Animal sounds are hard to study because a recording rarely shows by itself who called and who was meant to hear the call. Long field studies supply that context. The elephant recordings came from Samburu and Buffalo Springs National Reserves and Amboseli National Park in Kenya, where the elephants have been monitored for decades. The dolphin model used recordings from health assessments in Sarasota, Florida, where the age, sex and family ties of individual dolphins are known; after 37 years that recording library held 930 recording sessions of 296 dolphins. Computational methods can then test questions that are slow to check by ear, such as whether a call points to a particular listener or whether click sequences are built from smaller parts. The elephant study also tested whether the animals themselves react to these labels. Researchers played recordings to 17 wild elephants. When an elephant heard a call originally addressed to it, it approached the loudspeaker more quickly, answered more quickly and produced more calls than when it heard a call from the same caller addressed to a different elephant.',
+      how: 'The elephant figure of 27.5 percent is low in everyday terms, but it is far above the 8.0 percent expected by chance, and that comparison is what the authors test. Their results also suggest that elephants do not address one another by imitating the calls of the receiver, unlike bottlenose dolphins and some parrots, which copy the signature call of the animal they address. The sperm whale study is a structural analysis of annotated clicks rather than a machine learning classifier. Earlier work had grouped the 8719 codas, recorded from 2005 to 2018, into 21 coda types. The authors describe four features that combine: rhythm, the pattern of intervals between clicks, with 18 rhythm types; tempo, the overall duration, with 5 tempo types; rubato, a smooth change of duration across neighbouring codas; and ornamentation, an extra click at the end, found in 4 percent of codas. They call this set a sperm whale phonetic alphabet and estimate that the information a coda could carry may be up to twice as large as earlier descriptions allowed. The dolphin network was trained on 200 signature whistles from each of 70 dolphins and assigned a whistle to the correct individual with 95.8 percent accuracy. A version trained with stretched, pitch shifted and noise mixed examples reached 94.5 percent on clear recordings and 92.6 percent when the whistles were mixed with natural background noise.',
+      risks:
+        'Machine learning finds statistical links between sound patterns, behaviour and social context. That is not the same as decoding a language like human language, and it is not a two-way translator. The elephant authors write that the vocal labels account for only a small fraction of the variation in the calls, and a model trained on some callers could not identify the receiver of calls from other callers better than chance. A correction published on 17 July 2025 fixed scoring errors in the elephant playback data and stated that none of the results changed in substance. The sperm whale authors state that the communicative function of many codas remains an open question, and that playback experiments would be needed to test meaning; they treat such experiments cautiously because sperm whales are a vulnerable species. The dolphin classifier identifies which dolphin made a signature whistle in one well studied population; it does not say what the whistle means,',
+      sources: [
+        cite(
+          'Nature Ecology and Evolution: African elephants address one another with individually specific name-like calls (10 June 2024)',
+          elephantPaper,
+        ),
+        cite(
+          'Nature Ecology and Evolution: Author Correction, African elephants address one another with individually specific name-like calls (17 July 2025)',
+          elephantCorrection,
+        ),
+        cite(
+          'Nature Communications: Contextual and combinatorial structure in sperm whale vocalisations (7 May 2024)',
+          whalePaper,
+        ),
+        cite(
+          'Springer Nature: Automatic Deep-Learning-Based Classification of Bottlenose Dolphin Signature Whistles, chapter in The Effects of Noise on Aquatic Life (4 October 2024)',
+          dolphinChapter,
+        ),
+        cite(
+          'Wikimedia Commons: Mother and baby sperm whale (photo)',
+          whalePhoto,
         ),
       ],
     }),

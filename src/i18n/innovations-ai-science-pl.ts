@@ -35,6 +35,12 @@ const cfsAlliance =
 const cfsPlasma =
   'https://blog.cfs.energy/why-cfs-is-confident-well-demonstrate-net-fusion-energy-q1/';
 const toraxCode = 'https://github.com/google-deepmind/torax';
+const ccBySa20 = 'https://creativecommons.org/licenses/by-sa/2.0/';
+const elephantPaper = 'https://www.nature.com/articles/s41559-024-02420-w';
+const elephantCorrection = 'https://www.nature.com/articles/s41559-025-02823-3';
+const whalePaper = 'https://www.nature.com/articles/s41467-024-47221-8';
+const dolphinChapter = 'https://link.springer.com/rwe/10.1007/978-3-031-50256-9_143';
+const whalePhoto = 'https://commons.wikimedia.org/wiki/File:Mother_and_baby_sperm_whale.jpg';
 const tearingPaper = 'https://www.nature.com/articles/s41586-024-07024-9';
 
 export const aiSciencePl: Record<string, InnovationCopy> = {
@@ -207,6 +213,46 @@ export const aiSciencePl: Record<string, InnovationCopy> = {
       cite(
         'Wikimedia Commons: 2017 TOCAMAC Fusion Chamber N0689, zdjęcie komory próżniowej DIII-D (2017 TOCAMAC Fusion Chamber N0689, photo of the DIII-D vacuum vessel)',
         diiid,
+      ),
+    ],
+  }),
+  'ai-animal-communication': card({
+    title: 'Sztuczna inteligencja i komunikacja zwierząt',
+    hook: 'Trzy badania opublikowane w 2024 roku pokazują, jak nagrania i analiza obliczeniowa pomagają naukowcom badać dźwięki słoni, kaszalotów i delfinów. Model uczenia maszynowego przewidywał, do którego słonia skierowany jest głos, szczegółowa analiza trzasków kaszalotów ujawniła kombinatoryczną strukturę ich kod, czyli krótkich sekwencji trzasków, a głęboka sieć neuronowa rozpoznawała po gwizdach rozpoznawczych butlonosów, który osobnik je wydał. Żaden z tych wyników nie jest tłumaczem między zwierzętami a ludźmi.',
+    imageAlt:
+      'Ilustracyjne zdjęcie samicy kaszalota z młodym, płynących pod wodą u wybrzeży Mauritiusa.',
+    caption:
+      'Ilustracyjne zdjęcie samicy kaszalota z młodym, płynących pod wodą u wybrzeży Mauritiusa. Kiedy kaszaloty komunikują się ze sobą, wymieniają krótkie sekwencje trzasków, nazywane kodami.',
+    figureCredit:
+      'Zdjęcie: Gabriel Barathieu, za pośrednictwem Wikimedia Commons, licencja Creative Commons Uznanie autorstwa na tych samych warunkach 2.0 (https://creativecommons.org/licenses/by-sa/2.0/). Strona pliku: https://commons.wikimedia.org/wiki/File:Mother_and_baby_sperm_whale.jpg',
+    licenseLabel: 'Creative Commons Uznanie autorstwa na tych samych warunkach 2.0',
+    licenseUrl: ccBySa20,
+    what: 'Bioakustyka bada dźwięki wydawane przez zwierzęta. Uczenie maszynowe, czyli zestaw metod, w których program komputerowy znajduje prawidłowości w danych, pomaga porządkować duże zbiory nagrań i sprawdzać, czy dźwięk niesie informację o tym, kto go wydał, do kogo był skierowany lub jak jest zbudowany. 10 czerwca 2024 roku czasopismo Nature Ecology & Evolution opublikowało badanie dzikich afrykańskich słoni sawannowych w Kenii, przeprowadzone przez Michaela Pardo i współpracowników. Przeanalizowali oni 469 głosów, które 101 słoni skierowało do 117 odbiorców. Model lasu losowego, łączący odpowiedzi wielu drzew decyzyjnych, poprawnie wskazał zamierzonego odbiorcę dla 27,5 procent głosów, podczas gdy modele, którym podano losowo przemieszane cechy akustyczne, osiągały średnio 8,0 procent. 7 maja 2024 roku czasopismo Nature Communications opublikowało badanie Pratyushy Sharmy i współpracowników z projektu Project CETI, poświęconego komunikacji kaszalotów. Przeanalizowano w nim 8719 kod kaszalotów ze wschodniokaraibskiego klanu. 4 października 2024 roku rozdział Frantsa Jensena, Laeli Sayigh i ich współpracowników w książce o wpływie hałasu na życie wodne opisał głęboką splotową sieć neuronową, rodzaj modelu często stosowanego do obrazów, którą nauczono rozpoznawać, który butlonos wydał gwizd rozpoznawczy.',
+    problem:
+      'Dźwięki zwierząt trudno badać, ponieważ samo nagranie rzadko pokazuje, kto wydał dźwięk i kto miał go usłyszeć. Tego kontekstu dostarczają długie badania terenowe. Nagrania słoni pochodzą z rezerwatów Samburu i Buffalo Springs oraz z parku narodowego Amboseli w Kenii, gdzie słonie są obserwowane od dziesięcioleci. Model dla delfinów wykorzystał nagrania z badań stanu zdrowia w Sarasocie na Florydzie, gdzie znane są wiek, płeć i więzy rodzinne poszczególnych delfinów; po 37 latach ta biblioteka nagrań obejmowała 930 sesji nagraniowych 296 delfinów. Metody obliczeniowe pozwalają wtedy sprawdzać pytania, które trudno rozstrzygnąć na słuch, na przykład czy głos wskazuje na konkretnego słuchacza albo czy sekwencje trzasków są zbudowane z mniejszych części. W badaniu słoni sprawdzono też, czy same zwierzęta reagują na takie etykiety. Nagrania odtwarzano 17 dzikim słoniom. Kiedy słoń słyszał głos pierwotnie skierowany do niego, szybciej podchodził do głośnika, szybciej odpowiadał i wydawał więcej głosów niż wtedy, gdy słyszał głos tego samego słonia skierowany do innego słonia.',
+    how: 'Wynik 27,5 procent dla słoni w potocznym sensie jest niski, ale znacznie przewyższa 8,0 procent oczekiwane przy przypadkowym zgadywaniu, i właśnie to porównanie sprawdzają autorzy. Ich wyniki wskazują też, że słonie nie zwracają się do siebie, naśladując głosy odbiorcy, w odróżnieniu od butlonosów i niektórych papug, które kopiują rozpoznawczy sygnał osobnika, do którego się zwracają. Badanie kaszalotów jest analizą struktury opisanych trzasków, a nie klasyfikatorem opartym na uczeniu maszynowym. Wcześniej wszystkie 8719 kod, nagranych od 2005 do 2018 roku, podzielono na 21 typów. Autorzy opisują cztery cechy, które się ze sobą łączą: rytm, czyli układ odstępów między trzaskami, z 18 typami rytmu; tempo, czyli całkowity czas trwania, z 5 typami tempa; rubato, płynną zmianę czasu trwania w sąsiednich kodach; oraz ornamentację, dodatkowy trzask na końcu, występujący w 4 procentach kod. Ten zestaw nazywają fonetycznym alfabetem kaszalotów i szacują, że ilość informacji, jaką może nieść jedna koda, może być nawet dwukrotnie większa, niż dopuszczały wcześniejsze opisy. Sieć dla delfinów uczono na 200 gwizdach rozpoznawczych każdego z 70 butlonosów, a gwizd przypisała właściwemu osobnikowi z dokładnością 95,8 procent. Wersja uczona na przykładach rozciągniętych, przesuniętych w wysokości dźwięku i zmieszanych z szumem osiągnęła 94,5 procent na czystych nagraniach i 92,6 procent, gdy gwizdy zmieszano z naturalnym hałasem tła.',
+    risks:
+      'Uczenie maszynowe znajduje statystyczne powiązania między wzorcami dźwięków, zachowaniem i kontekstem społecznym. To nie to samo co rozszyfrowanie języka podobnego do ludzkiego i nie jest to dwukierunkowy tłumacz. Autorzy badania słoni piszą, że etykiety głosowe odpowiadają tylko za niewielką część różnic między głosami, a model nauczony na jednych słoniach nie potrafił wskazywać odbiorcy głosów innych słoni lepiej niż przypadkowe zgadywanie. Sprostowanie opublikowane 17 lipca 2025 roku poprawiło błędy w ocenie danych z doświadczeń z odtwarzaniem nagrań słoniom i podało, że żaden z wyników nie zmienił się co do istoty. Autorzy badania kaszalotów piszą, że funkcja komunikacyjna wielu kod pozostaje kwestią otwartą i że do sprawdzenia znaczenia potrzebne byłyby doświadczenia z odtwarzaniem nagrań; podchodzą do takich doświadczeń ostrożnie, ponieważ kaszaloty należą do gatunków wrażliwych. Klasyfikator delfinów rozpoznaje, który butlonos wydał gwizd rozpoznawczy, w jednej dobrze zbadanej populacji; nie mówi, co ten gwizd oznacza.',
+    sources: [
+      cite(
+        'Nature Ecology & Evolution: słonie afrykańskie zwracają się do siebie indywidualnie swoistymi głosami podobnymi do imion, 10 czerwca 2024 roku (African elephants address one another with individually specific name-like calls)',
+        elephantPaper,
+      ),
+      cite(
+        'Nature Ecology & Evolution: sprostowanie autorów do artykułu o słoniach afrykańskich, 17 lipca 2025 roku (Author Correction: African elephants address one another with individually specific name-like calls)',
+        elephantCorrection,
+      ),
+      cite(
+        'Nature Communications: kontekstowa i kombinatoryczna struktura dźwięków kaszalotów, 7 maja 2024 roku (Contextual and combinatorial structure in sperm whale vocalisations)',
+        whalePaper,
+      ),
+      cite(
+        'Springer Nature: automatyczna klasyfikacja gwizdów rozpoznawczych butlonosów za pomocą głębokiego uczenia, rozdział w książce o wpływie hałasu na życie wodne, 4 października 2024 roku (Automatic Deep-Learning-Based Classification of Bottlenose Dolphin Signature Whistles, The Effects of Noise on Aquatic Life)',
+        dolphinChapter,
+      ),
+      cite(
+        'Wikimedia Commons: samica kaszalota z młodym, zdjęcie (Mother and baby sperm whale, photo)',
+        whalePhoto,
       ),
     ],
   }),
