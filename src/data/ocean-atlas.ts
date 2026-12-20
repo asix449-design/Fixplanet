@@ -17,6 +17,7 @@ export const oceanAtlasCoreSlugs = [
   'el-nino',
   'ocean-currents',
   'sea-surface-salinity',
+  'seafloor-topography',
 ] as const;
 
 export const oceanAtlasSlugs = [
@@ -611,6 +612,48 @@ export const oceanAtlasMeta: OceanAtlasMeta[] = [
       cite(
         "IPCC Sixth Assessment Report, Working Group I, Chapter 9: Ocean, Cryosphere and Sea Level Change",
         "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-9",
+      ),
+    ],
+  },
+  {
+    slug: 'seafloor-topography',
+    preview: "seafloor-topography-nasa.webp",
+    sourceOrg: "NASA Earth Observatory / GEBCO / NOAA NCEI / IHO",
+    sourceLabel: "NASA Blue Marble Topography and Bathymetry / GEBCO Seabed 2030",
+    sourceUrl: "https://visibleearth.nasa.gov/images/73801/september-blue-marble-next-generation-w-topography-and-bathymetry",
+    usesCoastline: false,
+    sources: [
+      cite(
+        "NASA Earth Observatory / Visible Earth: Blue Marble Next Generation Topography and Bathymetry",
+        "https://visibleearth.nasa.gov/images/73801/september-blue-marble-next-generation-w-topography-and-bathymetry",
+      ),
+      cite(
+        "International Hydrographic Organization (2026): Global seabed mapping reaches 28.7% (Seabed 2030)",
+        "https://iho.int/en/global-seabed-mapping-reaches-new-milestone-as-five-million-square-kilometres-added-in-a-year",
+      ),
+      cite(
+        "GEBCO: General Bathymetric Chart of the Oceans mapping projects",
+        "https://www.gebco.net/about/committees-and-groups/scrum/mapping-projects",
+      ),
+      cite(
+        "NOAA National Centers for Environmental Information: ETOPO 2022 Global Relief Model",
+        "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
+      ),
+      cite(
+        "NOAA National Ocean Service: What is bathymetry?",
+        "https://oceanservice.noaa.gov/facts/bathymetry.html",
+      ),
+      cite(
+        "NOAA National Ocean Service: How deep is the ocean?",
+        "https://oceanservice.noaa.gov/facts/oceandepth.html",
+      ),
+      cite(
+        "NASA Scientific Visualization Studio (2025): SWOT Vertical Gravity Gradient (SVS 5519)",
+        "https://svs.gsfc.nasa.gov/5519/",
+      ),
+      cite(
+        "Yu, Sandwell et al., Science (2024): Abyssal marine tectonics from the SWOT mission",
+        "https://www.science.org/doi/10.1126/science.ads4472",
       ),
     ],
   },

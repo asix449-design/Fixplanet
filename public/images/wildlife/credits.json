@@ -1292,5 +1292,26 @@
     "artist": "Flower Garden Banks National Marine Sanctuary, NOAA (Eckert) / Wikimedia Commons",
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhincodon_typus_fgbnms.jpg"
+  },
+  {
+    "slug": "scarce-fritillary",
+    "file": "scarce-fritillary.webp",
+    "artist": "Evgeny Boginsky / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSC_0531_Euphydryas_maturna.jpg"
+  },
+  {
+    "slug": "dorcas-gazelle",
+    "file": "dorcas-gazelle.webp",
+    "artist": "Slim Alileche / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gazelle_dorcas_1.jpg"
+  },
+  {
+    "slug": "african-wild-ass",
+    "file": "african-wild-ass.webp",
+    "artist": "C. Smeenk / Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Equus_africanus_somaliensis.jpg"
   }
 ]

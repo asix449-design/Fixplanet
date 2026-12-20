@@ -98,7 +98,7 @@
   },
   "scope": {
    "global": "global assessment",
-   "europe": null,
+   "europe": "European assessment",
    "mediterranean": null,
    "national": null
   },
@@ -307,7 +307,7 @@
   },
   "scope": {
    "global": "глобальная оценка",
-   "europe": null,
+   "europe": "европейская оценка",
    "mediterranean": null,
    "national": null
   },
@@ -526,7 +526,7 @@
   },
   "scope": {
    "global": "ocena globalna",
-   "europe": null,
+   "europe": "ocena europejska",
    "mediterranean": null,
    "national": null
   },
@@ -755,7 +755,7 @@
   },
   "scope": {
    "global": "globālais novērtējums",
-   "europe": null,
+   "europe": "Eiropas novērtējums",
    "mediterranean": null,
    "national": null
   },

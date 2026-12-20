@@ -309,6 +309,41 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
         "filePageLabel": "File page"
       }
+    },
+    "scarce-fritillary": {
+      "commonName": "Scarce fritillary",
+      "nameSource": "https://www.iucnredlist.org/species/10713/211379250",
+      "hook": "A checkered orange-and-cream woodland butterfly of sunlit damp forest clearings whose caterpillars begin life in silk webs on ash trees before descending to forest-floor herbs.",
+      "imageAlt": "A scarce fritillary butterfly showing orange, cream and dark-brown checkered undersides while nectaring on yellow flowers",
+      "what": "The scarce fritillary (Euphydryas maturna) is a brush-footed butterfly with a wingspan of 35 to 50 mm. Its upper wings carry bold orange-red and pale cream bands crossed by dark veins, while the undersides display sharp brick-red and yellowish-white patches. In Europe, the International Union for Conservation of Nature lists the species as Vulnerable.",
+      "range": "The species occurs across temperate Eurasia from Central and Eastern Europe, including Latvia, Poland and Russia, eastwards across Siberia to Mongolia. Across Western and Central Europe its range has shrunk sharply, leaving scattered colonies in damp broadleaved forests, woodland clearings and wet forest meadows.",
+      "story": "Females lay clusters of eggs on the leaves of European ash and other woody hosts growing along sunlit forest edges. Newly hatched caterpillars spin communal silk nests and feed together until late summer, then overwinter in fallen leaves on the ground and complete their growth the following spring on forest herbs and low shrubs.",
+      "when": "Assessed in April 2023 and published in 2025 as Vulnerable in the European Red List assessment of the International Union for Conservation of Nature, with a decreasing population trend. The butterfly has disappeared from several parts of Western and Central Europe, including historic sites in Masuria, while persisting locally in Eastern Europe and the Baltic region.",
+      "humanRole": "Drainage of damp forests, conversion of open broadleaved woodland to dense conifer plantations, abandonment of traditional coppicing and the spread of ash dieback threaten breeding sites. The butterfly is protected under European Union law, listed in Latvia under Cabinet of Ministers Regulation No. 396, legally protected in Poland and included in regional Red Data Books in Russia. Keeping sunlit clearings and diverse damp woodland edges helps remaining colonies survive.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Euphydryas maturna, The IUCN Red List of Threatened Species (Europe assessment, 2025)",
+          "url": "https://www.iucnredlist.org/species/10713/211379250"
+        },
+        {
+          "label": "Institute of Nature Conservation, Polish Academy of Sciences: Polish Red Data Book of Animals, Euphydryas maturna",
+          "url": "https://www.iop.krakow.pl/pckz/opisd108.html?id=97&je=pl"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Red Data Book of Pskov Oblast: Euphydryas maturna",
+          "url": "https://pskoviana.ru/redbook/redkie-nasekomye-pskovskoj-oblasti/4512-shashechnitsa-bolshaya-maturna"
+        }
+      ],
+      "image": {
+        "caption": "A scarce fritillary nectaring on yellow flowers in Tigireksky Reserve in the western Altai.",
+        "credit": "Photo: Evgeny Boginsky, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

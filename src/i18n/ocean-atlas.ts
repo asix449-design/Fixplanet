@@ -408,6 +408,51 @@ const en: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       }
     ]
   },
+  'seafloor-topography': {
+    "title": "Seafloor topography",
+    "meta": "NASA Blue Marble, GEBCO Seabed 2030, NOAA ETOPO and SWOT",
+    "blurb": "The hidden terrain beneath the waves: shallow continental shelves, mid-ocean ridges, vast abyssal plains and trenches plunging nearly 11 km deep. By April 2026, direct soundings had mapped 28.7% of the global ocean floor.",
+    "what": "Beneath the ocean surface lies a rugged landscape shaped by plate tectonics, volcanism and sedimentation. The ocean averages about 3,682 m in depth, ranging from broad, shallow continental shelves around the continents to flat abyssal plains and narrow subduction trenches that reach approximately 10,935 m at Challenger Deep in the Mariana Trench, first sounded in 1875. Winding mid-ocean ridges, where new oceanic crust forms, run through the Atlantic, Indian and Pacific basins.",
+    "why": "Seafloor terrain steers deep water masses, drives internal tidal mixing and sets where nutrient-rich bottom water rises towards sunlit surface layers, connecting this card to the Ocean currents and overturning and Phytoplankton and ocean colour cards in this atlas. Submerged seamounts, ridges and shelves also anchor cold-water and shallow marine ecosystems, linking seafloor mapping directly to Coral reefs and Marine protected areas as well as tsunami modelling and coastal Sea level planning.",
+    "howToRead": "The map shows a global equirectangular composite from Blue Marble: Next Generation, produced by the Earth Observatory of the National Aeronautics and Space Administration using General Bathymetric Chart of the Oceans depth data. Pale turquoise and light blue rims trace shallow continental shelves around Southeast Asia, Europe, Patagonia and the Arctic. Winding lighter bands running down the centres of ocean basins reveal mid-ocean ridges, while the deepest blue tones mark abyssal plains and steep trenches along the Pacific Rim.",
+    "limits": "Because light cannot penetrate deep seawater, high-resolution mapping requires shipborne multibeam sonar or autonomous underwater vehicles. According to the International Hydrographic Organization and the Seabed 2030 project, 28.7% of the world’s ocean floor had been mapped with direct data by April 2026, after nearly 5 million square kilometres were added in one year. Across the remaining unmapped basins, global grids such as the ETOPO 2022 model rely on satellite radar altimetry, including the Surface Water and Ocean Topography mission launched in December 2022, whose first year of gravity measurements resolved abyssal hills spanning 200 to 300 km and thousands of previously unmapped seamounts at roughly 8 km resolution.",
+    "caption": "Global land topography and ocean bathymetry from NASA Blue Marble: Next Generation; pale blue rims mark shallow continental shelves, lighter mid-basin bands trace mid-ocean ridges and dark blue bands show abyssal plains and trenches.",
+    "credit": "Visualisation: NASA Earth Observatory (Blue Marble: Next Generation Topography and Bathymetry, GEBCO), Public domain",
+    "sources": [
+      {
+        "label": "NASA Earth Observatory / Visible Earth: Blue Marble Next Generation Topography and Bathymetry",
+        "url": "https://visibleearth.nasa.gov/images/73801/september-blue-marble-next-generation-w-topography-and-bathymetry"
+      },
+      {
+        "label": "International Hydrographic Organization (2026): Global seabed mapping reaches 28.7% (Seabed 2030)",
+        "url": "https://iho.int/en/global-seabed-mapping-reaches-new-milestone-as-five-million-square-kilometres-added-in-a-year"
+      },
+      {
+        "label": "GEBCO: General Bathymetric Chart of the Oceans mapping projects",
+        "url": "https://www.gebco.net/about/committees-and-groups/scrum/mapping-projects"
+      },
+      {
+        "label": "NOAA National Centers for Environmental Information: ETOPO 2022 Global Relief Model",
+        "url": "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+      },
+      {
+        "label": "NOAA National Ocean Service: What is bathymetry?",
+        "url": "https://oceanservice.noaa.gov/facts/bathymetry.html"
+      },
+      {
+        "label": "NOAA National Ocean Service: How deep is the ocean?",
+        "url": "https://oceanservice.noaa.gov/facts/oceandepth.html"
+      },
+      {
+        "label": "NASA Scientific Visualization Studio (2025): SWOT Vertical Gravity Gradient (SVS 5519)",
+        "url": "https://svs.gsfc.nasa.gov/5519/"
+      },
+      {
+        "label": "Yu, Sandwell et al., Science (2024): Abyssal marine tectonics from the SWOT mission",
+        "url": "https://www.science.org/doi/10.1126/science.ads4472"
+      }
+    ]
+  },
   ...oceanBlueCopy.en,
 };
 
@@ -750,6 +795,51 @@ const ru: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       {
         "label": "Межправительственная группа экспертов по изменению климата, Шестой оценочный доклад, Рабочая группа I, глава 9",
         "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-9"
+      }
+    ]
+  },
+  'seafloor-topography': {
+    "title": "Рельеф морского дна",
+    "meta": "Батиметрия, проект «Морское дно 2030», модель ETOPO и спутник SWOT",
+    "blurb": "Скрытый под водой рельеф Земли: мелководные континентальные шельфы, срединно-океанические хребты, обширные абиссальные равнины и желоба глубиной почти 11 км. К апрелю 2026 года прямыми промерами было картографировано 28,7% дна Мирового океана.",
+    "what": "Под толщей океана скрыт сложный рельеф, сформированный тектоникой плит, вулканизмом и накоплением осадков. Средняя глубина Мирового океана составляет около 3 682 м, меняясь от широких мелководных континентальных шельфов у берегов материков до ровных абиссальных равнин и узких глубоководных желобов, достигающих примерно 10 935 м в Бездне Челленджера Марианского желоба, впервые промеренной в 1875 году. Через Атлантический, Индийский и Тихий океаны протянулись срединно-океанические хребты, где рождается новая океаническая кора.",
+    "why": "Рельеф дна направляет глубинные водные массы, усиливает внутреннее приливное перемешивание и определяет зоны подъёма богатых питательными веществами глубинных вод к освещённой поверхности, связывая эту карточку с карточками «Океанические течения и циркуляция» и «Фитопланктон и цвет океана» в этом атласе. Подводные горы, хребты и шельфы также служат основой для морских экосистем, соединяя картографирование дна с карточками «Коралловые рифы» и «Морские охраняемые районы», а также с моделированием цунами и оценками уровня моря.",
+    "howToRead": "На карте представлена глобальная равнопромежуточная композиция из серии Blue Marble: Next Generation Обсерватории Земли Национального управления по аэронавтике и исследованию космического пространства США на основе батиметрических данных Генеральной батиметрической карты океанов. Светло-голубые и бирюзовые окаймления показывают мелководные шельфы Юго-Восточной Азии, Европы, Патагонии и Арктики. Извилистые более светлые полосы посередине океанических бассейнов прослеживают срединно-океанические хребты, а самые тёмно-синие участки соответствуют абиссальным равнинам и глубоководным желобам по краям Тихого океана.",
+    "limits": "Поскольку свет не проникает в глубокие слои воды, детальное картографирование требует судовых многолучевых эхолотов или автономных подводных аппаратов. По данным Международной гидрографической организации и проекта «Морское дно 2030», к апрелю 2026 года прямыми измерениями было охвачено 28,7% дна Мирового океана после добавления почти 5 млн кв. км за год. На остальной площади глобальные модели, такие как ETOPO 2022, опираются на спутниковую радиолокационную альтиметрию, включая миссию по изучению поверхностных вод и топографии океана, запущенную в декабре 2022 года: первый год её гравиметрических данных позволил выявить абиссальные холмы шириной от 200 до 300 км и тысячи ранее не нанесённых на карты подводных гор с разрешением около 8 км.",
+    "caption": "Глобальный рельеф суши и батиметрия океана по данным Blue Marble: Next Generation; светло-голубые полосы показывают мелководные шельфы, более светлые линии в центрах бассейнов отмечают срединно-океанические хребты, а тёмно-синие области соответствуют абиссальным равнинам и желобам.",
+    "credit": "Визуализация: Обсерватория Земли Национального управления по аэронавтике и исследованию космического пространства США (Blue Marble: Next Generation, GEBCO), Общественное достояние",
+    "sources": [
+      {
+        "label": "Обсерватория Земли США: карта топографии и батиметрии Blue Marble Next Generation",
+        "url": "https://visibleearth.nasa.gov/images/73801/september-blue-marble-next-generation-w-topography-and-bathymetry"
+      },
+      {
+        "label": "Международная гидрографическая организация (2026): картографировано 28,7% дна Мирового океана",
+        "url": "https://iho.int/en/global-seabed-mapping-reaches-new-milestone-as-five-million-square-kilometres-added-in-a-year"
+      },
+      {
+        "label": "Генеральная батиметрическая карта океанов (GEBCO): проекты картографирования дна",
+        "url": "https://www.gebco.net/about/committees-and-groups/scrum/mapping-projects"
+      },
+      {
+        "label": "Национальные центры экологической информации США: глобальная модель рельефа ETOPO 2022",
+        "url": "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+      },
+      {
+        "label": "Национальная океаническая служба США: что такое батиметрия",
+        "url": "https://oceanservice.noaa.gov/facts/bathymetry.html"
+      },
+      {
+        "label": "Национальная океаническая служба США: какова глубина океана",
+        "url": "https://oceanservice.noaa.gov/facts/oceandepth.html"
+      },
+      {
+        "label": "Студия научной визуализации США (2025): вертикальный градиент силы тяжести миссии SWOT (SVS 5519)",
+        "url": "https://svs.gsfc.nasa.gov/5519/"
+      },
+      {
+        "label": "Ю, Сэндуэлл и соавт., Science (2024): тектоника абиссального дна по данным миссии SWOT",
+        "url": "https://www.science.org/doi/10.1126/science.ads4472"
       }
     ]
   },
@@ -1097,6 +1187,51 @@ const pl: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       }
     ]
   },
+  'seafloor-topography': {
+    "title": "Topografia dna morskiego",
+    "meta": "Batymetria, projekt Seabed 2030, model ETOPO i satelita SWOT",
+    "blurb": "Ukryta pod falami rzeźba Ziemi: płytkie szelfy kontynentalne, grzbiety śródoceaniczne, rozległe równiny abisalne i rowy sięgające niemal 11 km głębokości. Do kwietnia 2026 roku bezpośrednimi sondowaniami zmapowano 28,7% dna oceanicznego.",
+    "what": "Pod powierzchnią oceanu rozciąga się urozmaicony krajobraz ukształtowany przez tektonikę płyt, wulkanizm i sedymentację. Średnia głębokość oceanu wynosi około 3 682 m i rozciąga się od szerokich, płytkich szelfów kontynentalnych wokół lądów po płaskie równiny abisalne i wąskie rowy subdukcyjne, osiągające około 10 935 m w Głębi Challengera w Rowie Mariańskim, zmierzonej po raz pierwszy w 1875 roku. Przez baseny Atlantyku, Oceanu Indyjskiego i Pacyfiku ciągną się kręte grzbiety śródoceaniczne, gdzie powstaje nowa skorupa oceaniczna.",
+    "why": "Ukształtowanie dna kieruje głębinowymi masami wodnymi, napędza wewnętrzne mieszanie pływowe i wyznacza strefy wynoszenia żyznych wód głębinowych ku oświetlonej powierzchni, łącząc tę kartę z kartami Prądy oceaniczne i cyrkulacja oraz Fitoplankton i barwa oceanu w tym atlasie. Podwodne góry, grzbiety i szelfy stanowią też siedliska ekosystemów morskich, wiążąc batymetrię bezpośrednio z kartami Rafy koralowe i Morskie obszary chronione oraz z modelowaniem tsunami i oceną poziomu morza.",
+    "howToRead": "Mapa przedstawia globalną kompozycję w odwzorowaniu walcowym równoodległościowym z serii Blue Marble: Next Generation, opracowaną przez Obserwatorium Ziemi Narodowej Agencji Aeronautyki i Przestrzeni Kosmicznej Stanów Zjednoczonych na podstawie danych batymetrycznych Generalnej Mapy Batymetrycznej Oceanów. Jasnoniebieskie i turkusowe obrzeża ukazują płytkie szelfy kontynentalne wokół Azji Południowo-Wschodniej, Europy, Patagonii i Arktyki. Jaśniejsze kręte pasma biegnące środkiem basenów wyznaczają grzbiety śródoceaniczne, a najciemniejsze odcienie granatu oznaczają równiny abisalne i głębokie rowy wokół Pacyfiku.",
+    "limits": "Ponieważ światło nie dociera do głębokich warstw wody, dokładne pomiary wymagają statkowych echosond wielowiązkowych lub autonomicznych pojazdów podwodnych. Według Międzynarodowej Organizacji Hydrograficznej i projektu Seabed 2030 do kwietnia 2026 roku bezpośrednimi danymi pokryto 28,7% dna oceanicznego po dodaniu niemal 5 milionów kilometrów kwadratowych w ciągu jednego roku. Na pozostałym obszarze globalne siatki, takie jak model ETOPO 2022, opierają się na satelitarnej altimetrii radarowej, w tym misji badania wód powierzchniowych i topografii oceanu wystrzelonej w grudniu 2022 roku, której pierwszy rok pomiarów grawimetrycznych ujawnił wzgórza abisalne o szerokości od 200 do 300 km i tysiące dotąd nieznanych gór podwodnych w rozdzielczości około 8 km.",
+    "caption": "Globalna topografia lądów i batymetria oceanów z serii Blue Marble: Next Generation; jasnoniebieskie pasy przy brzegach oznaczają płytkie szelfy, jaśniejsze pasma w środku basenów grzbiety śródoceaniczne, a ciemny granat równiny abisalne i rowy.",
+    "credit": "Wizualizacja: Obserwatorium Ziemi Narodowej Agencji Aeronautyki i Przestrzeni Kosmicznej Stanów Zjednoczonych (Blue Marble: Next Generation, GEBCO), Domena publiczna",
+    "sources": [
+      {
+        "label": "Obserwatorium Ziemi Stanów Zjednoczonych: mapa topografii i batymetrii Blue Marble Next Generation",
+        "url": "https://visibleearth.nasa.gov/images/73801/september-blue-marble-next-generation-w-topography-and-bathymetry"
+      },
+      {
+        "label": "Międzynarodowa Organizacja Hydrograficzna (2026): zmapowano 28,7% dna oceanicznego (Seabed 2030)",
+        "url": "https://iho.int/en/global-seabed-mapping-reaches-new-milestone-as-five-million-square-kilometres-added-in-a-year"
+      },
+      {
+        "label": "Generalna Mapa Batymetryczna Oceanów (GEBCO): projekty kartowania dna",
+        "url": "https://www.gebco.net/about/committees-and-groups/scrum/mapping-projects"
+      },
+      {
+        "label": "Narodowe Centra Informacji Środowiskowej Stanów Zjednoczonych: globalny model rzeźby ETOPO 2022",
+        "url": "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+      },
+      {
+        "label": "Narodowa Służba Oceaniczna Stanów Zjednoczonych: czym jest batymetria",
+        "url": "https://oceanservice.noaa.gov/facts/bathymetry.html"
+      },
+      {
+        "label": "Narodowa Służba Oceaniczna Stanów Zjednoczonych: jak głęboki jest ocean",
+        "url": "https://oceanservice.noaa.gov/facts/oceandepth.html"
+      },
+      {
+        "label": "Studio Wizualizacji Naukowej Stanów Zjednoczonych (2025): pionowy gradient grawitacji misji SWOT (SVS 5519)",
+        "url": "https://svs.gsfc.nasa.gov/5519/"
+      },
+      {
+        "label": "Yu, Sandwell i in., Science (2024): tektonika dna abisalnego na podstawie misji SWOT",
+        "url": "https://www.science.org/doi/10.1126/science.ads4472"
+      }
+    ]
+  },
   ...oceanBlueCopy.pl,
 };
 
@@ -1439,6 +1574,51 @@ const lv: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       {
         "label": "Klimata pārmaiņu starpvaldību padome, Sestais novērtējuma ziņojums, Pirmā darba grupa, 9. nodaļa",
         "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-9"
+      }
+    ]
+  },
+  'seafloor-topography': {
+    "title": "Jūras dibena reljefs",
+    "meta": "Batimetrija, Seabed 2030, ETOPO modelis un SWOT satelīts",
+    "blurb": "Zem viļņiem paslēptais Zemes reljefs: sekli kontinentālie šelfi, vidusokeāna grēdas, plaši abisālie līdzenumi un dziļvagas gandrīz 11 km dziļumā. Līdz 2026. gada aprīlim ar tiešiem mērījumiem bija kartēti 28,7% pasaules okeāna dibena.",
+    "what": "Zem okeāna virsmas plešas daudzveidīga ainava, ko veido plātņu tektonika, vulkānisms un nogulumu uzkrāšanās. Okeāna vidējais dziļums ir apmēram 3 682 m, mainoties no plašiem, sekliem kontinentālajiem šelfiem ap kontinentiem līdz līdzeniem abisālajiem līdzenumiem un šaurām subdukcijas dziļvagām, kas sasniedz aptuveni 10 935 m dziļumu Čelendžera dzelmē Marianas dziļvagā, pirmo reizi izmērītā 1875. gadā. Cauri Atlantijas, Indijas un Klusā okeāna baseiniem vijas vidusokeāna grēdas, kur veidojas jauna okeāniskā Zemes garoza.",
+    "why": "Jūras dibena reljefs virza dziļūdens masas, veicina iekšējo plūdmaiņu sajaukšanos un nosaka vietas, kur barības vielām bagāti dziļūdeņi ceļas pretī apgaismotajam virsējam slānim, saistot šo kartīti ar šī atlanta kartītēm Okeāna straumes un cirkulācija un Fitoplanktons un okeāna krāsa. Zemūdens kalni, grēdas un šelfi balsta arī jūras ekosistēmas, sasaistot dibena kartēšanu ar kartītēm Koraļļu rifi un Jūras aizsargājamās teritorijas, kā arī ar cunami modelēšanu un jūras līmeņa plānošanu.",
+    "howToRead": "Kartē parādīts globāls ekvirektangulārs attēls no sērijas Blue Marble: Next Generation, ko izveidojusi Amerikas Savienoto Valstu Nacionālās aeronautikas un kosmosa pārvaldes Zemes observatorija, izmantojot Vispārējās okeānu batimetriskās kartes dziļuma datus. Gaiši zilas un tirkīzzilas malas iezīmē seklos kontinentālos šelfus ap Dienvidaustrumāziju, Eiropu, Patagoniju un Arktiku. Gaišākas līkumotas joslas okeāna baseinu vidū atklāj vidusokeāna grēdas, bet tumšākie zilie toņi rāda abisālos līdzenumus un dziļvagas ap Kluso okeānu.",
+    "limits": "Tā kā gaisma nespēj iekļūt dziļajos ūdens slāņos, augstas izšķirtspējas kartēšanai nepieciešami kuģu daudzstaru eholoti vai autonomi zemūdens aparāti. Pēc Starptautiskās hidrogrāfijas organizācijas un projekta Seabed 2030 datiem līdz 2026. gada aprīlim ar tiešiem datiem bija kartēti 28,7% pasaules okeāna dibena pēc tam, kad viena gada laikā tika pievienoti gandrīz 5 miljoni kvadrātkilometru. Pārējā platībā globālie režģi, piemēram, ETOPO 2022 modelis, balstās uz satelītu radara altimetriju, tostarp 2022. gada decembrī palaisto virszemes ūdeņu un okeāna topogrāfijas misiju, kuras pirmais gravitācijas mērījumu gads atklāja abisālos paugurus no 200 līdz 300 km platumā un tūkstošiem iepriekš nezināmu zemūdens kalnu aptuveni 8 km izšķirtspējā.",
+    "caption": "Globālais sauszemes reljefs un okeāna batimetrija no sērijas Blue Marble: Next Generation; gaiši zilas joslas gar krastiem iezīmē seklos šelfus, gaišākas līnijas baseinu vidū vidusokeāna grēdas, bet tumši zilie laukumi abisālos līdzenumus un dziļvagas.",
+    "credit": "Vizualizācija: Amerikas Savienoto Valstu Nacionālās aeronautikas un kosmosa pārvaldes Zemes observatorija (Blue Marble: Next Generation, GEBCO), publiskais domēns",
+    "sources": [
+      {
+        "label": "Amerikas Savienoto Valstu Zemes observatorija: Blue Marble Next Generation topogrāfijas un batimetrijas karte",
+        "url": "https://visibleearth.nasa.gov/images/73801/september-blue-marble-next-generation-w-topography-and-bathymetry"
+      },
+      {
+        "label": "Starptautiskā hidrogrāfijas organizācija (2026): kartēti 28,7% pasaules okeāna dibena (Seabed 2030)",
+        "url": "https://iho.int/en/global-seabed-mapping-reaches-new-milestone-as-five-million-square-kilometres-added-in-a-year"
+      },
+      {
+        "label": "Vispārējā okeānu batimetriskā karte (GEBCO): jūras dibena kartēšanas projekti",
+        "url": "https://www.gebco.net/about/committees-and-groups/scrum/mapping-projects"
+      },
+      {
+        "label": "Amerikas Savienoto Valstu Nacionālie vides informācijas centri: globālais reljefa modelis ETOPO 2022",
+        "url": "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+      },
+      {
+        "label": "Amerikas Savienoto Valstu Nacionālais okeānu dienests: kas ir batimetrija",
+        "url": "https://oceanservice.noaa.gov/facts/bathymetry.html"
+      },
+      {
+        "label": "Amerikas Savienoto Valstu Nacionālais okeānu dienests: cik dziļš ir okeāns",
+        "url": "https://oceanservice.noaa.gov/facts/oceandepth.html"
+      },
+      {
+        "label": "Amerikas Savienoto Valstu Zinātniskās vizualizācijas studija (2025): SWOT vertikālais gravitācijas gradients (SVS 5519)",
+        "url": "https://svs.gsfc.nasa.gov/5519/"
+      },
+      {
+        "label": "Yu, Sandwell u.c., Science (2024): abisālā jūras dibena tektonika no SWOT misijas",
+        "url": "https://www.science.org/doi/10.1126/science.ads4472"
       }
     ]
   },

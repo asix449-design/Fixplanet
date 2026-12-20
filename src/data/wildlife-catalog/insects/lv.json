@@ -309,6 +309,41 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "scarce-fritillary": {
+      "commonName": "Ošu pļavraibenis",
+      "nameSource": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu",
+      "hook": "Košs mitru, saulainu meža lauču tauriņš, kura kāpuri dzīvi sāk kopīgos tīmekļu ligzdās uz ošiem, bet pēc ziemošanas attīstību pabeidz uz zemsedzes augiem.",
+      "imageAlt": "Ošu pļavraibenis ar ķieģeļoranžiem un krēmkrāsas plankumiem spārnu apakšpusē uz dzelteniem ziediem",
+      "what": "Ošu pļavraibenis (Euphydryas maturna) ir raibeņu dzimtas dienas tauriņš ar spārnu plētumu no 35 līdz 50 mm. Spārnu virspuse ir rudi oranža ar izteiktu tumšu dzīslu un gaišu joslu tīklojumu, bet apakšpusē izceļas koši ķieģeļsarkani un dzeltenbalti laukumi. Starptautiskās dabas aizsardzības savienības Eiropas novērtējumā suga ierindota jutīgo sugu kategorijā.",
+      "range": "Izplatības areāls aptver Eirāzijas mēreno joslu no Centrāleiropas un Austrumeiropas, tostarp Latvijas, Polijas un Krievijas, uz austrumiem cauri Sibīrijai līdz Mongolijai. Rietumeiropā un Centrāleiropā areāls būtiski sarucis, un atlikušās populācijas sastopamas mitros lapkoku mežos, saulainās meža laucēs un mitrās meža pļavās.",
+      "story": "Mātītes dēj olu kopas uz parastā oša un citu kokaugu lapām saulainās mežmalās. Tikko izšķīlušies kāpuri auž kopīgas tīmekļa ligzdas un barojas kopā līdz vasaras beigām, pēc tam pārziemo kritušajās lapās uz zemes un nākamajā pavasarī pabeidz augšanu uz meža lakstaugiem un zemiem krūmiem.",
+      "when": "Starptautiskās dabas aizsardzības savienības Eiropas novērtējumā, kas veikts 2023. gada aprīlī un publicēts 2025. gadā, suga atzīta par jutīgu ar sarūkošu populācijas tendenci. Tauriņš ir izzudis vairākās Rietumeiropas un Centrāleiropas daļās, tostarp agrākajās atradnēs Mazūrijā, bet lokāli saglabājas Austrumeiropā un Baltijas reģionā.",
+      "humanRole": "Galvenie draudi ir mitru mežu nosusināšana, gaišu lapkoku audžu nomaiņa pret blīvām skujkoku stādījumiem, meža lauču aizaugšana un ošu kalšana. Suga ir aizsargāta ar Eiropas Savienības tiesību aktiem, Latvijā iekļauta Ministru kabineta noteikumos Nr. 396, ar likumu aizsargāta Polijā un iekļauta Krievijas reģionālajās Sarkanajās grāmatās. Saulainu lauču un daudzveidīgu mitru mežmalu saglabāšana palīdz kolonijām izdzīvot.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: Euphydryas maturna, Apdraudēto sugu Sarkanais saraksts (Eiropas novērtējums, 2025)",
+          "url": "https://www.iucnredlist.org/species/10713/211379250"
+        },
+        {
+          "label": "Polijas Zinātņu akadēmijas Dabas aizsardzības institūts: Polijas Dzīvnieku Sarkanā grāmata, Euphydryas maturna",
+          "url": "https://www.iop.krakow.pl/pckz/opisd108.html?id=97&je=pl"
+        },
+        {
+          "label": "Latvijas Ministru kabineta noteikumi Nr. 396: īpaši aizsargājamo sugu saraksts",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Pleskavas apgabala Sarkanā grāmata: Euphydryas maturna",
+          "url": "https://pskoviana.ru/redbook/redkie-nasekomye-pskovskoj-oblasti/4512-shashechnitsa-bolshaya-maturna"
+        }
+      ],
+      "image": {
+        "caption": "Ošu pļavraibenis uz dzelteniem ziediem Tigirekas rezervātā Rietumaltajā.",
+        "credit": "Foto: Evgeny Boginsky, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

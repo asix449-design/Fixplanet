@@ -275,6 +275,45 @@
         "licenseLabel": "Creative Commons Atsauce 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "dorcas-gazelle": {
+      "commonName": "Dorkas gazele",
+      "nameSource": "https://eur-lex.europa.eu/legal-content/LV/TXT/HTML/?uri=CELEX:32019R2117",
+      "hook": "Slaida, garkājaina Sahāras un Sāhelas tuksnešu antilope, kas spēj iztikt bez virszemes ūdens dzeršanas, uzņemot mitrumu no akāciju lapām un tuksneša krūmiem.",
+      "imageAlt": "Trīs dorkas gazeles akmeņainā tuksneša līdzenumā starp retiem krūmiem Tunisijas dienvidos",
+      "what": "Dorkas gazele (Gazella dorcas) ir viena no mazākajām gazelēm: ķermeņa garums ar galvu ir no 90 līdz 110 cm, augstums skaustā no 55 līdz 65 cm, bet pieaugušu dzīvnieku masa no 15 līdz 20 kg. Gaišais smilšu krāsas apmatojums saplūst ar grants līdzenumiem un kāpām, un liras veida rievoti ragi ir abiem dzimumiem. Starptautiskā dabas aizsardzības savienība pasaules mērogā sugu ierindojusi jutīgo sugu kategorijā.",
+      "range": "Izplatīta Ziemeļāfrikā un Sāhelā no Marokas, Alžīrijas un Tunisijas cauri Ēģiptei, Čadai, Nigērai un Sudānai līdz Āfrikas ragam un Levantes dienvidu daļai. Dzīvo grants līdzenumos, sausās upju gultnēs, smilšu kāpās un pustuksnešu zālājos ar retām akācijām un tuksneša krūmiem.",
+      "story": "Pielāgota galējam sausumam, dorkas gazele gandrīz visu nepieciešamo ūdeni uzņem ar sulīgiem tuksneša augiem, lapām, pākstīm un rīta rasu, līdz minimumam samazinot šķidruma zudumu. Karstākajos mēnešos tā barojas galvenokārt rītausmā, krēslā un naktī, pusdienas svelmi pārlaidot krūmu ēnā nelielās ģimenes grupās vai vaļīgos baros.",
+      "when": "Starptautiskās dabas aizsardzības savienības novērtējumā, kas veikts 2016. gada aprīlī un publicēts 2017. gadā, sugai piešķirts jutīgas sugas statuss ar sarūkošu populācijas tendenci. 2026. gadā publicētais globālais Zaļā statusa novērtējums sugu klasificē kā ievērojami noplicinātu ar atjaunošanās rādītāju 50%.",
+      "humanRole": "Nelegālas medības no automobiļiem, mājlopu ganību paplašināšanās, nožogojumi un dzīvotņu degradācija ir samazinājušas populāciju lielākajā daļā Sahāras un Sāhelas. Suga ir aizsargāta ar nacionālajiem likumiem, iekļauta Konvencijas par starptautisko tirdzniecību ar apdraudētajām savvaļas dzīvnieku un augu sugām III pielikumā Alžīrijai un Tunisijai, un to aizsargā tuksneša rezervāti, piemēram, Veddekuka Tunisijā un Sūsmasa Marokā.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: Gazella dorcas, Apdraudēto sugu Sarkanais saraksts (2017)",
+          "url": "https://www.iucnredlist.org/species/8969/50186334"
+        },
+        {
+          "label": "Eiropas Komisijas Regula (ES) 2019/2117 par tirdzniecību ar savvaļas dzīvnieku un augu sugām",
+          "url": "https://eur-lex.europa.eu/legal-content/LV/TXT/HTML/?uri=CELEX:32019R2117"
+        },
+        {
+          "label": "Eiropas Komisijas Regula (ES) 2019/2117 par tirdzniecību ar savvaļas dzīvnieku un augu sugām (poļu valodas izdevums)",
+          "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:32019R2117"
+        },
+        {
+          "label": "Eirāzijas Ekonomiskās komisijas kolēģijas lēmums Nr. 92 (2017): CITES sugu saraksts",
+          "url": "https://adilet.zan.kz/rus/docs/H17EK000092"
+        },
+        {
+          "label": "Mičiganas Universitātes Zooloģijas muzejs, Animal Diversity Web: Gazella dorcas",
+          "url": "https://animaldiversity.org/accounts/Gazella_dorcas/"
+        }
+      ],
+      "image": {
+        "caption": "Trīs dorkas gazeles akmeņainā tuksnesī Veddekukas dabas rezervātā Tunisijā.",
+        "credit": "Foto: Slim Alileche, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

@@ -348,5 +348,15 @@
     "license": "Public domain (NASA)",
     "kind": "hosted-original",
     "note": "Equirectangular global map (1024 by 512) of sea surface salinity from NASA SVS 5017. Warm yellow and orange tones show saltier waters in the subtropical gyres; purple and blue tones show fresher waters near rainy tropics, large river plumes and polar margins. No text in the bitmap."
+  },
+  {
+    "file": "seafloor-topography-nasa.webp",
+    "title": "Blue Marble: Next Generation Topography and Bathymetry",
+    "source": "NASA Earth Observatory / Visible Earth (GEBCO bathymetry and SRTM land topography)",
+    "url": "https://visibleearth.nasa.gov/images/73801/september-blue-marble-next-generation-w-topography-and-bathymetry",
+    "figure": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/january/world.topo.bathy.200401.3x5400x2700.jpg",
+    "license": "Public domain (NASA)",
+    "kind": "hosted-original",
+    "note": "Equirectangular global map (1024 by 512) of land topography and ocean bathymetry from NASA Blue Marble: Next Generation. Lighter blue coastal rims trace shallow continental shelves, winding paler bands along ocean basins trace mid-ocean ridges, and dark blue bands trace abyssal plains and deep ocean trenches. No text in the bitmap."
   }
 ]
