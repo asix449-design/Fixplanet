@@ -18,6 +18,7 @@ export const oceanAtlasCoreSlugs = [
   'ocean-currents',
   'sea-surface-salinity',
   'seafloor-topography',
+  'ocean-tides',
 ] as const;
 
 export const oceanAtlasSlugs = [
@@ -654,6 +655,44 @@ export const oceanAtlasMeta: OceanAtlasMeta[] = [
       cite(
         "Yu, Sandwell et al., Science (2024): Abyssal marine tectonics from the SWOT mission",
         "https://www.science.org/doi/10.1126/science.ads4472",
+      ),
+    ],
+  },
+  {
+    slug: 'ocean-tides',
+    preview: "ocean-tides-nasa.webp",
+    sourceOrg: "NASA SVS / NOAA / Nature / Ocean Science",
+    sourceLabel: "NASA SVS Barotropic Global Ocean Tides (SVS 4821)",
+    sourceUrl: "https://svs.gsfc.nasa.gov/4821/",
+    usesCoastline: false,
+    sources: [
+      cite(
+        "NASA Scientific Visualization Studio (2020): Barotropic Global Ocean Tides (SVS 4821)",
+        "https://svs.gsfc.nasa.gov/4821/",
+      ),
+      cite(
+        "NASA Earth Observatory (2000): Dissipation of Tidal Energy",
+        "https://science.nasa.gov/earth/earth-observatory/dissipation-of-tidal-energy-654/",
+      ),
+      cite(
+        "Egbert and Ray, Nature (2000): Significant dissipation of tidal energy in the deep ocean inferred from satellite altimeter data",
+        "https://www.nature.com/articles/35015531",
+      ),
+      cite(
+        "Lyard et al., Ocean Science (2021): FES2014 global ocean tide atlas: design and performance",
+        "https://os.copernicus.org/articles/17/615/2021/",
+      ),
+      cite(
+        "NOAA National Ocean Service: What Causes Tides?",
+        "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html",
+      ),
+      cite(
+        "NOAA National Ocean Service: Tidal Currents",
+        "https://oceanservice.noaa.gov/education/tutorial_currents/02tidal2.html",
+      ),
+      cite(
+        "NOAA National Ocean Service: Where is the highest tide?",
+        "https://oceanservice.noaa.gov/facts/highesttide.html",
       ),
     ],
   },

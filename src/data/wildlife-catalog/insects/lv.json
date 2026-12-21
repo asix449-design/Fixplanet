@@ -344,6 +344,45 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "greater-capricorn-beetle": {
+      "commonName": "Lielais ozolu koksngrauzis",
+      "nameSource": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu",
+      "hook": "Viena no lielākajām Eiropas koksngraužu vabolēm: tās kāpuri gadiem attīstās saules apspīdētos vecos ozolos un izgrauž ejas, ko vēlāk izmanto citi kukaiņi un sikspārņi.",
+      "imageAlt": "Lielais ozolu koksngrauzis uz saules apspīdētas zaļas lapas ar rievainu melnu priekškrūšu vairogu un gariem posmainiem taustekļiem",
+      "what": "Lielais ozolu koksngrauzis (Cerambyx cerdo) ir liela tumša koksngraužu dzimtas vabole, kuras ķermeņa garums ir no 35 līdz 55 mm. Spīdīgi melnie segspārni galā kļūst rūsganbrūni, bet tēviņu posmainie taustekļi var gandrīz divas reizes pārsniegt ķermeņa garumu. Eiropā Starptautiskā dabas aizsardzības savienība sugu ierindo gandrīz apdraudēto kategorijā.",
+      "range": "Suga sastopama Centrāleiropā un Dienvideiropā, Ziemeļāfrikā, Kaukāzā un Rietumāzijā, Šveicē sasniedzot augstumu līdz 1 200 m. Eiropas ziemeļos un ziemeļaustrumos, tostarp Latvijā, Zviedrijā un Krievijas Eiropas daļā, vabole ir ļoti reta un saglabājusies tikai izkliedētās saulainās vecu ozolu audzēs.",
+      "story": "Pieaugušās vaboles lido no maija līdz septembra sākumam un ir aktīvas krēslā, barojoties ar koku sulu. Mātītes dēj olas dzīvu, saules apspīdētu ozolu mizas plaisās, parasti kokos, kas vecāki par 100 gadiem. Kāpuri attīstās no 3 līdz 5 gadiem, vispirms zem mizas un vēlāk dziļāk koksnē; to atstātās ejas kļūst par dzīvesvietu citām mirušās koksnes vabolēm un patvērumu sikspārņiem.",
+      "when": "Novērtēts 2022. gada oktobrī un publicēts 2025. gadā Starptautiskās dabas aizsardzības savienības Eiropas Sarkanajā sarakstā kā gandrīz apdraudēta suga ar sarūkošu populācijas tendenci. Nākamajās trīs paaudzēs Eiropā tiek prognozēts vismaz 20% kritums, lai gan vietām saglabājušās spēcīgas atradnes, piemēram, vairāk nekā 1 000 kartētu vietu Rietumsilēzijā Polijā.",
+      "humanRole": "Galvenie draudi ir vecu ozolu izciršana, bojātu parku un ceļmalu koku novākšana un skraju ozolu ganību aizaugšana ar biezu pamežu. Suga ir aizsargāta Eiropas Savienības tiesību aktos, iekļauta Latvijas Ministru kabineta noteikumos Nr. 396, Polijas dzīvnieku Sarkanajā grāmatā un Krievijas reģionālajās Sarkanajās grāmatās. Saulainu dižozolu saglabāšana un jaunas skraji augošu ozolu paaudzes veidošana palīdz sugai izdzīvot.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: Cerambyx cerdo, Apdraudēto sugu Sarkanais saraksts (Eiropas novērtējums, 2025)",
+          "url": "https://www.iucnredlist.org/species/4166/213001644"
+        },
+        {
+          "label": "Polijas Zinātņu akadēmijas Dabas aizsardzības institūts: Polijas dzīvnieku Sarkanā grāmata, Cerambyx cerdo",
+          "url": "https://www.iop.krakow.pl/pckz/opisa2d3.html?id=137&je=pl"
+        },
+        {
+          "label": "Latvijas daba: lielais ozolu koksngrauzis (Cerambyx cerdo)",
+          "url": "https://www.latvijasdaba.lv/kukaini/cerambyx-cerdo-l/"
+        },
+        {
+          "label": "Latvijas Ministru kabineta noteikumi Nr. 396: Īpaši aizsargājamo sugu saraksts",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Krievijas Zinātņu akadēmijas Zooloģijas institūts: Koksngrauži Krasnodaras novada Sarkanajā grāmatā",
+          "url": "https://www.zin.ru/Animalia/coleoptera/rus/ceredkub.htm"
+        }
+      ],
+      "image": {
+        "caption": "Lielais ozolu koksngrauzis uz lapas ar labi redzamiem gariem izliektiem taustekļiem un rievainu priekškrūšu vairogu.",
+        "credit": "Foto: Rolf Dietrich Brecher, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 2.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

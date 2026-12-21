@@ -740,9 +740,9 @@
       },
       "size": {
         "length": {
-          "value": 1.0,
+          "value": 1,
           "unit": "m",
-          "mean": 1.0,
+          "mean": 1,
           "range": [
             0.9,
             1.1
@@ -805,6 +805,113 @@
       "provenance": {
         "batch": "daily-2026-12-20",
         "added": "2026-12-20",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "desert-monitor",
+      "scientificName": "Varanus griseus",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "deserts",
+      "tags": [],
+      "group": "reptile",
+      "taxon": {
+        "class": "Reptilia",
+        "order": "Squamata",
+        "family": "Varanidae"
+      },
+      "primaryShelfOverride": {
+        "reason": "IUCN lists the desert monitor as Least Concern; placed on Deserts and drylands as a signature arid-land apex reptile spanning the Sahara, Arabia and Central Asia"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-21",
+        "assessmentUrl": "https://www.iucnredlist.org/species/62252/3110663",
+        "iucnTaxonId": "62252"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AF",
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 1.08,
+          "unit": "m",
+          "mean": 1.08,
+          "range": [
+            0.8,
+            1.35
+          ],
+          "confidence": "range_midpoint",
+          "basis": "total length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "brushko-2007-vg",
+              "url": "https://zool.kz/wp-content/uploads/2020/05/izdaniya/statiyi/gipertologiya/Brushko_2007.pdf",
+              "title": "Institute of Zoology of Kazakhstan (Brushko, Selevinia 2007): Varanus griseus",
+              "use": "counted",
+              "unit": "m",
+              "range": [
+                0.8,
+                1.35
+              ],
+              "quote": "Длина туловища взрослых самок составляет 375-550, хвоста 420-800 мм; у самцов соответственно 380-540, 570-815 мм."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-21"
+        }
+      },
+      "image": {
+        "file": "desert-monitor.webp",
+        "kind": "photo",
+        "credit": "Rafael Medina / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Varanus_griseus_(Daudin,_1803).jpg",
+        "width": 786,
+        "height": 590,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Varanus griseus, The IUCN Red List of Threatened Species (2021)",
+          "url": "https://www.iucnredlist.org/species/62252/3110663"
+        },
+        {
+          "label": "Institute of Zoology of Kazakhstan (Brushko, Selevinia 2007): Desert monitor, Varanus griseus",
+          "url": "https://zool.kz/wp-content/uploads/2020/05/izdaniya/statiyi/gipertologiya/Brushko_2007.pdf"
+        },
+        {
+          "label": "European Union: Commission Regulation (EU) 2019/2117 amending Council Regulation (EC) No 338/97 on the protection of species of wild fauna and flora",
+          "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:32019R2117"
+        },
+        {
+          "label": "Eurasian Economic Commission, Board Decision No. 92 (2017): List of CITES wild fauna and flora species",
+          "url": "https://adilet.zan.kz/rus/docs/H17EK000092"
+        },
+        {
+          "label": "Thar Desert field study (PMC 8324945): Taxonomy, population status and ecology of the Indian desert monitor lizard Varanus griseus koniecznyi",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8324945/"
+        }
+      ],
+      "provenance": {
+        "batch": "daily-2026-12-21",
+        "added": "2026-12-21",
         "suppliedBy": []
       }
     }

@@ -1313,5 +1313,26 @@
     "artist": "C. Smeenk / Wikimedia Commons",
     "license": "CC BY 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Equus_africanus_somaliensis.jpg"
+  },
+  {
+    "file": "greater-capricorn-beetle.webp",
+    "slug": "greater-capricorn-beetle",
+    "artist": "Rolf Dietrich Brecher / Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bockk%C3%A4fer_(19798419366).jpg"
+  },
+  {
+    "file": "desert-monitor.webp",
+    "slug": "desert-monitor",
+    "artist": "Rafael Medina / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Varanus_griseus_(Daudin,_1803).jpg"
+  },
+  {
+    "file": "giant-otter.webp",
+    "slug": "giant-otter",
+    "artist": "Charles J. Sharp / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giant_otters_(Pteronura_brasiliensis).jpg"
   }
 ]

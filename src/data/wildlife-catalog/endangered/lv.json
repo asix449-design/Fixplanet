@@ -1165,6 +1165,37 @@
         "licenseLabel": "Creative Commons Atsauce 3.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "giant-otter": {
+      "commonName": "Brazīlijas dižūdrs",
+      "nameSource": "https://eur-lex.europa.eu/legal-content/LV/TXT/HTML/?uri=CELEX:32019R2117",
+      "hook": "Dienvidamerikas lielākais sermuļu dzimtas plēsējs: sabiedrisks upju mednieks, kura saliedētās ģimeņu grupas kopā medī zivis Amazones vecupēs un Pantanāla kanālos.",
+      "imageAlt": "Divi Brazīlijas dižūdri atpūšas blakus uz tumša koka stumbra upes krastā ar gludu brūnu kažoku, garām ūsām un gaišu kakla plankumu",
+      "what": "Brazīlijas dižūdrs (Pteronura brasiliensis) ir lielākais sermuļu dzimtas pārstāvis, kura kopējais garums ir no 1,5 līdz 1,8 m un ķermeņa masa no 22 līdz 32 kg. Tam ir biezs šokolādes brūns kažoks, peldplēvēm savienotas ķepas, saplacināta stūres aste un gaiši krēmkrāsas kakla plankums, kura raksts katram īpatnim ir unikāls. Globāli Starptautiskā dabas aizsardzības savienība sugu ierindo apdraudēto kategorijā.",
+      "range": "Dienvidamerikas endēms uz austrumiem no Andiem, Brazīlijas dižūdrs apdzīvo lēni plūstošas upes, strautus, vecupes un palienes Amazones, Orinoko, Paranas baseinos un Gviānas upēs. Vietējas izzušanas dēļ areāls ir stipri sadrumstalots: Urugvajā un Argentīnā populācijas gandrīz izzudušas, bet Paragvajā suga aizņem mazāk nekā 2% no agrākā izplatības apgabala.",
+      "story": "Atšķirībā no vairuma vientuļo ūdru Brazīlijas dižūdri dzīvo ciešās ģimeņu grupās, dienā kopā medī zivis un uztur attīrītas atpūtas vietas un alas mežainos upju krastos. Katra grupa sargā savu upes posmu ar skaļiem saucieniem un smaržas zīmēm, kalpojot par tīru un zivīm bagātu tropu ūdeņu rādītāju.",
+      "when": "Novērtēts 2020. gada martā un publicēts labotā 2026. gada izdevumā Starptautiskās dabas aizsardzības savienības Sarkanajā sarakstā kā apdraudēta suga ar sarūkošu globālās populācijas tendenci. Lai gan daļā Brazīlijas Pantanāla, Peru ziemeļos un Bolīvijā novērota vietēja atkopšanās, kopumā populācija saglabājas sadrumstalota un pakļauta spiedienam.",
+      "humanRole": "Pēc intensīvām kažokādu medībām divdesmitajā gadsimtā starptautisko tirdzniecību aizliedza Konvencijas par starptautisko tirdzniecību ar apdraudētajām savvaļas dzīvnieku un augu sugām I pielikums, un 1973. gadā suga tika iekļauta Amerikas Savienoto Valstu Apdraudēto sugu likumā. Pašreizējie draudi ir upju piesārņošana ar dzīvsudrabu zelta ieguvē, krastu mežu izciršana, pārzveja, ceļu būve, mājdzīvnieku slimības un slikti pārvaldīts tūrisms. Atkopšanās pamatā ir aizsargāti upju koridori un reintrodukcijas programmas Argentīnā un Brazīlijas dienvidos.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: Pteronura brasiliensis, Apdraudēto sugu Sarkanais saraksts (2026)",
+          "url": "https://www.iucnredlist.org/species/18711/302977055"
+        },
+        {
+          "label": "Zinātniskais pārskats Mammalian Species (Nūnana, Prauta un Heisena, 2017): Pteronura brasiliensis",
+          "url": "https://academic.oup.com/mspecies/article/49/953/97/4107303"
+        },
+        {
+          "label": "Eirāzijas Ekonomikas komisijas kolēģijas lēmums Nr. 92 (2017): Vašingtonas konvencijas savvaļas dzīvnieku un augu sugu saraksts",
+          "url": "https://adilet.zan.kz/rus/docs/H17EK000092"
+        }
+      ],
+      "image": {
+        "caption": "Divi Brazīlijas dižūdri atpūšas uz krituša stumbra mežainā upes krastā Pantanālā.",
+        "credit": "Foto: Charles J. Sharp, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

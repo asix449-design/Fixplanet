@@ -358,5 +358,15 @@
     "license": "Public domain (NASA)",
     "kind": "hosted-original",
     "note": "Equirectangular global map (1024 by 512) of land topography and ocean bathymetry from NASA Blue Marble: Next Generation. Lighter blue coastal rims trace shallow continental shelves, winding paler bands along ocean basins trace mid-ocean ridges, and dark blue bands trace abyssal plains and deep ocean trenches. No text in the bitmap."
+  },
+  {
+    "file": "ocean-tides-nasa.webp",
+    "title": "Barotropic Global Ocean Tides",
+    "source": "NASA Scientific Visualization Studio (SVS 4821), Goddard Space Flight Center barotropic tides simulation",
+    "url": "https://svs.gsfc.nasa.gov/4821/",
+    "figure": "https://svs.gsfc.nasa.gov/vis/a000000/a004800/a004821/tides01_final_HD-5000_print.jpg",
+    "license": "Public domain (NASA)",
+    "kind": "hosted-original",
+    "note": "Global map (1024 by 351, cropped from the 1024 by 576 SVS 4821 frame to remove letterbox margins and timecode) showing simulated barotropic global ocean tides. Raised pale-blue bulges and bright coastal peaks mark high tidal amplitudes while dark basins mark lower amplitudes. No text in the bitmap."
   }
 ]

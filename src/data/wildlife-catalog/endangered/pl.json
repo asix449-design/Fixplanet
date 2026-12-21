@@ -1168,6 +1168,37 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa 3.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "giant-otter": {
+      "commonName": "Arirania",
+      "nameSource": "https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:32019R2117",
+      "hook": "Największy przedstawiciel łasicowatych Ameryki Południowej: towarzyski rzeczny drapieżnik, którego zgrane grupy rodzinne wspólnie polują na ryby w starorzeczach Amazonki i kanałach Pantanalu.",
+      "imageAlt": "Dwie ariranie odpoczywające razem na ciemnym pniu nad brzegiem rzeki, z gładkim brązowym futrem, długimi wąsami i jasną plamą na gardle",
+      "what": "Arirania, nazywana też wydrą olbrzymią (Pteronura brasiliensis), jest największym przedstawicielem rodziny łasicowatych: osiąga długość całkowitą od 1,5 do 1,8 m i masę ciała od 22 do 32 kg. Ma gęste czekoladowobrązowe futro, błoniaste łapy, spłaszczony ogon działający jak ster oraz jasnokremową plamę na gardle o układzie niepowtarzalnym dla każdego osobnika. W skali światowej Międzynarodowa Unia Ochrony Przyrody zalicza ten gatunek do zagrożonych wyginięciem.",
+      "range": "Endemit Ameryki Południowej na wschód od Andów, arirania zasiedla wolno płynące rzeki, strumienie, starorzecza i zalewowe doliny dorzeczy Amazonki, Orinoko, Parany oraz rzek Gujany. Lokalne wymierania silnie pofragmentowały jej zasięg: w Urugwaju i Argentynie populacje niemal zanikły, a w Paragwaju gatunek zajmuje mniej niż 2% dawnego obszaru występowania.",
+      "story": "W przeciwieństwie do większości samotniczych wydr ariranie żyją w zwartych grupach rodzinnych, za dnia wspólnie polują na ryby oraz utrzymują oczyszczone miejsca odpoczynku i nory na zalesionych brzegach. Każda grupa broni swojego odcinka rzeki głośnymi okrzykami i znakowaniem zapachowym, stanowiąc wskaźnik czystych, zasobnych w ryby tropikalnych rzek.",
+      "when": "Oceniona w marcu 2020 roku i opublikowana w zaktualizowanej wersji w 2026 roku na Czerwonej Liście Międzynarodowej Unii Ochrony Przyrody jako gatunek zagrożony o malejącym trendzie liczebności. Choć w części brazylijskiego Pantanalu, na północy Peru i w Boliwii odnotowano lokalne odbudowywanie się populacji, cały gatunek pozostaje rozdrobniony i narażony na presję.",
+      "humanRole": "Po intensywnych polowaniach na futra w dwudziestym wieku międzynarodowy handel zakazano na mocy Załącznika I Konwencji o międzynarodowym handlu dzikimi zwierzętami i roślinami gatunków zagrożonych wyginięciem, a w 1973 roku gatunek objęto amerykańską ustawą o gatunkach zagrożonych. Obecne zagrożenia obejmują skażenie rzek rtęcią z wydobycia złota, wylesianie brzegów, przełowienie ryb, budowę dróg, choroby przenoszone przez zwierzęta domowe i źle zarządzaną turystykę. Podstawą odbudowy są chronione korytarze rzeczne oraz programy reintrodukcji w Argentynie i południowej Brazylii.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Pteronura brasiliensis, Czerwona Lista Gatunków Zagrożonych (2026)",
+          "url": "https://www.iucnredlist.org/species/18711/302977055"
+        },
+        {
+          "label": "Monografia Mammalian Species (Noonan, Prout i Hayssen, 2017): Pteronura brasiliensis",
+          "url": "https://academic.oup.com/mspecies/article/49/953/97/4107303"
+        },
+        {
+          "label": "Decyzja Kolegium Euroazjatyckiej Komisji Gospodarczej nr 92 (2017): Wykaz gatunków dzikiej fauny i flory objętych konwencją waszyngtońską",
+          "url": "https://adilet.zan.kz/rus/docs/H17EK000092"
+        }
+      ],
+      "image": {
+        "caption": "Dwie ariranie odpoczywające na powalonym pniu nad zalesionym brzegiem rzeki w Pantanalu.",
+        "credit": "Zdjęcie: Charles J. Sharp, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

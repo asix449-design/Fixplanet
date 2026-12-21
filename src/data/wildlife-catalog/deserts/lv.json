@@ -314,6 +314,41 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "desert-monitor": {
+      "commonName": "Pelēkais varāns",
+      "nameSource": "https://eur-lex.europa.eu/legal-content/LV/TXT/HTML/?uri=CELEX:32019R2117",
+      "hook": "Plaši izplatīts tuksnešu plēsējs, kura pelēkdzeltenais svītrainais ķermenis saplūst ar smiltīm un akmeņainiem līdzenumiem no Rietumsahāras līdz Kizilkuma un Tara tuksnešiem.",
+      "imageAlt": "Pelēkais varāns uz saules apspīdētām akmeņainām tuksneša smiltīm ar gaišiem plankumiem uz muguras un garu svītrainu asti",
+      "what": "Pelēkais varāns (Varanus griseus) ir liela plēsīga ķirzaka, kuras kopējais garums ir no 0,8 līdz 1,35 m, gara aste pārsniedz ķermeņa garumu, bet pieaugušu īpatņu masa ir no 1,4 līdz 3,1 kg. Smilšaini pelēkdzeltenās zvīņas ar tumšākām šķērssvītrām un gaišiem plankumiem labi maskē to tuksneša vidē. Globāli Starptautiskā dabas aizsardzības savienība sugu ierindo vismazāko bažu kategorijā.",
+      "range": "Sugas areāls stiepjas pāri plašai sausai joslai Ziemeļāfrikā no Rietumsahāras un Mauritānijas cauri Sahārai līdz Ēģiptei un Sudānai, tālāk cauri Levantei, Arābijas pussalai, Irākai un Irānai līdz Centrālāzijai, Pakistānai un Indijas ziemeļrietumiem. Tas apdzīvo smilšu kāpas, oļainus līdzenumus, sausas upju gultnes un sausās stepes.",
+      "story": "Dienas mednieks, kas izvairās no pusdienlaika svelmes, pelēkais varāns ik dienu attālinās no alas no 500 m līdz 1 km, pārmeklējot grauzēju kolonijas, izrokot vaboles un medījot mazākas ķirzakas, putnus un olas. Areāla ziemeļu daļā Centrālāzijā tas aukstos mēnešus pavada pazemes miera stāvoklī un parādās pavasarī, kad smiltis sasilst. Kā tuksneša rāpuļu virsplēsējs tas dabiski dzīvo nelielā blīvumā, aptuveni no 1 līdz 18,8 īpatņiem uz kvadrātkilometru.",
+      "when": "Novērtēts 2016. gada aprīlī un publicēts 2021. gadā Starptautiskās dabas aizsardzības savienības Sarkanajā sarakstā kā vismazāko bažu suga, taču ar sarūkošu globālās populācijas tendenci. Komerciālā ādu ieguve izraisīja kritumu no 1950. līdz 1980. gadiem, un vairākas Centrālāzijas valstis ķirzaku iekļāvušas nacionālajās Sarkanajās grāmatās kā sarūkošu vai lokāli apdraudētu sugu.",
+      "humanRole": "Starptautiskā komerciālā tirdzniecība krasi samazinājās pēc sugas iekļaušanas Konvencijas par starptautisko tirdzniecību ar apdraudētajām savvaļas dzīvnieku un augu sugām I pielikumā 1975. gadā. Mūsdienās populācijas apdraud tuksnešu pārveidošana apūdeņotā lauksaimniecības zemē, bojāeja uz ceļiem, vietēja vajāšana un nelikumīga ķeršana. Aizsardzības likumi Jordānijā, Saūda Arābijā, Kazahstānā un Uzbekistānā palīdz saglabāt neskartas kāpas un barošanās platības.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas aizsardzības savienība: Varanus griseus, Apdraudēto sugu Sarkanais saraksts (2021)",
+          "url": "https://www.iucnredlist.org/species/62252/3110663"
+        },
+        {
+          "label": "Kazahstānas Zooloģijas institūts (Z. K. Bruško, 2007): Pelēkais varāns, Varanus griseus",
+          "url": "https://zool.kz/wp-content/uploads/2020/05/izdaniya/statiyi/gipertologiya/Brushko_2007.pdf"
+        },
+        {
+          "label": "Eirāzijas Ekonomikas komisijas kolēģijas lēmums Nr. 92 (2017): Vašingtonas konvencijas savvaļas dzīvnieku un augu sugu saraksts",
+          "url": "https://adilet.zan.kz/rus/docs/H17EK000092"
+        },
+        {
+          "label": "Tara tuksneša lauka pētījums (PMC 8324945): Pelēkā varāna Varanus griseus koniecznyi ekoloģija",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8324945/"
+        }
+      ],
+      "image": {
+        "caption": "Pelēkais varāns šķērso akmeņainas tuksneša smiltis spožā saules gaismā.",
+        "credit": "Foto: Rafael Medina, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

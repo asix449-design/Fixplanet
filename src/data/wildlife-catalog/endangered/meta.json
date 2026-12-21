@@ -4319,9 +4319,9 @@
       },
       "size": {
         "length": {
-          "value": 2.0,
+          "value": 2,
           "unit": "m",
-          "mean": 2.0,
+          "mean": 2,
           "confidence": "single_source",
           "basis": "head-body length",
           "approx": true,
@@ -4377,6 +4377,106 @@
       "provenance": {
         "batch": "daily-2026-12-20",
         "added": "2026-12-20",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "giant-otter",
+      "scientificName": "Pteronura brasiliensis",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "endangered",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Carnivora",
+        "family": "Mustelidae"
+      },
+      "iucn": {
+        "category": "EN",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-21",
+        "assessmentUrl": "https://www.iucnredlist.org/species/18711/302977055",
+        "iucnTaxonId": "18711"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "freshwater",
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "SA"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 1.65,
+          "unit": "m",
+          "mean": 1.65,
+          "range": [
+            1.5,
+            1.8
+          ],
+          "confidence": "range_midpoint",
+          "basis": "total length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "noonan-2017-pb",
+              "url": "https://academic.oup.com/mspecies/article/49/953/97/4107303",
+              "title": "Noonan, Prout and Hayssen, Mammalian Species (2017): Pteronura brasiliensis",
+              "use": "counted",
+              "unit": "m",
+              "range": [
+                1.5,
+                1.8
+              ],
+              "quote": "Historical ranges for total length for males were 1,500-1,800 mm and for females 1,500-1,700 mm; weight range for females 22-26 kg and males 26-32 kg."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-21"
+        }
+      },
+      "image": {
+        "file": "giant-otter.webp",
+        "kind": "photo",
+        "credit": "Charles J. Sharp / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giant_otters_(Pteronura_brasiliensis).jpg",
+        "width": 874,
+        "height": 583,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Pteronura brasiliensis, The IUCN Red List of Threatened Species (2026 amended version)",
+          "url": "https://www.iucnredlist.org/species/18711/302977055"
+        },
+        {
+          "label": "Noonan, Prout and Hayssen, Mammalian Species (2017): Pteronura brasiliensis (Carnivora: Mustelidae)",
+          "url": "https://academic.oup.com/mspecies/article/49/953/97/4107303"
+        },
+        {
+          "label": "European Union: Commission Regulation (EU) 2019/2117 on the protection of species of wild fauna and flora",
+          "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:32019R2117"
+        },
+        {
+          "label": "Eurasian Economic Commission, Board Decision No. 92 (2017): List of CITES wild fauna and flora species",
+          "url": "https://adilet.zan.kz/rus/docs/H17EK000092"
+        }
+      ],
+      "provenance": {
+        "batch": "daily-2026-12-21",
+        "added": "2026-12-21",
         "suppliedBy": []
       }
     }
