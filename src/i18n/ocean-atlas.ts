@@ -453,6 +453,47 @@ const en: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       }
     ]
   },
+  'ocean-tides': {
+    "title": "Ocean tides",
+    "meta": "NASA SVS, TOPEX/Poseidon, FES2014 and NOAA",
+    "blurb": "Planetary-scale waves driven by the gravity of the Moon and Sun, shaped by continents and seafloor ridges. Roughly 1 terawatt of tidal energy dissipates in the deep ocean, powering abyssal mixing.",
+    "what": "First explained by Isaac Newton in 1687 as the gravitational pull of the Moon and Sun acting on Earth’s oceans, tides behave not as two simple bulges but as a global system of rotating and coastally trapped waves. Continents deflect these waves into basin-scale rotary patterns with quiet nodes in mid-ocean and amplified ranges along shelves and funnel-shaped bays. The world’s largest tides occur in Canada’s Bay of Fundy at Burntcoat Head, where the tidal range exceeds 15 m, while Cook Inlet near Anchorage, Alaska averages around 9 m.",
+    "why": "Tides stir coastal ecosystems, drive strong shelf currents and supply a vital fraction of the energy that mixes the deep ocean. Satellite altimetry from TOPEX/Poseidon, launched in 1992, revealed that roughly 1 terawatt, or 25% to 30% of all tidal energy dissipation, occurs in the deep ocean where tidal flows sweep over mid-ocean ridges and seamounts, linking this card directly to Seafloor topography and Ocean currents and overturning. Tidally driven vertical mixing also lifts nutrients towards sunlit surface waters and shapes coastal flooding extremes, connecting to Phytoplankton and ocean colour, Coral reefs and Sea level.",
+    "howToRead": "The map is a global snapshot from the Barotropic Global Ocean Tides simulation produced by the Scientific Visualization Studio of the National Aeronautics and Space Administration. Raised pale-blue surfaces mark high tidal bulges sweeping across ocean basins, while bright elevated rims along coasts such as northwestern Europe, Patagonia and East Asia show where shallow shelves and bays amplify tidal height. Darker flat basins indicate lower amplitudes around rotary nodes.",
+    "limits": "While astronomical forcing from the Moon and Sun can be predicted with high precision, actual local water levels also depend on seafloor depth, coastline geometry, wind setup and passing storm surges. Modern global tide atlases such as FES2014 assimilate decades of satellite altimetry and coastal tide-gauge records to remove tidal signals from sea-surface height measurements, yet fine-scale shallow estuaries, polar ice shelves and internal tides over rough abyssal terrain remain active frontiers of measurement.",
+    "caption": "Global barotropic ocean tides simulated by NASA Goddard Space Flight Center; bright raised bands mark high tidal amplitudes along continental shelves and rotating open-ocean crests.",
+    "credit": "Visualisation: NASA Scientific Visualization Studio (SVS 4821, Barotropic Global Ocean Tides), Public domain",
+    "sources": [
+      {
+        "label": "NASA Scientific Visualization Studio (2020): Barotropic Global Ocean Tides (SVS 4821)",
+        "url": "https://svs.gsfc.nasa.gov/4821/"
+      },
+      {
+        "label": "NASA Earth Observatory (2000): Dissipation of Tidal Energy",
+        "url": "https://science.nasa.gov/earth/earth-observatory/dissipation-of-tidal-energy-654/"
+      },
+      {
+        "label": "Egbert and Ray, Nature (2000): Significant dissipation of tidal energy in the deep ocean inferred from satellite altimeter data",
+        "url": "https://www.nature.com/articles/35015531"
+      },
+      {
+        "label": "Lyard et al., Ocean Science (2021): FES2014 global ocean tide atlas: design and performance",
+        "url": "https://os.copernicus.org/articles/17/615/2021/"
+      },
+      {
+        "label": "NOAA National Ocean Service: What Causes Tides?",
+        "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html"
+      },
+      {
+        "label": "NOAA National Ocean Service: Tidal Currents",
+        "url": "https://oceanservice.noaa.gov/education/tutorial_currents/02tidal2.html"
+      },
+      {
+        "label": "NOAA National Ocean Service: Where is the highest tide?",
+        "url": "https://oceanservice.noaa.gov/facts/highesttide.html"
+      }
+    ]
+  },
   ...oceanBlueCopy.en,
 };
 
@@ -840,6 +881,47 @@ const ru: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       {
         "label": "Ю, Сэндуэлл и соавт., Science (2024): тектоника абиссального дна по данным миссии SWOT",
         "url": "https://www.science.org/doi/10.1126/science.ads4472"
+      }
+    ]
+  },
+  'ocean-tides': {
+    "title": "Океанские приливы",
+    "meta": "Модель приливов, спутниковая альтиметрия, атлас FES2014 и наблюдения",
+    "blurb": "Волны планетарного масштаба, вызванные притяжением Луны и Солнца и преобразованные континентами и подводными хребтами. Около 1 тераватта приливной энергии рассеивается в глубоком океане, питая глубинное перемешивание.",
+    "what": "Впервые объяснённые Исааком Ньютоном в 1687 году как результат гравитационного притяжения Луны и Солнца, океанские приливы ведут себя не как два простых вздутия, а как глобальная система вращающихся и захваченных берегами волн. Континенты перенаправляют эти волны в бассейновые вихревые структуры со спокойными узлами в открытом океане и усиленным размахом на шельфах и в воронкообразных заливах. Самые высокие приливы на Земле наблюдаются в канадском заливе Фанди у мыса Бёрнткоут-Хед, где перепад уровня превышает 15 м, а в заливе Кука у Анкориджа на Аляске средний размах составляет около 9 м.",
+    "why": "Приливы перемешивают прибрежные экосистемы, порождают сильные течения на шельфе и поставляют важную долю энергии, необходимой для перемешивания глубинных вод. Спутниковая альтиметрия миссии Топекс/Посейдон, запущенной в 1992 году, показала, что около 1 тераватта, то есть от 25% до 30% всей диссипации приливной энергии, приходится на глубокий океан над срединно-океаническими хребтами и подводными горами, что напрямую связывает эту карточку с карточками Рельеф морского дна и Океанские течения и циркуляция. Приливное вертикальное перемешивание также поднимает питательные вещества к освещённому поверхностному слою и усиливает прибрежные наводнения, связывая тему с карточками Фитопланктон и цвет океана, Коралловые рифы и Уровень моря.",
+    "howToRead": "Карта представляет собой глобальный кадр модели баротропных приливов Мирового океана, подготовленной Студией научной визуализации Национального управления по аэронавтике и исследованию космического пространства Соединённых Штатов. Приподнятые светло-голубые поверхности показывают гребни приливных волн в открытых бассейнах, а яркие высокие кромки у побережий Северо-Западной Европы, Патагонии и Восточной Азии отмечают участки, где мелководные шельфы и заливы усиливают высоту прилива. Более тёмные и ровные участки соответствуют малым амплитудам вокруг узлов вращения.",
+    "limits": "Хотя астрономическое воздействие Луны и Солнца поддаётся очень точному прогнозу, реальный уровень воды у берега зависит также от глубины дна, очертаний береговой линии, ветрового нагона и штормовых циклонов. Современные глобальные атласы приливов, такие как модель 2014 года, объединяют десятилетия спутниковой альтиметрии и данных береговых мареографов, однако мелководные эстуарии, шельфовые ледники Антарктиды и внутренние приливы над расчленённым абиссальным дном остаются сложной областью измерений.",
+    "caption": "Глобальная модель баротропных океанских приливов Центра космических полётов имени Годдарда; светлые приподнятые полосы отмечают высокие амплитуды на шельфах и вращающиеся гребни волн в открытом океане.",
+    "credit": "Визуализация: Студия научной визуализации Национального управления по аэронавтике и исследованию космического пространства США (SVS 4821), Общественное достояние",
+    "sources": [
+      {
+        "label": "Студия научной визуализации Национального управления по аэронавтике и исследованию космического пространства США (2020): Баротропные глобальные океанские приливы (SVS 4821)",
+        "url": "https://svs.gsfc.nasa.gov/4821/"
+      },
+      {
+        "label": "Обсерватория Земли Национального управления по аэронавтике и исследованию космического пространства США (2000): Рассеяние приливной энергии",
+        "url": "https://science.nasa.gov/earth/earth-observatory/dissipation-of-tidal-energy-654/"
+      },
+      {
+        "label": "Эгберт и Рэй, Nature (2000): Значительное рассеяние приливной энергии в глубоком океане по данным спутниковой альтиметрии",
+        "url": "https://www.nature.com/articles/35015531"
+      },
+      {
+        "label": "Лиар и соавт., Ocean Science (2021): Глобальный атлас океанских приливов FES2014",
+        "url": "https://os.copernicus.org/articles/17/615/2021/"
+      },
+      {
+        "label": "Национальная океаническая служба США: Что вызывает приливы",
+        "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html"
+      },
+      {
+        "label": "Национальная океаническая служба США: Приливные течения",
+        "url": "https://oceanservice.noaa.gov/education/tutorial_currents/02tidal2.html"
+      },
+      {
+        "label": "Национальная океаническая служба США: Где наблюдаются самые высокие приливы",
+        "url": "https://oceanservice.noaa.gov/facts/highesttide.html"
       }
     ]
   },
@@ -1232,6 +1314,47 @@ const pl: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       }
     ]
   },
+  'ocean-tides': {
+    "title": "Pływy oceaniczne",
+    "meta": "Model pływów, altimetria satelitarna, atlas FES2014 i obserwacje",
+    "blurb": "Fale w skali planetarnej wywołane grawitacją Księżyca i Słońca, kształtowane przez kontynenty oraz grzbiety podmorskie. Około 1 terawata energii pływów rozprasza się w głębokim oceanie, napędzając mieszanie wód głębinowych.",
+    "what": "Wyjaśnione po raz pierwszy przez Izaaka Newtona w 1687 roku jako skutek przyciągania grawitacyjnego Księżyca i Słońca, pływy oceaniczne nie tworzą dwóch prostych wybrzuszeń, lecz globalny układ fal wirujących i uwięzionych wzdłuż wybrzeży. Kontynenty odchylają te fale w wielkoskalowe układy obrotowe ze spokojnymi węzłami na otwartym oceanie i silnie wzmocnioną amplitudą na szelfach oraz w lejkowatych zatokach. Najwyższe pływy na Ziemi występują w kanadyjskiej zatoce Fundy przy Burntcoat Head, gdzie rozpiętość przekracza 15 m, a w zatoce Cooka koło Anchorage na Alasce średni skok sięga około 9 m.",
+    "why": "Pływy mieszają ekosystemy przybrzeżne, napędzają silne prądy szelfowe i dostarczają istotnej części energii potrzebnej do mieszania wód głębinowych. Altimetria satelitarna z misji TOPEX/Poseidon, wystrzelonej w 1992 roku, wykazała, że około 1 terawata, czyli od 25% do 30% całego rozpraszania energii pływów, zachodzi w głębokim oceanie nad grzbietami śródoceanicznymi i górami podwodnymi, co łączy tę kartę z kartami Ukształtowanie dna morskiego oraz Prądy oceaniczne i cyrkulacja. Mieszanie pionowe napędzane pływami wynosi również substancje odżywcze ku nasłonecznionym warstwom powierzchniowym i wpływa na wezbrania przybrzeżne, wiążąc temat z kartami Fitoplankton i barwa oceanu, Rafy koralowe oraz Poziom morza.",
+    "howToRead": "Mapa jest globalnym ujęciem symulacji barotropowych pływów oceanicznych opracowanej przez Studio Wizualizacji Naukowej Narodowej Agencji Aeronautyki i Przestrzeni Kosmicznej Stanów Zjednoczonych. Uniesione jasnoniebieskie obszary ukazują grzbiety fal pływowych w basenach oceanicznych, a jasne wysokie krawędzie wzdłuż wybrzeży północno-zachodniej Europy, Patagonii i Azji Wschodniej wskazują miejsca, gdzie płytkie szelfy i zatoki wzmacniają wysokość pływu. Ciemniejsze, płaskie baseny oznaczają mniejsze amplitudy wokół węzłów obrotowych.",
+    "limits": "Choć astronomiczne wymuszanie ze strony Księżyca i Słońca można przewidywać z dużą dokładnością, rzeczywisty poziom wody przy brzegu zależy także od głębokości dna, kształtu linii brzegowej, wiatru oraz sztormowych spiętrzeń. Współczesne globalne atlasy pływów, takie jak model z 2014 roku, łączą dekady altimetrii satelitarnej i zapisów mareografów, lecz płytkie estuaria, lodowce szelfowe i pływy wewnętrzne nad urozmaiconym dnem głębinowym pozostają trudnym obszarem pomiarów.",
+    "caption": "Globalna symulacja barotropowych pływów oceanicznych Centrum Lotów Kosmicznych imienia Goddarda; jasne uniesione pasma pokazują wysokie amplitudy na szelfach i wirujące grzbiety fal na otwartym oceanie.",
+    "credit": "Wizualizacja: Studio Wizualizacji Naukowej Narodowej Agencji Aeronautyki i Przestrzeni Kosmicznej Stanów Zjednoczonych (SVS 4821), Domena publiczna",
+    "sources": [
+      {
+        "label": "Studio Wizualizacji Naukowej Narodowej Agencji Aeronautyki i Przestrzeni Kosmicznej Stanów Zjednoczonych (2020): Barotropowe globalne pływy oceaniczne (SVS 4821)",
+        "url": "https://svs.gsfc.nasa.gov/4821/"
+      },
+      {
+        "label": "Obserwatorium Ziemi Narodowej Agencji Aeronautyki i Przestrzeni Kosmicznej Stanów Zjednoczonych (2000): Rozpraszanie energii pływów",
+        "url": "https://science.nasa.gov/earth/earth-observatory/dissipation-of-tidal-energy-654/"
+      },
+      {
+        "label": "Egbert i Ray, Nature (2000): Znaczące rozpraszanie energii pływów w głębokim oceanie na podstawie altimetrii satelitarnej",
+        "url": "https://www.nature.com/articles/35015531"
+      },
+      {
+        "label": "Lyard i wsp., Ocean Science (2021): Globalny atlas pływów oceanicznych FES2014",
+        "url": "https://os.copernicus.org/articles/17/615/2021/"
+      },
+      {
+        "label": "Narodowa Służba Oceaniczna Stanów Zjednoczonych: Co wywołuje pływy",
+        "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html"
+      },
+      {
+        "label": "Narodowa Służba Oceaniczna Stanów Zjednoczonych: Prądy pływowe",
+        "url": "https://oceanservice.noaa.gov/education/tutorial_currents/02tidal2.html"
+      },
+      {
+        "label": "Narodowa Służba Oceaniczna Stanów Zjednoczonych: Gdzie występują najwyższe pływy",
+        "url": "https://oceanservice.noaa.gov/facts/highesttide.html"
+      }
+    ]
+  },
   ...oceanBlueCopy.pl,
 };
 
@@ -1619,6 +1742,47 @@ const lv: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       {
         "label": "Yu, Sandwell u.c., Science (2024): abisālā jūras dibena tektonika no SWOT misijas",
         "url": "https://www.science.org/doi/10.1126/science.ads4472"
+      }
+    ]
+  },
+  'ocean-tides': {
+    "title": "Okeāna plūdmaiņas",
+    "meta": "Plūdmaiņu modelis, satelītu altimetrija, FES2014 atlants un novērojumi",
+    "blurb": "Planētas mēroga viļņi, ko rada Mēness un Saules gravitācija un veido kontinenti un zemūdens grēdas. Aptuveni 1 teravats plūdmaiņu enerģijas izkliedējas dziļajā okeānā, uzturot dziļūdens sajaukšanos.",
+    "what": "Pirmo reizi 1687. gadā Īzaka Ņūtona izskaidrotas kā Mēness un Saules gravitācijas iedarbība uz Zemes okeāniem, plūdmaiņas uzvedas nevis kā divi vienkārši ūdens pacēlumi, bet gan kā globāla rotējošu un piekrastē noturētu viļņu sistēma. Kontinenti novirza šos viļņus baseinu mēroga rotācijas rakstos ar mierīgiem mezgliem atklātā okeānā un pastiprinātu svārstību diapazonu uz šelfiem un piltuvveida līčos. Augstākās plūdmaiņas pasaulē ir Kanādas Fandi līcī pie Bērntkoutas raga, kur līmeņa starpība pārsniedz 15 m, bet Kuka līcī pie Ankoridžas Aļaskā vidējā amplitūda sasniedz aptuveni 9 m.",
+    "why": "Plūdmaiņas sajauc piekrastes ekosistēmas, rada spēcīgas šelfa straumes un nodrošina būtisku daļu enerģijas, kas sajauc dziļā okeāna ūdeņus. Satelītu altimetrija no 1992. gadā palaistās misijas TOPEX/Poseidon parādīja, ka aptuveni 1 teravats jeb no 25% līdz 30% visas plūdmaiņu enerģijas izkliedes notiek dziļajā okeānā virs vidusokeāniskajām grēdām un zemūdens kalniem, tieši sasaistot šo kartīti ar kartītēm Jūras dibena reljefs un Okeāna straumes un cirkulācija. Plūdmaiņu vertikālā sajaukšanās arī paceļ barības vielas uz saules apspīdētajiem virsējiem slāņiem un ietekmē piekrastes plūdus, sasaistot tēmu ar kartītēm Fitoplanktons un okeāna krāsa, Koraļļu rifi un Jūras līmenis.",
+    "howToRead": "Karte ir globāls kadrs no barotropo globālo okeāna plūdmaiņu simulācijas, ko sagatavojusi Amerikas Savienoto Valstu Nacionālās aeronautikas un kosmosa pārvaldes Zinātniskās vizualizācijas studija. Paceltās gaiši zilās virsmas iezīmē plūdmaiņu viļņu galotnes okeāna baseinos, bet spilgtās augstās malas pie Ziemeļrietumeiropas, Patagonijas un Austrumāzijas krastiem rāda vietas, kur sekli šelfi un līči pastiprina plūdmaiņu augstumu. Tumšākie līdzenie baseini atbilst mazākām amplitūdām ap rotācijas mezgliem.",
+    "limits": "Lai gan Mēness un Saules astronomisko iedarbību var prognozēt ar augstu precizitāti, reālo vietējo ūdens līmeni ietekmē arī jūras dibena dziļums, krasta līnijas forma, vēja uzplūdi un vētras. Mūsdienu globālie plūdmaiņu atlanti, piemēram, 2014. gada modelis, apvieno vairāku gadu desmitu satelītu altimetriju un piekrastes līmeņa mērījumus, tomēr sekli estuāri, polārie šelfa ledāji un iekšējās plūdmaiņas virs nelīdzena dziļjūras dibena joprojām ir sarežģīta mērījumu joma.",
+    "caption": "Godārda Kosmosa lidojumu centra globālo barotropo okeāna plūdmaiņu simulācija; gaišās paceltās joslas iezīmē lielas amplitūdas uz šelfiem un rotējošas viļņu galotnes atklātā okeānā.",
+    "credit": "Vizualizācija: Amerikas Savienoto Valstu Nacionālās aeronautikas un kosmosa pārvaldes Zinātniskās vizualizācijas studija (SVS 4821), publiskais domēns",
+    "sources": [
+      {
+        "label": "Amerikas Savienoto Valstu Nacionālās aeronautikas un kosmosa pārvaldes Zinātniskās vizualizācijas studija (2020): Barotropās globālās okeāna plūdmaiņas (SVS 4821)",
+        "url": "https://svs.gsfc.nasa.gov/4821/"
+      },
+      {
+        "label": "Amerikas Savienoto Valstu Nacionālās aeronautikas un kosmosa pārvaldes Zemes observatorija (2000): Plūdmaiņu enerģijas izkliede",
+        "url": "https://science.nasa.gov/earth/earth-observatory/dissipation-of-tidal-energy-654/"
+      },
+      {
+        "label": "Egberts un Rejs, Nature (2000): Būtiska plūdmaiņu enerģijas izkliede dziļajā okeānā pēc satelītu altimetrijas datiem",
+        "url": "https://www.nature.com/articles/35015531"
+      },
+      {
+        "label": "Liārs u. c., Ocean Science (2021): Globālais okeāna plūdmaiņu atlants FES2014",
+        "url": "https://os.copernicus.org/articles/17/615/2021/"
+      },
+      {
+        "label": "Amerikas Savienoto Valstu Nacionālais okeāna dienests: Kas izraisa plūdmaiņas",
+        "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html"
+      },
+      {
+        "label": "Amerikas Savienoto Valstu Nacionālais okeāna dienests: Plūdmaiņu straumes",
+        "url": "https://oceanservice.noaa.gov/education/tutorial_currents/02tidal2.html"
+      },
+      {
+        "label": "Amerikas Savienoto Valstu Nacionālais okeāna dienests: Kur ir augstākās plūdmaiņas",
+        "url": "https://oceanservice.noaa.gov/facts/highesttide.html"
       }
     ]
   },

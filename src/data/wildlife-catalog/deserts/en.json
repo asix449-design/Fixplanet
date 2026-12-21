@@ -311,6 +311,41 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
         "filePageLabel": "File page"
       }
+    },
+    "desert-monitor": {
+      "commonName": "Desert monitor",
+      "nameSource": "https://www.iucnredlist.org/species/62252/3110663",
+      "hook": "A wide-ranging desert predator whose grey-yellow banded body blends into sand and gravel plains from the western Sahara to the Kyzylkum and Thar deserts.",
+      "imageAlt": "A desert monitor walking across sunlit stony desert sand, showing its spotted greyish-yellow back and long banded tail",
+      "what": "The desert monitor (Varanus griseus) is a large carnivorous lizard reaching a total length of 0.8 to 1.35 m, with a long tail that exceeds body length and an adult mass of 1.4 to 3.1 kg. Its sandy, greyish-yellow scales carry darker crossbands and pale spots that camouflage it on desert substrates. Globally, the International Union for Conservation of Nature lists the species as Least Concern.",
+      "range": "The species spans an immense arid belt across North Africa from Western Sahara and Mauritania through the Sahara to Egypt and Sudan, eastwards through the Levant, the Arabian Peninsula, Iraq and Iran to Central Asia, Pakistan and northwestern India. It inhabits sandy dunes, gravelly plains, dry riverbeds and arid steppes.",
+      "story": "A daytime hunter that avoids midday heat, the desert monitor patrols 500 m to 1 km from its burrow to raid rodent colonies, dig out beetles and prey on smaller lizards, birds and eggs. In the northern part of its range in Central Asia, it spends the cold season dormant underground for months and emerges in spring once sand temperatures rise. As a top desert reptile predator, it naturally lives at low densities of roughly 1 to 18.8 individuals per square kilometre.",
+      "when": "Assessed in April 2016 and published in 2021 on the Red List of the International Union for Conservation of Nature as Least Concern, but with a decreasing global population trend. Commercial skin harvesting drove declines between the 1950s and 1980s, and several Central Asian countries list the lizard in national Red Data Books as declining or locally threatened.",
+      "humanRole": "International commercial trade dropped sharply after the desert monitor was placed on Appendix I of the Convention on International Trade in Endangered Species of Wild Fauna and Flora in 1975. Today, habitat conversion to irrigated cropland, road mortality, local persecution and illegal capture continue to pressure populations. National protection laws in countries such as Jordan, Saudi Arabia, Kazakhstan and Uzbekistan aim to conserve intact desert dunes and rodent-rich foraging grounds.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Varanus griseus, The IUCN Red List of Threatened Species (2021)",
+          "url": "https://www.iucnredlist.org/species/62252/3110663"
+        },
+        {
+          "label": "Institute of Zoology of Kazakhstan (Brushko, Selevinia 2007): Desert monitor, Varanus griseus",
+          "url": "https://zool.kz/wp-content/uploads/2020/05/izdaniya/statiyi/gipertologiya/Brushko_2007.pdf"
+        },
+        {
+          "label": "Thar Desert field study (PMC 8324945): Ecology of the Indian desert monitor lizard Varanus griseus koniecznyi",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8324945/"
+        },
+        {
+          "label": "Eurasian Economic Commission, Board Decision No. 92 (2017): List of CITES wild fauna and flora species",
+          "url": "https://adilet.zan.kz/rus/docs/H17EK000092"
+        }
+      ],
+      "image": {
+        "caption": "A desert monitor crossing stony desert sand in bright sunlight.",
+        "credit": "Photo: Rafael Medina, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

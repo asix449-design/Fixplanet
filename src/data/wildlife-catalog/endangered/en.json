@@ -1157,6 +1157,37 @@
         "licenseLabel": "Creative Commons Attribution 3.0",
         "filePageLabel": "File page"
       }
+    },
+    "giant-otter": {
+      "commonName": "Giant otter",
+      "nameSource": "https://www.iucnredlist.org/species/18711/302977055",
+      "hook": "South America’s largest mustelid: a social river hunter whose cohesive family packs fish together across Amazonian oxbow lakes and Pantanal channels.",
+      "imageAlt": "Two giant otters resting together on a dark riverbank log, showing their sleek brown coats, long whiskers and pale throat markings",
+      "what": "The giant otter (Pteronura brasiliensis) is the largest member of the weasel family, reaching a total length of 1.5 to 1.8 m and a body mass of 22 to 32 kg. It has dense chocolate-brown fur, webbed feet, a flattened rudder-like tail and a pale cream throat patch whose pattern is unique to each individual. Globally, the International Union for Conservation of Nature lists the species as Endangered.",
+      "range": "Endemic to South America east of the Andes, the giant otter inhabits slow-flowing rivers, creeks, oxbow lakes and floodplains across the Amazon, Orinoco and Paraná basins and the rivers of the Guianas. Local extinctions have severely fragmented its range: populations in Uruguay and Argentina have nearly vanished, and in Paraguay the species now occupies less than 2% of its former range.",
+      "story": "Unlike most solitary otters, giant otters live in tight-knit family groups that hunt fish cooperatively by day and maintain cleared campsites and dens along wooded riverbanks. Each group defends its stretch of river with loud snorts, barks and scent-marked latrines, serving as an indicator of clean, fish-rich tropical waterways.",
+      "when": "Assessed in March 2020 and published in an amended Red List version in 2026 by the International Union for Conservation of Nature as Endangered, with a decreasing global population trend. While local recoveries have been recorded in parts of the Brazilian Pantanal, northern Peru and Bolivia, the overall population remains fragmented and under pressure.",
+      "humanRole": "After heavy pelt hunting in the twentieth century, international trade was banned under Appendix I of the Convention on International Trade in Endangered Species of Wild Fauna and Flora, and the species was listed as Endangered under the United States Endangered Species Act of 1973. Current threats include gold-mining mercury pollution, deforestation, overfishing, road expansion, diseases from domestic animals and poorly managed river tourism. Protecting connected river corridors and supporting reintroduction programmes in Argentina and southern Brazil are central to its recovery.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Pteronura brasiliensis, The IUCN Red List of Threatened Species (2026)",
+          "url": "https://www.iucnredlist.org/species/18711/302977055"
+        },
+        {
+          "label": "Noonan, Prout and Hayssen, Mammalian Species (2017): Pteronura brasiliensis",
+          "url": "https://academic.oup.com/mspecies/article/49/953/97/4107303"
+        },
+        {
+          "label": "Eurasian Economic Commission, Board Decision No. 92 (2017): List of CITES wild fauna and flora species",
+          "url": "https://adilet.zan.kz/rus/docs/H17EK000092"
+        }
+      ],
+      "image": {
+        "caption": "Two giant otters resting on a fallen trunk along a wooded riverbank in the Pantanal.",
+        "credit": "Photo: Charles J. Sharp, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

@@ -314,6 +314,41 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "desert-monitor": {
+      "commonName": "Waran szary",
+      "nameSource": "https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:32019R2117",
+      "hook": "Rozlegle występujący drapieżnik pustyń, którego szarożółte pręgowane ciało wtapia się w piaski i żwirowe równiny od Sahary Zachodniej po pustynie Kyzył-kum i Thar.",
+      "imageAlt": "Waran szary idący po nasłonecznionym kamienistym piasku pustyni, z jasnymi plamkami na grzbiecie i długim pręgowanym ogonem",
+      "what": "Waran szary (Varanus griseus) jest dużą drapieżną jaszczurką osiągającą długość całkowitą od 0,8 do 1,35 m, z długim ogonem przewyższającym długość tułowia oraz masą ciała dorosłych osobników od 1,4 do 3,1 kg. Piaskowa, szarożółta łuska z ciemniejszymi pręgami i jasnymi plamkami doskonale maskuje go na pustynnym podłożu. W skali światowej Międzynarodowa Unia Ochrony Przyrody zalicza ten gatunek do kategorii najmniejszej troski.",
+      "range": "Gatunek zajmuje rozległy pas suchych obszarów Afryki Północnej od Sahary Zachodniej i Mauretanii przez Saharę po Egipt i Sudan, a dalej przez Lewant, Półwysep Arabski, Irak i Iran po Azję Środkową, Pakistan i północno-zachodnie Indie. Zamieszkuje piaszczyste wydmy, żwirowe równiny, wyschnięte koryta rzek oraz suche stepy.",
+      "story": "Aktywny w dzień, lecz unikający południowego upału waran szary oddala się od nory na odległość od 500 m do 1 km, przeszukując kolonie gryzoni, wykopując chrząszcze i polując na mniejsze jaszczurki, ptaki oraz jaja. W północnej części zasięgu w Azji Środkowej spędza chłodne miesiące w podziemnym odrętwieniu i pojawia się wiosną, gdy piasek się ogrzeje. Jako czołowy pustynny gad drapieżny naturalnie występuje w niewielkich zagęszczeniach rzędu od 1 do 18,8 osobnika na kilometr kwadratowy.",
+      "when": "Oceniony w kwietniu 2016 roku i opublikowany w 2021 roku na Czerwonej Liście Międzynarodowej Unii Ochrony Przyrody jako gatunek najmniejszej troski, lecz z malejącym globalnym trendem liczebności. Pozyskiwanie skór spowodowało spadki w latach od 1950 do 1980, a kilka państw Azji Środkowej wpisało tę jaszczurkę do krajowych Czerwonych Ksiąg jako gatunek ustępujący lub lokalnie zagrożony.",
+      "humanRole": "Międzynarodowy handel komercyjny gwałtownie spadł po wpisaniu gatunku w 1975 roku do Załącznika I Konwencji o międzynarodowym handlu dzikimi zwierzętami i roślinami gatunków zagrożonych wyginięciem. Obecnie populacjom zagrażają przekształcanie pustyń pod nawadniane uprawy, śmiertelność na drogach, lokalne tępienie i nielegalny odłów. Przepisy ochronne w Jordanii, Arabii Saudyjskiej, Kazachstanie i Uzbekistanie służą zachowaniu nienaruszonych wydm oraz bogatych w gryzonie żerowisk.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Varanus griseus, Czerwona Lista Gatunków Zagrożonych (2021)",
+          "url": "https://www.iucnredlist.org/species/62252/3110663"
+        },
+        {
+          "label": "Instytut Zoologii Kazachstanu (Z. K. Bruszko, 2007): Waran szary, Varanus griseus",
+          "url": "https://zool.kz/wp-content/uploads/2020/05/izdaniya/statiyi/gipertologiya/Brushko_2007.pdf"
+        },
+        {
+          "label": "Decyzja Kolegium Euroazjatyckiej Komisji Gospodarczej nr 92 (2017): Wykaz gatunków dzikiej fauny i flory objętych konwencją waszyngtońską",
+          "url": "https://adilet.zan.kz/rus/docs/H17EK000092"
+        },
+        {
+          "label": "Badanie terenowe pustyni Thar (PMC 8324945): Ekologia warana szarego Varanus griseus koniecznyi",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8324945/"
+        }
+      ],
+      "image": {
+        "caption": "Waran szary przemierzający kamienisty piasek pustyni w pełnym słońcu.",
+        "credit": "Zdjęcie: Rafael Medina, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

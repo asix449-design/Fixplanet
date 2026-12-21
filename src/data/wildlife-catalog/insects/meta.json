@@ -1016,6 +1016,111 @@
         "added": "2026-12-20",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "greater-capricorn-beetle",
+      "scientificName": "Cerambyx cerdo",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "insects",
+      "tags": [],
+      "group": "insect",
+      "taxon": {
+        "class": "Insecta",
+        "order": "Coleoptera",
+        "family": "Cerambycidae"
+      },
+      "iucn": {
+        "category": "NT",
+        "scope": "europe",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-21",
+        "assessmentUrl": "https://www.iucnredlist.org/species/4166/213001644",
+        "iucnTaxonId": "4166"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "EU",
+            "AS",
+            "AF"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 45,
+          "unit": "mm",
+          "mean": 45,
+          "range": [
+            35,
+            55
+          ],
+          "confidence": "range_midpoint",
+          "basis": "body length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "latdaba-cc-len",
+              "url": "https://www.latvijasdaba.lv/kukaini/cerambyx-cerdo-l/",
+              "title": "Latvijas daba: lielais ozolu koksngrauzis (Cerambyx cerdo)",
+              "use": "counted",
+              "unit": "mm",
+              "range": [
+                35,
+                55
+              ],
+              "quote": "Liels koksngrauzis - ķermeņa garums 3,5-5,5 cm."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-21"
+        }
+      },
+      "image": {
+        "file": "greater-capricorn-beetle.webp",
+        "kind": "photo",
+        "credit": "Rolf Dietrich Brecher / Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bockk%C3%A4fer_(19798419366).jpg",
+        "width": 1080,
+        "height": 674,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Cerambyx cerdo, The IUCN Red List of Threatened Species (Europe assessment, 2025)",
+          "url": "https://www.iucnredlist.org/species/4166/213001644"
+        },
+        {
+          "label": "Institute of Nature Conservation, Polish Academy of Sciences: Polska Czerwona Księga Zwierząt, Cerambyx cerdo",
+          "url": "https://www.iop.krakow.pl/pckz/opisa2d3.html?id=137&je=pl"
+        },
+        {
+          "label": "Latvijas daba: lielais ozolu koksngrauzis (Cerambyx cerdo)",
+          "url": "https://www.latvijasdaba.lv/kukaini/cerambyx-cerdo-l/"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Zoological Institute of the Russian Academy of Sciences: Longhorn beetles in the Red Data Book of Krasnodar Krai (Cerambyx cerdo)",
+          "url": "https://www.zin.ru/Animalia/coleoptera/rus/ceredkub.htm"
+        }
+      ],
+      "provenance": {
+        "batch": "daily-2026-12-21",
+        "added": "2026-12-21",
+        "suppliedBy": []
+      }
     }
   ]
 }
