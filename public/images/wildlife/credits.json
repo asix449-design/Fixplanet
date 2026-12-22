@@ -1334,5 +1334,26 @@
     "artist": "Charles J. Sharp / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giant_otters_(Pteronura_brasiliensis).jpg"
+  },
+  {
+    "file": "large-blue.webp",
+    "slug": "large-blue",
+    "artist": "gailhampshire / Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Large_Blue._Maculinea_arion._female_on_Pyramidal_Orchid_-_Flickr_-_gailhampshire.jpg"
+  },
+  {
+    "file": "thorny-devil.webp",
+    "slug": "thorny-devil",
+    "artist": "Jarrod / Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moloch_horridus_-Australia-8.jpg"
+  },
+  {
+    "file": "dhole.webp",
+    "slug": "dhole",
+    "artist": "Davidvraju / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dhole(Asiatic_wild_dog).jpg"
   }
 ]

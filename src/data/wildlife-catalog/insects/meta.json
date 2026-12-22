@@ -1121,6 +1121,110 @@
         "added": "2026-12-21",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "large-blue",
+      "scientificName": "Phengaris arion",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "insects",
+      "tags": [],
+      "group": "insect",
+      "taxon": {
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Lycaenidae"
+      },
+      "iucn": {
+        "category": "NT",
+        "scope": "europe",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-22",
+        "assessmentUrl": "https://www.iucnredlist.org/species/12659/211379800",
+        "iucnTaxonId": "12659"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "EU",
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "wingspan": {
+          "value": 41,
+          "unit": "mm",
+          "mean": 41,
+          "range": [
+            38,
+            44
+          ],
+          "confidence": "range_midpoint",
+          "basis": "wingspan",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "bc-large-blue-ws",
+              "url": "https://butterfly-conservation.org/news-and-blog/species-of-the-month-large-blue",
+              "title": "Butterfly Conservation: Species of the month, Large Blue (Phengaris arion)",
+              "use": "counted",
+              "unit": "mm",
+              "range": [
+                38,
+                44
+              ],
+              "quote": "Size: Its wingspan is 38-44mm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-22"
+        }
+      },
+      "image": {
+        "file": "large-blue.webp",
+        "kind": "photo",
+        "credit": "gailhampshire / Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Large_Blue._Maculinea_arion._female_on_Pyramidal_Orchid_-_Flickr_-_gailhampshire.jpg",
+        "width": 935,
+        "height": 661,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Phengaris arion, The IUCN Red List of Threatened Species (Europe assessment, 2025)",
+          "url": "https://www.iucnredlist.org/species/12659/211379800"
+        },
+        {
+          "label": "Thomas et al., Science (2009): Successful conservation of a threatened Maculinea butterfly (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19541953/"
+        },
+        {
+          "label": "Butterfly Conservation (2024): Species of the month, Large Blue",
+          "url": "https://butterfly-conservation.org/news-and-blog/species-of-the-month-large-blue"
+        },
+        {
+          "label": "Institute of Nature Conservation, Polish Academy of Sciences: Polska Czerwona Księga Zwierząt, Maculinea arion",
+          "url": "https://www.iop.krakow.pl/pckz/opis68c6.html?id=89&je=pl"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species",
+          "url": "https://likumi.lv/ta/id/12821"
+        }
+      ],
+      "provenance": {
+        "batch": "daily-2026-12-22",
+        "added": "2026-12-22",
+        "suppliedBy": []
+      }
     }
   ]
 }
