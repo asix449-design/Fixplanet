@@ -383,6 +383,45 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 2.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "large-blue": {
+      "commonName": "Lielais mārsilu zilenītis",
+      "nameSource": "https://likumi.lv/ta/id/12821",
+      "hook": "Sauso pļavu tauriņš, kura kāpuri pēc dažām nedēļām pamet mārsilu, lai sarkanās skudras tos aiznestu pazemes pūznī, kur tie desmit mēnešus barojas ar skudru periem.",
+      "imageAlt": "Lielais mārsilu zilenītis ar gaiši ziliem, tumši plankumotiem spārniem sēž uz purpursarkana savvaļas orhidejas zieda",
+      "what": "Lielais mārsilu zilenītis pieder zilenīšu dzimtai, un tā spārnu plētums ir no 38 līdz 44 mm. Spārnu virspuse ir sudrabaini zila ar platu tumšu apmali un izliektu melnu plankumu rindu. Eiropā Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu ierindo gandrīz apdraudēto sugu kategorijā.",
+      "range": "Suga izplatīta Eiropā un mērenajā Āzijā no Spānijas un Lielbritānijas dienvidiem līdz Baltijas valstīm, Krievijai un Austrumāzijai, kalnos sasniedzot augstumu līdz 2300 m. Tā sastopama Latvijā, Polijā un Krievijas Eiropas daļā, izzudusi Nīderlandē un sekmīgi atjaunota Lielbritānijā.",
+      "story": "Pieaugušie tauriņi lido vienā paaudzē no jūnija līdz augusta sākumam siltās, īszāles pļavās un sausās priežu mežu laucēs. Mātītes dēj olas uz mārsila vai parastās raudenes. Īsu brīdi barojies ar ziedpumpuriem, jaunais kāpurs nokrīt zemē un atdarina sarkano skudru kāpura smaržu un signālus, līdz darba skudras to ienes pūznī, kur tas barojas ar skudru periem līdz iekūņošanai nākamajā pavasarī.",
+      "when": "Novērtēts 2023. gada aprīlī un publicēts 2025. gadā kā gandrīz apdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības Eiropas Sarkanajā sarakstā ar dilstošu populācijas tendenci. Lielbritānijā suga izzuda 1970. gados, taču tās vienīgās saimniekskudru sugas izpēte ļāva īstenot veiksmīgu atjaunošanas programmu.",
+      "humanRole": "Tradicionālās ganīšanas pārtraukšana, pļavu mēslošana un meža lauču aizaugšana noēno augsni un padzen siltummīlošās saimniekskudras ilgi pirms barības augu izzušanas. Suga Latvijā ir likumiski aizsargāta ar Ministru kabineta noteikumiem Nr. 396 un Polijā iekļauta Polijas Dzīvnieku Sarkanajā grāmatā. Saules apspīdētu, nemēslotu īszāles ganību uzturēšana pasargā gan mārsilu, gan skudras.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: lielais mārsilu zilenītis, Apdraudēto sugu Sarkanais saraksts (Eiropas novērtējums, 2025)",
+          "url": "https://www.iucnredlist.org/species/12659/211379800"
+        },
+        {
+          "label": "Tomass un līdzautori, žurnāls Science (2009): apdraudēta zilenīšu tauriņa veiksmīga aizsardzība (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19541953/"
+        },
+        {
+          "label": "Lielbritānijas tauriņu aizsardzības biedrība (2024): mēneša suga, lielais mārsilu zilenītis",
+          "url": "https://butterfly-conservation.org/news-and-blog/species-of-the-month-large-blue"
+        },
+        {
+          "label": "Polijas Zinātņu akadēmijas Dabas aizsardzības institūts: Polijas Dzīvnieku Sarkanā grāmata, lielais mārsilu zilenītis",
+          "url": "https://www.iop.krakow.pl/pckz/opis68c6.html?id=89&je=pl"
+        },
+        {
+          "label": "Latvijas Ministru kabineta noteikumi Nr. 396: īpaši aizsargājamo sugu saraksts",
+          "url": "https://likumi.lv/ta/id/12821"
+        }
+      ],
+      "image": {
+        "caption": "Lielā mārsilu zilenīša mātīte uz savvaļas orhidejas zieda, redzami zilie spārni ar tumšiem plankumiem.",
+        "credit": "Foto: gailhampshire, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce 2.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

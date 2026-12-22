@@ -494,6 +494,43 @@ const en: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       }
     ]
   },
+  'coastal-upwelling': {
+      "title": "Coastal upwelling",
+      "meta": "NASA Earth Observatory, Nature Communications and NOAA",
+      "blurb": "Equatorward winds push warm surface water offshore and draw cold, nutrient-rich deep water into sunlit coastal shelves. Less than 1% of the ocean surface supplies up to 7% of marine primary production and 20% of global wild fish catch.",
+      "what": "Coastal upwelling occurs where persistent winds blow parallel to a continental coast and Earth’s rotation deflects the moving surface layer offshore. Cold, dense water from deeper layers rises to replace the displaced surface water, fertilising sunlit coastal seas with nitrate, phosphate and iron. The four major eastern boundary upwelling systems lie along the California, Canary, Humboldt and Benguela currents.",
+      "why": "Although the four major eastern boundary upwelling systems cover less than 1% of the global ocean surface, they generate up to 7% of global marine primary production and about 20% of the world’s wild capture fisheries, linking this card directly to Phytoplankton and ocean colour, Marine fisheries and Ocean currents and overturning. Because upwelled deep water is also naturally lower in oxygen and richer in dissolved carbon dioxide, intense upwelling events interact with Dissolved oxygen and dead zones, Ocean acidification and El Niño and La Niña.",
+      "howToRead": "The satellite image from the Visible Infrared Imaging Radiometer Suite aboard the Suomi National Polar-orbiting Partnership satellite, published by the Earth Observatory of the National Aeronautics and Space Administration, captures the California Coastal Current on 8 February 2016. Bright emerald-green swirls and filaments hugging the North American Pacific coast trace dense phytoplankton blooms fed by cold upwelled water, contrasting sharply with the deep blue, nutrient-poor open Pacific offshore.",
+      "limits": "Satellite ocean colour shows the biological response near the surface rather than the vertical velocity of rising water directly, and persistent coastal fog or low clouds can obscure upwelling plumes. High-resolution climate simulations published in 2024 project earlier seasonal onset and longer duration of upwelling in major systems, while total upwelling intensity weakens in equatorward sectors and stays steady or intensifies at higher latitudes, closely tracking future changes in primary production.",
+      "caption": "Suomi NPP VIIRS satellite view of the California Coastal Current on 8 February 2016; bright green filaments trace phytoplankton blooms fed by cold coastal upwelling.",
+      "credit": "Visualisation: NASA Earth Observatory (California Coastal Current, Suomi NPP VIIRS), Public domain",
+      "sources": [
+          {
+              "label": "NASA Earth Observatory (2016): California Coastal Current",
+              "url": "https://science.nasa.gov/earth/earth-observatory/california-coastal-current-87575/"
+          },
+          {
+              "label": "Du et al., Nature Communications (2024): Future changes in coastal upwelling and biological production in eastern boundary upwelling systems",
+              "url": "https://www.nature.com/articles/s41467-024-50570-z"
+          },
+          {
+              "label": "NOAA National Ocean Service: What is upwelling?",
+              "url": "https://oceanservice.noaa.gov/facts/upwelling.html"
+          },
+          {
+              "label": "NOAA National Ocean Service: Currents Tutorial, Upwelling",
+              "url": "https://oceanservice.noaa.gov/education/tutorial_currents/03coastal4.html"
+          },
+          {
+              "label": "NASA Earth Observatory (2014): Plankton and Sulfur in the Benguela Current",
+              "url": "https://science.nasa.gov/earth/earth-observatory/plankton-and-sulfur-in-the-benguela-current-83571/"
+          },
+          {
+              "label": "NASA Earth Observatory (2004): Bright Waters off Peru",
+              "url": "https://science.nasa.gov/earth/earth-observatory/bright-waters-off-peru-4268/"
+          }
+      ]
+  },
   ...oceanBlueCopy.en,
 };
 
@@ -925,6 +962,43 @@ const ru: Record<OceanAtlasSlug, OceanAtlasCopy> = {
       }
     ]
   },
+  'coastal-upwelling': {
+      "title": "Прибрежный апвеллинг",
+      "meta": "Спутниковые наблюдения, климатические модели и океанография",
+      "blurb": "Ветры вдоль берегов отгоняют тёплую поверхностную воду в открытый океан и поднимают холодную, богатую питательными веществами глубинную воду. Менее 1% площади океана даёт до 7% морской первичной продукции и 20% мирового улова рыбы.",
+      "what": "Прибрежный апвеллинг возникает там, где устойчивые ветры дуют вдоль побережья материка в сторону экватора, а вращение Земли отклоняет поверхностный слой воды от берега. На его место из глубин поднимается холодная плотная вода, обогащающая освещённые прибрежные шельфы нитратами, фосфатами и железом. Четыре крупнейшие восточные системы прибрежного апвеллинга связаны с Калифорнийским, Канарским, Перуанским и Бенгельским течениями.",
+      "why": "Хотя четыре главные восточные системы апвеллинга занимают менее 1% поверхности Мирового океана, они обеспечивают до 7% глобальной морской первичной продукции и около 20% мирового промыслового вылова рыбы, напрямую связывая эту карточку с разделами «Фитопланктон и цвет океана», «Морское рыболовство» и «Океанские течения и циркуляция». Поскольку глубинные воды также беднее кислородом и богаче растворённым углекислым газом, сильный апвеллинг тесно связан с разделами «Растворённый кислород и мёртвые зоны», «Закисление океана» и «Эль-Ниньо и Ла-Нинья».",
+      "howToRead": "Спутниковый снимок, опубликованный Обсерваторией Земли Национального управления по аэронавтике и исследованию космического пространства США, запечатлел Калифорнийское прибрежное течение 8 февраля 2016 года. Яркие изумрудно-зелёные вихри и полосы вдоль тихоокеанского побережья Северной Америки показывают плотное цветение фитопланктона, подпитываемое холодной глубинной водой, на фоне тёмно-синих, бедных питательными веществами вод открытого Тихого океана.",
+      "limits": "Спутниковые снимки цвета океана отражают биологический отклик у поверхности, а не напрямую вертикальную скорость подъёма воды, причём плотные прибрежные туманы и низкая облачность нередко скрывают шлейфы апвеллинга. Климатические расчёты высокого разрешения, опубликованные в 2024 году, показывают более раннее сезонное начало и увеличение продолжительности апвеллинга в главных системах, тогда как его суммарная интенсивность ослабевает ближе к экватору и сохраняется или усиливается в более высоких широтах.",
+      "caption": "Спутниковый снимок Калифорнийского прибрежного течения от 8 февраля 2016 года; зелёные вихри показывают цветение фитопланктона в зоне холодного прибрежного апвеллинга.",
+      "credit": "Визуализация: Обсерватория Земли Национального управления по аэронавтике и исследованию космического пространства США, Общественное достояние",
+      "sources": [
+          {
+              "label": "Обсерватория Земли Национального управления по аэронавтике и исследованию космического пространства США (2016): Калифорнийское прибрежное течение",
+              "url": "https://science.nasa.gov/earth/earth-observatory/california-coastal-current-87575/"
+          },
+          {
+              "label": "Ду и соавторы, Nature Communications (2024): будущие изменения прибрежного апвеллинга и биологической продукции в восточных системах апвеллинга",
+              "url": "https://www.nature.com/articles/s41467-024-50570-z"
+          },
+          {
+              "label": "Национальная океаническая служба США: что такое апвеллинг",
+              "url": "https://oceanservice.noaa.gov/facts/upwelling.html"
+          },
+          {
+              "label": "Национальная океаническая служба США: учебный раздел о течениях, апвеллинг",
+              "url": "https://oceanservice.noaa.gov/education/tutorial_currents/03coastal4.html"
+          },
+          {
+              "label": "Обсерватория Земли Национального управления по аэронавтике и исследованию космического пространства США (2014): планктон и сера в Бенгельском течении",
+              "url": "https://science.nasa.gov/earth/earth-observatory/plankton-and-sulfur-in-the-benguela-current-83571/"
+          },
+          {
+              "label": "Обсерватория Земли Национального управления по аэронавтике и исследованию космического пространства США (2004): светлые воды у берегов Перу",
+              "url": "https://science.nasa.gov/earth/earth-observatory/bright-waters-off-peru-4268/"
+          }
+      ]
+  },
   ...oceanBlueCopy.ru,
 };
 
@@ -1354,6 +1428,43 @@ const pl: Record<OceanAtlasSlug, OceanAtlasCopy> = {
         "url": "https://oceanservice.noaa.gov/facts/highesttide.html"
       }
     ]
+  },
+  'coastal-upwelling': {
+      "title": "Upwelling przybrzeżny",
+      "meta": "Obserwacje satelitarne, modele klimatyczne i oceanografia",
+      "blurb": "Wiatry wiejące wzdłuż wybrzeży odpychają ciepłą wodę powierzchniową w głąb oceanu i unoszą zimną, bogatą w składniki odżywcze wodę z głębin. Mniej niż 1% powierzchni oceanu daje do 7% produkcji pierwotnej i 20% światowych połowów ryb.",
+      "what": "Upwelling przybrzeżny zachodzi tam, gdzie stałe wiatry wieją równolegle do wybrzeża kontynentu w stronę równika, a ruch obrotowy Ziemi odchyla warstwę powierzchniową w kierunku otwartego morza. Na jej miejsce z głębszych warstw unosi się zimna, gęsta woda, użyźniająca nasłonecznione wody szelfowe azotanami, fosforanami i żelazem. Cztery główne wschodnie systemy upwellingu leżą wzdłuż Prądów Kalifornijskiego, Kanaryjskiego, Peruwiańskiego i Benguelskiego.",
+      "why": "Choć cztery główne wschodnie systemy upwellingu zajmują mniej niż 1% powierzchni światowego oceanu, dostarczają do 7% morskiej produkcji pierwotnej i około 20% globalnych połowów dzikich ryb, łącząc tę kartę bezpośrednio z opracowaniami Fitoplankton i barwa oceanu, Rybołówstwo morskie oraz Prądy oceaniczne i cyrkulacja. Ponieważ woda głębinowa jest naturalnie uboższa w tlen i bogatsza w rozpuszczony dwutlenek węgla, silny upwelling oddziałuje także na Tlen rozpuszczony i strefy martwe, Zakwaszenie oceanów oraz El Niño i La Niña.",
+      "howToRead": "Obraz satelitarny opublikowany przez Obserwatorium Ziemi Narodowej Agencji Aeronautyki i Przestrzeni Kosmicznej Stanów Zjednoczonych ukazuje Prąd Kalifornijski 8 lutego 2016 roku. Jasne szmaragdowozielone wiry i pasma przy pacyficznym wybrzeżu Ameryki Północnej wskazują gęste zakwity fitoplanktonu zasilane przez zimną wodę z głębin, wyraźnie odcinając się od ciemnoniebieskich, ubogich w składniki odżywcze wód otwartego Pacyfiku.",
+      "limits": "Satelitarny pomiar barwy oceanu ukazuje reakcję biologiczną przy powierzchni, a nie bezpośrednio pionową prędkość unoszenia wody, przy czym gęste mgły przybrzeżne i niskie chmury często przesłaniają strefy upwellingu. Symulacje klimatyczne wysokiej rozdzielczości z 2024 roku wskazują wcześniejszy początek sezonu i wydłużenie czasu trwania upwellingu w głównych systemach, przy jednoczesnym osłabieniu jego łącznej intensywności bliżej równika oraz utrzymaniu lub wzmocnieniu w wyższych szerokościach geograficznych.",
+      "caption": "Obraz satelitarny Prądu Kalifornijskiego z 8 lutego 2016 roku; zielone pasma wskazują zakwity fitoplanktonu zasilane przez zimny upwelling przybrzeżny.",
+      "credit": "Wizualizacja: Obserwatorium Ziemi Narodowej Agencji Aeronautyki i Przestrzeni Kosmicznej Stanów Zjednoczonych, Domena publiczna",
+      "sources": [
+          {
+              "label": "Obserwatorium Ziemi Narodowej Agencji Aeronautyki i Przestrzeni Kosmicznej Stanów Zjednoczonych (2016): Prąd Kalifornijski",
+              "url": "https://science.nasa.gov/earth/earth-observatory/california-coastal-current-87575/"
+          },
+          {
+              "label": "Du i współpracownicy, Nature Communications (2024): przyszłe zmiany upwellingu przybrzeżnego i produkcji biologicznej we wschodnich systemach upwellingu",
+              "url": "https://www.nature.com/articles/s41467-024-50570-z"
+          },
+          {
+              "label": "Narodowa Służba Oceaniczna Stanów Zjednoczonych: czym jest upwelling",
+              "url": "https://oceanservice.noaa.gov/facts/upwelling.html"
+          },
+          {
+              "label": "Narodowa Służba Oceaniczna Stanów Zjednoczonych: poradnik o prądach, upwelling",
+              "url": "https://oceanservice.noaa.gov/education/tutorial_currents/03coastal4.html"
+          },
+          {
+              "label": "Obserwatorium Ziemi Narodowej Agencji Aeronautyki i Przestrzeni Kosmicznej Stanów Zjednoczonych (2014): plankton i siarka w Prądzie Benguelskim",
+              "url": "https://science.nasa.gov/earth/earth-observatory/plankton-and-sulfur-in-the-benguela-current-83571/"
+          },
+          {
+              "label": "Obserwatorium Ziemi Narodowej Agencji Aeronautyki i Przestrzeni Kosmicznej Stanów Zjednoczonych (2004): jasne wody u wybrzeży Peru",
+              "url": "https://science.nasa.gov/earth/earth-observatory/bright-waters-off-peru-4268/"
+          }
+      ]
   },
   ...oceanBlueCopy.pl,
 };
@@ -1785,6 +1896,43 @@ const lv: Record<OceanAtlasSlug, OceanAtlasCopy> = {
         "url": "https://oceanservice.noaa.gov/facts/highesttide.html"
       }
     ]
+  },
+  'coastal-upwelling': {
+      "title": "Piekrastes apvelings",
+      "meta": "Satelītu novērojumi, klimata modeļi un okeanogrāfija",
+      "blurb": "Gar krastiem pūšošie vēji aizdzen silto virszemes ūdeni atklātā okeānā un paceļ aukstu, barības vielām bagātu dziļūdeni. Mazāk nekā 1% okeāna virsmas nodrošina līdz 7% jūras primārās produkcijas un 20% pasaules zivju nozvejas.",
+      "what": "Piekrastes apvelings rodas tur, kur noturīgi vēji pūš paralēli kontinenta krastam ekvatora virzienā, bet Zemes rotācija novirza virszemes ūdens slāni prom no krasta. Tā vietā no dziļākiem slāņiem paceļas auksts, blīvs ūdens, bagātinot saules apspīdētos šelfa ūdeņus ar nitrātiem, fosfātiem un dzelzi. Četras lielākās austrumu piekrastes apvelinga sistēmas atrodas gar Kalifornijas, Kanāriju, Humbolta un Bengelas straumēm.",
+      "why": "Lai gan četras galvenās austrumu piekrastes apvelinga sistēmas aizņem mazāk nekā 1% pasaules okeāna virsmas, tās rada līdz 7% jūras primārās produkcijas un ap 20% pasaules savvaļas zivju nozvejas, tieši sasaistot šo kartīti ar sadaļām Fitoplanktons un okeāna krāsa, Jūras zvejniecība un Okeāna straumes un cirkulācija. Tā kā dziļūdenī dabiski ir mazāk skābekļa un vairāk izšķīdušās ogļskābās gāzes, spēcīgs apvelings mijiedarbojas arī ar sadaļām Izšķīdušais skābeklis un mirušās zonas, Okeāna paskābināšanās un El Ninjo un La Ninja.",
+      "howToRead": "Amerikas Savienoto Valstu Nacionālās aeronautikas un kosmosa pārvaldes Zemes observatorijas publicētais satelītattēls parāda Kalifornijas piekrastes straumi 2016. gada 8. februārī. Koši smaragdzaļi virpuļi un joslas gar Ziemeļamerikas Klusā okeāna krastu iezīmē blīvu fitoplanktona ziedēšanu aukstajā paceltajā ūdenī, asi kontrastējot ar tumši zilajiem, barības vielām nabagajiem atklātā Klusā okeāna ūdeņiem.",
+      "limits": "Okeāna krāsas satelītmērījumi parāda bioloģisko reakciju pie virsmas, nevis tiešu ūdens vertikālās celšanās ātrumu, turklāt bieza piekrastes migla un zemi mākoņi nereti aizsedz apvelinga joslas. Augstas izšķirtspējas klimata simulācijas, kas publicētas 2024. gadā, paredz agrāku sezonas sākumu un ilgāku apvelinga ilgumu galvenajās sistēmās, vienlaikus samazinot kopējo intensitāti tuvāk ekvatoram un saglabājot vai pastiprinot to augstākos platuma grādos.",
+      "caption": "Kalifornijas piekrastes straumes satelītattēls 2016. gada 8. februārī; zaļās joslas rāda fitoplanktona ziedēšanu aukstā piekrastes apvelinga zonā.",
+      "credit": "Vizualizācija: Amerikas Savienoto Valstu Nacionālās aeronautikas un kosmosa pārvaldes Zemes observatorija, publiskais domēns",
+      "sources": [
+          {
+              "label": "Amerikas Savienoto Valstu Nacionālās aeronautikas un kosmosa pārvaldes Zemes observatorija (2016): Kalifornijas piekrastes straume",
+              "url": "https://science.nasa.gov/earth/earth-observatory/california-coastal-current-87575/"
+          },
+          {
+              "label": "Du un līdzautori, Nature Communications (2024): piekrastes apvelinga un bioloģiskās produkcijas nākotnes pārmaiņas austrumu piekrastes sistēmās",
+              "url": "https://www.nature.com/articles/s41467-024-50570-z"
+          },
+          {
+              "label": "Amerikas Savienoto Valstu Nacionālais okeāna dienests: kas ir apvelings",
+              "url": "https://oceanservice.noaa.gov/facts/upwelling.html"
+          },
+          {
+              "label": "Amerikas Savienoto Valstu Nacionālais okeāna dienests: mācību sadaļa par straumēm, apvelings",
+              "url": "https://oceanservice.noaa.gov/education/tutorial_currents/03coastal4.html"
+          },
+          {
+              "label": "Amerikas Savienoto Valstu Nacionālās aeronautikas un kosmosa pārvaldes Zemes observatorija (2014): planktons un sērs Bengelas straumē",
+              "url": "https://science.nasa.gov/earth/earth-observatory/plankton-and-sulfur-in-the-benguela-current-83571/"
+          },
+          {
+              "label": "Amerikas Savienoto Valstu Nacionālās aeronautikas un kosmosa pārvaldes Zemes observatorija (2004): gaišie ūdeņi pie Peru krastiem",
+              "url": "https://science.nasa.gov/earth/earth-observatory/bright-waters-off-peru-4268/"
+          }
+      ]
   },
   ...oceanBlueCopy.lv,
 };

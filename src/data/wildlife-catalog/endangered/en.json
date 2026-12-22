@@ -1188,6 +1188,37 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
         "filePageLabel": "File page"
       }
+    },
+    "dhole": {
+      "commonName": "Dhole",
+      "nameSource": "https://www.iucnredlist.org/species/5953/72477893",
+      "hook": "Asia’s whistling pack-hunting wild dog, now reduced to fewer than 2,215 mature individuals in fragmented forest and mountain strongholds.",
+      "imageAlt": "A reddish-brown dhole with rounded ears and a bushy black-tipped tail standing in tall green grass in a forest clearing",
+      "what": "The dhole (Cuon alpinus) is a slender, reddish-coated wild canid with rounded ears and a bushy black-tipped tail. Females weigh 10 to 13 kg with a head-body length around 74 cm, while males weigh 15 to 17 kg and measure 88 to 105 cm. Its dentition is unique among canids, with one fewer lower molar on each side. The International Union for Conservation of Nature lists the species as Endangered.",
+      "range": "The dhole survives in disconnected patches across 11 countries of South, East and Southeast Asia, including India, Nepal, Bhutan, China, Thailand, Malaysia and Indonesia, from sea level to 5,300 m. It has disappeared from nine countries of its former range, including Russia, Kazakhstan, Mongolia, Afghanistan, South Korea and Singapore.",
+      "story": "Dholes are highly social, communal hunters that usually travel in packs of fewer than 10 animals and occasionally form groups of more than 30. Communicating with distinctive whistles, they coordinate chases to bring down ungulates such as spotted deer and sambar, sharing kills with pups and competing directly with tigers and leopards.",
+      "when": "Assessed in May 2015 and published in 2015 as Endangered on the Global Red List of the International Union for Conservation of Nature, with a decreasing population trend and an estimated 949 to 2,215 mature individuals in severely fragmented subpopulations.",
+      "humanRole": "Depletion of wild ungulate prey, habitat loss and fragmentation, retaliatory killing over livestock losses and diseases transmitted from domestic dogs are the main threats. The species is legally protected across much of its range and listed in the Red Data Book of the Russian Federation. Protecting connected forest corridors, restoring wild prey and vaccinating village dogs are central to recovery.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Cuon alpinus, The IUCN Red List of Threatened Species (2015)",
+          "url": "https://www.iucnredlist.org/species/5953/72477893"
+        },
+        {
+          "label": "IUCN/SSC Canid Specialist Group: Dhole (Cuon alpinus)",
+          "url": "https://canids.org/canids/dhole/"
+        },
+        {
+          "label": "Ministry of Natural Resources and Environment of the Russian Federation, Order No. 162 (2020): List of animal species included in the Red Data Book of the Russian Federation",
+          "url": "https://rpn.gov.ru/upload/iblock/07c/h2u8tsjhedkqehiqqn22nzdp7reb2bac/Prikaz-Minprirody-Rossii-ot-24.03.2020-N-162-Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-Knigu-RF.pdf"
+        }
+      ],
+      "image": {
+        "caption": "A wild dhole standing in a green forest clearing, showing its reddish coat, rounded ears and dark bushy tail.",
+        "credit": "Photo: Davidvraju, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

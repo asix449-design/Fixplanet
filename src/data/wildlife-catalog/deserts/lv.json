@@ -349,6 +349,45 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "thorny-devil": {
+      "commonName": "Briesmīgais molohs",
+      "nameSource": "https://tezaurs.lv/molohs:1",
+      "hook": "Austrālijas tuksnešu ķirzaka, no purna līdz astei klāta ar koniskiem dzeloņiem, kura savāc rasu un smilšu mitrumu caur mikroskopiskiem kapilāru kanāliem ādā.",
+      "imageAlt": "Briesmīgais molohs ar dzeltenbrūniem dzeloņiem iet pa sarkanām Austrālijas tuksneša smiltīm ar paceltu asti",
+      "what": "Briesmīgais molohs ir neliela agāmu dzimtas ķirzaka ar kopējo garumu no 15 līdz 20 cm. Visu tā ķermeni klāj dzelkšņainas koniskas zvīņas, bet lielākie dzeloņi slejas virs acīm un uz dzeloņaina izauguma aiz kakla, kas kalpo kā viltus galva. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu ierindo zema riska kategorijā.",
+      "range": "Suga ir endēma Austrālijas sausajiem un pussausajiem iekšzemes apgabaliem un sastopama Rietumaustrālijā, Ziemeļu teritorijā, Dienvidaustrālijā un Kvīnslendas rietumos. Tā apdzīvo smilšainus līdzenumus un tuksneša krūmājus, kur tās raibais oranžbrūnais krāsojums saplūst ar sarkano augsni.",
+      "story": "Dzīvojot vidē, kur virszemes ūdens ir retums, briesmīgais molohs iegūst mitrumu no lietus, rīta rasas, miglas un mitrām smiltīm ar mikroskopisku kanālu palīdzību starp pārklājošajām zvīņām. Kapilārie spēki pasīvi novada ūdeni pa ādas virsmu tieši līdz mutes kaktiņiem. Tas ir izteikts skudru ēdājs, kas apsēžas pie skudru takām un ar lipīgu mēli pa vienai ķer skudras.",
+      "when": "Novērtēts 2017. gada februārī un publicēts 2017. gadā Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā kā zema riska suga ar stabilu populācijas tendenci plašā tuksneša areālā, kurā ietilpst daudzas aizsargājamās teritorijas.",
+      "humanRole": "Suga nepiedzīvo vispārēju skaita samazināšanos visā areālā, tomēr vietēji to apdraud ceļu satiksme, ievesto lapsu un kaķu plēsonība un nelegāla starptautiska eksotisko dzīvnieku tirdzniecība. Moloha ādas kapilāru tīkls ir iedvesmojis inženiertehniskus pētījumus par pasīvām mitruma savākšanas virsmām.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: briesmīgais molohs, Apdraudēto sugu Sarkanais saraksts (2017)",
+          "url": "https://www.iucnredlist.org/species/83492011/83492039"
+        },
+        {
+          "label": "Komanss un līdzautori, Beilstein Journal of Nanotechnology (2011): mitruma savākšana un ūdens pārnese ķirzaku ādas mikrostruktūrās (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21977432/"
+        },
+        {
+          "label": "Komanss un līdzautori, Royal Society Open Science (2017): ūdens uzsūkšana un kustība Austrālijas briesmīgā moloha ādā (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28989762/"
+        },
+        {
+          "label": "Meijerss un Herrels, Journal of Experimental Biology (2005): medījuma satveršanas kinemātika skudru ēdājķirzakām (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15601883/"
+        },
+        {
+          "label": "Tēzaurs: briesmīgais molohs",
+          "url": "https://tezaurs.lv/molohs:1"
+        }
+      ],
+      "image": {
+        "caption": "Briesmīgais molohs uz sarkanām Austrālijas tuksneša smiltīm; labi redzami koniskie dzeloņi un paceltā aste.",
+        "credit": "Foto: Jarrod, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce 2.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

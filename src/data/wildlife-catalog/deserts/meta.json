@@ -914,6 +914,111 @@
         "added": "2026-12-21",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "thorny-devil",
+      "scientificName": "Moloch horridus",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "deserts",
+      "tags": [],
+      "group": "reptile",
+      "taxon": {
+        "class": "Reptilia",
+        "order": "Squamata",
+        "family": "Agamidae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-22",
+        "assessmentUrl": "https://www.iucnredlist.org/species/83492011/83492039",
+        "iucnTaxonId": "83492011"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "OC"
+          ],
+          "countries": [
+            "AU"
+          ]
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.175,
+          "unit": "m",
+          "mean": 0.175,
+          "range": [
+            0.15,
+            0.2
+          ],
+          "confidence": "range_midpoint",
+          "basis": "total length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "brit-moloch-len",
+              "url": "https://www.britannica.com/animal/moloch-lizard-species",
+              "title": "Encyclopaedia Britannica: Moloch (Moloch horridus)",
+              "use": "counted",
+              "unit": "m",
+              "range": [
+                0.15,
+                0.2
+              ],
+              "quote": "Moloch, small (20-centimetre- [8-inch-] long), squat, orange and brown Australian lizard"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-22"
+        }
+      },
+      "image": {
+        "file": "thorny-devil.webp",
+        "kind": "photo",
+        "credit": "Jarrod / Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moloch_horridus_-Australia-8.jpg",
+        "width": 1100,
+        "height": 733,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Moloch horridus, The IUCN Red List of Threatened Species (2017)",
+          "url": "https://www.iucnredlist.org/species/83492011/83492039"
+        },
+        {
+          "label": "Comanns et al., Beilstein Journal of Nanotechnology (2011): Moisture harvesting and water transport through specialized micro-structures on the integument of lizards (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21977432/"
+        },
+        {
+          "label": "Comanns et al., Royal Society Open Science (2017): Adsorption and movement of water by skin of the Australian thorny devil (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28989762/"
+        },
+        {
+          "label": "Meyers and Herrel, Journal of Experimental Biology (2005): Prey capture kinematics of ant-eating lizards (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15601883/"
+        },
+        {
+          "label": "Tēzaurs: Briesmīgais molohs (Moloch horridus)",
+          "url": "https://tezaurs.lv/molohs:1"
+        }
+      ],
+      "provenance": {
+        "batch": "daily-2026-12-22",
+        "added": "2026-12-22",
+        "suppliedBy": []
+      }
     }
   ]
 }

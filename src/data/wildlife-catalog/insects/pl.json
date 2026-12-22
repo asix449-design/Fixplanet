@@ -383,6 +383,45 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 2.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "large-blue": {
+      "commonName": "Modraszek arion",
+      "nameSource": "https://www.iop.krakow.pl/pckz/opis68c6.html?id=89&je=pl",
+      "hook": "Motyl suchych muraw, którego gąsienice po kilku tygodniach porzucają macierzankę, by mrówki z rodzaju wścieklic zaniosły je do podziemnego mrowiska, gdzie przez dziesięć miesięcy żywią się ich larwami.",
+      "imageAlt": "Modraszek arion o błękitnych skrzydłach z ciemnymi plamkami siedzący na różowym kwiatostanie dzikiego storczyka",
+      "what": "Modraszek arion należy do rodziny modraszkowatych i osiąga rozpiętość skrzydeł od 38 do 44 mm. Wierzch jego skrzydeł jest srebrzystobłękitny z szeroką ciemną obwódką i łukowatym rzędem czarnych plamek. W Europie Międzynarodowa Unia Ochrony Przyrody zalicza ten gatunek do kategorii bliskich zagrożenia.",
+      "range": "Zasięg rozciąga się przez Europę i umiarkowaną Azję od Hiszpanii i południa Wielkiej Brytanii po kraje bałtyckie, Rosję i Azję Wschodnią, sięgając w górach wysokości do 2300 m. Gatunek występuje na Łotwie, w Polsce i w europejskiej części Rosji, wyginął w Holandii i został ponownie wprowadzony w Wielkiej Brytanii.",
+      "story": "Motyle latają w jednym pokoleniu od czerwca do początku sierpnia na nasłonecznionych suchych murawach i śródleśnych polanach w borach sosnowych. Samice składają jaja na macierzance lub lebiodce pospolitej. Po krótkim żerowaniu na kwiatach młoda gąsienica spada na ziemię i naśladuje zapach oraz sygnały larwy mrówki, aż robotnice wścieklic zaniosą ją do gniazda, gdzie żeruje na czerwiu aż do przepoczwarczenia następnej wiosny.",
+      "when": "Oceniony w kwietniu 2023 roku i opublikowany w 2025 roku jako bliski zagrożenia w europejskiej ocenie Czerwonej Księgi Międzynarodowej Unii Ochrony Przyrody przy malejącym trendzie liczebności. W Wielkiej Brytanii gatunek wyginął w latach 1970., lecz badania nad jego jedynym gatunkiem mrówki żywicielskiej umożliwiły skuteczną reintrodukcję.",
+      "humanRole": "Zaniechanie tradycyjnego wypasu, nawożenie łąk i zarastanie leśnych polan zacieniają glebę i wypierają ciepłolubne mrówki żywicielskie na długo przed zniknięciem roślin pokarmowych. Gatunek podlega ochronie prawnej na Łotwie na mocy rozporządzenia Rady Ministrów nr 396 oraz w Polsce, gdzie widnieje w Polskiej Czerwonej Księdze Zwierząt. Utrzymywanie niskich, nasłonecznionych i nienawożonych pastwisk chroni zarówno macierzankę, jak i mrówki.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: modraszek arion, Czerwona Księga Gatunków Zagrożonych (ocena europejska, 2025)",
+          "url": "https://www.iucnredlist.org/species/12659/211379800"
+        },
+        {
+          "label": "Thomas i współpracownicy, Science (2009): skuteczna ochrona zagrożonego motyla (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19541953/"
+        },
+        {
+          "label": "Brytyjska organizacja ochrony motyli (2024): gatunek miesiąca, modraszek arion",
+          "url": "https://butterfly-conservation.org/news-and-blog/species-of-the-month-large-blue"
+        },
+        {
+          "label": "Instytut Ochrony Przyrody Polskiej Akademii Nauk: Polska Czerwona Księga Zwierząt, modraszek arion",
+          "url": "https://www.iop.krakow.pl/pckz/opis68c6.html?id=89&je=pl"
+        },
+        {
+          "label": "Rada Ministrów Łotwy, rozporządzenie nr 396: wykaz gatunków objętych szczególną ochroną",
+          "url": "https://likumi.lv/ta/id/12821"
+        }
+      ],
+      "image": {
+        "caption": "Samica modraszka ariona na kwiatostanie dzikiego storczyka, ukazująca błękitny wierzch skrzydeł z ciemnymi plamkami.",
+        "credit": "Zdjęcie: gailhampshire, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa 2.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

@@ -1196,6 +1196,37 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "dhole": {
+      "commonName": "Sarkanais vilks",
+      "nameSource": "https://www.iucnredlist.org/species/5953/72477893",
+      "hook": "Āzijas baros medījošais savvaļas suņu dzimtas plēsējs, kura skaits sarucis zem 2215 pieaugušiem īpatņiem sadrumstalotos mežu un kalnu apgabalos.",
+      "imageAlt": "Sarkanbrūns sarkanais vilks ar noapaļotām ausīm un kuplu asti ar melnu galu stāv augstā zaļā zālē meža laucē",
+      "what": "Sarkanais vilks ir slaids, rudi krāsots suņu dzimtas plēsējs ar noapaļotām ausīm un kuplu asti ar tumšu galu. Mātītes sver no 10 līdz 13 kg ar ķermeņa garumu ap 74 cm, savukārt tēviņi sver no 15 līdz 17 kg un sasniedz garumu no 88 līdz 105 cm. Tā zobu uzbūve suņu dzimtā ir unikāla, jo apakšžoklī katrā pusē ir par vienu dzerokli mazāk. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu ierindo apdraudēto sugu kategorijā.",
+      "range": "Sarkanais vilks saglabājies sadrumstalotos apgabalos 11 Dienvidāzijas, Austrumāzijas un Dienvidaustrumāzijas valstīs, tostarp Indijā, Nepālā, Butānā, Ķīnā, Taizemē, Malaizijā un Indonēzijā, no jūras līmeņa līdz 5300 m augstumam. Tas ir izzudis deviņās agrākā areāla valstīs, tostarp Krievijā, Kazahstānā, Mongolijā, Afganistānā, Dienvidkorejā un Singapūrā.",
+      "story": "Sarkanie vilki ir izteikti sabiedriski baru mednieki, kas parasti pārvietojas grupās līdz 10 dzīvniekiem, bet reizēm veido barus ar vairāk nekā 30 īpatņiem. Sazinoties ar raksturīgiem svilpieniem, tie kopīgi medī pārnadžus, piemēram, plankumainos briežus un sambarus, dalās ar medījumu ar kucēniem un konkurē par barību ar tīģeriem un leopardiem.",
+      "when": "Novērtēts 2015. gada maijā un publicēts 2015. gadā Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā kā apdraudēta suga ar dilstošu populācijas tendenci un aptuveni no 949 līdz 2215 pieaugušiem īpatņiem stipri sadrumstalotās apakšpopulācijās.",
+      "humanRole": "Galvenie draudi ir savvaļas pārnadžu skaita samazināšanās, mežu izzušana un sadrumstalošana, atriebības medības mājlopu zaudējumu dēļ un slimības, ko pārnes mājas suņi. Suga ir likumiski aizsargāta lielākajā daļā areāla un iekļauta Krievijas Federācijas Sarkanajā grāmatā. Savienotu meža koridoru saglabāšana, savvaļas medījuma atjaunošana un ciemu suņu vakcinācija ir būtiska tās atkopšanai.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: sarkanais vilks, Apdraudēto sugu Sarkanais saraksts (2015)",
+          "url": "https://www.iucnredlist.org/species/5953/72477893"
+        },
+        {
+          "label": "Starptautiskās dabas un dabas resursu aizsardzības savienības suņu dzimtas speciālistu grupa: sarkanais vilks",
+          "url": "https://canids.org/canids/dhole/"
+        },
+        {
+          "label": "Krievijas Federācijas Dabas resursu un ekoloģijas ministrijas rīkojums Nr. 162 (2020): Krievijas Federācijas Sarkanajā grāmatā iekļauto dzīvnieku sugu saraksts",
+          "url": "https://rpn.gov.ru/upload/iblock/07c/h2u8tsjhedkqehiqqn22nzdp7reb2bac/Prikaz-Minprirody-Rossii-ot-24.03.2020-N-162-Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-Knigu-RF.pdf"
+        }
+      ],
+      "image": {
+        "caption": "Savvaļas sarkanais vilks zaļā meža laucē; redzams ruds kažoks, noapaļotas ausis un tumša kupla aste.",
+        "credit": "Foto: Davidvraju, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

@@ -1199,6 +1199,37 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "dhole": {
+      "commonName": "Cyjon rudy",
+      "nameSource": "https://encyklopedia.pwn.pl/haslo/cyjon;3888632.html",
+      "hook": "Azjatycki dziki pies polujący stadnie i porozumiewający się gwizdami, którego liczebność spadła poniżej 2215 dorosłych osobników w rozdrobnionych ostojach leśnych i górskich.",
+      "imageAlt": "Rudy cyjon z zaokrąglonymi uszami i puszystym ogonem o czarnym końcu stojący w wysokiej zielonej trawie na leśnej polanie",
+      "what": "Cyjon rudy jest smukłym, rudo ubarwionym psowatym o zaokrąglonych uszach i puszystym ogonie z czarnym zakończeniem. Samice ważą od 10 do 13 kg przy długości ciała około 74 cm, natomiast samce ważą od 15 do 17 kg i mierzą od 88 do 105 cm. Jego uzębienie jest wyjątkowe wśród psowatych, ponieważ po każdej stronie żuchwy ma o jeden ząb trzonowy mniej. Międzynarodowa Unia Ochrony Przyrody zalicza gatunek do zagrożonych.",
+      "range": "Cyjon rudy przetrwał w rozproszonych ostojach w 11 krajach Azji Południowej, Wschodniej i Południowo-Wschodniej, w tym w Indiach, Nepalu, Bhutanie, Chinach, Tajlandii, Malezji i Indonezji, od poziomu morza do wysokości 5300 m. Wyginął w dziewięciu krajach dawnego zasięgu, w tym w Rosji, Kazachstanie, Mongolii, Afganistanie, Korei Południowej i Singapurze.",
+      "story": "Cyjony rude są silnie społecznymi myśliwymi stadnymi, które zwykle poruszają się w watahach liczących poniżej 10 osobników, a czasem tworzą grupy ponad 30 zwierząt. Porozumiewając się charakterystycznymi gwizdami, wspólnie polują na kopytne, takie jak aksis czy sambar, dzielą się zdobyczą ze szczeniętami i konkurują o pokarm z tygrysami oraz lampartami.",
+      "when": "Oceniony w maju 2015 roku i opublikowany w 2015 roku na globalnej Czerwonej Księdze Międzynarodowej Unii Ochrony Przyrody jako gatunek zagrożony przy malejącym trendzie liczebności i szacowanej populacji od 949 do 2215 dorosłych osobników w silnie rozdrobnionych subpopulacjach.",
+      "humanRole": "Głównymi zagrożeniami są spadek liczebności dzikich kopytnych, utrata i fragmentacja lasów, odwetowy odstrzał za straty w stadach zwierząt gospodarskich oraz choroby przenoszone przez psy domowe. Gatunek jest objęty ochroną prawną na znacznej części zasięgu i figuruje w Czerwonej Księdze Federacji Rosyjskiej. Ochrona spójnych korytarzy leśnych, odbudowa bazy dzikich ofiar i szczepienie wiejskich psów mają kluczowe znaczenie dla jego przetrwania.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: cyjon rudy, Czerwona Księga Gatunków Zagrożonych (2015)",
+          "url": "https://www.iucnredlist.org/species/5953/72477893"
+        },
+        {
+          "label": "Grupa Specjalistów ds. Psowatych Międzynarodowej Unii Ochrony Przyrody: cyjon rudy",
+          "url": "https://canids.org/canids/dhole/"
+        },
+        {
+          "label": "Ministerstwo Zasobów Naturalnych i Ekologii Federacji Rosyjskiej, rozporządzenie nr 162 (2020): wykaz gatunków zwierząt w Czerwonej Księdze Federacji Rosyjskiej",
+          "url": "https://rpn.gov.ru/upload/iblock/07c/h2u8tsjhedkqehiqqn22nzdp7reb2bac/Prikaz-Minprirody-Rossii-ot-24.03.2020-N-162-Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-Knigu-RF.pdf"
+        }
+      ],
+      "image": {
+        "caption": "Dziki cyjon rudy na zielonej leśnej polanie; widoczna ruda sierść, zaokrąglone uszy i ciemny puszysty ogon.",
+        "credit": "Zdjęcie: Davidvraju, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

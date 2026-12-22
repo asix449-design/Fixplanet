@@ -383,6 +383,45 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 2.0",
         "filePageLabel": "File page"
       }
+    },
+    "large-blue": {
+      "commonName": "Large blue",
+      "nameSource": "https://www.iucnredlist.org/species/12659/211379800",
+      "hook": "A grassland butterfly whose caterpillars abandon wild thyme after a few weeks to be carried underground by red ants, spending ten months feeding inside the ant nest.",
+      "imageAlt": "A large blue butterfly with pale blue dark-spotted wings resting on a purple wild orchid flower",
+      "what": "The large blue (Phengaris arion) is a butterfly of the gossamer-winged family with a wingspan of 38 to 44 mm. Its upper wings are silvery blue framed by broad dark borders and a curved row of black spots. In Europe, the International Union for Conservation of Nature lists the species as Near Threatened.",
+      "range": "The butterfly ranges across Europe and temperate Asia from Spain and southern Britain to the Baltic states, Russia and East Asia, reaching elevations of up to 2,300 m. It is native to Latvia, Poland and European Russia, extinct in the Netherlands, and reintroduced in Great Britain.",
+      "story": "Adults fly in a single generation from June to early August over warm, short-turf grasslands and dry pine-forest clearings. Females lay eggs on wild thyme or wild marjoram. After feeding briefly on the flower buds, the young caterpillar drops to the ground and mimics the scent and signals of a red ant larva until worker ants carry it into their underground nest, where it feeds on ant brood until pupating the following spring.",
+      "when": "Assessed in April 2023 and published in 2025 as Near Threatened in the European Red List assessment of the International Union for Conservation of Nature, with a decreasing population trend. In Britain the butterfly went extinct in the 1970s before ecological research into its single host ant enabled a successful reintroduction programme.",
+      "humanRole": "Abandonment of traditional grazing, grassland fertilisation and the overgrowth of dry forest clearings shade the soil and drive out the warmth-loving host ants long before the food plants vanish. The species is legally protected in Latvia under Cabinet of Ministers Regulation No. 396 and in Poland, where it is listed in the Polish Red Data Book of Animals. Maintaining short, sunlit, unfertilised pastures preserves both the thyme and the host ants.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Phengaris arion, The IUCN Red List of Threatened Species (Europe assessment, 2025)",
+          "url": "https://www.iucnredlist.org/species/12659/211379800"
+        },
+        {
+          "label": "Thomas et al., Science (2009): Successful conservation of a threatened Maculinea butterfly (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19541953/"
+        },
+        {
+          "label": "Butterfly Conservation (2024): Species of the month, Large Blue",
+          "url": "https://butterfly-conservation.org/news-and-blog/species-of-the-month-large-blue"
+        },
+        {
+          "label": "Institute of Nature Conservation, Polish Academy of Sciences: Polish Red Data Book of Animals, Maculinea arion",
+          "url": "https://www.iop.krakow.pl/pckz/opis68c6.html?id=89&je=pl"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species",
+          "url": "https://likumi.lv/ta/id/12821"
+        }
+      ],
+      "image": {
+        "caption": "A female large blue butterfly resting on a pyramidal orchid, showing its dark-spotted blue upper wings.",
+        "credit": "Photo: gailhampshire, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution 2.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

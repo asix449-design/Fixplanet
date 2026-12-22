@@ -19,6 +19,7 @@ export const oceanAtlasCoreSlugs = [
   'sea-surface-salinity',
   'seafloor-topography',
   'ocean-tides',
+  'coastal-upwelling',
 ] as const;
 
 export const oceanAtlasSlugs = [
@@ -693,6 +694,40 @@ export const oceanAtlasMeta: OceanAtlasMeta[] = [
       cite(
         "NOAA National Ocean Service: Where is the highest tide?",
         "https://oceanservice.noaa.gov/facts/highesttide.html",
+      ),
+    ],
+  },
+  {
+    slug: 'coastal-upwelling',
+    preview: "coastal-upwelling-nasa.webp",
+    sourceOrg: "NASA Earth Observatory / Nature Communications / NOAA",
+    sourceLabel: "NASA Earth Observatory, California Coastal Current (Suomi NPP VIIRS, 2016)",
+    sourceUrl: "https://science.nasa.gov/earth/earth-observatory/california-coastal-current-87575/",
+    usesCoastline: false,
+    sources: [
+      cite(
+        "NASA Earth Observatory (2016): California Coastal Current",
+        "https://science.nasa.gov/earth/earth-observatory/california-coastal-current-87575/",
+      ),
+      cite(
+        "Du et al., Nature Communications (2024): Future changes in coastal upwelling and biological production in eastern boundary upwelling systems",
+        "https://www.nature.com/articles/s41467-024-50570-z",
+      ),
+      cite(
+        "NOAA National Ocean Service: What is upwelling?",
+        "https://oceanservice.noaa.gov/facts/upwelling.html",
+      ),
+      cite(
+        "NOAA National Ocean Service: Currents Tutorial, Upwelling",
+        "https://oceanservice.noaa.gov/education/tutorial_currents/03coastal4.html",
+      ),
+      cite(
+        "NASA Earth Observatory (2014): Plankton and Sulfur in the Benguela Current",
+        "https://science.nasa.gov/earth/earth-observatory/plankton-and-sulfur-in-the-benguela-current-83571/",
+      ),
+      cite(
+        "NASA Earth Observatory (2004): Bright Waters off Peru",
+        "https://science.nasa.gov/earth/earth-observatory/bright-waters-off-peru-4268/",
       ),
     ],
   },

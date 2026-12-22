@@ -349,6 +349,45 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "thorny-devil": {
+      "commonName": "Moloch straszliwy",
+      "nameSource": "https://encyklopedia.pwn.pl/encyklopedia/Moloch.html",
+      "hook": "Australijska jaszczurka pustynna pokryta od pyska po ogon stożkowatymi kolcami, która pobiera rosę i wilgoć z piasku przez mikroskopijne kanaliki kapilarne w skórze.",
+      "imageAlt": "Moloch straszliwy pokryty piaskowymi i brązowymi kolcami idący po czerwonym piasku australijskiej pustyni z uniesionym ogonem",
+      "what": "Moloch straszliwy jest niewielką jaszczurką z rodziny agamowatych o całkowitej długości od 15 do 20 cm. Całe jego ciało pokrywają kolczaste stożkowate łuski, a największe wyrastają nad oczami i na kolczastej narośli za szyją, pełniącej funkcję pozornej głowy. Międzynarodowa Unia Ochrony Przyrody zalicza gatunek do kategorii najmniejszej troski.",
+      "range": "Gatunek jest endemitem suchych i półsuchych obszarów wnętrza Australii, występującym w Australii Zachodniej, Terytorium Północnym, Australii Południowej i zachodnim Queenslandzie. Zamieszkuje piaszczyste równiny i zarośla pustynne, gdzie jego pstrokate pomarańczowo-brązowe ubarwienie wtapia się w czerwoną glebę.",
+      "story": "Żyjąc w miejscach niemal pozbawionych wód powierzchniowych, moloch straszliwy zbiera wilgoć z deszczu, porannej rosy, mgły i wilgotnego piasku dzięki mikroskopijnym kanalikom między zachodzącymi na siebie łuskami. Siły kapilarne samoczynnie kierują wodę po skórze prosto do kącików pyska. Jest ścisłym specjalistą żywiącym się mrówkami, które łapie pojedynczo lepkim językiem przy mrówczych ścieżkach.",
+      "when": "Oceniony w lutym 2017 roku i opublikowany w 2017 roku na globalnej Czerwonej Księdze Międzynarodowej Unii Ochrony Przyrody jako gatunek najmniejszej troski ze stabilnym trendem populacji na rozległym obszarze obejmującym liczne tereny chronione.",
+      "humanRole": "Gatunek nie doświadcza ogólnego spadku liczebności w skali zasięgu, choć lokalnie zagrażają mu ruch drogowy, drapieżnictwo ze strony wprowadzonych lisów i kotów oraz nielegalny międzynarodowy handel zwierzętami. Kapilarna sieć na skórze molocha inspiruje badania inżynieryjne nad powierzchniami do biernego pozyskiwania wilgoci.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: moloch straszliwy, Czerwona Księga Gatunków Zagrożonych (2017)",
+          "url": "https://www.iucnredlist.org/species/83492011/83492039"
+        },
+        {
+          "label": "Comanns i współpracownicy, Beilstein Journal of Nanotechnology (2011): pozyskiwanie wilgoci i transport wody przez mikrostruktury skóry jaszczurek (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21977432/"
+        },
+        {
+          "label": "Comanns i współpracownicy, Royal Society Open Science (2017): pochłanianie i przepływ wody na skórze australijskiego molocha straszliwego (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28989762/"
+        },
+        {
+          "label": "Meyers i Herrel, Journal of Experimental Biology (2005): kinematyka chwytania ofiar u jaszczurek żywiących się mrówkami (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15601883/"
+        },
+        {
+          "label": "Słownik języka łotewskiego Tēzaurs: moloch straszliwy",
+          "url": "https://tezaurs.lv/molohs:1"
+        }
+      ],
+      "image": {
+        "caption": "Moloch straszliwy na czerwonym piasku australijskiej pustyni z wyraźnie widocznymi kolcami i uniesionym ogonem.",
+        "credit": "Zdjęcie: Jarrod, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa 2.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }
