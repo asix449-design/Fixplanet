@@ -965,16 +965,16 @@
           "kind": "measured",
           "sources": [
             {
-              "id": "brit-moloch-len",
-              "url": "https://www.britannica.com/animal/moloch-lizard-species",
-              "title": "Encyclopaedia Britannica: Moloch (Moloch horridus)",
+              "id": "nml-moloch-len",
+              "url": "https://www.liverpoolmuseums.org.uk/artifact/moloch-horridus-gray-1841",
+              "title": "National Museums Liverpool: Moloch horridus Gray, 1841",
               "use": "counted",
               "unit": "m",
               "range": [
                 0.15,
                 0.2
               ],
-              "quote": "Moloch, small (20-centimetre- [8-inch-] long), squat, orange and brown Australian lizard"
+              "quote": "The total length they can reach is 20 cm."
             }
           ],
           "suppliedBy": "bob",
