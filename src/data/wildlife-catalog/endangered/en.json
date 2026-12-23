@@ -1250,6 +1250,41 @@
         "licenseLabel": "Creative Commons Zero 1.0",
         "filePageLabel": "File page"
       }
+    },
+    "chinese-alligator": {
+      "commonName": "Chinese alligator",
+      "nameSource": "https://www.iucnredlist.org/species/867/3146005",
+      "hook": "A small alligator of eastern China, reduced to a few scattered ponds in southeastern Anhui Province and one of the most endangered crocodilians in the world.",
+      "imageAlt": "A dark grey Chinese alligator lying among tall green grass and reeds at the edge of a pond, with a stone wall behind",
+      "what": "The Chinese alligator (Alligator sinensis) is a relatively small crocodilian, 1.4 to 2.2 m long, with a maximum length of approximately 2 m according to the International Union for Conservation of Nature. It lives in inland wetlands such as rivers, ponds and marshes. The International Union for Conservation of Nature lists the species as Critically Endangered.",
+      "range": "The species was historically widely distributed in the lower Yangtze River system in southeastern China. Today it is known only from a small region in southeastern Anhui Province, a fraction of its former distribution. By the late 1980s wild alligators remained only in Anhui, mainly in small ponds in agricultural valleys and hills in five counties that together make up the Anhui National Nature Reserve for Chinese Alligator.",
+      "story": "Because it lives at a relatively high northern latitude, the Chinese alligator spends a large part of the year hibernating in underground burrows. The burrows can be complex, with pools above and below ground and numerous air holes. This extensive use of burrows and its very secretive behaviour have allowed it to live in wetland habitats in areas with dense human populations. The alligators usually begin to emerge from their dens to bask in May, and nesting takes place from early July to late August, when 10 to 40 eggs are laid in a mound nest of decaying vegetation.",
+      "when": "Assessed on 31 July 2017 and published in 2018 as Critically Endangered on the Global Red List of the International Union for Conservation of Nature, with a stable population trend. The most recent survey, in 2015, found 64 individuals, of which 32 were adults, and estimated the population at 136 to 173. The wild population had declined from approximately 1,000 alligators in the late 1970s.",
+      "humanRole": "The main causes of the decline have included habitat fragmentation and degradation, hunting, floods and drought, separation of populations, low productivity and pollution. From the 1950s to the 1990s, habitat loss and the killing of alligators were the most significant factors, and today the loss of habitat has been virtually complete. In 1972 the Chinese Government listed the species as a first class endangered species, giving it the highest degree of legal protection, and since 1979 management has focused on captive breeding. Restoring habitat is the first step towards reintroducing captive bred alligators, and captive bred animals released into restored wetlands have nested and produced young.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Alligator sinensis, The IUCN Red List of Threatened Species (2018)",
+          "url": "https://www.iucnredlist.org/species/867/3146005"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Alligator sinensis (Chinese alligator)",
+          "url": "https://animaldiversity.org/accounts/Alligator_sinensis/"
+        },
+        {
+          "label": "Board of the Eurasian Economic Commission, Decision No. 134 of 16 August 2012, section 2.7: wild fauna and flora species covered by CITES, with Russian names",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "European Commission, Commission Implementing Regulation (EU) 2019/2117: CITES annex with species names in the official languages",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "A Chinese alligator lying among grass at the edge of the water.",
+        "credit": "Photo: Mint0ri, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

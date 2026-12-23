@@ -774,6 +774,41 @@
           "url": "https://en.wikipedia.org/wiki/Cave_bear"
         }
       ]
+    },
+    "paradise-parrot": {
+      "commonName": "Paradīzes papagailis",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Krāsains papagailis no Austrālijas austrumiem, kas barojās ar vietējo graudzāļu sēklām, ligzdoja termītu pauguros un nav novērots kopš 1927. gada.",
+      "imageAlt": "Melnbalta vēsturiska fotogrāfija, kurā paradīzes papagailis ar garu asti sēž pie tumšas ligzdas ieejas gaišā termītu paugurā",
+      "what": "Paradīzes papagailis (Psephotellus pulcherrimus) bija Austrālijas austrumu papagailis, kura garums bija 27 cm. Tas bija pielāgojies atklātiem savannas mežiem un krūmainiem zālājiem, barojās ar vietējo graudzāļu sēklām un ligzdoja termītu pauguros. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā izmirušu.",
+      "range": "Suga bija sastopama Austrālijas austrumos, un droši tā ir ziņota tikai no Kvīnslendas dienvidaustrumiem. Ziņojumi no štata ziemeļiem, visticamāk, bija kļūdaini. Bieži arī tiek apgalvots, ka tā bijusi sastopama Jaundienvidvelsā, bet apstiprinātu atradumu nav. Deviņpadsmitajā gadsimtā tā vietām bija parasta, lai gan kopumā reta.",
+      "story": "Paradīzes papagaiļa skaits strauji samazinājās, un uzskatīja, ka suga ir izmirusi 1902. gada sausuma dēļ, līdz 1918. gadā to atklāja no jauna. Pēdējais apstiprinātais novērojums bija 1927. gadā. Daži ticami ziņojumi turpinājās līdz 1930. un 1940. gadiem, bet tagad suga tiek uzskatīta par izmirušu. Pēc tam, kad tās populācija bija stipri samazinājusies, radniecīga krustošanās, šķiet, samazināja tās auglību.",
+      "when": "Novērtēts 2023. gada 29. jūnijā un publicēts 2023. gadā kā izmirusi suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā. Kopš 1927. gada tas nav novērots.",
+      "humanRole": "Tā izmiršanu, visticamāk, izšķīra barības krājumu samazināšanās sausuma un pārmērīgas ganīšanas dēļ. To veicināja arī ugunsgrēku biežuma izmaiņas, opunciju izplatīšanās, slimības, ķeršana tirdzniecībai ar būru putniem, olu vākšana, ligzdu postīšana, ko veica ievestas un vietējas sugas, un eikaliptu iznīcināšana, gredzenveidā noņemot mizu.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Psephotellus pulcherrimus, Apdraudēto sugu Sarkanais saraksts (2023)",
+          "url": "https://www.iucnredlist.org/species/22685156/238869019"
+        },
+        {
+          "label": "World Parrot Trust: paradīzes papagailis",
+          "url": "https://parrots.org/encyclopedia/paradise-parrot/"
+        },
+        {
+          "label": "Eirāzijas Ekonomikas komisijas kolēģijas 2012. gada 16. augusta lēmums Nr. 134, 2.7. sadaļa: CITES konvencijai pakļautās savvaļas faunas un floras sugas ar krieviskajiem nosaukumiem",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Eiropas Komisijas Īstenošanas regula (ES) 2019/2117: CITES pielikums ar sugu nosaukumiem oficiālajās valodās",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "Paradīzes papagailis pie savas ligzdas ieejas termītu paugurā netālu no Vondajas Kvīnslendā ap 1920. gadu.",
+        "credit": "Foto: C.H.H. Jerrard, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Zero 1.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

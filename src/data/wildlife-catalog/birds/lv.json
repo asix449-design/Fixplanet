@@ -195,6 +195,45 @@
       "humanRole": "Mājdzīvnieku tirdzniecība un dzīvotņu zudums to izņēma; nebrīve saglabāja gēnu fondu; reintrodukcija ir nepabeigta un trausla.",
       "sources": [],
       "sourcesNote": "Starptautiskā dabas aizsardzības savienība un BirdLife (Cyanopsitta spixii, EW); Vercillo u.c. 2024 (Diversity) par Kurasā izlaišanu; 2025. gada prese par cirkovīrusa krīzi."
+    },
+    "greater-flamingo": {
+      "commonName": "Sārtais flamings",
+      "nameSource": "https://putnidaba.lob.lv/par-sarta-flaminga-statusu-latvija/",
+      "hook": "Garš sārts bridējputns, kas filtrē barību no sāļiem un sārmainiem ezeriem un ligzdo blīvās kolonijās uz sērēm un salām.",
+      "imageAlt": "Bāli sārts ar baltu sārtais flamings ar sarkanām spārnu spalvām un sārtu knābi ar melnu galu stāv uz vienas kājas seklā ūdenī augstu zaļu niedru priekšā",
+      "what": "Sārtais flamings (Phoenicopterus roseus) ir garš bridējputns ar garām sārtām kājām, garu izliektu kaklu un sārtu knābi ar melnu galu. Tā apspalvojums ir bāli sārts vai balts, bet spārnu spalvas ir sarkanas. Tas barojas, caur sīkām plāksnītēm knābī filtrējot sīkas daļiņas: vēžveidīgos, piemēram, sālsūdens garneles, moluskus, tārpus, kukaiņu kāpurus, mazas zivis, sēklas, aļģes un kramaļģes. Pieaugušo putnu garums ir no 80 līdz 150 cm, spārnu plētums no 140 līdz 170 cm, un tie sver no 1,9 līdz 3 kg. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā neapdraudētu.",
+      "range": "Šī suga regulāri sastopama no Rietumāfrikas uz austrumiem cauri Vidusjūras reģionam līdz Dienvidrietumāzijai un Dienvidāzijai, kā arī visā Āfrikā uz dienvidiem no Sahāras. Tā dzīvo seklās sāļās lagūnās, sāls ieguves baseinos un lielos sāļos vai sārmainos ezeros, kā arī izmanto estuārus un piekrastes ūdeņus. Kopējā populācija tiek lēsta no 550 000 līdz 680 000 īpatņu, bet palearktiskā populācija no 205 000 līdz 320 000.",
+      "story": "Sārtie flamingi ligzdo lielās, blīvās kolonijās uz sērēm vai lielu ūdenstilpju salām, kur katrs pāris būvē apgrieztu konusu no sacietējušām dūņām. Palearktiskā populācija ligzdo no marta līdz jūnijam kolonijās, kurās ir līdz 20 000 pāru, reizēm līdz 200 000 pāru. Jaunie putni un mazākā mērā arī pieaugušie veic neregulāras klejošanas, kad mainās ūdens līmenis vai barības daudzums. Šie putni ir sabiedriski un ārpus ligzdošanas sezonas bieži pulcējas baros ar 100 un vairāk īpatņiem.",
+      "when": "Novērtēts 2018. gada 7. augustā un publicēts 2019. gadā kā neapdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar augošu populācijas tendenci. Palearktiskā populācija, šķiet, pieaug, bet Āzijas un Sahāras dienvidu Āfrikas populācijas, šķiet, ir stabilas.",
+      "humanRole": "Traucējumi ligzdošanas kolonijās, piemēram, no tūristiem, zemu lidojošām lidmašīnām un apvidus transportlīdzekļiem, mazina ligzdošanas sekmes. Citi draudi ir saindēšanās ar svinu no norītām svina skrotīm, sadursmes ar žogiem un elektrolīnijām, piesārņojums un ūdens līmeņa pazemināšanās, kuras dēļ lapsas un klaiņojoši suņi var piekļūt ligzdām. Ēģiptē lielu skaitu pieaugušo putnu nošauj vai noķer pārdošanai tirgos, un dažviet no kolonijām ievāc olas.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Phoenicopterus roseus, Apdraudēto sugu Sarkanais saraksts (2019)",
+          "url": "https://www.iucnredlist.org/species/22697360/155527405"
+        },
+        {
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: sārtais flamings",
+          "url": "https://animaldiversity.org/accounts/Phoenicopterus_roseus/"
+        },
+        {
+          "label": "Krievijas Dabas resursu un vides ministrijas 2020. gada 24. marta rīkojums Nr. 162: Krievijas Federācijas Sarkanajā grāmatā ierakstīto dzīvnieku sugu saraksts (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Polijas Faunistikas komisija: Polijā konstatēto putnu saraksts (Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce)",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Latvijas Ornitoloģijas biedrība, žurnāls Putni dabā Nr. 84 (2019/1): Par sārtā flaminga statusu Latvijā",
+          "url": "https://putnidaba.lob.lv/par-sarta-flaminga-statusu-latvija/"
+        }
+      ],
+      "image": {
+        "caption": "Sārtais flamings stāv seklā ūdenī starp niedrēm Amboseli nacionālajā parkā Kenijā.",
+        "credit": "Foto: Diego Delso, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

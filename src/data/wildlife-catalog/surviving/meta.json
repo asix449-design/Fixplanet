@@ -1640,6 +1640,164 @@
         "added": "2026-10-20",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "eurasian-lynx",
+      "scientificName": "Lynx lynx",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "surviving",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Carnivora",
+        "family": "Felidae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-23",
+        "assessmentUrl": "https://www.iucnredlist.org/species/12519/121707666",
+        "iucnTaxonId": "12519"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "EU",
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 1.0,
+          "unit": "m",
+          "mean": 1.0,
+          "range": [
+            0.7,
+            1.3
+          ],
+          "confidence": "range_midpoint",
+          "basis": "body length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-lynx-len",
+              "url": "https://animaldiversity.org/accounts/Lynx_lynx/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Lynx lynx (Eurasian lynx)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                70,
+                130
+              ],
+              "quote": "body length is 70 to 130 cm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-23"
+        },
+        "height": {
+          "value": 0.625,
+          "unit": "m",
+          "mean": 0.625,
+          "range": [
+            0.6,
+            0.65
+          ],
+          "confidence": "range_midpoint",
+          "basis": "shoulder height",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-lynx-h",
+              "url": "https://animaldiversity.org/accounts/Lynx_lynx/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Lynx lynx (Eurasian lynx)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                60,
+                65
+              ],
+              "quote": "shoulder height is 60 to 65 cm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-23"
+        },
+        "mass": {
+          "value": 27,
+          "unit": "kg",
+          "mean": 27,
+          "range": [
+            18,
+            36
+          ],
+          "confidence": "range_midpoint",
+          "basis": "adult body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-lynx-mass",
+              "url": "https://animaldiversity.org/accounts/Lynx_lynx/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Lynx lynx (Eurasian lynx)",
+              "use": "counted",
+              "unit": "kg",
+              "range": [
+                18,
+                36
+              ],
+              "quote": "Their size ranges from 18 to 36 kg"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-23"
+        }
+      },
+      "image": {
+        "file": "eurasian-lynx.webp",
+        "kind": "photo",
+        "credit": "Rafał Wyszyński / Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lynx_lynx_lynx_in_Puszcza_Bia%C5%82a,_Poland.jpg",
+        "width": 750,
+        "height": 500,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Lynx lynx, The IUCN Red List of Threatened Species (2015)",
+          "url": "https://www.iucnredlist.org/species/12519/121707666"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Lynx lynx (Eurasian lynx)",
+          "url": "https://animaldiversity.org/accounts/Lynx_lynx/"
+        },
+        {
+          "label": "Red Data Book of the Republic of Kazakhstan, 5th edition (2026): Turkestan lynx",
+          "url": "https://kazredbook.kz/ru/species/lynx-lynx-isabellinus/"
+        },
+        {
+          "label": "European Commission, Commission Implementing Regulation (EU) 2019/2117: CITES annex with species names in the official languages",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-batch-2026-12-23",
+        "added": "2026-12-23",
+        "suppliedBy": []
+      }
     }
   ]
 }

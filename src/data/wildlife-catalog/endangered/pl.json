@@ -1261,6 +1261,41 @@
         "licenseLabel": "Creative Commons Zero 1.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "chinese-alligator": {
+      "commonName": "Aligator chiński",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Mały aligator ze wschodnich Chin, ograniczony do kilku rozproszonych stawów w południowo-wschodniej części prowincji Anhui i jeden z najbardziej zagrożonych krokodyli świata.",
+      "imageAlt": "Ciemnoszary aligator chiński leżący wśród wysokiej zielonej trawy i trzcin na brzegu stawu, w tle kamienny mur",
+      "what": "Aligator chiński (Alligator sinensis) to stosunkowo mały krokodyl o długości od 1,4 do 2,2 m, a według Międzynarodowej Unii Ochrony Przyrody jego maksymalna długość wynosi około 2 m. Żyje w śródlądowych mokradłach, takich jak rzeki, stawy i bagna. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek krytycznie zagrożony.",
+      "range": "Historycznie gatunek był szeroko rozprzestrzeniony w dorzeczu dolnego biegu rzeki Jangcy w południowo-wschodnich Chinach. Dziś znany jest tylko z niewielkiego obszaru w południowo-wschodniej części prowincji Anhui, co stanowi ułamek jego dawnego zasięgu. Pod koniec lat 1980. dzikie aligatory pozostały tylko w Anhui, głównie w małych stawach wśród rolniczych dolin i wzgórz w pięciu powiatach, które razem tworzą Narodowy Rezerwat Przyrody Aligatora Chińskiego w Anhui.",
+      "story": "Ponieważ aligator chiński żyje na stosunkowo wysokiej północnej szerokości geograficznej, spędza dużą część roku w stanie hibernacji w podziemnych norach. Nory mogą być złożone, z sadzawkami nad ziemią i pod ziemią oraz licznymi otworami wentylacyjnymi. Intensywne korzystanie z nor i bardzo skryty tryb życia pozwoliły mu żyć na mokradłach w obszarach gęsto zaludnionych przez ludzi. Aligatory zwykle zaczynają wychodzić z nor, aby wygrzewać się na słońcu, w maju, a gniazdowanie trwa od początku lipca do końca sierpnia, kiedy od 10 do 40 jaj jest składanych w kopcu z rozkładającej się roślinności.",
+      "when": "Oceniony 31 lipca 2017 roku i opublikowany w 2018 roku jako gatunek krytycznie zagrożony na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, ze stabilną tendencją liczebności. Podczas ostatniego badania w 2015 roku znaleziono 64 osobniki, w tym 32 dorosłe, a liczebność populacji oszacowano na od 136 do 173. Dzika populacja zmniejszyła się z około 1 000 aligatorów pod koniec lat 1970..",
+      "humanRole": "Do głównych przyczyn spadku liczebności należały fragmentacja i degradacja siedlisk, polowania, powodzie i susze, rozdzielenie populacji, niska produktywność i zanieczyszczenia. Od 1950 do 1990 roku najważniejszymi czynnikami były utrata siedlisk i zabijanie aligatorów, a dziś utrata siedlisk jest niemal całkowita. W 1972 roku rząd Chin zaliczył gatunek do zagrożonych gatunków pierwszej klasy, zapewniając mu najwyższy stopień ochrony prawnej, a od 1979 roku działania skupiają się na hodowli w niewoli. Odtwarzanie siedlisk jest pierwszym krokiem do ponownego wprowadzenia aligatorów wyhodowanych w niewoli, a takie zwierzęta wypuszczone na odtworzone mokradła budowały gniazda i wydawały potomstwo.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Alligator sinensis, Czerwona lista gatunków zagrożonych (2018)",
+          "url": "https://www.iucnredlist.org/species/867/3146005"
+        },
+        {
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: aligator chiński",
+          "url": "https://animaldiversity.org/accounts/Alligator_sinensis/"
+        },
+        {
+          "label": "Kolegium Eurazjatyckiej Komisji Gospodarczej, decyzja nr 134 z 16 sierpnia 2012 r., sekcja 2.7: gatunki dzikiej fauny i flory objęte konwencją CITES, z nazwami rosyjskimi",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Komisja Europejska, rozporządzenie wykonawcze (UE) 2019/2117: załącznik CITES z nazwami gatunków w językach urzędowych",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "Aligator chiński leżący wśród trawy na brzegu wody.",
+        "credit": "Zdjęcie: Mint0ri, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

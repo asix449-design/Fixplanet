@@ -195,6 +195,45 @@
       "humanRole": "Handel zwierzętami domowymi i utrata siedlisk ją usunęły; niewola zachowała pulę genów; reintrodukcja jest niedokończona i krucha.",
       "sources": [],
       "sourcesNote": "Międzynarodowa Unia Ochrony Przyrody i BirdLife (Cyanopsitta spixii, EW); Vercillo i in. 2024 (Diversity) o wypuszczeniach w Curaçá; prasa 2025 o kryzysie cyrkowirusa."
+    },
+    "greater-flamingo": {
+      "commonName": "Flaming różowy",
+      "nameSource": "https://komisjafaunistyczna.pl/lista/",
+      "hook": "Wysoki różowy ptak brodzący, który odfiltrowuje pokarm ze słonych i zasadowych jezior i gniazduje w gęstych koloniach na mieliznach i wyspach.",
+      "imageAlt": "Bladoróżowy z białym flaming różowy z czerwonymi piórami skrzydeł i różowym dziobem z czarnym końcem stojący na jednej nodze na płytkiej wodzie przed wysokimi zielonymi trzcinami",
+      "what": "Flaming różowy (Phoenicopterus roseus) to wysoki ptak brodzący z długimi różowymi nogami, długą wygiętą szyją i różowym dziobem z czarnym końcem. Jego upierzenie jest bladoróżowe lub białe, a pióra skrzydeł są czerwone. Żeruje, odfiltrowując drobne cząstki przez maleńkie płytki w dziobie: skorupiaki, takie jak solowce, mięczaki, robaki, larwy owadów, małe ryby, nasiona, glony i okrzemki. Dorosłe ptaki mierzą od 80 do 150 cm długości, mają rozpiętość skrzydeł od 140 do 170 cm i ważą od 1,9 do 3 kg. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek najmniejszej troski.",
+      "range": "Gatunek jest regularnie spotykany od Afryki Zachodniej na wschód przez basen Morza Śródziemnego po Azję Południowo-Zachodnią i Południową, a także w całej Afryce Subsaharyjskiej. Żyje w płytkich słonych lagunach, na solniskach i dużych słonych lub zasadowych jeziorach, a także korzysta z estuariów i wód przybrzeżnych. Całą populację szacuje się na od 550 000 do 680 000 osobników, a populację palearktyczną na od 205 000 do 320 000.",
+      "story": "Flamingi różowe gniazdują w dużych, gęstych koloniach na mieliznach lub wyspach dużych zbiorników wodnych, gdzie każda para buduje odwrócony stożek z utwardzonego błota. Populacja palearktyczna przystępuje do lęgów od marca do czerwca w koloniach liczących do 20 000 par, a sporadycznie do 200 000 par. Młode ptaki, a w mniejszym stopniu także dorosłe, podejmują nieregularne koczowanie, gdy zmienia się poziom wody lub dostępność pokarmu. Ptaki te są towarzyskie i poza sezonem lęgowym często zbierają się w stada liczące od 100 osobników wzwyż.",
+      "when": "Oceniony 7 sierpnia 2018 roku i opublikowany w 2019 roku jako gatunek najmniejszej troski na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, z tendencją wzrostową liczebności. Populacja palearktyczna wydaje się rosnąć, natomiast populacje azjatyckie i subsaharyjskie wydają się stabilne.",
+      "humanRole": "Niepokojenie w koloniach lęgowych, na przykład przez turystów, nisko latające samoloty i pojazdy terenowe, obniża sukces lęgowy. Inne zagrożenia to zatrucie ołowiem z połkniętego śrutu ołowianego, kolizje z ogrodzeniami i liniami energetycznymi, zanieczyszczenia oraz spadek poziomu wody, który pozwala lisom i zdziczałym psom dotrzeć do gniazd. W Egipcie dużą liczbę dorosłych ptaków odstrzeliwuje się lub łapie na sprzedaż na targach, a w niektórych miejscach z kolonii wybiera się jaja.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Phoenicopterus roseus, Czerwona lista gatunków zagrożonych (2019)",
+          "url": "https://www.iucnredlist.org/species/22697360/155527405"
+        },
+        {
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: flaming różowy",
+          "url": "https://animaldiversity.org/accounts/Phoenicopterus_roseus/"
+        },
+        {
+          "label": "Ministerstwo Zasobów Naturalnych i Środowiska Rosji, rozporządzenie nr 162 z 24 marca 2020 r.: wykaz gatunków zwierząt wpisanych do Czerwonej księgi Federacji Rosyjskiej (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Łotewskie Towarzystwo Ornitologiczne, czasopismo Putni dabā nr 84 (2019/1): o statusie flaminga różowego na Łotwie (Par sārtā flaminga statusu Latvijā)",
+          "url": "https://putnidaba.lob.lv/par-sarta-flaminga-statusu-latvija/"
+        }
+      ],
+      "image": {
+        "caption": "Flaming różowy stojący na płytkiej wodzie wśród trzcin w Parku Narodowym Amboseli w Kenii.",
+        "credit": "Zdjęcie: Diego Delso, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

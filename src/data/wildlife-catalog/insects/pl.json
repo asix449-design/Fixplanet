@@ -457,6 +457,45 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "apollo": {
+      "commonName": "Niepylak apollo",
+      "nameSource": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183",
+      "hook": "Duży biały motyl górski z czarnymi plamami i czerwonymi oczkami na tylnych skrzydłach, żyjący w rozproszonych populacjach na słonecznych zboczach.",
+      "imageAlt": "Biały niepylak apollo z czarnymi plamami na przednich skrzydłach i czerwonymi oczkami w czarnej obwódce na tylnych skrzydłach siedzący na jasnym kwiecie",
+      "what": "Niepylak apollo (Parnassius apollo) to duży motyl o rozpiętości skrzydeł od 70 do 90 mm. Jego skrzydła są białe i stosunkowo słabo pokryte łuskami. Na przednich skrzydłach znajdują się czarne plamy i przezroczysta obwódka wzdłuż zewnętrznej krawędzi, a na tylnych skrzydłach dwie czerwone plamy, często z białym środkiem, w czarnej obwódce. Ciało jest czarne i pokryte długimi białymi włoskami. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek najmniejszej troski.",
+      "range": "Gatunek ma szeroki zasięg w Europie i Azji. Występuje w większości dużych obszarów górskich Europy, w tym w Hiszpanii, południowej Francji, Szwajcarii, Austrii, południowych Niemczech, Włoszech, na Bałkanach i w Grecji, a także w południowej Norwegii, Szwecji, Finlandii i Polsce. Jego zasięg ciągnie się przez Iran na wschód po Tienszan, Syberię i Mongolię. W Europie Środkowej żyje na wysokości od 1 000 do 2 400 m nad poziomem morza, natomiast w Skandynawii i Rosji, gdzie jest wiele populacji nizinnych, lata na znacznie mniejszych wysokościach. Zniknął z Czech, Łotwy i Litwy.",
+      "story": "Niepylak apollo żyje w obszarach górskich na stromych, słonecznych zboczach z rzadką roślinnością, a motyle odwiedzają osty i inne kwitnące rośliny. Samica składa jaja pojedynczo lub w małych grupach na roślinie żywicielskiej, rozchodniku, lub w jej pobliżu. Maleńka gąsienica zimuje wewnątrz osłonki jaja lub jako świeżo wykluta larwa w jej pobliżu, a wiosną zaczyna żerować na pąkach rośliny żywicielskiej. Przed przepoczwarczeniem gąsienica znajduje bezpieczne miejsce wśród kamieni i przędzie luźny kokon. Gatunek ma jedno pokolenie w roku. Jest reliktem glacjalnym, a jego populacje są często izolowane, rozdzielone i lokalne.",
+      "when": "Oceniony 25 marca 2020 roku i opublikowany w 2021 roku jako gatunek najmniejszej troski na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, z tendencją spadkową liczebności. W całym światowym zasięgu spadek szacuje się na nie więcej niż 15% w ciągu dziesięciu lat, ale w europejskiej części zasięgu gatunek zmniejszył liczebność nawet o 30%. W Polsce wyginął, ale później został ponownie wprowadzony ze Słowacji.",
+      "humanRole": "Do zagrożeń należą zmiana klimatu, niszczenie siedlisk, porzucanie tradycyjnego wypasu zwierząt gospodarskich, przez co siedliska zarastają i przekształcają się w las, oraz kolekcjonerstwo. Gąsienice potrzebują otwartych miejsc, gdzie rosną ich rośliny żywicielskie i gdzie mogą się wygrzewać wczesną wiosną, dlatego zarastanie siedlisk po zaprzestaniu użytkowania gruntów jest jednym z głównych problemów w wielu częściach zasięgu. Populacje nizinne cierpią z powodu fragmentacji i izolacji, natomiast duże i silne populacje utrzymują się w wysokich partiach Alp i innych wysokich łańcuchów górskich. Gatunek jest wymieniony w drugim załączniku Konwencji o międzynarodowym handlu dzikimi zwierzętami i roślinami gatunków zagrożonych wyginięciem.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Parnassius apollo, Czerwona lista gatunków zagrożonych (2021)",
+          "url": "https://www.iucnredlist.org/species/16249/122600528"
+        },
+        {
+          "label": "Darwiński Państwowy Biosferyczny Rezerwat Przyrody, czerwona księga, bezkręgowce: niepylak apollo",
+          "url": "https://www.darvinskiy.ru/apollo.php"
+        },
+        {
+          "label": "Ministerstwo Zasobów Naturalnych i Środowiska Rosji, rozporządzenie nr 162 z 24 marca 2020 r.: wykaz gatunków zwierząt wpisanych do Czerwonej księgi Federacji Rosyjskiej (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Dziennik Ustaw 2016 poz. 2183: Rozporządzenie Ministra Środowiska z dnia 16 grudnia 2016 r. w sprawie ochrony gatunkowej zwierząt",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183"
+        },
+        {
+          "label": "Komisja Europejska, rozporządzenie wykonawcze (UE) 2019/2117: załącznik CITES z nazwami gatunków w językach urzędowych",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "Niepylak apollo siedzący na kwiecie w Parku Natury Doliny Altmühl w Niemczech.",
+        "credit": "Zdjęcie: Michael Schroeren, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

@@ -420,6 +420,45 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 3.0",
         "filePageLabel": "File page"
       }
+    },
+    "pallass-cat": {
+      "commonName": "Pallas’s cat",
+      "nameSource": "https://www.iucnredlist.org/species/15640/180145377",
+      "hook": "A small, stocky wild cat of the mountain steppes of Central Asia, with dense fluffy fur and a flattened face, that hides among rocks instead of running.",
+      "imageAlt": "A Pallas’s cat with thick grey and buff fur, a flat face, low set rounded ears and yellow eyes sitting among grey rocks and dry grass",
+      "what": "Pallas’s cat (Otocolobus manul) is a small wild cat about the size of a domestic cat, but it looks heavier because of its long, fluffy fur. It has a stocky build, short legs, a thick furry tail, a flattened face and low set, rounded ears. Its coat is light grey with pale yellow to reddish patches, and white tipped guard hairs give it a frosted look. Its body is 50 to 62 cm long, its tail 23 to 31 cm, and it usually weighs 2.5 to 5 kg. The International Union for Conservation of Nature lists the species as Least Concern.",
+      "range": "The species lives mainly in the montane grassland and shrubland steppe of Central Asia, and reaches as far west as western Iran. Its core populations are believed to be in Mongolia and China, and it also occurs in Russia, Kazakhstan, Kyrgyzstan and parts of the Himalayan region. It lives in landscapes with an extreme continental climate, with little rainfall and a wide range of temperatures, and is rarely found where snow lies deeper than 10 cm for long periods.",
+      "story": "Pallas’s cat is a habitat specialist that chooses places with hiding cover such as ravines, rocky areas and broken vegetation, which let it move without being seen by predators. It shelters in rock crevices and in burrows dug by marmots, and depends on these shelters, especially for raising young. When threatened, it often crouches among rocks or grass instead of running away. In Kazakhstan, litters of 2 to 8 kittens are born, usually 3 to 5, in April and May.",
+      "when": "Assessed on 6 November 2019 and published in 2020 as Least Concern on the Global Red List of the International Union for Conservation of Nature, with a decreasing population trend and an estimated 58,000 mature individuals. Earlier assessments in 2016, 2015, 2008 and 2002 had listed it as Near Threatened.",
+      "humanRole": "The most serious threat across its range is habitat degradation and fragmentation caused by growing livestock numbers, conversion of steppe to farmland, infrastructure and mining. Herding and feral dogs, accidental capture in traps and snares set for other animals, and hunting are the main recorded causes of death caused by people. The cat also depends on burrows of other species, such as the Siberian marmot, which has declined in parts of Russia and Mongolia, and prey control programmes can reduce its food and poison it.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Otocolobus manul, The IUCN Red List of Threatened Species (2020)",
+          "url": "https://www.iucnredlist.org/species/15640/180145377"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Felis manul (Pallas’ cat)",
+          "url": "https://animaldiversity.org/accounts/Felis_manul/"
+        },
+        {
+          "label": "Red Data Book of the Republic of Kazakhstan, 5th edition (2026): Pallas’s cat",
+          "url": "https://kazredbook.kz/ru/species/otocolobus-manul/"
+        },
+        {
+          "label": "Pallas’s Cat International Conservation Alliance: Manul stepowy, information leaflet in Polish (PDF)",
+          "url": "https://pallascats.org/wp-content/uploads/2021/06/201705_Pallass-Cat_11-LEAFLET_PL_LowRes.pdf"
+        },
+        {
+          "label": "Tēzaurs, Latvian dictionary: manuls (Otocolobus manul)",
+          "url": "https://tezaurs.lv/manuls"
+        }
+      ],
+      "image": {
+        "caption": "A Pallas’s cat sitting among rocks.",
+        "credit": "Photo: Henry Söderlund, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution 2.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

@@ -457,6 +457,45 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
         "filePageLabel": "File page"
       }
+    },
+    "apollo": {
+      "commonName": "Apollo",
+      "nameSource": "https://www.iucnredlist.org/species/16249/122600528",
+      "hook": "A large white mountain butterfly with black spots and red eyespots on its hindwings, living in scattered populations on sunny slopes.",
+      "imageAlt": "A white Apollo butterfly with black spots on its forewings and red eyespots ringed with black on its hindwings, resting on a pale flower",
+      "what": "The Apollo (Parnassius apollo) is a large butterfly with a wingspan of 70 to 90 mm. Its wings are white and relatively thinly scaled. The forewings carry black spots and a translucent band along the outer edge, and the hindwings have two red spots, often with white centres, outlined in black. Its body is black and covered with long white hairs. The International Union for Conservation of Nature lists the species as Least Concern.",
+      "range": "The species has a wide range across Europe and Asia. It occurs in most of the large mountain areas of Europe, including Spain, southern France, Switzerland, Austria, southern Germany, Italy, the Balkans and Greece, as well as southern Norway, Sweden, Finland and Poland. Its range extends through Iran east to the Tian Shan, Siberia and Mongolia. In Central Europe it lives at 1,000 to 2,400 m above sea level, while in Scandinavia and Russia, where there are many lowland populations, it flies at much lower altitudes. It has disappeared from Czechia, Latvia and Lithuania.",
+      "story": "The Apollo lives in mountainous areas on steep, sunny slopes with sparse vegetation, and the butterflies visit thistles and other flowering plants. The female lays her eggs singly or in small groups on or near the food plant, stonecrop. The tiny caterpillar spends the winter inside the eggshell or as a newly hatched larva nearby, and in spring it starts feeding on the buds of the food plant. When it is ready to pupate, the caterpillar finds a safe place among stones and spins a flimsy cocoon. The species has one generation a year. It is a glacial relict, and its populations are often isolated, separated and local.",
+      "when": "Assessed on 25 March 2020 and published in 2021 as Least Concern on the Global Red List of the International Union for Conservation of Nature, with a decreasing population trend. Across its global range the decline is estimated at no more than 15% over ten years, but the species has declined by up to 30% across the European part of its distribution. It had gone extinct in Poland but was later reintroduced from Slovakia.",
+      "humanRole": "The threats include climate change, habitat destruction, the abandonment of traditional livestock grazing, which lets habitats become overgrown and turn into forest, and collecting. Caterpillars need open areas where their food plants grow and where they can bask in early spring, so the overgrowing of habitats after land is abandoned is one of the main problems in many parts of its range. Lowland populations suffer from fragmentation and isolation, while large and strong populations remain in the high parts of the Alps and other high mountain ranges. The species is listed in the second appendix of the Convention on International Trade in Endangered Species of Wild Fauna and Flora.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Parnassius apollo, The IUCN Red List of Threatened Species (2021)",
+          "url": "https://www.iucnredlist.org/species/16249/122600528"
+        },
+        {
+          "label": "Darwin State Nature Biosphere Reserve, Red Data Book, invertebrates: Apollo (Обыкновенный аполлон / Parnassius apollo)",
+          "url": "https://www.darvinskiy.ru/apollo.php"
+        },
+        {
+          "label": "Ministry of Natural Resources and Environment of Russia, Order No. 162 of 24 March 2020: List of wildlife species listed in the Red Data Book of the Russian Federation (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Polish Journal of Laws 2016, item 2183: Regulation of the Minister of the Environment of 16 December 2016 on the protection of animal species",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183"
+        },
+        {
+          "label": "European Commission, Commission Implementing Regulation (EU) 2019/2117: CITES annex with species names in the official languages",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "An Apollo butterfly resting on a flower in the Altmühl Valley Nature Park, Germany.",
+        "credit": "Photo: Michael Schroeren, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

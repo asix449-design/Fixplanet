@@ -1376,5 +1376,47 @@
     "artist": "Philsacor / Wikimedia Commons",
     "license": "CC0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siamese_crocodile_in_the_wild,_Bueng_Boraphet_Non-hunting_Area.jpg"
+  },
+  {
+    "file": "greater-flamingo.webp",
+    "slug": "greater-flamingo",
+    "artist": "Diego Delso / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flamenco_com%C3%BAn_(Phoenicopterus_roseus),_parque_nacional_de_Amboseli,_Kenia,_2024-05-22,_DD_20.jpg"
+  },
+  {
+    "file": "pallass-cat.webp",
+    "slug": "pallass-cat",
+    "artist": "Henry Söderlund / Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manul_by_Henry_S%C3%B6derlund.jpg"
+  },
+  {
+    "file": "apollo.webp",
+    "slug": "apollo",
+    "artist": "Michael Schroeren / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Altm%C3%BChltal_Apollofalter.jpg"
+  },
+  {
+    "file": "chinese-alligator.webp",
+    "slug": "chinese-alligator",
+    "artist": "Mint0ri / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinese_alligator_in_habitat_at_National_Zoo.jpg"
+  },
+  {
+    "file": "eurasian-lynx.webp",
+    "slug": "eurasian-lynx",
+    "artist": "Rafał Wyszyński / Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lynx_lynx_lynx_in_Puszcza_Bia%C5%82a,_Poland.jpg"
+  },
+  {
+    "file": "paradise-parrot.webp",
+    "slug": "paradise-parrot",
+    "artist": "C.H.H. Jerrard / Wikimedia Commons",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paradise_parrot_at_Wondai,_Queensland,_ca._1920.jpg"
   }
 ]

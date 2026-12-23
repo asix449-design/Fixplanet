@@ -189,6 +189,171 @@
       "primaryShelfOverride": {
         "reason": "IUCN lists Spix's macaw as Extinct in the Wild; taken off Extinct by the site owner's decision of 14 December 2026 and kept on Birds, because Under threat takes only CR and EN"
       }
+    },
+    {
+      "slug": "greater-flamingo",
+      "scientificName": "Phoenicopterus roseus",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "birds",
+      "tags": [],
+      "group": "bird",
+      "taxon": {
+        "class": "Aves",
+        "order": "Phoenicopteriformes",
+        "family": "Phoenicopteridae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-23",
+        "assessmentUrl": "https://www.iucnredlist.org/species/22697360/155527405",
+        "iucnTaxonId": "22697360"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "freshwater",
+          "marine",
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AF",
+            "EU",
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 1.15,
+          "unit": "m",
+          "mean": 1.15,
+          "range": [
+            0.8,
+            1.5
+          ],
+          "confidence": "range_midpoint",
+          "basis": "total length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-flamingo-len",
+              "url": "https://animaldiversity.org/accounts/Phoenicopterus_roseus/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Phoenicopterus roseus (greater flamingo)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                80,
+                150
+              ],
+              "quote": "Range length 80 to 150 cm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-23"
+        },
+        "wingspan": {
+          "value": 1.55,
+          "unit": "m",
+          "mean": 1.55,
+          "range": [
+            1.4,
+            1.7
+          ],
+          "confidence": "range_midpoint",
+          "basis": "wingspan",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-flamingo-ws",
+              "url": "https://animaldiversity.org/accounts/Phoenicopterus_roseus/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Phoenicopterus roseus (greater flamingo)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                140,
+                170
+              ],
+              "quote": "Range wingspan 140 to 170 cm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-23"
+        },
+        "mass": {
+          "value": 2.45,
+          "unit": "kg",
+          "mean": 2.45,
+          "range": [
+            1.9,
+            3
+          ],
+          "confidence": "range_midpoint",
+          "basis": "adult body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-flamingo-mass",
+              "url": "https://animaldiversity.org/accounts/Phoenicopterus_roseus/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Phoenicopterus roseus (greater flamingo)",
+              "use": "counted",
+              "unit": "kg",
+              "range": [
+                1.9,
+                3
+              ],
+              "quote": "Range mass 1.9 to 3 kg"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-23"
+        }
+      },
+      "image": {
+        "file": "greater-flamingo.webp",
+        "kind": "photo",
+        "credit": "Diego Delso / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flamenco_com%C3%BAn_(Phoenicopterus_roseus),_parque_nacional_de_Amboseli,_Kenia,_2024-05-22,_DD_20.jpg",
+        "width": 1050,
+        "height": 700,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Phoenicopterus roseus, The IUCN Red List of Threatened Species (2019)",
+          "url": "https://www.iucnredlist.org/species/22697360/155527405"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Phoenicopterus roseus (greater flamingo)",
+          "url": "https://animaldiversity.org/accounts/Phoenicopterus_roseus/"
+        },
+        {
+          "label": "Ministry of Natural Resources and Environment of Russia, Order No. 162 of 24 March 2020: List of wildlife species listed in the Red Data Book of the Russian Federation (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Polish Avifaunistic Commission, List of birds recorded in Poland (Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce)",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Latvian Ornithological Society, journal Putni dabā 84 (2019/1): On the status of the greater flamingo in Latvia (Par sārtā flaminga statusu Latvijā)",
+          "url": "https://putnidaba.lob.lv/par-sarta-flaminga-statusu-latvija/"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-batch-2026-12-23",
+        "added": "2026-12-23",
+        "suppliedBy": []
+      }
     }
   ]
 }
