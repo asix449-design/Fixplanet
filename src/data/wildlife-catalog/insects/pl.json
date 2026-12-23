@@ -422,6 +422,41 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa 2.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "schneider-bark-beetle": {
+      "commonName": "Ponurek Schneidera",
+      "nameSource": "https://www.iop.krakow.pl/pckz/opis7f6f.html?id=59&je=pl",
+      "hook": "Smukły, ciemny chrząszcz żyjący pod korą zamierających i martwych sosen, którego larwy przez dwa lata żywią się grzybem rozwijającym się pod korą.",
+      "imageAlt": "Smukły ciemnobrązowy chrząszcz o wąskim, wydłużonym ciele, punktowanych pokrywach i długich czułkach na jasnozielonym poroście",
+      "what": "Ponurek Schneidera to niewielki chrząszcz o długości od 1 do 1,4 cm, o wąskim, wydłużonym i błyszczącym ciele barwy ciemnobrązowej, czerwonobrązowej lub czarnobrązowej. Jest gatunkiem obligatoryjnie związanym z martwym drewnem przez całe życie. W Europie Międzynarodowa Unia Ochrony Przyrody zalicza go do gatunków bliskich zagrożenia, a na poziomie Unii Europejskiej do gatunków narażonych.",
+      "range": "Gatunek jest szeroko rozprzestrzeniony w Europie Środkowej, Północnej i Wschodniej, łącznie z europejską częścią Rosji, a poza Europą znany jest z Syberii, rosyjskiego Dalekiego Wschodu, Japonii, północnych Chin i północno-wschodniej Mongolii. Zniknął z Niemiec, Słowacji i Czech oraz z całej kontynentalnej części Szwecji. Na Łotwie znanych jest ponad 100 stanowisk w całym kraju, głównie na obszarach z dużymi kompleksami borów sosnowych.",
+      "story": "Chrząszcz preferuje stojące martwe drzewa z wilgotną korą zasiedloną przez grzyb, którym żywią się larwy. W Europie jego głównym drzewem żywicielskim jest sosna zwyczajna, a następnie dąb. Rozwój trwa dwa lata, zimują zarówno larwy, jak i dorosłe chrząszcze, a dorosłe osobniki są aktywne od lipca do sierpnia. Prawdopodobieństwo zasiedlenia drzewa rośnie wraz z jego grubością i wiekiem lasu, ponieważ larwy potrzebują kory o grubości co najmniej 5 mm.",
+      "when": "Oceniony 1 października 2022 roku i opublikowany w 2025 roku jako gatunek bliski zagrożenia na europejskiej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, z tendencją spadkową liczebności, a dla Unii Europejskiej jako narażony. Na Łotwie obszar występowania stale się kurczy, choć w gospodarczych i sadzonych borach sosnowych gatunek nie jest rzadki.",
+      "humanRole": "Główne zagrożenia to intensywna wycinka, utrata starych martwych drzew oraz zmiany zwiększające zacienienie martwego drewna. Na Łotwie stojące martwe sosny często usuwa się także poza pozyskaniem drewna. Gatunek jest wymieniony w załączniku II dyrektywy siedliskowej Unii Europejskiej i podlega szczególnej ochronie na Łotwie na mocy rozporządzenia Gabinetu Ministrów nr 396. Zachowanie starych, nasłonecznionych drzewostanów sosnowych ze stojącymi martwymi drzewami ma kluczowe znaczenie dla jego przetrwania.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: ponurek Schneidera, Czerwona lista gatunków zagrożonych (ocena europejska, 2025)",
+          "url": "https://www.iucnredlist.org/species/157557/213007074"
+        },
+        {
+          "label": "Czerwona księga Litwy: Šneiderio kirmvabalis, Boros schneideri (2021)",
+          "url": "https://www.raudonojiknyga.lt/gyvunai/vabzdziai/209-sneiderio-kirmvabalis-boros-schneideri"
+        },
+        {
+          "label": "Gabinet Ministrów Łotwy, rozporządzenie nr 396: wykaz gatunków szczególnie chronionych",
+          "url": "https://likumi.lv/ta/id/12821"
+        },
+        {
+          "label": "Instytut Ochrony Przyrody Polskiej Akademii Nauk: Polska Czerwona Księga Zwierząt, ponurek Schneidera",
+          "url": "https://www.iop.krakow.pl/pckz/opis7f6f.html?id=59&je=pl"
+        }
+      ],
+      "image": {
+        "caption": "Ponurek Schneidera na poroście, sfotografowany w okręgu Ogre na Łotwie, gdzie gatunek żyje pod korą sosen.",
+        "credit": "Zdjęcie: AfroBrazilian, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

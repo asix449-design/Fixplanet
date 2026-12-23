@@ -531,6 +531,31 @@ const en: Record<OceanAtlasSlug, OceanAtlasCopy> = {
           }
       ]
   },
+  "ocean-eddies": {
+    "title": "Ocean eddies",
+    "meta": "NASA Scientific Visualization Studio and NOAA",
+    "blurb": "Ocean eddies are circular currents of water that break away from larger flows. They stir heat, salt and nutrients across the sea, and more than half of the kinetic energy of ocean circulation is held in the mesoscale eddy field.",
+    "what": "An eddy is a circular current of water. The general flow of the ocean sometimes pinches off sections of a current and creates these swirling circles. Mesoscale eddies are often called the weather of the ocean: their typical horizontal scale is less than 100 km and their typical lifetime is on the order of a month. Alongside coherent vortices, the mesoscale field includes a rich variety of filaments, squirts and spirals.",
+    "why": "The swirling motion of eddies brings nutrients that are normally found in colder, deeper waters up to the surface, where plankton blooms may follow, which links this card to Phytoplankton and ocean colour and Coastal upwelling. Eddies also carry water with its temperature and salt content over long distances, and in the Southern Ocean they account for the majority of oceanic poleward heat transport across the Antarctic Circumpolar Current, connecting this card with Ocean currents and overturning, Ocean heat content and Sea surface salinity.",
+    "howToRead": "The map is one frame from the flat map visualisation SOS, Sea Surface Height Anomaly, published by the Scientific Visualization Studio of the National Aeronautics and Space Administration on 16 May 2025. It is based on sea surface height measured by satellite altimeters operated by NASA and its partners. Dark blue shows where the sea surface is lower than average, and red shows where it is higher than average. The many small round patches of blue and red scattered across the oceans are the surface signature of eddies, most clearly along strong currents such as the Gulf Stream in the North Atlantic and the Kuroshio east of Japan.",
+    "limits": "Sea surface height shows the imprint that eddies leave on the surface, not the flow of water at depth. One frame captures a single moment, so individual eddies move, grow and fade from week to week. The colour scale of the original visualisation runs from 0.3 m below to 0.3 m above the average height. Grey areas are land and sea ice.",
+    "caption": "Global map of sea surface height anomaly from satellite altimetry; small round patches of red and blue mark eddies where the sea surface stands higher or lower than average.",
+    "credit": "Visualisation: NASA Scientific Visualization Studio (SVS 5504, SOS, Sea Surface Height Anomaly), Public domain",
+    "sources": [
+      {
+        "label": "NASA Scientific Visualization Studio (2025): SOS, Sea Surface Height Anomaly (SVS 5504)",
+        "url": "https://svs.gsfc.nasa.gov/5504/"
+      },
+      {
+        "label": "NOAA National Ocean Service: What is an eddy?",
+        "url": "https://oceanservice.noaa.gov/facts/eddy.html"
+      },
+      {
+        "label": "NOAA Geophysical Fluid Dynamics Laboratory: Ocean Mesoscale Eddies",
+        "url": "https://www.gfdl.noaa.gov/ocean-mesoscale-eddies/"
+      }
+    ]
+  },
   ...oceanBlueCopy.en,
 };
 
@@ -928,7 +953,7 @@ const ru: Record<OceanAtlasSlug, OceanAtlasCopy> = {
     "what": "Впервые объяснённые Исааком Ньютоном в 1687 году как результат гравитационного притяжения Луны и Солнца, океанские приливы ведут себя не как два простых вздутия, а как глобальная система вращающихся и захваченных берегами волн. Континенты перенаправляют эти волны в бассейновые вихревые структуры со спокойными узлами в открытом океане и усиленным размахом на шельфах и в воронкообразных заливах. Самые высокие приливы на Земле наблюдаются в канадском заливе Фанди у мыса Бёрнткоут-Хед, где перепад уровня превышает 15 м, а в заливе Кука у Анкориджа на Аляске средний размах составляет около 9 м.",
     "why": "Приливы перемешивают прибрежные экосистемы, порождают сильные течения на шельфе и поставляют важную долю энергии, необходимой для перемешивания глубинных вод. Спутниковая альтиметрия миссии Топекс/Посейдон, запущенной в 1992 году, показала, что около 1 тераватта, то есть от 25% до 30% всей диссипации приливной энергии, приходится на глубокий океан над срединно-океаническими хребтами и подводными горами, что напрямую связывает эту карточку с карточками Рельеф морского дна и Океанские течения и циркуляция. Приливное вертикальное перемешивание также поднимает питательные вещества к освещённому поверхностному слою и усиливает прибрежные наводнения, связывая тему с карточками Фитопланктон и цвет океана, Коралловые рифы и Уровень моря.",
     "howToRead": "Карта представляет собой глобальный кадр модели баротропных приливов Мирового океана, подготовленной Студией научной визуализации Национального управления по аэронавтике и исследованию космического пространства Соединённых Штатов. Приподнятые светло-голубые поверхности показывают гребни приливных волн в открытых бассейнах, а яркие высокие кромки у побережий Северо-Западной Европы, Патагонии и Восточной Азии отмечают участки, где мелководные шельфы и заливы усиливают высоту прилива. Более тёмные и ровные участки соответствуют малым амплитудам вокруг узлов вращения.",
-    "limits": "Хотя астрономическое воздействие Луны и Солнца поддаётся очень точному прогнозу, реальный уровень воды у берега зависит также от глубины дна, очертаний береговой линии, ветрового нагона и штормовых циклонов. Современные глобальные атласы приливов, такие как модель 2014 года, объединяют десятилетия спутниковой альтиметрии и данных береговых мареографов, однако мелководные эстуарии, шельфовые ледники Антарктиды и внутренние приливы над расчленённым абиссальным дном остаются сложной областью измерений.",
+    "limits": "Хотя астрономическое воздействие Луны и Солнца поддаётся очень точному прогнозу, реальный уровень воды у берега зависит также от глубины дна, очертаний береговой линии, ветрового нагона и штормовых циклонов. Современные глобальные атласы приливов, такие как модель 2014 года, объединяют десятилетия спутниковой альтиметрии и данных береговых мареографов, однако мелководные эстуарии, полярные шельфовые ледники и внутренние приливы над расчленённым абиссальным дном остаются сложной областью измерений.",
     "caption": "Глобальная модель баротропных океанских приливов Центра космических полётов имени Годдарда; светлые приподнятые полосы отмечают высокие амплитуды на шельфах и вращающиеся гребни волн в открытом океане.",
     "credit": "Визуализация: Студия научной визуализации Национального управления по аэронавтике и исследованию космического пространства США (SVS 4821), Общественное достояние",
     "sources": [
@@ -998,6 +1023,31 @@ const ru: Record<OceanAtlasSlug, OceanAtlasCopy> = {
               "url": "https://science.nasa.gov/earth/earth-observatory/bright-waters-off-peru-4268/"
           }
       ]
+  },
+  "ocean-eddies": {
+    "title": "Океанские вихри",
+    "meta": "Спутниковая альтиметрия и океанография",
+    "blurb": "Океанские вихри представляют собой круговые течения воды, отделяющиеся от более крупных потоков. Они перемешивают тепло, соль и питательные вещества в море, и более половины кинетической энергии океанической циркуляции сосредоточено в поле мезомасштабных вихрей.",
+    "what": "Вихрь представляет собой круговое течение воды. Общий поток океана иногда отсекает участки течения и образует такие вращающиеся круги. Мезомасштабные вихри часто называют погодой океана: их типичный горизонтальный размер составляет менее 100 км, а время жизни порядка месяца. Помимо обособленных вихрей, мезомасштабное поле включает множество нитей, струй и спиралей.",
+    "why": "Вращательное движение вихрей поднимает к поверхности питательные вещества, которые обычно находятся в более холодных глубинных водах, после чего может начаться цветение планктона, что связывает эту карточку с разделами «Фитопланктон и цвет океана» и «Прибрежный апвеллинг». Вихри также переносят воду с её температурой и содержанием солей на большие расстояния, а в Южном океане на них приходится большая часть океанического переноса тепла к полюсу через Антарктическое циркумполярное течение, что связывает эту карточку с разделами «Океанические течения и меридиональная циркуляция», «Запас тепла океана» и «Солёность поверхности океана».",
+    "howToRead": "На карте показан один кадр плоской визуализации аномалий высоты поверхности моря, опубликованной Студией научной визуализации Национального управления по аэронавтике и исследованию космического пространства США 16 мая 2025 года. Она основана на измерениях высоты поверхности моря спутниковыми альтиметрами этого управления и его партнёров. Тёмно-синий цвет показывает, где поверхность моря ниже среднего уровня, а красный показывает, где она выше среднего. Многочисленные небольшие круглые пятна синего и красного цвета, рассеянные по океанам, представляют собой поверхностный след вихрей, наиболее отчётливый вдоль сильных течений, таких как Гольфстрим в Северной Атлантике и Куросио к востоку от Японии.",
+    "limits": "Высота поверхности моря показывает след, который вихри оставляют на поверхности, а не движение воды на глубине. Один кадр запечатлевает один момент, поэтому отдельные вихри перемещаются, растут и исчезают от недели к неделе. Цветовая шкала исходной визуализации охватывает значения от 0,3 м ниже до 0,3 м выше средней высоты. Серым цветом показаны суша и морской лёд.",
+    "caption": "Глобальная карта аномалий высоты поверхности моря по данным спутниковой альтиметрии; небольшие круглые красные и синие пятна отмечают вихри, где поверхность моря выше или ниже среднего уровня.",
+    "credit": "Визуализация: Студия научной визуализации Национального управления по аэронавтике и исследованию космического пространства США (SVS 5504), Общественное достояние",
+    "sources": [
+      {
+        "label": "Студия научной визуализации Национального управления по аэронавтике и исследованию космического пространства США (2025): аномалии высоты поверхности моря (SVS 5504)",
+        "url": "https://svs.gsfc.nasa.gov/5504/"
+      },
+      {
+        "label": "Национальная океаническая служба США: что такое вихрь",
+        "url": "https://oceanservice.noaa.gov/facts/eddy.html"
+      },
+      {
+        "label": "Лаборатория геофизической гидродинамики Национального управления океанических и атмосферных исследований США: мезомасштабные вихри океана",
+        "url": "https://www.gfdl.noaa.gov/ocean-mesoscale-eddies/"
+      }
+    ]
   },
   ...oceanBlueCopy.ru,
 };
@@ -1466,6 +1516,31 @@ const pl: Record<OceanAtlasSlug, OceanAtlasCopy> = {
           }
       ]
   },
+  "ocean-eddies": {
+    "title": "Wiry oceaniczne",
+    "meta": "Altimetria satelitarna i oceanografia",
+    "blurb": "Wiry oceaniczne to koliste prądy wody, które odrywają się od większych przepływów. Mieszają one ciepło, sól i składniki odżywcze w morzu, a ponad połowa energii kinetycznej cyrkulacji oceanicznej przypada na pole wirów mezoskalowych.",
+    "what": "Wir to kolisty prąd wody. Ogólny przepływ oceanu czasem odcina fragmenty prądu i tworzy takie wirujące kręgi. Wiry mezoskalowe często nazywa się pogodą oceanu: ich typowa skala pozioma wynosi mniej niż 100 km, a czas życia jest rzędu miesiąca. Oprócz zwartych wirów pole mezoskalowe obejmuje liczne włókna, strugi i spirale.",
+    "why": "Wirowy ruch wody wynosi ku powierzchni składniki odżywcze, które zwykle znajdują się w chłodniejszych wodach głębinowych, po czym mogą pojawić się zakwity planktonu, co łączy tę kartę z opracowaniami Fitoplankton i barwa oceanu oraz Upwelling przybrzeżny. Wiry przenoszą też na duże odległości wodę wraz z jej temperaturą i zawartością soli, a na Oceanie Południowym odpowiadają za większość oceanicznego transportu ciepła ku biegunowi przez Antarktyczny Prąd Okołobiegunowy, co łączy tę kartę z opracowaniami Prądy oceaniczne i cyrkulacja południkowa, Zawartość ciepła oceanu oraz Zasolenie powierzchni oceanu.",
+    "howToRead": "Mapa przedstawia jedną klatkę płaskiej wizualizacji anomalii wysokości powierzchni morza, opublikowanej przez Studio Wizualizacji Naukowej Narodowej Agencji Aeronautyki i Przestrzeni Kosmicznej Stanów Zjednoczonych 16 maja 2025 roku. Opiera się ona na pomiarach wysokości powierzchni morza wykonanych przez satelitarne wysokościomierze tej agencji i jej partnerów. Ciemnoniebieski kolor pokazuje, gdzie powierzchnia morza jest niższa od średniej, a czerwony pokazuje, gdzie jest wyższa od średniej. Liczne małe, okrągłe plamy niebieskiego i czerwonego koloru rozsiane po oceanach są powierzchniowym śladem wirów, najwyraźniejszym wzdłuż silnych prądów, takich jak Golfsztrom na północnym Atlantyku i Kuro Siwo na wschód od Japonii.",
+    "limits": "Wysokość powierzchni morza pokazuje ślad, jaki wiry zostawiają na powierzchni, a nie ruch wody na głębokości. Jedna klatka utrwala jedną chwilę, więc poszczególne wiry przemieszczają się, rosną i zanikają z tygodnia na tydzień. Skala barw oryginalnej wizualizacji obejmuje wartości od 0,3 m poniżej do 0,3 m powyżej średniej wysokości. Na szaro zaznaczono lądy i lód morski.",
+    "caption": "Globalna mapa anomalii wysokości powierzchni morza z altimetrii satelitarnej; małe okrągłe czerwone i niebieskie plamy oznaczają wiry, w których powierzchnia morza jest wyższa lub niższa od średniej.",
+    "credit": "Wizualizacja: Studio Wizualizacji Naukowej Narodowej Agencji Aeronautyki i Przestrzeni Kosmicznej Stanów Zjednoczonych (SVS 5504), Domena publiczna",
+    "sources": [
+      {
+        "label": "Studio Wizualizacji Naukowej Narodowej Agencji Aeronautyki i Przestrzeni Kosmicznej Stanów Zjednoczonych (2025): anomalie wysokości powierzchni morza (SVS 5504)",
+        "url": "https://svs.gsfc.nasa.gov/5504/"
+      },
+      {
+        "label": "Narodowa Służba Oceaniczna Stanów Zjednoczonych: czym jest wir",
+        "url": "https://oceanservice.noaa.gov/facts/eddy.html"
+      },
+      {
+        "label": "Laboratorium Geofizycznej Dynamiki Płynów Narodowej Agencji Oceanów i Atmosfery Stanów Zjednoczonych: mezoskalowe wiry oceaniczne",
+        "url": "https://www.gfdl.noaa.gov/ocean-mesoscale-eddies/"
+      }
+    ]
+  },
   ...oceanBlueCopy.pl,
 };
 
@@ -1933,6 +2008,31 @@ const lv: Record<OceanAtlasSlug, OceanAtlasCopy> = {
               "url": "https://science.nasa.gov/earth/earth-observatory/bright-waters-off-peru-4268/"
           }
       ]
+  },
+  "ocean-eddies": {
+    "title": "Okeāna virpuļi",
+    "meta": "Satelītu altimetrija un okeanogrāfija",
+    "blurb": "Okeāna virpuļi ir riņķveida ūdens straumes, kas atdalās no lielākām plūsmām. Tie sajauc siltumu, sāli un barības vielas jūrā, un vairāk nekā puse okeāna cirkulācijas kinētiskās enerģijas ir mezomēroga virpuļu laukā.",
+    "what": "Virpulis ir riņķveida ūdens straume. Okeāna vispārējā plūsma reizēm atdala straumes daļas un rada šādus rotējošus lokus. Mezomēroga virpuļus bieži dēvē par okeāna laikapstākļiem: to tipiskais horizontālais izmērs ir mazāks par 100 km, bet dzīves ilgums ir aptuveni viens mēnesis. Līdzās noslēgtiem virpuļiem mezomēroga laukā ir daudz pavedienu, strūklu un spirāļu.",
+    "why": "Virpuļu rotējošā kustība paceļ uz virsmu barības vielas, kas parasti atrodas vēsākos dziļūdeņos, un pēc tam var sākties planktona ziedēšana, kas šo kartīti sasaista ar sadaļām Fitoplanktons un okeāna krāsa un Piekrastes apvelings. Virpuļi arī pārnes ūdeni ar tā temperatūru un sāls saturu lielos attālumos, un Dienvidu okeānā tie nodrošina lielāko daļu okeāna siltuma pārneses pola virzienā pāri Antarktikas cirkumpolārajai straumei, kas šo kartīti sasaista ar sadaļām Okeāna straumes un meridiānā cirkulācija, Okeāna siltuma saturs un Okeāna virsmas sāļums.",
+    "howToRead": "Kartē redzams viens kadrs no plakanās jūras virsmas augstuma anomāliju vizualizācijas, ko 2025. gada 16. maijā publicēja Amerikas Savienoto Valstu Nacionālās aeronautikas un kosmosa pārvaldes Zinātniskās vizualizācijas studija. Tā balstās uz jūras virsmas augstuma mērījumiem, ko veikuši šīs pārvaldes un tās partneru satelītu altimetri. Tumši zilā krāsa rāda, kur jūras virsma ir zemāka par vidējo, bet sarkanā rāda, kur tā ir augstāka par vidējo. Daudzie nelielie apaļie zilie un sarkanie plankumi, kas izkaisīti pa okeāniem, ir virpuļu pēdas virsmā, visskaidrāk redzamas gar spēcīgām straumēm, piemēram, Golfa straumi Ziemeļatlantijā un Kurosio uz austrumiem no Japānas.",
+    "limits": "Jūras virsmas augstums parāda pēdas, ko virpuļi atstāj virsmā, nevis ūdens kustību dziļumā. Viens kadrs fiksē vienu mirkli, tāpēc atsevišķi virpuļi no nedēļas uz nedēļu pārvietojas, aug un izzūd. Sākotnējās vizualizācijas krāsu skala aptver vērtības no 0,3 m zem vidējā augstuma līdz 0,3 m virs tā. Pelēkā krāsā attēlota sauszeme un jūras ledus.",
+    "caption": "Globāla jūras virsmas augstuma anomāliju karte no satelītu altimetrijas; nelieli apaļi sarkani un zili plankumi iezīmē virpuļus, kuros jūras virsma ir augstāka vai zemāka par vidējo.",
+    "credit": "Vizualizācija: Amerikas Savienoto Valstu Nacionālās aeronautikas un kosmosa pārvaldes Zinātniskās vizualizācijas studija (SVS 5504), publiskais domēns",
+    "sources": [
+      {
+        "label": "Amerikas Savienoto Valstu Nacionālās aeronautikas un kosmosa pārvaldes Zinātniskās vizualizācijas studija (2025): jūras virsmas augstuma anomālijas (SVS 5504)",
+        "url": "https://svs.gsfc.nasa.gov/5504/"
+      },
+      {
+        "label": "Amerikas Savienoto Valstu Nacionālais okeāna dienests: kas ir virpulis",
+        "url": "https://oceanservice.noaa.gov/facts/eddy.html"
+      },
+      {
+        "label": "Amerikas Savienoto Valstu Nacionālās okeānu un atmosfēras pārvaldes Ģeofizikālās šķidrumu dinamikas laboratorija: okeāna mezomēroga virpuļi",
+        "url": "https://www.gfdl.noaa.gov/ocean-mesoscale-eddies/"
+      }
+    ]
   },
   ...oceanBlueCopy.lv,
 };

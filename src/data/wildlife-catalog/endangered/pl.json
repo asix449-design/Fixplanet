@@ -1202,7 +1202,7 @@
     },
     "dhole": {
       "commonName": "Cyjon rudy",
-      "nameSource": "https://encyklopedia.pwn.pl/haslo/cyjon;3888632.html",
+      "nameSource": "https://www.gbif.org/species/2434317",
       "hook": "Azjatycki dziki pies polujący stadnie i porozumiewający się gwizdami, którego liczebność spadła poniżej 2215 dorosłych osobników w rozdrobnionych ostojach leśnych i górskich.",
       "imageAlt": "Rudy cyjon z zaokrąglonymi uszami i puszystym ogonem o czarnym końcu stojący w wysokiej zielonej trawie na leśnej polanie",
       "what": "Cyjon rudy jest smukłym, rudo ubarwionym psowatym o zaokrąglonych uszach i puszystym ogonie z czarnym zakończeniem. Samice ważą od 10 do 13 kg przy długości ciała około 74 cm, natomiast samce ważą od 15 do 17 kg i mierzą od 88 do 105 cm. Jego uzębienie jest wyjątkowe wśród psowatych, ponieważ po każdej stronie żuchwy ma o jeden ząb trzonowy mniej. Międzynarodowa Unia Ochrony Przyrody zalicza gatunek do zagrożonych.",
@@ -1228,6 +1228,37 @@
         "caption": "Dziki cyjon rudy na zielonej leśnej polanie; widoczna ruda sierść, zaokrąglone uszy i ciemny puszysty ogon.",
         "credit": "Zdjęcie: Davidvraju, za pośrednictwem Wikimedia Commons, licencja",
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "siamese-crocodile": {
+      "commonName": "Krokodyl syjamski",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Średniej wielkości słodkowodny krokodyl Azji Południowo-Wschodniej, niegdyś uznawany za niemal wymarłego na wolności, który przetrwał w małych, rozproszonych grupach.",
+      "imageAlt": "Krokodyl syjamski z pręgowanym ogonem i otwartą paszczą odpoczywający na mulistym brzegu zamglonego jeziora z trzcinami",
+      "what": "Krokodyl syjamski to krokodyl średniej wielkości, a większość osobników osiąga całkowitą długość poniżej 3,5 m. Żyje w nizinnych siedliskach słodkowodnych, takich jak wolno płynące rzeki i strumienie, jeziora, bagna i mokradła. Międzynarodowa Unia Ochrony Przyrody zalicza ten gatunek do gatunków krytycznie zagrożonych.",
+      "range": "Historycznie gatunek występował na większej części kontynentalnej Azji Południowo-Wschodniej i w niektórych częściach Indonezji. Dziś dzikie populacje utrzymują się w Kambodży, Indonezji, Laosie i Tajlandii, natomiast w Wietnamie mogły już zniknąć. Większość stanowisk leży na wysokości od 50 do 200 m nad poziomem morza, a jedyna znana populacja poza kontynentalną Azją Południowo-Wschodnią żyje w jeziorze Mesangat we Wschodnim Kalimantanie na Borneo.",
+      "story": "W porze deszczowej krokodyle rozprzestrzeniają się po zalanym terenie, a jeden osobnik śledzony radiowo w Kambodży przebył do 25 km, zanim wrócił na miejsce z pory suchej. Samice budują gniazda w formie kopców na pływających matach roślinnych lub na brzegach jezior i rzek. W znalezionych dzikich gniazdach było od 11 do 26 jaj.",
+      "when": "Oceniony 23 lutego 2012 roku i opublikowany w 2012 roku jako gatunek krytycznie zagrożony na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, z tendencją spadkową liczebności i szacunkową liczbą od 500 do 1 000 dorosłych osobników. W Kambodży może pozostać od 100 do 300 dzikich dorosłych krokodyli, a na większości znanych stanowisk w Kambodży i Laosie żyje tylko jeden osobnik lub kilka osobników.",
+      "humanRole": "Główną przyczyną spadku liczebności były komercyjne polowania na potrzeby handlu skórami w dwudziestym wieku. Nielegalne zbieranie jaj i odławianie krokodyli, utrata siedlisk, zapory na rzekach Kambodży oraz topienie się w sieciach rybackich nadal zagrażają pozostałym grupom. Gatunek jest wymieniony w załączniku I Konwencji o międzynarodowym handlu dzikimi zwierzętami i roślinami gatunków zagrożonych wyginięciem. Ochrona miejsc rozrodu przez patrole strażników i lokalne społeczności ograniczyła kłusownictwo w części Kambodży.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: krokodyl syjamski, Czerwona lista gatunków zagrożonych (2012)",
+          "url": "https://www.iucnredlist.org/species/5671/3048087"
+        },
+        {
+          "label": "Komisja Europejska, rozporządzenie wykonawcze (UE) 2019/2117 w sprawie ochrony gatunków dzikiej fauny i flory",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        },
+        {
+          "label": "GBIF: Crocodylus siamensis, nazwy zwyczajowe",
+          "url": "https://www.gbif.org/species/2441348"
+        }
+      ],
+      "image": {
+        "caption": "Dziki krokodyl syjamski odpoczywający na brzegu Bueng Boraphet, dużego słodkowodnego jeziora w Tajlandii.",
+        "credit": "Zdjęcie: Philsacor, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Zero 1.0",
         "filePageLabel": "Strona pliku"
       }
     }

@@ -422,6 +422,41 @@
         "licenseLabel": "Creative Commons Attribution 2.0",
         "filePageLabel": "File page"
       }
+    },
+    "schneider-bark-beetle": {
+      "commonName": "Schneider’s bark beetle",
+      "nameSource": "https://www.iucnredlist.org/species/157557/213007074",
+      "hook": "A slender dark beetle that lives under the bark of dying and dead pines and whose larvae spend two years feeding on a bark fungus.",
+      "imageAlt": "A slender dark brown beetle with a narrow elongated body, dotted wing cases and long antennae resting on pale green lichen",
+      "what": "Schneider’s bark beetle (Boros schneideri) is a small beetle 1 to 1.4 cm long with a narrow, elongated and glossy body coloured dark brown, reddish brown or blackish brown. It is an obligate saproxylic species, depending on dead wood throughout its life. In Europe the International Union for Conservation of Nature lists it as Near Threatened, and at the level of the European Union as Vulnerable.",
+      "range": "The species is widespread across central, northern and eastern Europe, including European Russia, and beyond Europe it is known from Siberia, the Russian Far East, Japan, northern China and northeastern Mongolia. It has disappeared from Germany, Slovakia and Czechia and from the whole mainland of Sweden. In Latvia more than 100 sites are known across the country, mostly in areas with large pine forests.",
+      "story": "The beetle prefers standing dead trees with moist bark colonised by the fungus Ophiostoma pini, on which the larva feeds. In Europe Scots pine is its main host tree, followed by oak. The life cycle takes two years, larvae and adults hibernate, and adults are active from July to August. A tree is more likely to be inhabited when it is thicker and the forest is older, because the larvae need bark at least 5 mm thick.",
+      "when": "Assessed on 1 October 2022 and published in 2025 as Near Threatened in the European Red List of the International Union for Conservation of Nature, with a decreasing population trend, and as Vulnerable for the European Union. In Latvia the area of occupancy is in continuous decline even though the species is not rare in managed and planted pine forests.",
+      "humanRole": "Intensive logging, the loss of old dead trees and changes that increase shade on dead wood are the main threats. In Latvia standing dead pines are often removed even apart from timber harvesting. The species is listed on Annex II of the European Union Habitats Directive and is specially protected in Latvia under Cabinet of Ministers Regulation No. 396. Keeping old, sunlit pine stands with standing dead trees is central to its survival.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Boros schneideri, The IUCN Red List of Threatened Species (Europe assessment, 2025)",
+          "url": "https://www.iucnredlist.org/species/157557/213007074"
+        },
+        {
+          "label": "Red Data Book of Lithuania: Šneiderio kirmvabalis, Boros schneideri (2021)",
+          "url": "https://www.raudonojiknyga.lt/gyvunai/vabzdziai/209-sneiderio-kirmvabalis-boros-schneideri"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species",
+          "url": "https://likumi.lv/ta/id/12821"
+        },
+        {
+          "label": "Institute of Nature Conservation, Polish Academy of Sciences: Polish Red Data Book of Animals, Boros schneideri",
+          "url": "https://www.iop.krakow.pl/pckz/opis7f6f.html?id=59&je=pl"
+        }
+      ],
+      "image": {
+        "caption": "Schneider’s bark beetle on lichen, photographed in the Ogre district of Latvia, where the species lives under pine bark.",
+        "credit": "Photo: AfroBrazilian, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

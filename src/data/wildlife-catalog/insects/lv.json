@@ -422,6 +422,41 @@
         "licenseLabel": "Creative Commons Atsauce 2.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "schneider-bark-beetle": {
+      "commonName": "Šneidera mizmīlis",
+      "nameSource": "https://likumi.lv/ta/id/12821",
+      "hook": "Slaida, tumša vabole, kas dzīvo zem kalstošu un nokaltušu priežu mizas un kuras kāpuri divus gadus barojas ar sēni, kas aug zem mizas.",
+      "imageAlt": "Slaida tumšbrūna vabole ar šauru, iegarenu ķermeni, punktētiem segspārniem un garām antenām uz gaiši zaļa ķērpja",
+      "what": "Šneidera mizmīlis ir neliela vabole, kuras garums ir no 1 līdz 1,4 cm un kurai ir šauri iegarens, spīdīgs ķermenis tumšbrūnā, sarkanbrūnā vai melnbrūnā krāsā. Tā ir suga, kas visā dzīves laikā ir atkarīga no atmirušas koksnes. Eiropā Starptautiskā dabas un dabas resursu aizsardzības savienība to vērtē kā gandrīz apdraudētu sugu, bet Eiropas Savienības līmenī kā jutīgu sugu.",
+      "range": "Suga ir plaši izplatīta Centrālajā, Ziemeļu un Austrumu Eiropā, tostarp Krievijas Eiropas daļā, bet ārpus Eiropas tā zināma Sibīrijā, Krievijas Tālajos Austrumos, Japānā, Ķīnas ziemeļos un Mongolijas ziemeļaustrumos. Tā ir izzudusi Vācijā, Slovākijā un Čehijā, kā arī visā Zviedrijas kontinentālajā daļā. Latvijā zināmas vairāk nekā 100 atradnes visā valstī, galvenokārt apvidos ar plašiem priežu mežu masīviem.",
+      "story": "Vabole dod priekšroku stāvošiem nokaltušiem kokiem ar mitru mizu, ko apdzīvo sēne, ar kuru barojas kāpuri. Eiropā tās galvenais saimniekkoks ir parastā priede, kam seko ozols. Attīstība ilgst divus gadus, ziemo gan kāpuri, gan pieaugušās vaboles, un pieaugušie īpatņi ir aktīvi no jūlija līdz augustam. Varbūtība, ka koku apdzīvos šī suga, pieaug līdz ar koka resnumu un meža vecumu, jo kāpuriem vajadzīga vismaz 5 mm bieza miza.",
+      "when": "Novērtēts 2022. gada 1. oktobrī un publicēts 2025. gadā kā gandrīz apdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības Eiropas Sarkanajā sarakstā ar sarūkošu populācijas tendenci, bet Eiropas Savienībai kā jutīga suga. Latvijā sugas apdzīvotā platība turpina sarukt, lai gan apsaimniekotos un stādītos priežu mežos suga nav retums.",
+      "humanRole": "Galvenie draudi ir intensīva mežizstrāde, vecu nokaltušu koku zudums un pārmaiņas, kuru dēļ atmirusī koksne nonāk ēnā. Latvijā stāvošas nokaltušas priedes bieži tiek aizvāktas arī neatkarīgi no koksnes ieguves. Suga ir iekļauta Eiropas Savienības Dzīvotņu direktīvas II pielikumā un Latvijā ir īpaši aizsargājama saskaņā ar Ministru kabineta noteikumiem Nr. 396. Vecu, saules apspīdētu priežu audžu ar stāvošiem nokaltušiem kokiem saglabāšana ir būtiska sugas izdzīvošanai.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Šneidera mizmīlis, Apdraudēto sugu Sarkanais saraksts (Eiropas novērtējums, 2025)",
+          "url": "https://www.iucnredlist.org/species/157557/213007074"
+        },
+        {
+          "label": "Lietuvas Sarkanā grāmata: Šneiderio kirmvabalis, Boros schneideri (2021)",
+          "url": "https://www.raudonojiknyga.lt/gyvunai/vabzdziai/209-sneiderio-kirmvabalis-boros-schneideri"
+        },
+        {
+          "label": "Latvijas Republikas Ministru kabineta noteikumi Nr. 396: īpaši aizsargājamo sugu saraksts",
+          "url": "https://likumi.lv/ta/id/12821"
+        },
+        {
+          "label": "Polijas Zinātņu akadēmijas Dabas aizsardzības institūts: Polijas dzīvnieku Sarkanā grāmata, Šneidera mizmīlis",
+          "url": "https://www.iop.krakow.pl/pckz/opis7f6f.html?id=59&je=pl"
+        }
+      ],
+      "image": {
+        "caption": "Šneidera mizmīlis uz ķērpja, fotografēts Ogres novadā Latvijā, kur šī suga dzīvo zem priežu mizas.",
+        "credit": "Foto: AfroBrazilian, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

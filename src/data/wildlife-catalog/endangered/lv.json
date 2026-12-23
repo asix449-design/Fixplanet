@@ -1227,6 +1227,37 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "siamese-crocodile": {
+      "commonName": "Siāmas krokodils",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Vidēja lieluma Dienvidaustrumāzijas saldūdens krokodils, ko kādreiz uzskatīja par savvaļā gandrīz izzudušu un kas tagad saglabājies nelielās, izkaisītās grupās.",
+      "imageAlt": "Siāmas krokodils ar svītrainu asti un atvērtu muti atpūšas uz dūņaina krasta pie miglaina ezera ar niedrēm",
+      "what": "Siāmas krokodils ir vidēja lieluma krokodils, un vairums īpatņu sasniedz kopējo garumu, kas mazāks par 3,5 m. Tas dzīvo zemieņu saldūdens dzīvotnēs, piemēram, lēnās upēs un strautos, ezeros, purvos un muklājos. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā kritiski apdraudētu.",
+      "range": "Vēsturiski suga bija sastopama lielākajā daļā kontinentālās Dienvidaustrumāzijas un dažviet Indonēzijā. Mūsdienās savvaļas populācijas saglabājušās Kambodžā, Indonēzijā, Laosā un Taizemē, bet Vjetnamā tās, iespējams, jau ir izzudušas. Vairums atradņu atrodas no 50 līdz 200 m virs jūras līmeņa, un vienīgā zināmā populācija ārpus kontinentālās Dienvidaustrumāzijas dzīvo Mesangatas ezerā Austrumkalimantānā Borneo salā.",
+      "story": "Lietus sezonā krokodili izklīst pa applūdušām teritorijām, un viens Kambodžā ar raidītāju izsekots īpatnis pārvietojās līdz 25 km, pirms atgriezās sausās sezonas uzturēšanās vietā. Mātītes būvē uzkalniņu ligzdas uz peldošiem augāja paklājiem vai ezeru un upju krastos. Savvaļā atrastajās ligzdās bija no 11 līdz 26 olām.",
+      "when": "Novērtēts 2012. gada 23. februārī un publicēts 2012. gadā kā kritiski apdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar sarūkošu populācijas tendenci un aptuveni no 500 līdz 1 000 pieaugušiem īpatņiem. Kambodžā, iespējams, palikuši no 100 līdz 300 savvaļas pieaugušo krokodilu, un vairumā zināmo atradņu Kambodžā un Laosā dzīvo tikai viens vai daži īpatņi.",
+      "humanRole": "Galvenais skaita samazināšanās cēlonis bija komerciālas medības ādu tirdzniecībai divdesmitajā gadsimtā. Nelikumīga olu vākšana un krokodilu ķeršana, dzīvotņu zudums, aizsprosti Kambodžas upēs un bojāeja zvejas rīkos joprojām apdraud atlikušās grupas. Suga ir iekļauta Konvencijas par starptautisko tirdzniecību ar apdraudētajām savvaļas dzīvnieku un augu sugām I pielikumā. Vairošanās vietu aizsardzība ar reindžeru patruļām un vietējo kopienu līdzdalību ir mazinājusi malumedniecību daļā Kambodžas.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Siāmas krokodils, Apdraudēto sugu Sarkanais saraksts (2012)",
+          "url": "https://www.iucnredlist.org/species/5671/3048087"
+        },
+        {
+          "label": "Eiropas Komisijas Īstenošanas regula (ES) 2019/2117 par savvaļas dzīvnieku un augu sugu aizsardzību",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        },
+        {
+          "label": "GBIF: Crocodylus siamensis, tautas nosaukumi",
+          "url": "https://www.gbif.org/species/2441348"
+        }
+      ],
+      "image": {
+        "caption": "Savvaļas Siāmas krokodils atpūšas Buengborapetas, liela saldūdens ezera Taizemē, krastā.",
+        "credit": "Foto: Philsacor, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Zero 1.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

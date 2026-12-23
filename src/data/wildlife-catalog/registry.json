@@ -340,28 +340,28 @@
           "name": "Insects",
           "status": "Insects",
           "tile": "The six-legged majority: bees, beetles, and the rest of insect life.",
-          "lead": "Insects are most of animal life. This shelf is nineteen named cases: a stick insect once written off, the world’s largest butterfly, a migrant whose listing changed with a model, two bumble bees, a carrion beetle, three European deadwood beetles, a fen dragonfly, a saline-wetland tiger beetle, a giant wētā on predator-free islands, a clouded apollo, a large diving beetle of clean lakes, a green river dragonfly, a wetland copper butterfly, a woodland scarce fritillary, a greater capricorn beetle of veteran oaks, and a grassland large blue butterfly.",
+          "lead": "Insects are most of animal life. This shelf is twenty named cases: a stick insect once written off, the world’s largest butterfly, a migrant whose listing changed with a model, two bumble bees, a carrion beetle, three European deadwood beetles, a fen dragonfly, a saline-wetland tiger beetle, a giant wētā on predator-free islands, a clouded apollo, a large diving beetle of clean lakes, a green river dragonfly, a wetland copper butterfly, a woodland scarce fritillary, a greater capricorn beetle of veteran oaks, a grassland large blue butterfly, and a Schneider’s bark beetle of old pine forests.",
           "back": "Wildlife"
         },
         "ru": {
           "name": "Насекомые",
           "status": "Насекомые",
           "tile": "Шестиногие: пчёлы, жуки и остальная насекомая жизнь.",
-          "lead": "Насекомые: большая часть животной жизни. На этой полке девятнадцать названных случаев: палочник, которого уже считали вымершим, самая крупная бабочка мира, мигрант, чей статус сменился из‑за модели, два шмеля, жук-падальщик, три европейских жука гниющей древесины, стрекоза известковых болот, соляной жук-скакун, ветапунга на островах без хищников, мнемозина, плавунец широчайший, зелёная речная стрекоза, червонец непарный влажных лугов, лесная шашечница большая, большой дубовый усач старых дубрав и луговая голубянка арион.",
+          "lead": "Насекомые: большая часть животной жизни. На этой полке двадцать названных случаев: палочник, которого уже считали вымершим, самая крупная бабочка мира, мигрант, чей статус сменился из‑за модели, два шмеля, жук-падальщик, три европейских жука гниющей древесины, стрекоза известковых болот, соляной жук-скакун, ветапунга на островах без хищников, мнемозина, плавунец широчайший, зелёная речная стрекоза, червонец непарный влажных лугов, лесная шашечница большая, большой дубовый усач старых дубрав, луговая голубянка арион и борос Шнайдера старых сосновых лесов.",
           "back": "Природа"
         },
         "pl": {
           "name": "Owady",
           "status": "Owady",
           "tile": "Sześcionogie: pszczoły, chrząszcze i reszta owadziego życia.",
-          "lead": "Owady to większość życia zwierzęcego. Ta półka to dziewiętnaście nazwanych przypadków: straszyk uznany kiedyś za wymarły, największy motyl świata, wędrowiec, którego status zmienił model, dwa trzmiele, grabarz, trzy europejskie chrząszcze martwego drewna, ważka wapiennych mokradeł, trzyszcz słonych mokradeł, wetapunga na wyspach bez drapieżników, niepylak mnemozyna, pływak szerokobrzeżek, zielona ważka rzeczna, czerwończyk nieparek wilgotnych łąk, leśna przeplatka maturna, kozioróg dębosz wiekowych dębów i modraszek arion suchych muraw.",
+          "lead": "Owady to większość życia zwierzęcego. Ta półka to dwadzieścia nazwanych przypadków: straszyk uznany kiedyś za wymarły, największy motyl świata, wędrowiec, którego status zmienił model, dwa trzmiele, grabarz, trzy europejskie chrząszcze martwego drewna, ważka wapiennych mokradeł, trzyszcz słonych mokradeł, wetapunga na wyspach bez drapieżników, niepylak mnemozyna, pływak szerokobrzeżek, zielona ważka rzeczna, czerwończyk nieparek wilgotnych łąk, leśna przeplatka maturna, kozioróg dębosz wiekowych dębów, modraszek arion suchych muraw i ponurek Schneidera starych borów sosnowych.",
           "back": "Przyroda"
         },
         "lv": {
           "name": "Kukaiņi",
           "status": "Kukaiņi",
           "tile": "Seškāji: bites, vaboles un pārējā kukaiņu dzīve.",
-          "lead": "Kukaiņi ir lielākā daļa dzīvnieku dzīves. Šis plaukts ir deviņpadsmit nosaukti gadījumi: kociņš, ko jau uzskatīja par izmirstu, pasaulē lielākais tauriņš, migrents, kura statusu mainīja modelis, divas kamenes, maitas vabole, trīs Eiropas mirušās koksnes vaboles, kaļķaino avoksnāju spāre, sāļo mitrāju smilšvabole, vetapunga plēsēju brīvās salās, cīrulīšu dižtauriņš, platā airvabole, zaļā upju spāre, mitrāju zirgskābeņu zilenītis, meža ošu pļavraibenis, vecu ozolu lielais ozolu koksngrauzis un sauso pļavu lielais mārsilu zilenītis.",
+          "lead": "Kukaiņi ir lielākā daļa dzīvnieku dzīves. Šis plaukts ir divdesmit nosaukti gadījumi: kociņš, ko jau uzskatīja par izmirstu, pasaulē lielākais tauriņš, migrents, kura statusu mainīja modelis, divas kamenes, maitas vabole, trīs Eiropas mirušās koksnes vaboles, kaļķaino avoksnāju spāre, sāļo mitrāju smilšvabole, vetapunga plēsēju brīvās salās, cīrulīšu dižtauriņš, platā airvabole, zaļā upju spāre, mitrāju zirgskābeņu zilenītis, meža ošu pļavraibenis, vecu ozolu lielais ozolu koksngrauzis, sauso pļavu lielais mārsilu zilenītis un vecu priežu mežu Šneidera mizmīlis.",
           "back": "Savvaļa"
         }
       },
@@ -533,28 +533,28 @@
           "name": "Deserts and drylands",
           "status": "Deserts and drylands",
           "tile": "Animals of deserts and drylands, from the Sahara and Arabia to the Kalahari, the Asian steppes and inland Australia.",
-          "lead": "Animals of deserts and the dry lands around them: the Arabian oryx of the Arabian Peninsula, the fennec fox of the Sahara, the saiga of the steppes and semi-deserts of Central Asia, the meerkat of southern Africa, the red kangaroo of inland Australia, Pallas’s sandgrouse of the dry steppes from Kazakhstan to China, the caracal of the drylands of Africa and western and central Asia, the Gila monster of the deserts of southwestern North America, the Dorcas gazelle of the Sahara and Sahel, the desert monitor of North Africa and arid Asia, and the thorny devil of the Australian deserts. The United Nations Convention to Combat Desertification reports that drylands have grown in recent decades and now cover a large share of all land on Earth outside Antarctica.",
+          "lead": "Animals of deserts and the dry lands around them: the Arabian oryx of the Arabian Peninsula, the fennec fox of the Sahara, the saiga of the steppes and semi-deserts of Central Asia, the meerkat of southern Africa, the red kangaroo of inland Australia, Pallas’s sandgrouse of the dry steppes from Kazakhstan to China, the caracal of the drylands of Africa and western and central Asia, the Gila monster of the deserts of southwestern North America, the Dorcas gazelle of the Sahara and Sahel, the desert monitor of North Africa and arid Asia, the thorny devil of the Australian deserts, and the kulan of the steppes and deserts of Central Asia. The United Nations Convention to Combat Desertification reports that drylands have grown in recent decades and now cover a large share of all land on Earth outside Antarctica.",
           "back": "Wildlife"
         },
         "ru": {
           "name": "Пустыни и засушливые земли",
           "status": "Пустыни и засушливые земли",
           "tile": "Животные пустынь и засушливых земель: от Сахары и Аравии до Калахари, азиатских степей и внутренних районов Австралии.",
-          "lead": "Животные пустынь и окружающих их засушливых земель: аравийский орикс Аравийского полуострова, фенек Сахары, сайга степей и полупустынь Центральной Азии, сурикат юга Африки, большой рыжий кенгуру внутренних районов Австралии, саджа сухих степей от Казахстана до Китая, каракал засушливых земель Африки, Западной и Центральной Азии, аризонский ядозуб пустынь юго-запада Северной Америки, газель-доркас Сахары и Сахеля серый варан Северной Африки и засушливой Азии и молох пустынь Австралии. Конвенция Организации Объединённых Наций по борьбе с опустыниванием сообщает, что за последние десятилетия засушливые земли расширились и теперь занимают значительную долю всей суши Земли за пределами Антарктиды.",
+          "lead": "Животные пустынь и окружающих их засушливых земель: аравийский орикс Аравийского полуострова, фенек Сахары, сайга степей и полупустынь Центральной Азии, сурикат юга Африки, большой рыжий кенгуру внутренних районов Австралии, саджа сухих степей от Казахстана до Китая, каракал засушливых земель Африки, Западной и Центральной Азии, аризонский ядозуб пустынь юго-запада Северной Америки, газель-доркас Сахары и Сахеля, серый варан Северной Африки и засушливой Азии, молох пустынь Австралии и кулан степей и пустынь Центральной Азии. Конвенция Организации Объединённых Наций по борьбе с опустыниванием сообщает, что за последние десятилетия засушливые земли расширились и теперь занимают значительную долю всей суши Земли за пределами Антарктиды.",
           "back": "Природа"
         },
         "pl": {
           "name": "Pustynie i obszary suche",
           "status": "Pustynie i obszary suche",
           "tile": "Zwierzęta pustyń i obszarów suchych: od Sahary i Arabii po Kalahari, azjatyckie stepy i wnętrze Australii.",
-          "lead": "Zwierzęta pustyń i otaczających je obszarów suchych: oryks arabski z Półwyspu Arabskiego, fenek z Sahary, suhak stepowy ze stepów i półpustyń Azji Środkowej, surykatka z południa Afryki, kangur rudy z wnętrza Australii, pustynnik z suchych stepów od Kazachstanu po Chiny, karakal z obszarów suchych Afryki oraz Azji Zachodniej i Środkowej, heloderma arizońska z pustyń południowo-zachodniej Ameryki Północnej, gazela dorkas z Sahary i Sahelu waran szary z Afryki Północnej oraz suchej Azji i moloch straszliwy z pustyń Australii. Konwencja Narodów Zjednoczonych w sprawie zwalczania pustynnienia podaje, że obszary suche w ostatnich dziesięcioleciach się powiększyły i zajmują dziś znaczną część lądów Ziemi poza Antarktydą.",
+          "lead": "Zwierzęta pustyń i otaczających je obszarów suchych: oryks arabski z Półwyspu Arabskiego, fenek z Sahary, suhak stepowy ze stepów i półpustyń Azji Środkowej, surykatka z południa Afryki, kangur rudy z wnętrza Australii, pustynnik z suchych stepów od Kazachstanu po Chiny, karakal z obszarów suchych Afryki oraz Azji Zachodniej i Środkowej, heloderma arizońska z pustyń południowo-zachodniej Ameryki Północnej, gazela dorkas z Sahary i Sahelu, waran szary z Afryki Północnej oraz suchej Azji, moloch straszliwy z pustyń Australii i dziki osioł azjatycki ze stepów i pustyń Azji Środkowej. Konwencja Narodów Zjednoczonych w sprawie zwalczania pustynnienia podaje, że obszary suche w ostatnich dziesięcioleciach się powiększyły i zajmują dziś znaczną część lądów Ziemi poza Antarktydą.",
           "back": "Przyroda"
         },
         "lv": {
           "name": "Tuksneši un sausie apgabali",
           "status": "Tuksneši un sausie apgabali",
           "tile": "Tuksnešu un sauso apgabalu dzīvnieki: no Sahāras un Arābijas līdz Kalahari, Āzijas stepēm un Austrālijas iekšzemei.",
-          "lead": "Tuksnešu un tiem apkārt esošo sauso apgabalu dzīvnieki: Arābijas orikss Arābijas pussalā, feneklapsa Sahārā, saiga Centrālāzijas stepēs un pustuksnešos, surikats Āfrikas dienvidos, rudais ķengurs Austrālijas iekšzemē, stepes smilšvistiņa sausajās stepēs no Kazahstānas līdz Ķīnai, karakals Āfrikas, Rietumāzijas un Centrālāzijas sausajos apgabalos, Hilas briesmonis Ziemeļamerikas dienvidrietumu tuksnešos, dorkas gazele Sahārā un Sāhelā pelēkais varāns Ziemeļāfrikā un sausajā Āzijā un briesmīgais molohs Austrālijas tuksnešos. Apvienoto Nāciju Organizācijas Konvencija par cīņu pret pārtuksnešošanos ziņo, ka pēdējās desmitgadēs sausie apgabali ir paplašinājušies un tagad aizņem ievērojamu daļu no visas Zemes sauszemes ārpus Antarktīdas.",
+          "lead": "Tuksnešu un tiem apkārt esošo sauso apgabalu dzīvnieki: Arābijas orikss Arābijas pussalā, feneklapsa Sahārā, saiga Centrālāzijas stepēs un pustuksnešos, surikats Āfrikas dienvidos, rudais ķengurs Austrālijas iekšzemē, stepes smilšvistiņa sausajās stepēs no Kazahstānas līdz Ķīnai, karakals Āfrikas, Rietumāzijas un Centrālāzijas sausajos apgabalos, Hilas briesmonis Ziemeļamerikas dienvidrietumu tuksnešos, dorkas gazele Sahārā un Sāhelā, pelēkais varāns Ziemeļāfrikā un sausajā Āzijā, briesmīgais molohs Austrālijas tuksnešos un kulans Centrālāzijas stepēs un tuksnešos. Apvienoto Nāciju Organizācijas Konvencija par cīņu pret pārtuksnešošanos ziņo, ka pēdējās desmitgadēs sausie apgabali ir paplašinājušies un tagad aizņem ievērojamu daļu no visas Zemes sauszemes ārpus Antarktīdas.",
           "back": "Savvaļa"
         }
       },

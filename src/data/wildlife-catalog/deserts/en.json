@@ -385,6 +385,41 @@
         "licenseLabel": "Creative Commons Attribution 2.0",
         "filePageLabel": "File page"
       }
+    },
+    "kulan": {
+      "commonName": "Kulan",
+      "nameSource": "https://www.iucnredlist.org/species/7951/238881740",
+      "hook": "A hardy wild ass of the steppes, semi-deserts and deserts of Asia that drinks almost every day in hot weather and has vanished from 95% of its historic range.",
+      "imageAlt": "A group of sandy-coloured kulans with pale bellies and upright ears standing on dry open ground in a hazy desert steppe",
+      "what": "The kulan, or Asiatic wild ass (Equus hemionus), is a wild horse relative whose appearance combines features of the donkey and the horse: a large head, long ears and a slender build. Adults stand 130 to 150 cm at the shoulder and weigh 180 to 260 kg. The International Union for Conservation of Nature lists the species as Near Threatened.",
+      "range": "As of 2023 the kulan lives free in eight countries: Mongolia, India, China, Kazakhstan, Iran, Israel, Uzbekistan and Turkmenistan. It inhabits open drylands such as steppes, desert steppes, semi-deserts and deserts. Southern Mongolia holds an estimated 91,000 animals, about 84% of the global population, while all other populations are much smaller and largely isolated.",
+      "story": "When grass is plentiful, kulans mainly graze, and in the dry season and drier habitats they add shrubs to their diet. Like all wild horses and asses they need regular access to water, and tracking studies show that they drink daily, especially when it is hot or the vegetation is dry, moving between pasture and water. The availability of water is a key factor determining where kulans live and how they move.",
+      "when": "Assessed on 28 June 2024 and published in 2025 as Near Threatened on the Global Red List of the International Union for Conservation of Nature, with a stable population trend and an estimated 108,300 individuals, about 65,000 of them mature. A decline of at least 20% is projected over the next three generations because of old and newly emerging threats.",
+      "humanRole": "Land conversion, overhunting and competition with livestock for pasture and water removed the kulan from 95% of its historic range. Today growing livestock numbers, pasture degradation and infrastructure such as mines, roads and railways that block nomadic movements add to these pressures, and climate change is expected to worsen them. Protecting water sources and keeping migration routes open are central to the species’ future.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Equus hemionus, The IUCN Red List of Threatened Species (2025)",
+          "url": "https://www.iucnredlist.org/species/7951/238881740"
+        },
+        {
+          "label": "Red Data Book of the Republic of Kazakhstan, 5th edition (2026): Turkmen kulan",
+          "url": "https://kazredbook.kz/ru/species/equus-hemionus-kulan/"
+        },
+        {
+          "label": "European Commission, Commission Implementing Regulation (EU) 2019/2117 on the protection of wild fauna and flora species",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        },
+        {
+          "label": "Tēzaurs: Kulans (Equus hemionus)",
+          "url": "https://tezaurs.lv/kulans"
+        }
+      ],
+      "image": {
+        "caption": "A group of kulans standing on dry open ground in the evening light.",
+        "credit": "Photo: Petra Kaczensky, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 3.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }
