@@ -772,6 +772,41 @@
           "url": "https://en.wikipedia.org/wiki/Cave_bear"
         }
       ]
+    },
+    "paradise-parrot": {
+      "commonName": "Świergotka rajska",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Barwna papuga ze wschodniej Australii, która żywiła się nasionami rodzimych traw, gniazdowała w kopcach termitów i nie była notowana od 1927 roku.",
+      "imageAlt": "Czarno-biała historyczna fotografia świergotki rajskiej z długim ogonem siedzącej przy ciemnym wejściu do gniazda w jasnym kopcu termitów",
+      "what": "Świergotka rajska (Psephotellus pulcherrimus) była papugą ze wschodniej Australii o długości 27 cm. Była specjalistką otwartych sawannowych lasów i krzewiastych muraw, żywiła się nasionami rodzimych traw i gniazdowała w kopcach termitów. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek wymarły.",
+      "range": "Gatunek występował we wschodniej Australii i był z pewnością notowany tylko w południowo-wschodniej części Queenslandu. Doniesienia z północy stanu były prawdopodobnie błędne. Często podaje się też, że występował w Nowej Południowej Walii, ale nie ma potwierdzonych stwierdzeń. W dziewiętnastym wieku był lokalnie pospolity, choć ogólnie rzadki.",
+      "story": "Liczebność świergotki rajskiej szybko spadała i sądzono, że gatunek wymarł w wyniku suszy z 1902 roku, dopóki nie odkryto go ponownie w 1918 roku. Ostatnia potwierdzona obserwacja pochodzi z 1927 roku. Niektóre wiarygodne doniesienia pojawiały się jeszcze w latach 1930. i 1940., ale obecnie gatunek uznaje się za wymarły. Po znacznym zmniejszeniu się jego populacji chów wsobny prawdopodobnie obniżył jego płodność.",
+      "when": "Oceniony 29 czerwca 2023 roku i opublikowany w 2023 roku jako gatunek wymarły na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody. Nie był notowany od 1927 roku.",
+      "humanRole": "Jego wymarcie zostało prawdopodobnie przesądzone przez zmniejszenie bazy pokarmowej wskutek suszy i nadmiernego wypasu. Przyczyniły się do niego także zmiany częstotliwości pożarów, rozprzestrzenianie się opuncji, choroby, odławianie do handlu ptakami ozdobnymi, wybieranie jaj, niszczenie gniazd przez gatunki zawleczone i rodzime oraz wycinanie eukaliptusów przez obrączkowanie kory.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Psephotellus pulcherrimus, Czerwona lista gatunków zagrożonych (2023)",
+          "url": "https://www.iucnredlist.org/species/22685156/238869019"
+        },
+        {
+          "label": "World Parrot Trust: świergotka rajska",
+          "url": "https://parrots.org/encyclopedia/paradise-parrot/"
+        },
+        {
+          "label": "Kolegium Eurazjatyckiej Komisji Gospodarczej, decyzja nr 134 z 16 sierpnia 2012 r., sekcja 2.7: gatunki dzikiej fauny i flory objęte konwencją CITES, z nazwami rosyjskimi",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Komisja Europejska, rozporządzenie wykonawcze (UE) 2019/2117: załącznik CITES z nazwami gatunków w językach urzędowych",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "Świergotka rajska przy wejściu do gniazda w kopcu termitów koło Wondai w Queenslandzie około 1920 roku.",
+        "credit": "Zdjęcie: C.H.H. Jerrard, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Zero 1.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

@@ -1156,6 +1156,138 @@
         "added": "2026-12-23",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "pallass-cat",
+      "scientificName": "Otocolobus manul",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "deserts",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Carnivora",
+        "family": "Felidae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-23",
+        "assessmentUrl": "https://www.iucnredlist.org/species/15640/180145377",
+        "iucnTaxonId": "15640"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.56,
+          "unit": "m",
+          "mean": 0.56,
+          "range": [
+            0.5,
+            0.62
+          ],
+          "confidence": "range_midpoint",
+          "basis": "body length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-manul-len",
+              "url": "https://animaldiversity.org/accounts/Felis_manul/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Felis manul (Pallas’ cat)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                50,
+                62
+              ],
+              "quote": "Their body length ranges 50 to 62 cm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-23"
+        },
+        "mass": {
+          "value": 3.75,
+          "unit": "kg",
+          "mean": 3.75,
+          "range": [
+            2.5,
+            5
+          ],
+          "confidence": "range_midpoint",
+          "basis": "adult body mass (usually 2.5 to 5.0 kg)",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-manul-mass",
+              "url": "https://animaldiversity.org/accounts/Felis_manul/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Felis manul (Pallas’ cat)",
+              "use": "counted",
+              "unit": "kg",
+              "range": [
+                2.5,
+                5
+              ],
+              "quote": "they usually weigh between 2.5 and 5.0 kg"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-23"
+        }
+      },
+      "image": {
+        "file": "pallass-cat.webp",
+        "kind": "photo",
+        "credit": "Henry Söderlund / Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manul_by_Henry_S%C3%B6derlund.jpg",
+        "width": 1150,
+        "height": 767,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Otocolobus manul, The IUCN Red List of Threatened Species (2020)",
+          "url": "https://www.iucnredlist.org/species/15640/180145377"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Felis manul (Pallas’ cat)",
+          "url": "https://animaldiversity.org/accounts/Felis_manul/"
+        },
+        {
+          "label": "Red Data Book of the Republic of Kazakhstan, 5th edition (2026): Pallas’s cat",
+          "url": "https://kazredbook.kz/ru/species/otocolobus-manul/"
+        },
+        {
+          "label": "Pallas’s Cat International Conservation Alliance: Manul stepowy, information leaflet in Polish (PDF)",
+          "url": "https://pallascats.org/wp-content/uploads/2021/06/201705_Pallass-Cat_11-LEAFLET_PL_LowRes.pdf"
+        },
+        {
+          "label": "Tēzaurs, Latvian dictionary: manuls (Otocolobus manul)",
+          "url": "https://tezaurs.lv/manuls"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-batch-2026-12-23",
+        "added": "2026-12-23",
+        "suppliedBy": []
+      }
     }
   ]
 }

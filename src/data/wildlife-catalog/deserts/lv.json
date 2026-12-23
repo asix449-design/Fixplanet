@@ -423,6 +423,45 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 3.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "pallass-cat": {
+      "commonName": "Manuls",
+      "nameSource": "https://tezaurs.lv/manuls",
+      "hook": "Neliels, drukns savvaļas kaķis Centrālāzijas kalnu stepēs ar biezu, pūkainu kažoku un saplacinātu purnu, kas briesmu gadījumā pieplok zemei starp akmeņiem, nevis bēg.",
+      "imageAlt": "Manuls ar biezu pelēki dzeltenbrūnu kažoku, plakanu purnu, zemu novietotām noapaļotām ausīm un dzeltenām acīm sēž starp pelēkiem akmeņiem un sausu zāli",
+      "what": "Manuls (Otocolobus manul) ir neliels savvaļas kaķis aptuveni mājas kaķa lielumā, taču garā, pūkainā kažoka dēļ tas izskatās smagāks. Tam ir drukns ķermenis, īsas kājas, resna pūkaina aste, saplacināts purns un zemu novietotas, noapaļotas ausis. Kažoks ir gaiši pelēks ar bāli dzelteniem vai rūsganiem laukumiem, un akotmati ar baltiem galiem piešķir tam apsarmojušu izskatu. Ķermeņa garums ir no 50 līdz 62 cm, astes garums no 23 līdz 31 cm, un parasti tas sver no 2,5 līdz 5 kg. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā neapdraudētu.",
+      "range": "Suga galvenokārt dzīvo Centrālāzijas kalnu zālāju un krūmāju stepēs, un rietumos tās areāls sniedzas līdz Irānas rietumiem. Uzskata, ka tās galvenās populācijas ir Mongolijā un Ķīnā; tā sastopama arī Krievijā, Kazahstānā, Kirgizstānā un daļā Himalaju reģiona. Tā dzīvo ainavās ar izteikti kontinentālu klimatu, maz nokrišņu un lielām temperatūras svārstībām un reti sastopama tur, kur ilgstoši saglabājas sniegs, kas dziļāks par 10 cm.",
+      "story": "Manuls ir dzīvotņu speciālists un izvēlas vietas ar slēptuvēm, piemēram, gravām, akmeņainiem apvidiem un nevienmērīgu veģetāciju, kas ļauj tam pārvietoties plēsēju nepamanītam. Tas patveras klinšu spraugās un murkšķu izraktās alās un ir atkarīgs no šīm slēptuvēm, īpaši mazuļu audzēšanas laikā. Briesmu gadījumā manuls bieži pieplok zemei starp akmeņiem vai zālē, nevis bēg. Kazahstānā aprīlī un maijā piedzimst no 2 līdz 8 mazuļiem, parasti no 3 līdz 5.",
+      "when": "Novērtēts 2019. gada 6. novembrī un publicēts 2020. gadā kā neapdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar sarūkošu populācijas tendenci un aptuveni 58 000 pieaugušu īpatņu. Iepriekšējos novērtējumos 2016., 2015., 2008. un 2002. gadā tā bija gandrīz apdraudēta suga.",
+      "humanRole": "Nopietnākais drauds visā areālā ir dzīvotņu degradācija un sadrumstalošana, ko izraisa augošs mājlopu skaits, stepju pārvēršana aramzemē, infrastruktūra un ieguves rūpniecība. Ganu un klaiņojoši suņi, nejauša nokļūšana citiem dzīvniekiem izliktos slazdos un cilpās un medības ir galvenie reģistrētie cilvēku izraisītas bojāejas cēloņi. Kaķis ir atkarīgs arī no citu sugu alām, piemēram, Sibīrijas murkšķa, kura skaits daļā Krievijas un Mongolijas ir samazinājies, un grauzēju apkarošanas programmas var samazināt tā barību un izraisīt saindēšanos.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Otocolobus manul, Apdraudēto sugu Sarkanais saraksts (2020)",
+          "url": "https://www.iucnredlist.org/species/15640/180145377"
+        },
+        {
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: manuls",
+          "url": "https://animaldiversity.org/accounts/Felis_manul/"
+        },
+        {
+          "label": "Kazahstānas Republikas Sarkanā grāmata, 5. izdevums (2026): manuls",
+          "url": "https://kazredbook.kz/ru/species/otocolobus-manul/"
+        },
+        {
+          "label": "Starptautiskā manulu saglabāšanas alianse: informatīvā lapiņa par manulu poļu valodā (PDF)",
+          "url": "https://pallascats.org/wp-content/uploads/2021/06/201705_Pallass-Cat_11-LEAFLET_PL_LowRes.pdf"
+        },
+        {
+          "label": "Tēzaurs: manuls",
+          "url": "https://tezaurs.lv/manuls"
+        }
+      ],
+      "image": {
+        "caption": "Manuls sēž starp akmeņiem.",
+        "credit": "Foto: Henry Söderlund, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce 2.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

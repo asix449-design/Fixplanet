@@ -457,6 +457,45 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "apollo": {
+      "commonName": "Laimiņu dižtauriņš",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Liels balts kalnu tauriņš ar melniem plankumiem un sarkaniem actiņu plankumiem uz pakaļspārniem, kas dzīvo izklaidus populācijās saulainās nogāzēs.",
+      "imageAlt": "Balts laimiņu dižtauriņš ar melniem plankumiem uz priekšspārniem un sarkaniem actiņu plankumiem ar melnu apmali uz pakaļspārniem sēž uz gaiša zieda",
+      "what": "Laimiņu dižtauriņš (Parnassius apollo) ir liels tauriņš, kura spārnu plētums ir no 70 līdz 90 mm. Tā spārni ir balti un samērā vāji klāti ar zvīņām. Uz priekšspārniem ir melni plankumi un caurspīdīga josla gar ārējo malu, bet uz pakaļspārniem divi sarkani plankumi, bieži ar baltu vidu, ar melnu apmali. Ķermenis ir melns un klāts ar gariem baltiem matiņiem. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā neapdraudētu.",
+      "range": "Sugai ir plašs areāls Eiropā un Āzijā. Tā sastopama lielākajā daļā Eiropas lielo kalnu apgabalu, tostarp Spānijā, Francijas dienvidos, Šveicē, Austrijā, Vācijas dienvidos, Itālijā, Balkānos un Grieķijā, kā arī Norvēģijas dienvidos, Zviedrijā, Somijā un Polijā. Tās areāls turpinās caur Irānu uz austrumiem līdz Tjanšanam, Sibīrijai un Mongolijai. Centrāleiropā tā dzīvo no 1 000 līdz 2 400 m augstumā virs jūras līmeņa, bet Skandināvijā un Krievijā, kur ir daudz zemieņu populāciju, tā lido daudz zemāk. Tā ir izzudusi Čehijā, Latvijā un Lietuvā.",
+      "story": "Laimiņu dižtauriņš dzīvo kalnu apvidos stāvās, saulainās nogāzēs ar skraju veģetāciju, un tauriņi apmeklē dadžus un citus ziedošus augus. Mātīte dēj olas pa vienai vai nelielās grupās uz barības auga, laimiņa, vai tā tuvumā. Sīkais kāpurs ziemo olas apvalkā vai kā tikko izšķīlies kāpurs tā tuvumā, un pavasarī tas sāk baroties ar barības auga pumpuriem. Pirms iekūņošanās kāpurs atrod drošu vietu starp akmeņiem un noauž irdenu kokonu. Sugai ir viena paaudze gadā. Tā ir ledus laikmeta relikts, un tās populācijas bieži ir izolētas, nošķirtas un lokālas.",
+      "when": "Novērtēts 2020. gada 25. martā un publicēts 2021. gadā kā neapdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar sarūkošu populācijas tendenci. Visā pasaules areālā samazinājums tiek lēsts ne vairāk kā 15% desmit gadu laikā, bet areāla Eiropas daļā suga ir samazinājusies pat par 30%. Polijā tā bija izzudusi, bet vēlāk tika no jauna ieviesta no Slovākijas.",
+      "humanRole": "Draudi ir klimata pārmaiņas, dzīvotņu iznīcināšana, tradicionālās mājlopu ganīšanas pārtraukšana, kuras dēļ dzīvotnes aizaug un pārvēršas mežā, un kolekcionēšana. Kāpuriem vajadzīgas atklātas vietas, kur aug to barības augi un kur tie agrā pavasarī var sildīties, tāpēc dzīvotņu aizaugšana pēc zemes izmantošanas pārtraukšanas ir viena no galvenajām problēmām daudzās areāla daļās. Zemieņu populācijas cieš no sadrumstalotības un izolācijas, bet lielas un spēcīgas populācijas saglabājas Alpu un citu augstu kalnu grēdu augstākajās daļās. Suga ir iekļauta Konvencijas par starptautisko tirdzniecību ar apdraudētajām savvaļas dzīvnieku un augu sugām otrajā pielikumā.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Parnassius apollo, Apdraudēto sugu Sarkanais saraksts (2021)",
+          "url": "https://www.iucnredlist.org/species/16249/122600528"
+        },
+        {
+          "label": "Darvina valsts dabas biosfēras rezervāts, Sarkanā grāmata, bezmugurkaulnieki: laimiņu dižtauriņš",
+          "url": "https://www.darvinskiy.ru/apollo.php"
+        },
+        {
+          "label": "Krievijas Dabas resursu un vides ministrijas 2020. gada 24. marta rīkojums Nr. 162: Krievijas Federācijas Sarkanajā grāmatā ierakstīto dzīvnieku sugu saraksts (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Polijas Likumu vēstnesis 2016, 2183. pozīcija: Vides ministra 2016. gada 16. decembra rīkojums par dzīvnieku sugu aizsardzību (Dziennik Ustaw 2016 poz. 2183)",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183"
+        },
+        {
+          "label": "Eiropas Komisijas Īstenošanas regula (ES) 2019/2117: CITES pielikums ar sugu nosaukumiem oficiālajās valodās",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "Laimiņu dižtauriņš sēž uz zieda Altmīles ielejas dabas parkā Vācijā.",
+        "credit": "Foto: Michael Schroeren, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

@@ -480,6 +480,41 @@
           "url": "https://nene.org/data/population"
         }
       ]
+    },
+    "eurasian-lynx": {
+      "commonName": "Ryś europejski",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Największy z rysiów, leśny kot z pędzelkami na uszach, który zniknął z większości Europy Zachodniej i Środkowej i został przywrócony w kilku krajach.",
+      "imageAlt": "Ryś europejski w cętkowanej rudobrązowej sierści, z pędzelkami na uszach i krótkim ogonem idący w stronę aparatu po powalonym pniu nad leśnym strumieniem",
+      "what": "Ryś europejski (Lynx lynx) jest największym z rysiów i jedynym, który poluje głównie na zwierzęta kopytne, choć tam, gdzie kopytnych jest mniej, zdany jest na mniejszą zdobycz. Ma długie nogi, duże łapy, krótki ogon i czarne pędzelki na końcach uszu. Długość ciała wynosi od 70 do 130 cm, wysokość w kłębie od 60 do 65 cm, a masa od 18 do 36 kg. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek najmniejszej troski.",
+      "range": "Gatunek ma bardzo szeroki zasięg. Żyje wzdłuż zalesionych pasm górskich w Europie Południowo-Wschodniej i Środkowej oraz od Europy Północnej i Wschodniej przez lasy borealne Rosji po Azję Środkową i Wyżynę Tybetańską. Jego ostoją jest szeroki pas południowosyberyjskich lasów ciągnący się od Uralu po Ocean Spokojny. W Europie i na Syberii jest związany głównie z lasami, w których żyje dużo zwierząt kopytnych i które dają wystarczającą osłonę do polowania, natomiast w Azji Środkowej żyje także w bardziej otwartych, rzadko zalesionych terenach i siedliskach stepowych.",
+      "story": "Ryś został wytępiony w większości Europy Zachodniej i Środkowej, z wyjątkiem Karpat. Przetrwał na niewielkim obszarze na Bałkanach, a większe populacje utrzymały się w Fennoskandii, krajach bałtyckich i europejskiej części Rosji. Aby przywrócić tego skrytego drapieżnika, rysie wypuszczano w kilku krajach Europy, między innymi w Szwajcarii, Słowenii, Włoszech, Czechach, Austrii, Niemczech i Francji. Wszystkie przywrócone populacje są małe i liczą mniej niż 200 zwierząt.",
+      "when": "Oceniony 20 kwietnia 2014 roku i opublikowany w 2015 roku jako gatunek najmniejszej troski na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, ze stabilną tendencją liczebności, ze względu na szeroki zasięg i stabilne populacje na północy Europy oraz w dużych częściach zasięgu w Azji. Niektóre izolowane subpopulacje w Europie pozostają krytycznie zagrożone lub zagrożone. Europejską populację rysia, bez Rosji i Białorusi, oszacowano na od 9 000 do 10 000 osobników.",
+      "humanRole": "Głównymi zagrożeniami w Europie są niska akceptacja gatunku z powodu konfliktów z myśliwymi, a w Europie Północnej także z hodowcami zwierząt gospodarskich, prześladowanie, utrata i fragmentacja siedlisk spowodowane głównie przez infrastrukturę, złe zarządzanie i przypadkowa śmierć. W górach Jura śmierć z winy człowieka, na przykład w wypadkach drogowych i wskutek kłusownictwa, stanowiła 70% znanych strat. W Azji głównymi zagrożeniami są fragmentacja i utrata siedlisk, głównie z powodu hodowli zwierząt, infrastruktury, wydobycia surowców i wyrębu lasów, oraz kłusownictwo, głównie jako zabijanie w odwecie za ataki na zwierzęta gospodarskie lub dla handlu futrami.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Lynx lynx, Czerwona lista gatunków zagrożonych (2015)",
+          "url": "https://www.iucnredlist.org/species/12519/121707666"
+        },
+        {
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: ryś europejski",
+          "url": "https://animaldiversity.org/accounts/Lynx_lynx/"
+        },
+        {
+          "label": "Czerwona księga Republiki Kazachstanu, wydanie 5 (2026): ryś turkiestański",
+          "url": "https://kazredbook.kz/ru/species/lynx-lynx-isabellinus/"
+        },
+        {
+          "label": "Komisja Europejska, rozporządzenie wykonawcze (UE) 2019/2117: załącznik CITES z nazwami gatunków w językach urzędowych",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "Ryś europejski idący po powalonym pniu w Puszczy Białej w Polsce.",
+        "credit": "Zdjęcie: Rafał Wyszyński, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

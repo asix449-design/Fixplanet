@@ -423,6 +423,45 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 3.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "pallass-cat": {
+      "commonName": "Manul stepowy",
+      "nameSource": "https://pallascats.org/wp-content/uploads/2021/06/201705_Pallass-Cat_11-LEAFLET_PL_LowRes.pdf",
+      "hook": "Mały, krępy dziki kot górskich stepów Azji Środkowej o gęstym, puszystym futrze i spłaszczonej mordce, który w razie zagrożenia przywiera do ziemi wśród skał zamiast uciekać.",
+      "imageAlt": "Manul stepowy z gęstym szaropłowym futrem, płaską mordką, nisko osadzonymi zaokrąglonymi uszami i żółtymi oczami siedzący wśród szarych skał i suchej trawy",
+      "what": "Manul stepowy (Otocolobus manul) to mały dziki kot wielkości mniej więcej kota domowego, który jednak wydaje się cięższy z powodu długiego, puszystego futra. Ma krępą budowę, krótkie nogi, gruby puszysty ogon, spłaszczoną mordkę oraz nisko osadzone, zaokrąglone uszy. Jego sierść jest jasnoszara z bladożółtymi lub rudawymi plamami, a włosy okrywowe z białymi końcami nadają jej wygląd oszronionej. Długość ciała wynosi od 50 do 62 cm, długość ogona od 23 do 31 cm, a masa zwykle od 2,5 do 5 kg. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek najmniejszej troski.",
+      "range": "Gatunek żyje głównie na górskich stepach trawiastych i krzewiastych Azji Środkowej, a na zachodzie sięga po zachodni Iran. Uważa się, że jego główne populacje występują w Mongolii i Chinach; spotyka się go także w Rosji, Kazachstanie, Kirgistanie i w części regionu Himalajów. Żyje w krajobrazach o skrajnie kontynentalnym klimacie, z małą ilością opadów i dużą rozpiętością temperatur, i rzadko występuje tam, gdzie przez długi czas zalega śnieg głębszy niż 10 cm.",
+      "story": "Manul stepowy jest specjalistą siedliskowym i wybiera miejsca z kryjówkami, takimi jak wąwozy, skały i nierówna roślinność, które pozwalają mu poruszać się niezauważenie dla drapieżników. Chroni się w szczelinach skalnych i w norach wykopanych przez świstaki, a od tych schronień zależy zwłaszcza podczas wychowywania młodych. W razie zagrożenia często przywiera do ziemi wśród skał lub trawy zamiast uciekać. W Kazachstanie w miocie rodzi się od 2 do 8 kociąt, najczęściej od 3 do 5, w kwietniu i maju.",
+      "when": "Oceniony 6 listopada 2019 roku i opublikowany w 2020 roku jako gatunek najmniejszej troski na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, z tendencją spadkową liczebności i szacunkową liczbą 58 000 dorosłych osobników. We wcześniejszych ocenach z lat 2016, 2015, 2008 i 2002 zaliczano go do gatunków bliskich zagrożenia.",
+      "humanRole": "Najpoważniejszym zagrożeniem w całym zasięgu jest degradacja i fragmentacja siedlisk spowodowana rosnącą liczbą zwierząt gospodarskich, zamianą stepów na pola uprawne, infrastrukturą i górnictwem. Psy pasterskie i zdziczałe, przypadkowe schwytanie w pułapki i wnyki zastawione na inne zwierzęta oraz polowania to główne odnotowane przyczyny śmierci z winy człowieka. Kot zależy też od nor innych gatunków, takich jak świstak syberyjski, którego liczebność spadła w części Rosji i Mongolii, a programy zwalczania gryzoni mogą ograniczać jego pokarm i prowadzić do zatruć.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Otocolobus manul, Czerwona lista gatunków zagrożonych (2020)",
+          "url": "https://www.iucnredlist.org/species/15640/180145377"
+        },
+        {
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: manul stepowy",
+          "url": "https://animaldiversity.org/accounts/Felis_manul/"
+        },
+        {
+          "label": "Czerwona księga Republiki Kazachstanu, wydanie 5 (2026): manul stepowy",
+          "url": "https://kazredbook.kz/ru/species/otocolobus-manul/"
+        },
+        {
+          "label": "Pallas’s Cat International Conservation Alliance: Manul stepowy, ulotka informacyjna (PDF)",
+          "url": "https://pallascats.org/wp-content/uploads/2021/06/201705_Pallass-Cat_11-LEAFLET_PL_LowRes.pdf"
+        },
+        {
+          "label": "Tēzaurs, słownik języka łotewskiego: manuls",
+          "url": "https://tezaurs.lv/manuls"
+        }
+      ],
+      "image": {
+        "caption": "Manul stepowy siedzący wśród skał.",
+        "credit": "Zdjęcie: Henry Söderlund, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa 2.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

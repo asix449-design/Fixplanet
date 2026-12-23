@@ -4712,6 +4712,107 @@
           "checked": "2026-12-23"
         }
       }
+    },
+    {
+      "slug": "chinese-alligator",
+      "scientificName": "Alligator sinensis",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "endangered",
+      "tags": [],
+      "group": "reptile",
+      "taxon": {
+        "class": "Reptilia",
+        "order": "Crocodylia",
+        "family": "Alligatoridae"
+      },
+      "iucn": {
+        "category": "CR",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-23",
+        "assessmentUrl": "https://www.iucnredlist.org/species/867/3146005",
+        "iucnTaxonId": "867"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "freshwater"
+        ],
+        "current": {
+          "continents": [
+            "AS"
+          ],
+          "countries": [
+            "CN"
+          ]
+        }
+      },
+      "size": {
+        "length": {
+          "value": 1.8,
+          "unit": "m",
+          "mean": 1.8,
+          "range": [
+            1.4,
+            2.2
+          ],
+          "confidence": "range_midpoint",
+          "basis": "total length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-alligator-len",
+              "url": "https://animaldiversity.org/accounts/Alligator_sinensis/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Alligator sinensis (Chinese alligator)",
+              "use": "counted",
+              "unit": "m",
+              "range": [
+                1.4,
+                2.2
+              ],
+              "quote": "Range length 1.4 to 2.2 m"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-23"
+        }
+      },
+      "image": {
+        "file": "chinese-alligator.webp",
+        "kind": "photo",
+        "credit": "Mint0ri / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinese_alligator_in_habitat_at_National_Zoo.jpg",
+        "width": 750,
+        "height": 422,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Alligator sinensis, The IUCN Red List of Threatened Species (2018)",
+          "url": "https://www.iucnredlist.org/species/867/3146005"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Alligator sinensis (Chinese alligator)",
+          "url": "https://animaldiversity.org/accounts/Alligator_sinensis/"
+        },
+        {
+          "label": "Board of the Eurasian Economic Commission, Decision No. 134 of 16 August 2012, section 2.7: wild fauna and flora species covered by CITES, with Russian names",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "European Commission, Commission Implementing Regulation (EU) 2019/2117: CITES annex with species names in the official languages",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-batch-2026-12-23",
+        "added": "2026-12-23",
+        "suppliedBy": []
+      }
     }
   ]
 }

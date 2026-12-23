@@ -481,6 +481,41 @@
           "url": "https://nene.org/data/population"
         }
       ]
+    },
+    "eurasian-lynx": {
+      "commonName": "Eurasian lynx",
+      "nameSource": "https://www.iucnredlist.org/species/12519/121707666",
+      "hook": "The largest lynx, a forest cat with tufted ears that disappeared from most of western and central Europe and has been brought back to several countries.",
+      "imageAlt": "A Eurasian lynx with a spotted reddish brown coat, tufted ears and a short tail walking towards the camera along a fallen tree trunk over a forest stream",
+      "what": "The Eurasian lynx (Lynx lynx) is the largest of the lynxes and the only one that mainly hunts hoofed animals, although it relies on smaller prey where hoofed animals are less abundant. It has long legs, large paws, a short tail and black tufts on the tips of its ears. Its body is 70 to 130 cm long, it stands 60 to 65 cm at the shoulder and it weighs 18 to 36 kg. The International Union for Conservation of Nature lists the species as Least Concern.",
+      "range": "The species has a very broad distribution. It lives along forested mountain ranges in southeastern and central Europe and from northern and eastern Europe through the boreal forests of Russia to Central Asia and the Tibetan plateau. Its stronghold is a broad strip of southern Siberian woodland stretching from the Ural Mountains to the Pacific. Throughout Europe and Siberia it is mainly associated with forests that have good populations of hoofed animals and enough cover for hunting, while in Central Asia it also lives in more open, thinly wooded areas and steppe habitats.",
+      "story": "The lynx was wiped out in most of western and central Europe, except the Carpathian Mountains. It survived in a small area in the Balkans, and larger populations remained in Fennoscandia, the Baltic States and European Russia. To bring back this elusive predator, lynxes have been released in several European countries, including Switzerland, Slovenia, Italy, Czechia, Austria, Germany and France. All the reintroduced populations are small, with fewer than 200 animals.",
+      "when": "Assessed on 20 April 2014 and published in 2015 as Least Concern on the Global Red List of the International Union for Conservation of Nature, with a stable population trend, because of its wide range and stable populations in the north of Europe and in large parts of its range in Asia. Some isolated subpopulations in Europe remain Critically Endangered or Endangered. The European lynx population, excluding Russia and Belarus, has been estimated at 9,000 to 10,000.",
+      "humanRole": "The major threats in Europe are low acceptance because of conflicts with hunters, and in northern Europe also with livestock farmers, persecution, habitat loss and fragmentation mainly caused by infrastructure, poor management and accidental deaths. In the Jura Mountains, deaths caused by people, such as traffic accidents and poaching, accounted for 70% of the known losses. In Asia the main threats are habitat fragmentation and loss, mainly from livestock farming, infrastructure, resource extraction and logging, and poaching, mainly as revenge killing after attacks on livestock or for the fur trade.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Lynx lynx, The IUCN Red List of Threatened Species (2015)",
+          "url": "https://www.iucnredlist.org/species/12519/121707666"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Lynx lynx (Eurasian lynx)",
+          "url": "https://animaldiversity.org/accounts/Lynx_lynx/"
+        },
+        {
+          "label": "Red Data Book of the Republic of Kazakhstan, 5th edition (2026): Turkestan lynx",
+          "url": "https://kazredbook.kz/ru/species/lynx-lynx-isabellinus/"
+        },
+        {
+          "label": "European Commission, Commission Implementing Regulation (EU) 2019/2117: CITES annex with species names in the official languages",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "A Eurasian lynx walking along a fallen tree trunk in the Biała Forest, Poland.",
+        "credit": "Photo: Rafał Wyszyński, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

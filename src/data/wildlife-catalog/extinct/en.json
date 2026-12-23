@@ -763,6 +763,41 @@
           "url": "https://en.wikipedia.org/wiki/Cave_bear"
         }
       ]
+    },
+    "paradise-parrot": {
+      "commonName": "Paradise parrot",
+      "nameSource": "https://www.iucnredlist.org/species/22685156/238869019",
+      "hook": "A colourful parrot of eastern Australia that fed on native grass seeds, nested in termite mounds and has not been recorded since 1927.",
+      "imageAlt": "A black and white historical photograph of a paradise parrot with a long tail perched at the dark entrance of its nest in a pale termite mound",
+      "what": "The paradise parrot (Psephotellus pulcherrimus) was a parrot of eastern Australia, 27 cm long. It was a specialist of open savanna woodland and shrubby grassland, feeding on native grass seeds and nesting in termite mounds. The International Union for Conservation of Nature lists the species as Extinct.",
+      "range": "The species was found in eastern Australia and was reported with certainty only from southeastern Queensland. Claims from the north of the state are likely to have been mistaken. It is also often said to have been found in New South Wales, but there are no confirmed records. It was locally common although generally scarce in the nineteenth century.",
+      "story": "The paradise parrot declined rapidly and was thought to have become extinct as a result of the drought of 1902, until it was rediscovered in 1918. The last confirmed observation was in 1927. Some credible reports continued into the 1930s and 1940s, but the species is now considered extinct. After its population had been greatly reduced, inbreeding appears to have lowered its fertility.",
+      "when": "Assessed on 29 June 2023 and published in 2023 as Extinct on the Global Red List of the International Union for Conservation of Nature. It has not been recorded since 1927.",
+      "humanRole": "Its extinction was probably sealed by a reduction of its food supply caused by drought and overgrazing. Changes in fire frequency, the spread of prickly pears, disease, trapping for the pet trade, egg collecting, predation of nests by introduced and native species, and the clearing of eucalypts by ringbarking also contributed.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Psephotellus pulcherrimus, The IUCN Red List of Threatened Species (2023)",
+          "url": "https://www.iucnredlist.org/species/22685156/238869019"
+        },
+        {
+          "label": "World Parrot Trust: Paradise Parrot (Psephotellus pulcherrimus)",
+          "url": "https://parrots.org/encyclopedia/paradise-parrot/"
+        },
+        {
+          "label": "Board of the Eurasian Economic Commission, Decision No. 134 of 16 August 2012, section 2.7: wild fauna and flora species covered by CITES, with Russian names",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "European Commission, Commission Implementing Regulation (EU) 2019/2117: CITES annex with species names in the official languages",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "A paradise parrot at the entrance of its nest in a termite mound near Wondai, Queensland, around 1920.",
+        "credit": "Photo: C.H.H. Jerrard, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Zero 1.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

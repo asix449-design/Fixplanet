@@ -1258,6 +1258,41 @@
         "licenseLabel": "Creative Commons Zero 1.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "chinese-alligator": {
+      "commonName": "Ķīnas aligators",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Neliels aligators no Ķīnas austrumiem, kas saglabājies tikai dažos izklaidus dīķos Aņhui provinces dienvidaustrumos un ir viens no visapdraudētākajiem krokodiliem pasaulē.",
+      "imageAlt": "Tumši pelēks Ķīnas aligators guļ starp augstu zaļu zāli un niedrēm dīķa malā, fonā akmens siena",
+      "what": "Ķīnas aligators (Alligator sinensis) ir samērā neliels krokodils, kura garums ir no 1,4 līdz 2,2 m, un saskaņā ar Starptautiskās dabas un dabas resursu aizsardzības savienības datiem tā maksimālais garums ir aptuveni 2 m. Tas dzīvo iekšzemes mitrājos, piemēram, upēs, dīķos un purvos. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā kritiski apdraudētu.",
+      "range": "Vēsturiski suga bija plaši izplatīta Jandzi upes lejteces baseinā Ķīnas dienvidaustrumos. Mūsdienās tā ir zināma tikai no neliela apgabala Aņhui provinces dienvidaustrumos, kas ir neliela daļa no tās agrākā areāla. Līdz 1980. gadu beigām savvaļas aligatori bija palikuši tikai Aņhui, galvenokārt nelielos dīķos lauksaimniecības ielejās un pauguros piecos apriņķos, kas kopā veido Aņhui Ķīnas aligatora nacionālo dabas rezervātu.",
+      "story": "Tā kā Ķīnas aligators dzīvo samērā augstos ziemeļu platuma grādos, tas lielu gada daļu pavada ziemas guļā pazemes alās. Alas var būt sarežģītas, ar ūdenstilpēm virs zemes un zem zemes un daudzām ventilācijas atverēm. Plašā alu izmantošana un ļoti slēptais dzīvesveids ļāva tam dzīvot mitrājos apgabalos ar blīvu cilvēku apdzīvotību. Aligatori parasti sāk iznākt no alām, lai sildītos saulē, maijā, un ligzdošana notiek no jūlija sākuma līdz augusta beigām, kad no 10 līdz 40 olām tiek izdētas ligzdā, kas veidota kā uzkalniņš no trūdošas veģetācijas.",
+      "when": "Novērtēts 2017. gada 31. jūlijā un publicēts 2018. gadā kā kritiski apdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar stabilu populācijas tendenci. Pēdējā uzskaitē 2015. gadā tika atrasti 64 īpatņi, no kuriem 32 bija pieauguši, un populācija tika lēsta no 136 līdz 173 īpatņiem. Savvaļas populācija bija samazinājusies no aptuveni 1 000 aligatoriem 1970. gadu beigās.",
+      "humanRole": "Galvenie skaita samazināšanās cēloņi bija dzīvotņu sadrumstalošana un degradācija, medības, plūdi un sausums, populāciju nošķirtība, zema produktivitāte un piesārņojums. No 1950. līdz 1990. gadam nozīmīgākie faktori bija dzīvotņu zudums un aligatoru nogalināšana, un mūsdienās dzīvotnes ir zaudētas gandrīz pilnībā. 1972. gadā Ķīnas valdība iekļāva sugu pirmās klases apdraudēto sugu sarakstā, piešķirot tai augstāko tiesiskās aizsardzības pakāpi, un kopš 1979. gada galvenā uzmanība tiek pievērsta audzēšanai nebrīvē. Dzīvotņu atjaunošana ir pirmais solis, lai atgrieztu dabā nebrīvē izaudzētus aligatorus, un šādi dzīvnieki, kas izlaisti atjaunotos mitrājos, ir ligzdojuši un devuši pēcnācējus.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Alligator sinensis, Apdraudēto sugu Sarkanais saraksts (2018)",
+          "url": "https://www.iucnredlist.org/species/867/3146005"
+        },
+        {
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: Ķīnas aligators",
+          "url": "https://animaldiversity.org/accounts/Alligator_sinensis/"
+        },
+        {
+          "label": "Eirāzijas Ekonomikas komisijas kolēģijas 2012. gada 16. augusta lēmums Nr. 134, 2.7. sadaļa: CITES konvencijai pakļautās savvaļas faunas un floras sugas ar krieviskajiem nosaukumiem",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Eiropas Komisijas Īstenošanas regula (ES) 2019/2117: CITES pielikums ar sugu nosaukumiem oficiālajās valodās",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "Ķīnas aligators guļ starp zāli ūdens malā.",
+        "credit": "Foto: Mint0ri, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

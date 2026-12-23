@@ -195,6 +195,45 @@
       "humanRole": "The pet trade and habitat loss removed it; captivity kept a gene pool; reintroduction is unfinished and fragile.",
       "sources": [],
       "sourcesNote": "IUCN / BirdLife (Cyanopsitta spixii, EW); Vercillo et al. 2024 (Diversity) on the Curaçá releases; 2025 press on the circovirus crisis."
+    },
+    "greater-flamingo": {
+      "commonName": "Greater flamingo",
+      "nameSource": "https://www.iucnredlist.org/species/22697360/155527405",
+      "hook": "A tall pink wading bird that filters food from salty and alkaline lakes and nests in dense colonies on mudflats and islands.",
+      "imageAlt": "A pale pink and white greater flamingo with red wing feathers and a pink bill with a black tip standing on one leg in shallow water in front of tall green reeds",
+      "what": "The greater flamingo (Phoenicopterus roseus) is a tall wading bird with long pink legs, a long curved neck and a pink bill with a black tip. Its plumage is pale pink to white, with red feathers on the wings. It feeds by filtering small particles through tiny platelets in the bill, taking crustaceans such as brine shrimp, molluscs, worms, insect larvae, small fish, seeds, algae and diatoms. Adults measure 80 to 150 cm in length, have a wingspan of 140 to 170 cm and weigh 1.9 to 3 kg. The International Union for Conservation of Nature lists the species as Least Concern.",
+      "range": "The species is regularly seen from West Africa eastward through the Mediterranean to South West and South Asia, and throughout sub-Saharan Africa. It lives in shallow saline lagoons, saltpans and large saline or alkaline lakes, and also uses estuaries and coastal waters. The overall population is estimated at 550,000 to 680,000 individuals, and the Palearctic population at 205,000 to 320,000.",
+      "story": "Greater flamingos nest in large, dense colonies on mudflats or islands of large waterbodies, where each pair builds an inverted cone of hardened mud. The Palearctic population breeds from March to June in colonies of up to 20,000 pairs, occasionally up to 200,000 pairs. Juveniles, and to a lesser extent adults, make irregular nomadic movements when water levels or food supplies change. The birds are gregarious and often gather in flocks of 100 or more outside the breeding season.",
+      "when": "Assessed on 7 August 2018 and published in 2019 as Least Concern on the Global Red List of the International Union for Conservation of Nature, with an increasing population trend. The Palearctic population appears to be increasing, while the Asian and sub-Saharan African populations appear to be stable.",
+      "humanRole": "Disturbance at breeding colonies, for example by tourists, low flying aircraft and all terrain vehicles, lowers breeding success. Other threats include lead poisoning from ingested lead shot, collisions with fences and powerlines, pollution and falling water levels that let foxes and feral dogs reach nests. In Egypt large numbers of adults are shot or captured to be sold in markets, and eggs are collected from colonies in some areas.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Phoenicopterus roseus, The IUCN Red List of Threatened Species (2019)",
+          "url": "https://www.iucnredlist.org/species/22697360/155527405"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Phoenicopterus roseus (greater flamingo)",
+          "url": "https://animaldiversity.org/accounts/Phoenicopterus_roseus/"
+        },
+        {
+          "label": "Ministry of Natural Resources and Environment of Russia, Order No. 162 of 24 March 2020: List of wildlife species listed in the Red Data Book of the Russian Federation (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Polish Avifaunistic Commission, List of birds recorded in Poland (Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce)",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Latvian Ornithological Society, journal Putni dabā 84 (2019/1): On the status of the greater flamingo in Latvia (Par sārtā flaminga statusu Latvijā)",
+          "url": "https://putnidaba.lob.lv/par-sarta-flaminga-statusu-latvija/"
+        }
+      ],
+      "image": {
+        "caption": "A greater flamingo standing in shallow water among reeds in Amboseli National Park, Kenya.",
+        "credit": "Photo: Diego Delso, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

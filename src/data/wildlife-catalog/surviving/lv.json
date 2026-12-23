@@ -480,6 +480,41 @@
           "url": "https://nene.org/data/population"
         }
       ]
+    },
+    "eurasian-lynx": {
+      "commonName": "Eirāzijas lūsis",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Lielākais no lūšiem, meža kaķis ar pušķiem ausu galos, kas izzuda no lielākās daļas Rietumeiropas un Centrāleiropas un ir atgriezts vairākās valstīs.",
+      "imageAlt": "Eirāzijas lūsis ar plankumainu rūsganbrūnu kažoku, pušķiem ausu galos un īsu asti iet pretī kamerai pa nokritušu koka stumbru pār meža strautu",
+      "what": "Eirāzijas lūsis (Lynx lynx) ir lielākais no lūšiem un vienīgais, kas galvenokārt medī pārnadžus, lai gan tur, kur pārnadžu ir mazāk, tas pārtiek no mazāka medījuma. Tam ir garas kājas, lielas ķepas, īsa aste un melni pušķi ausu galos. Ķermeņa garums ir no 70 līdz 130 cm, augstums skaustā no 60 līdz 65 cm, un tas sver no 18 līdz 36 kg. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā neapdraudētu.",
+      "range": "Sugai ir ļoti plašs izplatības areāls. Tā dzīvo gar mežainām kalnu grēdām Dienvidaustrumeiropā un Centrāleiropā un no Ziemeļeiropas un Austrumeiropas cauri Krievijas boreālajiem mežiem līdz Centrālāzijai un Tibetas plakankalnei. Tās galvenā dzīvesvieta ir plata Dienvidsibīrijas mežu josla no Urālu kalniem līdz Klusajam okeānam. Eiropā un Sibīrijā tā galvenokārt saistīta ar mežiem, kuros ir daudz pārnadžu un pietiekami daudz aizsega medībām, bet Centrālāzijā tā dzīvo arī atklātākās, skraji apmežotās vietās un stepju dzīvotnēs.",
+      "story": "Lūsis tika iznīcināts lielākajā daļā Rietumeiropas un Centrāleiropas, izņemot Karpatu kalnus. Tas saglabājās nelielā teritorijā Balkānos, un lielākas populācijas palika Fennoskandijā, Baltijas valstīs un Krievijas Eiropas daļā. Lai atgrieztu šo slēpto plēsēju, lūši tika izlaisti vairākās Eiropas valstīs, tostarp Šveicē, Slovēnijā, Itālijā, Čehijā, Austrijā, Vācijā un Francijā. Visas atjaunotās populācijas ir nelielas, ar mazāk nekā 200 dzīvniekiem.",
+      "when": "Novērtēts 2014. gada 20. aprīlī un publicēts 2015. gadā kā neapdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar stabilu populācijas tendenci, jo tam ir plašs areāls un stabilas populācijas Eiropas ziemeļos un lielā daļā areāla Āzijā. Dažas izolētas subpopulācijas Eiropā joprojām ir kritiski apdraudētas vai apdraudētas. Eiropas lūšu populācija, neskaitot Krieviju un Baltkrieviju, tiek lēsta no 9 000 līdz 10 000 īpatņu.",
+      "humanRole": "Galvenie draudi Eiropā ir zemā sugas pieņemšana konfliktu dēļ ar medniekiem, bet Ziemeļeiropā arī ar lopkopjiem, vajāšana, dzīvotņu zudums un sadrumstalošana galvenokārt infrastruktūras dēļ, slikta apsaimniekošana un nejauša bojāeja. Juras kalnos cilvēku izraisīta bojāeja, piemēram, ceļu satiksmes negadījumos un malumedniecībā, veidoja 70% no zināmajiem zaudējumiem. Āzijā galvenie draudi ir dzīvotņu sadrumstalošana un zudums, galvenokārt lopkopības, infrastruktūras, resursu ieguves un mežizstrādes dēļ, un malumedniecība, galvenokārt kā atriebība pēc uzbrukumiem mājlopiem vai kažokādu tirdzniecībai.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Lynx lynx, Apdraudēto sugu Sarkanais saraksts (2015)",
+          "url": "https://www.iucnredlist.org/species/12519/121707666"
+        },
+        {
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: Eirāzijas lūsis",
+          "url": "https://animaldiversity.org/accounts/Lynx_lynx/"
+        },
+        {
+          "label": "Kazahstānas Republikas Sarkanā grāmata, 5. izdevums (2026): Turkestānas lūsis",
+          "url": "https://kazredbook.kz/ru/species/lynx-lynx-isabellinus/"
+        },
+        {
+          "label": "Eiropas Komisijas Īstenošanas regula (ES) 2019/2117: CITES pielikums ar sugu nosaukumiem oficiālajās valodās",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "Eirāzijas lūsis iet pa nokritušu koka stumbru Bjalas mežā Polijā.",
+        "credit": "Foto: Rafał Wyszyński, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }
