@@ -1355,5 +1355,26 @@
     "artist": "Davidvraju / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dhole(Asiatic_wild_dog).jpg"
+  },
+  {
+    "file": "schneider-bark-beetle.webp",
+    "slug": "schneider-bark-beetle",
+    "artist": "AfroBrazilian / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boros_schneideri_01.JPG"
+  },
+  {
+    "file": "kulan.webp",
+    "slug": "kulan",
+    "artist": "Petra Kaczensky / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:3_khulan_am_Wasser_Abend.jpg"
+  },
+  {
+    "file": "siamese-crocodile.webp",
+    "slug": "siamese-crocodile",
+    "artist": "Philsacor / Wikimedia Commons",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siamese_crocodile_in_the_wild,_Bueng_Boraphet_Non-hunting_Area.jpg"
   }
 ]

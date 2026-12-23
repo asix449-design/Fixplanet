@@ -965,16 +965,16 @@
           "kind": "measured",
           "sources": [
             {
-              "id": "brit-moloch-len",
-              "url": "https://www.britannica.com/animal/moloch-lizard-species",
-              "title": "Encyclopaedia Britannica: Moloch (Moloch horridus)",
+              "id": "nml-moloch-len",
+              "url": "https://www.liverpoolmuseums.org.uk/artifact/moloch-horridus-gray-1841",
+              "title": "National Museums Liverpool: Moloch horridus Gray, 1841",
               "use": "counted",
               "unit": "m",
               "range": [
                 0.15,
                 0.2
               ],
-              "quote": "Moloch, small (20-centimetre- [8-inch-] long), squat, orange and brown Australian lizard"
+              "quote": "The total length they can reach is 20 cm."
             }
           ],
           "suppliedBy": "bob",
@@ -1017,6 +1017,143 @@
       "provenance": {
         "batch": "daily-2026-12-22",
         "added": "2026-12-22",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "kulan",
+      "scientificName": "Equus hemionus",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "deserts",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Perissodactyla",
+        "family": "Equidae"
+      },
+      "iucn": {
+        "category": "NT",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-23",
+        "assessmentUrl": "https://www.iucnredlist.org/species/7951/238881740",
+        "iucnTaxonId": "7951"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AS"
+          ],
+          "countries": [
+            "MN",
+            "IN",
+            "CN",
+            "KZ",
+            "IR",
+            "IL",
+            "UZ",
+            "TM"
+          ]
+        }
+      },
+      "size": {
+        "height": {
+          "value": 1.4,
+          "unit": "m",
+          "mean": 1.4,
+          "range": [
+            1.3,
+            1.5
+          ],
+          "confidence": "range_midpoint",
+          "basis": "shoulder height, standing",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "krbkz-kulan-height",
+              "url": "https://kazredbook.kz/ru/species/equus-hemionus-kulan/",
+              "title": "Red Data Book of the Republic of Kazakhstan, 5th edition (2026): Turkmen kulan",
+              "use": "counted",
+              "unit": "m",
+              "range": [
+                1.3,
+                1.5
+              ],
+              "quote": "Высота в холке 130–150 см, живой вес 180–260 кг"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-23"
+        },
+        "mass": {
+          "value": 220,
+          "unit": "kg",
+          "mean": 220,
+          "range": [
+            180,
+            260
+          ],
+          "confidence": "range_midpoint",
+          "basis": "adult body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "krbkz-kulan-mass",
+              "url": "https://kazredbook.kz/ru/species/equus-hemionus-kulan/",
+              "title": "Red Data Book of the Republic of Kazakhstan, 5th edition (2026): Turkmen kulan",
+              "use": "counted",
+              "unit": "kg",
+              "range": [
+                180,
+                260
+              ],
+              "quote": "Высота в холке 130–150 см, живой вес 180–260 кг"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-23"
+        }
+      },
+      "image": {
+        "file": "kulan.webp",
+        "kind": "photo",
+        "credit": "Petra Kaczensky / Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:3_khulan_am_Wasser_Abend.jpg",
+        "width": 1200,
+        "height": 788,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Equus hemionus, The IUCN Red List of Threatened Species (2025)",
+          "url": "https://www.iucnredlist.org/species/7951/238881740"
+        },
+        {
+          "label": "Red Data Book of the Republic of Kazakhstan, 5th edition (2026): Turkmen kulan",
+          "url": "https://kazredbook.kz/ru/species/equus-hemionus-kulan/"
+        },
+        {
+          "label": "European Commission, Commission Implementing Regulation (EU) 2019/2117: CITES annex with species names in the official languages",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        },
+        {
+          "label": "Tēzaurs: Kulans (Equus hemionus)",
+          "url": "https://tezaurs.lv/kulans"
+        }
+      ],
+      "provenance": {
+        "batch": "daily-2026-12-23",
+        "added": "2026-12-23",
         "suppliedBy": []
       }
     }

@@ -388,6 +388,41 @@
         "licenseLabel": "Creative Commons Atsauce 2.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "kulan": {
+      "commonName": "Kulans",
+      "nameSource": "https://tezaurs.lv/kulans",
+      "hook": "Izturīgs Āzijas savvaļas ēzelis, kas dzīvo stepēs, pustuksnešos un tuksnešos, karstā laikā dzer gandrīz katru dienu un ir izzudis no 95% sava vēsturiskā izplatības areāla.",
+      "imageAlt": "Smilškrāsas kulanu grupa ar gaišu vēderu un stāvām ausīm uz sausa klajuma dūmakainā tuksneša stepē",
+      "what": "Kulans jeb Āzijas savvaļas ēzelis ir savvaļas zirga radinieks, kura izskats apvieno ēzeļa un zirga pazīmes: lielu galvu, garas ausis un slaiku ķermeni. Pieaugušu dzīvnieku augstums skaustā ir no 130 līdz 150 cm, un to svars ir no 180 līdz 260 kg. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā gandrīz apdraudētu.",
+      "range": "2023. gadā kulans brīvi dzīvoja astoņās valstīs: Mongolijā, Indijā, Ķīnā, Kazahstānā, Irānā, Izraēlā, Uzbekistānā un Turkmenistānā. Tas apdzīvo atklātus sausus apgabalus, piemēram, stepes, tuksneša stepes, pustuksnešus un tuksnešus. Mongolijas dienvidos dzīvo aptuveni 91 000 dzīvnieku jeb ap 84% pasaules populācijas, savukārt visas pārējās populācijas ir daudz mazākas un lielākoties izolētas.",
+      "story": "Kad zāles ir daudz, kulani galvenokārt ganās, bet sausajā sezonā un sausākās dzīvotnēs papildina barību ar krūmiem. Tāpat kā visiem savvaļas zirgiem un ēzeļiem, tiem vajadzīga regulāra piekļuve ūdenim, un izsekošanas pētījumi liecina, ka tie dzer katru dienu, īpaši karstā laikā vai tad, kad augājs ir sauss, pārvietojoties starp ganībām un dzirdinātavu. Ūdens pieejamība lielā mērā nosaka, kur kulani dzīvo un kā tie pārvietojas.",
+      "when": "Novērtēts 2024. gada 28. jūnijā un publicēts 2025. gadā kā gandrīz apdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar stabilu populācijas tendenci un aptuveni 108 300 īpatņiem, no kuriem ap 65 000 ir pieauguši. Nākamo trīs paaudžu laikā tiek prognozēts vismaz 20% samazinājums seno un jaunu draudu dēļ.",
+      "humanRole": "Zemes pārveidošana, pārmērīgas medības un konkurence ar mājlopiem par ganībām un ūdeni lika kulanam izzust no 95% tā vēsturiskā areāla. Mūsdienās šiem draudiem pievienojas augošs mājlopu skaits, ganību degradācija un infrastruktūra, piemēram, raktuves, ceļi un dzelzceļi, kas bloķē klejojumu ceļus, un paredzams, ka klimata pārmaiņas stāvokli pasliktinās. Ūdens avotu aizsardzība un atklātu migrācijas ceļu saglabāšana ir būtiska sugas nākotnei.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: kulans, Apdraudēto sugu Sarkanais saraksts (2025)",
+          "url": "https://www.iucnredlist.org/species/7951/238881740"
+        },
+        {
+          "label": "Kazahstānas Republikas Sarkanā grāmata, 5. izdevums (2026): Turkmēnijas kulans",
+          "url": "https://kazredbook.kz/ru/species/equus-hemionus-kulan/"
+        },
+        {
+          "label": "Eiropas Komisijas Īstenošanas regula (ES) 2019/2117 par savvaļas dzīvnieku un augu sugu aizsardzību",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        },
+        {
+          "label": "Tēzaurs: kulans",
+          "url": "https://tezaurs.lv/kulans"
+        }
+      ],
+      "image": {
+        "caption": "Kulanu grupa uz sausa klajuma vakara gaismā.",
+        "credit": "Foto: Petra Kačenska, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 3.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

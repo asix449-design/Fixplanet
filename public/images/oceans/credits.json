@@ -378,5 +378,15 @@
     "license": "Public domain (NASA)",
     "kind": "hosted-original",
     "note": "Satellite view (935 by 536, cropped from the unlabeled 1200 by 800 NASA Earth Observatory Suomi NPP VIIRS frame to remove excess upper space margin) showing emerald-green phytoplankton filaments along the North American Pacific coast fed by cold, nutrient-rich coastal upwelling. No text in the bitmap."
+  },
+  {
+    "file": "ocean-eddies-nasa.webp",
+    "title": "SOS, Sea Surface Height Anomaly",
+    "source": "NASA Scientific Visualization Studio, SVS 5504, satellite altimeter sea surface height anomaly",
+    "url": "https://svs.gsfc.nasa.gov/5504/",
+    "figure": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005504/ssha_weekly_KSC_SOS_08_0-3_10yr_ice_2048x1024_30p_h264.mp4",
+    "license": "Public domain (NASA)",
+    "kind": "hosted-original",
+    "note": "One frame of the flat equirectangular global map of sea surface height anomaly (2048 by 1024 movie, resized to 1200 by 600). Dark blue is lower than average height, red is higher than average; small round patches mark ocean eddies. No text or colour bar in the bitmap."
   }
 ]

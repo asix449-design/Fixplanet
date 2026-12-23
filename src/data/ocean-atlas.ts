@@ -20,6 +20,7 @@ export const oceanAtlasCoreSlugs = [
   'seafloor-topography',
   'ocean-tides',
   'coastal-upwelling',
+  'ocean-eddies',
 ] as const;
 
 export const oceanAtlasSlugs = [
@@ -728,6 +729,28 @@ export const oceanAtlasMeta: OceanAtlasMeta[] = [
       cite(
         "NASA Earth Observatory (2004): Bright Waters off Peru",
         "https://science.nasa.gov/earth/earth-observatory/bright-waters-off-peru-4268/",
+      ),
+    ],
+  },
+  {
+    slug: 'ocean-eddies',
+    preview: "ocean-eddies-nasa.webp",
+    sourceOrg: "NASA Scientific Visualization Studio / NOAA",
+    sourceLabel: "NASA Scientific Visualization Studio, SOS, Sea Surface Height Anomaly (SVS 5504, 2025)",
+    sourceUrl: "https://svs.gsfc.nasa.gov/5504/",
+    usesCoastline: false,
+    sources: [
+      cite(
+        "NASA Scientific Visualization Studio (2025): SOS, Sea Surface Height Anomaly (SVS 5504)",
+        "https://svs.gsfc.nasa.gov/5504/",
+      ),
+      cite(
+        "NOAA National Ocean Service: What is an eddy?",
+        "https://oceanservice.noaa.gov/facts/eddy.html",
+      ),
+      cite(
+        "NOAA Geophysical Fluid Dynamics Laboratory: Ocean Mesoscale Eddies",
+        "https://www.gfdl.noaa.gov/ocean-mesoscale-eddies/",
       ),
     ],
   },

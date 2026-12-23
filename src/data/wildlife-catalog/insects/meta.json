@@ -1225,6 +1225,106 @@
         "added": "2026-12-22",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "schneider-bark-beetle",
+      "scientificName": "Boros schneideri",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "insects",
+      "tags": [],
+      "group": "insect",
+      "taxon": {
+        "class": "Insecta",
+        "order": "Coleoptera",
+        "family": "Boridae"
+      },
+      "iucn": {
+        "category": "NT",
+        "scope": "europe",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-23",
+        "assessmentUrl": "https://www.iucnredlist.org/species/157557/213007074",
+        "iucnTaxonId": "157557"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "EU",
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 12,
+          "unit": "mm",
+          "mean": 12,
+          "range": [
+            10,
+            14
+          ],
+          "confidence": "range_midpoint",
+          "basis": "body length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "lt-redbook-boros-len",
+              "url": "https://www.raudonojiknyga.lt/gyvunai/vabzdziai/209-sneiderio-kirmvabalis-boros-schneideri",
+              "title": "Red Data Book of Lithuania (2021): Šneiderio kirmvabalis, Boros schneideri",
+              "use": "counted",
+              "unit": "mm",
+              "range": [
+                10,
+                14
+              ],
+              "quote": "Suaugę vabalai yra 10–14 mm ilgio"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-23"
+        }
+      },
+      "image": {
+        "file": "schneider-bark-beetle.webp",
+        "kind": "photo",
+        "credit": "AfroBrazilian / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boros_schneideri_01.JPG",
+        "width": 1000,
+        "height": 732,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Boros schneideri, The IUCN Red List of Threatened Species (Europe assessment, 2025)",
+          "url": "https://www.iucnredlist.org/species/157557/213007074"
+        },
+        {
+          "label": "Red Data Book of Lithuania: Šneiderio kirmvabalis, Boros schneideri (2021)",
+          "url": "https://www.raudonojiknyga.lt/gyvunai/vabzdziai/209-sneiderio-kirmvabalis-boros-schneideri"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species",
+          "url": "https://likumi.lv/ta/id/12821"
+        },
+        {
+          "label": "Institute of Nature Conservation, Polish Academy of Sciences: Polska Czerwona Księga Zwierząt, Boros schneideri",
+          "url": "https://www.iop.krakow.pl/pckz/opis7f6f.html?id=59&je=pl"
+        }
+      ],
+      "provenance": {
+        "batch": "daily-2026-12-23",
+        "added": "2026-12-23",
+        "suppliedBy": []
+      }
     }
   ]
 }

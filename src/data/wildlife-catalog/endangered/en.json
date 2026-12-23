@@ -1219,6 +1219,37 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
         "filePageLabel": "File page"
       }
+    },
+    "siamese-crocodile": {
+      "commonName": "Siamese crocodile",
+      "nameSource": "https://www.iucnredlist.org/species/5671/3048087",
+      "hook": "A medium-sized freshwater crocodile of Southeast Asia, once thought almost extinct in the wild and now surviving in small, scattered groups.",
+      "imageAlt": "A Siamese crocodile with a banded tail and an open mouth resting on a muddy bank beside a misty lake with reeds",
+      "what": "The Siamese crocodile (Crocodylus siamensis) is a medium-sized crocodile, and most individuals reach a total length of less than 3.5 m. It lives in lowland freshwater habitats such as slow rivers and streams, lakes, marshes and swamps. The International Union for Conservation of Nature lists the species as Critically Endangered.",
+      "range": "The species historically occurred over much of mainland Southeast Asia and parts of Indonesia. Today wild populations remain in Cambodia, Indonesia, Laos and Thailand, while in Viet Nam they may already have disappeared. Most sites lie between 50 and 200 m above sea level, and the only known population outside mainland Southeast Asia lives at Mesangat Lake in East Kalimantan on Borneo.",
+      "story": "During the wet season crocodiles spread across flooded land, and one radio-tracked animal in Cambodia moved up to 25 km before returning to its dry season site. Females build mound nests on floating vegetation mats or on the banks of lakes and rivers. Clutches found in wild nests held from 11 to 26 eggs.",
+      "when": "Assessed on 23 February 2012 and published in 2012 as Critically Endangered on the Global Red List of the International Union for Conservation of Nature, with a decreasing population trend and an estimated 500 to 1,000 mature individuals. Between 100 and 300 wild adults may remain in Cambodia, and most known sites in Cambodia and Laos support only one or a few animals.",
+      "humanRole": "Commercial hunting for the skin trade in the twentieth century was the main cause of the decline. Illegal collection of eggs and crocodiles, habitat loss, dams on rivers in Cambodia and drowning in fishing gear continue to threaten the remaining groups. The species is listed in Appendix I of the Convention on International Trade in Endangered Species. Protecting breeding sites with ranger patrols and community conservation has reduced poaching in parts of Cambodia.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Crocodylus siamensis, The IUCN Red List of Threatened Species (2012)",
+          "url": "https://www.iucnredlist.org/species/5671/3048087"
+        },
+        {
+          "label": "European Commission, Commission Implementing Regulation (EU) 2019/2117 on the protection of wild fauna and flora species",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        },
+        {
+          "label": "GBIF: Crocodylus siamensis, vernacular names",
+          "url": "https://www.gbif.org/species/2441348"
+        }
+      ],
+      "image": {
+        "caption": "A wild Siamese crocodile resting on the bank of Bueng Boraphet, a large freshwater lake in Thailand.",
+        "credit": "Photo: Philsacor, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Zero 1.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

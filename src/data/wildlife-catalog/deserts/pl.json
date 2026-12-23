@@ -352,7 +352,7 @@
     },
     "thorny-devil": {
       "commonName": "Moloch straszliwy",
-      "nameSource": "https://encyklopedia.pwn.pl/encyklopedia/Moloch.html",
+      "nameSource": "https://www.gbif.org/species/2466435",
       "hook": "Australijska jaszczurka pustynna pokryta od pyska po ogon stożkowatymi kolcami, która pobiera rosę i wilgoć z piasku przez mikroskopijne kanaliki kapilarne w skórze.",
       "imageAlt": "Moloch straszliwy pokryty piaskowymi i brązowymi kolcami idący po czerwonym piasku australijskiej pustyni z uniesionym ogonem",
       "what": "Moloch straszliwy jest niewielką jaszczurką z rodziny agamowatych o całkowitej długości od 15 do 20 cm. Całe jego ciało pokrywają kolczaste stożkowate łuski, a największe wyrastają nad oczami i na kolczastej narośli za szyją, pełniącej funkcję pozornej głowy. Międzynarodowa Unia Ochrony Przyrody zalicza gatunek do kategorii najmniejszej troski.",
@@ -386,6 +386,41 @@
         "caption": "Moloch straszliwy na czerwonym piasku australijskiej pustyni z wyraźnie widocznymi kolcami i uniesionym ogonem.",
         "credit": "Zdjęcie: Jarrod, za pośrednictwem Wikimedia Commons, licencja",
         "licenseLabel": "Creative Commons Uznanie autorstwa 2.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "kulan": {
+      "commonName": "Dziki osioł azjatycki",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Wytrzymały dziki osioł stepów, półpustyń i pustyń Azji, który w upały pije niemal codziennie i zniknął z 95% swojego historycznego zasięgu.",
+      "imageAlt": "Grupa piaskowobeżowych dzikich osłów azjatyckich z jasnym brzuchem i stojącymi uszami na suchej otwartej równinie w zamglonym stepie pustynnym",
+      "what": "Dziki osioł azjatycki, zwany też kułanem, jest dzikim krewnym konia, którego wygląd łączy cechy osła i konia: dużą głowę, długie uszy i smukłą sylwetkę. Dorosłe zwierzęta osiągają w kłębie od 130 do 150 cm wysokości i ważą od 180 do 260 kg. Międzynarodowa Unia Ochrony Przyrody zalicza ten gatunek do gatunków bliskich zagrożenia.",
+      "range": "Według stanu na 2023 rok dziki osioł azjatycki żyje na wolności w ośmiu krajach: Mongolii, Indiach, Chinach, Kazachstanie, Iranie, Izraelu, Uzbekistanie i Turkmenistanie. Zamieszkuje otwarte obszary suche, takie jak stepy, stepy pustynne, półpustynie i pustynie. W południowej Mongolii żyje około 91 000 zwierząt, czyli około 84% światowej populacji, podczas gdy wszystkie pozostałe populacje są znacznie mniejsze i w dużej mierze odizolowane.",
+      "story": "Gdy trawy jest dużo, dzikie osły azjatyckie głównie się pasą, a w porze suchej i w bardziej suchych siedliskach uzupełniają dietę krzewami. Jak wszystkie dzikie konie i osły potrzebują regularnego dostępu do wody, a badania telemetryczne pokazują, że piją codziennie, zwłaszcza gdy jest gorąco lub roślinność jest sucha, przemieszczając się między pastwiskiem a wodopojem. Dostępność wody w dużej mierze decyduje o tym, gdzie żyją i jak się przemieszczają.",
+      "when": "Oceniony 28 czerwca 2024 roku i opublikowany w 2025 roku jako gatunek bliski zagrożenia na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, ze stabilną tendencją liczebności i szacunkową liczbą 108 300 osobników, w tym około 65 000 dorosłych. W ciągu najbliższych trzech pokoleń przewiduje się spadek o co najmniej 20% z powodu dawnych i nowych zagrożeń.",
+      "humanRole": "Przekształcanie gruntów, nadmierne polowania i konkurencja z bydłem o pastwiska i wodę sprawiły, że gatunek zniknął z 95% swojego historycznego zasięgu. Dziś do tych zagrożeń dochodzą rosnąca liczba zwierząt gospodarskich, degradacja pastwisk oraz infrastruktura, taka jak kopalnie, drogi i linie kolejowe, blokująca szlaki wędrówek, a zmiany klimatu mają tę sytuację pogorszyć. Ochrona wodopojów i utrzymanie otwartych szlaków migracji mają kluczowe znaczenie dla przyszłości gatunku.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: dziki osioł azjatycki, Czerwona lista gatunków zagrożonych (2025)",
+          "url": "https://www.iucnredlist.org/species/7951/238881740"
+        },
+        {
+          "label": "Czerwona księga Republiki Kazachstanu, wydanie 5 (2026): kułan turkmeński",
+          "url": "https://kazredbook.kz/ru/species/equus-hemionus-kulan/"
+        },
+        {
+          "label": "Komisja Europejska, rozporządzenie wykonawcze (UE) 2019/2117 w sprawie ochrony gatunków dzikiej fauny i flory",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        },
+        {
+          "label": "Tēzaurs: kułan",
+          "url": "https://tezaurs.lv/kulans"
+        }
+      ],
+      "image": {
+        "caption": "Grupa dzikich osłów azjatyckich na suchej otwartej równinie w wieczornym świetle.",
+        "credit": "Zdjęcie: Petra Kaczensky, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 3.0",
         "filePageLabel": "Strona pliku"
       }
     }
