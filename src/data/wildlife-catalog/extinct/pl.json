@@ -846,6 +846,40 @@
         "licenseLabel": "Creative Commons Zero 1.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "golden-toad": {
+      "commonName": "Incilius periglenes",
+      "hook": "Mała ropucha z mglistego lasu Monteverde w Kostaryce, której samce były jaskrawopomarańczowe, ostatnio odnotowana w 1989 roku.",
+      "imageAlt": "Jaskrawopomarańczowy samiec Incilius periglenes z dużym złocistym okiem siedzący na szerokim zielonym liściu",
+      "what": "Incilius periglenes była małą ropuchą znaną z uderzającej różnicy między płciami. Dorosłe samce były jaskrawopomarańczowe, a samice czarne z szkarłatnymi plamami obrzeżonymi na żółto. Samice miały od 42 do 56 mm długości, a samce od 39 do 48 mm. Żyła w lasach mglistych i niskich lasach górskich i rozmnażała się w okresowych zbiornikach na początku pory deszczowej. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek wymarły.",
+      "range": "Gatunek był znany tylko z Rezerwatu Biologicznego Monteverde w Kostaryce, na wysokości od 1500 do 1620 m. Dawniej był tam pospolity.",
+      "story": "Incilius periglenes ostatni raz rozmnażała się w normalnej liczbie w 1987 roku. W 1988 roku znaleziono tylko osiem samców i dwie samice, a w 1989 roku znaleziono jednego samca, co było ostatnim stwierdzeniem gatunku. Późniejsze szeroko zakrojone poszukiwania nie przyniosły rezultatów.",
+      "when": "Oceniona 11 września 2019 roku i opublikowana w 2020 roku jako gatunek wymarły na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, ponieważ nie odnotowano jej od 1989 roku. W 1996 roku gatunek był uznawany za krytycznie zagrożony.",
+      "humanRole": "Do jej wymarcia prawdopodobnie przyczyniły się ograniczony zasięg, zmiana klimatu, choroba grzybicza chytridiomykoza i zanieczyszczenie powietrza.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Incilius periglenes, Czerwona lista gatunków zagrożonych (2020)",
+          "url": "https://www.iucnredlist.org/species/3172/54357699"
+        },
+        {
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: Incilius periglenes",
+          "url": "https://animaldiversity.org/accounts/Incilius_periglenes/"
+        },
+        {
+          "label": "Kolegium Eurazjatyckiej Komisji Gospodarczej, decyzja nr 134 z 16 sierpnia 2012 r., sekcja 2.7: gatunki dzikiej fauny i flory objęte konwencją CITES, z nazwami rosyjskimi",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Komisja Europejska, rozporządzenie wykonawcze (UE) 2019/2117: załącznik CITES z nazwami gatunków w językach urzędowych",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "Samiec Incilius periglenes na zielonym liściu.",
+        "credit": "Zdjęcie: U.S. Fish and Wildlife Service, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Domena publiczna",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

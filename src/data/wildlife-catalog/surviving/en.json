@@ -555,6 +555,41 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
         "filePageLabel": "File page"
       }
+    },
+    "snow-leopard": {
+      "commonName": "Snow leopard",
+      "nameSource": "https://www.iucnredlist.org/species/22732/300410481",
+      "hook": "A pale, spotted big cat of the high mountains of Central and South Asia, with a very long tail that helps it keep its balance.",
+      "imageAlt": "A snow leopard with pale grey fur marked by dark rosettes and a long thick tail, standing in the dark hollow of a rocky cliff above a snow covered slope",
+      "what": "The snow leopard (Panthera uncia) is a big cat with pale grey fur marked by dark rosettes and a very long, thick tail. An average adult is 100 to 130 cm long, and the average mass of an adult is 35 to 45 kg. Its main prey are wild goats and sheep such as the Asiatic ibex and the blue sheep, and it also takes marmots, pikas, hares and livestock. It is solitary, and cubs stay with their mother for 20 to 22 months. The International Union for Conservation of Nature lists the species as Vulnerable.",
+      "range": "The snow leopard lives in the mountains of Central and South Asia, in a broad arc from southern Siberia through the mountains of Central Asia to the Qinghai Tibet Plateau and the Himalayas. It occurs in 12 countries. Its main habitat is rugged terrain with cliffs, ridges and gullies, typically between 3,000 and 5,000 m in the Himalayas.",
+      "story": "The snow leopard was listed as Endangered until 2008 and has been listed as Vulnerable since 2017. The latest estimate of about 6,118 mature individuals reflects better survey coverage rather than an increase in numbers, and a continuing decline is projected.",
+      "when": "Assessed on 29 March 2026 and published in 2026 as Vulnerable on the Global Red List of the International Union for Conservation of Nature, with a decreasing population trend. The population is estimated at about 6,118 mature individuals.",
+      "humanRole": "Habitat degradation and the loss of prey caused by overgrazing remain widespread threats. Other threats are retaliatory killing after losses of livestock, poaching and trade, free ranging dogs, infrastructure and climate change.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Panthera uncia, The IUCN Red List of Threatened Species (2026)",
+          "url": "https://www.iucnredlist.org/species/22732/300410481"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Uncia uncia (snow leopard)",
+          "url": "https://animaldiversity.org/accounts/Uncia_uncia/"
+        },
+        {
+          "label": "Ministry of Natural Resources and Environment of Russia, Order No. 162 of 24 March 2020: List of wildlife species listed in the Red Data Book of the Russian Federation (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "European Commission, Commission Implementing Regulation (EU) 2019/2117: CITES annex with species names in the official languages",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "A snow leopard standing in a rocky hollow above a snowy slope.",
+        "credit": "Photo: In india travel, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

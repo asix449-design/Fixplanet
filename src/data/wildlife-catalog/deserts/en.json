@@ -529,6 +529,41 @@
         "licenseLabel": "Public domain",
         "filePageLabel": "File page"
       }
+    },
+    "sand-cat": {
+      "commonName": "Sand cat",
+      "nameSource": "https://www.iucnredlist.org/species/8541/50651884",
+      "hook": "A small desert cat with furred feet and large ears, the only cat found mainly in true desert.",
+      "imageAlt": "A sand cat with sandy coloured fur, faint stripes on its legs, large pointed ears and yellow eyes, sitting among dry desert shrubs and looking to the left",
+      "what": "The sand cat (Felis margarita) is a small wild cat with sandy coloured fur, large ears set low on the sides of the head and thick fur on the soles of its feet. Its body is 45 to 57 cm long and it weighs 1.4 to 3.4 kg. It uses burrows as resting places and is mainly active at night. It eats small rodents such as gerbils and jerboas, as well as small birds, reptiles and insects, and it gets the moisture it needs from its prey. The International Union for Conservation of Nature lists the species as Least Concern.",
+      "range": "The sand cat has a wide but patchy distribution in the deserts of North Africa and South West and Central Asia. It is a specialist of sandy desert and lives around sparse vegetation that supports small rodents. On the Arabian Peninsula it also occurs on gravel plains and lava fields.",
+      "story": "The sand cat is the only cat found mainly in true desert, and it lives far from water. It is tolerant of extremes of heat and cold, and its furred feet help it move on hot sand. It can dig quickly to reach prey underground.",
+      "when": "Assessed on 20 April 2014 and published in 2016 as Least Concern on the Global Red List of the International Union for Conservation of Nature, with an unknown population trend. The assessment is marked as needing updating.",
+      "humanRole": "The main threats are habitat degradation and loss, for example through fencing, infrastructure and livestock grazing, which can reduce the prey base. Feral and domestic dogs and cats, trapping and snares, road kills and, locally, the pet trade also affect the species.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Felis margarita, The IUCN Red List of Threatened Species (2016)",
+          "url": "https://www.iucnredlist.org/species/8541/50651884"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Felis margarita (sand cat)",
+          "url": "https://animaldiversity.org/accounts/Felis_margarita/"
+        },
+        {
+          "label": "Red Data Book of the Republic of Kazakhstan, fifth edition: Sand cat (Барханный кот)",
+          "url": "https://kazredbook.kz/ru/species/felis-margarita/"
+        },
+        {
+          "label": "GBIF: Felis margarita, vernacular names from the Catalogue of Life",
+          "url": "https://www.gbif.org/species/2435028"
+        }
+      ],
+      "image": {
+        "caption": "A sand cat sitting among desert shrubs in Kuwait.",
+        "credit": "Photo: Alahamali70, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

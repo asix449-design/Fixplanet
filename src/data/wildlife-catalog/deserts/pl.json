@@ -532,6 +532,41 @@
         "licenseLabel": "Domena publiczna",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "sand-cat": {
+      "commonName": "Kot pustynny",
+      "nameSource": "https://www.gbif.org/species/2435028",
+      "hook": "Mały pustynny kot z owłosionymi łapami i dużymi uszami, jedyny kot żyjący głównie na prawdziwej pustyni.",
+      "imageAlt": "Kot pustynny o piaskowym futrze, słabo widocznych pręgach na nogach, dużych spiczastych uszach i żółtych oczach siedzący wśród suchych pustynnych krzewów i patrzący w lewo",
+      "what": "Kot pustynny (Felis margarita) to mały dziki kot o piaskowym futrze, dużych uszach osadzonych nisko po bokach głowy i gęstym futrze na spodzie łap. Jego ciało ma od 45 do 57 cm długości, a waży od 1,4 do 3,4 kg. Odpoczywa w norach i jest aktywny głównie nocą. Żywi się małymi gryzoniami, takimi jak myszoskoczki i skoczki, a także małymi ptakami, gadami i owadami, i czerpie potrzebną wilgoć ze zdobyczy. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek najmniejszej troski.",
+      "range": "Kot pustynny ma szeroki, ale nierównomierny zasięg na pustyniach Afryki Północnej oraz Azji Południowo-Zachodniej i Środkowej. Jest specjalistą pustyń piaszczystych i żyje w pobliżu rzadkiej roślinności, która utrzymuje małe gryzonie. Na Półwyspie Arabskim występuje także na równinach żwirowych i polach lawowych.",
+      "story": "Kot pustynny jest jedynym kotem żyjącym głównie na prawdziwej pustyni i żyje daleko od wody. Znosi skrajne upały i mrozy, a owłosione łapy pomagają mu poruszać się po gorącym piasku. Potrafi szybko kopać, aby dotrzeć do zdobyczy pod ziemią.",
+      "when": "Oceniony 20 kwietnia 2014 roku i opublikowany w 2016 roku jako gatunek najmniejszej troski na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, z nieznaną tendencją liczebności. Ocena jest oznaczona jako wymagająca aktualizacji.",
+      "humanRole": "Głównymi zagrożeniami są degradacja i utrata siedlisk, na przykład przez grodzenie, infrastrukturę i wypas zwierząt gospodarskich, co może zmniejszyć bazę pokarmową. Na gatunek wpływają także zdziczałe i domowe psy i koty, odławianie w pułapki i sidła, śmierć na drogach oraz lokalnie handel zwierzętami domowymi.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Felis margarita, Czerwona lista gatunków zagrożonych (2016)",
+          "url": "https://www.iucnredlist.org/species/8541/50651884"
+        },
+        {
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: kot pustynny",
+          "url": "https://animaldiversity.org/accounts/Felis_margarita/"
+        },
+        {
+          "label": "Czerwona księga Republiki Kazachstanu, piąte wydanie: kot pustynny",
+          "url": "https://kazredbook.kz/ru/species/felis-margarita/"
+        },
+        {
+          "label": "GBIF: Felis margarita, nazwy zwyczajowe z Catalogue of Life",
+          "url": "https://www.gbif.org/species/2435028"
+        }
+      ],
+      "image": {
+        "caption": "Kot pustynny siedzący wśród pustynnych krzewów w Kuwejcie.",
+        "credit": "Zdjęcie: Alahamali70, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

@@ -837,6 +837,41 @@
         "licenseLabel": "Creative Commons Zero 1.0",
         "filePageLabel": "File page"
       }
+    },
+    "golden-toad": {
+      "commonName": "Golden toad",
+      "nameSource": "https://www.iucnredlist.org/species/3172/54357699",
+      "hook": "A small toad of the cloud forest of Monteverde in Costa Rica, whose males were bright orange, last recorded in 1989.",
+      "imageAlt": "A bright orange male golden toad with a large golden eye, sitting on a broad green leaf",
+      "what": "The golden toad (Incilius periglenes) was a small toad known for the striking difference between the sexes. Adult males were bright orange, while females were black with scarlet blotches edged in yellow. Females were 42 to 56 mm long and males 39 to 48 mm. It lived in cloud and elfin forest and bred in temporary pools at the beginning of the rainy season. The International Union for Conservation of Nature lists the species as Extinct.",
+      "range": "The species was known only from the Monteverde Biological Reserve in Costa Rica, at elevations of 1,500 to 1,620 m. It was formerly common there.",
+      "story": "The golden toad last bred in normal numbers in 1987. In 1988 only eight males and two females could be found, and in 1989 a single male was found, which was the last record of the species. Extensive searches since then have failed to find it.",
+      "when": "Assessed on 11 September 2019 and published in 2020 as Extinct on the Global Red List of the International Union for Conservation of Nature, because it has not been recorded since 1989. In 1996 it was listed as Critically Endangered.",
+      "humanRole": "Its restricted range, climate change, the fungal disease chytridiomycosis and airborne pollution probably contributed to its extinction.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Incilius periglenes, The IUCN Red List of Threatened Species (2020)",
+          "url": "https://www.iucnredlist.org/species/3172/54357699"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Incilius periglenes (golden toad)",
+          "url": "https://animaldiversity.org/accounts/Incilius_periglenes/"
+        },
+        {
+          "label": "Board of the Eurasian Economic Commission, Decision No. 134 of 16 August 2012, section 2.7: wild fauna and flora species covered by CITES, with Russian names",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "European Commission, Commission Implementing Regulation (EU) 2019/2117: CITES annex with species names in the official languages",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "A male golden toad on a green leaf.",
+        "credit": "Photo: U.S. Fish and Wildlife Service, via Wikimedia Commons, licence",
+        "licenseLabel": "Public domain",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

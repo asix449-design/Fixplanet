@@ -273,6 +273,80 @@
         "licenseLabel": "Creative Commons Atsauce 3.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "snowy-owl": {
+      "commonName": "Baltā pūce",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Liela balta arktiskās tundras pūce, kas medī lemingus un ziemā dažkārt aizlido tālu uz dienvidiem.",
+      "imageAlt": "Baltā pūce ar baltu apspalvojumu tumšās svītrās un plankumos, dzeltenām acīm un tumšu, āķveida knābi sēž uz vecas koka konstrukcijas zem pelēkām debesīm",
+      "what": "Baltā pūce (Bubo scandiacus) ir lielākā Arktikas putnu suga. Tās garums ir no 63 līdz 73 cm, vidējais spārnu plētums ir 170 cm, un tā sver no 1450 līdz 1600 g. Tās apspalvojums ir galvenokārt balts, ar tumšām svītrām un plankumiem, kas izteiktāki mātītēm un jaunajiem putniem, un tās kājas un pēdas klāj spalvas. Tās galvenā barība ir lemingi un citas strupastes, bet tā ķer arī zaķus, baltirbes, pīles un vidēja lieluma zosis. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā jutīgu.",
+      "range": "Sugai ir milzīgs izplatības apgabals galvenokārt arktiskos reģionos, no Skandināvijas rietumiem caur Krievijas ziemeļiem līdz Aļaskai, Kanādas ziemeļiem un Grenlandei, un tā reizēm ir ligzdojusi Islandē un Apvienotajā Karalistē. Tā ligzdo atklātā tundrā, parasti zemāk par 300 m. Ziemā daļa putnu pārvietojas tālāk uz dienvidiem, uz Amerikas Savienotajām Valstīm, Eiropas ziemeļiem un Āzijas ziemeļiem.",
+      "story": "Baltā pūce ligzdo seklā iedobē uz zemes. Tā ir galvenokārt gājputnu un klejojoša suga, un tās pārvietošanās ir atkarīga no barības daudzuma. Gados, kad barības ir daudz, izlido vairāk jauno pūču un ziemā uz dienvidiem dodas vairāk pūču; šādu parādību sauc par balto pūču masveida ielidošanu. Līdz 2016. gadam suga tika vērtēta kā neapdraudēta.",
+      "when": "Novērtēta 2021. gada 23. jūlijā un publicēta 2021. gadā kā jutīga suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar populācijas samazināšanās tendenci. Populācija tiek lēsta no 14 000 līdz 28 000 pieaugušu īpatņu.",
+      "humanRole": "Samazināšanās, visticamāk, ir saistīta ar klimata pārmaiņām, kas ietekmē barību, mainot pavasara iestāšanās un sniega kušanas laiku. Citi draudi ir sadursmes ar transportlīdzekļiem, lidmašīnām un elektrolīnijām, elektrotraumas, iekļūšana lapsām izliktos slazdos un sekundāra saindēšanās ar grauzēju ēsmu.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Bubo scandiacus, Apdraudēto sugu Sarkanais saraksts (2021)",
+          "url": "https://www.iucnredlist.org/species/22689055/205475036"
+        },
+        {
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: baltā pūce",
+          "url": "https://animaldiversity.org/accounts/Nyctea_scandiaca/"
+        },
+        {
+          "label": "Eirāzijas Ekonomikas komisijas kolēģijas 2012. gada 16. augusta lēmums Nr. 134, 2.7. sadaļa: CITES konvencijai pakļautās savvaļas faunas un floras sugas ar krieviskajiem nosaukumiem",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Eiropas Komisijas Īstenošanas regula (ES) 2019/2117: CITES pielikums ar sugu nosaukumiem oficiālajās valodās",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "Baltā pūce sēž uz koka konstrukcijas Šarlotaunā Prinča Edvarda salā Kanādā.",
+        "credit": "Foto: Martin Cathrae, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 2.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "white-stork": {
+      "commonName": "Baltais stārķis",
+      "nameSource": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu",
+      "hook": "Liels melnbalts gājputns, kas ligzdo cilvēku tuvumā un ceļā uz Āfriku planē siltās gaisa plūsmās.",
+      "imageAlt": "Baltais stārķis ar baltu apspalvojumu, melnām lidspalvām, garu sarkanu knābi un garām sarkanām kājām stāv pļavā siltā vakara gaismā, fonā izplūduši koki",
+      "what": "Baltais stārķis (Ciconia ciconia) ir liels putns ar baltu apspalvojumu, melnām lidspalvām, garu sarkanu knābi un garām sarkanām kājām. Pieauguši putni ir no 100 līdz 115 cm augsti, to spārnu plētums ir no 155 līdz 165 cm, un tie sver no 5 līdz 10 kg. Tas ēd sīkus zīdītājus, lielus kukaiņus, abiniekus, rāpuļus, sliekas un zivis. Tas būvē lielas ligzdas no zariem kokos, uz jumtiem, elektrolīniju balstiem un stabiem, bieži vietās, kas tiek izmantotas gadu no gada. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā neapdraudētu.",
+      "range": "Baltais stārķis ligzdo lielākajā daļā Eiropas, tostarp Polijā, Ukrainā, Spānijā, Baltkrievijā, Lietuvā un Latvijā, kā arī Ziemeļāfrikā, Rietumāzijā un Centrālāzijā. Tas ziemo galvenokārt Āfrikā uz dienvidiem no Sahāras, un daļa putnu ziemo Dienvidāzijā. Tas dzīvo atklātās vietās, piemēram, seklos purvos, ezeru krastos, palienēs, rīsa laukos un aramzemē.",
+      "story": "Baltais stārķis pārvietojas ar siltu augšupejošu gaisa plūsmu palīdzību, tāpēc tas izvairās no gariem lidojumiem pāri atklātai jūrai un aplido Vidusjūru no rietumiem vai austrumiem. Galvenā aizlidošana no Eiropas ligzdošanas vietām notiek augustā, kad putni lido lielos baros. Āfrikā tas pārvietojas no vietas uz vietu tur, kur parādās barība, piemēram, siseņu bari.",
+      "when": "Novērtēts 2025. gada 5. jūnijā un publicēts 2025. gadā kā neapdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar augošu populācijas tendenci. Populācija tiek lēsta aptuveni no 526 000 līdz 588 000 pieaugušu īpatņu.",
+      "humanRole": "Sugu apdraud mitru pļavu nosusināšana, palu regulēšana palienēs, kā arī lauksaimniecības zemju pārveidošana un intensifikācija. Citi draudi ir ligzdošanas vietu trūkums dažos apgabalos, pesticīdi, sadursmes ar elektrolīnijām un elektrotraumas, kā arī medības migrācijas laikā un ziemošanas vietās.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Ciconia ciconia, Apdraudēto sugu Sarkanais saraksts (2025)",
+          "url": "https://www.iucnredlist.org/species/22697691/281839847"
+        },
+        {
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: baltais stārķis",
+          "url": "https://animaldiversity.org/accounts/Ciconia_ciconia/"
+        },
+        {
+          "label": "GBIF: Ciconia ciconia, tautas nosaukumi no Catalogue of Life",
+          "url": "https://www.gbif.org/species/2481912"
+        },
+        {
+          "label": "Polijas Faunistikas komisija: Polijā konstatēto putnu saraksts (Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce)",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Ministru kabineta noteikumi Nr. 396: Noteikumi par īpaši aizsargājamo sugu un ierobežoti izmantojamo īpaši aizsargājamo sugu sarakstu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "Baltais stārķis stāv pļavā netālu no Bidgoščas Polijā.",
+        "credit": "Foto: Artur Hilbrecht, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

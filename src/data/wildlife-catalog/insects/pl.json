@@ -535,6 +535,41 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "rosalia-longicorn": {
+      "commonName": "Nadobnica alpejska",
+      "nameSource": "https://www.iop.krakow.pl/pckz/opis2897.html?id=139&je=pl",
+      "hook": "Niebieskoszary chrząszcz z rodziny kózkowatych z czarnymi plamami i bardzo długimi, prążkowanymi czułkami, którego larwy rozwijają się w drewnie starych buków.",
+      "imageAlt": "Niebieskoszary chrząszcz kózkowaty z dużymi czarnymi plamami na pokrywach i bardzo długimi czułkami w niebieskie i czarne prążki, siedzący na chropowatej korze starego drzewa, widziany z góry",
+      "what": "Nadobnica alpejska (Rosalia alpina) to chrząszcz z rodziny kózkowatych o niebieskoszarym ciele, czarnych plamach na pokrywach i bardzo długich czułkach w niebieskie i czarne prążki. Jej ciało ma od 15 do 38 mm długości. Jest zależna od martwego drewna, a jej głównym drzewem żywicielskim jest buk, choć niektóre populacje są przystosowane do wiązu i klonu. Dorosłe chrząszcze pojawiają się od czerwca do sierpnia. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek w Europie za gatunek bliski zagrożenia.",
+      "range": "W Europie gatunek występuje w środkowym pasie od północy Półwyspu Iberyjskiego po europejską część Turcji, Karpaty i wschód europejskiej części Rosji. Jego rozmieszczenie w dużej mierze pokrywa się z występowaniem buka, jego głównego żywiciela. Poza Europą występuje także w Afryce Północnej, na Kaukazie i na Bliskim Wschodzie.",
+      "story": "Nadobnica alpejska żyje głównie w dojrzałych lasach bogatych w stare buki, a także na zadrzewionych pastwiskach ze starymi drzewami. Samice składają jaja na uszkodzonych lub niedawno obumarłych pniach wystawionych na słońce albo na dużych martwych gałęziach. Larwy pozostają w drewnie przez dwa lub trzy lata.",
+      "when": "Oceniona 11 stycznia 2023 roku i opublikowana w 2025 roku jako gatunek bliski zagrożenia na europejskiej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, ze stabilną tendencją liczebności. Ostatnia ocena globalna z 1996 roku uznawała gatunek za narażony i jest oznaczona jako wymagająca aktualizacji.",
+      "humanRole": "Głównymi zagrożeniami są długie składowanie ściętego drewna w lesie i późny wywóz, a także stosy kłód układane na skrajach lasu, które przyciągają samice składające jaja, a potem są usuwane. Inne zagrożenia to usuwanie martwego drewna, zwieranie się koron drzew, fragmentacja siedlisk wskutek gospodarki leśnej oraz lokalnie kolekcjonerstwo.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Rosalia alpina, Czerwona lista gatunków zagrożonych (ocena europejska, 2025)",
+          "url": "https://www.iucnredlist.org/species/19743/213002145"
+        },
+        {
+          "label": "Instytut Chemii Organicznej i Biochemii Czeskiej Akademii Nauk, Cerambycidae: Rosalia alpina",
+          "url": "https://www.cerambyx.uochb.cz/rosalia_alpina.php"
+        },
+        {
+          "label": "Ministerstwo Zasobów Naturalnych i Środowiska Rosji, rozporządzenie nr 162 z 24 marca 2020 r.: wykaz gatunków zwierząt wpisanych do Czerwonej księgi Federacji Rosyjskiej (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Instytut Ochrony Przyrody PAN: Polska czerwona księga zwierząt, Rosalia alpina",
+          "url": "https://www.iop.krakow.pl/pckz/opis2897.html?id=139&je=pl"
+        }
+      ],
+      "image": {
+        "caption": "Nadobnica alpejska na korze starego buka w pobliżu Pescasseroli w Abruzji we Włoszech.",
+        "credit": "Zdjęcie: Bouke ten Cate, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

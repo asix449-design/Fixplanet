@@ -4930,6 +4930,129 @@
         "added": "2026-12-24",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "ring-tailed-lemur",
+      "scientificName": "Lemur catta",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "endangered",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Primates",
+        "family": "Lemuridae"
+      },
+      "iucn": {
+        "category": "EN",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-24",
+        "assessmentUrl": "https://www.iucnredlist.org/species/11496/115565760",
+        "iucnTaxonId": "11496"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AF"
+          ],
+          "countries": [
+            "MG"
+          ]
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.425,
+          "unit": "m",
+          "mean": 0.425,
+          "range": [
+            0.39,
+            0.46
+          ],
+          "confidence": "range_midpoint",
+          "basis": "body length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-lemur-len",
+              "url": "https://animaldiversity.org/accounts/Lemur_catta/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Lemur catta (ring-tailed lemur)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                39,
+                46
+              ],
+              "quote": "Ring-tailed lemurs have a body length ranging from 39 to 46 cm in length with a tail ranging in length from 56 to 63cm and an average body weight of 2.2 kg."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        },
+        "mass": {
+          "value": 2.2,
+          "unit": "kg",
+          "mean": 2.2,
+          "confidence": "single_source",
+          "basis": "average adult body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-lemur-mass",
+              "url": "https://animaldiversity.org/accounts/Lemur_catta/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Lemur catta (ring-tailed lemur)",
+              "use": "counted",
+              "unit": "kg",
+              "value": 2.2,
+              "quote": "Ring-tailed lemurs have a body length ranging from 39 to 46 cm in length with a tail ranging in length from 56 to 63cm and an average body weight of 2.2 kg."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        }
+      },
+      "image": {
+        "file": "ring-tailed-lemur.webp",
+        "kind": "photo",
+        "credit": "Hans Bernhard / Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Katta_in_Berenty.jpg",
+        "width": 600,
+        "height": 600,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Lemur catta, The IUCN Red List of Threatened Species (2020)",
+          "url": "https://www.iucnredlist.org/species/11496/115565760"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Lemur catta (ring-tailed lemur)",
+          "url": "https://animaldiversity.org/accounts/Lemur_catta/"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia: On the approval of the Latvian names of primates",
+          "url": "https://likumi.lv/ta/id/203722-par-primatu-latvisko-nosaukumu-apstiprinasanu"
+        },
+        {
+          "label": "GBIF: Lemur catta, vernacular names from the Catalogue of Life",
+          "url": "https://www.gbif.org/species/2436412"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-overnight-batch2-2026-12-24",
+        "added": "2026-12-24",
+        "suppliedBy": []
+      }
     }
   ]
 }

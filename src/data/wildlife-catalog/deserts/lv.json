@@ -532,6 +532,40 @@
         "licenseLabel": "publiskais domēns",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "sand-cat": {
+      "commonName": "Felis margarita",
+      "hook": "Neliels tuksneša kaķis ar apmatotām pēdām un lielām ausīm, vienīgais kaķis, kas dzīvo galvenokārt īstā tuksnesī.",
+      "imageAlt": "Kaķis Felis margarita ar smilšu krāsas kažoku, vāji redzamām svītrām uz kājām, lielām smailām ausīm un dzeltenām acīm sēž starp sausiem tuksneša krūmiem un skatās pa kreisi",
+      "what": "Felis margarita ir neliels savvaļas kaķis ar smilšu krāsas kažoku, lielām ausīm, kas novietotas zemu galvas sānos, un biezu apmatojumu uz ķepu apakšas. Tā ķermeņa garums ir no 45 līdz 57 cm, un tas sver no 1,4 līdz 3,4 kg. Tas atpūšas alās un ir aktīvs galvenokārt naktī. Tas ēd sīkus grauzējus, piemēram, smilšu peles un lēcējpeles, kā arī sīkus putnus, rāpuļus un kukaiņus un iegūst vajadzīgo mitrumu no sava medījuma. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā neapdraudētu.",
+      "range": "Felis margarita ir plašs, bet nevienmērīgs izplatības apgabals Ziemeļāfrikas, Dienvidrietumāzijas un Centrālāzijas tuksnešos. Tā ir smilšu tuksnešu speciāliste un dzīvo pie retas veģetācijas, kurā mīt sīki grauzēji. Arābijas pussalā tā sastopama arī grants līdzenumos un lavas laukos.",
+      "story": "Felis margarita ir vienīgais kaķis, kas dzīvo galvenokārt īstā tuksnesī, un tas dzīvo tālu no ūdens. Tas panes lielu karstumu un aukstumu, un apmatotās pēdas palīdz tam pārvietoties pa karstām smiltīm. Tas spēj ātri rakt, lai sasniegtu medījumu zem zemes.",
+      "when": "Novērtēts 2014. gada 20. aprīlī un publicēts 2016. gadā kā neapdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar nezināmu populācijas tendenci. Novērtējums ir atzīmēts kā atjaunināms.",
+      "humanRole": "Galvenie draudi ir dzīvotņu degradācija un zudums, piemēram, iežogošanas, infrastruktūras un mājlopu ganīšanas dēļ, kas var samazināt barības bāzi. Sugu ietekmē arī savvaļā nonākuši un mājas suņi un kaķi, ķeršana slazdos un cilpās, bojāeja uz ceļiem un vietām tirdzniecība turēšanai mājās.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Felis margarita, Apdraudēto sugu Sarkanais saraksts (2016)",
+          "url": "https://www.iucnredlist.org/species/8541/50651884"
+        },
+        {
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: Felis margarita",
+          "url": "https://animaldiversity.org/accounts/Felis_margarita/"
+        },
+        {
+          "label": "Kazahstānas Republikas Sarkanā grāmata, piektais izdevums: Felis margarita",
+          "url": "https://kazredbook.kz/ru/species/felis-margarita/"
+        },
+        {
+          "label": "GBIF: Felis margarita, tautas nosaukumi no Catalogue of Life",
+          "url": "https://www.gbif.org/species/2435028"
+        }
+      ],
+      "image": {
+        "caption": "Felis margarita sēž starp tuksneša krūmiem Kuveitā.",
+        "credit": "Foto: Alahamali70, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

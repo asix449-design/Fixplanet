@@ -1328,6 +1328,41 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "ring-tailed-lemur": {
+      "commonName": "Kaķu lemurs",
+      "nameSource": "https://likumi.lv/ta/id/203722-par-primatu-latvisko-nosaukumu-apstiprinasanu",
+      "hook": "Madagaskaras dienvidu primāts ar garu asti melnbaltos gredzenos, kas daudz laika pavada uz zemes.",
+      "imageAlt": "Kaķu lemurs ar pelēkbrūnu kažoku, gaišu seju ar tumšiem gredzeniem ap acīm un garu asti melnbaltos gredzenos, kas pacelta uz augšu, iet pa sarkanīgām smiltīm",
+      "what": "Kaķu lemurs (Lemur catta) ir Madagaskaras primāts. Tā ķermeņa garums ir no 39 līdz 46 cm, astes garums no 56 līdz 63 cm, un tā vidējā ķermeņa masa ir 2,2 kg. Tā garajai astei ir melnbalti gredzeni, un ap acīm ir tumši gredzeni. Tam ir daudzveidīga barība, tas ir aktīvs gan dienā, gan naktī, dzīvo sociālās grupās un daudz laika pavada uz zemes. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā apdraudētu.",
+      "range": "Kaķu lemurs sastopams tikai Madagaskarā, salas dienvidu, dienvidrietumu un centrālās daļas dienvidos, līdz 2600 m augstumam. Tas dzīvo ļoti dažādās dzīvotnēs, tostarp galeriju, piekrastes un sausos lapkoku mežos, dzeloņainos krūmājos, krūmājos, augstkalnu krūmājos un uz klinšu atsegumiem.",
+      "story": "Neraugoties uz sugas plašo izplatības apgabalu un pielāgošanās spēju, populāciju blīvums bieži ir ļoti zems, un populācijas lielākoties ir ierobežotas ar izolētiem fragmentiem visā izplatības apgabalā. Tiek pieņemts, ka triju paaudžu laikā skaits ir samazinājies vismaz par 50%.",
+      "when": "Novērtēts 2018. gada 9. maijā un publicēts 2020. gadā kā apdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar populācijas samazināšanās tendenci.",
+      "humanRole": "Vislielākās bažas rada dzīvotņu zudums, medības un dzīvu dzīvnieku ķeršana nelegālai tirdzniecībai ar mājdzīvniekiem. Dzīvotnes turpina sarukt ikgadējas dedzināšanas dēļ, lai ierīkotu ganības, pārmērīgas ganīšanas un koku ciršanas kokogļu ieguvei dēļ, un biežāki sausuma periodi palielina slodzi.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Lemur catta, Apdraudēto sugu Sarkanais saraksts (2020)",
+          "url": "https://www.iucnredlist.org/species/11496/115565760"
+        },
+        {
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: kaķu lemurs",
+          "url": "https://animaldiversity.org/accounts/Lemur_catta/"
+        },
+        {
+          "label": "Ministru kabineta rīkojums: Par primātu latvisko nosaukumu apstiprināšanu",
+          "url": "https://likumi.lv/ta/id/203722-par-primatu-latvisko-nosaukumu-apstiprinasanu"
+        },
+        {
+          "label": "GBIF: Lemur catta, tautas nosaukumi no Catalogue of Life",
+          "url": "https://www.gbif.org/species/2436412"
+        }
+      ],
+      "image": {
+        "caption": "Kaķu lemurs ar paceltu asti iet pa sarkanām smiltīm Berenti Madagaskarā.",
+        "credit": "Foto: Hans Bernhard, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 3.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

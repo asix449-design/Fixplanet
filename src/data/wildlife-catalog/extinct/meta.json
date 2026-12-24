@@ -3542,6 +3542,114 @@
         "added": "2026-12-24",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "golden-toad",
+      "scientificName": "Incilius periglenes",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "extinct",
+      "tags": [],
+      "group": "amphibian",
+      "taxon": {
+        "class": "Amphibia",
+        "order": "Anura",
+        "family": "Bufonidae"
+      },
+      "iucn": {
+        "category": "EX",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-24",
+        "assessmentUrl": "https://www.iucnredlist.org/species/3172/54357699",
+        "iucnTaxonId": "3172"
+      },
+      "flags": {},
+      "extinction": {
+        "year": 1989,
+        "approx": false,
+        "sourceIds": []
+      },
+      "range": {
+        "realm": [
+          "terrestrial",
+          "freshwater"
+        ],
+        "current": {},
+        "former": {
+          "continents": [
+            "NA"
+          ],
+          "countries": [
+            "CR"
+          ]
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.0475,
+          "unit": "m",
+          "mean": 0.0475,
+          "range": [
+            0.039,
+            0.056
+          ],
+          "confidence": "range_midpoint",
+          "basis": "body length, males 39 to 48 mm and females 42 to 56 mm",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-toad-len",
+              "url": "https://animaldiversity.org/accounts/Incilius_periglenes/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Incilius periglenes (golden toad)",
+              "use": "counted",
+              "unit": "mm",
+              "range": [
+                39,
+                56
+              ],
+              "quote": "The females range in length from 42 to 56 mm while the males are 39 to 48 mm."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        }
+      },
+      "image": {
+        "file": "golden-toad.webp",
+        "kind": "photo",
+        "credit": "U.S. Fish and Wildlife Service / Wikimedia Commons",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bufo_periglenes1.jpg",
+        "width": 1150,
+        "height": 767,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Incilius periglenes, The IUCN Red List of Threatened Species (2020)",
+          "url": "https://www.iucnredlist.org/species/3172/54357699"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Incilius periglenes (golden toad)",
+          "url": "https://animaldiversity.org/accounts/Incilius_periglenes/"
+        },
+        {
+          "label": "Board of the Eurasian Economic Commission, Decision No. 134 of 16 August 2012, section 2.7: wild fauna and flora species covered by CITES, with Russian names",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "European Commission, Commission Implementing Regulation (EU) 2019/2117: CITES annex with species names in the official languages",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-overnight-batch2-2026-12-24",
+        "added": "2026-12-24",
+        "suppliedBy": []
+      }
     }
   ]
 }

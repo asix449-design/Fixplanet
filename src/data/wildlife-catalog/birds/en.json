@@ -273,6 +273,80 @@
         "licenseLabel": "Creative Commons Attribution 3.0",
         "filePageLabel": "File page"
       }
+    },
+    "snowy-owl": {
+      "commonName": "Snowy owl",
+      "nameSource": "https://www.iucnredlist.org/species/22689055/205475036",
+      "hook": "A large white owl of the Arctic tundra that hunts lemmings and sometimes moves far south in winter.",
+      "imageAlt": "A snowy owl with white plumage marked by dark bars and spots, yellow eyes and a dark hooked bill, perched on a weathered wooden structure under a grey sky",
+      "what": "The snowy owl (Bubo scandiacus) is the largest bird species of the Arctic. It is 63 to 73 cm long, has an average wingspan of 170 cm and weighs 1,450 to 1,600 g. Its plumage is mainly white, with dark bars and spots that are heavier in females and young birds, and its legs and feet are covered with feathers. Lemmings and other voles are its main food, but it also takes hares, ptarmigans, ducks and medium-sized geese. The International Union for Conservation of Nature lists the species as Vulnerable.",
+      "range": "The species has a huge range across mainly Arctic regions, from western Scandinavia through northern Russia to Alaska, northern Canada and Greenland, and it has occasionally bred in Iceland and the United Kingdom. It breeds on open tundra, usually below 300 m. In winter some birds move further south into the United States, northern Europe and northern Asia.",
+      "story": "The snowy owl nests in a shallow scrape on the ground. It is mostly migratory and nomadic, and its movements follow the abundance of prey. In years when prey is plentiful, more young owls fledge and more owls move south in winter, an event known as a snowy owl irruption. The species was listed as Least Concern until 2016.",
+      "when": "Assessed on 23 July 2021 and published in 2021 as Vulnerable on the Global Red List of the International Union for Conservation of Nature, with a decreasing population trend. The population is estimated at 14,000 to 28,000 mature individuals.",
+      "humanRole": "The decline is probably linked to climate change, which affects prey through changes in the onset of spring and snowmelt. Other threats include collisions with vehicles, aircraft and power lines, electrocution, trapping in traps set for foxes and secondary poisoning by rodent bait.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Bubo scandiacus, The IUCN Red List of Threatened Species (2021)",
+          "url": "https://www.iucnredlist.org/species/22689055/205475036"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Nyctea scandiaca (snowy owl)",
+          "url": "https://animaldiversity.org/accounts/Nyctea_scandiaca/"
+        },
+        {
+          "label": "Board of the Eurasian Economic Commission, Decision No. 134 of 16 August 2012, section 2.7: wild fauna and flora species covered by CITES, with Russian names",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "European Commission, Commission Implementing Regulation (EU) 2019/2117: CITES annex with species names in the official languages",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "A snowy owl perched on a wooden structure in Charlottetown, Prince Edward Island, Canada.",
+        "credit": "Photo: Martin Cathrae, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 2.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "white-stork": {
+      "commonName": "White stork",
+      "nameSource": "https://www.iucnredlist.org/species/22697691/281839847",
+      "hook": "A large black and white migrant that nests close to people and soars on warm air currents on its way to Africa.",
+      "imageAlt": "A white stork with white plumage, black flight feathers, a long red bill and long red legs, standing in a meadow in warm evening light with blurred trees behind",
+      "what": "The white stork (Ciconia ciconia) is a large bird with white plumage, black flight feathers, a long red bill and long red legs. Adults stand 100 to 115 cm tall, have a wingspan of 155 to 165 cm and weigh 5 to 10 kg. It eats small mammals, large insects, amphibians, reptiles, earthworms and fish. It builds large nests of sticks in trees and on roofs, pylons and poles, often at sites used year after year. The International Union for Conservation of Nature lists the species as Least Concern.",
+      "range": "The white stork breeds across most of Europe, including Poland, Ukraine, Spain, Belarus, Lithuania and Latvia, as well as in North Africa and western and central Asia. It winters mainly in sub-Saharan Africa, and some birds winter in South Asia. It lives in open areas such as shallow marshes, lakesides, flood plains, rice fields and arable land.",
+      "story": "The white stork travels with the help of warm rising air currents, so it avoids long crossings of open sea and passes the Mediterranean to the west or to the east. The main departure from the European breeding grounds takes place in August, when the birds travel in large flocks. In Africa it moves from place to place as food, such as swarms of locusts, becomes available.",
+      "when": "Assessed on 5 June 2025 and published in 2025 as Least Concern on the Global Red List of the International Union for Conservation of Nature, with an increasing population trend. The population is estimated at about 526,000 to 588,000 mature individuals.",
+      "humanRole": "The species is threatened by the drainage of wet meadows, flood control on flood plains and the conversion and intensification of farmland. Other threats are a shortage of nest sites in some areas, pesticides, collisions with power lines and electrocution, and hunting during migration and in the winter quarters.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Ciconia ciconia, The IUCN Red List of Threatened Species (2025)",
+          "url": "https://www.iucnredlist.org/species/22697691/281839847"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Ciconia ciconia (white stork)",
+          "url": "https://animaldiversity.org/accounts/Ciconia_ciconia/"
+        },
+        {
+          "label": "GBIF: Ciconia ciconia, vernacular names from the Catalogue of Life",
+          "url": "https://www.gbif.org/species/2481912"
+        },
+        {
+          "label": "Polish Avifaunistic Commission, List of birds recorded in Poland (Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce)",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "A white stork standing in a meadow near Bydgoszcz, Poland.",
+        "credit": "Photo: Artur Hilbrecht, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

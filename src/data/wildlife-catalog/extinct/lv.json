@@ -848,6 +848,41 @@
         "licenseLabel": "Creative Commons Zero 1.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "golden-toad": {
+      "commonName": "Oranžzeltainais krupis",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Neliels Monteverdes miglas meža krupis Kostarikā, kura tēviņi bija koši oranži, pēdējo reizi konstatēts 1989. gadā.",
+      "imageAlt": "Koši oranžs oranžzeltainā krupja tēviņš ar lielu zeltainu aci sēž uz platas zaļas lapas",
+      "what": "Oranžzeltainais krupis (Incilius periglenes) bija neliels krupis, kas bija pazīstams ar krasu atšķirību starp dzimumiem. Pieauguši tēviņi bija koši oranži, bet mātītes melnas ar koši sarkaniem plankumiem dzeltenā apmalē. Mātīšu garums bija no 42 līdz 56 mm, bet tēviņu no 39 līdz 48 mm. Tas dzīvoja miglas un zemajos kalnu mežos un vairojās īslaicīgās ūdenstilpēs lietus sezonas sākumā. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā izmirušu.",
+      "range": "Suga bija zināma tikai no Monteverdes bioloģiskā rezervāta Kostarikā, no 1500 līdz 1620 m augstumā. Agrāk tā tur bija parasta.",
+      "story": "Pēdējo reizi oranžzeltainais krupis parastā skaitā vairojās 1987. gadā. 1988. gadā izdevās atrast tikai astoņus tēviņus un divas mātītes, bet 1989. gadā tika atrasts viens tēviņš, kas bija pēdējais sugas novērojums. Plaši meklējumi kopš tā laika nav devuši rezultātus.",
+      "when": "Novērtēts 2019. gada 11. septembrī un publicēts 2020. gadā kā izmirusi suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā, jo kopš 1989. gada tas nav konstatēts. 1996. gadā suga tika vērtēta kā kritiski apdraudēta.",
+      "humanRole": "Tā izmiršanu, visticamāk, veicināja ierobežotais izplatības apgabals, klimata pārmaiņas, sēnīšu slimība hitridiomikoze un gaisa piesārņojums.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Incilius periglenes, Apdraudēto sugu Sarkanais saraksts (2020)",
+          "url": "https://www.iucnredlist.org/species/3172/54357699"
+        },
+        {
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: oranžzeltainais krupis",
+          "url": "https://animaldiversity.org/accounts/Incilius_periglenes/"
+        },
+        {
+          "label": "Eirāzijas Ekonomikas komisijas kolēģijas 2012. gada 16. augusta lēmums Nr. 134, 2.7. sadaļa: CITES konvencijai pakļautās savvaļas faunas un floras sugas ar krieviskajiem nosaukumiem",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Eiropas Komisijas Īstenošanas regula (ES) 2019/2117: CITES pielikums ar sugu nosaukumiem oficiālajās valodās",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "Oranžzeltainā krupja tēviņš uz zaļas lapas.",
+        "credit": "Foto: U.S. Fish and Wildlife Service, caur Vikikrātuvi, licence",
+        "licenseLabel": "publiskais domēns",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

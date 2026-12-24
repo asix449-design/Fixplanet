@@ -1320,6 +1320,41 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
         "filePageLabel": "File page"
       }
+    },
+    "ring-tailed-lemur": {
+      "commonName": "Ring-tailed lemur",
+      "nameSource": "https://www.iucnredlist.org/species/11496/115565760",
+      "hook": "A primate of southern Madagascar with a long tail ringed in black and white, which spends much of its time on the ground.",
+      "imageAlt": "A ring-tailed lemur with grey brown fur, a pale face with dark rings around the eyes and a long tail with black and white rings held upright, walking on reddish sand",
+      "what": "The ring-tailed lemur (Lemur catta) is a primate of Madagascar. Its body is 39 to 46 cm long, its tail is 56 to 63 cm long, and its average body weight is 2.2 kg. Its long tail has black and white rings, and there are dark rings around its eyes. It has a varied diet, is active both during the day and at night, lives in social groups and spends much time on the ground. The International Union for Conservation of Nature lists the species as Endangered.",
+      "range": "The ring-tailed lemur is found only in Madagascar, in the south, south west and south central parts of the island, at elevations of up to 2,600 m. It lives in a wide range of habitats, including gallery, littoral and dry deciduous forests, spiny bush, scrub, high altitude bush and rocky outcrops.",
+      "story": "Despite the large range and flexibility of the species, population density is often very low, and populations are largely restricted to isolated fragments across the range. A population reduction of at least 50% is suspected over a period of three generations.",
+      "when": "Assessed on 9 May 2018 and published in 2020 as Endangered on the Global Red List of the International Union for Conservation of Nature, with a decreasing population trend.",
+      "humanRole": "Habitat loss, hunting and live capture for the illegal pet trade are the greatest concerns. Habitats continue to shrink because of annual burning to create pasture, overgrazing and the felling of trees for charcoal, and more frequent droughts add to the pressure.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Lemur catta, The IUCN Red List of Threatened Species (2020)",
+          "url": "https://www.iucnredlist.org/species/11496/115565760"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Lemur catta (ring-tailed lemur)",
+          "url": "https://animaldiversity.org/accounts/Lemur_catta/"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia: On the approval of the Latvian names of primates",
+          "url": "https://likumi.lv/ta/id/203722-par-primatu-latvisko-nosaukumu-apstiprinasanu"
+        },
+        {
+          "label": "GBIF: Lemur catta, vernacular names from the Catalogue of Life",
+          "url": "https://www.gbif.org/species/2436412"
+        }
+      ],
+      "image": {
+        "caption": "A ring-tailed lemur walking on red sand with its tail raised, Berenty, Madagascar.",
+        "credit": "Photo: Hans Bernhard, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 3.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

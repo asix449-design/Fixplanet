@@ -1467,5 +1467,54 @@
     "artist": "Naturalis Biodiversity Center / Wikimedia Commons",
     "license": "CC0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.AVES.1670_-_Numenius_tenuirostris_Vieillot,_1817_-_Scolopacidae_-_skin_specimen,_left_lateral_view.jpg"
+  },
+  {
+    "file": "snowy-owl.webp",
+    "slug": "snowy-owl",
+    "artist": "Martin Cathrae / Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bubo_scandiacus_Charlottetown.jpg"
+  },
+  {
+    "file": "white-stork.webp",
+    "slug": "white-stork",
+    "artist": "Artur Hilbrecht / Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bocian_bia%C5%82y_szukaacy_posi%C5%82ku.jpg"
+  },
+  {
+    "file": "sand-cat.webp",
+    "slug": "sand-cat",
+    "artist": "Alahamali70 / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sand_cat_(Kuwait).jpg"
+  },
+  {
+    "file": "rosalia-longicorn.webp",
+    "slug": "rosalia-longicorn",
+    "artist": "Bouke ten Cate / Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alpenboktor_-_rosalia_longicorn_-_Rosalia_alpina.jpg"
+  },
+  {
+    "file": "snow-leopard.webp",
+    "slug": "snow-leopard",
+    "artist": "In india travel / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snow_leopard_in_rock_cavity.jpg"
+  },
+  {
+    "file": "ring-tailed-lemur.webp",
+    "slug": "ring-tailed-lemur",
+    "artist": "Hans Bernhard / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Katta_in_Berenty.jpg"
+  },
+  {
+    "file": "golden-toad.webp",
+    "slug": "golden-toad",
+    "artist": "U.S. Fish and Wildlife Service / Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bufo_periglenes1.jpg"
   }
 ]

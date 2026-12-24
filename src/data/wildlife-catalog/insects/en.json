@@ -535,6 +535,41 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
         "filePageLabel": "File page"
       }
+    },
+    "rosalia-longicorn": {
+      "commonName": "Rosalia longicorn",
+      "nameSource": "https://www.iucnredlist.org/species/19743/213002145",
+      "hook": "A blue grey longhorn beetle with black spots and very long banded antennae, whose larvae develop in the wood of old beech trees.",
+      "imageAlt": "A blue grey longhorn beetle with large black spots on its wing cases and very long antennae banded in blue and black, resting on the rough bark of an old tree, seen from above",
+      "what": "The Rosalia longicorn (Rosalia alpina) is a longhorn beetle with a blue grey body, black spots on its wing cases and very long antennae banded in blue and black. Its body is 15 to 38 mm long. It depends on dead wood, and beech is its main host tree, although some populations are adapted to elm and maple. Adults emerge from June to August. The International Union for Conservation of Nature lists the species as Near Threatened in Europe.",
+      "range": "In Europe the species occurs across a central band from the north of the Iberian Peninsula to European Türkiye, the Carpathians and eastern European Russia. Its distribution mainly follows beech, its main host. Outside Europe it also occurs in North Africa, the Caucasus and the Middle East.",
+      "story": "The Rosalia longicorn lives mainly in mature forests rich in old beech trees, and also in pasture woodland with old trees. Females lay eggs on injured or recently dead trunks that are exposed to the sun, or on large dead branches. The larvae stay in the wood for two or three years.",
+      "when": "Assessed on 11 January 2023 and published in 2025 as Near Threatened in the European Red List of the International Union for Conservation of Nature, with a stable population trend. The last global assessment, from 1996, listed the species as Vulnerable and is marked as needing updating.",
+      "humanRole": "Long storage of felled timber in the forest and late hauling are major threats, as are log piles stacked at forest edges, which attract egg laying females and are later removed. Other threats are the removal of dead wood, canopy closure, habitat fragmentation caused by forest management and, locally, collecting.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Rosalia alpina, The IUCN Red List of Threatened Species (Europe assessment, 2025)",
+          "url": "https://www.iucnredlist.org/species/19743/213002145"
+        },
+        {
+          "label": "Institute of Organic Chemistry and Biochemistry of the Czech Academy of Sciences, Cerambycidae: Rosalia alpina",
+          "url": "https://www.cerambyx.uochb.cz/rosalia_alpina.php"
+        },
+        {
+          "label": "Ministry of Natural Resources and Environment of Russia, Order No. 162 of 24 March 2020: List of wildlife species listed in the Red Data Book of the Russian Federation (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Institute of Nature Conservation, Polish Academy of Sciences: Polish Red Data Book of Animals, Rosalia alpina",
+          "url": "https://www.iop.krakow.pl/pckz/opis2897.html?id=139&je=pl"
+        }
+      ],
+      "image": {
+        "caption": "A Rosalia longicorn on the bark of an old beech near Pescasseroli, Abruzzo, Italy.",
+        "credit": "Photo: Bouke ten Cate, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

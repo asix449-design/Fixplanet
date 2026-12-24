@@ -1331,6 +1331,41 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "ring-tailed-lemur": {
+      "commonName": "Lemur katta",
+      "nameSource": "https://www.gbif.org/species/2436412",
+      "hook": "Naczelny z południowego Madagaskaru z długim ogonem w czarno-białe pierścienie, który dużo czasu spędza na ziemi.",
+      "imageAlt": "Lemur katta o szarobrązowym futrze, jasnej twarzy z ciemnymi obwódkami wokół oczu i długim ogonie w czarno-białe pierścienie uniesionym do góry, idący po czerwonawym piasku",
+      "what": "Lemur katta (Lemur catta) to naczelny z Madagaskaru. Jego ciało ma od 39 do 46 cm długości, ogon od 56 do 63 cm, a średnia masa ciała wynosi 2,2 kg. Jego długi ogon ma czarno-białe pierścienie, a wokół oczu znajdują się ciemne obwódki. Ma zróżnicowaną dietę, jest aktywny zarówno w dzień, jak i w nocy, żyje w grupach społecznych i dużo czasu spędza na ziemi. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek zagrożony.",
+      "range": "Lemur katta występuje tylko na Madagaskarze, w południowej, południowo-zachodniej i środkowopołudniowej części wyspy, na wysokości do 2600 m. Żyje w bardzo różnych siedliskach, w tym w lasach galeriowych, przybrzeżnych i suchych lasach liściastych, w kolczastych zaroślach, zaroślach, wysokogórskich zaroślach i na skalnych wychodniach.",
+      "story": "Mimo dużego zasięgu i elastyczności gatunku zagęszczenie populacji jest często bardzo niskie, a populacje są w dużej mierze ograniczone do izolowanych fragmentów w całym zasięgu. Podejrzewa się spadek liczebności o co najmniej 50% w okresie trzech pokoleń.",
+      "when": "Oceniony 9 maja 2018 roku i opublikowany w 2020 roku jako gatunek zagrożony na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, z tendencją spadkową liczebności.",
+      "humanRole": "Największe obawy budzą utrata siedlisk, polowania i odławianie żywych zwierząt do nielegalnego handlu zwierzętami domowymi. Siedliska nadal się kurczą z powodu corocznego wypalania w celu tworzenia pastwisk, nadmiernego wypasu i wycinania drzew na węgiel drzewny, a częstsze susze zwiększają presję.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Lemur catta, Czerwona lista gatunków zagrożonych (2020)",
+          "url": "https://www.iucnredlist.org/species/11496/115565760"
+        },
+        {
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: lemur katta",
+          "url": "https://animaldiversity.org/accounts/Lemur_catta/"
+        },
+        {
+          "label": "Gabinet Ministrów Łotwy: w sprawie zatwierdzenia łotewskich nazw naczelnych",
+          "url": "https://likumi.lv/ta/id/203722-par-primatu-latvisko-nosaukumu-apstiprinasanu"
+        },
+        {
+          "label": "GBIF: Lemur catta, nazwy zwyczajowe z Catalogue of Life",
+          "url": "https://www.gbif.org/species/2436412"
+        }
+      ],
+      "image": {
+        "caption": "Lemur katta idący po czerwonym piasku z uniesionym ogonem, Berenty, Madagaskar.",
+        "credit": "Zdjęcie: Hans Bernhard, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 3.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

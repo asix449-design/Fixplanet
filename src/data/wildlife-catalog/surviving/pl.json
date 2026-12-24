@@ -554,6 +554,41 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "snow-leopard": {
+      "commonName": "Irbis śnieżny",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Jasny, cętkowany duży kot wysokich gór Azji Środkowej i Południowej z bardzo długim ogonem, który pomaga mu utrzymać równowagę.",
+      "imageAlt": "Irbis śnieżny o jasnoszarym futrze w ciemne rozety i długim, grubym ogonie stojący w ciemnej niszy skalnego urwiska nad ośnieżonym zboczem",
+      "what": "Irbis śnieżny (Panthera uncia) to duży kot o jasnoszarym futrze w ciemne rozety i bardzo długim, grubym ogonie. Dorosły osobnik ma średnio od 100 do 130 cm długości, a średnia masa dorosłego osobnika wynosi od 35 do 45 kg. Jego głównymi ofiarami są dzikie kozy i owce, takie jak koziorożec syberyjski i nahur, a łowi też świstaki, szczekuszki, zające i zwierzęta gospodarskie. Prowadzi samotny tryb życia, a młode pozostają z matką od 20 do 22 miesięcy. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek narażony.",
+      "range": "Irbis śnieżny żyje w górach Azji Środkowej i Południowej, szerokim łukiem od południowej Syberii przez góry Azji Środkowej po Wyżynę Tybetańską i Himalaje. Występuje w 12 krajach. Jego głównym siedliskiem jest urozmaicony teren z urwiskami, grzbietami i wąwozami, w Himalajach zwykle na wysokości od 3000 do 5000 m.",
+      "story": "Do 2008 roku irbis śnieżny był uznawany za gatunek zagrożony, a od 2017 roku jest uznawany za gatunek narażony. Najnowsze szacunki, mówiące o około 6118 dorosłych osobnikach, odzwierciedlają lepsze pokrycie badaniami, a nie wzrost liczebności, i przewiduje się dalszy spadek.",
+      "when": "Oceniony 29 marca 2026 roku i opublikowany w 2026 roku jako gatunek narażony na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, z tendencją spadkową liczebności. Populację szacuje się na około 6118 dorosłych osobników.",
+      "humanRole": "Degradacja siedlisk i ubytek ofiar spowodowane nadmiernym wypasem pozostają powszechnymi zagrożeniami. Inne zagrożenia to odwetowe zabijanie po stratach w stadach, kłusownictwo i handel, wolno biegające psy, infrastruktura oraz zmiana klimatu.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Panthera uncia, Czerwona lista gatunków zagrożonych (2026)",
+          "url": "https://www.iucnredlist.org/species/22732/300410481"
+        },
+        {
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: irbis śnieżny",
+          "url": "https://animaldiversity.org/accounts/Uncia_uncia/"
+        },
+        {
+          "label": "Ministerstwo Zasobów Naturalnych i Środowiska Rosji, rozporządzenie nr 162 z 24 marca 2020 r.: wykaz gatunków zwierząt wpisanych do Czerwonej księgi Federacji Rosyjskiej (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Komisja Europejska, rozporządzenie wykonawcze (UE) 2019/2117: załącznik CITES z nazwami gatunków w językach urzędowych",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "Irbis śnieżny stojący w skalnej niszy nad ośnieżonym zboczem.",
+        "credit": "Zdjęcie: In india travel, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

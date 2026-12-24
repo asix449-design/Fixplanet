@@ -517,6 +517,324 @@
         "added": "2026-12-24",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "snowy-owl",
+      "scientificName": "Bubo scandiacus",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "birds",
+      "tags": [],
+      "group": "bird",
+      "primaryShelfOverride": {
+        "reason": "IUCN lists the snowy owl as Vulnerable; placed on Birds because Under threat takes only CR and EN and the species is one of the best known birds of the Arctic tundra"
+      },
+      "taxon": {
+        "class": "Aves",
+        "order": "Strigiformes",
+        "family": "Strigidae"
+      },
+      "iucn": {
+        "category": "VU",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-24",
+        "assessmentUrl": "https://www.iucnredlist.org/species/22689055/205475036",
+        "iucnTaxonId": "22689055"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "EU",
+            "AS",
+            "NA"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.68,
+          "unit": "m",
+          "mean": 0.68,
+          "range": [
+            0.63,
+            0.73
+          ],
+          "confidence": "range_midpoint",
+          "basis": "total length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-owl-len",
+              "url": "https://animaldiversity.org/accounts/Nyctea_scandiaca/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Nyctea scandiaca (snowy owl)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                63,
+                73
+              ],
+              "quote": "Snowy owls are the largest bird species in the arctic, 63 to 73 cm long with an average wingspan of 170 cm."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        },
+        "wingspan": {
+          "value": 1.7,
+          "unit": "m",
+          "mean": 1.7,
+          "confidence": "single_source",
+          "basis": "average wingspan",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-owl-ws",
+              "url": "https://animaldiversity.org/accounts/Nyctea_scandiaca/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Nyctea scandiaca (snowy owl)",
+              "use": "counted",
+              "unit": "cm",
+              "value": 170,
+              "quote": "Snowy owls are the largest bird species in the arctic, 63 to 73 cm long with an average wingspan of 170 cm."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        },
+        "mass": {
+          "value": 1525,
+          "unit": "g",
+          "mean": 1525,
+          "range": [
+            1450,
+            1600
+          ],
+          "confidence": "range_midpoint",
+          "basis": "adult body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-owl-mass",
+              "url": "https://animaldiversity.org/accounts/Nyctea_scandiaca/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Nyctea scandiaca (snowy owl)",
+              "use": "counted",
+              "unit": "g",
+              "range": [
+                1450,
+                1600
+              ],
+              "quote": "Range mass 1450 to 1600 g"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        }
+      },
+      "image": {
+        "file": "snowy-owl.webp",
+        "kind": "photo",
+        "credit": "Martin Cathrae / Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bubo_scandiacus_Charlottetown.jpg",
+        "width": 1200,
+        "height": 800,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Bubo scandiacus, The IUCN Red List of Threatened Species (2021)",
+          "url": "https://www.iucnredlist.org/species/22689055/205475036"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Nyctea scandiaca (snowy owl)",
+          "url": "https://animaldiversity.org/accounts/Nyctea_scandiaca/"
+        },
+        {
+          "label": "Board of the Eurasian Economic Commission, Decision No. 134 of 16 August 2012, section 2.7: wild fauna and flora species covered by CITES, with Russian names",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "European Commission, Commission Implementing Regulation (EU) 2019/2117: CITES annex with species names in the official languages",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-overnight-batch2-2026-12-24",
+        "added": "2026-12-24",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "white-stork",
+      "scientificName": "Ciconia ciconia",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "birds",
+      "tags": [],
+      "group": "bird",
+      "taxon": {
+        "class": "Aves",
+        "order": "Ciconiiformes",
+        "family": "Ciconiidae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-24",
+        "assessmentUrl": "https://www.iucnredlist.org/species/22697691/281839847",
+        "iucnTaxonId": "22697691"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "EU",
+            "AF",
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "height": {
+          "value": 1.075,
+          "unit": "m",
+          "mean": 1.075,
+          "range": [
+            1.0,
+            1.15
+          ],
+          "confidence": "range_midpoint",
+          "basis": "standing height",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-stork-h",
+              "url": "https://animaldiversity.org/accounts/Ciconia_ciconia/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Ciconia ciconia (white stork)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                100,
+                115
+              ],
+              "quote": "Adults stand from 100 to 115 cm stall"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        },
+        "wingspan": {
+          "value": 1.6,
+          "unit": "m",
+          "mean": 1.6,
+          "range": [
+            1.55,
+            1.65
+          ],
+          "confidence": "range_midpoint",
+          "basis": "wingspan",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-stork-ws",
+              "url": "https://animaldiversity.org/accounts/Ciconia_ciconia/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Ciconia ciconia (white stork)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                155,
+                165
+              ],
+              "quote": "Their wingspan is 155 to 165 cm."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        },
+        "mass": {
+          "value": 7.5,
+          "unit": "kg",
+          "mean": 7.5,
+          "range": [
+            5,
+            10
+          ],
+          "confidence": "range_midpoint",
+          "basis": "adult body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-stork-mass",
+              "url": "https://animaldiversity.org/accounts/Ciconia_ciconia/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Ciconia ciconia (white stork)",
+              "use": "counted",
+              "unit": "g",
+              "range": [
+                5000,
+                10000
+              ],
+              "quote": "Range mass 5000 to 10000 g"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        }
+      },
+      "image": {
+        "file": "white-stork.webp",
+        "kind": "photo",
+        "credit": "Artur Hilbrecht / Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bocian_bia%C5%82y_szukaacy_posi%C5%82ku.jpg",
+        "width": 1200,
+        "height": 801,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Ciconia ciconia, The IUCN Red List of Threatened Species (2025)",
+          "url": "https://www.iucnredlist.org/species/22697691/281839847"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Ciconia ciconia (white stork)",
+          "url": "https://animaldiversity.org/accounts/Ciconia_ciconia/"
+        },
+        {
+          "label": "GBIF: Ciconia ciconia, vernacular names from the Catalogue of Life",
+          "url": "https://www.gbif.org/species/2481912"
+        },
+        {
+          "label": "Polish Avifaunistic Commission, List of birds recorded in Poland (Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce)",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-overnight-batch2-2026-12-24",
+        "added": "2026-12-24",
+        "suppliedBy": []
+      }
     }
   ]
 }
