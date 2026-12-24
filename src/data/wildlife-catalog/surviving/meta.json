@@ -1798,6 +1798,404 @@
         "added": "2026-12-23",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "eurasian-otter",
+      "scientificName": "Lutra lutra",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "surviving",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Carnivora",
+        "family": "Mustelidae"
+      },
+      "iucn": {
+        "category": "NT",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-24",
+        "assessmentUrl": "https://www.iucnredlist.org/species/12419/218069689",
+        "iucnTaxonId": "12419"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "freshwater",
+          "terrestrial",
+          "marine"
+        ],
+        "current": {
+          "continents": [
+            "AF",
+            "AS",
+            "EU"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.75,
+          "unit": "m",
+          "mean": 0.75,
+          "range": [
+            0.55,
+            0.95
+          ],
+          "confidence": "range_midpoint",
+          "basis": "body length, head and body",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "ptz-otter-len",
+              "url": "https://pt-zapovednik.ru/vydra/",
+              "title": "Prioksko-Terrasny State Nature Biosphere Reserve: The otter",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                55,
+                95
+              ],
+              "quote": "Длина тела - 55-95 см, хвоста - 26-55 см, масса - 6-10 кг"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        },
+        "mass": {
+          "value": 8,
+          "unit": "kg",
+          "mean": 8,
+          "range": [
+            6,
+            10
+          ],
+          "confidence": "range_midpoint",
+          "basis": "adult body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "ptz-otter-mass",
+              "url": "https://pt-zapovednik.ru/vydra/",
+              "title": "Prioksko-Terrasny State Nature Biosphere Reserve: The otter",
+              "use": "counted",
+              "unit": "kg",
+              "range": [
+                6,
+                10
+              ],
+              "quote": "Длина тела - 55-95 см, хвоста - 26-55 см, масса - 6-10 кг"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        }
+      },
+      "image": {
+        "file": "eurasian-otter.webp",
+        "kind": "photo",
+        "credit": "Erik Christensen / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_otter.3.JPG",
+        "width": 770,
+        "height": 515,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Lutra lutra, The IUCN Red List of Threatened Species (2022)",
+          "url": "https://www.iucnredlist.org/species/12419/218069689"
+        },
+        {
+          "label": "Prioksko-Terrasny State Nature Biosphere Reserve: The otter (Выдра)",
+          "url": "https://pt-zapovednik.ru/vydra/"
+        },
+        {
+          "label": "Board of the Eurasian Economic Commission, Decision No. 134 of 16 August 2012, section 2.7: wild fauna and flora species covered by CITES, with Russian names",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Polish Journal of Laws 2016, item 2183: Regulation of the Minister of the Environment of 16 December 2016 on the protection of animal species",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-overnight-batch1-2026-12-24",
+        "added": "2026-12-24",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "snow-leopard",
+      "scientificName": "Panthera uncia",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "surviving",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Carnivora",
+        "family": "Felidae"
+      },
+      "iucn": {
+        "category": "VU",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-24",
+        "assessmentUrl": "https://www.iucnredlist.org/species/22732/300410481",
+        "iucnTaxonId": "22732"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 1.15,
+          "unit": "m",
+          "mean": 1.15,
+          "range": [
+            1.0,
+            1.3
+          ],
+          "confidence": "range_midpoint",
+          "basis": "average adult length from nose to base of tail",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-leopard-len",
+              "url": "https://animaldiversity.org/accounts/Uncia_uncia/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Uncia uncia (snow leopard)",
+              "use": "counted",
+              "unit": "mm",
+              "range": [
+                1000,
+                1300
+              ],
+              "quote": "the length of an average adult snow leopard is 1000 to 1300 mm, with a tail length of 800 to 1000 mm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        },
+        "mass": {
+          "value": 40,
+          "unit": "kg",
+          "mean": 40,
+          "range": [
+            35,
+            45
+          ],
+          "confidence": "range_midpoint",
+          "basis": "average adult body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-leopard-mass",
+              "url": "https://animaldiversity.org/accounts/Uncia_uncia/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Uncia uncia (snow leopard)",
+              "use": "counted",
+              "unit": "kg",
+              "range": [
+                35,
+                45
+              ],
+              "quote": "In general, the average mass for an adult is 35 to 45 kg with a total range of 25 to 75 kg across the species."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        }
+      },
+      "image": {
+        "file": "snow-leopard.webp",
+        "kind": "photo",
+        "credit": "In india travel / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snow_leopard_in_rock_cavity.jpg",
+        "width": 1000,
+        "height": 667,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Panthera uncia, The IUCN Red List of Threatened Species (2026)",
+          "url": "https://www.iucnredlist.org/species/22732/300410481"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Uncia uncia (snow leopard)",
+          "url": "https://animaldiversity.org/accounts/Uncia_uncia/"
+        },
+        {
+          "label": "Ministry of Natural Resources and Environment of Russia, Order No. 162 of 24 March 2020: List of wildlife species listed in the Red Data Book of the Russian Federation (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "European Commission, Commission Implementing Regulation (EU) 2019/2117: CITES annex with species names in the official languages",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-overnight-batch2-2026-12-24",
+        "added": "2026-12-24",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "grey-seal",
+      "scientificName": "Halichoerus grypus",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "surviving",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Carnivora",
+        "family": "Phocidae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-24",
+        "assessmentUrl": "https://www.iucnredlist.org/species/9660/288662014",
+        "iucnTaxonId": "9660"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "marine",
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "EU",
+            "NA"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 2.0,
+          "unit": "m",
+          "mean": 2.0,
+          "range": [
+            1.8,
+            2.2
+          ],
+          "confidence": "range_midpoint",
+          "basis": "body length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-seal-len",
+              "url": "https://animaldiversity.org/accounts/Halichoerus_grypus/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Halichoerus grypus (grey seal)",
+              "use": "counted",
+              "unit": "m",
+              "range": [
+                1.8,
+                2.2
+              ],
+              "quote": "Range length 1.8 to 2.2 m"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        },
+        "mass": {
+          "value": 185,
+          "unit": "kg",
+          "mean": 185,
+          "range": [
+            150,
+            220
+          ],
+          "confidence": "range_midpoint",
+          "basis": "adult body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-seal-mass",
+              "url": "https://animaldiversity.org/accounts/Halichoerus_grypus/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Halichoerus grypus (grey seal)",
+              "use": "counted",
+              "unit": "kg",
+              "range": [
+                150,
+                220
+              ],
+              "quote": "Range mass 150 to 220 kg"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        }
+      },
+      "image": {
+        "file": "grey-seal.webp",
+        "kind": "photo",
+        "credit": "Nanosanchez / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Halichoerus_grypus_Bonaventure2.jpg",
+        "width": 700,
+        "height": 467,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Halichoerus grypus, The IUCN Red List of Threatened Species (2026)",
+          "url": "https://www.iucnredlist.org/species/9660/288662014"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Halichoerus grypus (grey seal)",
+          "url": "https://animaldiversity.org/accounts/Halichoerus_grypus/"
+        },
+        {
+          "label": "Ministry of Natural Resources and Environment of Russia, Order No. 162 of 24 March 2020: List of wildlife species listed in the Red Data Book of the Russian Federation (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Polish Journal of Laws 2016, item 2183: Regulation of the Minister of the Environment of 16 December 2016 on the protection of animal species",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-overnight-batch3-2026-12-24",
+        "added": "2026-12-24",
+        "suppliedBy": []
+      }
     }
   ]
 }

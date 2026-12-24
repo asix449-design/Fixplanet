@@ -1293,6 +1293,115 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "bornean-orangutan": {
+      "commonName": "Borneo orangutans",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Borneo zemieņu mežu cilvēkpērtiķis, lielākais zīdītājs, kas dzīvo galvenokārt kokos un kura skaits ir krasi samazinājies.",
+      "imageAlt": "Rūsganbrūns pieaudzis Borneo orangutans un orangutana mazulis kopā sēž uz resna koka zara starp zaļām lapām",
+      "what": "Borneo orangutans (Pongo pygmaeus) ir Borneo salas cilvēkpērtiķis. Pieauguši tēviņi ar vaigu izaugumiem ir vidēji 970 mm augsti un sver vidēji 87 kg, bet mātītes vidēji 780 mm un 37 kg. Tas ir lielākais zīdītājs, kas dzīvo galvenokārt kokos, lai gan tas veic arī garus attālumus pa zemi. Tā barība ir galvenokārt augļi, kā arī lapas, miza, ziedi un kukaiņi. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā kritiski apdraudētu.",
+      "range": "Suga dzīvo Indonēzijā, Kalimantānā, un Malaizijā, Sabahā un Saravakā, galvenokārt zemāk par 500 m. Tā ir zemieņu mežu speciāliste un vēsturiski bija visbiežāk sastopama zemieņu mozaīkveida dipterokarpu mežos, tostarp kūdras purvu mežos. 2004. gadā populācija tika lēsta aptuveni 55 000 īpatņu 82 000 km² meža.",
+      "story": "Borneo orangutanu skaits no 1950. līdz 2010. gadam samazinājās par vairāk nekā 60%. Suga ir atkarīga no lieliem mežu masīviem, un mežu zudums un sadrumstalošana ir sadalījuši populācijas mazākās grupās. Ugunsgrēki, īpaši kūdras mežos, palielina dzīvotņu zudumu.",
+      "when": "Novērtēts 2016. gada 8. februārī un publicēts 2024. gadā kā kritiski apdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar populācijas samazināšanās tendenci.",
+      "humanRole": "Galvenie draudi ir dzīvotņu iznīcināšana, degradācija un sadrumstalošana mežizstrādes un mežu pārveidošanas par plantācijām dēļ, medības un atkārtoti mežu ugunsgrēki, īpaši kūdras mežos.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Pongo pygmaeus, Apdraudēto sugu Sarkanais saraksts (2024)",
+          "url": "https://www.iucnredlist.org/species/17975/259043172"
+        },
+        {
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: Borneo orangutans",
+          "url": "https://animaldiversity.org/accounts/Pongo_pygmaeus/"
+        },
+        {
+          "label": "GBIF: Pongo pygmaeus, tautas nosaukumi no Catalogue of Life",
+          "url": "https://www.gbif.org/species/5219532"
+        },
+        {
+          "label": "Eiropas Komisijas Īstenošanas regula (ES) 2019/2117: CITES pielikums ar sugu nosaukumiem oficiālajās valodās",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "Borneo orangutans ar mazuli uz koka zara Tandžungputingas nacionālajā parkā Indonēzijā.",
+        "credit": "Foto: Thomas Fuhrmann, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "ring-tailed-lemur": {
+      "commonName": "Kaķu lemurs",
+      "nameSource": "https://likumi.lv/ta/id/203722-par-primatu-latvisko-nosaukumu-apstiprinasanu",
+      "hook": "Madagaskaras dienvidu primāts ar garu asti melnbaltos gredzenos, kas daudz laika pavada uz zemes.",
+      "imageAlt": "Kaķu lemurs ar pelēkbrūnu kažoku, gaišu seju ar tumšiem gredzeniem ap acīm un garu asti melnbaltos gredzenos, kas pacelta uz augšu, iet pa sarkanīgām smiltīm",
+      "what": "Kaķu lemurs (Lemur catta) ir Madagaskaras primāts. Tā ķermeņa garums ir no 39 līdz 46 cm, astes garums no 56 līdz 63 cm, un tā vidējā ķermeņa masa ir 2,2 kg. Tā garajai astei ir melnbalti gredzeni, un ap acīm ir tumši gredzeni. Tam ir daudzveidīga barība, tas ir aktīvs gan dienā, gan naktī, dzīvo sociālās grupās un daudz laika pavada uz zemes. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā apdraudētu.",
+      "range": "Kaķu lemurs sastopams tikai Madagaskarā, salas dienvidu, dienvidrietumu un centrālās daļas dienvidos, līdz 2600 m augstumam. Tas dzīvo ļoti dažādās dzīvotnēs, tostarp galeriju, piekrastes un sausos lapkoku mežos, dzeloņainos krūmājos, krūmājos, augstkalnu krūmājos un uz klinšu atsegumiem.",
+      "story": "Neraugoties uz sugas plašo izplatības apgabalu un pielāgošanās spēju, populāciju blīvums bieži ir ļoti zems, un populācijas lielākoties ir ierobežotas ar izolētiem fragmentiem visā izplatības apgabalā. Tiek pieņemts, ka triju paaudžu laikā skaits ir samazinājies vismaz par 50%.",
+      "when": "Novērtēts 2018. gada 9. maijā un publicēts 2020. gadā kā apdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar populācijas samazināšanās tendenci.",
+      "humanRole": "Vislielākās bažas rada dzīvotņu zudums, medības un dzīvu dzīvnieku ķeršana nelegālai tirdzniecībai ar mājdzīvniekiem. Dzīvotnes turpina sarukt ikgadējas dedzināšanas dēļ, lai ierīkotu ganības, pārmērīgas ganīšanas un koku ciršanas kokogļu ieguvei dēļ, un biežāki sausuma periodi palielina slodzi.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Lemur catta, Apdraudēto sugu Sarkanais saraksts (2020)",
+          "url": "https://www.iucnredlist.org/species/11496/115565760"
+        },
+        {
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: kaķu lemurs",
+          "url": "https://animaldiversity.org/accounts/Lemur_catta/"
+        },
+        {
+          "label": "Ministru kabineta rīkojums: Par primātu latvisko nosaukumu apstiprināšanu",
+          "url": "https://likumi.lv/ta/id/203722-par-primatu-latvisko-nosaukumu-apstiprinasanu"
+        },
+        {
+          "label": "GBIF: Lemur catta, tautas nosaukumi no Catalogue of Life",
+          "url": "https://www.gbif.org/species/2436412"
+        }
+      ],
+      "image": {
+        "caption": "Kaķu lemurs ar paceltu asti iet pa sarkanām smiltīm Berenti Madagaskarā.",
+        "credit": "Foto: Hans Bernhard, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 3.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "emperor-penguin": {
+      "commonName": "Imperatorpingvīns",
+      "nameSource": "https://tezaurs.lv/imperatorpingv%C4%ABns",
+      "hook": "Lielākais pingvīns, kas vairojas uz Antarktīdas jūras ledus tumšajā ziemā un ko apdraud šī ledus izzušana klimata sasilšanas dēļ.",
+      "imageAlt": "Pieaudzis imperatorpingvīns ar melnu muguru, baltu vēderu un dzelteniem plankumiem uz kakla noliecas pār trim pūkainiem pelēkiem mazuļiem ar baltām maskām uz sejas sniegā",
+      "what": "Imperatorpingvīns (Aptenodytes forsteri) ir lielākais pingvīns. Pieauguši putni ir no 101 līdz 132 cm augsti, to pleznu izpletums ir no 76 līdz 89 cm, un tie sver no 25 līdz 45 kg. Tam ir melna mugura, galva un rīkle, balta ķermeņa apakšpuse un dzeltenīgi oranži plankumi galvas un kakla sānos. Tas pārtiek galvenokārt no zivīm, krila un kalmāriem. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā apdraudētu.",
+      "range": "Imperatorpingvīns dzīvo gar Antarktīdas piekrasti, kur ir vairāk nekā 60 vairošanās vietu. Lielākās kolonijas ar vairāk nekā 15 000 ligzdojošu pāru atrodas Rosa un Vedela jūrā. Tas vairojas gandrīz tikai uz piekrastes jūras ledus, kas piestiprināts pie krasta, bet barojas un maina apspalvojumu dreifējošā pakledū ar plaisām un atklāta ūdens laukumiem.",
+      "story": "Imperatorpingvīni vairojas Antarktīdas ziemā. Pieaugušie putni ierodas kolonijās marta beigās vai aprīlī un dēj olas no maija līdz jūnijam. Mazuļi izšķiļas pēc aptuveni 65 dienām un atstāj koloniju no decembra līdz janvārim. 54 koloniju satelītattēli uzrādīja aptuveni 256 500 ligzdojošu pāru, un pavasara populācijas indekss 50 vietās no 2009. līdz 2018. gadam samazinājās par 9,6%.",
+      "when": "Novērtēts 2026. gada 26. februārī un publicēts 2026. gadā kā apdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar populācijas samazināšanās tendenci. No 2012. līdz 2020. gadam suga tika vērtēta kā gandrīz apdraudēta. Populācija tiek lēsta no 190 000 līdz 280 000 pieaugušu īpatņu.",
+      "humanRole": "Galvenais drauds ir vairošanai, barošanās un apspalvojuma maiņai izmantotā jūras ledus zudums klimata pārmaiņu dēļ, jo samazinās jūras ledus izplatība, platība, blīvums, biezums un pastāvēšanas ilgums. Modeļi lēš, ka ar 45% varbūtību pasaules populācija līdz 2073. gadam samazināsies par vairāk nekā 50%. Tikai būtiska siltumnīcefekta gāzu emisiju samazināšana mazinās šos draudus.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Aptenodytes forsteri, Apdraudēto sugu Sarkanais saraksts (2026)",
+          "url": "https://www.iucnredlist.org/species/22697752/197622453"
+        },
+        {
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: imperatorpingvīns",
+          "url": "https://animaldiversity.org/accounts/Aptenodytes_forsteri/"
+        },
+        {
+          "label": "Valsts Darvina muzejs Maskavā: imperatorpingvīns",
+          "url": "https://www.darwinmuseum.ru/subprojects/exposition?hall=3&id=100305&showcase=4&zone=1"
+        },
+        {
+          "label": "Mielčareks un Čihockis, pasaules putnu poļu nosaukumi (Polskie nazewnictwo ptaków świata) (PDF)",
+          "url": "https://mto-kr.pl/dmdocuments/polskienazewnictwoptakowswiata.pdf"
+        },
+        {
+          "label": "Latvijas Universitātes Tēzaurs: imperatorpingvīns",
+          "url": "https://tezaurs.lv/imperatorpingv%C4%ABns"
+        }
+      ],
+      "image": {
+        "caption": "Pieaudzis imperatorpingvīns ar trim mazuļiem uz sniega Antarktīdā.",
+        "credit": "Foto: Dafna Ben nun, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

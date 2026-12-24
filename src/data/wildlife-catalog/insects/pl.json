@@ -496,6 +496,119 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "european-mantis": {
+      "commonName": "Modliszka zwyczajna",
+      "nameSource": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183",
+      "hook": "Zielony lub brązowy drapieżny owad, który czyha na zdobycz z uniesionymi, kolczastymi przednimi odnóżami i występuje w dużej części świata.",
+      "imageAlt": "Zielona modliszka zwyczajna z uniesionymi kolczastymi przednimi odnóżami stojąca na zwietrzałej szarej drewnianej desce, w tle rozmyte zielone liście",
+      "what": "Modliszka zwyczajna (Mantis religiosa) to drapieżny owad. Długość ciała dorosłych samców, od szczytu głowy do końca odwłoka, wynosi od 56,2 do 63,3 mm, a dorosłych samic 68,44 mm. Dorosłe osobniki są drapieżnikami o szerokim zakresie ofiar i żyją na terenach dzikich oraz w miejskich ogrodach. Jest to jeden z najpospolitszych gatunków modliszek, ale trudno go zaobserwować z powodu skrytego trybu życia i niewielkich lokalnych subpopulacji. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek najmniejszej troski.",
+      "range": "Gatunek jest niemal kosmopolityczny i występuje na wszystkich kontynentach z wyjątkiem Antarktydy i Ameryki Południowej, choć jego obecność w Australii wymaga potwierdzenia. Został wprowadzony w Ameryce Północnej. Jego siedliska obejmują sawanny, zarośla, murawy, pustynie i krajobrazy przekształcone przez człowieka. W regionach północnych dorosłe osobniki pojawiają się latem, a zimę gatunek spędza w postaci kokonu jajowego, który wytrzymuje bardzo mroźne zimy. Dorosłe osobniki znoszą wysokie temperatury w środowiskach półpustynnych.",
+      "story": "Czyhając na zdobycz, modliszka trzyma przednie odnóża złożone przed ciałem. W regionach północnych kokony jajowe pozwalają gatunkowi przetrwać chłodną porę roku, a dorosłe osobniki są aktywne latem. W ocenie zauważono, że gatunek bywa trudny do znalezienia nawet tam, gdzie jest pospolity.",
+      "when": "Oceniona 18 listopada 2015 roku i opublikowana w 2016 roku jako gatunek najmniejszej troski na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, z nieznaną tendencją liczebności. Ocenę oznaczono jako wymagającą aktualizacji.",
+      "humanRole": "Nie ma dowodów na zagrożenia w skali globalnej. Lokalnie do zagrożeń należą kurczenie się siedlisk wskutek urbanizacji i intensywnego rolnictwa, uszkadzanie kokonów jajowych oraz celowe zabijanie tam, gdzie ludzie błędnie uważają tego owada za jadowitego lub szkodliwego.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Mantis religiosa, Czerwona lista gatunków zagrożonych (2016)",
+          "url": "https://www.iucnredlist.org/species/44793247/44798476"
+        },
+        {
+          "label": "Journal of Entomology and Zoology Studies 4(6), 2016: obserwacje cyklu życiowego, godów i kanibalizmu Mantis religiosa religiosa (PDF)",
+          "url": "https://www.entomoljournal.com/archives/2016/vol4issue6/PartG/4-5-177-186.pdf"
+        },
+        {
+          "label": "Instytut Zoologiczny Rosyjskiej Akademii Nauk: rzadkie spotkanie z tygrysem trawiastych dżungli (Mantis religiosa), fotoreportaż Natalii Borisowej",
+          "url": "https://www.zin.ru/ANIMALIA/COLEOPTERA/rus/mantisnb.htm"
+        },
+        {
+          "label": "Dziennik Ustaw 2016 poz. 2183: Rozporządzenie Ministra Środowiska z dnia 16 grudnia 2016 r. w sprawie ochrony gatunkowej zwierząt",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183"
+        },
+        {
+          "label": "Tēzaurs, słownik języka łotewskiego: dievlūdzējs",
+          "url": "https://tezaurs.lv/dievl%C5%ABdz%C4%93js"
+        }
+      ],
+      "image": {
+        "caption": "Modliszka zwyczajna na drewnianej desce we Floridsdorfie w Wiedniu w Austrii.",
+        "credit": "Zdjęcie: Klaus Pahlich, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "rosalia-longicorn": {
+      "commonName": "Nadobnica alpejska",
+      "nameSource": "https://www.iop.krakow.pl/pckz/opis2897.html?id=139&je=pl",
+      "hook": "Niebieskoszary chrząszcz z rodziny kózkowatych z czarnymi plamami i bardzo długimi, prążkowanymi czułkami, którego larwy rozwijają się w drewnie starych buków.",
+      "imageAlt": "Niebieskoszary chrząszcz kózkowaty z dużymi czarnymi plamami na pokrywach i bardzo długimi czułkami w niebieskie i czarne prążki, siedzący na chropowatej korze starego drzewa, widziany z góry",
+      "what": "Nadobnica alpejska (Rosalia alpina) to chrząszcz z rodziny kózkowatych o niebieskoszarym ciele, czarnych plamach na pokrywach i bardzo długich czułkach w niebieskie i czarne prążki. Jej ciało ma od 15 do 38 mm długości. Jest zależna od martwego drewna, a jej głównym drzewem żywicielskim jest buk, choć niektóre populacje są przystosowane do wiązu i klonu. Dorosłe chrząszcze pojawiają się od czerwca do sierpnia. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek w Europie za gatunek bliski zagrożenia.",
+      "range": "W Europie gatunek występuje w środkowym pasie od północy Półwyspu Iberyjskiego po europejską część Turcji, Karpaty i wschód europejskiej części Rosji. Jego rozmieszczenie w dużej mierze pokrywa się z występowaniem buka, jego głównego żywiciela. Poza Europą występuje także w Afryce Północnej, na Kaukazie i na Bliskim Wschodzie.",
+      "story": "Nadobnica alpejska żyje głównie w dojrzałych lasach bogatych w stare buki, a także na zadrzewionych pastwiskach ze starymi drzewami. Samice składają jaja na uszkodzonych lub niedawno obumarłych pniach wystawionych na słońce albo na dużych martwych gałęziach. Larwy pozostają w drewnie przez dwa lub trzy lata.",
+      "when": "Oceniona 11 stycznia 2023 roku i opublikowana w 2025 roku jako gatunek bliski zagrożenia na europejskiej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, ze stabilną tendencją liczebności. Ostatnia ocena globalna z 1996 roku uznawała gatunek za narażony i jest oznaczona jako wymagająca aktualizacji.",
+      "humanRole": "Głównymi zagrożeniami są długie składowanie ściętego drewna w lesie i późny wywóz, a także stosy kłód układane na skrajach lasu, które przyciągają samice składające jaja, a potem są usuwane. Inne zagrożenia to usuwanie martwego drewna, zwieranie się koron drzew, fragmentacja siedlisk wskutek gospodarki leśnej oraz lokalnie kolekcjonerstwo.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Rosalia alpina, Czerwona lista gatunków zagrożonych (ocena europejska, 2025)",
+          "url": "https://www.iucnredlist.org/species/19743/213002145"
+        },
+        {
+          "label": "Instytut Chemii Organicznej i Biochemii Czeskiej Akademii Nauk, Cerambycidae: Rosalia alpina",
+          "url": "https://www.cerambyx.uochb.cz/rosalia_alpina.php"
+        },
+        {
+          "label": "Ministerstwo Zasobów Naturalnych i Środowiska Rosji, rozporządzenie nr 162 z 24 marca 2020 r.: wykaz gatunków zwierząt wpisanych do Czerwonej księgi Federacji Rosyjskiej (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Instytut Ochrony Przyrody PAN: Polska czerwona księga zwierząt, Rosalia alpina",
+          "url": "https://www.iop.krakow.pl/pckz/opis2897.html?id=139&je=pl"
+        }
+      ],
+      "image": {
+        "caption": "Nadobnica alpejska na korze starego buka w pobliżu Pescasseroli w Abruzji we Włoszech.",
+        "credit": "Zdjęcie: Bouke ten Cate, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa 4.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "willowherb-hawkmoth": {
+      "commonName": "Postojak wiesiołkowiec",
+      "nameSource": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183",
+      "hook": "Mały zawisak o ząbkowanych szarozielonych skrzydłach, który o zmierzchu odwiedza kwiaty i którego gąsienice żywią się wierzbownicami i wiesiołkami.",
+      "imageAlt": "Postojak wiesiołkowiec siedzący głową do góry na suchej roślinności, widziany z góry, z ząbkowanymi szarozielonymi przednimi skrzydłami z ciemnymi przepaskami i szarym prążkowanym ciałem",
+      "what": "Postojak wiesiołkowiec (Proserpinus proserpina) to mały zawisak o rozpiętości skrzydeł do 45 mm. Jego przednie skrzydła są szarozielone z ciemnym rysunkiem, a wierzchnia strona tylnych skrzydeł jest żółtopomarańczowa z szeroką czarną obwódką. Brzegi przednich skrzydeł i wewnętrzna część tylnych skrzydeł są wyraźnie ząbkowane. Ubarwienie gąsienic jest bardzo zmienne, od jasnozielonego przez beżowobrązowe po czarnobrązowe, a zamiast rogu na końcu odwłoka, jaki mają gatunki pokrewne, mają plamkę z żółtą i czarną obwódką. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek w Europie za gatunek najmniejszej troski.",
+      "range": "Gatunek występuje od Afryki Północnej przez Europę, Bałkany, wybrzeże Morza Czarnego, Kaukaz i Anatolię po Azję Środkową. W Europie żyje w wielu krajach, w tym w Polsce, na Litwie, Białorusi i Ukrainie. Można go spotkać wszędzie tam, gdzie rosną rośliny pokarmowe gąsienic, na przykład w ziołoroślach nad strumieniami i rowami, na wilgotnych ugorach i zrębach, a także w żwirowniach, kamieniołomach, na nasypach dróg i linii kolejowych, w ogrodach i na nieużytkach poprzemysłowych.",
+      "story": "Dorosłe motyle latają w jednym pokoleniu od maja do lipca i o zmierzchu odwiedzają kwiaty bogate w nektar. Gąsienice żywią się roślinami z rodziny wiesiołkowatych, takimi jak wierzbownice i wiesiołki, a także krwawnicą pospolitą. Motyl zimuje jako poczwarka w ziemi. Gatunek jest bardzo mobilny i często pojawia się w miejscach, gdzie wcześniej go nie stwierdzano.",
+      "when": "Oceniony 2 maja 2024 roku i opublikowany w 2026 roku jako gatunek najmniejszej troski na europejskiej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, ze stabilną tendencją liczebności. W Unii Europejskiej gatunek podlega ścisłej ochronie.",
+      "humanRole": "Nie są znane powszechne ani znaczące zagrożenia dla tego gatunku. Do możliwych długoterminowych zagrożeń należą wysychanie wilgotnych stanowisk wskutek zmiany klimatu, utrata siedlisk przez zabudowę i intensyfikację rolnictwa, stosowanie herbicydów i pestycydów oraz wykaszanie lub oczyszczanie rowów i brzegów w czasie rozwoju jaj i gąsienic.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Proserpinus proserpina, Czerwona lista gatunków zagrożonych (ocena europejska, 2026)",
+          "url": "https://www.iucnredlist.org/species/18366/259945567"
+        },
+        {
+          "label": "Heski Urząd Ochrony Przyrody, Środowiska i Geologii, opis gatunku: postojak wiesiołkowiec (Artensteckbrief Nachtkerzenschwärmer, Proserpinus proserpina), 2023 (PDF)",
+          "url": "https://www.hlnug.de/fileadmin/dokumente/naturschutz/artenschutz/steckbriefe/Schmetterlinge/Steckbriefe/Artensteckbrief_2023_Nachtkerzenschwaermer_Proserpinus_proserpina.pdf"
+        },
+        {
+          "label": "Kolegium Eurazjatyckiej Komisji Gospodarczej, decyzja nr 134 z 16 sierpnia 2012 r., sekcja 2.7: gatunki dzikiej fauny i flory objęte konwencją CITES, z nazwami rosyjskimi",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Dziennik Ustaw 2016 poz. 2183: Rozporządzenie Ministra Środowiska z dnia 16 grudnia 2016 r. w sprawie ochrony gatunkowej zwierząt",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183"
+        },
+        {
+          "label": "Rozporządzenie Gabinetu Ministrów Łotwy nr 396: wykaz gatunków szczególnie chronionych i gatunków szczególnie chronionych o ograniczonym wykorzystaniu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "Postojak wiesiołkowiec siedzący na roślinności w pobliżu Livorno w Toskanii we Włoszech.",
+        "credit": "Zdjęcie: Lucarelli, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 3.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

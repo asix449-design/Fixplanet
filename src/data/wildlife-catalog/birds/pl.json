@@ -234,6 +234,158 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "european-roller": {
+      "commonName": "Kraska",
+      "nameSource": "https://komisjafaunistyczna.pl/lista/",
+      "hook": "Jaskrawoniebieski ptak otwartego krajobrazu, który wypatruje dużych owadów z czatowni i gniazduje w dziuplach drzew.",
+      "imageAlt": "Kraska z turkusową głową i piersią, kasztanowym grzbietem i czarnym dziobem siedząca na suchym, wygiętym źdźble rośliny na rozmytym zielonym tle",
+      "what": "Kraska (Coracias garrulus) to jaskrawo ubarwiony ptak otwartego krajobrazu. Dorosłe ptaki mierzą od 30 do 32 cm długości, mają rozpiętość skrzydeł od 66 do 73 cm i ważą od 120 do 190 g. W Europie gniazduje głównie w opuszczonych dziuplach dzięcioła zielonego w topoli białej, zwłaszcza w lasach łęgowych. Żeruje przeważnie na terenach rolniczych, zwłaszcza na łąkach, a jako czatowni podczas wypatrywania zdobyczy używa żywopłotów, płotów i linii energetycznych. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek najmniejszej troski.",
+      "range": "Podgatunek nominatywny gniazduje od Maroka, południowo-zachodniej i południowo-środkowej Europy oraz Azji Mniejszej na wschód przez północno-zachodni Iran po południowo-zachodnią Syberię. Drugi podgatunek gniazduje od Iraku i Iranu na wschód po Kaszmir oraz na północ po Turkmenistan, południowy Kazachstan i północno-zachodnie Chiny. Gatunek zimuje w dwóch regionach Afryki: od Senegalu na wschód po Kamerun oraz od Etiopii na zachód po Kongo i na południe po Republikę Południowej Afryki. Gniazduje w strefie umiarkowanej, stepowej i śródziemnomorskiej, w nizinnym otwartym krajobrazie z płatami lasów dębowych, dojrzałych borów sosnowych, sadami, mozaiką pól uprawnych i dolinami rzecznymi, a zimuje głównie w suchych zadrzewionych sawannach i na równinach porośniętych krzewami.",
+      "story": "Światową liczebność umieszczono w przedziale od 100 000 do 499 999 dorosłych osobników. Europejską populację lęgową szacuje się na od 75 000 do 158 000 dorosłych osobników. Populacje w północnej Europie silnie się zmniejszyły: na Łotwie liczebność gatunku spadła z kilku tysięcy par do mniej niż 30 par w 2004 i 2012 roku. W Azji Środkowej gatunek uznaje się za stosunkowo pospolity i silny lub umiarkowany spadek jest tam mało prawdopodobny.",
+      "when": "Oceniona 14 sierpnia 2019 roku i opublikowana w 2019 roku jako gatunek najmniejszej troski na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, z tendencją spadkową liczebności. W 2005, 2008 i 2012 roku była uznawana za gatunek bliski zagrożenia. Najnowsza ocena populacji europejskiej wskazuje, że spadek zwolnił do poziomu od około 5 do 20% w ciągu trzech pokoleń.",
+      "humanRole": "W Europie głównymi zagrożeniami są utrata odpowiednich siedlisk lęgowych wskutek zmian w praktykach rolniczych, przekształcania gruntów w monokultury, zaniku miejsc gniazdowych i stosowania pestycydów, które ogranicza dostępność pokarmu. Gatunek jest wrażliwy na zanikanie żywopłotów i lasów łęgowych, które stanowią ważne miejsca do czatowania i gniazdowania. Do innych zagrożeń należy prześladowanie podczas migracji w niektórych krajach śródziemnomorskich, a w Omanie i Indiach setki, a być może tysiące ptaków są odstrzeliwane na pokarm. Działania ochronne w kilku krajach, w tym w Bułgarii, Hiszpanii, Francji i na Węgrzech, przyczyniły się do odbudowy krajowych populacji.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Coracias garrulus, Czerwona lista gatunków zagrożonych (2019)",
+          "url": "https://www.iucnredlist.org/species/22682860/154424974"
+        },
+        {
+          "label": "Madeira Birdwatching: kraska (Coracias garrulus), wymiary",
+          "url": "https://www.madeirabirds.com/european-roller-coracias-garrulus"
+        },
+        {
+          "label": "Ministerstwo Zasobów Naturalnych i Środowiska Rosji, rozporządzenie nr 162 z 24 marca 2020 r.: wykaz gatunków zwierząt wpisanych do Czerwonej księgi Federacji Rosyjskiej (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Rozporządzenie Gabinetu Ministrów Łotwy nr 396: wykaz gatunków szczególnie chronionych i gatunków szczególnie chronionych o ograniczonym wykorzystaniu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "Kraska siedząca na suchym źdźble rośliny w Rumunii.",
+        "credit": "Zdjęcie: Artur Mikołajewski, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa 3.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "snowy-owl": {
+      "commonName": "Sowa śnieżna",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Duża biała sowa arktycznej tundry, która poluje na lemingi i zimą niekiedy zalatuje daleko na południe.",
+      "imageAlt": "Sowa śnieżna o białym upierzeniu w ciemne prążki i plamki, z żółtymi oczami i ciemnym, haczykowatym dziobem, siedząca na zniszczonej drewnianej konstrukcji pod szarym niebem",
+      "what": "Sowa śnieżna (Bubo scandiacus) to największy gatunek ptaka Arktyki. Ma od 63 do 73 cm długości, średnią rozpiętość skrzydeł 170 cm i waży od 1450 do 1600 g. Jej upierzenie jest głównie białe, z ciemnymi prążkami i plamkami, wyraźniejszymi u samic i młodych ptaków, a nogi i stopy są pokryte piórami. Jej głównym pokarmem są lemingi i inne norniki, ale łowi też zające, pardwy, kaczki i średniej wielkości gęsi. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek narażony.",
+      "range": "Gatunek ma ogromny zasięg w głównie arktycznych regionach, od zachodniej Skandynawii przez północną Rosję po Alaskę, północną Kanadę i Grenlandię, a sporadycznie gnieździł się na Islandii i w Wielkiej Brytanii. Gnieździ się w otwartej tundrze, zwykle poniżej 300 m. Zimą część ptaków przenosi się dalej na południe, do Stanów Zjednoczonych, północnej Europy i północnej Azji.",
+      "story": "Sowa śnieżna gnieździ się w płytkim zagłębieniu w ziemi. Jest gatunkiem głównie wędrownym i koczującym, a jej przemieszczenia zależą od obfitości ofiar. W latach obfitości pokarmu więcej młodych sów uzyskuje lotność i więcej sów przenosi się zimą na południe; takie zjawisko nazywa się nalotem sów śnieżnych. Do 2016 roku gatunek był uznawany za gatunek najmniejszej troski.",
+      "when": "Oceniona 23 lipca 2021 roku i opublikowana w 2021 roku jako gatunek narażony na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, z tendencją spadkową liczebności. Populację szacuje się na od 14 000 do 28 000 dorosłych osobników.",
+      "humanRole": "Spadek liczebności jest prawdopodobnie związany ze zmianą klimatu, która wpływa na ofiary przez zmiany terminu nadejścia wiosny i topnienia śniegu. Inne zagrożenia to kolizje z pojazdami, samolotami i liniami energetycznymi, porażenia prądem, wpadanie w pułapki zastawiane na lisy oraz wtórne zatrucia przynętami na gryzonie.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Bubo scandiacus, Czerwona lista gatunków zagrożonych (2021)",
+          "url": "https://www.iucnredlist.org/species/22689055/205475036"
+        },
+        {
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: sowa śnieżna",
+          "url": "https://animaldiversity.org/accounts/Nyctea_scandiaca/"
+        },
+        {
+          "label": "Kolegium Eurazjatyckiej Komisji Gospodarczej, decyzja nr 134 z 16 sierpnia 2012 r., sekcja 2.7: gatunki dzikiej fauny i flory objęte konwencją CITES, z nazwami rosyjskimi",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Komisja Europejska, rozporządzenie wykonawcze (UE) 2019/2117: załącznik CITES z nazwami gatunków w językach urzędowych",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "Sowa śnieżna siedząca na drewnianej konstrukcji w Charlottetown na Wyspie Księcia Edwarda w Kanadzie.",
+        "credit": "Zdjęcie: Martin Cathrae, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 2.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "white-stork": {
+      "commonName": "Bocian biały",
+      "nameSource": "https://komisjafaunistyczna.pl/lista/",
+      "hook": "Duży czarno-biały ptak wędrowny, który gnieździ się blisko ludzi i szybuje na ciepłych prądach powietrza w drodze do Afryki.",
+      "imageAlt": "Bocian biały o białym upierzeniu, czarnych lotkach, długim czerwonym dziobie i długich czerwonych nogach stojący na łące w ciepłym wieczornym świetle, z rozmytymi drzewami w tle",
+      "what": "Bocian biały (Ciconia ciconia) to duży ptak o białym upierzeniu, czarnych lotkach, długim czerwonym dziobie i długich czerwonych nogach. Dorosłe ptaki osiągają od 100 do 115 cm wysokości, mają rozpiętość skrzydeł od 155 do 165 cm i ważą od 5 do 10 kg. Żywi się małymi ssakami, dużymi owadami, płazami, gadami, dżdżownicami i rybami. Buduje duże gniazda z gałęzi na drzewach, dachach, słupach energetycznych i telegraficznych, często w miejscach używanych rok po roku. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek najmniejszej troski.",
+      "range": "Bocian biały gnieździ się w większości Europy, w tym w Polsce, Ukrainie, Hiszpanii, Białorusi, Litwie i Łotwie, a także w Afryce Północnej oraz Azji Zachodniej i Środkowej. Zimuje głównie w Afryce Subsaharyjskiej, a część ptaków zimuje w Azji Południowej. Żyje na terenach otwartych, takich jak płytkie bagna, brzegi jezior, tereny zalewowe, pola ryżowe i grunty orne.",
+      "story": "Bocian biały przemieszcza się z pomocą ciepłych, wznoszących się prądów powietrza, dlatego unika długich przelotów nad otwartym morzem i omija Morze Śródziemne od zachodu lub od wschodu. Główny odlot z europejskich lęgowisk następuje w sierpniu, kiedy ptaki lecą w dużych stadach. W Afryce przenosi się z miejsca na miejsce w miarę pojawiania się pokarmu, na przykład rojów szarańczy.",
+      "when": "Oceniony 5 czerwca 2025 roku i opublikowany w 2025 roku jako gatunek najmniejszej troski na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, z tendencją wzrostową liczebności. Populację szacuje się na od około 526 000 do 588 000 dorosłych osobników.",
+      "humanRole": "Gatunkowi zagrażają osuszanie wilgotnych łąk, regulacja wezbrań na terenach zalewowych oraz przekształcanie i intensyfikacja rolnictwa. Inne zagrożenia to niedobór miejsc lęgowych w niektórych regionach, pestycydy, kolizje z liniami energetycznymi i porażenia prądem oraz polowania podczas wędrówki i na zimowiskach.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Ciconia ciconia, Czerwona lista gatunków zagrożonych (2025)",
+          "url": "https://www.iucnredlist.org/species/22697691/281839847"
+        },
+        {
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: bocian biały",
+          "url": "https://animaldiversity.org/accounts/Ciconia_ciconia/"
+        },
+        {
+          "label": "GBIF: Ciconia ciconia, nazwy zwyczajowe z Catalogue of Life",
+          "url": "https://www.gbif.org/species/2481912"
+        },
+        {
+          "label": "Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Rozporządzenie Gabinetu Ministrów Łotwy nr 396: wykaz gatunków szczególnie chronionych i gatunków szczególnie chronionych o ograniczonym wykorzystaniu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "Bocian biały stojący na łące w pobliżu Bydgoszczy w Polsce.",
+        "credit": "Zdjęcie: Artur Hilbrecht, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa 4.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "black-stork": {
+      "commonName": "Bocian czarny",
+      "nameSource": "https://komisjafaunistyczna.pl/lista/",
+      "hook": "Duży bocian o lśniącym czarnym upierzeniu i czerwonym dziobie, który gnieździ się samotnie w starych lasach i żywi się głównie rybami.",
+      "imageAlt": "Bocian czarny o lśniącym czarnym upierzeniu, białym brzuchu, długim czerwonym dziobie i czerwonych nogach stojący w płytkiej wodzie wśród wysokich zielonych trzcin",
+      "what": "Bocian czarny (Ciconia nigra) to duży ptak o mocnej budowie. Osiąga od 95 do 100 cm wysokości, ma rozpiętość skrzydeł od 144 do 155 cm i waży około 3 kg. Jego ciało jest czarne z zielonym i purpurowym połyskiem, a pierś i brzuch są białe, dziób i nogi zaś szkarłatnoczerwone. Żywi się głównie rybami, ale łowi też płazy, owady, ślimaki, kraby oraz małe gady, ssaki i ptaki. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek najmniejszej troski.",
+      "range": "Bocian czarny gnieździ się w większości Europy, w tym na Łotwie, Litwie, w Polsce i na Białorusi, a dalej na wschód przez Rosję po Azję Wschodnią, a także w południowej Afryce. Ptaki lęgowe z Europy są w większości wędrowne. Żyje w starych, niezakłóconych, luźnych lasach od poziomu morza do wysokości od 2000 do 2500 m i żeruje w płytkich strumieniach, zbiornikach, bagnach, na wilgotnych łąkach i terenach zalewowych.",
+      "story": "Bocian czarny gnieździ się samotnie, a sąsiednie pary są zwykle oddalone od siebie o co najmniej 1 km. Jego duże gniazdo z gałęzi znajduje się na wysokości od 4 do 25 m nad ziemią na dużych drzewach leśnych, a w południowej Afryce i Hiszpanii na klifach, i gniazda są często wykorzystywane ponownie przez kolejne lata. Większość populacji jest w pełni wędrowna i przemieszcza się określonymi szlakami, a część ptaków lęgowych, na przykład w Hiszpanii, pozostaje na miejscu przez cały rok.",
+      "when": "Oceniony 5 czerwca 2025 roku i opublikowany w 2025 roku jako gatunek najmniejszej troski na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, z nieznaną tendencją liczebności. Światową populację szacuje się na od 32 110 do 63 100 osobników, co odpowiada od 21 400 do 42 100 dorosłym osobnikom.",
+      "humanRole": "Głównym zagrożeniem dla gatunku jest degradacja siedlisk. Siedliska lęgowe w Rosji i Europie Wschodniej kurczą się z powodu wylesiania, zwłaszcza niszczenia dużych starych drzew gniazdowych, a także budowy tam i osuszania jezior. Zimowym mokradłom w Afryce zagrażają przekształcanie, intensyfikacja rolnictwa i zanieczyszczenie, a ptaki giną również w kolizjach z liniami energetycznymi i w wyniku polowań, zwłaszcza podczas wędrówki.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Ciconia nigra, Czerwona lista gatunków zagrożonych (2025)",
+          "url": "https://www.iucnredlist.org/species/22697669/281840802"
+        },
+        {
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: bocian czarny",
+          "url": "https://animaldiversity.org/accounts/Ciconia_nigra/"
+        },
+        {
+          "label": "Ministerstwo Zasobów Naturalnych i Środowiska Rosji, rozporządzenie nr 162 z 24 marca 2020 r.: wykaz gatunków zwierząt wpisanych do Czerwonej księgi Federacji Rosyjskiej (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Rozporządzenie Gabinetu Ministrów Łotwy nr 396: wykaz gatunków szczególnie chronionych i gatunków szczególnie chronionych o ograniczonym wykorzystaniu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "Bocian czarny stojący w płytkiej wodzie wśród trzcin w Skala Kallonis na Lesbos w Grecji.",
+        "credit": "Zdjęcie: Frank Vassen, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa 2.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

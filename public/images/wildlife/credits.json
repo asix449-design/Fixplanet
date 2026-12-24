@@ -1418,5 +1418,145 @@
     "artist": "C.H.H. Jerrard / Wikimedia Commons",
     "license": "CC0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paradise_parrot_at_Wondai,_Queensland,_ca._1920.jpg"
+  },
+  {
+    "file": "european-roller.webp",
+    "slug": "european-roller",
+    "artist": "Artur Mikołajewski / Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coracias_garrulus_am.jpg"
+  },
+  {
+    "file": "kiang.webp",
+    "slug": "kiang",
+    "artist": "Asif N Khan / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kiang_-_Ladakh_2022-08-25.jpg"
+  },
+  {
+    "file": "barbary-sheep.webp",
+    "slug": "barbary-sheep",
+    "artist": "U.S. National Park Service, photo by Dan Pawlak / Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barbary_Sheep_(51202627596).jpg"
+  },
+  {
+    "file": "european-mantis.webp",
+    "slug": "european-mantis",
+    "artist": "Klaus Pahlich / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSC_0049_Gottesanbeterin.jpg"
+  },
+  {
+    "file": "eurasian-otter.webp",
+    "slug": "eurasian-otter",
+    "artist": "Erik Christensen / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_otter.3.JPG"
+  },
+  {
+    "file": "bornean-orangutan.webp",
+    "slug": "bornean-orangutan",
+    "artist": "Thomas Fuhrmann / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bornean_orangutan_(Pongo_pygmaeus),_Tanjung_Putting_National_Park_01.jpg"
+  },
+  {
+    "file": "slender-billed-curlew.webp",
+    "slug": "slender-billed-curlew",
+    "artist": "Naturalis Biodiversity Center / Wikimedia Commons",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.AVES.1670_-_Numenius_tenuirostris_Vieillot,_1817_-_Scolopacidae_-_skin_specimen,_left_lateral_view.jpg"
+  },
+  {
+    "file": "snowy-owl.webp",
+    "slug": "snowy-owl",
+    "artist": "Martin Cathrae / Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bubo_scandiacus_Charlottetown.jpg"
+  },
+  {
+    "file": "white-stork.webp",
+    "slug": "white-stork",
+    "artist": "Artur Hilbrecht / Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bocian_bia%C5%82y_szukaacy_posi%C5%82ku.jpg"
+  },
+  {
+    "file": "sand-cat.webp",
+    "slug": "sand-cat",
+    "artist": "Alahamali70 / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sand_cat_(Kuwait).jpg"
+  },
+  {
+    "file": "rosalia-longicorn.webp",
+    "slug": "rosalia-longicorn",
+    "artist": "Bouke ten Cate / Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alpenboktor_-_rosalia_longicorn_-_Rosalia_alpina.jpg"
+  },
+  {
+    "file": "snow-leopard.webp",
+    "slug": "snow-leopard",
+    "artist": "In india travel / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snow_leopard_in_rock_cavity.jpg"
+  },
+  {
+    "file": "ring-tailed-lemur.webp",
+    "slug": "ring-tailed-lemur",
+    "artist": "Hans Bernhard / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Katta_in_Berenty.jpg"
+  },
+  {
+    "file": "golden-toad.webp",
+    "slug": "golden-toad",
+    "artist": "U.S. Fish and Wildlife Service / Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bufo_periglenes1.jpg"
+  },
+  {
+    "file": "black-stork.webp",
+    "slug": "black-stork",
+    "artist": "Frank Vassen / Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Stork_(Ciconia_nigra),_Skala_Kallonis,_Lesvos,_Greece,_11.04.2015_(17172165223).jpg"
+  },
+  {
+    "file": "goitered-gazelle.webp",
+    "slug": "goitered-gazelle",
+    "artist": "Elşad İbrahimov / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_goitered_gazelle,_Shirvan_National_Park,_Azerbaijan.jpg"
+  },
+  {
+    "file": "willowherb-hawkmoth.webp",
+    "slug": "willowherb-hawkmoth",
+    "artist": "Lucarelli / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Proserpinus_proserpina,_Livorno.JPG"
+  },
+  {
+    "file": "grey-seal.webp",
+    "slug": "grey-seal",
+    "artist": "Nanosanchez / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Halichoerus_grypus_Bonaventure2.jpg"
+  },
+  {
+    "file": "emperor-penguin.webp",
+    "slug": "emperor-penguin",
+    "artist": "Dafna Ben nun / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emperor_penguins_in_Antarctica.jpg"
+  },
+  {
+    "file": "pinta-giant-tortoise.webp",
+    "slug": "pinta-giant-tortoise",
+    "artist": "Rein Ketelaars / Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lonesome_George,_2010_(5118522305).jpg"
   }
 ]

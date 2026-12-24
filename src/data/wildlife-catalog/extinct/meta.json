@@ -3371,6 +3371,377 @@
         "added": "2026-12-23",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "slender-billed-curlew",
+      "scientificName": "Numenius tenuirostris",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "extinct",
+      "tags": [
+        "birds"
+      ],
+      "group": "bird",
+      "taxon": {
+        "class": "Aves",
+        "order": "Charadriiformes",
+        "family": "Scolopacidae"
+      },
+      "iucn": {
+        "category": "EX",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-24",
+        "assessmentUrl": "https://www.iucnredlist.org/species/22693185/205993110",
+        "iucnTaxonId": "22693185"
+      },
+      "flags": {},
+      "extinction": {
+        "year": 1995,
+        "approx": false,
+        "sourceIds": []
+      },
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {},
+        "former": {
+          "continents": [
+            "AF",
+            "AS",
+            "EU"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.385,
+          "unit": "m",
+          "mean": 0.385,
+          "range": [
+            0.36,
+            0.41
+          ],
+          "confidence": "range_midpoint",
+          "basis": "total length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "oiseaux-curlew-len",
+              "url": "https://www.oiseaux.net/birds/slender-billed.curlew.html",
+              "title": "Oiseaux.net: Slender-billed Curlew, Numenius tenuirostris",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                36,
+                41
+              ],
+              "quote": "Taille 36 à 41 cm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        },
+        "wingspan": {
+          "value": 0.86,
+          "unit": "m",
+          "mean": 0.86,
+          "range": [
+            0.8,
+            0.92
+          ],
+          "confidence": "range_midpoint",
+          "basis": "wingspan",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "oiseaux-curlew-ws",
+              "url": "https://www.oiseaux.net/birds/slender-billed.curlew.html",
+              "title": "Oiseaux.net: Slender-billed Curlew, Numenius tenuirostris",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                80,
+                92
+              ],
+              "quote": "Envergure 80-92 cm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        },
+        "mass": {
+          "value": 307.5,
+          "unit": "g",
+          "mean": 307.5,
+          "range": [
+            255,
+            360
+          ],
+          "confidence": "range_midpoint",
+          "basis": "adult body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "oiseaux-curlew-mass",
+              "url": "https://www.oiseaux.net/birds/slender-billed.curlew.html",
+              "title": "Oiseaux.net: Slender-billed Curlew, Numenius tenuirostris",
+              "use": "counted",
+              "unit": "g",
+              "range": [
+                255,
+                360
+              ],
+              "quote": "Poids 255 à 360 g"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        }
+      },
+      "image": {
+        "file": "slender-billed-curlew.webp",
+        "kind": "photo",
+        "credit": "Naturalis Biodiversity Center / Wikimedia Commons",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.AVES.1670_-_Numenius_tenuirostris_Vieillot,_1817_-_Scolopacidae_-_skin_specimen,_left_lateral_view.jpg",
+        "width": 1200,
+        "height": 801,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Numenius tenuirostris, The IUCN Red List of Threatened Species (2025)",
+          "url": "https://www.iucnredlist.org/species/22693185/205993110"
+        },
+        {
+          "label": "Oiseaux.net: Slender-billed Curlew, Numenius tenuirostris",
+          "url": "https://www.oiseaux.net/birds/slender-billed.curlew.html"
+        },
+        {
+          "label": "Ministry of Natural Resources and Environment of Russia, Order No. 162 of 24 March 2020: List of wildlife species listed in the Red Data Book of the Russian Federation (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Polish Avifaunistic Commission, List of birds recorded in Poland (Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce)",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-overnight-batch1-2026-12-24",
+        "added": "2026-12-24",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "golden-toad",
+      "scientificName": "Incilius periglenes",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "extinct",
+      "tags": [],
+      "group": "amphibian",
+      "taxon": {
+        "class": "Amphibia",
+        "order": "Anura",
+        "family": "Bufonidae"
+      },
+      "iucn": {
+        "category": "EX",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-24",
+        "assessmentUrl": "https://www.iucnredlist.org/species/3172/54357699",
+        "iucnTaxonId": "3172"
+      },
+      "flags": {},
+      "extinction": {
+        "year": 1989,
+        "approx": false,
+        "sourceIds": []
+      },
+      "range": {
+        "realm": [
+          "terrestrial",
+          "freshwater"
+        ],
+        "current": {},
+        "former": {
+          "continents": [
+            "NA"
+          ],
+          "countries": [
+            "CR"
+          ]
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.0475,
+          "unit": "m",
+          "mean": 0.0475,
+          "range": [
+            0.039,
+            0.056
+          ],
+          "confidence": "range_midpoint",
+          "basis": "body length, males 39 to 48 mm and females 42 to 56 mm",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-toad-len",
+              "url": "https://animaldiversity.org/accounts/Incilius_periglenes/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Incilius periglenes (golden toad)",
+              "use": "counted",
+              "unit": "mm",
+              "range": [
+                39,
+                56
+              ],
+              "quote": "The females range in length from 42 to 56 mm while the males are 39 to 48 mm."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        }
+      },
+      "image": {
+        "file": "golden-toad.webp",
+        "kind": "photo",
+        "credit": "U.S. Fish and Wildlife Service / Wikimedia Commons",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bufo_periglenes1.jpg",
+        "width": 1150,
+        "height": 767,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Incilius periglenes, The IUCN Red List of Threatened Species (2020)",
+          "url": "https://www.iucnredlist.org/species/3172/54357699"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Incilius periglenes (golden toad)",
+          "url": "https://animaldiversity.org/accounts/Incilius_periglenes/"
+        },
+        {
+          "label": "Board of the Eurasian Economic Commission, Decision No. 134 of 16 August 2012, section 2.7: wild fauna and flora species covered by CITES, with Russian names",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "European Commission, Commission Implementing Regulation (EU) 2019/2117: CITES annex with species names in the official languages",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-overnight-batch2-2026-12-24",
+        "added": "2026-12-24",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "pinta-giant-tortoise",
+      "scientificName": "Chelonoidis abingdonii",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "extinct",
+      "tags": [],
+      "group": "reptile",
+      "taxon": {
+        "class": "Reptilia",
+        "order": "Testudines",
+        "family": "Testudinidae"
+      },
+      "iucn": {
+        "category": "EX",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-24",
+        "assessmentUrl": "https://www.iucnredlist.org/species/9017/217759270",
+        "iucnTaxonId": "9017"
+      },
+      "flags": {},
+      "extinction": {
+        "year": 2012,
+        "approx": false,
+        "sourceIds": []
+      },
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {},
+        "former": {
+          "continents": [
+            "SA"
+          ],
+          "countries": [
+            "EC"
+          ]
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.98,
+          "unit": "m",
+          "mean": 0.98,
+          "confidence": "single_source",
+          "basis": "carapace length, upper value (up to 98 cm)",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "naturalis-pinta-len",
+              "url": "https://turtles.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=8165",
+              "title": "Naturalis Biodiversity Center, Turtles of the World: Geochelone abingdoni",
+              "use": "counted",
+              "unit": "cm",
+              "value": 98,
+              "quote": "The black carapace (to 98 cm) is shaped like a saddle"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        }
+      },
+      "image": {
+        "file": "pinta-giant-tortoise.webp",
+        "kind": "photo",
+        "credit": "Rein Ketelaars / Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lonesome_George,_2010_(5118522305).jpg",
+        "width": 1000,
+        "height": 666,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Chelonoidis abingdonii, The IUCN Red List of Threatened Species (2022)",
+          "url": "https://www.iucnredlist.org/species/9017/217759270"
+        },
+        {
+          "label": "Naturalis Biodiversity Center, Turtles of the World: Geochelone abingdoni",
+          "url": "https://turtles.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=8165"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-overnight-batch3-2026-12-24",
+        "added": "2026-12-24",
+        "suppliedBy": []
+      }
     }
   ]
 }

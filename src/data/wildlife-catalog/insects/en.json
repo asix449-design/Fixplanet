@@ -496,6 +496,119 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
         "filePageLabel": "File page"
       }
+    },
+    "european-mantis": {
+      "commonName": "European mantis",
+      "nameSource": "https://www.iucnredlist.org/species/44793247/44798476",
+      "hook": "A green or brown predatory insect that waits for prey with its spined front legs raised, found across much of the world.",
+      "imageAlt": "A green European mantis with raised spined front legs standing on a weathered grey wooden board, with blurred green foliage behind",
+      "what": "The European mantis (Mantis religiosa) is a predatory insect. Adult males measure 56.2 to 63.3 mm in body length, from the top of the head to the tip of the abdomen, and adult females measure 68.44 mm. Adults are generalist predators that live in wild areas and in urban gardens. It is one of the most common mantis species, but it is hard to observe because of its cryptic behaviour and small local subpopulations. The International Union for Conservation of Nature lists the species as Least Concern.",
+      "range": "The species is nearly cosmopolitan and is present on all continents except Antarctica and South America, although its presence in Australia needs confirmation. It has been introduced in North America. Its habitats include savanna, shrubland, grassland, desert and artificial landscapes. In northern regions adults appear in summer, and the species spends the winter as an egg case, which can resist very cold winters. Adults tolerate high temperatures in semi desert environments.",
+      "story": "The mantis holds its front legs folded in front of the body while waiting for prey. In northern regions the egg cases carry the species through the cold season, while adults are active in summer. The assessment notes that the species can be difficult to find even where it is common.",
+      "when": "Assessed on 18 November 2015 and published in 2016 as Least Concern on the Global Red List of the International Union for Conservation of Nature, with an unknown population trend. The assessment is marked as needing updating.",
+      "humanRole": "There is no evidence of threats at the global level. Locally, threats include habitat reduction through urbanisation and intensive agriculture, damage to egg cases, and deliberate killing in places where people wrongly believe the insect is poisonous or harmful.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Mantis religiosa, The IUCN Red List of Threatened Species (2016)",
+          "url": "https://www.iucnredlist.org/species/44793247/44798476"
+        },
+        {
+          "label": "Journal of Entomology and Zoology Studies 4(6), 2016: Observations on the life cycle, mating and cannibalism of Mantis religiosa religiosa (PDF)",
+          "url": "https://www.entomoljournal.com/archives/2016/vol4issue6/PartG/4-5-177-186.pdf"
+        },
+        {
+          "label": "Zoological Institute of the Russian Academy of Sciences: A rare encounter with the tiger of the grass jungle (Mantis religiosa), photo story by Natalia Borisova",
+          "url": "https://www.zin.ru/ANIMALIA/COLEOPTERA/rus/mantisnb.htm"
+        },
+        {
+          "label": "Polish Journal of Laws 2016, item 2183: Regulation of the Minister of the Environment of 16 December 2016 on the protection of animal species",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183"
+        },
+        {
+          "label": "Tēzaurs, Latvian dictionary: dievlūdzējs",
+          "url": "https://tezaurs.lv/dievl%C5%ABdz%C4%93js"
+        }
+      ],
+      "image": {
+        "caption": "A European mantis on a wooden board in Floridsdorf, Vienna, Austria.",
+        "credit": "Photo: Klaus Pahlich, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "rosalia-longicorn": {
+      "commonName": "Rosalia longicorn",
+      "nameSource": "https://www.iucnredlist.org/species/19743/213002145",
+      "hook": "A blue grey longhorn beetle with black spots and very long banded antennae, whose larvae develop in the wood of old beech trees.",
+      "imageAlt": "A blue grey longhorn beetle with large black spots on its wing cases and very long antennae banded in blue and black, resting on the rough bark of an old tree, seen from above",
+      "what": "The Rosalia longicorn (Rosalia alpina) is a longhorn beetle with a blue grey body, black spots on its wing cases and very long antennae banded in blue and black. Its body is 15 to 38 mm long. It depends on dead wood, and beech is its main host tree, although some populations are adapted to elm and maple. Adults emerge from June to August. The International Union for Conservation of Nature lists the species as Near Threatened in Europe.",
+      "range": "In Europe the species occurs across a central band from the north of the Iberian Peninsula to European Türkiye, the Carpathians and eastern European Russia. Its distribution mainly follows beech, its main host. Outside Europe it also occurs in North Africa, the Caucasus and the Middle East.",
+      "story": "The Rosalia longicorn lives mainly in mature forests rich in old beech trees, and also in pasture woodland with old trees. Females lay eggs on injured or recently dead trunks that are exposed to the sun, or on large dead branches. The larvae stay in the wood for two or three years.",
+      "when": "Assessed on 11 January 2023 and published in 2025 as Near Threatened in the European Red List of the International Union for Conservation of Nature, with a stable population trend. The last global assessment, from 1996, listed the species as Vulnerable and is marked as needing updating.",
+      "humanRole": "Long storage of felled timber in the forest and late hauling are major threats, as are log piles stacked at forest edges, which attract egg laying females and are later removed. Other threats are the removal of dead wood, canopy closure, habitat fragmentation caused by forest management and, locally, collecting.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Rosalia alpina, The IUCN Red List of Threatened Species (Europe assessment, 2025)",
+          "url": "https://www.iucnredlist.org/species/19743/213002145"
+        },
+        {
+          "label": "Institute of Organic Chemistry and Biochemistry of the Czech Academy of Sciences, Cerambycidae: Rosalia alpina",
+          "url": "https://www.cerambyx.uochb.cz/rosalia_alpina.php"
+        },
+        {
+          "label": "Ministry of Natural Resources and Environment of Russia, Order No. 162 of 24 March 2020: List of wildlife species listed in the Red Data Book of the Russian Federation (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Institute of Nature Conservation, Polish Academy of Sciences: Polish Red Data Book of Animals, Rosalia alpina",
+          "url": "https://www.iop.krakow.pl/pckz/opis2897.html?id=139&je=pl"
+        }
+      ],
+      "image": {
+        "caption": "A Rosalia longicorn on the bark of an old beech near Pescasseroli, Abruzzo, Italy.",
+        "credit": "Photo: Bouke ten Cate, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution 4.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "willowherb-hawkmoth": {
+      "commonName": "Willowherb hawkmoth",
+      "nameSource": "https://www.iucnredlist.org/species/18366/259945567",
+      "hook": "A small hawkmoth with jagged grey-green wings that visits flowers at dusk and whose caterpillars feed on willowherbs and evening primroses.",
+      "imageAlt": "A willowherb hawkmoth resting head up on dry vegetation, seen from above, with jagged grey-green forewings marked by dark bands and a grey banded body",
+      "what": "The willowherb hawkmoth (Proserpinus proserpina) is a small hawkmoth with a wingspan of up to 45 mm. Its forewings are grey-green with dark markings, and the upper side of its hindwings is yellow-orange with a broad black border. The edges of the forewings and the inner part of the hindwings are conspicuously jagged. The caterpillars vary greatly in colour, from light green through beige-brown to black-brown, and instead of the tail horn of related species they have a yellow and black ringed spot. The International Union for Conservation of Nature lists the species as Least Concern in Europe.",
+      "range": "The species occurs from North Africa across Europe, the Balkans, the Black Sea coast, the Caucasus and Anatolia to Central Asia. In Europe it lives in many countries, including Poland, Lithuania, Belarus and Ukraine. It is found wherever its caterpillar food plants grow, such as tall herb stands along streams and ditches, damp fallows and clearings, as well as gravel pits, quarries, road and railway embankments, gardens and industrial wasteland.",
+      "story": "The adults fly in one generation between May and July and visit nectar-rich flowers at dusk. The caterpillars feed on plants of the evening primrose family, such as willowherbs and evening primroses, and also on purple loosestrife. The moth spends the winter as a pupa in the ground. It is very mobile and often appears in places where it was not found before.",
+      "when": "Assessed on 2 May 2024 and published in 2026 as Least Concern in the European Red List of the International Union for Conservation of Nature, with a stable population trend. The species is strictly protected in the European Union.",
+      "humanRole": "There are no known widespread or significant threats to the species. Possible long-term risks include the drying out of damp sites through climate change, habitat loss through building and agricultural intensification, the use of herbicides and pesticides, and the mowing or clearing of ditches and banks while eggs and caterpillars are developing.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Proserpinus proserpina, The IUCN Red List of Threatened Species (Europe assessment, 2026)",
+          "url": "https://www.iucnredlist.org/species/18366/259945567"
+        },
+        {
+          "label": "Hessian Agency for Nature Conservation, Environment and Geology, species fact sheet: willowherb hawkmoth (Artensteckbrief Nachtkerzenschwärmer, Proserpinus proserpina), 2023 (PDF)",
+          "url": "https://www.hlnug.de/fileadmin/dokumente/naturschutz/artenschutz/steckbriefe/Schmetterlinge/Steckbriefe/Artensteckbrief_2023_Nachtkerzenschwaermer_Proserpinus_proserpina.pdf"
+        },
+        {
+          "label": "Board of the Eurasian Economic Commission, Decision No. 134 of 16 August 2012, section 2.7: wild fauna and flora species covered by CITES, with Russian names",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Polish Journal of Laws 2016, item 2183: Regulation of the Minister of the Environment of 16 December 2016 on the protection of animal species",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "A willowherb hawkmoth resting on vegetation near Livorno, Tuscany, Italy.",
+        "credit": "Photo: Lucarelli, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 3.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

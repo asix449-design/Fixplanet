@@ -496,6 +496,118 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "european-mantis": {
+      "commonName": "Dievlūdzējs",
+      "nameSource": "https://tezaurs.lv/dievl%C5%ABdz%C4%93js",
+      "hook": "Zaļš vai brūns plēsīgs kukainis, kas gaida medījumu ar paceltām dzeloņainām priekškājām un sastopams lielā pasaules daļā.",
+      "imageAlt": "Zaļš dievlūdzējs ar paceltām dzeloņainām priekškājām stāv uz izturējuša pelēka koka dēļa, fonā izplūdušas zaļas lapas",
+      "what": "Dievlūdzējs (Mantis religiosa) ir plēsīgs kukainis. Pieaugušu tēviņu ķermeņa garums no galvas virsas līdz vēdera galam ir no 56.2 līdz 63.3 mm, bet pieaugušu mātīšu 68.44 mm. Pieaugušie īpatņi ir plēsēji ar plašu barības izvēli, kas dzīvo savvaļas teritorijās un pilsētu dārzos. Tā ir viena no visizplatītākajām dievlūdzēju sugām, taču to ir grūti novērot slēptā dzīvesveida un nelielu vietējo subpopulāciju dēļ. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā neapdraudētu.",
+      "range": "Suga ir gandrīz kosmopolītiska un sastopama visos kontinentos, izņemot Antarktīdu un Dienvidameriku, lai gan tās klātbūtne Austrālijā ir jāapstiprina. Ziemeļamerikā tā ir ievesta. Tās dzīvotnes ietver savannas, krūmājus, zālājus, tuksnešus un cilvēka pārveidotas ainavas. Ziemeļu reģionos pieaugušie īpatņi parādās vasarā, bet ziemu suga pavada olu kapsulā, kas iztur ļoti aukstas ziemas. Pieaugušie īpatņi panes augstu temperatūru pustuksnešu vidē.",
+      "story": "Gaidot medījumu, dievlūdzējs tur priekškājas saliktas ķermeņa priekšā. Ziemeļu reģionos olu kapsulas ļauj sugai pārdzīvot auksto gadalaiku, bet pieaugušie īpatņi ir aktīvi vasarā. Novērtējumā norādīts, ka sugu var būt grūti atrast pat tur, kur tā ir izplatīta.",
+      "when": "Novērtēts 2015. gada 18. novembrī un publicēts 2016. gadā kā neapdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar nezināmu populācijas tendenci. Novērtējums ir atzīmēts kā atjaunināms.",
+      "humanRole": "Nav pierādījumu par draudiem globālā mērogā. Vietējā mērogā draudi ir dzīvotņu samazināšanās urbanizācijas un intensīvās lauksaimniecības dēļ, olu kapsulu bojāšana un tīša iznīcināšana tur, kur cilvēki kļūdaini uzskata šo kukaini par indīgu vai kaitīgu.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Mantis religiosa, Apdraudēto sugu Sarkanais saraksts (2016)",
+          "url": "https://www.iucnredlist.org/species/44793247/44798476"
+        },
+        {
+          "label": "Journal of Entomology and Zoology Studies 4(6), 2016: novērojumi par Mantis religiosa religiosa dzīves ciklu, pārošanos un kanibālismu (PDF)",
+          "url": "https://www.entomoljournal.com/archives/2016/vol4issue6/PartG/4-5-177-186.pdf"
+        },
+        {
+          "label": "Krievijas Zinātņu akadēmijas Zooloģijas institūts: reta tikšanās ar zāles džungļu tīģeri (Mantis religiosa), Natālijas Borisovas fotostāsts",
+          "url": "https://www.zin.ru/ANIMALIA/COLEOPTERA/rus/mantisnb.htm"
+        },
+        {
+          "label": "Polijas Likumu vēstnesis 2016, 2183. pozīcija: Vides ministra 2016. gada 16. decembra rīkojums par dzīvnieku sugu aizsardzību (Dziennik Ustaw 2016 poz. 2183)",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183"
+        },
+        {
+          "label": "Tēzaurs: dievlūdzējs",
+          "url": "https://tezaurs.lv/dievl%C5%ABdz%C4%93js"
+        }
+      ],
+      "image": {
+        "caption": "Dievlūdzējs uz koka dēļa Floridsdorfā Vīnē, Austrijā.",
+        "credit": "Foto: Klaus Pahlich, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "rosalia-longicorn": {
+      "commonName": "Rosalia alpina",
+      "hook": "Pelēkzila koksngraužu dzimtas vabole ar melniem plankumiem un ļoti gariem svītrainiem taustekļiem, kuras kāpuri attīstās vecu dižskābaržu koksnē.",
+      "imageAlt": "Pelēkzila koksngraužu vabole ar lieliem melniem plankumiem uz segspārniem un ļoti gariem taustekļiem zilās un melnās svītrās sēž uz veca koka raupjas mizas, skats no augšas",
+      "what": "Rosalia alpina ir koksngraužu dzimtas vabole ar pelēkzilu ķermeni, melniem plankumiem uz segspārniem un ļoti gariem taustekļiem zilās un melnās svītrās. Tās ķermeņa garums ir no 15 līdz 38 mm. Tā ir atkarīga no mirušas koksnes, un tās galvenais saimniekaugs ir dižskābardis, lai gan dažas populācijas ir pielāgojušās gobai un kļavai. Pieaugušas vaboles parādās no jūnija līdz augustam. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu Eiropā vērtē kā gandrīz apdraudētu.",
+      "range": "Eiropā suga sastopama centrālā joslā no Pireneju pussalas ziemeļiem līdz Turcijas Eiropas daļai, Karpatiem un Krievijas Eiropas daļas austrumiem. Tās izplatība galvenokārt seko dižskābarža, tās galvenā saimniekauga, izplatībai. Ārpus Eiropas tā sastopama arī Ziemeļāfrikā, Kaukāzā un Tuvajos Austrumos.",
+      "story": "Rosalia alpina dzīvo galvenokārt pieaugušos mežos, kas bagāti ar veciem dižskābaržiem, kā arī ganību mežos ar veciem kokiem. Mātītes dēj olas uz bojātiem vai nesen nokaltušiem stumbriem, kas pakļauti saulei, vai uz lieliem nokaltušiem zariem. Kāpuri koksnē uzturas divus vai trīs gadus.",
+      "when": "Novērtēta 2023. gada 11. janvārī un publicēta 2025. gadā kā gandrīz apdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības Eiropas Sarkanajā sarakstā ar stabilu populācijas tendenci. Pēdējais globālais novērtējums no 1996. gada šo sugu vērtēja kā jutīgu un ir atzīmēts kā atjaunināms.",
+      "humanRole": "Galvenie draudi ir ilga nocirstās koksnes uzglabāšana mežā un vēla izvešana, kā arī baļķu kaudzes mežmalās, kas pievilina mātītes olu dēšanai un pēc tam tiek aizvestas. Citi draudi ir mirušās koksnes izvākšana, vainagu saslēgšanās, dzīvotņu sadrumstalošana mežsaimniecības dēļ un vietām kolekcionēšana.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Rosalia alpina, Apdraudēto sugu Sarkanais saraksts (Eiropas novērtējums, 2025)",
+          "url": "https://www.iucnredlist.org/species/19743/213002145"
+        },
+        {
+          "label": "Čehijas Zinātņu akadēmijas Organiskās ķīmijas un bioķīmijas institūts, Cerambycidae: Rosalia alpina",
+          "url": "https://www.cerambyx.uochb.cz/rosalia_alpina.php"
+        },
+        {
+          "label": "Krievijas Dabas resursu un vides ministrijas 2020. gada 24. marta rīkojums Nr. 162: Krievijas Federācijas Sarkanajā grāmatā ierakstīto dzīvnieku sugu saraksts (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Polijas Zinātņu akadēmijas Dabas aizsardzības institūts: Polijas dzīvnieku Sarkanā grāmata, Rosalia alpina",
+          "url": "https://www.iop.krakow.pl/pckz/opis2897.html?id=139&je=pl"
+        }
+      ],
+      "image": {
+        "caption": "Rosalia alpina uz veca dižskābarža mizas netālu no Peskaseroli Abruco reģionā Itālijā.",
+        "credit": "Foto: Bouke ten Cate, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce 4.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "willowherb-hawkmoth": {
+      "commonName": "Zobspārnu sfings",
+      "nameSource": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu",
+      "hook": "Neliels sfings ar robainiem pelēkzaļiem spārniem, kas krēslā apmeklē ziedus un kura kāpuri barojas ar kazrozēm un naktssvecēm.",
+      "imageAlt": "Zobspārnu sfings ar galvu uz augšu atpūšas uz sausas veģetācijas, skatā no augšas, ar robainiem pelēkzaļiem priekšspārniem ar tumšām joslām un pelēku joslainu ķermeni",
+      "what": "Zobspārnu sfings (Proserpinus proserpina) ir neliels sfings, kura spārnu plētums ir līdz 45 mm. Tā priekšspārni ir pelēkzaļi ar tumšu zīmējumu, bet pakaļspārnu virspuse ir dzeltenīgi oranža ar platu melnu malu. Priekšspārnu malas un pakaļspārnu iekšējā daļa ir izteikti robainas. Kāpuru krāsa ir ļoti mainīga, no gaiši zaļas caur bēšbrūnu līdz melnbrūnai, un radniecīgo sugu astes raga vietā tiem ir plankums ar dzeltenu un melnu apmali. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu Eiropā vērtē kā neapdraudētu.",
+      "range": "Suga ir sastopama no Ziemeļāfrikas caur Eiropu, Balkāniem, Melnās jūras piekrasti, Kaukāzu un Anatoliju līdz Centrālāzijai. Eiropā tā dzīvo daudzās valstīs, tostarp Polijā, Lietuvā, Baltkrievijā un Ukrainā. To var sastapt visur, kur aug kāpuru barības augi, piemēram, augsto lakstaugu audzēs gar strautiem un grāvjiem, mitrās atmatās un izcirtumos, kā arī grants un smilts karjeros, akmeņlauztuvēs, ceļu un dzelzceļu uzbērumos, dārzos un rūpnieciskās pamestās teritorijās.",
+      "story": "Pieaugušie tauriņi lido vienā paaudzē no maija līdz jūlijam un krēslā apmeklē nektāra bagātus ziedus. Kāpuri barojas ar naktssveču dzimtas augiem, piemēram, kazrozēm un naktssvecēm, kā arī ar vītolu vējmietiņu. Tauriņš pārziemo kā kūniņa augsnē. Suga ir ļoti kustīga un bieži parādās vietās, kur agrāk tā nav konstatēta.",
+      "when": "Novērtēts 2024. gada 2. maijā un publicēts 2026. gadā kā neapdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības Eiropas Sarkanajā sarakstā ar stabilu populācijas tendenci. Eiropas Savienībā suga ir stingri aizsargājama.",
+      "humanRole": "Plaši izplatīti vai būtiski draudi sugai nav zināmi. Iespējamie ilgtermiņa riski ir mitru vietu izžūšana klimata pārmaiņu dēļ, dzīvotņu zudums apbūves un lauksaimniecības intensifikācijas dēļ, herbicīdu un pesticīdu lietošana, kā arī grāvju un krastu pļaušana vai tīrīšana olu un kāpuru attīstības laikā.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Proserpinus proserpina, Apdraudēto sugu Sarkanais saraksts (Eiropas novērtējums, 2026)",
+          "url": "https://www.iucnredlist.org/species/18366/259945567"
+        },
+        {
+          "label": "Hesenes Dabas aizsardzības, vides un ģeoloģijas aģentūra, sugas apraksts: zobspārnu sfings (Artensteckbrief Nachtkerzenschwärmer, Proserpinus proserpina), 2023 (PDF)",
+          "url": "https://www.hlnug.de/fileadmin/dokumente/naturschutz/artenschutz/steckbriefe/Schmetterlinge/Steckbriefe/Artensteckbrief_2023_Nachtkerzenschwaermer_Proserpinus_proserpina.pdf"
+        },
+        {
+          "label": "Eirāzijas Ekonomikas komisijas kolēģijas 2012. gada 16. augusta lēmums Nr. 134, 2.7. sadaļa: CITES konvencijai pakļautās savvaļas faunas un floras sugas ar krieviskajiem nosaukumiem",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Polijas Likumu vēstnesis 2016, 2183. pozīcija: Vides ministra 2016. gada 16. decembra rīkojums par dzīvnieku sugu aizsardzību (Dziennik Ustaw 2016 poz. 2183)",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183"
+        },
+        {
+          "label": "Ministru kabineta noteikumi Nr. 396: Noteikumi par īpaši aizsargājamo sugu un ierobežoti izmantojamo īpaši aizsargājamo sugu sarakstu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "Zobspārnu sfings atpūšas uz veģetācijas netālu no Livorno Toskānā, Itālijā.",
+        "credit": "Foto: Lucarelli, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 3.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

@@ -1285,6 +1285,115 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
         "filePageLabel": "File page"
       }
+    },
+    "bornean-orangutan": {
+      "commonName": "Bornean orangutan",
+      "nameSource": "https://www.iucnredlist.org/species/17975/259043172",
+      "hook": "A great ape of the lowland forests of Borneo, the largest mammal that lives mainly in trees, whose numbers have fallen sharply.",
+      "imageAlt": "A reddish brown adult Bornean orangutan and a young orangutan sitting together on a thick tree branch surrounded by green leaves",
+      "what": "The Bornean orangutan (Pongo pygmaeus) is a great ape of the island of Borneo. Adult males with cheek pads average 970 mm in height and 87 kg in weight, and females average 780 mm and 37 kg. It is the largest mammal that lives mainly in trees, although it also walks long distances on the ground. Its diet is mainly fruit, together with leaves, bark, flowers and insects. The International Union for Conservation of Nature lists the species as Critically Endangered.",
+      "range": "The species lives in Indonesia, in Kalimantan, and in Malaysia, in Sabah and Sarawak, mostly below 500 m. It is a specialist of lowland forest and was historically most abundant in lowland dipterocarp mosaic forests, including peat swamp forest. In 2004 the population was estimated at about 55,000 individuals in 82,000 km² of forest.",
+      "story": "The number of Bornean orangutans fell by more than 60% between 1950 and 2010. The species depends on large areas of forest, and the loss and breaking up of forests have split populations into smaller groups. Fires, especially in peat forests, add to the loss of habitat.",
+      "when": "Assessed on 8 February 2016 and published in 2024 as Critically Endangered on the Global Red List of the International Union for Conservation of Nature, with a decreasing population trend.",
+      "humanRole": "The main threats are habitat destruction, degradation and fragmentation through logging and conversion to plantations, hunting, and recurrent forest fires, especially in peat forests.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Pongo pygmaeus, The IUCN Red List of Threatened Species (2024)",
+          "url": "https://www.iucnredlist.org/species/17975/259043172"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Pongo pygmaeus (Bornean orangutan)",
+          "url": "https://animaldiversity.org/accounts/Pongo_pygmaeus/"
+        },
+        {
+          "label": "GBIF: Pongo pygmaeus, vernacular names from the Catalogue of Life",
+          "url": "https://www.gbif.org/species/5219532"
+        },
+        {
+          "label": "European Commission, Commission Implementing Regulation (EU) 2019/2117: CITES annex with species names in the official languages",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "A Bornean orangutan with her young on a tree branch in Tanjung Puting National Park, Indonesia.",
+        "credit": "Photo: Thomas Fuhrmann, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "ring-tailed-lemur": {
+      "commonName": "Ring-tailed lemur",
+      "nameSource": "https://www.iucnredlist.org/species/11496/115565760",
+      "hook": "A primate of southern Madagascar with a long tail ringed in black and white, which spends much of its time on the ground.",
+      "imageAlt": "A ring-tailed lemur with grey brown fur, a pale face with dark rings around the eyes and a long tail with black and white rings held upright, walking on reddish sand",
+      "what": "The ring-tailed lemur (Lemur catta) is a primate of Madagascar. Its body is 39 to 46 cm long, its tail is 56 to 63 cm long, and its average body weight is 2.2 kg. Its long tail has black and white rings, and there are dark rings around its eyes. It has a varied diet, is active both during the day and at night, lives in social groups and spends much time on the ground. The International Union for Conservation of Nature lists the species as Endangered.",
+      "range": "The ring-tailed lemur is found only in Madagascar, in the south, south west and south central parts of the island, at elevations of up to 2,600 m. It lives in a wide range of habitats, including gallery, littoral and dry deciduous forests, spiny bush, scrub, high altitude bush and rocky outcrops.",
+      "story": "Despite the large range and flexibility of the species, population density is often very low, and populations are largely restricted to isolated fragments across the range. A population reduction of at least 50% is suspected over a period of three generations.",
+      "when": "Assessed on 9 May 2018 and published in 2020 as Endangered on the Global Red List of the International Union for Conservation of Nature, with a decreasing population trend.",
+      "humanRole": "Habitat loss, hunting and live capture for the illegal pet trade are the greatest concerns. Habitats continue to shrink because of annual burning to create pasture, overgrazing and the felling of trees for charcoal, and more frequent droughts add to the pressure.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Lemur catta, The IUCN Red List of Threatened Species (2020)",
+          "url": "https://www.iucnredlist.org/species/11496/115565760"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Lemur catta (ring-tailed lemur)",
+          "url": "https://animaldiversity.org/accounts/Lemur_catta/"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia: On the approval of the Latvian names of primates",
+          "url": "https://likumi.lv/ta/id/203722-par-primatu-latvisko-nosaukumu-apstiprinasanu"
+        },
+        {
+          "label": "GBIF: Lemur catta, vernacular names from the Catalogue of Life",
+          "url": "https://www.gbif.org/species/2436412"
+        }
+      ],
+      "image": {
+        "caption": "A ring-tailed lemur walking on red sand with its tail raised, Berenty, Madagascar.",
+        "credit": "Photo: Hans Bernhard, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 3.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "emperor-penguin": {
+      "commonName": "Emperor penguin",
+      "nameSource": "https://www.iucnredlist.org/species/22697752/197622453",
+      "hook": "The largest penguin, which breeds on Antarctic sea ice in the dark winter and is threatened by the loss of that ice as the climate warms.",
+      "imageAlt": "An adult emperor penguin with a black back, white belly and yellow patches on the neck, bending over three fluffy grey chicks with white face masks on snow",
+      "what": "The emperor penguin (Aptenodytes forsteri) is the largest penguin. Adults are 101 to 132 cm tall, have a flipper span of 76 to 89 cm and weigh 25 to 45 kg. It has a black back, head and throat, a white underside and yellow-orange patches on the sides of the head and neck. It feeds mainly on fish, krill and squid. The International Union for Conservation of Nature lists the species as Endangered.",
+      "range": "The emperor penguin lives around the coast of Antarctica, where there are more than 60 breeding sites. The largest colonies, with more than 15,000 breeding pairs, are in the Ross Sea and the Weddell Sea. It breeds almost only on coastal sea ice that is attached to the shore, and it feeds and moults in drifting pack ice with cracks and open water.",
+      "story": "Emperor penguins breed during the Antarctic winter. Adults arrive at their colonies in late March or April and lay their eggs from May to June. The chicks hatch after about 65 days and leave the colony from December to January. Satellite images of 54 colonies showed about 256,500 breeding pairs, and an index of the spring population at 50 sites fell by 9.6% from 2009 to 2018.",
+      "when": "Assessed on 26 February 2026 and published in 2026 as Endangered on the Global Red List of the International Union for Conservation of Nature, with a decreasing population trend. From 2012 to 2020 the species was listed as Near Threatened. The population is estimated at 190,000 to 280,000 mature individuals.",
+      "humanRole": "The main threat is the loss of sea ice used for breeding, feeding and moulting because of climate change, as the extent, area, concentration, thickness and duration of sea ice decrease. Models estimate a 45% probability that the global population will decline by more than 50% by 2073. Only a significant reduction in greenhouse gas emissions will reduce these threats.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Aptenodytes forsteri, The IUCN Red List of Threatened Species (2026)",
+          "url": "https://www.iucnredlist.org/species/22697752/197622453"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Aptenodytes forsteri (emperor penguin)",
+          "url": "https://animaldiversity.org/accounts/Aptenodytes_forsteri/"
+        },
+        {
+          "label": "State Darwin Museum, Moscow: The emperor penguin (Императорский пингвин)",
+          "url": "https://www.darwinmuseum.ru/subprojects/exposition?hall=3&id=100305&showcase=4&zone=1"
+        },
+        {
+          "label": "Mielczarek, P. and Cichocki, W., Polish naming of the birds of the world (Polskie nazewnictwo ptaków świata) (PDF)",
+          "url": "https://mto-kr.pl/dmdocuments/polskienazewnictwoptakowswiata.pdf"
+        },
+        {
+          "label": "University of Latvia, Tēzaurs: imperatorpingvīns",
+          "url": "https://tezaurs.lv/imperatorpingv%C4%ABns"
+        }
+      ],
+      "image": {
+        "caption": "An adult emperor penguin with three chicks on the snow in Antarctica.",
+        "credit": "Photo: Dafna Ben nun, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

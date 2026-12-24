@@ -1288,6 +1288,529 @@
         "added": "2026-12-23",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "kiang",
+      "scientificName": "Equus kiang",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "deserts",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Perissodactyla",
+        "family": "Equidae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-24",
+        "assessmentUrl": "https://www.iucnredlist.org/species/7953/45171635",
+        "iucnTaxonId": "7953"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 2.1,
+          "unit": "m",
+          "mean": 2.1,
+          "confidence": "single_source",
+          "basis": "body length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-kiang-len",
+              "url": "https://animaldiversity.org/accounts/Equus_kiang/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Equus kiang (kiang)",
+              "use": "counted",
+              "unit": "cm",
+              "value": 210,
+              "quote": "Kiang lengths are about 210 cm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        },
+        "height": {
+          "value": 1.4,
+          "unit": "m",
+          "mean": 1.4,
+          "confidence": "single_source",
+          "basis": "shoulder height",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-kiang-h",
+              "url": "https://animaldiversity.org/accounts/Equus_kiang/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Equus kiang (kiang)",
+              "use": "counted",
+              "unit": "cm",
+              "value": 140,
+              "quote": "shoulder heights are about 140 cm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        },
+        "mass": {
+          "value": 345,
+          "unit": "kg",
+          "mean": 345,
+          "range": [
+            250,
+            440
+          ],
+          "confidence": "range_midpoint",
+          "basis": "adult body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-kiang-mass",
+              "url": "https://animaldiversity.org/accounts/Equus_kiang/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Equus kiang (kiang)",
+              "use": "counted",
+              "unit": "kg",
+              "range": [
+                250,
+                440
+              ],
+              "quote": "body weights are 250 to 440 kg"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        }
+      },
+      "image": {
+        "file": "kiang.webp",
+        "kind": "photo",
+        "credit": "Asif N Khan / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kiang_-_Ladakh_2022-08-25.jpg",
+        "width": 1200,
+        "height": 800,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Equus kiang, The IUCN Red List of Threatened Species (2015)",
+          "url": "https://www.iucnredlist.org/species/7953/45171635"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Equus kiang (kiang)",
+          "url": "https://animaldiversity.org/accounts/Equus_kiang/"
+        },
+        {
+          "label": "Board of the Eurasian Economic Commission, Decision No. 134 of 16 August 2012, section 2.7: wild fauna and flora species covered by CITES, with Russian names",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "European Commission, Commission Implementing Regulation (EU) 2019/2117: CITES annex with species names in the official languages",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-overnight-batch1-2026-12-24",
+        "added": "2026-12-24",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "barbary-sheep",
+      "scientificName": "Ammotragus lervia",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "deserts",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Artiodactyla",
+        "family": "Bovidae"
+      },
+      "primaryShelfOverride": {
+        "reason": "IUCN lists the Barbary sheep as Vulnerable; placed on Deserts and drylands because Under threat takes only CR and EN and the species is a native of the mountains and deserts of North Africa"
+      },
+      "iucn": {
+        "category": "VU",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-24",
+        "assessmentUrl": "https://www.iucnredlist.org/species/1151/214430287",
+        "iucnTaxonId": "1151"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AF"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "height": {
+          "value": 1.1,
+          "unit": "m",
+          "mean": 1.1,
+          "confidence": "single_source",
+          "basis": "shoulder height, upper value (up to 110 cm)",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "uclm-barbary-h",
+              "url": "https://blog.uclm.es/proyectoexotinet/ammotragus-lervia/",
+              "title": "Universidad de Castilla-La Mancha, ExotiNET research project: Ammotragus lervia",
+              "use": "counted",
+              "unit": "cm",
+              "value": 110,
+              "quote": "tamaño de hasta 110 cm de altura en cruz"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        },
+        "mass": {
+          "value": 132,
+          "unit": "kg",
+          "mean": 132,
+          "confidence": "single_source",
+          "basis": "adult body mass, upper value for males (males up to 132 kg, females 68 kg)",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "uclm-barbary-mass",
+              "url": "https://blog.uclm.es/proyectoexotinet/ammotragus-lervia/",
+              "title": "Universidad de Castilla-La Mancha, ExotiNET research project: Ammotragus lervia",
+              "use": "counted",
+              "unit": "kg",
+              "value": 132,
+              "quote": "peso de hasta 132 kg en los machos y 68 Kg en las hembras"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        }
+      },
+      "image": {
+        "file": "barbary-sheep.webp",
+        "kind": "photo",
+        "credit": "U.S. National Park Service, photo by Dan Pawlak / Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barbary_Sheep_(51202627596).jpg",
+        "width": 760,
+        "height": 413,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Ammotragus lervia, The IUCN Red List of Threatened Species (2022)",
+          "url": "https://www.iucnredlist.org/species/1151/214430287"
+        },
+        {
+          "label": "Universidad de Castilla-La Mancha, ExotiNET research project: Ammotragus lervia",
+          "url": "https://blog.uclm.es/proyectoexotinet/ammotragus-lervia/"
+        },
+        {
+          "label": "Board of the Eurasian Economic Commission, Decision No. 134 of 16 August 2012, section 2.7: wild fauna and flora species covered by CITES, with Russian names",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "European Commission, Commission Implementing Regulation (EU) 2019/2117: CITES annex with species names in the official languages",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-overnight-batch1-2026-12-24",
+        "added": "2026-12-24",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "sand-cat",
+      "scientificName": "Felis margarita",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "deserts",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Carnivora",
+        "family": "Felidae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-24",
+        "assessmentUrl": "https://www.iucnredlist.org/species/8541/50651884",
+        "iucnTaxonId": "8541"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AF",
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.51,
+          "unit": "m",
+          "mean": 0.51,
+          "range": [
+            0.45,
+            0.57
+          ],
+          "confidence": "range_midpoint",
+          "basis": "body length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-sandcat-len",
+              "url": "https://animaldiversity.org/accounts/Felis_margarita/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Felis margarita (sand cat)",
+              "use": "counted",
+              "unit": "mm",
+              "range": [
+                450,
+                570
+              ],
+              "quote": "Range length 450 to 570 mm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        },
+        "mass": {
+          "value": 2.4,
+          "unit": "kg",
+          "mean": 2.4,
+          "range": [
+            1.4,
+            3.4
+          ],
+          "confidence": "range_midpoint",
+          "basis": "adult body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-sandcat-mass",
+              "url": "https://animaldiversity.org/accounts/Felis_margarita/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Felis margarita (sand cat)",
+              "use": "counted",
+              "unit": "kg",
+              "range": [
+                1.4,
+                3.4
+              ],
+              "quote": "Range mass 1.4 to 3.4 kg"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        }
+      },
+      "image": {
+        "file": "sand-cat.webp",
+        "kind": "photo",
+        "credit": "Alahamali70 / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sand_cat_(Kuwait).jpg",
+        "width": 900,
+        "height": 900,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Felis margarita, The IUCN Red List of Threatened Species (2016)",
+          "url": "https://www.iucnredlist.org/species/8541/50651884"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Felis margarita (sand cat)",
+          "url": "https://animaldiversity.org/accounts/Felis_margarita/"
+        },
+        {
+          "label": "Red Data Book of the Republic of Kazakhstan, fifth edition: Sand cat (Барханный кот)",
+          "url": "https://kazredbook.kz/ru/species/felis-margarita/"
+        },
+        {
+          "label": "GBIF: Felis margarita, vernacular names from the Catalogue of Life",
+          "url": "https://www.gbif.org/species/2435028"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-overnight-batch2-2026-12-24",
+        "added": "2026-12-24",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "goitered-gazelle",
+      "scientificName": "Gazella subgutturosa",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "deserts",
+      "tags": [],
+      "group": "mammal",
+      "primaryShelfOverride": {
+        "reason": "IUCN lists the goitered gazelle as Vulnerable; placed on Deserts and drylands because Under threat takes only CR and EN and the species is a gazelle of the semi-deserts and deserts of Central Asia and the Middle East"
+      },
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Artiodactyla",
+        "family": "Bovidae"
+      },
+      "iucn": {
+        "category": "VU",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-24",
+        "assessmentUrl": "https://www.iucnredlist.org/species/8976/50187422",
+        "iucnTaxonId": "8976"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 1.1,
+          "unit": "m",
+          "mean": 1.1,
+          "range": [
+            0.94,
+            1.26
+          ],
+          "confidence": "range_midpoint",
+          "basis": "head-body length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-gaz-len",
+              "url": "https://animaldiversity.org/accounts/Gazella_subgutturosa/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Gazella subgutturosa (goitered gazelle)",
+              "use": "counted",
+              "unit": "mm",
+              "range": [
+                940,
+                1260
+              ],
+              "quote": "Range length 940 to 1260 mm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        },
+        "mass": {
+          "value": 30.25,
+          "unit": "kg",
+          "mean": 30.25,
+          "range": [
+            17.5,
+            43
+          ],
+          "confidence": "range_midpoint",
+          "basis": "adult body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-gaz-mass",
+              "url": "https://animaldiversity.org/accounts/Gazella_subgutturosa/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Gazella subgutturosa (goitered gazelle)",
+              "use": "counted",
+              "unit": "kg",
+              "range": [
+                17.5,
+                43
+              ],
+              "quote": "Range mass 17.5 to 43 kg"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        }
+      },
+      "image": {
+        "file": "goitered-gazelle.webp",
+        "kind": "photo",
+        "credit": "Elşad İbrahimov / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_goitered_gazelle,_Shirvan_National_Park,_Azerbaijan.jpg",
+        "width": 1200,
+        "height": 902,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Gazella subgutturosa, The IUCN Red List of Threatened Species (2017)",
+          "url": "https://www.iucnredlist.org/species/8976/50187422"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Gazella subgutturosa (goitered gazelle)",
+          "url": "https://animaldiversity.org/accounts/Gazella_subgutturosa/"
+        },
+        {
+          "label": "Red Data Book of the Republic of Kazakhstan, 5th edition: Goitered gazelle (Джейран)",
+          "url": "https://kazredbook.kz/ru/species/gazella-subgutturosa/"
+        },
+        {
+          "label": "GBIF: Gazella subgutturosa, vernacular names from the Catalogue of Life",
+          "url": "https://www.gbif.org/species/5220146"
+        },
+        {
+          "label": "University of Latvia, Tēzaurs: džeirāns",
+          "url": "https://tezaurs.lv/d%C5%BEeir%C4%81ns"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-overnight-batch3-2026-12-24",
+        "added": "2026-12-24",
+        "suppliedBy": []
+      }
     }
   ]
 }

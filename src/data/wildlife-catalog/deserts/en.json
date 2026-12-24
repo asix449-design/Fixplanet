@@ -459,6 +459,150 @@
         "licenseLabel": "Creative Commons Attribution 2.0",
         "filePageLabel": "File page"
       }
+    },
+    "kiang": {
+      "commonName": "Kiang",
+      "nameSource": "https://www.iucnredlist.org/species/7953/45171635",
+      "hook": "The largest wild ass, a reddish animal of the high plains, alpine meadows and desert steppes of the Tibetan Plateau.",
+      "imageAlt": "A reddish brown kiang with a pale belly and legs and a short dark upright mane standing side on in open grassland in Ladakh, India",
+      "what": "The kiang (Equus kiang) is the largest wild ass species in the world. Its body is about 210 cm long, it stands about 140 cm at the shoulder and it weighs 250 to 440 kg. It is an animal of open terrain, found mainly on plains, alpine meadows, desert steppes, broad valleys and hills where grasses and sedges are abundant. A common grass of the Tibetan Plateau makes up most of its diet, and sedges are eaten occasionally. The International Union for Conservation of Nature lists the species as Least Concern.",
+      "range": "The distribution of the species is centred on the Tibetan Plateau at elevations between 2,700 and 5,400 m. Most of the distribution is in China, but the species extends into northern parts of Pakistan, India and Nepal, and possibly Bhutan. Within this broad range its distribution has become increasingly fragmented, and most of the large populations are now found in protected areas. The global population is estimated at 60,000 to 70,000 individuals, about 90% of which live in China.",
+      "story": "No regular migration pattern has been observed in the kiang. It does, however, make seasonal movements between different habitats, often dispersing in small groups into hilly terrain in summer and concentrating in basins and flat terrain in winter. These movements are thought to be linked to the availability of relatively high quality forage. Surveys in Tibet documented a population increase since the early 1990s, and surveys in India indicate that populations there seem largely stable.",
+      "when": "Assessed on 2 June 2015 and published in 2015 as Least Concern on the Global Red List of the International Union for Conservation of Nature, with a stable population trend, in view of its wide distribution and its persistence in areas occupied by a large population. The assessment is marked as needing updating.",
+      "humanRole": "Threats include conflicts with human presence caused by livestock grazing, the fencing of pastures, mining and hunting, and the possible transmission of diseases from domestic livestock. In Qinghai the population appears fragmented, and the species is rare in large areas where pastoralists live in greater numbers. It has been almost exterminated in the eastern third of Qinghai.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Equus kiang, The IUCN Red List of Threatened Species (2015)",
+          "url": "https://www.iucnredlist.org/species/7953/45171635"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Equus kiang (kiang)",
+          "url": "https://animaldiversity.org/accounts/Equus_kiang/"
+        },
+        {
+          "label": "Board of the Eurasian Economic Commission, Decision No. 134 of 16 August 2012, section 2.7: wild fauna and flora species covered by CITES, with Russian names",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "European Commission, Commission Implementing Regulation (EU) 2019/2117: CITES annex with species names in the official languages",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "A kiang standing in open grassland in Ladakh, India.",
+        "credit": "Photo: Asif N Khan, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "barbary-sheep": {
+      "commonName": "Barbary sheep",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "A sturdy wild sheep with curved horns and a long shaggy mane, living on the rocky slopes of the mountains and deserts of North Africa.",
+      "imageAlt": "A herd of tan Barbary sheep with curved horns and shaggy manes grazing and standing among green shrubs on a rocky slope",
+      "what": "The Barbary sheep (Ammotragus lervia) is a sturdy wild sheep with a robust build. It reaches up to 110 cm at the shoulder, and males weigh up to 132 kg and females 68 kg. Both sexes have horns that curve backwards, and both carry a long mane on the throat, chest and front legs. It is a generalist herbivore that grazes and browses, although recent studies show that it eats mostly grasses and herbs. The International Union for Conservation of Nature lists the species as Vulnerable.",
+      "range": "The species is native to Algeria, Chad, Egypt, Libya, Mali, Mauritania, Morocco, Niger, Sudan, Tunisia and Western Sahara, and it has been introduced in Croatia, Italy, Mexico, Spain, including the Canary Islands, and the United States. It lives in various habitats, from open forest, while avoiding dense forest, to different types of steppe. It tends to occupy rocky and often precipitous areas, from near sea level up to snow free areas at about 4,167 m, such as the Moroccan Atlas, and uses sparse tree cover for shade. It can stay away from water sources for long periods, even years, if it can find succulent plants that supply its water needs.",
+      "story": "There is no total estimate of the population size, but overall indications are that the population is in the order of 5,000 to 10,000 mature individuals. During the day the animals take refuge on steep slopes to avoid human disturbance or predators. They probably make small migratory movements related to the availability of food. The availability of waterholes, which can change from year to year, is likely to be a major factor in the condition of populations in summer.",
+      "when": "Assessed on 26 August 2020 and published in 2022 as Vulnerable on the Global Red List of the International Union for Conservation of Nature, with a decreasing population trend. A decline of more than 10% over the coming 15 years, three generations, can reasonably be assumed.",
+      "humanRole": "The major threats across the range are poaching and habitat destruction, mainly from livestock grazing, fuelwood collection, drought and desertification. The decline in Egypt was accelerated by competition with livestock and feral camels. Most of the range lies in areas with low levels of law enforcement, partly affected by civil unrest, and with a generally high incidence of poaching. The species is hunted for meat and as a trophy, and it has been introduced to other countries for trophy hunting.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Ammotragus lervia, The IUCN Red List of Threatened Species (2022)",
+          "url": "https://www.iucnredlist.org/species/1151/214430287"
+        },
+        {
+          "label": "Universidad de Castilla-La Mancha, ExotiNET research project: Ammotragus lervia",
+          "url": "https://blog.uclm.es/proyectoexotinet/ammotragus-lervia/"
+        },
+        {
+          "label": "Board of the Eurasian Economic Commission, Decision No. 134 of 16 August 2012, section 2.7: wild fauna and flora species covered by CITES, with Russian names",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "European Commission, Commission Implementing Regulation (EU) 2019/2117: CITES annex with species names in the official languages",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "A herd of Barbary sheep among shrubs. The photo was taken at Carlsbad Caverns National Park in the United States, where the species has been introduced.",
+        "credit": "Photo: U.S. National Park Service, Dan Pawlak, via Wikimedia Commons, licence",
+        "licenseLabel": "Public domain",
+        "filePageLabel": "File page"
+      }
+    },
+    "sand-cat": {
+      "commonName": "Sand cat",
+      "nameSource": "https://www.iucnredlist.org/species/8541/50651884",
+      "hook": "A small desert cat with furred feet and large ears, the only cat found mainly in true desert.",
+      "imageAlt": "A sand cat with sandy coloured fur, faint stripes on its legs, large pointed ears and yellow eyes, sitting among dry desert shrubs and looking to the left",
+      "what": "The sand cat (Felis margarita) is a small wild cat with sandy coloured fur, large ears set low on the sides of the head and thick fur on the soles of its feet. Its body is 45 to 57 cm long and it weighs 1.4 to 3.4 kg. It uses burrows as resting places and is mainly active at night. It eats small rodents such as gerbils and jerboas, as well as small birds, reptiles and insects, and it gets the moisture it needs from its prey. The International Union for Conservation of Nature lists the species as Least Concern.",
+      "range": "The sand cat has a wide but patchy distribution in the deserts of North Africa and South West and Central Asia. It is a specialist of sandy desert and lives around sparse vegetation that supports small rodents. On the Arabian Peninsula it also occurs on gravel plains and lava fields.",
+      "story": "The sand cat is the only cat found mainly in true desert, and it lives far from water. It is tolerant of extremes of heat and cold, and its furred feet help it move on hot sand. It can dig quickly to reach prey underground.",
+      "when": "Assessed on 20 April 2014 and published in 2016 as Least Concern on the Global Red List of the International Union for Conservation of Nature, with an unknown population trend. The assessment is marked as needing updating.",
+      "humanRole": "The main threats are habitat degradation and loss, for example through fencing, infrastructure and livestock grazing, which can reduce the prey base. Feral and domestic dogs and cats, trapping and snares, road kills and, locally, the pet trade also affect the species.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Felis margarita, The IUCN Red List of Threatened Species (2016)",
+          "url": "https://www.iucnredlist.org/species/8541/50651884"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Felis margarita (sand cat)",
+          "url": "https://animaldiversity.org/accounts/Felis_margarita/"
+        },
+        {
+          "label": "Red Data Book of the Republic of Kazakhstan, fifth edition: Sand cat (Барханный кот)",
+          "url": "https://kazredbook.kz/ru/species/felis-margarita/"
+        },
+        {
+          "label": "GBIF: Felis margarita, vernacular names from the Catalogue of Life",
+          "url": "https://www.gbif.org/species/2435028"
+        }
+      ],
+      "image": {
+        "caption": "A sand cat sitting among desert shrubs in Kuwait.",
+        "credit": "Photo: Alahamali70, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "goitered-gazelle": {
+      "commonName": "Goitered gazelle",
+      "nameSource": "https://www.iucnredlist.org/species/8976/50187422",
+      "hook": "A slender gazelle of the semi-deserts and deserts of Central Asia and the Middle East, named for the swelling on the throat of the males.",
+      "imageAlt": "A female goitered gazelle with a sandy coat, white belly, large ears and dark eyes, standing in dry grassland and looking towards the camera",
+      "what": "The goitered gazelle (Gazella subgutturosa) is a medium-sized, lightly built hoofed mammal with a more robust body than most other Asian gazelles. Its body is 94 to 126 cm long and it weighs 17.5 to 43 kg. It is named for the goitre-like swelling on its larynx, which is larger in males. Males are larger than females and have long black horns, while females are usually hornless. Its coat varies from place to place, from white to brown with shades of grey, red and yellow, and its short tail is covered with dark brown or black hair. The International Union for Conservation of Nature lists the species as Vulnerable.",
+      "range": "The goitered gazelle lives from Mongolia and north west China through Central Asia, including Kazakhstan, Turkmenistan and Uzbekistan, to Iran, Afghanistan and Pakistan, and in the south Caucasus, where a substantial population lives in Shirvan National Park in Azerbaijan. Its historical range has contracted greatly. It inhabits a wide range of semi-desert and desert habitats and climbs into foothills and mountain valleys, up to 2,700 m in Mongolia.",
+      "story": "Goitered gazelles make seasonal movements in search of pasture and water, and in the northern parts of their range they avoid areas of heavy snow in winter. Animals from Shirvan have been reintroduced to four sites in Azerbaijan and one site in south east Georgia.",
+      "when": "Assessed on 8 August 2016 and published in 2017 as Vulnerable on the Global Red List of the International Union for Conservation of Nature, with a decreasing population trend. The decline is estimated to have exceeded 30% over 14 years, about three generations. The population is estimated at 42,000 to 49,000 mature individuals.",
+      "humanRole": "The main threats are illegal hunting, for meat and to a lesser extent for trophies, and habitat loss caused by economic development, conversion to agriculture and growing numbers of domestic livestock. In Central Asia the species is also affected by severe winter weather, and barriers such as roads, railways and fences are an emerging threat. It is legally protected in most of the countries where it lives, although protection is not always enforced.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Gazella subgutturosa, The IUCN Red List of Threatened Species (2017)",
+          "url": "https://www.iucnredlist.org/species/8976/50187422"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Gazella subgutturosa (goitered gazelle)",
+          "url": "https://animaldiversity.org/accounts/Gazella_subgutturosa/"
+        },
+        {
+          "label": "Red Data Book of the Republic of Kazakhstan, 5th edition: Goitered gazelle (Джейран)",
+          "url": "https://kazredbook.kz/ru/species/gazella-subgutturosa/"
+        },
+        {
+          "label": "GBIF: Gazella subgutturosa, vernacular names from the Catalogue of Life",
+          "url": "https://www.gbif.org/species/5220146"
+        },
+        {
+          "label": "University of Latvia, Tēzaurs: džeirāns",
+          "url": "https://tezaurs.lv/d%C5%BEeir%C4%81ns"
+        }
+      ],
+      "image": {
+        "caption": "A female goitered gazelle in dry grassland in Shirvan National Park, Azerbaijan.",
+        "credit": "Photo: Elşad İbrahimov, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

@@ -515,6 +515,119 @@
         "licenseLabel": "Creative Commons Atsauce 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "eurasian-otter": {
+      "commonName": "Ūdrs",
+      "nameSource": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu",
+      "hook": "Slaids zivjēdājs zīdītājs upēs, ezeros un jūras piekrastēs, kura skaits stipri saruka lielā Eiropas daļā un kurš pēc tam atgriezās lielākajā daļā agrākā areāla.",
+      "imageAlt": "Brūns ūdrs ar gaišu zodu sēž uz apsniguša, sūnaina krasta pie tumšas upītes, fonā koku saknes un sausa zāle",
+      "what": "Ūdrs (Lutra lutra) ir daļēji ūdenī dzīvojošs sermuļu dzimtas pārstāvis ar izstieptu, lokanu, plūdlīnijas formas ķermeni. Tā ķermeņa garums ir no 55 līdz 95 cm, astes garums no 26 līdz 55 cm, un tas sver no 6 līdz 10 kg. Tā ir visplašāk izplatītā ūdru suga, kas dzīvo Eiropā, Āzijā un dažās Ziemeļāfrikas daļās. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā gandrīz apdraudētu.",
+      "range": "Suga dzīvo kalnu un zemieņu ezeros, upēs, strautos, purvos, purvainos mežos un jūras piekrastēs. Tās areāls aptver Eiropu un Āziju un sniedzas dažās Ziemeļāfrikas daļās. Pieaugušo īpatņu skaits tiek lēsts no 57 880 līdz 361 140.",
+      "story": "Eiropā ūdru skaits stipri samazinājās no 1970. līdz 2000. gadam. Pēc stingras aizsardzības un vides noteikumu ieviešanas, tostarp polihlorēto bifenilu aizlieguma, suga atjaunojās lielākajā daļā agrākā areāla un joprojām atjaunojas Rietumeiropā. Līdzīga atjaunošanās notika Dienvidkorejā. Ierindošanu gandrīz apdraudēto sugu kategorijā raksturo kā piesardzības pasākumu, jo dažās Āzijas daļās samazināšanās turpinās.",
+      "when": "Novērtēts 2020. gada 31. janvārī un publicēts 2022. gadā kā gandrīz apdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar populācijas samazināšanās tendenci.",
+      "humanRole": "Pašreizējie draudi ir upju iztaisnošana, krastu veģetācijas novākšana, dambji, mitrāju nosusināšana, piesārņojums, barības zudums pārmērīgas zvejas dēļ un malumedniecība Dienvidāzijā un Dienvidaustrumāzijā. Stingra aizsardzība un vides noteikumi palīdzēja sugai atjaunoties lielā Eiropas daļā pēc stiprā samazinājuma divdesmitā gadsimta beigās.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Lutra lutra, Apdraudēto sugu Sarkanais saraksts (2022)",
+          "url": "https://www.iucnredlist.org/species/12419/218069689"
+        },
+        {
+          "label": "Prioksko-Terrasnij valsts dabas biosfēras rezervāts: ūdrs",
+          "url": "https://pt-zapovednik.ru/vydra/"
+        },
+        {
+          "label": "Eirāzijas Ekonomikas komisijas kolēģijas 2012. gada 16. augusta lēmums Nr. 134, 2.7. sadaļa: CITES konvencijai pakļautās savvaļas faunas un floras sugas ar krieviskajiem nosaukumiem",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Polijas Likumu vēstnesis 2016, 2183. pozīcija: Vides ministra 2016. gada 16. decembra rīkojums par dzīvnieku sugu aizsardzību (Dziennik Ustaw 2016 poz. 2183)",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183"
+        },
+        {
+          "label": "Ministru kabineta noteikumi Nr. 396: Noteikumi par īpaši aizsargājamo sugu un ierobežoti izmantojamo īpaši aizsargājamo sugu sarakstu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "Ūdrs uz apsniguša upītes krasta netālu no Silkeborgas Dānijā.",
+        "credit": "Foto: Erik Christensen, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "snow-leopard": {
+      "commonName": "Sniega leopards",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Gaišs, plankumains lielais kaķis Centrālāzijas un Dienvidāzijas augstajos kalnos ar ļoti garu asti, kas palīdz tam noturēt līdzsvaru.",
+      "imageAlt": "Sniega leopards ar gaiši pelēku kažoku tumšās rozetēs un garu, biezu asti stāv tumšā klinšu sienas nišā virs sniegotas nogāzes",
+      "what": "Sniega leopards (Panthera uncia) ir lielais kaķis ar gaiši pelēku kažoku tumšās rozetēs un ļoti garu, biezu asti. Pieaudzis īpatnis ir vidēji no 100 līdz 130 cm garš, un pieauguša īpatņa vidējā masa ir no 35 līdz 45 kg. Tā galvenais medījums ir savvaļas kazas un aitas, piemēram, Sibīrijas kalnu āzis un zilā aita, un tas medī arī murkšķus, svilpējzaķus, zaķus un mājlopus. Tas dzīvo vientuļi, un mazuļi paliek pie mātes no 20 līdz 22 mēnešiem. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā jutīgu.",
+      "range": "Sniega leopards dzīvo Centrālāzijas un Dienvidāzijas kalnos, plašā lokā no Sibīrijas dienvidiem caur Centrālāzijas kalniem līdz Cinhajas-Tibetas augstienei un Himalajiem. Tas sastopams 12 valstīs. Tā galvenā dzīvotne ir nelīdzens apvidus ar klintīm, korēm un aizām, Himalajos parasti no 3000 līdz 5000 m augstumā.",
+      "story": "Līdz 2008. gadam sniega leopards tika vērtēts kā apdraudēta suga, un kopš 2017. gada tas tiek vērtēts kā jutīga suga. Jaunākā aplēse, aptuveni 6118 pieauguši īpatņi, atspoguļo labāku uzskaišu pārklājumu, nevis skaita pieaugumu, un tiek prognozēta turpmāka samazināšanās.",
+      "when": "Novērtēts 2026. gada 29. martā un publicēts 2026. gadā kā jutīga suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar populācijas samazināšanās tendenci. Populācija tiek lēsta aptuveni 6118 pieaugušu īpatņu.",
+      "humanRole": "Dzīvotņu degradācija un medījuma zudums pārmērīgas ganīšanas dēļ joprojām ir plaši izplatīti draudi. Citi draudi ir atriebības nogalināšana pēc mājlopu zaudējumiem, malumedniecība un tirdzniecība, brīvi klaiņojoši suņi, infrastruktūra un klimata pārmaiņas.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Panthera uncia, Apdraudēto sugu Sarkanais saraksts (2026)",
+          "url": "https://www.iucnredlist.org/species/22732/300410481"
+        },
+        {
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: sniega leopards",
+          "url": "https://animaldiversity.org/accounts/Uncia_uncia/"
+        },
+        {
+          "label": "Krievijas Dabas resursu un vides ministrijas 2020. gada 24. marta rīkojums Nr. 162: Krievijas Federācijas Sarkanajā grāmatā ierakstīto dzīvnieku sugu saraksts (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Eiropas Komisijas Īstenošanas regula (ES) 2019/2117: CITES pielikums ar sugu nosaukumiem oficiālajās valodās",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "Sniega leopards stāv klinšu nišā virs sniegotas nogāzes.",
+        "credit": "Foto: In india travel, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "grey-seal": {
+      "commonName": "Pelēkais ronis",
+      "nameSource": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu",
+      "hook": "Liels Atlantijas okeāna ziemeļu daļas un Baltijas jūras ronis, kura skaits ir stipri atjaunojies pēc tam, kad medības un piesārņojums dažas populācijas bija noveduši līdz ļoti zemam līmenim.",
+      "imageAlt": "Pelēkais ronis ar garu purnu, tumši pelēku plankumainu kažoku un mazām airkājām guļ uz oļu pludmales, fonā plīstoši viļņi",
+      "what": "Pelēkais ronis (Halichoerus grypus) ir liels īstais ronis, un tēviņi ir lielāki par mātītēm. Pieaugušu īpatņu garums ir no 1,8 līdz 2,2 m, bet masa no 150 līdz 220 kg. Tas barojas ar zivīm, tostarp rūpnieciski zvejotām sugām, un reizēm izēd zivis no tīkliem un bojā tīklus un murdus. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā neapdraudētu.",
+      "range": "Pelēkie roņi dzīvo Atlantijas okeāna ziemeļu daļas vēsajos mērenās joslas un subarktiskajos ūdeņos virs kontinentālā šelfa. Ir trīs populācijas: Atlantijas okeāna ziemeļrietumos, no Meinas līča līdz Labradoras dienvidiem, Atlantijas okeāna ziemeļaustrumos, ap Lielbritāniju un Īriju, Islandi, Fēru salām un Eiropas kontinentālo piekrasti, un Baltijas jūrā.",
+      "story": "Mūsdienās pelēkais ronis dzīvo tajā pašā izplatības apgabalā kā 19. gadsimta beigās. Vietas, no kurām tas uz laiku bija izzudis, laikposmā no 40 līdz 50 gadiem ir no jauna apdzīvotas, un pēdējās desmitgadēs skaits ir pieaudzis visos reģionos. Baltijas populācijā kādreiz bija no 80 000 līdz 100 000 īpatņu, bet 1940. gados pārmērīgu medību dēļ tā saruka līdz aptuveni 20 000, bet pēc tam augsta piesārņojuma ar polihlorētajiem bifeniliem dēļ samazinājās līdz līmenim no 1500 līdz 2000 īpatņiem. Pēc gadu desmitiem ar ļoti zemu skaitu pēdējo 20 gadu laikā tā ir strauji pieaugusi un tagad tajā ir aptuveni 50 000 īpatņu.",
+      "when": "Novērtēts 2025. gada 21. jūlijā un publicēts 2026. gadā kā neapdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar augošu populācijas tendenci. Kopējais pelēko roņu skaits pasaulē pārsniedz 600 000 īpatņu.",
+      "humanRole": "Agrāk pārmērīgas medības stipri samazināja pelēko roņu skaitu, īpaši Baltijas jūrā, kur piesārņojums ar polihlorētajiem bifeniliem izraisīja turpmāku sabrukumu. Daudzās valstīs zvejniecības aizsardzībai tika un joprojām tiek izmantota roņu izkaušana, atlīdzības par nogalinātiem roņiem un atļautas medības, jo pelēkie roņi ēd rūpnieciski zvejotas zivis un bojā tīklus un murdus. Atlantijas okeāna ziemeļrietumos populācijas pieaugums ir stipri palēninājies, kas liecina, ka ierobežojošs faktors kļūst barība.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Halichoerus grypus, Apdraudēto sugu Sarkanais saraksts (2026)",
+          "url": "https://www.iucnredlist.org/species/9660/288662014"
+        },
+        {
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: pelēkais ronis",
+          "url": "https://animaldiversity.org/accounts/Halichoerus_grypus/"
+        },
+        {
+          "label": "Krievijas Dabas resursu un vides ministrijas 2020. gada 24. marta rīkojums Nr. 162: Krievijas Federācijas Sarkanajā grāmatā ierakstīto dzīvnieku sugu saraksts (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Polijas Likumu vēstnesis 2016, 2183. pozīcija: Vides ministra 2016. gada 16. decembra rīkojums par dzīvnieku sugu aizsardzību (Dziennik Ustaw 2016 poz. 2183)",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183"
+        },
+        {
+          "label": "Ministru kabineta noteikumi Nr. 396: Noteikumi par īpaši aizsargājamo sugu un ierobežoti izmantojamo īpaši aizsargājamo sugu sarakstu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "Pelēkais ronis guļ uz oļu pludmales Ilbonavantīras un Persē klints nacionālajā parkā Kvebekā, Kanādā.",
+        "credit": "Foto: Nanosanchez, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

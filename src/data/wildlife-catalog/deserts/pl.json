@@ -462,6 +462,150 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa 2.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "kiang": {
+      "commonName": "Kiang",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Największy dziki osioł, rudawy mieszkaniec wysokogórskich równin, alpejskich łąk i pustynnych stepów Wyżyny Tybetańskiej.",
+      "imageAlt": "Rudobrązowy kiang z jasnym brzuchem i nogami oraz krótką, ciemną, stojącą grzywą stojący bokiem na otwartej murawie w Ladakhu w Indiach",
+      "what": "Kiang (Equus kiang) jest największym gatunkiem dzikich osłów na świecie. Jego ciało ma około 210 cm długości, wysokość w kłębie wynosi około 140 cm, a masa od 250 do 440 kg. Jest zwierzęciem otwartych przestrzeni, spotykanym głównie na równinach, alpejskich łąkach, pustynnych stepach, w szerokich dolinach i na wzgórzach, gdzie obficie rosną trawy i turzyce. Podstawę jego diety stanowi pospolita na Wyżynie Tybetańskiej trawa, a turzyce są zjadane sporadycznie. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek najmniejszej troski.",
+      "range": "Zasięg gatunku koncentruje się na Wyżynie Tybetańskiej na wysokościach od 2 700 do 5 400 m. Większość zasięgu leży w Chinach, ale gatunek sięga do północnych części Pakistanu, Indii i Nepalu, a być może także Bhutanu. W obrębie tego rozległego zasięgu jego rozmieszczenie staje się coraz bardziej pofragmentowane, a większość dużych populacji żyje obecnie na obszarach chronionych. Światową liczebność szacuje się na od 60 000 do 70 000 osobników, z których około 90% żyje w Chinach.",
+      "story": "U kianga nie zaobserwowano regularnych migracji. Dokonuje on jednak sezonowych przemieszczeń między różnymi siedliskami, latem często rozpraszając się w małych grupach po terenie pagórkowatym, a zimą gromadząc się w kotlinach i na płaskim terenie. Uważa się, że przemieszczenia te są związane z dostępnością stosunkowo dobrej jakości pokarmu. Liczenia w Tybecie wykazały wzrost populacji od początku lat 1990., a liczenia w Indiach wskazują, że tamtejsze populacje wydają się w dużej mierze stabilne.",
+      "when": "Oceniony 2 czerwca 2015 roku i opublikowany w 2015 roku jako gatunek najmniejszej troski na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, ze stabilną tendencją liczebności, ze względu na szerokie rozmieszczenie i utrzymywanie się na obszarach zajmowanych przez dużą populację. Ocenę oznaczono jako wymagającą aktualizacji.",
+      "humanRole": "Do zagrożeń należą konflikty z obecnością człowieka wynikające z wypasu bydła, grodzenia pastwisk, górnictwa i polowań, a także możliwe przenoszenie chorób od zwierząt domowych. W prowincji Qinghai populacja wydaje się pofragmentowana, a gatunek jest rzadki na dużych obszarach, gdzie mieszka więcej pasterzy. We wschodniej jednej trzeciej Qinghai został niemal całkowicie wytępiony.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Equus kiang, Czerwona lista gatunków zagrożonych (2015)",
+          "url": "https://www.iucnredlist.org/species/7953/45171635"
+        },
+        {
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: kiang",
+          "url": "https://animaldiversity.org/accounts/Equus_kiang/"
+        },
+        {
+          "label": "Kolegium Eurazjatyckiej Komisji Gospodarczej, decyzja nr 134 z 16 sierpnia 2012 r., sekcja 2.7: gatunki dzikiej fauny i flory objęte konwencją CITES, z nazwami rosyjskimi",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Komisja Europejska, rozporządzenie wykonawcze (UE) 2019/2117: załącznik CITES z nazwami gatunków w językach urzędowych",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "Kiang stojący na otwartej murawie w Ladakhu w Indiach.",
+        "credit": "Zdjęcie: Asif N Khan, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "barbary-sheep": {
+      "commonName": "Owca grzywiasta",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Krępa dzika owca z zakrzywionymi rogami i długą, kudłatą grzywą, żyjąca na skalistych zboczach gór i pustyń Afryki Północnej.",
+      "imageAlt": "Stado płowobrązowych owiec grzywiastych z zakrzywionymi rogami i kudłatymi grzywami pasących się i stojących wśród zielonych krzewów na skalistym zboczu",
+      "what": "Owca grzywiasta (Ammotragus lervia) to krępa dzika owca o masywnej budowie. Osiąga do 110 cm wysokości w kłębie, samce ważą do 132 kg, a samice 68 kg. U obu płci rogi są wygięte do tyłu i obie płcie noszą długą grzywę na gardle, piersi i przednich nogach. Jest roślinożercą o szerokim zakresie pokarmu, który się pasie i zgryza pędy, choć najnowsze badania pokazują, że zjada głównie trawy i zioła. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek narażony.",
+      "range": "Gatunek występuje naturalnie w Algierii, Czadzie, Egipcie, Libii, Mali, Mauretanii, Maroku, Nigrze, Sudanie, Tunezji i Saharze Zachodniej, a został wprowadzony w Chorwacji, we Włoszech, w Meksyku, w Hiszpanii, w tym na Wyspach Kanaryjskich, oraz w Stanach Zjednoczonych. Żyje w różnych siedliskach, od widnych lasów, unikając lasów gęstych, po różne typy stepów. Zwykle zajmuje skaliste i często urwiste tereny, od wysokości bliskich poziomowi morza po wolne od śniegu obszary na wysokości około 4 167 m, na przykład w marokańskim Atlasie, i korzysta z rzadkiej pokrywy drzew jako cienia. Może przez długi czas, nawet przez lata, obywać się bez wodopojów, jeśli znajdzie soczyste rośliny pokrywające jego zapotrzebowanie na wodę.",
+      "story": "Nie ma całkowitego szacunku liczebności, ale ogólne wskazania mówią, że populacja liczy rzędu od 5 000 do 10 000 dorosłych osobników. W dzień zwierzęta chronią się na stromych zboczach, aby uniknąć niepokojenia przez ludzi lub drapieżników. Prawdopodobnie odbywają niewielkie wędrówki związane z dostępnością pokarmu. Dostępność wodopojów, która może zmieniać się z roku na rok, jest prawdopodobnie ważnym czynnikiem kondycji populacji latem.",
+      "when": "Oceniona 26 sierpnia 2020 roku i opublikowana w 2022 roku jako gatunek narażony na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, z tendencją spadkową liczebności. Można zasadnie przyjąć spadek o ponad 10% w ciągu najbliższych 15 lat, czyli trzech pokoleń.",
+      "humanRole": "Głównymi zagrożeniami w całym zasięgu są kłusownictwo i niszczenie siedlisk, głównie wskutek wypasu bydła, pozyskiwania drewna opałowego, susz i pustynnienia. Spadek liczebności w Egipcie przyspieszyła konkurencja z bydłem i zdziczałymi wielbłądami. Większość zasięgu leży na obszarach o słabym egzekwowaniu prawa, częściowo dotkniętych niepokojami wewnętrznymi, i z ogólnie wysokim poziomem kłusownictwa. Na gatunek poluje się dla mięsa i trofeów, a do innych krajów wprowadzono go w celu polowań trofeowych.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Ammotragus lervia, Czerwona lista gatunków zagrożonych (2022)",
+          "url": "https://www.iucnredlist.org/species/1151/214430287"
+        },
+        {
+          "label": "Uniwersytet Kastylii-La Manchy, projekt badawczy ExotiNET: Ammotragus lervia",
+          "url": "https://blog.uclm.es/proyectoexotinet/ammotragus-lervia/"
+        },
+        {
+          "label": "Kolegium Eurazjatyckiej Komisji Gospodarczej, decyzja nr 134 z 16 sierpnia 2012 r., sekcja 2.7: gatunki dzikiej fauny i flory objęte konwencją CITES, z nazwami rosyjskimi",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Komisja Europejska, rozporządzenie wykonawcze (UE) 2019/2117: załącznik CITES z nazwami gatunków w językach urzędowych",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "Stado owiec grzywiastych wśród krzewów. Zdjęcie wykonano w Parku Narodowym Carlsbad Caverns w Stanach Zjednoczonych, gdzie gatunek został wprowadzony.",
+        "credit": "Zdjęcie: Służba Parków Narodowych Stanów Zjednoczonych, Dan Pawlak, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Domena publiczna",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "sand-cat": {
+      "commonName": "Kot pustynny",
+      "nameSource": "https://www.gbif.org/species/2435028",
+      "hook": "Mały pustynny kot z owłosionymi łapami i dużymi uszami, jedyny kot żyjący głównie na prawdziwej pustyni.",
+      "imageAlt": "Kot pustynny o piaskowym futrze, słabo widocznych pręgach na nogach, dużych spiczastych uszach i żółtych oczach siedzący wśród suchych pustynnych krzewów i patrzący w lewo",
+      "what": "Kot pustynny (Felis margarita) to mały dziki kot o piaskowym futrze, dużych uszach osadzonych nisko po bokach głowy i gęstym futrze na spodzie łap. Jego ciało ma od 45 do 57 cm długości, a waży od 1,4 do 3,4 kg. Odpoczywa w norach i jest aktywny głównie nocą. Żywi się małymi gryzoniami, takimi jak myszoskoczki i skoczki, a także małymi ptakami, gadami i owadami, i czerpie potrzebną wilgoć ze zdobyczy. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek najmniejszej troski.",
+      "range": "Kot pustynny ma szeroki, ale nierównomierny zasięg na pustyniach Afryki Północnej oraz Azji Południowo-Zachodniej i Środkowej. Jest specjalistą pustyń piaszczystych i żyje w pobliżu rzadkiej roślinności, która utrzymuje małe gryzonie. Na Półwyspie Arabskim występuje także na równinach żwirowych i polach lawowych.",
+      "story": "Kot pustynny jest jedynym kotem żyjącym głównie na prawdziwej pustyni i żyje daleko od wody. Znosi skrajne upały i mrozy, a owłosione łapy pomagają mu poruszać się po gorącym piasku. Potrafi szybko kopać, aby dotrzeć do zdobyczy pod ziemią.",
+      "when": "Oceniony 20 kwietnia 2014 roku i opublikowany w 2016 roku jako gatunek najmniejszej troski na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, z nieznaną tendencją liczebności. Ocena jest oznaczona jako wymagająca aktualizacji.",
+      "humanRole": "Głównymi zagrożeniami są degradacja i utrata siedlisk, na przykład przez grodzenie, infrastrukturę i wypas zwierząt gospodarskich, co może zmniejszyć bazę pokarmową. Na gatunek wpływają także zdziczałe i domowe psy i koty, odławianie w pułapki i sidła, śmierć na drogach oraz lokalnie handel zwierzętami domowymi.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Felis margarita, Czerwona lista gatunków zagrożonych (2016)",
+          "url": "https://www.iucnredlist.org/species/8541/50651884"
+        },
+        {
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: kot pustynny",
+          "url": "https://animaldiversity.org/accounts/Felis_margarita/"
+        },
+        {
+          "label": "Czerwona księga Republiki Kazachstanu, piąte wydanie: kot pustynny",
+          "url": "https://kazredbook.kz/ru/species/felis-margarita/"
+        },
+        {
+          "label": "GBIF: Felis margarita, nazwy zwyczajowe z Catalogue of Life",
+          "url": "https://www.gbif.org/species/2435028"
+        }
+      ],
+      "image": {
+        "caption": "Kot pustynny siedzący wśród pustynnych krzewów w Kuwejcie.",
+        "credit": "Zdjęcie: Alahamali70, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "goitered-gazelle": {
+      "commonName": "Dżejran",
+      "nameSource": "https://www.gbif.org/species/5220146",
+      "hook": "Smukła gazela półpustyń i pustyń Azji Środkowej i Bliskiego Wschodu, której angielska nazwa pochodzi od zgrubienia na gardle samców.",
+      "imageAlt": "Samica dżejran o piaskowej sierści, białym brzuchu, dużych uszach i ciemnych oczach stojąca na suchej murawie i patrząca w stronę aparatu",
+      "what": "Dżejran (Gazella subgutturosa) to średniej wielkości, lekko zbudowany ssak kopytny o bardziej masywnym ciele niż większość innych azjatyckich gazeli. Długość jego ciała wynosi od 94 do 126 cm, a masa od 17,5 do 43 kg. Angielska nazwa gatunku pochodzi od przypominającego wole zgrubienia krtani, które u samców jest większe. Samce są większe od samic i mają długie czarne rogi, a samice są zwykle bezrogie. Ubarwienie sierści zmienia się w zależności od miejsca, od białego po brązowe z odcieniami szarości, rudego i żółtego, a krótki ogon pokrywają ciemnobrązowe lub czarne włosy. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek narażony.",
+      "range": "Dżejran żyje od Mongolii i północno-zachodnich Chin przez Azję Środkową, w tym Kazachstan, Turkmenistan i Uzbekistan, po Iran, Afganistan i Pakistan, a także na Kaukazie Południowym, gdzie znaczna populacja żyje w Parku Narodowym Şirvan w Azerbejdżanie. Jego historyczny zasięg bardzo się skurczył. Zamieszkuje różnorodne siedliska półpustynne i pustynne i wchodzi na pogórza oraz do górskich dolin, w Mongolii do wysokości 2700 m.",
+      "story": "Dżejrany odbywają sezonowe wędrówki w poszukiwaniu pastwisk i wody, a w północnych częściach zasięgu zimą unikają miejsc z głębokim śniegiem. Zwierzęta z Şirvanu ponownie wprowadzono do czterech miejsc w Azerbejdżanie i jednego miejsca w południowo-wschodniej Gruzji.",
+      "when": "Oceniony 8 sierpnia 2016 roku i opublikowany w 2017 roku jako gatunek narażony na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, z tendencją spadkową liczebności. Szacuje się, że spadek przekroczył 30% w ciągu 14 lat, czyli około trzech pokoleń. Populację szacuje się na od 42 000 do 49 000 dorosłych osobników.",
+      "humanRole": "Główne zagrożenia to nielegalne polowania, głównie dla mięsa, a w mniejszym stopniu dla trofeów, oraz utrata siedlisk spowodowana rozwojem gospodarczym, przekształcaniem terenów pod rolnictwo i rosnącą liczbą zwierząt gospodarskich. W Azji Środkowej gatunek cierpi też z powodu surowych zim, a bariery takie jak drogi, linie kolejowe i ogrodzenia stają się nowym zagrożeniem. W większości krajów, w których żyje, dżejran jest chroniony prawem, choć ochrona nie zawsze jest egzekwowana.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Gazella subgutturosa, Czerwona lista gatunków zagrożonych (2017)",
+          "url": "https://www.iucnredlist.org/species/8976/50187422"
+        },
+        {
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: dżejran",
+          "url": "https://animaldiversity.org/accounts/Gazella_subgutturosa/"
+        },
+        {
+          "label": "Czerwona księga Republiki Kazachstanu, wydanie 5: dżejran",
+          "url": "https://kazredbook.kz/ru/species/gazella-subgutturosa/"
+        },
+        {
+          "label": "GBIF: Gazella subgutturosa, nazwy zwyczajowe z Catalogue of Life",
+          "url": "https://www.gbif.org/species/5220146"
+        },
+        {
+          "label": "Słownik Uniwersytetu Łotewskiego Tēzaurs: dżejran (džeirāns)",
+          "url": "https://tezaurs.lv/d%C5%BEeir%C4%81ns"
+        }
+      ],
+      "image": {
+        "caption": "Samica dżejran na suchej murawie w Parku Narodowym Şirvan w Azerbejdżanie.",
+        "credit": "Zdjęcie: Elşad İbrahimov, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

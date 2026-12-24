@@ -234,6 +234,158 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "european-roller": {
+      "commonName": "Zaļvārna",
+      "nameSource": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu",
+      "hook": "Spilgti zils atklātas ainavas putns, kas no novērošanas vietas vēro lielus kukaiņus un ligzdo koku dobumos.",
+      "imageAlt": "Zaļvārna ar tirkīza galvu un krūtīm, kastaņbrūnu muguru un melnu knābi sēž uz sausa, izliekta auga stiebra uz izplūduša zaļa fona",
+      "what": "Zaļvārna (Coracias garrulus) ir spilgti krāsains atklātas ainavas putns. Pieaugušo putnu garums ir no 30 līdz 32 cm, spārnu plētums no 66 līdz 73 cm, un tie sver no 120 līdz 190 g. Eiropā tā galvenokārt ligzdo pamestās zaļās dzilnas dobumos baltajā papelē, īpaši upju palieņu mežos. Tā pārsvarā barojas lauksaimniecības zemēs, īpaši pļavās, un kā novērošanas vietas medījuma meklēšanai izmanto dzīvžogus, žogus un elektrolīnijas. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā neapdraudētu.",
+      "range": "Nominālpasuga ligzdo no Marokas, Eiropas dienvidrietumiem un dienvidu centrālās daļas un Mazāzijas uz austrumiem caur Irānas ziemeļrietumiem līdz Sibīrijas dienvidrietumiem. Otra pasuga ligzdo no Irākas un Irānas uz austrumiem līdz Kašmirai un uz ziemeļiem līdz Turkmenistānai, Kazahstānas dienvidiem un Ķīnas ziemeļrietumiem. Suga ziemo divos Āfrikas reģionos: no Senegālas uz austrumiem līdz Kamerūnai un no Etiopijas uz rietumiem līdz Kongo un uz dienvidiem līdz Dienvidāfrikai. Tā ligzdo mērenajā, stepju un Vidusjūras joslā, zemieņu atklātā ainavā ar ozolu mežu un pieaugušu priežu mežu puduriem, augļu dārziem, jauktām lauksaimniecības zemēm un upju ielejām, bet ziemo galvenokārt sausās kokiem klātās savannās un krūmainos līdzenumos.",
+      "story": "Pasaules populācija ir ierindota joslā no 100 000 līdz 499 999 pieaugušiem īpatņiem. Eiropas ligzdojošā populācija tiek lēsta no 75 000 līdz 158 000 pieaugušu īpatņu. Ziemeļeiropas populācijas ir stipri samazinājušās: Latvijā sugas skaits saruka no vairākiem tūkstošiem pāru līdz mazāk nekā 30 pāriem 2004. un 2012. gadā. Centrālāzijā suga tiek uzskatīta par samērā parastu, un stiprs vai mērens samazinājums tur ir maz ticams.",
+      "when": "Novērtēta 2019. gada 14. augustā un publicēta 2019. gadā kā neapdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar populācijas samazināšanās tendenci. 2005., 2008. un 2012. gadā tā bija ierindota kā gandrīz apdraudēta suga. Jaunākais Eiropas populācijas novērtējums liecina, ka samazināšanās ir palēninājusies līdz līmenim no aptuveni 5 līdz 20% trijās paaudzēs.",
+      "humanRole": "Eiropā galvenie draudi ir piemērotu ligzdošanas vietu zudums, ko izraisa lauksaimniecības prakses izmaiņas, zemju pārveidošana par monokultūrām, ligzdošanas vietu izzušana un pesticīdu lietošana, kas samazina barības pieejamību. Suga ir jutīga pret dzīvžogu un upju palieņu mežu izzušanu, kas nodrošina svarīgas novērošanas un ligzdošanas vietas. Citi draudi ir vajāšana migrācijas laikā dažās Vidusjūras valstīs, un Omānā un Indijā simtiem, iespējams, tūkstošiem putnu tiek nošauti pārtikai. Aizsardzības pasākumi vairākās valstīs, tostarp Bulgārijā, Spānijā, Francijā un Ungārijā, ir veicinājuši nacionālo populāciju atjaunošanos.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Coracias garrulus, Apdraudēto sugu Sarkanais saraksts (2019)",
+          "url": "https://www.iucnredlist.org/species/22682860/154424974"
+        },
+        {
+          "label": "Madeira Birdwatching: zaļvārna (Coracias garrulus), izmēri",
+          "url": "https://www.madeirabirds.com/european-roller-coracias-garrulus"
+        },
+        {
+          "label": "Krievijas Dabas resursu un vides ministrijas 2020. gada 24. marta rīkojums Nr. 162: Krievijas Federācijas Sarkanajā grāmatā ierakstīto dzīvnieku sugu saraksts (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Polijas Faunistikas komisija: Polijā konstatēto putnu saraksts (Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce)",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Ministru kabineta noteikumi Nr. 396: Noteikumi par īpaši aizsargājamo sugu un ierobežoti izmantojamo īpaši aizsargājamo sugu sarakstu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "Zaļvārna sēž uz sausa auga stiebra Rumānijā.",
+        "credit": "Foto: Artur Mikołajewski, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce 3.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "snowy-owl": {
+      "commonName": "Baltā pūce",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Liela balta arktiskās tundras pūce, kas medī lemingus un ziemā dažkārt aizlido tālu uz dienvidiem.",
+      "imageAlt": "Baltā pūce ar baltu apspalvojumu tumšās svītrās un plankumos, dzeltenām acīm un tumšu, āķveida knābi sēž uz vecas koka konstrukcijas zem pelēkām debesīm",
+      "what": "Baltā pūce (Bubo scandiacus) ir lielākā Arktikas putnu suga. Tās garums ir no 63 līdz 73 cm, vidējais spārnu plētums ir 170 cm, un tā sver no 1450 līdz 1600 g. Tās apspalvojums ir galvenokārt balts, ar tumšām svītrām un plankumiem, kas izteiktāki mātītēm un jaunajiem putniem, un tās kājas un pēdas klāj spalvas. Tās galvenā barība ir lemingi un citas strupastes, bet tā ķer arī zaķus, baltirbes, pīles un vidēja lieluma zosis. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā jutīgu.",
+      "range": "Sugai ir milzīgs izplatības apgabals galvenokārt arktiskos reģionos, no Skandināvijas rietumiem caur Krievijas ziemeļiem līdz Aļaskai, Kanādas ziemeļiem un Grenlandei, un tā reizēm ir ligzdojusi Islandē un Apvienotajā Karalistē. Tā ligzdo atklātā tundrā, parasti zemāk par 300 m. Ziemā daļa putnu pārvietojas tālāk uz dienvidiem, uz Amerikas Savienotajām Valstīm, Eiropas ziemeļiem un Āzijas ziemeļiem.",
+      "story": "Baltā pūce ligzdo seklā iedobē uz zemes. Tā ir galvenokārt gājputnu un klejojoša suga, un tās pārvietošanās ir atkarīga no barības daudzuma. Gados, kad barības ir daudz, izlido vairāk jauno pūču un ziemā uz dienvidiem dodas vairāk pūču; šādu parādību sauc par balto pūču masveida ielidošanu. Līdz 2016. gadam suga tika vērtēta kā neapdraudēta.",
+      "when": "Novērtēta 2021. gada 23. jūlijā un publicēta 2021. gadā kā jutīga suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar populācijas samazināšanās tendenci. Populācija tiek lēsta no 14 000 līdz 28 000 pieaugušu īpatņu.",
+      "humanRole": "Samazināšanās, visticamāk, ir saistīta ar klimata pārmaiņām, kas ietekmē barību, mainot pavasara iestāšanās un sniega kušanas laiku. Citi draudi ir sadursmes ar transportlīdzekļiem, lidmašīnām un elektrolīnijām, elektrotraumas, iekļūšana lapsām izliktos slazdos un sekundāra saindēšanās ar grauzēju ēsmu.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Bubo scandiacus, Apdraudēto sugu Sarkanais saraksts (2021)",
+          "url": "https://www.iucnredlist.org/species/22689055/205475036"
+        },
+        {
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: baltā pūce",
+          "url": "https://animaldiversity.org/accounts/Nyctea_scandiaca/"
+        },
+        {
+          "label": "Eirāzijas Ekonomikas komisijas kolēģijas 2012. gada 16. augusta lēmums Nr. 134, 2.7. sadaļa: CITES konvencijai pakļautās savvaļas faunas un floras sugas ar krieviskajiem nosaukumiem",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Eiropas Komisijas Īstenošanas regula (ES) 2019/2117: CITES pielikums ar sugu nosaukumiem oficiālajās valodās",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "Baltā pūce sēž uz koka konstrukcijas Šarlotaunā Prinča Edvarda salā Kanādā.",
+        "credit": "Foto: Martin Cathrae, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 2.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "white-stork": {
+      "commonName": "Baltais stārķis",
+      "nameSource": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu",
+      "hook": "Liels melnbalts gājputns, kas ligzdo cilvēku tuvumā un ceļā uz Āfriku planē siltās gaisa plūsmās.",
+      "imageAlt": "Baltais stārķis ar baltu apspalvojumu, melnām lidspalvām, garu sarkanu knābi un garām sarkanām kājām stāv pļavā siltā vakara gaismā, fonā izplūduši koki",
+      "what": "Baltais stārķis (Ciconia ciconia) ir liels putns ar baltu apspalvojumu, melnām lidspalvām, garu sarkanu knābi un garām sarkanām kājām. Pieauguši putni ir no 100 līdz 115 cm augsti, to spārnu plētums ir no 155 līdz 165 cm, un tie sver no 5 līdz 10 kg. Tas ēd sīkus zīdītājus, lielus kukaiņus, abiniekus, rāpuļus, sliekas un zivis. Tas būvē lielas ligzdas no zariem kokos, uz jumtiem, elektrolīniju balstiem un stabiem, bieži vietās, kas tiek izmantotas gadu no gada. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā neapdraudētu.",
+      "range": "Baltais stārķis ligzdo lielākajā daļā Eiropas, tostarp Polijā, Ukrainā, Spānijā, Baltkrievijā, Lietuvā un Latvijā, kā arī Ziemeļāfrikā, Rietumāzijā un Centrālāzijā. Tas ziemo galvenokārt Āfrikā uz dienvidiem no Sahāras, un daļa putnu ziemo Dienvidāzijā. Tas dzīvo atklātās vietās, piemēram, seklos purvos, ezeru krastos, palienēs, rīsa laukos un aramzemē.",
+      "story": "Baltais stārķis pārvietojas ar siltu augšupejošu gaisa plūsmu palīdzību, tāpēc tas izvairās no gariem lidojumiem pāri atklātai jūrai un aplido Vidusjūru no rietumiem vai austrumiem. Galvenā aizlidošana no Eiropas ligzdošanas vietām notiek augustā, kad putni lido lielos baros. Āfrikā tas pārvietojas no vietas uz vietu tur, kur parādās barība, piemēram, siseņu bari.",
+      "when": "Novērtēts 2025. gada 5. jūnijā un publicēts 2025. gadā kā neapdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar augošu populācijas tendenci. Populācija tiek lēsta aptuveni no 526 000 līdz 588 000 pieaugušu īpatņu.",
+      "humanRole": "Sugu apdraud mitru pļavu nosusināšana, palu regulēšana palienēs, kā arī lauksaimniecības zemju pārveidošana un intensifikācija. Citi draudi ir ligzdošanas vietu trūkums dažos apgabalos, pesticīdi, sadursmes ar elektrolīnijām un elektrotraumas, kā arī medības migrācijas laikā un ziemošanas vietās.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Ciconia ciconia, Apdraudēto sugu Sarkanais saraksts (2025)",
+          "url": "https://www.iucnredlist.org/species/22697691/281839847"
+        },
+        {
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: baltais stārķis",
+          "url": "https://animaldiversity.org/accounts/Ciconia_ciconia/"
+        },
+        {
+          "label": "GBIF: Ciconia ciconia, tautas nosaukumi no Catalogue of Life",
+          "url": "https://www.gbif.org/species/2481912"
+        },
+        {
+          "label": "Polijas Faunistikas komisija: Polijā konstatēto putnu saraksts (Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce)",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Ministru kabineta noteikumi Nr. 396: Noteikumi par īpaši aizsargājamo sugu un ierobežoti izmantojamo īpaši aizsargājamo sugu sarakstu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "Baltais stārķis stāv pļavā netālu no Bidgoščas Polijā.",
+        "credit": "Foto: Artur Hilbrecht, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce 4.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "black-stork": {
+      "commonName": "Melnais stārķis",
+      "nameSource": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu",
+      "hook": "Liels stārķis ar spīdīgu melnu apspalvojumu un sarkanu knābi, kas ligzdo pa vienam vecos mežos un pārtiek galvenokārt no zivīm.",
+      "imageAlt": "Melnais stārķis ar spīdīgu melnu apspalvojumu, baltu vēderu, garu sarkanu knābi un sarkanām kājām stāv seklā ūdenī starp augstām zaļām niedrēm",
+      "what": "Melnais stārķis (Ciconia nigra) ir liels putns ar spēcīgu ķermeņa uzbūvi. Tā augstums ir no 95 līdz 100 cm, spārnu plētums no 144 līdz 155 cm, un tas sver aptuveni 3 kg. Tā ķermenis ir melns ar zaļu un purpursarkanu spīdumu, bet krūtis un vēders ir balti, savukārt knābis un kājas ir koši sarkani. Tas pārtiek galvenokārt no zivīm, bet ķer arī abiniekus, kukaiņus, gliemežus, krabjus un mazus rāpuļus, zīdītājus un putnus. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā neapdraudētu.",
+      "range": "Melnais stārķis ligzdo lielākajā daļā Eiropas, tostarp Latvijā, Lietuvā, Polijā un Baltkrievijā, un tālāk uz austrumiem caur Krieviju līdz Austrumāzijai, kā arī Āfrikas dienvidos. Eiropā ligzdojošie putni pārsvarā ir gājputni. Tas dzīvo vecos, neskartos, skrajos mežos no jūras līmeņa līdz kalnu apgabaliem no 2000 līdz 2500 m augstumā un barojas seklos strautos, ūdenstilpēs, purvos, mitrās pļavās un palienēs.",
+      "story": "Melnais stārķis ligzdo pa vienam, un kaimiņu pāri parasti atrodas vismaz 1 km attālumā cits no cita. Tā lielā ligzda no zariem atrodas no 4 līdz 25 m augstumā virs zemes lielos meža kokos, bet Āfrikas dienvidos un Spānijā uz klintīm, un ligzdas bieži tiek izmantotas atkārtoti vairākus gadus pēc kārtas. Lielākā daļa populāciju ir pilnībā migrējošas un lido pa noteiktiem ceļiem, bet daļa ligzdojošo putnu, piemēram, Spānijā, paliek uz vietas visu gadu.",
+      "when": "Novērtēts 2025. gada 5. jūnijā un publicēts 2025. gadā kā neapdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar nezināmu populācijas tendenci. Pasaules populācija tiek lēsta no 32 110 līdz 63 100 īpatņiem, kas atbilst no 21 400 līdz 42 100 pieaugušiem īpatņiem.",
+      "humanRole": "Galvenais drauds sugai ir dzīvotņu degradācija. Ligzdošanas dzīvotnes Krievijā un Austrumeiropā samazinās mežu izciršanas dēļ, īpaši lielo veco ligzdošanas koku iznīcināšanas dēļ, kā arī dambju būves un ezeru nosusināšanas dēļ. Ziemošanas mitrājus Āfrikā apdraud to pārveidošana, lauksaimniecības intensifikācija un piesārņojums, un putni iet bojā arī sadursmēs ar elektrolīnijām un medību dēļ, īpaši migrācijas laikā.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Ciconia nigra, Apdraudēto sugu Sarkanais saraksts (2025)",
+          "url": "https://www.iucnredlist.org/species/22697669/281840802"
+        },
+        {
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: melnais stārķis",
+          "url": "https://animaldiversity.org/accounts/Ciconia_nigra/"
+        },
+        {
+          "label": "Krievijas Dabas resursu un vides ministrijas 2020. gada 24. marta rīkojums Nr. 162: Krievijas Federācijas Sarkanajā grāmatā ierakstīto dzīvnieku sugu saraksts (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Polijas Faunistikas komisija: Polijā konstatēto putnu saraksts (Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce)",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Ministru kabineta noteikumi Nr. 396: Noteikumi par īpaši aizsargājamo sugu un ierobežoti izmantojamo īpaši aizsargājamo sugu sarakstu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "Melnais stārķis stāv seklā ūdenī starp niedrēm Skala Kalonisā Lesbas salā Grieķijā.",
+        "credit": "Foto: Frank Vassen, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce 2.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

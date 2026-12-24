@@ -807,6 +807,105 @@
         "licenseLabel": "Creative Commons Zero 1.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "slender-billed-curlew": {
+      "commonName": "Kulik cienkodzioby",
+      "nameSource": "https://komisjafaunistyczna.pl/lista/",
+      "hook": "Mały, cętkowany kulik, który gniazdował na stepach zachodniej Syberii i Kazachstanu, zimował w basenie Morza Śródziemnego i był ostatnio odnotowany w 1995 roku.",
+      "imageAlt": "Muzealna skórka kulika cienkodziobego z cętkowanym brązowym wierzchem, jasnym nakrapianym spodem, smukłym zagiętym w dół dziobem i długimi ciemnymi nogami, umieszczona na małej podstawce na białym tle",
+      "what": "Kulik cienkodzioby (Numenius tenuirostris) był małym kulikiem o cętkowanym brązowoszarym ubarwieniu. Mierzył od 36 do 41 cm długości, miał rozpiętość skrzydeł od 80 do 92 cm i ważył od 255 do 360 g. Był typowym ptakiem wędrownym, który kiedyś wędrował w stadach, ale później widywano go tylko jako pojedyncze ptaki lub małe grupy. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek wymarły.",
+      "range": "Jedyne potwierdzone lęgi odnotowano koło Tary, na północ od Omska na Syberii, od 1909 do 1925 roku. Analiza trwałych izotopów sugeruje, że większość lęgów odbywała się dalej na południe, głównie na stepie kazachskim. Gatunek zimował głównie w basenie Morza Śródziemnego.",
+      "story": "Od 1994 do 2018 roku gatunek był uznawany za krytycznie zagrożony. Ostatnia udokumentowana obserwacja miała miejsce 23 lutego 1995 roku w Merja Zerga w Maroku. W 2025 roku gatunek przeniesiono do kategorii gatunków wymarłych.",
+      "when": "Oceniony 16 czerwca 2025 roku i opublikowany w 2025 roku jako gatunek wymarły na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody. Ostatnia udokumentowana obserwacja pochodzi z lutego 1995 roku w Maroku.",
+      "humanRole": "Utrata siedlisk i polowania były prawdopodobnie dwiema głównymi przyczynami jego wymarcia. Na terenach lęgowych przyczyniły się do tego osuszanie i przekształcanie stepów w grunty orne, a fale upałów i susze mogły pogorszyć sytuację.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Numenius tenuirostris, Czerwona lista gatunków zagrożonych (2025)",
+          "url": "https://www.iucnredlist.org/species/22693185/205993110"
+        },
+        {
+          "label": "Oiseaux.net: kulik cienkodzioby, Numenius tenuirostris",
+          "url": "https://www.oiseaux.net/birds/slender-billed.curlew.html"
+        },
+        {
+          "label": "Ministerstwo Zasobów Naturalnych i Środowiska Rosji, rozporządzenie nr 162 z 24 marca 2020 r.: wykaz gatunków zwierząt wpisanych do Czerwonej księgi Federacji Rosyjskiej (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Rozporządzenie Gabinetu Ministrów Łotwy nr 396: wykaz gatunków szczególnie chronionych i gatunków szczególnie chronionych o ograniczonym wykorzystaniu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "Muzealna skórka kulika cienkodziobego ze zbiorów Centrum Bioróżnorodności Naturalis.",
+        "credit": "Zdjęcie: Naturalis Biodiversity Center, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Zero 1.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "golden-toad": {
+      "commonName": "Incilius periglenes",
+      "hook": "Mała ropucha z mglistego lasu Monteverde w Kostaryce, której samce były jaskrawopomarańczowe, ostatnio odnotowana w 1989 roku.",
+      "imageAlt": "Jaskrawopomarańczowy samiec Incilius periglenes z dużym złocistym okiem siedzący na szerokim zielonym liściu",
+      "what": "Incilius periglenes była małą ropuchą znaną z uderzającej różnicy między płciami. Dorosłe samce były jaskrawopomarańczowe, a samice czarne z szkarłatnymi plamami obrzeżonymi na żółto. Samice miały od 42 do 56 mm długości, a samce od 39 do 48 mm. Żyła w lasach mglistych i niskich lasach górskich i rozmnażała się w okresowych zbiornikach na początku pory deszczowej. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek wymarły.",
+      "range": "Gatunek był znany tylko z Rezerwatu Biologicznego Monteverde w Kostaryce, na wysokości od 1500 do 1620 m. Dawniej był tam pospolity.",
+      "story": "Incilius periglenes ostatni raz rozmnażała się w normalnej liczbie w 1987 roku. W 1988 roku znaleziono tylko osiem samców i dwie samice, a w 1989 roku znaleziono jednego samca, co było ostatnim stwierdzeniem gatunku. Późniejsze szeroko zakrojone poszukiwania nie przyniosły rezultatów.",
+      "when": "Oceniona 11 września 2019 roku i opublikowana w 2020 roku jako gatunek wymarły na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, ponieważ nie odnotowano jej od 1989 roku. W 1996 roku gatunek był uznawany za krytycznie zagrożony.",
+      "humanRole": "Do jej wymarcia prawdopodobnie przyczyniły się ograniczony zasięg, zmiana klimatu, choroba grzybicza chytridiomykoza i zanieczyszczenie powietrza.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Incilius periglenes, Czerwona lista gatunków zagrożonych (2020)",
+          "url": "https://www.iucnredlist.org/species/3172/54357699"
+        },
+        {
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: Incilius periglenes",
+          "url": "https://animaldiversity.org/accounts/Incilius_periglenes/"
+        },
+        {
+          "label": "Kolegium Eurazjatyckiej Komisji Gospodarczej, decyzja nr 134 z 16 sierpnia 2012 r., sekcja 2.7: gatunki dzikiej fauny i flory objęte konwencją CITES, z nazwami rosyjskimi",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Komisja Europejska, rozporządzenie wykonawcze (UE) 2019/2117: załącznik CITES z nazwami gatunków w językach urzędowych",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "Samiec Incilius periglenes na zielonym liściu.",
+        "credit": "Zdjęcie: U.S. Fish and Wildlife Service, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Domena publiczna",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "pinta-giant-tortoise": {
+      "commonName": "Chelonoidis abingdonii",
+      "hook": "Wielki żółw o siodłowatej skorupie z wyspy Pinta na Galapagos, którego ostatni znany osobnik, Samotny George, zmarł w 2012 roku.",
+      "imageAlt": "Zbliżenie Samotnego George’a, ostatniego wielkiego żółwia z wyspy Pinta, z uniesioną siodłowatą skorupą, długą pomarszczoną szyją i szeroką pokrytą łuskami przednią nogą na skalistym podłożu",
+      "what": "Chelonoidis abingdonii był wielkim żółwiem z czarną skorupą w kształcie siodła, o długości do 98 cm, bardzo wąską i lekko wygiętą ku górze z przodu. Taki kształt i długa szyja pozwalały mu zgryzać wyżej rosnącą roślinność, zwłaszcza nisko zwisające części kaktusów. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek wymarły.",
+      "range": "Gatunek żył tylko na wyspie Pinta, dawniej zwanej wyspą Abingdon, na Galapagos w Ekwadorze. Powierzchnia Pinty wynosi 59,4 kilometra kwadratowego. Szacuje się, że przed przybyciem ludzi populacja liczyła około 2500 dorosłych osobników. Siedliska stanowiły głównie suche zarośla i murawy na niższych wysokościach, z ograniczonymi obszarami bardziej wilgotnego lasu wyżej, a drzewiaste kaktusy opuncji były ważnym pokarmem.",
+      "story": "Ostatni znany osobnik, Samotny George, został znaleziony na Pincie w 1972 roku i od tego czasu żył w niewoli. Zmarł 24 czerwca 2012 roku, nie pozostawiając potomstwa. Szeroko zakrojone badania nie wykazały innych żółwi tego gatunku na Pincie. Na północy wyspy Isabela znaleziono żółwie, które mają część pochodzenia od wielkiego żółwia z Pinty, ale nie są znane osobniki czystej krwi.",
+      "when": "Oceniony 11 sierpnia 2015 roku i opublikowany w 2022 roku jako gatunek wymarły na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody. W 1996 roku gatunek był uznawany za gatunek wymarły na wolności.",
+      "humanRole": "W 19 wieku wielorybnicy i inni żeglarze zabierali wiele tych żółwi jako prowiant na swoje statki, co poważnie zmniejszyło populację. Do 20 wieku pozostało ich niewiele, a część żółwi nadal była pozyskiwana przez miejscowych rybaków. Zdziczałe kozy, wprowadzone na Pintę w 1959 roku, zniszczyły znaczną część siedlisk żółwi. Po usunięciu kóz roślinność zaczęła się odradzać.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Chelonoidis abingdonii, Czerwona lista gatunków zagrożonych (2022)",
+          "url": "https://www.iucnredlist.org/species/9017/217759270"
+        },
+        {
+          "label": "Centrum Bioróżnorodności Naturalis, Żółwie świata: Geochelone abingdoni (Turtles of the World)",
+          "url": "https://turtles.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=8165"
+        }
+      ],
+      "image": {
+        "caption": "Samotny George, ostatni wielki żółw z wyspy Pinta, na wyspie Santa Cruz na Galapagos w 2010 roku.",
+        "credit": "Zdjęcie: Rein Ketelaars, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 2.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

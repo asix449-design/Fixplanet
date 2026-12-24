@@ -234,6 +234,158 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
         "filePageLabel": "File page"
       }
+    },
+    "european-roller": {
+      "commonName": "European roller",
+      "nameSource": "https://www.iucnredlist.org/species/22682860/154424974",
+      "hook": "A bright blue bird of open countryside that watches for large insects from a perch and nests in tree cavities.",
+      "imageAlt": "A European roller with a turquoise head and breast, chestnut back and black bill perched on a dry arching plant stem against a soft green background",
+      "what": "The European roller (Coracias garrulus) is a brightly coloured bird of open country. Adults measure 30 to 32 cm in length, have a wingspan of 66 to 73 cm and weigh 120 to 190 g. In Europe it mainly breeds in abandoned Green Woodpecker cavities in white poplar, especially in riverside forests. It mostly forages in farmland, especially meadows, and uses hedgerows, fences and powerlines as perches while looking for prey. The International Union for Conservation of Nature lists the species as Least Concern.",
+      "range": "The nominate subspecies breeds from Morocco, south west and south central Europe and Asia Minor east through north west Iran to south west Siberia. A second subspecies breeds from Iraq and Iran east to Kashmir and north to Turkmenistan, south Kazakhstan and north west China. The species winters in two regions of Africa, from Senegal east to Cameroon and from Ethiopia west to Congo and south to South Africa. It breeds in temperate, steppe and Mediterranean zones, in lowland open countryside with patches of oak forest, mature pine woodland, orchards, mixed farmland and river valleys, and winters mainly in dry wooded savanna and bushy plains.",
+      "story": "The global population is placed in the band of 100,000 to 499,999 mature individuals. The European breeding population is estimated at 75,000 to 158,000 mature individuals. Populations in northern Europe have declined severely: in Latvia the species fell from several thousand pairs to under 30 pairs in 2004 and 2012. The species is thought to be relatively common in Central Asia, where a strong or moderate decline is unlikely.",
+      "when": "Assessed on 14 August 2019 and published in 2019 as Least Concern on the Global Red List of the International Union for Conservation of Nature, with a decreasing population trend. It was listed as Near Threatened in 2005, 2008 and 2012. The most recent assessment of the European population suggests that the decline has slowed to about 5 to 20% over three generations.",
+      "humanRole": "In Europe the main threats are the loss of suitable breeding habitat through changing farming practices, conversion to monocultures, loss of nest sites and the use of pesticides, which reduces food availability. The species is sensitive to the loss of hedgerows and riverside forest, which provide essential places to perch and nest. Other threats include persecution on migration in some Mediterranean countries, and hundreds, perhaps thousands, of birds are shot for food in Oman and India. Conservation actions in several countries, including Bulgaria, Spain, France and Hungary, have contributed to national recoveries.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Coracias garrulus, The IUCN Red List of Threatened Species (2019)",
+          "url": "https://www.iucnredlist.org/species/22682860/154424974"
+        },
+        {
+          "label": "Madeira Birdwatching: European Roller (Coracias garrulus), biometrics",
+          "url": "https://www.madeirabirds.com/european-roller-coracias-garrulus"
+        },
+        {
+          "label": "Ministry of Natural Resources and Environment of Russia, Order No. 162 of 24 March 2020: List of wildlife species listed in the Red Data Book of the Russian Federation (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Polish Avifaunistic Commission, List of birds recorded in Poland (Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce)",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "A European roller perched on a dry plant stem in Romania.",
+        "credit": "Photo: Artur Mikołajewski, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution 3.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "snowy-owl": {
+      "commonName": "Snowy owl",
+      "nameSource": "https://www.iucnredlist.org/species/22689055/205475036",
+      "hook": "A large white owl of the Arctic tundra that hunts lemmings and sometimes moves far south in winter.",
+      "imageAlt": "A snowy owl with white plumage marked by dark bars and spots, yellow eyes and a dark hooked bill, perched on a weathered wooden structure under a grey sky",
+      "what": "The snowy owl (Bubo scandiacus) is the largest bird species of the Arctic. It is 63 to 73 cm long, has an average wingspan of 170 cm and weighs 1,450 to 1,600 g. Its plumage is mainly white, with dark bars and spots that are heavier in females and young birds, and its legs and feet are covered with feathers. Lemmings and other voles are its main food, but it also takes hares, ptarmigans, ducks and medium-sized geese. The International Union for Conservation of Nature lists the species as Vulnerable.",
+      "range": "The species has a huge range across mainly Arctic regions, from western Scandinavia through northern Russia to Alaska, northern Canada and Greenland, and it has occasionally bred in Iceland and the United Kingdom. It breeds on open tundra, usually below 300 m. In winter some birds move further south into the United States, northern Europe and northern Asia.",
+      "story": "The snowy owl nests in a shallow scrape on the ground. It is mostly migratory and nomadic, and its movements follow the abundance of prey. In years when prey is plentiful, more young owls fledge and more owls move south in winter, an event known as a snowy owl irruption. The species was listed as Least Concern until 2016.",
+      "when": "Assessed on 23 July 2021 and published in 2021 as Vulnerable on the Global Red List of the International Union for Conservation of Nature, with a decreasing population trend. The population is estimated at 14,000 to 28,000 mature individuals.",
+      "humanRole": "The decline is probably linked to climate change, which affects prey through changes in the onset of spring and snowmelt. Other threats include collisions with vehicles, aircraft and power lines, electrocution, trapping in traps set for foxes and secondary poisoning by rodent bait.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Bubo scandiacus, The IUCN Red List of Threatened Species (2021)",
+          "url": "https://www.iucnredlist.org/species/22689055/205475036"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Nyctea scandiaca (snowy owl)",
+          "url": "https://animaldiversity.org/accounts/Nyctea_scandiaca/"
+        },
+        {
+          "label": "Board of the Eurasian Economic Commission, Decision No. 134 of 16 August 2012, section 2.7: wild fauna and flora species covered by CITES, with Russian names",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "European Commission, Commission Implementing Regulation (EU) 2019/2117: CITES annex with species names in the official languages",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "A snowy owl perched on a wooden structure in Charlottetown, Prince Edward Island, Canada.",
+        "credit": "Photo: Martin Cathrae, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 2.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "white-stork": {
+      "commonName": "White stork",
+      "nameSource": "https://www.iucnredlist.org/species/22697691/281839847",
+      "hook": "A large black and white migrant that nests close to people and soars on warm air currents on its way to Africa.",
+      "imageAlt": "A white stork with white plumage, black flight feathers, a long red bill and long red legs, standing in a meadow in warm evening light with blurred trees behind",
+      "what": "The white stork (Ciconia ciconia) is a large bird with white plumage, black flight feathers, a long red bill and long red legs. Adults stand 100 to 115 cm tall, have a wingspan of 155 to 165 cm and weigh 5 to 10 kg. It eats small mammals, large insects, amphibians, reptiles, earthworms and fish. It builds large nests of sticks in trees and on roofs, pylons and poles, often at sites used year after year. The International Union for Conservation of Nature lists the species as Least Concern.",
+      "range": "The white stork breeds across most of Europe, including Poland, Ukraine, Spain, Belarus, Lithuania and Latvia, as well as in North Africa and western and central Asia. It winters mainly in sub-Saharan Africa, and some birds winter in South Asia. It lives in open areas such as shallow marshes, lakesides, flood plains, rice fields and arable land.",
+      "story": "The white stork travels with the help of warm rising air currents, so it avoids long crossings of open sea and passes the Mediterranean to the west or to the east. The main departure from the European breeding grounds takes place in August, when the birds travel in large flocks. In Africa it moves from place to place as food, such as swarms of locusts, becomes available.",
+      "when": "Assessed on 5 June 2025 and published in 2025 as Least Concern on the Global Red List of the International Union for Conservation of Nature, with an increasing population trend. The population is estimated at about 526,000 to 588,000 mature individuals.",
+      "humanRole": "The species is threatened by the drainage of wet meadows, flood control on flood plains and the conversion and intensification of farmland. Other threats are a shortage of nest sites in some areas, pesticides, collisions with power lines and electrocution, and hunting during migration and in the winter quarters.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Ciconia ciconia, The IUCN Red List of Threatened Species (2025)",
+          "url": "https://www.iucnredlist.org/species/22697691/281839847"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Ciconia ciconia (white stork)",
+          "url": "https://animaldiversity.org/accounts/Ciconia_ciconia/"
+        },
+        {
+          "label": "GBIF: Ciconia ciconia, vernacular names from the Catalogue of Life",
+          "url": "https://www.gbif.org/species/2481912"
+        },
+        {
+          "label": "Polish Avifaunistic Commission, List of birds recorded in Poland (Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce)",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "A white stork standing in a meadow near Bydgoszcz, Poland.",
+        "credit": "Photo: Artur Hilbrecht, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution 4.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "black-stork": {
+      "commonName": "Black stork",
+      "nameSource": "https://www.iucnredlist.org/species/22697669/281840802",
+      "hook": "A large stork with glossy black plumage and a red bill that nests alone in old forests and feeds mainly on fish.",
+      "imageAlt": "A black stork with glossy black plumage, a white belly, a long red bill and red legs, standing in shallow water among tall green reeds",
+      "what": "The black stork (Ciconia nigra) is a large bird with a sturdy build. It is 95 to 100 cm tall, has a wingspan of 144 to 155 cm and weighs about 3 kg. Its body is black with a green and purple gloss, while the breast and belly are white, and its bill and legs are scarlet red. It feeds mainly on fish, but also takes amphibians, insects, snails, crabs and small reptiles, mammals and birds. The International Union for Conservation of Nature lists the species as Least Concern.",
+      "range": "The black stork breeds across much of Europe, including Latvia, Lithuania, Poland and Belarus, and eastwards through Russia to East Asia, and it also breeds in southern Africa. European breeders are mostly migratory. It lives in old, undisturbed, open forests from sea level up to 2,000 to 2,500 m and forages in shallow streams, pools, marshes, damp meadows and flood plains.",
+      "story": "The black stork nests alone, and neighbouring pairs are usually at least 1 km apart. Its large nest of sticks sits 4 to 25 m above the ground in large forest trees, or on cliffs in southern Africa and Spain, and nests are often reused in successive years. Most populations are fully migratory and travel along well defined routes, while some breeding birds, for example in Spain, stay all year.",
+      "when": "Assessed on 5 June 2025 and published in 2025 as Least Concern on the Global Red List of the International Union for Conservation of Nature, with an unknown population trend. The global population is estimated at 32,110 to 63,100 individuals, which equals 21,400 to 42,100 mature individuals.",
+      "humanRole": "The main threat to the species is habitat degradation. Breeding habitat is being lost in Russia and Eastern Europe through deforestation, especially the loss of large old nesting trees, as well as through dams and the drainage of lakes. Wintering wetlands in Africa are threatened by conversion, agricultural intensification and pollution, and birds are also killed by collisions with power lines and by hunting, especially during migration.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Ciconia nigra, The IUCN Red List of Threatened Species (2025)",
+          "url": "https://www.iucnredlist.org/species/22697669/281840802"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Ciconia nigra (black stork)",
+          "url": "https://animaldiversity.org/accounts/Ciconia_nigra/"
+        },
+        {
+          "label": "Ministry of Natural Resources and Environment of Russia, Order No. 162 of 24 March 2020: List of wildlife species listed in the Red Data Book of the Russian Federation (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Polish Avifaunistic Commission, List of birds recorded in Poland (Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce)",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "A black stork standing in shallow water among reeds at Skala Kallonis, Lesvos, Greece.",
+        "credit": "Photo: Frank Vassen, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution 2.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

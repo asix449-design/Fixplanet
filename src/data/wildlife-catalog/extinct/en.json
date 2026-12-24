@@ -798,6 +798,107 @@
         "licenseLabel": "Creative Commons Zero 1.0",
         "filePageLabel": "File page"
       }
+    },
+    "slender-billed-curlew": {
+      "commonName": "Slender-billed curlew",
+      "nameSource": "https://www.iucnredlist.org/species/22693185/205993110",
+      "hook": "A small mottled curlew that bred in the steppes of western Siberia and Kazakhstan, wintered around the Mediterranean and was last recorded in 1995.",
+      "imageAlt": "A museum skin of a slender-billed curlew with mottled brown upperparts, pale spotted underparts, a slender downcurved bill and long dark legs, mounted on a small stand against a white background",
+      "what": "The slender-billed curlew (Numenius tenuirostris) was a small, mottled brown grey curlew. It measured 36 to 41 cm in length, had a wingspan of 80 to 92 cm and weighed 255 to 360 g. It was a full migrant that once moved in flocks, but later it was seen only as single birds or small groups. The International Union for Conservation of Nature lists the species as Extinct.",
+      "range": "The only confirmed breeding was near Tara, north of Omsk in Siberia, between 1909 and 1925. Stable isotope analysis suggests that most breeding took place further south, centred on the Kazakh steppe. The species wintered mainly in the Mediterranean Basin.",
+      "story": "The species was listed as Critically Endangered from 1994 to 2018. The last documented observation was on 23 February 1995 at Merja Zerga in Morocco. In 2025 it was moved to Extinct.",
+      "when": "Assessed on 16 June 2025 and published in 2025 as Extinct on the Global Red List of the International Union for Conservation of Nature. The last documented observation was in February 1995 in Morocco.",
+      "humanRole": "Habitat loss and hunting were probably the two main causes of its extinction. On the breeding grounds, drainage and the conversion of steppe to arable farmland played a part, and heat waves and droughts may have made the situation worse.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Numenius tenuirostris, The IUCN Red List of Threatened Species (2025)",
+          "url": "https://www.iucnredlist.org/species/22693185/205993110"
+        },
+        {
+          "label": "Oiseaux.net: Slender-billed Curlew, Numenius tenuirostris",
+          "url": "https://www.oiseaux.net/birds/slender-billed.curlew.html"
+        },
+        {
+          "label": "Ministry of Natural Resources and Environment of Russia, Order No. 162 of 24 March 2020: List of wildlife species listed in the Red Data Book of the Russian Federation (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Polish Avifaunistic Commission, List of birds recorded in Poland (Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce)",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "A museum skin of a slender-billed curlew from the collection of Naturalis Biodiversity Center.",
+        "credit": "Photo: Naturalis Biodiversity Center, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Zero 1.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "golden-toad": {
+      "commonName": "Golden toad",
+      "nameSource": "https://www.iucnredlist.org/species/3172/54357699",
+      "hook": "A small toad of the cloud forest of Monteverde in Costa Rica, whose males were bright orange, last recorded in 1989.",
+      "imageAlt": "A bright orange male golden toad with a large golden eye, sitting on a broad green leaf",
+      "what": "The golden toad (Incilius periglenes) was a small toad known for the striking difference between the sexes. Adult males were bright orange, while females were black with scarlet blotches edged in yellow. Females were 42 to 56 mm long and males 39 to 48 mm. It lived in cloud and elfin forest and bred in temporary pools at the beginning of the rainy season. The International Union for Conservation of Nature lists the species as Extinct.",
+      "range": "The species was known only from the Monteverde Biological Reserve in Costa Rica, at elevations of 1,500 to 1,620 m. It was formerly common there.",
+      "story": "The golden toad last bred in normal numbers in 1987. In 1988 only eight males and two females could be found, and in 1989 a single male was found, which was the last record of the species. Extensive searches since then have failed to find it.",
+      "when": "Assessed on 11 September 2019 and published in 2020 as Extinct on the Global Red List of the International Union for Conservation of Nature, because it has not been recorded since 1989. In 1996 it was listed as Critically Endangered.",
+      "humanRole": "Its restricted range, climate change, the fungal disease chytridiomycosis and airborne pollution probably contributed to its extinction.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Incilius periglenes, The IUCN Red List of Threatened Species (2020)",
+          "url": "https://www.iucnredlist.org/species/3172/54357699"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Incilius periglenes (golden toad)",
+          "url": "https://animaldiversity.org/accounts/Incilius_periglenes/"
+        },
+        {
+          "label": "Board of the Eurasian Economic Commission, Decision No. 134 of 16 August 2012, section 2.7: wild fauna and flora species covered by CITES, with Russian names",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "European Commission, Commission Implementing Regulation (EU) 2019/2117: CITES annex with species names in the official languages",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "A male golden toad on a green leaf.",
+        "credit": "Photo: U.S. Fish and Wildlife Service, via Wikimedia Commons, licence",
+        "licenseLabel": "Public domain",
+        "filePageLabel": "File page"
+      }
+    },
+    "pinta-giant-tortoise": {
+      "commonName": "Pinta giant tortoise",
+      "nameSource": "https://www.iucnredlist.org/species/9017/217759270",
+      "hook": "A saddlebacked giant tortoise of Pinta Island in the Galápagos, whose last known individual, Lonesome George, died in 2012.",
+      "imageAlt": "A close view of Lonesome George, the last Pinta giant tortoise, with a raised saddle-shaped shell, a long wrinkled neck and a broad scaled front leg, on rocky ground",
+      "what": "The Pinta giant tortoise (Chelonoidis abingdonii) was a giant tortoise with a black shell shaped like a saddle, up to 98 cm long, very narrow and slightly turned up at the front. This shape and its long neck allowed it to browse on higher vegetation, especially low-hanging cactus pads. The International Union for Conservation of Nature lists the species as Extinct.",
+      "range": "The species lived only on Pinta, formerly called Abingdon Island, in the Galápagos Islands of Ecuador. Pinta has an area of 59.4 square kilometres. Before people arrived, the population is estimated to have been about 2,500 adults. The habitat was largely dry brushland and grassland at lower elevations, with limited moister forest higher up, and prickly pear cactus trees were an important food.",
+      "story": "The last known individual, Lonesome George, was found on Pinta in 1972 and lived in captivity from then on. He died on 24 June 2012 without leaving offspring. Extensive surveys have not found other tortoises of this species on Pinta. Tortoises with some Pinta giant tortoise ancestry have been found on northern Isabela Island, but no pure individuals are known.",
+      "when": "Assessed on 11 August 2015 and published in 2022 as Extinct on the Global Red List of the International Union for Conservation of Nature. In 1996 the species was listed as Extinct in the Wild.",
+      "humanRole": "In the 19th century whalers and other sailors took large numbers of these tortoises as food for their ships, which severely reduced the population. By the 20th century few remained, and some were still taken by local fishermen. Feral goats, introduced to Pinta in 1959, destroyed much of the tortoise habitat. The vegetation has been recovering since the goats were removed.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Chelonoidis abingdonii, The IUCN Red List of Threatened Species (2022)",
+          "url": "https://www.iucnredlist.org/species/9017/217759270"
+        },
+        {
+          "label": "Naturalis Biodiversity Center, Turtles of the World: Geochelone abingdoni",
+          "url": "https://turtles.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=8165"
+        }
+      ],
+      "image": {
+        "caption": "Lonesome George, the last Pinta giant tortoise, on Santa Cruz Island, Galápagos, in 2010.",
+        "credit": "Photo: Rein Ketelaars, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 2.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

@@ -809,6 +809,106 @@
         "licenseLabel": "Creative Commons Zero 1.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "slender-billed-curlew": {
+      "commonName": "Tievknābja kuitala",
+      "nameSource": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu",
+      "hook": "Neliela raibumaina kuitala, kas ligzdoja Rietumsibīrijas un Kazahstānas stepēs, ziemoja Vidusjūras reģionā un pēdējo reizi tika novērota 1995. gadā.",
+      "imageAlt": "Muzeja izbāzenis: tievknābja kuitala ar raibumaini brūnu virspusi, gaišu plankumainu apakšpusi, slaidu uz leju izliektu knābi un garām tumšām kājām, nostiprināta uz neliela paliktņa uz balta fona",
+      "what": "Tievknābja kuitala (Numenius tenuirostris) bija neliela kuitala ar raibumaini brūnpelēku apspalvojumu. Tās garums bija no 36 līdz 41 cm, spārnu plētums no 80 līdz 92 cm, un tā svēra no 255 līdz 360 g. Tā bija īsta gājputnu suga, kas kādreiz pārvietojās baros, bet vēlāk tika novērota tikai kā atsevišķi putni vai nelielas grupas. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā izmirušu.",
+      "range": "Vienīgā apstiprinātā ligzdošana tika konstatēta netālu no Taras, uz ziemeļiem no Omskas Sibīrijā, no 1909. līdz 1925. gadam. Stabila izotopu analīze liek domāt, ka lielākā daļa ligzdošanas notika tālāk uz dienvidiem, galvenokārt Kazahstānas stepē. Suga ziemoja galvenokārt Vidusjūras baseinā.",
+      "story": "No 1994. līdz 2018. gadam suga bija ierindota kā kritiski apdraudēta. Pēdējais dokumentētais novērojums notika 1995. gada 23. februārī Merdžazergā Marokā. 2025. gadā suga tika pārcelta uz izmirušo sugu kategoriju.",
+      "when": "Novērtēta 2025. gada 16. jūnijā un publicēta 2025. gadā kā izmirusi suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā. Pēdējais dokumentētais novērojums ir no 1995. gada februāra Marokā.",
+      "humanRole": "Dzīvotņu zudums un medības, visticamāk, bija divi galvenie tās izmiršanas cēloņi. Ligzdošanas vietās nozīme bija stepju nosusināšanai un pārveidošanai par aramzemi, un karstuma viļņi un sausums, iespējams, situāciju pasliktināja.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Numenius tenuirostris, Apdraudēto sugu Sarkanais saraksts (2025)",
+          "url": "https://www.iucnredlist.org/species/22693185/205993110"
+        },
+        {
+          "label": "Oiseaux.net: tievknābja kuitala, Numenius tenuirostris",
+          "url": "https://www.oiseaux.net/birds/slender-billed.curlew.html"
+        },
+        {
+          "label": "Krievijas Dabas resursu un vides ministrijas 2020. gada 24. marta rīkojums Nr. 162: Krievijas Federācijas Sarkanajā grāmatā ierakstīto dzīvnieku sugu saraksts (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Polijas Faunistikas komisija: Polijā konstatēto putnu saraksts (Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce)",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Ministru kabineta noteikumi Nr. 396: Noteikumi par īpaši aizsargājamo sugu un ierobežoti izmantojamo īpaši aizsargājamo sugu sarakstu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "Tievknābja kuitalas muzeja izbāzenis no Naturalis Biodaudzveidības centra kolekcijas.",
+        "credit": "Foto: Naturalis Biodiversity Center, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Zero 1.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "golden-toad": {
+      "commonName": "Oranžzeltainais krupis",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Neliels Monteverdes miglas meža krupis Kostarikā, kura tēviņi bija koši oranži, pēdējo reizi konstatēts 1989. gadā.",
+      "imageAlt": "Koši oranžs oranžzeltainā krupja tēviņš ar lielu zeltainu aci sēž uz platas zaļas lapas",
+      "what": "Oranžzeltainais krupis (Incilius periglenes) bija neliels krupis, kas bija pazīstams ar krasu atšķirību starp dzimumiem. Pieauguši tēviņi bija koši oranži, bet mātītes melnas ar koši sarkaniem plankumiem dzeltenā apmalē. Mātīšu garums bija no 42 līdz 56 mm, bet tēviņu no 39 līdz 48 mm. Tas dzīvoja miglas un zemajos kalnu mežos un vairojās īslaicīgās ūdenstilpēs lietus sezonas sākumā. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā izmirušu.",
+      "range": "Suga bija zināma tikai no Monteverdes bioloģiskā rezervāta Kostarikā, no 1500 līdz 1620 m augstumā. Agrāk tā tur bija parasta.",
+      "story": "Pēdējo reizi oranžzeltainais krupis parastā skaitā vairojās 1987. gadā. 1988. gadā izdevās atrast tikai astoņus tēviņus un divas mātītes, bet 1989. gadā tika atrasts viens tēviņš, kas bija pēdējais sugas novērojums. Plaši meklējumi kopš tā laika nav devuši rezultātus.",
+      "when": "Novērtēts 2019. gada 11. septembrī un publicēts 2020. gadā kā izmirusi suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā, jo kopš 1989. gada tas nav konstatēts. 1996. gadā suga tika vērtēta kā kritiski apdraudēta.",
+      "humanRole": "Tā izmiršanu, visticamāk, veicināja ierobežotais izplatības apgabals, klimata pārmaiņas, sēnīšu slimība hitridiomikoze un gaisa piesārņojums.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Incilius periglenes, Apdraudēto sugu Sarkanais saraksts (2020)",
+          "url": "https://www.iucnredlist.org/species/3172/54357699"
+        },
+        {
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: oranžzeltainais krupis",
+          "url": "https://animaldiversity.org/accounts/Incilius_periglenes/"
+        },
+        {
+          "label": "Eirāzijas Ekonomikas komisijas kolēģijas 2012. gada 16. augusta lēmums Nr. 134, 2.7. sadaļa: CITES konvencijai pakļautās savvaļas faunas un floras sugas ar krieviskajiem nosaukumiem",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Eiropas Komisijas Īstenošanas regula (ES) 2019/2117: CITES pielikums ar sugu nosaukumiem oficiālajās valodās",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "Oranžzeltainā krupja tēviņš uz zaļas lapas.",
+        "credit": "Foto: U.S. Fish and Wildlife Service, caur Vikikrātuvi, licence",
+        "licenseLabel": "publiskais domēns",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "pinta-giant-tortoise": {
+      "commonName": "Chelonoidis abingdonii",
+      "hook": "Milzu bruņrupucis ar seglveida bruņām no Pintas salas Galapagu salās, kura pēdējais zināmais īpatnis, Vientuļais Džordžs, nomira 2012. gadā.",
+      "imageAlt": "Tuvplāns Vientuļajam Džordžam, pēdējam Pintas salas milzu bruņrupucim, ar paceltām seglveida bruņām, garu krunkainu kaklu un platu zvīņainu priekškāju uz akmeņainas zemes",
+      "what": "Chelonoidis abingdonii bija milzu bruņrupucis ar melnām seglu formā veidotām bruņām, kuru garums bija līdz 98 cm, ļoti šaurām un priekšpusē nedaudz uz augšu izliektām. Šāda forma un garais kakls ļāva tam apgrauzt augstāk augošu veģetāciju, īpaši zemu nokarājušās kaktusu daļas. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā izmirušu.",
+      "range": "Suga dzīvoja tikai Pintas salā, ko agrāk sauca par Abingdonas salu, Galapagu salās Ekvadorā. Pintas platība ir 59,4 kvadrātkilometri. Tiek lēsts, ka pirms cilvēku ierašanās populācijā bija aptuveni 2500 pieaugušu īpatņu. Dzīvotnes pārsvarā bija sausi krūmāji un zālāji zemākās vietās, ar nelieliem mitrāka meža apgabaliem augstāk, un kokveida opunciju kaktusi bija svarīga barība.",
+      "story": "Pēdējais zināmais īpatnis, Vientuļais Džordžs, tika atrasts Pintā 1972. gadā un kopš tā laika dzīvoja nebrīvē. Viņš nomira 2012. gada 24. jūnijā, neatstājot pēcnācējus. Plašās pārbaudēs citi šīs sugas bruņrupuči Pintā nav atrasti. Isabela salas ziemeļos ir atrasti bruņrupuči, kuriem ir daļa Pintas milzu bruņrupuča izcelsmes, bet tīršķirnes īpatņi nav zināmi.",
+      "when": "Novērtēts 2015. gada 11. augustā un publicēts 2022. gadā kā izmirusi suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā. 1996. gadā suga tika vērtēta kā savvaļā izmirusi.",
+      "humanRole": "19. gadsimtā vaļu mednieki un citi jūrnieki ņēma daudz šo bruņrupuču kā pārtiku saviem kuģiem, kas stipri samazināja populāciju. Līdz 20. gadsimtam to bija palicis maz, un daļu bruņrupuču joprojām ieguva vietējie zvejnieki. Savvaļā nonākušas kazas, kas 1959. gadā tika ievestas Pintā, iznīcināja ievērojamu daļu bruņrupuču dzīvotņu. Pēc kazu aizvākšanas veģetācija ir sākusi atjaunoties.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Chelonoidis abingdonii, Apdraudēto sugu Sarkanais saraksts (2022)",
+          "url": "https://www.iucnredlist.org/species/9017/217759270"
+        },
+        {
+          "label": "Naturalis Bioloģiskās daudzveidības centrs, Pasaules bruņrupuči: Geochelone abingdoni (Turtles of the World)",
+          "url": "https://turtles.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=8165"
+        }
+      ],
+      "image": {
+        "caption": "Vientuļais Džordžs, pēdējais Pintas salas milzu bruņrupucis, Santakrusas salā Galapagu salās 2010. gadā.",
+        "credit": "Foto: Rein Ketelaars, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 2.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

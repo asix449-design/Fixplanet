@@ -515,6 +515,119 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "eurasian-otter": {
+      "commonName": "Wydra",
+      "nameSource": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183",
+      "hook": "Smukły rybożerny ssak rzek, jezior i wybrzeży, którego liczebność spadła w dużej części Europy, a który potem powrócił na większość dawnego zasięgu.",
+      "imageAlt": "Brązowa wydra z jasnym podbródkiem siedząca na ośnieżonym, omszonym brzegu przy ciemnym strumieniu, w tle korzenie drzew i sucha trawa",
+      "what": "Wydra (Lutra lutra) to półwodny przedstawiciel rodziny łasicowatych o wydłużonym, giętkim i opływowym ciele. Długość jej ciała wynosi od 55 do 95 cm, długość ogona od 26 do 55 cm, a masa od 6 do 10 kg. Jest najszerzej rozprzestrzenionym gatunkiem wydry, żyjącym w Europie, Azji i niektórych częściach Afryki Północnej. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek bliski zagrożenia.",
+      "range": "Gatunek żyje w górskich i nizinnych jeziorach, rzekach, strumieniach, na bagnach, w lasach bagiennych i na wybrzeżach morskich. Jego zasięg obejmuje Europę i Azję oraz sięga do niektórych części Afryki Północnej. Liczbę dorosłych osobników szacuje się na od 57 880 do 361 140.",
+      "story": "W Europie liczebność wydry silnie spadła od 1970 do 2000 roku. Po wprowadzeniu ścisłej ochrony i przepisów środowiskowych, w tym zakazu stosowania polichlorowanych bifenyli, gatunek odbudował się w większości dawnego zasięgu i nadal odbudowuje się w Europie Zachodniej. Podobna odbudowa nastąpiła w Korei Południowej. Zaklasyfikowanie jako gatunek bliski zagrożenia określa się jako ostrożnościowe, ponieważ w częściach Azji spadki trwają.",
+      "when": "Oceniona 31 stycznia 2020 roku i opublikowana w 2022 roku jako gatunek bliski zagrożenia na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, z tendencją spadkową liczebności.",
+      "humanRole": "Do obecnych zagrożeń należą regulacja rzek, usuwanie roślinności brzegowej, zapory, osuszanie terenów podmokłych, zanieczyszczenia, ubytek ofiar wskutek przełowienia ryb oraz kłusownictwo w Azji Południowej i Południowo-Wschodniej. Ścisła ochrona i przepisy środowiskowe pomogły gatunkowi odbudować się w dużej części Europy po silnym spadku pod koniec dwudziestego wieku.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Lutra lutra, Czerwona lista gatunków zagrożonych (2022)",
+          "url": "https://www.iucnredlist.org/species/12419/218069689"
+        },
+        {
+          "label": "Rezerwat Biosfery Prioksko-Terrasny: wydra",
+          "url": "https://pt-zapovednik.ru/vydra/"
+        },
+        {
+          "label": "Kolegium Eurazjatyckiej Komisji Gospodarczej, decyzja nr 134 z 16 sierpnia 2012 r., sekcja 2.7: gatunki dzikiej fauny i flory objęte konwencją CITES, z nazwami rosyjskimi",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Dziennik Ustaw 2016 poz. 2183: Rozporządzenie Ministra Środowiska z dnia 16 grudnia 2016 r. w sprawie ochrony gatunkowej zwierząt",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183"
+        },
+        {
+          "label": "Rozporządzenie Gabinetu Ministrów Łotwy nr 396: wykaz gatunków szczególnie chronionych i gatunków szczególnie chronionych o ograniczonym wykorzystaniu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "Wydra na ośnieżonym brzegu strumienia koło Silkeborga w Danii.",
+        "credit": "Zdjęcie: Erik Christensen, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "snow-leopard": {
+      "commonName": "Irbis śnieżny",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Jasny, cętkowany duży kot wysokich gór Azji Środkowej i Południowej z bardzo długim ogonem, który pomaga mu utrzymać równowagę.",
+      "imageAlt": "Irbis śnieżny o jasnoszarym futrze w ciemne rozety i długim, grubym ogonie stojący w ciemnej niszy skalnego urwiska nad ośnieżonym zboczem",
+      "what": "Irbis śnieżny (Panthera uncia) to duży kot o jasnoszarym futrze w ciemne rozety i bardzo długim, grubym ogonie. Dorosły osobnik ma średnio od 100 do 130 cm długości, a średnia masa dorosłego osobnika wynosi od 35 do 45 kg. Jego głównymi ofiarami są dzikie kozy i owce, takie jak koziorożec syberyjski i nahur, a łowi też świstaki, szczekuszki, zające i zwierzęta gospodarskie. Prowadzi samotny tryb życia, a młode pozostają z matką od 20 do 22 miesięcy. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek narażony.",
+      "range": "Irbis śnieżny żyje w górach Azji Środkowej i Południowej, szerokim łukiem od południowej Syberii przez góry Azji Środkowej po Wyżynę Tybetańską i Himalaje. Występuje w 12 krajach. Jego głównym siedliskiem jest urozmaicony teren z urwiskami, grzbietami i wąwozami, w Himalajach zwykle na wysokości od 3000 do 5000 m.",
+      "story": "Do 2008 roku irbis śnieżny był uznawany za gatunek zagrożony, a od 2017 roku jest uznawany za gatunek narażony. Najnowsze szacunki, mówiące o około 6118 dorosłych osobnikach, odzwierciedlają lepsze pokrycie badaniami, a nie wzrost liczebności, i przewiduje się dalszy spadek.",
+      "when": "Oceniony 29 marca 2026 roku i opublikowany w 2026 roku jako gatunek narażony na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, z tendencją spadkową liczebności. Populację szacuje się na około 6118 dorosłych osobników.",
+      "humanRole": "Degradacja siedlisk i ubytek ofiar spowodowane nadmiernym wypasem pozostają powszechnymi zagrożeniami. Inne zagrożenia to odwetowe zabijanie po stratach w stadach, kłusownictwo i handel, wolno biegające psy, infrastruktura oraz zmiana klimatu.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Panthera uncia, Czerwona lista gatunków zagrożonych (2026)",
+          "url": "https://www.iucnredlist.org/species/22732/300410481"
+        },
+        {
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: irbis śnieżny",
+          "url": "https://animaldiversity.org/accounts/Uncia_uncia/"
+        },
+        {
+          "label": "Ministerstwo Zasobów Naturalnych i Środowiska Rosji, rozporządzenie nr 162 z 24 marca 2020 r.: wykaz gatunków zwierząt wpisanych do Czerwonej księgi Federacji Rosyjskiej (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Komisja Europejska, rozporządzenie wykonawcze (UE) 2019/2117: załącznik CITES z nazwami gatunków w językach urzędowych",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "Irbis śnieżny stojący w skalnej niszy nad ośnieżonym zboczem.",
+        "credit": "Zdjęcie: In india travel, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "grey-seal": {
+      "commonName": "Foka szara",
+      "nameSource": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183",
+      "hook": "Duża foka północnego Atlantyku i Morza Bałtyckiego, której liczebność mocno się odbudowała po tym, jak polowania i zanieczyszczenie doprowadziły niektóre populacje do bardzo niskiego poziomu.",
+      "imageAlt": "Foka szara o długim pysku, ciemnoszarej cętkowanej sierści i małych płetwach leżąca na żwirowej plaży, z załamującymi się falami w tle",
+      "what": "Foka szara (Halichoerus grypus) to duża foka właściwa, a samce są większe od samic. Dorosłe osobniki mają od 1,8 do 2,2 m długości i ważą od 150 do 220 kg. Żywi się rybami, w tym gatunkami poławianymi przez człowieka, a czasem wyjada ryby z sieci i uszkadza sieci oraz pułapki. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek najmniejszej troski.",
+      "range": "Foki szare żyją w chłodnych wodach umiarkowanych i subarktycznych północnego Atlantyku nad szelfem kontynentalnym. Wyróżnia się trzy populacje: w północno-zachodnim Atlantyku, od Zatoki Maine po południowy Labrador, w północno-wschodnim Atlantyku, wokół Wielkiej Brytanii i Irlandii, Islandii, Wysp Owczych i wybrzeży kontynentalnej Europy, oraz w Morzu Bałtyckim.",
+      "story": "Obecnie foka szara występuje w tym samym zasięgu co pod koniec 19 wieku. Obszary, z których na pewien czas zniknęła, zostały ponownie zasiedlone na przestrzeni od 40 do 50 lat, a liczebność w ostatnich dziesięcioleciach wzrosła we wszystkich regionach. Populacja bałtycka liczyła niegdyś od 80 000 do 100 000 osobników, ale do lat 1940. spadła do około 20 000 z powodu nadmiernych polowań, a następnie do poziomu od 1 500 do 2 000 osobników z powodu wysokiego poziomu zanieczyszczenia polichlorowanymi bifenylami. Po dziesięcioleciach bardzo niskiej liczebności w ciągu ostatnich 20 lat szybko wzrosła i liczy obecnie około 50 000 osobników.",
+      "when": "Oceniona 21 lipca 2025 roku i opublikowana w 2026 roku jako gatunek najmniejszej troski na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, z tendencją wzrostową liczebności. Całkowita liczba fok szarych na świecie przekracza 600 000 osobników.",
+      "humanRole": "W przeszłości nadmierne polowania znacznie zmniejszyły liczebność fok szarych, zwłaszcza w Morzu Bałtyckim, gdzie zanieczyszczenie polichlorowanymi bifenylami doprowadziło do dalszego załamania populacji. W wielu krajach stosowano i nadal stosuje się odstrzał, nagrody za zabite foki i dozwolone odłowy, aby chronić rybołówstwo, ponieważ foki szare zjadają ryby poławiane przez człowieka i uszkadzają sieci oraz pułapki. W północno-zachodnim Atlantyku wzrost populacji znacznie zwolnił, co sugeruje, że czynnikiem ograniczającym staje się pokarm.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Halichoerus grypus, Czerwona lista gatunków zagrożonych (2026)",
+          "url": "https://www.iucnredlist.org/species/9660/288662014"
+        },
+        {
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: foka szara",
+          "url": "https://animaldiversity.org/accounts/Halichoerus_grypus/"
+        },
+        {
+          "label": "Ministerstwo Zasobów Naturalnych i Środowiska Rosji, rozporządzenie nr 162 z 24 marca 2020 r.: wykaz gatunków zwierząt wpisanych do Czerwonej księgi Federacji Rosyjskiej (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Dziennik Ustaw 2016 poz. 2183: Rozporządzenie Ministra Środowiska z dnia 16 grudnia 2016 r. w sprawie ochrony gatunkowej zwierząt",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183"
+        },
+        {
+          "label": "Rozporządzenie Gabinetu Ministrów Łotwy nr 396: wykaz gatunków szczególnie chronionych i gatunków szczególnie chronionych o ograniczonym wykorzystaniu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "Foka szara leżąca na żwirowej plaży w Parku Narodowym Île-Bonaventure-et-du-Rocher-Percé w Quebecu w Kanadzie.",
+        "credit": "Zdjęcie: Nanosanchez, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

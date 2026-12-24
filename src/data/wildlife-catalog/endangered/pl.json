@@ -1296,6 +1296,115 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "bornean-orangutan": {
+      "commonName": "Orangutan borneański",
+      "nameSource": "https://www.gbif.org/species/5219532",
+      "hook": "Małpa człekokształtna z nizinnych lasów Borneo, największy ssak żyjący głównie na drzewach, którego liczebność gwałtownie spadła.",
+      "imageAlt": "Rudobrązowy dorosły orangutan borneański i młody orangutan siedzące razem na grubej gałęzi drzewa wśród zielonych liści",
+      "what": "Orangutan borneański (Pongo pygmaeus) to małpa człekokształtna z wyspy Borneo. Dorosłe samce z policzkowymi kryzami mają średnio 970 mm wysokości i 87 kg masy, a samice średnio 780 mm i 37 kg. Jest największym ssakiem żyjącym głównie na drzewach, choć pokonuje też duże odległości po ziemi. Jego dieta składa się głównie z owoców, a także z liści, kory, kwiatów i owadów. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek krytycznie zagrożony.",
+      "range": "Gatunek żyje w Indonezji, na Kalimantanie, oraz w Malezji, w Sabahu i Sarawaku, głównie poniżej 500 m. Jest specjalistą lasów nizinnych i historycznie był najliczniejszy w nizinnych mozaikowych lasach dwuskrzydłowatych, w tym w torfowych lasach bagiennych. W 2004 roku populację szacowano na około 55 000 osobników na 82 000 km² lasu.",
+      "story": "Liczba orangutanów borneańskich spadła o ponad 60% od 1950 do 2010 roku. Gatunek zależy od dużych obszarów leśnych, a utrata i fragmentacja lasów podzieliły populacje na mniejsze grupy. Pożary, zwłaszcza w lasach torfowych, pogłębiają utratę siedlisk.",
+      "when": "Oceniony 8 lutego 2016 roku i opublikowany w 2024 roku jako gatunek krytycznie zagrożony na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, z tendencją spadkową liczebności.",
+      "humanRole": "Głównymi zagrożeniami są niszczenie, degradacja i fragmentacja siedlisk wskutek wyrębu i przekształcania lasów w plantacje, polowania oraz powtarzające się pożary lasów, zwłaszcza w lasach torfowych.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Pongo pygmaeus, Czerwona lista gatunków zagrożonych (2024)",
+          "url": "https://www.iucnredlist.org/species/17975/259043172"
+        },
+        {
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: orangutan borneański",
+          "url": "https://animaldiversity.org/accounts/Pongo_pygmaeus/"
+        },
+        {
+          "label": "GBIF: Pongo pygmaeus, nazwy zwyczajowe z Catalogue of Life",
+          "url": "https://www.gbif.org/species/5219532"
+        },
+        {
+          "label": "Komisja Europejska, rozporządzenie wykonawcze (UE) 2019/2117: załącznik CITES z nazwami gatunków w językach urzędowych",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "Orangutan borneański z młodym na gałęzi drzewa w Parku Narodowym Tanjung Puting w Indonezji.",
+        "credit": "Zdjęcie: Thomas Fuhrmann, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "ring-tailed-lemur": {
+      "commonName": "Lemur katta",
+      "nameSource": "https://www.gbif.org/species/2436412",
+      "hook": "Naczelny z południowego Madagaskaru z długim ogonem w czarno-białe pierścienie, który dużo czasu spędza na ziemi.",
+      "imageAlt": "Lemur katta o szarobrązowym futrze, jasnej twarzy z ciemnymi obwódkami wokół oczu i długim ogonie w czarno-białe pierścienie uniesionym do góry, idący po czerwonawym piasku",
+      "what": "Lemur katta (Lemur catta) to naczelny z Madagaskaru. Jego ciało ma od 39 do 46 cm długości, ogon od 56 do 63 cm, a średnia masa ciała wynosi 2,2 kg. Jego długi ogon ma czarno-białe pierścienie, a wokół oczu znajdują się ciemne obwódki. Ma zróżnicowaną dietę, jest aktywny zarówno w dzień, jak i w nocy, żyje w grupach społecznych i dużo czasu spędza na ziemi. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek zagrożony.",
+      "range": "Lemur katta występuje tylko na Madagaskarze, w południowej, południowo-zachodniej i środkowopołudniowej części wyspy, na wysokości do 2600 m. Żyje w bardzo różnych siedliskach, w tym w lasach galeriowych, przybrzeżnych i suchych lasach liściastych, w kolczastych zaroślach, zaroślach, wysokogórskich zaroślach i na skalnych wychodniach.",
+      "story": "Mimo dużego zasięgu i elastyczności gatunku zagęszczenie populacji jest często bardzo niskie, a populacje są w dużej mierze ograniczone do izolowanych fragmentów w całym zasięgu. Podejrzewa się spadek liczebności o co najmniej 50% w okresie trzech pokoleń.",
+      "when": "Oceniony 9 maja 2018 roku i opublikowany w 2020 roku jako gatunek zagrożony na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, z tendencją spadkową liczebności.",
+      "humanRole": "Największe obawy budzą utrata siedlisk, polowania i odławianie żywych zwierząt do nielegalnego handlu zwierzętami domowymi. Siedliska nadal się kurczą z powodu corocznego wypalania w celu tworzenia pastwisk, nadmiernego wypasu i wycinania drzew na węgiel drzewny, a częstsze susze zwiększają presję.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Lemur catta, Czerwona lista gatunków zagrożonych (2020)",
+          "url": "https://www.iucnredlist.org/species/11496/115565760"
+        },
+        {
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: lemur katta",
+          "url": "https://animaldiversity.org/accounts/Lemur_catta/"
+        },
+        {
+          "label": "Gabinet Ministrów Łotwy: w sprawie zatwierdzenia łotewskich nazw naczelnych",
+          "url": "https://likumi.lv/ta/id/203722-par-primatu-latvisko-nosaukumu-apstiprinasanu"
+        },
+        {
+          "label": "GBIF: Lemur catta, nazwy zwyczajowe z Catalogue of Life",
+          "url": "https://www.gbif.org/species/2436412"
+        }
+      ],
+      "image": {
+        "caption": "Lemur katta idący po czerwonym piasku z uniesionym ogonem, Berenty, Madagaskar.",
+        "credit": "Zdjęcie: Hans Bernhard, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 3.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "emperor-penguin": {
+      "commonName": "Pingwin cesarski",
+      "nameSource": "https://mto-kr.pl/dmdocuments/polskienazewnictwoptakowswiata.pdf",
+      "hook": "Największy pingwin, który rozmnaża się na antarktycznym lodzie morskim w ciemną zimę i któremu zagraża zanikanie tego lodu wskutek ocieplenia klimatu.",
+      "imageAlt": "Dorosły pingwin cesarski z czarnym grzbietem, białym brzuchem i żółtymi plamami na szyi pochylony nad trzema puszystymi szarymi pisklętami z białymi maskami na twarzach na śniegu",
+      "what": "Pingwin cesarski (Aptenodytes forsteri) to największy pingwin. Dorosłe ptaki osiągają od 101 do 132 cm wysokości, mają rozpiętość płetw od 76 do 89 cm i ważą od 25 do 45 kg. Ma czarny grzbiet, głowę i gardło, biały spód ciała oraz żółtopomarańczowe plamy po bokach głowy i szyi. Żywi się głównie rybami, krylem i kałamarnicami. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek zagrożony.",
+      "range": "Pingwin cesarski żyje wzdłuż wybrzeży Antarktydy, gdzie znajduje się ponad 60 miejsc lęgowych. Największe kolonie, liczące ponad 15 000 par lęgowych, znajdują się na Morzu Rossa i Morzu Weddella. Rozmnaża się niemal wyłącznie na przybrzeżnym lodzie morskim przymocowanym do brzegu, a żeruje i pierzy się w dryfującym lodzie pakowym ze szczelinami i obszarami otwartej wody.",
+      "story": "Pingwiny cesarskie rozmnażają się podczas antarktycznej zimy. Dorosłe ptaki przybywają do kolonii pod koniec marca lub w kwietniu i składają jaja od maja do czerwca. Pisklęta wykluwają się po około 65 dniach i opuszczają kolonię od grudnia do stycznia. Zdjęcia satelitarne 54 kolonii wykazały około 256 500 par lęgowych, a wskaźnik wiosennej liczebności w 50 miejscach spadł o 9,6% od 2009 do 2018 roku.",
+      "when": "Oceniony 26 lutego 2026 roku i opublikowany w 2026 roku jako gatunek zagrożony na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, z tendencją spadkową liczebności. Od 2012 do 2020 roku gatunek był uznawany za gatunek bliski zagrożenia. Populację szacuje się na od 190 000 do 280 000 dorosłych osobników.",
+      "humanRole": "Głównym zagrożeniem jest utrata lodu morskiego wykorzystywanego do rozmnażania, żerowania i pierzenia się wskutek zmiany klimatu, ponieważ zmniejszają się zasięg, powierzchnia, zwartość, grubość i czas utrzymywania się lodu morskiego. Modele szacują na 45% prawdopodobieństwo, że światowa populacja zmniejszy się o ponad 50% do 2073 roku. Tylko znaczne ograniczenie emisji gazów cieplarnianych zmniejszy te zagrożenia.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Aptenodytes forsteri, Czerwona lista gatunków zagrożonych (2026)",
+          "url": "https://www.iucnredlist.org/species/22697752/197622453"
+        },
+        {
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: pingwin cesarski",
+          "url": "https://animaldiversity.org/accounts/Aptenodytes_forsteri/"
+        },
+        {
+          "label": "Państwowe Muzeum Darwina w Moskwie: pingwin cesarski",
+          "url": "https://www.darwinmuseum.ru/subprojects/exposition?hall=3&id=100305&showcase=4&zone=1"
+        },
+        {
+          "label": "Mielczarek P., Cichocki W., Polskie nazewnictwo ptaków świata (PDF)",
+          "url": "https://mto-kr.pl/dmdocuments/polskienazewnictwoptakowswiata.pdf"
+        },
+        {
+          "label": "Słownik Uniwersytetu Łotewskiego Tēzaurs: pingwin cesarski (imperatorpingvīns)",
+          "url": "https://tezaurs.lv/imperatorpingv%C4%ABns"
+        }
+      ],
+      "image": {
+        "caption": "Dorosły pingwin cesarski z trzema pisklętami na śniegu na Antarktydzie.",
+        "credit": "Zdjęcie: Dafna Ben nun, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }
