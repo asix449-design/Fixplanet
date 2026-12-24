@@ -3371,6 +3371,177 @@
         "added": "2026-12-23",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "slender-billed-curlew",
+      "scientificName": "Numenius tenuirostris",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "extinct",
+      "tags": [
+        "birds"
+      ],
+      "group": "bird",
+      "taxon": {
+        "class": "Aves",
+        "order": "Charadriiformes",
+        "family": "Scolopacidae"
+      },
+      "iucn": {
+        "category": "EX",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-24",
+        "assessmentUrl": "https://www.iucnredlist.org/species/22693185/205993110",
+        "iucnTaxonId": "22693185"
+      },
+      "flags": {},
+      "extinction": {
+        "year": 1995,
+        "approx": false,
+        "sourceIds": []
+      },
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {},
+        "former": {
+          "continents": [
+            "AF",
+            "AS",
+            "EU"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.385,
+          "unit": "m",
+          "mean": 0.385,
+          "range": [
+            0.36,
+            0.41
+          ],
+          "confidence": "range_midpoint",
+          "basis": "total length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "oiseaux-curlew-len",
+              "url": "https://www.oiseaux.net/birds/slender-billed.curlew.html",
+              "title": "Oiseaux.net: Slender-billed Curlew, Numenius tenuirostris",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                36,
+                41
+              ],
+              "quote": "Taille 36 à 41 cm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        },
+        "wingspan": {
+          "value": 0.86,
+          "unit": "m",
+          "mean": 0.86,
+          "range": [
+            0.8,
+            0.92
+          ],
+          "confidence": "range_midpoint",
+          "basis": "wingspan",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "oiseaux-curlew-ws",
+              "url": "https://www.oiseaux.net/birds/slender-billed.curlew.html",
+              "title": "Oiseaux.net: Slender-billed Curlew, Numenius tenuirostris",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                80,
+                92
+              ],
+              "quote": "Envergure 80-92 cm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        },
+        "mass": {
+          "value": 307.5,
+          "unit": "g",
+          "mean": 307.5,
+          "range": [
+            255,
+            360
+          ],
+          "confidence": "range_midpoint",
+          "basis": "adult body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "oiseaux-curlew-mass",
+              "url": "https://www.oiseaux.net/birds/slender-billed.curlew.html",
+              "title": "Oiseaux.net: Slender-billed Curlew, Numenius tenuirostris",
+              "use": "counted",
+              "unit": "g",
+              "range": [
+                255,
+                360
+              ],
+              "quote": "Poids 255 à 360 g"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        }
+      },
+      "image": {
+        "file": "slender-billed-curlew.webp",
+        "kind": "photo",
+        "credit": "Naturalis Biodiversity Center / Wikimedia Commons",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.AVES.1670_-_Numenius_tenuirostris_Vieillot,_1817_-_Scolopacidae_-_skin_specimen,_left_lateral_view.jpg",
+        "width": 1200,
+        "height": 801,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Numenius tenuirostris, The IUCN Red List of Threatened Species (2025)",
+          "url": "https://www.iucnredlist.org/species/22693185/205993110"
+        },
+        {
+          "label": "Oiseaux.net: Slender-billed Curlew, Numenius tenuirostris",
+          "url": "https://www.oiseaux.net/birds/slender-billed.curlew.html"
+        },
+        {
+          "label": "Ministry of Natural Resources and Environment of Russia, Order No. 162 of 24 March 2020: List of wildlife species listed in the Red Data Book of the Russian Federation (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Polish Avifaunistic Commission, List of birds recorded in Poland (Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce)",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-overnight-batch1-2026-12-24",
+        "added": "2026-12-24",
+        "suppliedBy": []
+      }
     }
   ]
 }

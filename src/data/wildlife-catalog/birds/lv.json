@@ -234,6 +234,45 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "european-roller": {
+      "commonName": "Zaļvārna",
+      "nameSource": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu",
+      "hook": "Spilgti zils atklātas ainavas putns, kas no novērošanas vietas vēro lielus kukaiņus un ligzdo koku dobumos.",
+      "imageAlt": "Zaļvārna ar tirkīza galvu un krūtīm, kastaņbrūnu muguru un melnu knābi sēž uz sausa, izliekta auga stiebra uz izplūduša zaļa fona",
+      "what": "Zaļvārna (Coracias garrulus) ir spilgti krāsains atklātas ainavas putns. Pieaugušo putnu garums ir no 30 līdz 32 cm, spārnu plētums no 66 līdz 73 cm, un tie sver no 120 līdz 190 g. Eiropā tā galvenokārt ligzdo pamestās zaļās dzilnas dobumos baltajā papelē, īpaši upju palieņu mežos. Tā pārsvarā barojas lauksaimniecības zemēs, īpaši pļavās, un kā novērošanas vietas medījuma meklēšanai izmanto dzīvžogus, žogus un elektrolīnijas. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā neapdraudētu.",
+      "range": "Nominālpasuga ligzdo no Marokas, Eiropas dienvidrietumiem un dienvidu centrālās daļas un Mazāzijas uz austrumiem caur Irānas ziemeļrietumiem līdz Sibīrijas dienvidrietumiem. Otra pasuga ligzdo no Irākas un Irānas uz austrumiem līdz Kašmirai un uz ziemeļiem līdz Turkmenistānai, Kazahstānas dienvidiem un Ķīnas ziemeļrietumiem. Suga ziemo divos Āfrikas reģionos: no Senegālas uz austrumiem līdz Kamerūnai un no Etiopijas uz rietumiem līdz Kongo un uz dienvidiem līdz Dienvidāfrikai. Tā ligzdo mērenajā, stepju un Vidusjūras joslā, zemieņu atklātā ainavā ar ozolu mežu un pieaugušu priežu mežu puduriem, augļu dārziem, jauktām lauksaimniecības zemēm un upju ielejām, bet ziemo galvenokārt sausās kokiem klātās savannās un krūmainos līdzenumos.",
+      "story": "Pasaules populācija ir ierindota joslā no 100 000 līdz 499 999 pieaugušiem īpatņiem. Eiropas ligzdojošā populācija tiek lēsta no 75 000 līdz 158 000 pieaugušu īpatņu. Ziemeļeiropas populācijas ir stipri samazinājušās: Latvijā sugas skaits saruka no vairākiem tūkstošiem pāru līdz mazāk nekā 30 pāriem 2004. un 2012. gadā. Centrālāzijā suga tiek uzskatīta par samērā parastu, un stiprs vai mērens samazinājums tur ir maz ticams.",
+      "when": "Novērtēta 2019. gada 14. augustā un publicēta 2019. gadā kā neapdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar populācijas samazināšanās tendenci. 2005., 2008. un 2012. gadā tā bija ierindota kā gandrīz apdraudēta suga. Jaunākais Eiropas populācijas novērtējums liecina, ka samazināšanās ir palēninājusies līdz līmenim no aptuveni 5 līdz 20% trijās paaudzēs.",
+      "humanRole": "Eiropā galvenie draudi ir piemērotu ligzdošanas vietu zudums, ko izraisa lauksaimniecības prakses izmaiņas, zemju pārveidošana par monokultūrām, ligzdošanas vietu izzušana un pesticīdu lietošana, kas samazina barības pieejamību. Suga ir jutīga pret dzīvžogu un upju palieņu mežu izzušanu, kas nodrošina svarīgas novērošanas un ligzdošanas vietas. Citi draudi ir vajāšana migrācijas laikā dažās Vidusjūras valstīs, un Omānā un Indijā simtiem, iespējams, tūkstošiem putnu tiek nošauti pārtikai. Aizsardzības pasākumi vairākās valstīs, tostarp Bulgārijā, Spānijā, Francijā un Ungārijā, ir veicinājuši nacionālo populāciju atjaunošanos.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Coracias garrulus, Apdraudēto sugu Sarkanais saraksts (2019)",
+          "url": "https://www.iucnredlist.org/species/22682860/154424974"
+        },
+        {
+          "label": "Madeira Birdwatching: zaļvārna (Coracias garrulus), izmēri",
+          "url": "https://www.madeirabirds.com/european-roller-coracias-garrulus"
+        },
+        {
+          "label": "Krievijas Dabas resursu un vides ministrijas 2020. gada 24. marta rīkojums Nr. 162: Krievijas Federācijas Sarkanajā grāmatā ierakstīto dzīvnieku sugu saraksts (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Polijas Faunistikas komisija: Polijā konstatēto putnu saraksts (Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce)",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Ministru kabineta noteikumi Nr. 396: Noteikumi par īpaši aizsargājamo sugu un ierobežoti izmantojamo īpaši aizsargājamo sugu sarakstu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "Zaļvārna sēž uz sausa auga stiebra Rumānijā.",
+        "credit": "Foto: Artur Mikołajewski, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce 3.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

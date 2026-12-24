@@ -354,6 +354,169 @@
         "added": "2026-12-23",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "european-roller",
+      "scientificName": "Coracias garrulus",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "birds",
+      "tags": [],
+      "group": "bird",
+      "taxon": {
+        "class": "Aves",
+        "order": "Coraciiformes",
+        "family": "Coraciidae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-24",
+        "assessmentUrl": "https://www.iucnredlist.org/species/22682860/154424974",
+        "iucnTaxonId": "22682860"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AF",
+            "EU",
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.31,
+          "unit": "m",
+          "mean": 0.31,
+          "range": [
+            0.3,
+            0.32
+          ],
+          "confidence": "range_midpoint",
+          "basis": "total length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "madeira-roller-len",
+              "url": "https://www.madeirabirds.com/european-roller-coracias-garrulus",
+              "title": "Madeira Birdwatching: European Roller (Coracias garrulus), biometrics",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                30,
+                32
+              ],
+              "quote": "Total length: 30 - 32 cm (Beaman & Madge, 2011)"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        },
+        "wingspan": {
+          "value": 0.695,
+          "unit": "m",
+          "mean": 0.695,
+          "range": [
+            0.66,
+            0.73
+          ],
+          "confidence": "range_midpoint",
+          "basis": "wingspan",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "madeira-roller-ws",
+              "url": "https://www.madeirabirds.com/european-roller-coracias-garrulus",
+              "title": "Madeira Birdwatching: European Roller (Coracias garrulus), biometrics",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                66,
+                73
+              ],
+              "quote": "Wingspan: 66 - 73 cm (Beaman & Madge, 2011)"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        },
+        "mass": {
+          "value": 155,
+          "unit": "g",
+          "mean": 155,
+          "range": [
+            120,
+            190
+          ],
+          "confidence": "range_midpoint",
+          "basis": "adult body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "madeira-roller-mass",
+              "url": "https://www.madeirabirds.com/european-roller-coracias-garrulus",
+              "title": "Madeira Birdwatching: European Roller (Coracias garrulus), biometrics",
+              "use": "counted",
+              "unit": "g",
+              "range": [
+                120,
+                190
+              ],
+              "quote": "Weight: 120 - 190 g (Hume, 2002)"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        }
+      },
+      "image": {
+        "file": "european-roller.webp",
+        "kind": "photo",
+        "credit": "Artur Mikołajewski / Wikimedia Commons",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coracias_garrulus_am.jpg",
+        "width": 1200,
+        "height": 800,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Coracias garrulus, The IUCN Red List of Threatened Species (2019)",
+          "url": "https://www.iucnredlist.org/species/22682860/154424974"
+        },
+        {
+          "label": "Madeira Birdwatching: European Roller (Coracias garrulus), biometrics",
+          "url": "https://www.madeirabirds.com/european-roller-coracias-garrulus"
+        },
+        {
+          "label": "Ministry of Natural Resources and Environment of Russia, Order No. 162 of 24 March 2020: List of wildlife species listed in the Red Data Book of the Russian Federation (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Polish Avifaunistic Commission, List of birds recorded in Poland (Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce)",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-overnight-batch1-2026-12-24",
+        "added": "2026-12-24",
+        "suppliedBy": []
+      }
     }
   ]
 }

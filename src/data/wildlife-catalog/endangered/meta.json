@@ -4813,6 +4813,123 @@
         "added": "2026-12-23",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "bornean-orangutan",
+      "scientificName": "Pongo pygmaeus",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "endangered",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Primates",
+        "family": "Hominidae"
+      },
+      "iucn": {
+        "category": "CR",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-24",
+        "assessmentUrl": "https://www.iucnredlist.org/species/17975/259043172",
+        "iucnTaxonId": "17975"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AS"
+          ],
+          "countries": [
+            "ID",
+            "MY"
+          ]
+        }
+      },
+      "size": {
+        "height": {
+          "value": 0.97,
+          "unit": "m",
+          "mean": 0.97,
+          "confidence": "single_source",
+          "basis": "standing height, average of flanged males (females average 780 mm)",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-pongo-h",
+              "url": "https://animaldiversity.org/accounts/Pongo_pygmaeus/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Pongo pygmaeus (Bornean orangutan)",
+              "use": "counted",
+              "unit": "mm",
+              "value": 970,
+              "quote": "males having an average height and weight of 970 mm and 87 kg respectively, and females averaging 780 mm and 37 kg"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        },
+        "mass": {
+          "value": 87,
+          "unit": "kg",
+          "mean": 87,
+          "confidence": "single_source",
+          "basis": "adult body mass, average of flanged males (females average 37 kg)",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-pongo-mass",
+              "url": "https://animaldiversity.org/accounts/Pongo_pygmaeus/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Pongo pygmaeus (Bornean orangutan)",
+              "use": "counted",
+              "unit": "kg",
+              "value": 87,
+              "quote": "males having an average height and weight of 970 mm and 87 kg respectively, and females averaging 780 mm and 37 kg"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        }
+      },
+      "image": {
+        "file": "bornean-orangutan.webp",
+        "kind": "photo",
+        "credit": "Thomas Fuhrmann / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bornean_orangutan_(Pongo_pygmaeus),_Tanjung_Putting_National_Park_01.jpg",
+        "width": 1200,
+        "height": 800,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Pongo pygmaeus, The IUCN Red List of Threatened Species (2024)",
+          "url": "https://www.iucnredlist.org/species/17975/259043172"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Pongo pygmaeus (Bornean orangutan)",
+          "url": "https://animaldiversity.org/accounts/Pongo_pygmaeus/"
+        },
+        {
+          "label": "GBIF: Pongo pygmaeus, vernacular names from the Catalogue of Life",
+          "url": "https://www.gbif.org/species/5219532"
+        },
+        {
+          "label": "European Commission, Commission Implementing Regulation (EU) 2019/2117: CITES annex with species names in the official languages",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-overnight-batch1-2026-12-24",
+        "added": "2026-12-24",
+        "suppliedBy": []
+      }
     }
   ]
 }

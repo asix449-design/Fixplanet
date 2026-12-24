@@ -515,6 +515,45 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "eurasian-otter": {
+      "commonName": "Wydra",
+      "nameSource": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183",
+      "hook": "Smukły rybożerny ssak rzek, jezior i wybrzeży, którego liczebność spadła w dużej części Europy, a który potem powrócił na większość dawnego zasięgu.",
+      "imageAlt": "Brązowa wydra z jasnym podbródkiem siedząca na ośnieżonym, omszonym brzegu przy ciemnym strumieniu, w tle korzenie drzew i sucha trawa",
+      "what": "Wydra (Lutra lutra) to półwodny przedstawiciel rodziny łasicowatych o wydłużonym, giętkim i opływowym ciele. Długość jej ciała wynosi od 55 do 95 cm, długość ogona od 26 do 55 cm, a masa od 6 do 10 kg. Jest najszerzej rozprzestrzenionym gatunkiem wydry, żyjącym w Europie, Azji i niektórych częściach Afryki Północnej. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek bliski zagrożenia.",
+      "range": "Gatunek żyje w górskich i nizinnych jeziorach, rzekach, strumieniach, na bagnach, w lasach bagiennych i na wybrzeżach morskich. Jego zasięg obejmuje Europę i Azję oraz sięga do niektórych części Afryki Północnej. Liczbę dorosłych osobników szacuje się na od 57 880 do 361 140.",
+      "story": "W Europie liczebność wydry silnie spadła od 1970 do 2000 roku. Po wprowadzeniu ścisłej ochrony i przepisów środowiskowych, w tym zakazu stosowania polichlorowanych bifenyli, gatunek odbudował się w większości dawnego zasięgu i nadal odbudowuje się w Europie Zachodniej. Podobna odbudowa nastąpiła w Korei Południowej. Zaklasyfikowanie jako gatunek bliski zagrożenia określa się jako ostrożnościowe, ponieważ w częściach Azji spadki trwają.",
+      "when": "Oceniona 31 stycznia 2020 roku i opublikowana w 2022 roku jako gatunek bliski zagrożenia na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, z tendencją spadkową liczebności.",
+      "humanRole": "Do obecnych zagrożeń należą regulacja rzek, usuwanie roślinności brzegowej, zapory, osuszanie terenów podmokłych, zanieczyszczenia, ubytek ofiar wskutek przełowienia ryb oraz kłusownictwo w Azji Południowej i Południowo-Wschodniej. Ścisła ochrona i przepisy środowiskowe pomogły gatunkowi odbudować się w dużej części Europy po silnym spadku pod koniec dwudziestego wieku.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Lutra lutra, Czerwona lista gatunków zagrożonych (2022)",
+          "url": "https://www.iucnredlist.org/species/12419/218069689"
+        },
+        {
+          "label": "Rezerwat Biosfery Prioksko-Terrasny: wydra",
+          "url": "https://pt-zapovednik.ru/vydra/"
+        },
+        {
+          "label": "Kolegium Eurazjatyckiej Komisji Gospodarczej, decyzja nr 134 z 16 sierpnia 2012 r., sekcja 2.7: gatunki dzikiej fauny i flory objęte konwencją CITES, z nazwami rosyjskimi",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Dziennik Ustaw 2016 poz. 2183: Rozporządzenie Ministra Środowiska z dnia 16 grudnia 2016 r. w sprawie ochrony gatunkowej zwierząt",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183"
+        },
+        {
+          "label": "Rozporządzenie Gabinetu Ministrów Łotwy nr 396: wykaz gatunków szczególnie chronionych i gatunków szczególnie chronionych o ograniczonym wykorzystaniu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "Wydra na ośnieżonym brzegu strumienia koło Silkeborga w Danii.",
+        "credit": "Zdjęcie: Erik Christensen, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

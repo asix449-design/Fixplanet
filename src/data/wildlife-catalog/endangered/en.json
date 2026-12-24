@@ -1285,6 +1285,41 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
         "filePageLabel": "File page"
       }
+    },
+    "bornean-orangutan": {
+      "commonName": "Bornean orangutan",
+      "nameSource": "https://www.iucnredlist.org/species/17975/259043172",
+      "hook": "A great ape of the lowland forests of Borneo, the largest mammal that lives mainly in trees, whose numbers have fallen sharply.",
+      "imageAlt": "A reddish brown adult Bornean orangutan and a young orangutan sitting together on a thick tree branch surrounded by green leaves",
+      "what": "The Bornean orangutan (Pongo pygmaeus) is a great ape of the island of Borneo. Adult males with cheek pads average 970 mm in height and 87 kg in weight, and females average 780 mm and 37 kg. It is the largest mammal that lives mainly in trees, although it also walks long distances on the ground. Its diet is mainly fruit, together with leaves, bark, flowers and insects. The International Union for Conservation of Nature lists the species as Critically Endangered.",
+      "range": "The species lives in Indonesia, in Kalimantan, and in Malaysia, in Sabah and Sarawak, mostly below 500 m. It is a specialist of lowland forest and was historically most abundant in lowland dipterocarp mosaic forests, including peat swamp forest. In 2004 the population was estimated at about 55,000 individuals in 82,000 km² of forest.",
+      "story": "The number of Bornean orangutans fell by more than 60% between 1950 and 2010. The species depends on large areas of forest, and the loss and breaking up of forests have split populations into smaller groups. Fires, especially in peat forests, add to the loss of habitat.",
+      "when": "Assessed on 8 February 2016 and published in 2024 as Critically Endangered on the Global Red List of the International Union for Conservation of Nature, with a decreasing population trend.",
+      "humanRole": "The main threats are habitat destruction, degradation and fragmentation through logging and conversion to plantations, hunting, and recurrent forest fires, especially in peat forests.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Pongo pygmaeus, The IUCN Red List of Threatened Species (2024)",
+          "url": "https://www.iucnredlist.org/species/17975/259043172"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Pongo pygmaeus (Bornean orangutan)",
+          "url": "https://animaldiversity.org/accounts/Pongo_pygmaeus/"
+        },
+        {
+          "label": "GBIF: Pongo pygmaeus, vernacular names from the Catalogue of Life",
+          "url": "https://www.gbif.org/species/5219532"
+        },
+        {
+          "label": "European Commission, Commission Implementing Regulation (EU) 2019/2117: CITES annex with species names in the official languages",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "A Bornean orangutan with her young on a tree branch in Tanjung Puting National Park, Indonesia.",
+        "credit": "Photo: Thomas Fuhrmann, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

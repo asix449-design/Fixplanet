@@ -809,6 +809,45 @@
         "licenseLabel": "Creative Commons Zero 1.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "slender-billed-curlew": {
+      "commonName": "Tievknābja kuitala",
+      "nameSource": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu",
+      "hook": "Neliela raibumaina kuitala, kas ligzdoja Rietumsibīrijas un Kazahstānas stepēs, ziemoja Vidusjūras reģionā un pēdējo reizi tika novērota 1995. gadā.",
+      "imageAlt": "Muzeja izbāzenis: tievknābja kuitala ar raibumaini brūnu virspusi, gaišu plankumainu apakšpusi, slaidu uz leju izliektu knābi un garām tumšām kājām, nostiprināta uz neliela paliktņa uz balta fona",
+      "what": "Tievknābja kuitala (Numenius tenuirostris) bija neliela kuitala ar raibumaini brūnpelēku apspalvojumu. Tās garums bija no 36 līdz 41 cm, spārnu plētums no 80 līdz 92 cm, un tā svēra no 255 līdz 360 g. Tā bija īsta gājputnu suga, kas kādreiz pārvietojās baros, bet vēlāk tika novērota tikai kā atsevišķi putni vai nelielas grupas. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā izmirušu.",
+      "range": "Vienīgā apstiprinātā ligzdošana tika konstatēta netālu no Taras, uz ziemeļiem no Omskas Sibīrijā, no 1909. līdz 1925. gadam. Stabila izotopu analīze liek domāt, ka lielākā daļa ligzdošanas notika tālāk uz dienvidiem, galvenokārt Kazahstānas stepē. Suga ziemoja galvenokārt Vidusjūras baseinā.",
+      "story": "No 1994. līdz 2018. gadam suga bija ierindota kā kritiski apdraudēta. Pēdējais dokumentētais novērojums notika 1995. gada 23. februārī Merdžazergā Marokā. 2025. gadā suga tika pārcelta uz izmirušo sugu kategoriju.",
+      "when": "Novērtēta 2025. gada 16. jūnijā un publicēta 2025. gadā kā izmirusi suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā. Pēdējais dokumentētais novērojums ir no 1995. gada februāra Marokā.",
+      "humanRole": "Dzīvotņu zudums un medības, visticamāk, bija divi galvenie tās izmiršanas cēloņi. Ligzdošanas vietās nozīme bija stepju nosusināšanai un pārveidošanai par aramzemi, un karstuma viļņi un sausums, iespējams, situāciju pasliktināja.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Numenius tenuirostris, Apdraudēto sugu Sarkanais saraksts (2025)",
+          "url": "https://www.iucnredlist.org/species/22693185/205993110"
+        },
+        {
+          "label": "Oiseaux.net: tievknābja kuitala, Numenius tenuirostris",
+          "url": "https://www.oiseaux.net/birds/slender-billed.curlew.html"
+        },
+        {
+          "label": "Krievijas Dabas resursu un vides ministrijas 2020. gada 24. marta rīkojums Nr. 162: Krievijas Federācijas Sarkanajā grāmatā ierakstīto dzīvnieku sugu saraksts (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Polijas Faunistikas komisija: Polijā konstatēto putnu saraksts (Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce)",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Ministru kabineta noteikumi Nr. 396: Noteikumi par īpaši aizsargājamo sugu un ierobežoti izmantojamo īpaši aizsargājamo sugu sarakstu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "Tievknābja kuitalas muzeja izbāzenis no Naturalis Biodaudzveidības centra kolekcijas.",
+        "credit": "Foto: Naturalis Biodiversity Center, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Zero 1.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

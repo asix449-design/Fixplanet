@@ -515,6 +515,45 @@
         "licenseLabel": "Creative Commons Atsauce 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "eurasian-otter": {
+      "commonName": "Ūdrs",
+      "nameSource": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu",
+      "hook": "Slaids zivjēdājs zīdītājs upēs, ezeros un jūras piekrastēs, kura skaits stipri saruka lielā Eiropas daļā un kurš pēc tam atgriezās lielākajā daļā agrākā areāla.",
+      "imageAlt": "Brūns ūdrs ar gaišu zodu sēž uz apsniguša, sūnaina krasta pie tumšas upītes, fonā koku saknes un sausa zāle",
+      "what": "Ūdrs (Lutra lutra) ir daļēji ūdenī dzīvojošs sermuļu dzimtas pārstāvis ar izstieptu, lokanu, plūdlīnijas formas ķermeni. Tā ķermeņa garums ir no 55 līdz 95 cm, astes garums no 26 līdz 55 cm, un tas sver no 6 līdz 10 kg. Tā ir visplašāk izplatītā ūdru suga, kas dzīvo Eiropā, Āzijā un dažās Ziemeļāfrikas daļās. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā gandrīz apdraudētu.",
+      "range": "Suga dzīvo kalnu un zemieņu ezeros, upēs, strautos, purvos, purvainos mežos un jūras piekrastēs. Tās areāls aptver Eiropu un Āziju un sniedzas dažās Ziemeļāfrikas daļās. Pieaugušo īpatņu skaits tiek lēsts no 57 880 līdz 361 140.",
+      "story": "Eiropā ūdru skaits stipri samazinājās no 1970. līdz 2000. gadam. Pēc stingras aizsardzības un vides noteikumu ieviešanas, tostarp polihlorēto bifenilu aizlieguma, suga atjaunojās lielākajā daļā agrākā areāla un joprojām atjaunojas Rietumeiropā. Līdzīga atjaunošanās notika Dienvidkorejā. Ierindošanu gandrīz apdraudēto sugu kategorijā raksturo kā piesardzības pasākumu, jo dažās Āzijas daļās samazināšanās turpinās.",
+      "when": "Novērtēts 2020. gada 31. janvārī un publicēts 2022. gadā kā gandrīz apdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar populācijas samazināšanās tendenci.",
+      "humanRole": "Pašreizējie draudi ir upju iztaisnošana, krastu veģetācijas novākšana, dambji, mitrāju nosusināšana, piesārņojums, barības zudums pārmērīgas zvejas dēļ un malumedniecība Dienvidāzijā un Dienvidaustrumāzijā. Stingra aizsardzība un vides noteikumi palīdzēja sugai atjaunoties lielā Eiropas daļā pēc stiprā samazinājuma divdesmitā gadsimta beigās.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Lutra lutra, Apdraudēto sugu Sarkanais saraksts (2022)",
+          "url": "https://www.iucnredlist.org/species/12419/218069689"
+        },
+        {
+          "label": "Prioksko-Terrasnij valsts dabas biosfēras rezervāts: ūdrs",
+          "url": "https://pt-zapovednik.ru/vydra/"
+        },
+        {
+          "label": "Eirāzijas Ekonomikas komisijas kolēģijas 2012. gada 16. augusta lēmums Nr. 134, 2.7. sadaļa: CITES konvencijai pakļautās savvaļas faunas un floras sugas ar krieviskajiem nosaukumiem",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Polijas Likumu vēstnesis 2016, 2183. pozīcija: Vides ministra 2016. gada 16. decembra rīkojums par dzīvnieku sugu aizsardzību (Dziennik Ustaw 2016 poz. 2183)",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183"
+        },
+        {
+          "label": "Ministru kabineta noteikumi Nr. 396: Noteikumi par īpaši aizsargājamo sugu un ierobežoti izmantojamo īpaši aizsargājamo sugu sarakstu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "Ūdrs uz apsniguša upītes krasta netālu no Silkeborgas Dānijā.",
+        "credit": "Foto: Erik Christensen, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

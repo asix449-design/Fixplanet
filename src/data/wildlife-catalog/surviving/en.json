@@ -516,6 +516,45 @@
         "licenseLabel": "Creative Commons Attribution 4.0",
         "filePageLabel": "File page"
       }
+    },
+    "eurasian-otter": {
+      "commonName": "Eurasian otter",
+      "nameSource": "https://www.iucnredlist.org/species/12419/218069689",
+      "hook": "A sleek fish eating mammal of rivers, lakes and coasts that declined across much of Europe and has since returned to most of its former range.",
+      "imageAlt": "A brown Eurasian otter with a pale chin sitting on a snowy, mossy bank beside a dark stream, with tree roots and dry grass behind",
+      "what": "The Eurasian otter (Lutra lutra) is a semi aquatic member of the weasel family with a long, flexible, streamlined body. Its body is 55 to 95 cm long, its tail is 26 to 55 cm long and it weighs 6 to 10 kg. It is the most widely distributed otter species, living across Europe, Asia and parts of North Africa. The International Union for Conservation of Nature lists the species as Near Threatened.",
+      "range": "The species lives in highland and lowland lakes, rivers, streams, marshes, swamp forests and coastal areas. Its range extends across Europe and Asia and into parts of North Africa. The number of mature individuals is estimated at 57,880 to 361,140.",
+      "story": "In Europe the otter declined strongly between 1970 and 2000. After strict protection and environmental rules, including the ban on polychlorinated biphenyls, it recovered in most of its former range and is still recovering in western Europe. A similar recovery took place in South Korea. The Near Threatened listing is described as precautionary, because declines continue in parts of Asia.",
+      "when": "Assessed on 31 January 2020 and published in 2022 as Near Threatened on the Global Red List of the International Union for Conservation of Nature, with a decreasing population trend.",
+      "humanRole": "Current threats include the canalisation of rivers, removal of bank vegetation, dams, draining of wetlands, pollution, loss of prey from overfishing, and poaching in south and south east Asia. Strict protection and environmental rules helped the species recover across much of Europe after the strong decline of the late twentieth century.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Lutra lutra, The IUCN Red List of Threatened Species (2022)",
+          "url": "https://www.iucnredlist.org/species/12419/218069689"
+        },
+        {
+          "label": "Prioksko-Terrasny State Nature Biosphere Reserve: The otter (Выдра)",
+          "url": "https://pt-zapovednik.ru/vydra/"
+        },
+        {
+          "label": "Board of the Eurasian Economic Commission, Decision No. 134 of 16 August 2012, section 2.7: wild fauna and flora species covered by CITES, with Russian names",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Polish Journal of Laws 2016, item 2183: Regulation of the Minister of the Environment of 16 December 2016 on the protection of animal species",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "A Eurasian otter on a snowy bank beside a stream near Silkeborg, Denmark.",
+        "credit": "Photo: Erik Christensen, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

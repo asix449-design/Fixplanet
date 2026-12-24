@@ -807,6 +807,45 @@
         "licenseLabel": "Creative Commons Zero 1.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "slender-billed-curlew": {
+      "commonName": "Kulik cienkodzioby",
+      "nameSource": "https://komisjafaunistyczna.pl/lista/",
+      "hook": "Mały, cętkowany kulik, który gniazdował na stepach zachodniej Syberii i Kazachstanu, zimował w basenie Morza Śródziemnego i był ostatnio odnotowany w 1995 roku.",
+      "imageAlt": "Muzealna skórka kulika cienkodziobego z cętkowanym brązowym wierzchem, jasnym nakrapianym spodem, smukłym zagiętym w dół dziobem i długimi ciemnymi nogami, umieszczona na małej podstawce na białym tle",
+      "what": "Kulik cienkodzioby (Numenius tenuirostris) był małym kulikiem o cętkowanym brązowoszarym ubarwieniu. Mierzył od 36 do 41 cm długości, miał rozpiętość skrzydeł od 80 do 92 cm i ważył od 255 do 360 g. Był typowym ptakiem wędrownym, który kiedyś wędrował w stadach, ale później widywano go tylko jako pojedyncze ptaki lub małe grupy. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek wymarły.",
+      "range": "Jedyne potwierdzone lęgi odnotowano koło Tary, na północ od Omska na Syberii, od 1909 do 1925 roku. Analiza trwałych izotopów sugeruje, że większość lęgów odbywała się dalej na południe, głównie na stepie kazachskim. Gatunek zimował głównie w basenie Morza Śródziemnego.",
+      "story": "Od 1994 do 2018 roku gatunek był uznawany za krytycznie zagrożony. Ostatnia udokumentowana obserwacja miała miejsce 23 lutego 1995 roku w Merja Zerga w Maroku. W 2025 roku gatunek przeniesiono do kategorii gatunków wymarłych.",
+      "when": "Oceniony 16 czerwca 2025 roku i opublikowany w 2025 roku jako gatunek wymarły na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody. Ostatnia udokumentowana obserwacja pochodzi z lutego 1995 roku w Maroku.",
+      "humanRole": "Utrata siedlisk i polowania były prawdopodobnie dwiema głównymi przyczynami jego wymarcia. Na terenach lęgowych przyczyniły się do tego osuszanie i przekształcanie stepów w grunty orne, a fale upałów i susze mogły pogorszyć sytuację.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Numenius tenuirostris, Czerwona lista gatunków zagrożonych (2025)",
+          "url": "https://www.iucnredlist.org/species/22693185/205993110"
+        },
+        {
+          "label": "Oiseaux.net: kulik cienkodzioby, Numenius tenuirostris",
+          "url": "https://www.oiseaux.net/birds/slender-billed.curlew.html"
+        },
+        {
+          "label": "Ministerstwo Zasobów Naturalnych i Środowiska Rosji, rozporządzenie nr 162 z 24 marca 2020 r.: wykaz gatunków zwierząt wpisanych do Czerwonej księgi Federacji Rosyjskiej (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Rozporządzenie Gabinetu Ministrów Łotwy nr 396: wykaz gatunków szczególnie chronionych i gatunków szczególnie chronionych o ograniczonym wykorzystaniu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "Muzealna skórka kulika cienkodziobego ze zbiorów Centrum Bioróżnorodności Naturalis.",
+        "credit": "Zdjęcie: Naturalis Biodiversity Center, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Zero 1.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

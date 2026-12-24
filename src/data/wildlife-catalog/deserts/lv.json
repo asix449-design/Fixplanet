@@ -462,6 +462,76 @@
         "licenseLabel": "Creative Commons Atsauce 2.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "kiang": {
+      "commonName": "Kiangs",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Lielākais savvaļas ēzelis, ruds Tibetas augstienes augsto līdzenumu, alpīno pļavu un tuksnešaino stepju iemītnieks.",
+      "imageAlt": "Rūsganbrūns kiangs ar gaišu vēderu un kājām un īsām, tumšām, stāvām krēpēm stāv sāniski atklātā zālājā Ladākā Indijā",
+      "what": "Kiangs (Equus kiang) ir lielākā savvaļas ēzeļu suga pasaulē. Tā ķermenis ir aptuveni 210 cm garš, augstums skaustā ir aptuveni 140 cm, un tas sver no 250 līdz 440 kg. Tas ir atklātu teritoriju dzīvnieks, kas galvenokārt sastopams līdzenumos, alpīnajās pļavās, tuksnešainās stepēs, plašās ielejās un pauguros, kur bagātīgi aug graudzāles un grīšļi. Tā barības pamatu veido Tibetas augstienē izplatīta graudzāle, bet grīšļus tas ēd reižu pa reizei. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā neapdraudētu.",
+      "range": "Sugas izplatība ir koncentrēta Tibetas augstienē no 2 700 līdz 5 400 m augstumā. Lielākā izplatības daļa atrodas Ķīnā, bet suga sniedzas arī Pakistānas, Indijas un Nepālas ziemeļu daļās un, iespējams, Butānā. Šajā plašajā areālā tās izplatība kļūst arvien sadrumstalotāka, un lielākā daļa lielo populāciju tagad dzīvo aizsargājamās teritorijās. Pasaules populācija tiek lēsta no 60 000 līdz 70 000 īpatņu, no kuriem aptuveni 90% dzīvo Ķīnā.",
+      "story": "Kiangam nav novērotas regulāras migrācijas. Tomēr tas veic sezonālas pārvietošanās starp dažādām dzīvotnēm, vasarā bieži izklīstot nelielās grupās paugurainā apvidū, bet ziemā pulcējoties ieplakās un līdzenā apvidū. Uzskata, ka šīs pārvietošanās ir saistītas ar samērā kvalitatīvas barības pieejamību. Uzskaites Tibetā liecināja par populācijas pieaugumu kopš 1990. gadu sākuma, bet uzskaites Indijā rāda, ka turienes populācijas šķiet lielākoties stabilas.",
+      "when": "Novērtēts 2015. gada 2. jūnijā un publicēts 2015. gadā kā neapdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar stabilu populācijas tendenci, jo tam ir plaša izplatība un tas saglabājas teritorijās, kur dzīvo liela populācija. Novērtējums ir atzīmēts kā atjaunināms.",
+      "humanRole": "Draudi ir konflikti ar cilvēku klātbūtni mājlopu ganīšanas, ganību iežogošanas, derīgo izrakteņu ieguves un medību dēļ, kā arī iespējama slimību pārnešana no mājlopiem. Cjinhai provincē populācija šķiet sadrumstalota, un suga ir reta plašās teritorijās, kur dzīvo vairāk lopkopju. Cjinhai austrumu trešdaļā tā ir gandrīz pilnībā iznīcināta.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Equus kiang, Apdraudēto sugu Sarkanais saraksts (2015)",
+          "url": "https://www.iucnredlist.org/species/7953/45171635"
+        },
+        {
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: kiangs",
+          "url": "https://animaldiversity.org/accounts/Equus_kiang/"
+        },
+        {
+          "label": "Eirāzijas Ekonomikas komisijas kolēģijas 2012. gada 16. augusta lēmums Nr. 134, 2.7. sadaļa: CITES konvencijai pakļautās savvaļas faunas un floras sugas ar krieviskajiem nosaukumiem",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Eiropas Komisijas Īstenošanas regula (ES) 2019/2117: CITES pielikums ar sugu nosaukumiem oficiālajās valodās",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "Kiangs stāv atklātā zālājā Ladākā Indijā.",
+        "credit": "Foto: Asif N Khan, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "barbary-sheep": {
+      "commonName": "Krēpjaita",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Spēcīga savvaļas aita ar izliektiem ragiem un garām, kuplām krēpēm, kas dzīvo Ziemeļāfrikas kalnu un tuksnešu akmeņainajās nogāzēs.",
+      "imageAlt": "Dzeltenbrūnu krēpjaitu bars ar izliektiem ragiem un kuplām krēpēm ganās un stāv starp zaļiem krūmiem akmeņainā nogāzē",
+      "what": "Krēpjaita (Ammotragus lervia) ir spēcīga savvaļas aita ar masīvu ķermeņa uzbūvi. Tā sasniedz līdz 110 cm augstumu skaustā, tēviņi sver līdz 132 kg, bet mātītes 68 kg. Abiem dzimumiem ragi ir izliekti atpakaļ, un abiem ir garas krēpes uz rīkles, krūtīm un priekškājām. Tā ir zālēdāja ar plašu barības izvēli, kas ganās un apgrauž zarus, lai gan jaunākie pētījumi rāda, ka tā pārtiek galvenokārt no graudzālēm un lakstaugiem. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā jutīgu.",
+      "range": "Suga dabiski sastopama Alžīrijā, Čadā, Ēģiptē, Lībijā, Mali, Mauritānijā, Marokā, Nigērā, Sudānā, Tunisijā un Rietumsahārā, un tā ir ievesta Horvātijā, Itālijā, Meksikā, Spānijā, tostarp Kanāriju salās, un Amerikas Savienotajās Valstīs. Tā dzīvo dažādās dzīvotnēs, no skrajiem mežiem, izvairoties no bieziem mežiem, līdz dažādiem stepju veidiem. Tā parasti uzturas akmeņainās un bieži kraujās vietās no augstuma tuvu jūras līmenim līdz sniega brīvām vietām aptuveni 4 167 m augstumā, piemēram, Marokas Atlasā, un ēnai izmanto retu koku segu. Tā var ilgu laiku, pat gadiem, iztikt bez ūdens avotiem, ja atrod sulīgus augus, kas nodrošina tās ūdens vajadzības.",
+      "story": "Kopējā populācijas lieluma novērtējuma nav, bet kopumā populācija ir aptuveni no 5 000 līdz 10 000 pieaugušu īpatņu. Dienā dzīvnieki patveras stāvās nogāzēs, lai izvairītos no cilvēku traucējumiem vai plēsējiem. Tie, iespējams, veic nelielas migrācijas, kas saistītas ar barības pieejamību. Ūdenskrātuvju pieejamība, kas var mainīties no gada uz gadu, visticamāk, ir būtisks faktors populāciju stāvoklim vasarā.",
+      "when": "Novērtēta 2020. gada 26. augustā un publicēta 2022. gadā kā jutīga suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar populācijas samazināšanās tendenci. Var pamatoti pieņemt, ka nākamajos 15 gados, tas ir, trijās paaudzēs, populācija samazināsies par vairāk nekā 10%.",
+      "humanRole": "Galvenie draudi visā areālā ir malumedniecība un dzīvotņu iznīcināšana, galvenokārt mājlopu ganīšanas, malkas ieguves, sausuma un pārtuksnešošanās dēļ. Samazināšanos Ēģiptē paātrināja konkurence ar mājlopiem un savvaļā nonākušiem kamieļiem. Lielākā areāla daļa atrodas teritorijās, kur likumi tiek vāji īstenoti, kuras daļēji skar iekšēji nemieri un kur kopumā ir augsts malumedniecības līmenis. Sugu medī gaļas un trofeju dēļ, un trofeju medību nolūkā tā ir ievesta citās valstīs.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Ammotragus lervia, Apdraudēto sugu Sarkanais saraksts (2022)",
+          "url": "https://www.iucnredlist.org/species/1151/214430287"
+        },
+        {
+          "label": "Kastīlijas-Lamančas Universitāte, pētniecības projekts ExotiNET: Ammotragus lervia",
+          "url": "https://blog.uclm.es/proyectoexotinet/ammotragus-lervia/"
+        },
+        {
+          "label": "Eirāzijas Ekonomikas komisijas kolēģijas 2012. gada 16. augusta lēmums Nr. 134, 2.7. sadaļa: CITES konvencijai pakļautās savvaļas faunas un floras sugas ar krieviskajiem nosaukumiem",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Eiropas Komisijas Īstenošanas regula (ES) 2019/2117: CITES pielikums ar sugu nosaukumiem oficiālajās valodās",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "Krēpjaitu bars starp krūmiem. Fotoattēls uzņemts Kārlsbādas alu nacionālajā parkā Amerikas Savienotajās Valstīs, kur suga ir ievesta.",
+        "credit": "Foto: Amerikas Savienoto Valstu Nacionālo parku dienests, Dens Paulaks, caur Vikikrātuvi, licence",
+        "licenseLabel": "publiskais domēns",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

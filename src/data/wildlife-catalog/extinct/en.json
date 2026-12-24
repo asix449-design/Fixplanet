@@ -798,6 +798,45 @@
         "licenseLabel": "Creative Commons Zero 1.0",
         "filePageLabel": "File page"
       }
+    },
+    "slender-billed-curlew": {
+      "commonName": "Slender-billed curlew",
+      "nameSource": "https://www.iucnredlist.org/species/22693185/205993110",
+      "hook": "A small mottled curlew that bred in the steppes of western Siberia and Kazakhstan, wintered around the Mediterranean and was last recorded in 1995.",
+      "imageAlt": "A museum skin of a slender-billed curlew with mottled brown upperparts, pale spotted underparts, a slender downcurved bill and long dark legs, mounted on a small stand against a white background",
+      "what": "The slender-billed curlew (Numenius tenuirostris) was a small, mottled brown grey curlew. It measured 36 to 41 cm in length, had a wingspan of 80 to 92 cm and weighed 255 to 360 g. It was a full migrant that once moved in flocks, but later it was seen only as single birds or small groups. The International Union for Conservation of Nature lists the species as Extinct.",
+      "range": "The only confirmed breeding was near Tara, north of Omsk in Siberia, between 1909 and 1925. Stable isotope analysis suggests that most breeding took place further south, centred on the Kazakh steppe. The species wintered mainly in the Mediterranean Basin.",
+      "story": "The species was listed as Critically Endangered from 1994 to 2018. The last documented observation was on 23 February 1995 at Merja Zerga in Morocco. In 2025 it was moved to Extinct.",
+      "when": "Assessed on 16 June 2025 and published in 2025 as Extinct on the Global Red List of the International Union for Conservation of Nature. The last documented observation was in February 1995 in Morocco.",
+      "humanRole": "Habitat loss and hunting were probably the two main causes of its extinction. On the breeding grounds, drainage and the conversion of steppe to arable farmland played a part, and heat waves and droughts may have made the situation worse.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Numenius tenuirostris, The IUCN Red List of Threatened Species (2025)",
+          "url": "https://www.iucnredlist.org/species/22693185/205993110"
+        },
+        {
+          "label": "Oiseaux.net: Slender-billed Curlew, Numenius tenuirostris",
+          "url": "https://www.oiseaux.net/birds/slender-billed.curlew.html"
+        },
+        {
+          "label": "Ministry of Natural Resources and Environment of Russia, Order No. 162 of 24 March 2020: List of wildlife species listed in the Red Data Book of the Russian Federation (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Polish Avifaunistic Commission, List of birds recorded in Poland (Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce)",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "A museum skin of a slender-billed curlew from the collection of Naturalis Biodiversity Center.",
+        "credit": "Photo: Naturalis Biodiversity Center, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Zero 1.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

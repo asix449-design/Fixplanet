@@ -496,6 +496,45 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "european-mantis": {
+      "commonName": "Modliszka zwyczajna",
+      "nameSource": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183",
+      "hook": "Zielony lub brązowy drapieżny owad, który czyha na zdobycz z uniesionymi, kolczastymi przednimi odnóżami i występuje w dużej części świata.",
+      "imageAlt": "Zielona modliszka zwyczajna z uniesionymi kolczastymi przednimi odnóżami stojąca na zwietrzałej szarej drewnianej desce, w tle rozmyte zielone liście",
+      "what": "Modliszka zwyczajna (Mantis religiosa) to drapieżny owad. Długość ciała dorosłych samców, od szczytu głowy do końca odwłoka, wynosi od 56,2 do 63,3 mm, a dorosłych samic 68,44 mm. Dorosłe osobniki są drapieżnikami o szerokim zakresie ofiar i żyją na terenach dzikich oraz w miejskich ogrodach. Jest to jeden z najpospolitszych gatunków modliszek, ale trudno go zaobserwować z powodu skrytego trybu życia i niewielkich lokalnych subpopulacji. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek najmniejszej troski.",
+      "range": "Gatunek jest niemal kosmopolityczny i występuje na wszystkich kontynentach z wyjątkiem Antarktydy i Ameryki Południowej, choć jego obecność w Australii wymaga potwierdzenia. Został wprowadzony w Ameryce Północnej. Jego siedliska obejmują sawanny, zarośla, murawy, pustynie i krajobrazy przekształcone przez człowieka. W regionach północnych dorosłe osobniki pojawiają się latem, a zimę gatunek spędza w postaci kokonu jajowego, który wytrzymuje bardzo mroźne zimy. Dorosłe osobniki znoszą wysokie temperatury w środowiskach półpustynnych.",
+      "story": "Czyhając na zdobycz, modliszka trzyma przednie odnóża złożone przed ciałem. W regionach północnych kokony jajowe pozwalają gatunkowi przetrwać chłodną porę roku, a dorosłe osobniki są aktywne latem. W ocenie zauważono, że gatunek bywa trudny do znalezienia nawet tam, gdzie jest pospolity.",
+      "when": "Oceniona 18 listopada 2015 roku i opublikowana w 2016 roku jako gatunek najmniejszej troski na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, z nieznaną tendencją liczebności. Ocenę oznaczono jako wymagającą aktualizacji.",
+      "humanRole": "Nie ma dowodów na zagrożenia w skali globalnej. Lokalnie do zagrożeń należą kurczenie się siedlisk wskutek urbanizacji i intensywnego rolnictwa, uszkadzanie kokonów jajowych oraz celowe zabijanie tam, gdzie ludzie błędnie uważają tego owada za jadowitego lub szkodliwego.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Mantis religiosa, Czerwona lista gatunków zagrożonych (2016)",
+          "url": "https://www.iucnredlist.org/species/44793247/44798476"
+        },
+        {
+          "label": "Journal of Entomology and Zoology Studies 4(6), 2016: obserwacje cyklu życiowego, godów i kanibalizmu Mantis religiosa religiosa (PDF)",
+          "url": "https://www.entomoljournal.com/archives/2016/vol4issue6/PartG/4-5-177-186.pdf"
+        },
+        {
+          "label": "Instytut Zoologiczny Rosyjskiej Akademii Nauk: rzadkie spotkanie z tygrysem trawiastych dżungli (Mantis religiosa), fotoreportaż Natalii Borisowej",
+          "url": "https://www.zin.ru/ANIMALIA/COLEOPTERA/rus/mantisnb.htm"
+        },
+        {
+          "label": "Dziennik Ustaw 2016 poz. 2183: Rozporządzenie Ministra Środowiska z dnia 16 grudnia 2016 r. w sprawie ochrony gatunkowej zwierząt",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183"
+        },
+        {
+          "label": "Tēzaurs, słownik języka łotewskiego: dievlūdzējs",
+          "url": "https://tezaurs.lv/dievl%C5%ABdz%C4%93js"
+        }
+      ],
+      "image": {
+        "caption": "Modliszka zwyczajna na drewnianej desce we Floridsdorfie w Wiedniu w Austrii.",
+        "credit": "Zdjęcie: Klaus Pahlich, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

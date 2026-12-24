@@ -1798,6 +1798,142 @@
         "added": "2026-12-23",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "eurasian-otter",
+      "scientificName": "Lutra lutra",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "surviving",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Carnivora",
+        "family": "Mustelidae"
+      },
+      "iucn": {
+        "category": "NT",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-24",
+        "assessmentUrl": "https://www.iucnredlist.org/species/12419/218069689",
+        "iucnTaxonId": "12419"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "freshwater",
+          "terrestrial",
+          "marine"
+        ],
+        "current": {
+          "continents": [
+            "AF",
+            "AS",
+            "EU"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.75,
+          "unit": "m",
+          "mean": 0.75,
+          "range": [
+            0.55,
+            0.95
+          ],
+          "confidence": "range_midpoint",
+          "basis": "body length, head and body",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "ptz-otter-len",
+              "url": "https://pt-zapovednik.ru/vydra/",
+              "title": "Prioksko-Terrasny State Nature Biosphere Reserve: The otter",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                55,
+                95
+              ],
+              "quote": "Длина тела - 55-95 см, хвоста - 26-55 см, масса - 6-10 кг"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        },
+        "mass": {
+          "value": 8,
+          "unit": "kg",
+          "mean": 8,
+          "range": [
+            6,
+            10
+          ],
+          "confidence": "range_midpoint",
+          "basis": "adult body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "ptz-otter-mass",
+              "url": "https://pt-zapovednik.ru/vydra/",
+              "title": "Prioksko-Terrasny State Nature Biosphere Reserve: The otter",
+              "use": "counted",
+              "unit": "kg",
+              "range": [
+                6,
+                10
+              ],
+              "quote": "Длина тела - 55-95 см, хвоста - 26-55 см, масса - 6-10 кг"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        }
+      },
+      "image": {
+        "file": "eurasian-otter.webp",
+        "kind": "photo",
+        "credit": "Erik Christensen / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_otter.3.JPG",
+        "width": 770,
+        "height": 515,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Lutra lutra, The IUCN Red List of Threatened Species (2022)",
+          "url": "https://www.iucnredlist.org/species/12419/218069689"
+        },
+        {
+          "label": "Prioksko-Terrasny State Nature Biosphere Reserve: The otter (Выдра)",
+          "url": "https://pt-zapovednik.ru/vydra/"
+        },
+        {
+          "label": "Board of the Eurasian Economic Commission, Decision No. 134 of 16 August 2012, section 2.7: wild fauna and flora species covered by CITES, with Russian names",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Polish Journal of Laws 2016, item 2183: Regulation of the Minister of the Environment of 16 December 2016 on the protection of animal species",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-overnight-batch1-2026-12-24",
+        "added": "2026-12-24",
+        "suppliedBy": []
+      }
     }
   ]
 }

@@ -1288,6 +1288,265 @@
         "added": "2026-12-23",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "kiang",
+      "scientificName": "Equus kiang",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "deserts",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Perissodactyla",
+        "family": "Equidae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-24",
+        "assessmentUrl": "https://www.iucnredlist.org/species/7953/45171635",
+        "iucnTaxonId": "7953"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 2.1,
+          "unit": "m",
+          "mean": 2.1,
+          "confidence": "single_source",
+          "basis": "body length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-kiang-len",
+              "url": "https://animaldiversity.org/accounts/Equus_kiang/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Equus kiang (kiang)",
+              "use": "counted",
+              "unit": "cm",
+              "value": 210,
+              "quote": "Kiang lengths are about 210 cm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        },
+        "height": {
+          "value": 1.4,
+          "unit": "m",
+          "mean": 1.4,
+          "confidence": "single_source",
+          "basis": "shoulder height",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-kiang-h",
+              "url": "https://animaldiversity.org/accounts/Equus_kiang/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Equus kiang (kiang)",
+              "use": "counted",
+              "unit": "cm",
+              "value": 140,
+              "quote": "shoulder heights are about 140 cm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        },
+        "mass": {
+          "value": 345,
+          "unit": "kg",
+          "mean": 345,
+          "range": [
+            250,
+            440
+          ],
+          "confidence": "range_midpoint",
+          "basis": "adult body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-kiang-mass",
+              "url": "https://animaldiversity.org/accounts/Equus_kiang/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Equus kiang (kiang)",
+              "use": "counted",
+              "unit": "kg",
+              "range": [
+                250,
+                440
+              ],
+              "quote": "body weights are 250 to 440 kg"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        }
+      },
+      "image": {
+        "file": "kiang.webp",
+        "kind": "photo",
+        "credit": "Asif N Khan / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kiang_-_Ladakh_2022-08-25.jpg",
+        "width": 1200,
+        "height": 800,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Equus kiang, The IUCN Red List of Threatened Species (2015)",
+          "url": "https://www.iucnredlist.org/species/7953/45171635"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Equus kiang (kiang)",
+          "url": "https://animaldiversity.org/accounts/Equus_kiang/"
+        },
+        {
+          "label": "Board of the Eurasian Economic Commission, Decision No. 134 of 16 August 2012, section 2.7: wild fauna and flora species covered by CITES, with Russian names",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "European Commission, Commission Implementing Regulation (EU) 2019/2117: CITES annex with species names in the official languages",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-overnight-batch1-2026-12-24",
+        "added": "2026-12-24",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "barbary-sheep",
+      "scientificName": "Ammotragus lervia",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "deserts",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Artiodactyla",
+        "family": "Bovidae"
+      },
+      "primaryShelfOverride": {
+        "reason": "IUCN lists the Barbary sheep as Vulnerable; placed on Deserts and drylands because Under threat takes only CR and EN and the species is a native of the mountains and deserts of North Africa"
+      },
+      "iucn": {
+        "category": "VU",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-24",
+        "assessmentUrl": "https://www.iucnredlist.org/species/1151/214430287",
+        "iucnTaxonId": "1151"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AF"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "height": {
+          "value": 1.1,
+          "unit": "m",
+          "mean": 1.1,
+          "confidence": "single_source",
+          "basis": "shoulder height, upper value (up to 110 cm)",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "uclm-barbary-h",
+              "url": "https://blog.uclm.es/proyectoexotinet/ammotragus-lervia/",
+              "title": "Universidad de Castilla-La Mancha, ExotiNET research project: Ammotragus lervia",
+              "use": "counted",
+              "unit": "cm",
+              "value": 110,
+              "quote": "tamaño de hasta 110 cm de altura en cruz"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        },
+        "mass": {
+          "value": 132,
+          "unit": "kg",
+          "mean": 132,
+          "confidence": "single_source",
+          "basis": "adult body mass, upper value for males (males up to 132 kg, females 68 kg)",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "uclm-barbary-mass",
+              "url": "https://blog.uclm.es/proyectoexotinet/ammotragus-lervia/",
+              "title": "Universidad de Castilla-La Mancha, ExotiNET research project: Ammotragus lervia",
+              "use": "counted",
+              "unit": "kg",
+              "value": 132,
+              "quote": "peso de hasta 132 kg en los machos y 68 Kg en las hembras"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        }
+      },
+      "image": {
+        "file": "barbary-sheep.webp",
+        "kind": "photo",
+        "credit": "U.S. National Park Service, photo by Dan Pawlak / Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barbary_Sheep_(51202627596).jpg",
+        "width": 760,
+        "height": 413,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Ammotragus lervia, The IUCN Red List of Threatened Species (2022)",
+          "url": "https://www.iucnredlist.org/species/1151/214430287"
+        },
+        {
+          "label": "Universidad de Castilla-La Mancha, ExotiNET research project: Ammotragus lervia",
+          "url": "https://blog.uclm.es/proyectoexotinet/ammotragus-lervia/"
+        },
+        {
+          "label": "Board of the Eurasian Economic Commission, Decision No. 134 of 16 August 2012, section 2.7: wild fauna and flora species covered by CITES, with Russian names",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "European Commission, Commission Implementing Regulation (EU) 2019/2117: CITES annex with species names in the official languages",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-overnight-batch1-2026-12-24",
+        "added": "2026-12-24",
+        "suppliedBy": []
+      }
     }
   ]
 }

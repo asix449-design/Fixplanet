@@ -1418,5 +1418,54 @@
     "artist": "C.H.H. Jerrard / Wikimedia Commons",
     "license": "CC0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paradise_parrot_at_Wondai,_Queensland,_ca._1920.jpg"
+  },
+  {
+    "file": "european-roller.webp",
+    "slug": "european-roller",
+    "artist": "Artur Mikołajewski / Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coracias_garrulus_am.jpg"
+  },
+  {
+    "file": "kiang.webp",
+    "slug": "kiang",
+    "artist": "Asif N Khan / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kiang_-_Ladakh_2022-08-25.jpg"
+  },
+  {
+    "file": "barbary-sheep.webp",
+    "slug": "barbary-sheep",
+    "artist": "U.S. National Park Service, photo by Dan Pawlak / Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barbary_Sheep_(51202627596).jpg"
+  },
+  {
+    "file": "european-mantis.webp",
+    "slug": "european-mantis",
+    "artist": "Klaus Pahlich / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSC_0049_Gottesanbeterin.jpg"
+  },
+  {
+    "file": "eurasian-otter.webp",
+    "slug": "eurasian-otter",
+    "artist": "Erik Christensen / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_otter.3.JPG"
+  },
+  {
+    "file": "bornean-orangutan.webp",
+    "slug": "bornean-orangutan",
+    "artist": "Thomas Fuhrmann / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bornean_orangutan_(Pongo_pygmaeus),_Tanjung_Putting_National_Park_01.jpg"
+  },
+  {
+    "file": "slender-billed-curlew.webp",
+    "slug": "slender-billed-curlew",
+    "artist": "Naturalis Biodiversity Center / Wikimedia Commons",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.AVES.1670_-_Numenius_tenuirostris_Vieillot,_1817_-_Scolopacidae_-_skin_specimen,_left_lateral_view.jpg"
   }
 ]

@@ -462,6 +462,76 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa 2.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "kiang": {
+      "commonName": "Kiang",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Największy dziki osioł, rudawy mieszkaniec wysokogórskich równin, alpejskich łąk i pustynnych stepów Wyżyny Tybetańskiej.",
+      "imageAlt": "Rudobrązowy kiang z jasnym brzuchem i nogami oraz krótką, ciemną, stojącą grzywą stojący bokiem na otwartej murawie w Ladakhu w Indiach",
+      "what": "Kiang (Equus kiang) jest największym gatunkiem dzikich osłów na świecie. Jego ciało ma około 210 cm długości, wysokość w kłębie wynosi około 140 cm, a masa od 250 do 440 kg. Jest zwierzęciem otwartych przestrzeni, spotykanym głównie na równinach, alpejskich łąkach, pustynnych stepach, w szerokich dolinach i na wzgórzach, gdzie obficie rosną trawy i turzyce. Podstawę jego diety stanowi pospolita na Wyżynie Tybetańskiej trawa, a turzyce są zjadane sporadycznie. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek najmniejszej troski.",
+      "range": "Zasięg gatunku koncentruje się na Wyżynie Tybetańskiej na wysokościach od 2 700 do 5 400 m. Większość zasięgu leży w Chinach, ale gatunek sięga do północnych części Pakistanu, Indii i Nepalu, a być może także Bhutanu. W obrębie tego rozległego zasięgu jego rozmieszczenie staje się coraz bardziej pofragmentowane, a większość dużych populacji żyje obecnie na obszarach chronionych. Światową liczebność szacuje się na od 60 000 do 70 000 osobników, z których około 90% żyje w Chinach.",
+      "story": "U kianga nie zaobserwowano regularnych migracji. Dokonuje on jednak sezonowych przemieszczeń między różnymi siedliskami, latem często rozpraszając się w małych grupach po terenie pagórkowatym, a zimą gromadząc się w kotlinach i na płaskim terenie. Uważa się, że przemieszczenia te są związane z dostępnością stosunkowo dobrej jakości pokarmu. Liczenia w Tybecie wykazały wzrost populacji od początku lat 1990., a liczenia w Indiach wskazują, że tamtejsze populacje wydają się w dużej mierze stabilne.",
+      "when": "Oceniony 2 czerwca 2015 roku i opublikowany w 2015 roku jako gatunek najmniejszej troski na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, ze stabilną tendencją liczebności, ze względu na szerokie rozmieszczenie i utrzymywanie się na obszarach zajmowanych przez dużą populację. Ocenę oznaczono jako wymagającą aktualizacji.",
+      "humanRole": "Do zagrożeń należą konflikty z obecnością człowieka wynikające z wypasu bydła, grodzenia pastwisk, górnictwa i polowań, a także możliwe przenoszenie chorób od zwierząt domowych. W prowincji Qinghai populacja wydaje się pofragmentowana, a gatunek jest rzadki na dużych obszarach, gdzie mieszka więcej pasterzy. We wschodniej jednej trzeciej Qinghai został niemal całkowicie wytępiony.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Equus kiang, Czerwona lista gatunków zagrożonych (2015)",
+          "url": "https://www.iucnredlist.org/species/7953/45171635"
+        },
+        {
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: kiang",
+          "url": "https://animaldiversity.org/accounts/Equus_kiang/"
+        },
+        {
+          "label": "Kolegium Eurazjatyckiej Komisji Gospodarczej, decyzja nr 134 z 16 sierpnia 2012 r., sekcja 2.7: gatunki dzikiej fauny i flory objęte konwencją CITES, z nazwami rosyjskimi",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Komisja Europejska, rozporządzenie wykonawcze (UE) 2019/2117: załącznik CITES z nazwami gatunków w językach urzędowych",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "Kiang stojący na otwartej murawie w Ladakhu w Indiach.",
+        "credit": "Zdjęcie: Asif N Khan, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "barbary-sheep": {
+      "commonName": "Owca grzywiasta",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Krępa dzika owca z zakrzywionymi rogami i długą, kudłatą grzywą, żyjąca na skalistych zboczach gór i pustyń Afryki Północnej.",
+      "imageAlt": "Stado płowobrązowych owiec grzywiastych z zakrzywionymi rogami i kudłatymi grzywami pasących się i stojących wśród zielonych krzewów na skalistym zboczu",
+      "what": "Owca grzywiasta (Ammotragus lervia) to krępa dzika owca o masywnej budowie. Osiąga do 110 cm wysokości w kłębie, samce ważą do 132 kg, a samice 68 kg. U obu płci rogi są wygięte do tyłu i obie płcie noszą długą grzywę na gardle, piersi i przednich nogach. Jest roślinożercą o szerokim zakresie pokarmu, który się pasie i zgryza pędy, choć najnowsze badania pokazują, że zjada głównie trawy i zioła. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek narażony.",
+      "range": "Gatunek występuje naturalnie w Algierii, Czadzie, Egipcie, Libii, Mali, Mauretanii, Maroku, Nigrze, Sudanie, Tunezji i Saharze Zachodniej, a został wprowadzony w Chorwacji, we Włoszech, w Meksyku, w Hiszpanii, w tym na Wyspach Kanaryjskich, oraz w Stanach Zjednoczonych. Żyje w różnych siedliskach, od widnych lasów, unikając lasów gęstych, po różne typy stepów. Zwykle zajmuje skaliste i często urwiste tereny, od wysokości bliskich poziomowi morza po wolne od śniegu obszary na wysokości około 4 167 m, na przykład w marokańskim Atlasie, i korzysta z rzadkiej pokrywy drzew jako cienia. Może przez długi czas, nawet przez lata, obywać się bez wodopojów, jeśli znajdzie soczyste rośliny pokrywające jego zapotrzebowanie na wodę.",
+      "story": "Nie ma całkowitego szacunku liczebności, ale ogólne wskazania mówią, że populacja liczy rzędu od 5 000 do 10 000 dorosłych osobników. W dzień zwierzęta chronią się na stromych zboczach, aby uniknąć niepokojenia przez ludzi lub drapieżników. Prawdopodobnie odbywają niewielkie wędrówki związane z dostępnością pokarmu. Dostępność wodopojów, która może zmieniać się z roku na rok, jest prawdopodobnie ważnym czynnikiem kondycji populacji latem.",
+      "when": "Oceniona 26 sierpnia 2020 roku i opublikowana w 2022 roku jako gatunek narażony na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, z tendencją spadkową liczebności. Można zasadnie przyjąć spadek o ponad 10% w ciągu najbliższych 15 lat, czyli trzech pokoleń.",
+      "humanRole": "Głównymi zagrożeniami w całym zasięgu są kłusownictwo i niszczenie siedlisk, głównie wskutek wypasu bydła, pozyskiwania drewna opałowego, susz i pustynnienia. Spadek liczebności w Egipcie przyspieszyła konkurencja z bydłem i zdziczałymi wielbłądami. Większość zasięgu leży na obszarach o słabym egzekwowaniu prawa, częściowo dotkniętych niepokojami wewnętrznymi, i z ogólnie wysokim poziomem kłusownictwa. Na gatunek poluje się dla mięsa i trofeów, a do innych krajów wprowadzono go w celu polowań trofeowych.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Ammotragus lervia, Czerwona lista gatunków zagrożonych (2022)",
+          "url": "https://www.iucnredlist.org/species/1151/214430287"
+        },
+        {
+          "label": "Uniwersytet Kastylii-La Manchy, projekt badawczy ExotiNET: Ammotragus lervia",
+          "url": "https://blog.uclm.es/proyectoexotinet/ammotragus-lervia/"
+        },
+        {
+          "label": "Kolegium Eurazjatyckiej Komisji Gospodarczej, decyzja nr 134 z 16 sierpnia 2012 r., sekcja 2.7: gatunki dzikiej fauny i flory objęte konwencją CITES, z nazwami rosyjskimi",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Komisja Europejska, rozporządzenie wykonawcze (UE) 2019/2117: załącznik CITES z nazwami gatunków w językach urzędowych",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "Stado owiec grzywiastych wśród krzewów. Zdjęcie wykonano w Parku Narodowym Carlsbad Caverns w Stanach Zjednoczonych, gdzie gatunek został wprowadzony.",
+        "credit": "Zdjęcie: Służba Parków Narodowych Stanów Zjednoczonych, Dan Pawlak, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Domena publiczna",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

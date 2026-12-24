@@ -1296,6 +1296,41 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "bornean-orangutan": {
+      "commonName": "Orangutan borneański",
+      "nameSource": "https://www.gbif.org/species/5219532",
+      "hook": "Małpa człekokształtna z nizinnych lasów Borneo, największy ssak żyjący głównie na drzewach, którego liczebność gwałtownie spadła.",
+      "imageAlt": "Rudobrązowy dorosły orangutan borneański i młody orangutan siedzące razem na grubej gałęzi drzewa wśród zielonych liści",
+      "what": "Orangutan borneański (Pongo pygmaeus) to małpa człekokształtna z wyspy Borneo. Dorosłe samce z policzkowymi kryzami mają średnio 970 mm wysokości i 87 kg masy, a samice średnio 780 mm i 37 kg. Jest największym ssakiem żyjącym głównie na drzewach, choć pokonuje też duże odległości po ziemi. Jego dieta składa się głównie z owoców, a także z liści, kory, kwiatów i owadów. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek krytycznie zagrożony.",
+      "range": "Gatunek żyje w Indonezji, na Kalimantanie, oraz w Malezji, w Sabahu i Sarawaku, głównie poniżej 500 m. Jest specjalistą lasów nizinnych i historycznie był najliczniejszy w nizinnych mozaikowych lasach dwuskrzydłowatych, w tym w torfowych lasach bagiennych. W 2004 roku populację szacowano na około 55 000 osobników na 82 000 km² lasu.",
+      "story": "Liczba orangutanów borneańskich spadła o ponad 60% od 1950 do 2010 roku. Gatunek zależy od dużych obszarów leśnych, a utrata i fragmentacja lasów podzieliły populacje na mniejsze grupy. Pożary, zwłaszcza w lasach torfowych, pogłębiają utratę siedlisk.",
+      "when": "Oceniony 8 lutego 2016 roku i opublikowany w 2024 roku jako gatunek krytycznie zagrożony na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, z tendencją spadkową liczebności.",
+      "humanRole": "Głównymi zagrożeniami są niszczenie, degradacja i fragmentacja siedlisk wskutek wyrębu i przekształcania lasów w plantacje, polowania oraz powtarzające się pożary lasów, zwłaszcza w lasach torfowych.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Pongo pygmaeus, Czerwona lista gatunków zagrożonych (2024)",
+          "url": "https://www.iucnredlist.org/species/17975/259043172"
+        },
+        {
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: orangutan borneański",
+          "url": "https://animaldiversity.org/accounts/Pongo_pygmaeus/"
+        },
+        {
+          "label": "GBIF: Pongo pygmaeus, nazwy zwyczajowe z Catalogue of Life",
+          "url": "https://www.gbif.org/species/5219532"
+        },
+        {
+          "label": "Komisja Europejska, rozporządzenie wykonawcze (UE) 2019/2117: załącznik CITES z nazwami gatunków w językach urzędowych",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "Orangutan borneański z młodym na gałęzi drzewa w Parku Narodowym Tanjung Puting w Indonezji.",
+        "credit": "Zdjęcie: Thomas Fuhrmann, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

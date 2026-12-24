@@ -1293,6 +1293,41 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "bornean-orangutan": {
+      "commonName": "Borneo orangutans",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Borneo zemieņu mežu cilvēkpērtiķis, lielākais zīdītājs, kas dzīvo galvenokārt kokos un kura skaits ir krasi samazinājies.",
+      "imageAlt": "Rūsganbrūns pieaudzis Borneo orangutans un orangutana mazulis kopā sēž uz resna koka zara starp zaļām lapām",
+      "what": "Borneo orangutans (Pongo pygmaeus) ir Borneo salas cilvēkpērtiķis. Pieauguši tēviņi ar vaigu izaugumiem ir vidēji 970 mm augsti un sver vidēji 87 kg, bet mātītes vidēji 780 mm un 37 kg. Tas ir lielākais zīdītājs, kas dzīvo galvenokārt kokos, lai gan tas veic arī garus attālumus pa zemi. Tā barība ir galvenokārt augļi, kā arī lapas, miza, ziedi un kukaiņi. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā kritiski apdraudētu.",
+      "range": "Suga dzīvo Indonēzijā, Kalimantānā, un Malaizijā, Sabahā un Saravakā, galvenokārt zemāk par 500 m. Tā ir zemieņu mežu speciāliste un vēsturiski bija visbiežāk sastopama zemieņu mozaīkveida dipterokarpu mežos, tostarp kūdras purvu mežos. 2004. gadā populācija tika lēsta aptuveni 55 000 īpatņu 82 000 km² meža.",
+      "story": "Borneo orangutanu skaits no 1950. līdz 2010. gadam samazinājās par vairāk nekā 60%. Suga ir atkarīga no lieliem mežu masīviem, un mežu zudums un sadrumstalošana ir sadalījuši populācijas mazākās grupās. Ugunsgrēki, īpaši kūdras mežos, palielina dzīvotņu zudumu.",
+      "when": "Novērtēts 2016. gada 8. februārī un publicēts 2024. gadā kā kritiski apdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar populācijas samazināšanās tendenci.",
+      "humanRole": "Galvenie draudi ir dzīvotņu iznīcināšana, degradācija un sadrumstalošana mežizstrādes un mežu pārveidošanas par plantācijām dēļ, medības un atkārtoti mežu ugunsgrēki, īpaši kūdras mežos.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Pongo pygmaeus, Apdraudēto sugu Sarkanais saraksts (2024)",
+          "url": "https://www.iucnredlist.org/species/17975/259043172"
+        },
+        {
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: Borneo orangutans",
+          "url": "https://animaldiversity.org/accounts/Pongo_pygmaeus/"
+        },
+        {
+          "label": "GBIF: Pongo pygmaeus, tautas nosaukumi no Catalogue of Life",
+          "url": "https://www.gbif.org/species/5219532"
+        },
+        {
+          "label": "Eiropas Komisijas Īstenošanas regula (ES) 2019/2117: CITES pielikums ar sugu nosaukumiem oficiālajās valodās",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "Borneo orangutans ar mazuli uz koka zara Tandžungputingas nacionālajā parkā Indonēzijā.",
+        "credit": "Foto: Thomas Fuhrmann, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

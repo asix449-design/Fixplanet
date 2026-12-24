@@ -234,6 +234,45 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
         "filePageLabel": "File page"
       }
+    },
+    "european-roller": {
+      "commonName": "European roller",
+      "nameSource": "https://www.iucnredlist.org/species/22682860/154424974",
+      "hook": "A bright blue bird of open countryside that watches for large insects from a perch and nests in tree cavities.",
+      "imageAlt": "A European roller with a turquoise head and breast, chestnut back and black bill perched on a dry arching plant stem against a soft green background",
+      "what": "The European roller (Coracias garrulus) is a brightly coloured bird of open country. Adults measure 30 to 32 cm in length, have a wingspan of 66 to 73 cm and weigh 120 to 190 g. In Europe it mainly breeds in abandoned Green Woodpecker cavities in white poplar, especially in riverside forests. It mostly forages in farmland, especially meadows, and uses hedgerows, fences and powerlines as perches while looking for prey. The International Union for Conservation of Nature lists the species as Least Concern.",
+      "range": "The nominate subspecies breeds from Morocco, south west and south central Europe and Asia Minor east through north west Iran to south west Siberia. A second subspecies breeds from Iraq and Iran east to Kashmir and north to Turkmenistan, south Kazakhstan and north west China. The species winters in two regions of Africa, from Senegal east to Cameroon and from Ethiopia west to Congo and south to South Africa. It breeds in temperate, steppe and Mediterranean zones, in lowland open countryside with patches of oak forest, mature pine woodland, orchards, mixed farmland and river valleys, and winters mainly in dry wooded savanna and bushy plains.",
+      "story": "The global population is placed in the band of 100,000 to 499,999 mature individuals. The European breeding population is estimated at 75,000 to 158,000 mature individuals. Populations in northern Europe have declined severely: in Latvia the species fell from several thousand pairs to under 30 pairs in 2004 and 2012. The species is thought to be relatively common in Central Asia, where a strong or moderate decline is unlikely.",
+      "when": "Assessed on 14 August 2019 and published in 2019 as Least Concern on the Global Red List of the International Union for Conservation of Nature, with a decreasing population trend. It was listed as Near Threatened in 2005, 2008 and 2012. The most recent assessment of the European population suggests that the decline has slowed to about 5 to 20% over three generations.",
+      "humanRole": "In Europe the main threats are the loss of suitable breeding habitat through changing farming practices, conversion to monocultures, loss of nest sites and the use of pesticides, which reduces food availability. The species is sensitive to the loss of hedgerows and riverside forest, which provide essential places to perch and nest. Other threats include persecution on migration in some Mediterranean countries, and hundreds, perhaps thousands, of birds are shot for food in Oman and India. Conservation actions in several countries, including Bulgaria, Spain, France and Hungary, have contributed to national recoveries.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Coracias garrulus, The IUCN Red List of Threatened Species (2019)",
+          "url": "https://www.iucnredlist.org/species/22682860/154424974"
+        },
+        {
+          "label": "Madeira Birdwatching: European Roller (Coracias garrulus), biometrics",
+          "url": "https://www.madeirabirds.com/european-roller-coracias-garrulus"
+        },
+        {
+          "label": "Ministry of Natural Resources and Environment of Russia, Order No. 162 of 24 March 2020: List of wildlife species listed in the Red Data Book of the Russian Federation (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Polish Avifaunistic Commission, List of birds recorded in Poland (Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce)",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "A European roller perched on a dry plant stem in Romania.",
+        "credit": "Photo: Artur Mikołajewski, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution 3.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

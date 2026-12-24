@@ -496,6 +496,45 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "european-mantis": {
+      "commonName": "Dievlūdzējs",
+      "nameSource": "https://tezaurs.lv/dievl%C5%ABdz%C4%93js",
+      "hook": "Zaļš vai brūns plēsīgs kukainis, kas gaida medījumu ar paceltām dzeloņainām priekškājām un sastopams lielā pasaules daļā.",
+      "imageAlt": "Zaļš dievlūdzējs ar paceltām dzeloņainām priekškājām stāv uz izturējuša pelēka koka dēļa, fonā izplūdušas zaļas lapas",
+      "what": "Dievlūdzējs (Mantis religiosa) ir plēsīgs kukainis. Pieaugušu tēviņu ķermeņa garums no galvas virsas līdz vēdera galam ir no 56.2 līdz 63.3 mm, bet pieaugušu mātīšu 68.44 mm. Pieaugušie īpatņi ir plēsēji ar plašu barības izvēli, kas dzīvo savvaļas teritorijās un pilsētu dārzos. Tā ir viena no visizplatītākajām dievlūdzēju sugām, taču to ir grūti novērot slēptā dzīvesveida un nelielu vietējo subpopulāciju dēļ. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā neapdraudētu.",
+      "range": "Suga ir gandrīz kosmopolītiska un sastopama visos kontinentos, izņemot Antarktīdu un Dienvidameriku, lai gan tās klātbūtne Austrālijā ir jāapstiprina. Ziemeļamerikā tā ir ievesta. Tās dzīvotnes ietver savannas, krūmājus, zālājus, tuksnešus un cilvēka pārveidotas ainavas. Ziemeļu reģionos pieaugušie īpatņi parādās vasarā, bet ziemu suga pavada olu kapsulā, kas iztur ļoti aukstas ziemas. Pieaugušie īpatņi panes augstu temperatūru pustuksnešu vidē.",
+      "story": "Gaidot medījumu, dievlūdzējs tur priekškājas saliktas ķermeņa priekšā. Ziemeļu reģionos olu kapsulas ļauj sugai pārdzīvot auksto gadalaiku, bet pieaugušie īpatņi ir aktīvi vasarā. Novērtējumā norādīts, ka sugu var būt grūti atrast pat tur, kur tā ir izplatīta.",
+      "when": "Novērtēts 2015. gada 18. novembrī un publicēts 2016. gadā kā neapdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar nezināmu populācijas tendenci. Novērtējums ir atzīmēts kā atjaunināms.",
+      "humanRole": "Nav pierādījumu par draudiem globālā mērogā. Vietējā mērogā draudi ir dzīvotņu samazināšanās urbanizācijas un intensīvās lauksaimniecības dēļ, olu kapsulu bojāšana un tīša iznīcināšana tur, kur cilvēki kļūdaini uzskata šo kukaini par indīgu vai kaitīgu.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Mantis religiosa, Apdraudēto sugu Sarkanais saraksts (2016)",
+          "url": "https://www.iucnredlist.org/species/44793247/44798476"
+        },
+        {
+          "label": "Journal of Entomology and Zoology Studies 4(6), 2016: novērojumi par Mantis religiosa religiosa dzīves ciklu, pārošanos un kanibālismu (PDF)",
+          "url": "https://www.entomoljournal.com/archives/2016/vol4issue6/PartG/4-5-177-186.pdf"
+        },
+        {
+          "label": "Krievijas Zinātņu akadēmijas Zooloģijas institūts: reta tikšanās ar zāles džungļu tīģeri (Mantis religiosa), Natālijas Borisovas fotostāsts",
+          "url": "https://www.zin.ru/ANIMALIA/COLEOPTERA/rus/mantisnb.htm"
+        },
+        {
+          "label": "Polijas Likumu vēstnesis 2016, 2183. pozīcija: Vides ministra 2016. gada 16. decembra rīkojums par dzīvnieku sugu aizsardzību (Dziennik Ustaw 2016 poz. 2183)",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183"
+        },
+        {
+          "label": "Tēzaurs: dievlūdzējs",
+          "url": "https://tezaurs.lv/dievl%C5%ABdz%C4%93js"
+        }
+      ],
+      "image": {
+        "caption": "Dievlūdzējs uz koka dēļa Floridsdorfā Vīnē, Austrijā.",
+        "credit": "Foto: Klaus Pahlich, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

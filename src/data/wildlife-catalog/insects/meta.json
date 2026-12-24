@@ -1429,6 +1429,113 @@
         "added": "2026-12-23",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "european-mantis",
+      "scientificName": "Mantis religiosa",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "insects",
+      "tags": [],
+      "group": "insect",
+      "taxon": {
+        "class": "Insecta",
+        "order": "Mantodea",
+        "family": "Mantidae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-24",
+        "assessmentUrl": "https://www.iucnredlist.org/species/44793247/44798476",
+        "iucnTaxonId": "44793247"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AF",
+            "AS",
+            "EU",
+            "NA",
+            "OC"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 59.75,
+          "unit": "mm",
+          "mean": 59.75,
+          "range": [
+            56.2,
+            63.3
+          ],
+          "confidence": "range_midpoint",
+          "basis": "adult body length, vertex to abdominal tip, males (females 68.44 mm)",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "jezs-mantis-len",
+              "url": "https://www.entomoljournal.com/archives/2016/vol4issue6/PartG/4-5-177-186.pdf",
+              "title": "Journal of Entomology and Zoology Studies 4(6), 2016: Observations on the life cycle, mating and cannibalism of Mantis religiosa religiosa",
+              "use": "counted",
+              "unit": "mm",
+              "range": [
+                56.2,
+                63.3
+              ],
+              "quote": "Body length (vertex to the abdominal tip) 56.2 mm to 63.3 mm for male and 68.44 mm for female"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        }
+      },
+      "image": {
+        "file": "european-mantis.webp",
+        "kind": "photo",
+        "credit": "Klaus Pahlich / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSC_0049_Gottesanbeterin.jpg",
+        "width": 1200,
+        "height": 845,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Mantis religiosa, The IUCN Red List of Threatened Species (2016)",
+          "url": "https://www.iucnredlist.org/species/44793247/44798476"
+        },
+        {
+          "label": "Journal of Entomology and Zoology Studies 4(6), 2016: Observations on the life cycle, mating and cannibalism of Mantis religiosa religiosa (PDF)",
+          "url": "https://www.entomoljournal.com/archives/2016/vol4issue6/PartG/4-5-177-186.pdf"
+        },
+        {
+          "label": "Zoological Institute of the Russian Academy of Sciences: A rare encounter with the tiger of the grass jungle (Mantis religiosa), photo story by Natalia Borisova",
+          "url": "https://www.zin.ru/ANIMALIA/COLEOPTERA/rus/mantisnb.htm"
+        },
+        {
+          "label": "Polish Journal of Laws 2016, item 2183: Regulation of the Minister of the Environment of 16 December 2016 on the protection of animal species",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183"
+        },
+        {
+          "label": "Tēzaurs, Latvian dictionary: dievlūdzējs",
+          "url": "https://tezaurs.lv/dievl%C5%ABdz%C4%93js"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-overnight-batch1-2026-12-24",
+        "added": "2026-12-24",
+        "suppliedBy": []
+      }
     }
   ]
 }

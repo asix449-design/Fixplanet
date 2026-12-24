@@ -459,6 +459,76 @@
         "licenseLabel": "Creative Commons Attribution 2.0",
         "filePageLabel": "File page"
       }
+    },
+    "kiang": {
+      "commonName": "Kiang",
+      "nameSource": "https://www.iucnredlist.org/species/7953/45171635",
+      "hook": "The largest wild ass, a reddish animal of the high plains, alpine meadows and desert steppes of the Tibetan Plateau.",
+      "imageAlt": "A reddish brown kiang with a pale belly and legs and a short dark upright mane standing side on in open grassland in Ladakh, India",
+      "what": "The kiang (Equus kiang) is the largest wild ass species in the world. Its body is about 210 cm long, it stands about 140 cm at the shoulder and it weighs 250 to 440 kg. It is an animal of open terrain, found mainly on plains, alpine meadows, desert steppes, broad valleys and hills where grasses and sedges are abundant. A common grass of the Tibetan Plateau makes up most of its diet, and sedges are eaten occasionally. The International Union for Conservation of Nature lists the species as Least Concern.",
+      "range": "The distribution of the species is centred on the Tibetan Plateau at elevations between 2,700 and 5,400 m. Most of the distribution is in China, but the species extends into northern parts of Pakistan, India and Nepal, and possibly Bhutan. Within this broad range its distribution has become increasingly fragmented, and most of the large populations are now found in protected areas. The global population is estimated at 60,000 to 70,000 individuals, about 90% of which live in China.",
+      "story": "No regular migration pattern has been observed in the kiang. It does, however, make seasonal movements between different habitats, often dispersing in small groups into hilly terrain in summer and concentrating in basins and flat terrain in winter. These movements are thought to be linked to the availability of relatively high quality forage. Surveys in Tibet documented a population increase since the early 1990s, and surveys in India indicate that populations there seem largely stable.",
+      "when": "Assessed on 2 June 2015 and published in 2015 as Least Concern on the Global Red List of the International Union for Conservation of Nature, with a stable population trend, in view of its wide distribution and its persistence in areas occupied by a large population. The assessment is marked as needing updating.",
+      "humanRole": "Threats include conflicts with human presence caused by livestock grazing, the fencing of pastures, mining and hunting, and the possible transmission of diseases from domestic livestock. In Qinghai the population appears fragmented, and the species is rare in large areas where pastoralists live in greater numbers. It has been almost exterminated in the eastern third of Qinghai.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Equus kiang, The IUCN Red List of Threatened Species (2015)",
+          "url": "https://www.iucnredlist.org/species/7953/45171635"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Equus kiang (kiang)",
+          "url": "https://animaldiversity.org/accounts/Equus_kiang/"
+        },
+        {
+          "label": "Board of the Eurasian Economic Commission, Decision No. 134 of 16 August 2012, section 2.7: wild fauna and flora species covered by CITES, with Russian names",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "European Commission, Commission Implementing Regulation (EU) 2019/2117: CITES annex with species names in the official languages",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "A kiang standing in open grassland in Ladakh, India.",
+        "credit": "Photo: Asif N Khan, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "barbary-sheep": {
+      "commonName": "Barbary sheep",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "A sturdy wild sheep with curved horns and a long shaggy mane, living on the rocky slopes of the mountains and deserts of North Africa.",
+      "imageAlt": "A herd of tan Barbary sheep with curved horns and shaggy manes grazing and standing among green shrubs on a rocky slope",
+      "what": "The Barbary sheep (Ammotragus lervia) is a sturdy wild sheep with a robust build. It reaches up to 110 cm at the shoulder, and males weigh up to 132 kg and females 68 kg. Both sexes have horns that curve backwards, and both carry a long mane on the throat, chest and front legs. It is a generalist herbivore that grazes and browses, although recent studies show that it eats mostly grasses and herbs. The International Union for Conservation of Nature lists the species as Vulnerable.",
+      "range": "The species is native to Algeria, Chad, Egypt, Libya, Mali, Mauritania, Morocco, Niger, Sudan, Tunisia and Western Sahara, and it has been introduced in Croatia, Italy, Mexico, Spain, including the Canary Islands, and the United States. It lives in various habitats, from open forest, while avoiding dense forest, to different types of steppe. It tends to occupy rocky and often precipitous areas, from near sea level up to snow free areas at about 4,167 m, such as the Moroccan Atlas, and uses sparse tree cover for shade. It can stay away from water sources for long periods, even years, if it can find succulent plants that supply its water needs.",
+      "story": "There is no total estimate of the population size, but overall indications are that the population is in the order of 5,000 to 10,000 mature individuals. During the day the animals take refuge on steep slopes to avoid human disturbance or predators. They probably make small migratory movements related to the availability of food. The availability of waterholes, which can change from year to year, is likely to be a major factor in the condition of populations in summer.",
+      "when": "Assessed on 26 August 2020 and published in 2022 as Vulnerable on the Global Red List of the International Union for Conservation of Nature, with a decreasing population trend. A decline of more than 10% over the coming 15 years, three generations, can reasonably be assumed.",
+      "humanRole": "The major threats across the range are poaching and habitat destruction, mainly from livestock grazing, fuelwood collection, drought and desertification. The decline in Egypt was accelerated by competition with livestock and feral camels. Most of the range lies in areas with low levels of law enforcement, partly affected by civil unrest, and with a generally high incidence of poaching. The species is hunted for meat and as a trophy, and it has been introduced to other countries for trophy hunting.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Ammotragus lervia, The IUCN Red List of Threatened Species (2022)",
+          "url": "https://www.iucnredlist.org/species/1151/214430287"
+        },
+        {
+          "label": "Universidad de Castilla-La Mancha, ExotiNET research project: Ammotragus lervia",
+          "url": "https://blog.uclm.es/proyectoexotinet/ammotragus-lervia/"
+        },
+        {
+          "label": "Board of the Eurasian Economic Commission, Decision No. 134 of 16 August 2012, section 2.7: wild fauna and flora species covered by CITES, with Russian names",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "European Commission, Commission Implementing Regulation (EU) 2019/2117: CITES annex with species names in the official languages",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        }
+      ],
+      "image": {
+        "caption": "A herd of Barbary sheep among shrubs. The photo was taken at Carlsbad Caverns National Park in the United States, where the species has been introduced.",
+        "credit": "Photo: U.S. National Park Service, Dan Pawlak, via Wikimedia Commons, licence",
+        "licenseLabel": "Public domain",
+        "filePageLabel": "File page"
+      }
     }
   }
 }
