@@ -1637,6 +1637,104 @@
         "added": "2026-12-24",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "willowherb-hawkmoth",
+      "scientificName": "Proserpinus proserpina",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "insects",
+      "tags": [],
+      "group": "insect",
+      "taxon": {
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Sphingidae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "europe",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-24",
+        "assessmentUrl": "https://www.iucnredlist.org/species/18366/259945567",
+        "iucnTaxonId": "18366"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "EU",
+            "AS",
+            "AF"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "wingspan": {
+          "value": 45,
+          "unit": "mm",
+          "mean": 45,
+          "confidence": "single_source",
+          "basis": "wingspan, upper value (up to 45 mm)",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "hlnug-moth-ws",
+              "url": "https://www.hlnug.de/fileadmin/dokumente/naturschutz/artenschutz/steckbriefe/Schmetterlinge/Steckbriefe/Artensteckbrief_2023_Nachtkerzenschwaermer_Proserpinus_proserpina.pdf",
+              "title": "Hessian Agency for Nature Conservation, Environment and Geology, species fact sheet: willowherb hawkmoth (Artensteckbrief Nachtkerzenschwärmer, Proserpinus proserpina), 2023 (PDF)",
+              "use": "counted",
+              "unit": "mm",
+              "value": 45,
+              "quote": "Der kleine Schwärmer (Flügelspannweite bis zu 45 mm) besitzt grau-grüne Vorderflügel mit dunkler Zeichnung"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        }
+      },
+      "image": {
+        "file": "willowherb-hawkmoth.webp",
+        "kind": "photo",
+        "credit": "Lucarelli / Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Proserpinus_proserpina,_Livorno.JPG",
+        "width": 1000,
+        "height": 811,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Proserpinus proserpina, The IUCN Red List of Threatened Species (Europe assessment, 2026)",
+          "url": "https://www.iucnredlist.org/species/18366/259945567"
+        },
+        {
+          "label": "Hessian Agency for Nature Conservation, Environment and Geology, species fact sheet: willowherb hawkmoth (Artensteckbrief Nachtkerzenschwärmer, Proserpinus proserpina), 2023 (PDF)",
+          "url": "https://www.hlnug.de/fileadmin/dokumente/naturschutz/artenschutz/steckbriefe/Schmetterlinge/Steckbriefe/Artensteckbrief_2023_Nachtkerzenschwaermer_Proserpinus_proserpina.pdf"
+        },
+        {
+          "label": "Board of the Eurasian Economic Commission, Decision No. 134 of 16 August 2012, section 2.7: wild fauna and flora species covered by CITES, with Russian names",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Polish Journal of Laws 2016, item 2183: Regulation of the Minister of the Environment of 16 December 2016 on the protection of animal species",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-overnight-batch3-2026-12-24",
+        "added": "2026-12-24",
+        "suppliedBy": []
+      }
     }
   ]
 }

@@ -564,6 +564,45 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
         "filePageLabel": "File page"
       }
+    },
+    "goitered-gazelle": {
+      "commonName": "Goitered gazelle",
+      "nameSource": "https://www.iucnredlist.org/species/8976/50187422",
+      "hook": "A slender gazelle of the semi-deserts and deserts of Central Asia and the Middle East, named for the swelling on the throat of the males.",
+      "imageAlt": "A female goitered gazelle with a sandy coat, white belly, large ears and dark eyes, standing in dry grassland and looking towards the camera",
+      "what": "The goitered gazelle (Gazella subgutturosa) is a medium-sized, lightly built hoofed mammal with a more robust body than most other Asian gazelles. Its body is 94 to 126 cm long and it weighs 17.5 to 43 kg. It is named for the goitre-like swelling on its larynx, which is larger in males. Males are larger than females and have long black horns, while females are usually hornless. Its coat varies from place to place, from white to brown with shades of grey, red and yellow, and its short tail is covered with dark brown or black hair. The International Union for Conservation of Nature lists the species as Vulnerable.",
+      "range": "The goitered gazelle lives from Mongolia and north west China through Central Asia, including Kazakhstan, Turkmenistan and Uzbekistan, to Iran, Afghanistan and Pakistan, and in the south Caucasus, where a substantial population lives in Shirvan National Park in Azerbaijan. Its historical range has contracted greatly. It inhabits a wide range of semi-desert and desert habitats and climbs into foothills and mountain valleys, up to 2,700 m in Mongolia.",
+      "story": "Goitered gazelles make seasonal movements in search of pasture and water, and in the northern parts of their range they avoid areas of heavy snow in winter. Animals from Shirvan have been reintroduced to four sites in Azerbaijan and one site in south east Georgia.",
+      "when": "Assessed on 8 August 2016 and published in 2017 as Vulnerable on the Global Red List of the International Union for Conservation of Nature, with a decreasing population trend. The decline is estimated to have exceeded 30% over 14 years, about three generations. The population is estimated at 42,000 to 49,000 mature individuals.",
+      "humanRole": "The main threats are illegal hunting, for meat and to a lesser extent for trophies, and habitat loss caused by economic development, conversion to agriculture and growing numbers of domestic livestock. In Central Asia the species is also affected by severe winter weather, and barriers such as roads, railways and fences are an emerging threat. It is legally protected in most of the countries where it lives, although protection is not always enforced.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Gazella subgutturosa, The IUCN Red List of Threatened Species (2017)",
+          "url": "https://www.iucnredlist.org/species/8976/50187422"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Gazella subgutturosa (goitered gazelle)",
+          "url": "https://animaldiversity.org/accounts/Gazella_subgutturosa/"
+        },
+        {
+          "label": "Red Data Book of the Republic of Kazakhstan, 5th edition: Goitered gazelle (Джейран)",
+          "url": "https://kazredbook.kz/ru/species/gazella-subgutturosa/"
+        },
+        {
+          "label": "GBIF: Gazella subgutturosa, vernacular names from the Catalogue of Life",
+          "url": "https://www.gbif.org/species/5220146"
+        },
+        {
+          "label": "University of Latvia, Tēzaurs: džeirāns",
+          "url": "https://tezaurs.lv/d%C5%BEeir%C4%81ns"
+        }
+      ],
+      "image": {
+        "caption": "A female goitered gazelle in dry grassland in Shirvan National Park, Azerbaijan.",
+        "credit": "Photo: Elşad İbrahimov, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

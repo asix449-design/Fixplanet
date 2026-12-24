@@ -567,6 +567,45 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "goitered-gazelle": {
+      "commonName": "Dżejran",
+      "nameSource": "https://www.gbif.org/species/5220146",
+      "hook": "Smukła gazela półpustyń i pustyń Azji Środkowej i Bliskiego Wschodu, której angielska nazwa pochodzi od zgrubienia na gardle samców.",
+      "imageAlt": "Samica dżejran o piaskowej sierści, białym brzuchu, dużych uszach i ciemnych oczach stojąca na suchej murawie i patrząca w stronę aparatu",
+      "what": "Dżejran (Gazella subgutturosa) to średniej wielkości, lekko zbudowany ssak kopytny o bardziej masywnym ciele niż większość innych azjatyckich gazeli. Długość jego ciała wynosi od 94 do 126 cm, a masa od 17,5 do 43 kg. Angielska nazwa gatunku pochodzi od przypominającego wole zgrubienia krtani, które u samców jest większe. Samce są większe od samic i mają długie czarne rogi, a samice są zwykle bezrogie. Ubarwienie sierści zmienia się w zależności od miejsca, od białego po brązowe z odcieniami szarości, rudego i żółtego, a krótki ogon pokrywają ciemnobrązowe lub czarne włosy. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek narażony.",
+      "range": "Dżejran żyje od Mongolii i północno-zachodnich Chin przez Azję Środkową, w tym Kazachstan, Turkmenistan i Uzbekistan, po Iran, Afganistan i Pakistan, a także na Kaukazie Południowym, gdzie znaczna populacja żyje w Parku Narodowym Şirvan w Azerbejdżanie. Jego historyczny zasięg bardzo się skurczył. Zamieszkuje różnorodne siedliska półpustynne i pustynne i wchodzi na pogórza oraz do górskich dolin, w Mongolii do wysokości 2700 m.",
+      "story": "Dżejrany odbywają sezonowe wędrówki w poszukiwaniu pastwisk i wody, a w północnych częściach zasięgu zimą unikają miejsc z głębokim śniegiem. Zwierzęta z Şirvanu ponownie wprowadzono do czterech miejsc w Azerbejdżanie i jednego miejsca w południowo-wschodniej Gruzji.",
+      "when": "Oceniony 8 sierpnia 2016 roku i opublikowany w 2017 roku jako gatunek narażony na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, z tendencją spadkową liczebności. Szacuje się, że spadek przekroczył 30% w ciągu 14 lat, czyli około trzech pokoleń. Populację szacuje się na od 42 000 do 49 000 dorosłych osobników.",
+      "humanRole": "Główne zagrożenia to nielegalne polowania, głównie dla mięsa, a w mniejszym stopniu dla trofeów, oraz utrata siedlisk spowodowana rozwojem gospodarczym, przekształcaniem terenów pod rolnictwo i rosnącą liczbą zwierząt gospodarskich. W Azji Środkowej gatunek cierpi też z powodu surowych zim, a bariery takie jak drogi, linie kolejowe i ogrodzenia stają się nowym zagrożeniem. W większości krajów, w których żyje, dżejran jest chroniony prawem, choć ochrona nie zawsze jest egzekwowana.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Gazella subgutturosa, Czerwona lista gatunków zagrożonych (2017)",
+          "url": "https://www.iucnredlist.org/species/8976/50187422"
+        },
+        {
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: dżejran",
+          "url": "https://animaldiversity.org/accounts/Gazella_subgutturosa/"
+        },
+        {
+          "label": "Czerwona księga Republiki Kazachstanu, wydanie 5: dżejran",
+          "url": "https://kazredbook.kz/ru/species/gazella-subgutturosa/"
+        },
+        {
+          "label": "GBIF: Gazella subgutturosa, nazwy zwyczajowe z Catalogue of Life",
+          "url": "https://www.gbif.org/species/5220146"
+        },
+        {
+          "label": "Słownik Uniwersytetu Łotewskiego Tēzaurs: dżejran (džeirāns)",
+          "url": "https://tezaurs.lv/d%C5%BEeir%C4%81ns"
+        }
+      ],
+      "image": {
+        "caption": "Samica dżejran na suchej murawie w Parku Narodowym Şirvan w Azerbejdżanie.",
+        "credit": "Zdjęcie: Elşad İbrahimov, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

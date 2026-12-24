@@ -589,6 +589,45 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "grey-seal": {
+      "commonName": "Pelēkais ronis",
+      "nameSource": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu",
+      "hook": "Liels Atlantijas okeāna ziemeļu daļas un Baltijas jūras ronis, kura skaits ir stipri atjaunojies pēc tam, kad medības un piesārņojums dažas populācijas bija noveduši līdz ļoti zemam līmenim.",
+      "imageAlt": "Pelēkais ronis ar garu purnu, tumši pelēku plankumainu kažoku un mazām airkājām guļ uz oļu pludmales, fonā plīstoši viļņi",
+      "what": "Pelēkais ronis (Halichoerus grypus) ir liels īstais ronis, un tēviņi ir lielāki par mātītēm. Pieaugušu īpatņu garums ir no 1,8 līdz 2,2 m, bet masa no 150 līdz 220 kg. Tas barojas ar zivīm, tostarp rūpnieciski zvejotām sugām, un reizēm izēd zivis no tīkliem un bojā tīklus un murdus. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā neapdraudētu.",
+      "range": "Pelēkie roņi dzīvo Atlantijas okeāna ziemeļu daļas vēsajos mērenās joslas un subarktiskajos ūdeņos virs kontinentālā šelfa. Ir trīs populācijas: Atlantijas okeāna ziemeļrietumos, no Meinas līča līdz Labradoras dienvidiem, Atlantijas okeāna ziemeļaustrumos, ap Lielbritāniju un Īriju, Islandi, Fēru salām un Eiropas kontinentālo piekrasti, un Baltijas jūrā.",
+      "story": "Mūsdienās pelēkais ronis dzīvo tajā pašā izplatības apgabalā kā 19. gadsimta beigās. Vietas, no kurām tas uz laiku bija izzudis, laikposmā no 40 līdz 50 gadiem ir no jauna apdzīvotas, un pēdējās desmitgadēs skaits ir pieaudzis visos reģionos. Baltijas populācijā kādreiz bija no 80 000 līdz 100 000 īpatņu, bet 1940. gados pārmērīgu medību dēļ tā saruka līdz aptuveni 20 000, bet pēc tam augsta piesārņojuma ar polihlorētajiem bifeniliem dēļ samazinājās līdz līmenim no 1500 līdz 2000 īpatņiem. Pēc gadu desmitiem ar ļoti zemu skaitu pēdējo 20 gadu laikā tā ir strauji pieaugusi un tagad tajā ir aptuveni 50 000 īpatņu.",
+      "when": "Novērtēts 2025. gada 21. jūlijā un publicēts 2026. gadā kā neapdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar augošu populācijas tendenci. Kopējais pelēko roņu skaits pasaulē pārsniedz 600 000 īpatņu.",
+      "humanRole": "Agrāk pārmērīgas medības stipri samazināja pelēko roņu skaitu, īpaši Baltijas jūrā, kur piesārņojums ar polihlorētajiem bifeniliem izraisīja turpmāku sabrukumu. Daudzās valstīs zvejniecības aizsardzībai tika un joprojām tiek izmantota roņu izkaušana, atlīdzības par nogalinātiem roņiem un atļautas medības, jo pelēkie roņi ēd rūpnieciski zvejotas zivis un bojā tīklus un murdus. Atlantijas okeāna ziemeļrietumos populācijas pieaugums ir stipri palēninājies, kas liecina, ka ierobežojošs faktors kļūst barība.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Halichoerus grypus, Apdraudēto sugu Sarkanais saraksts (2026)",
+          "url": "https://www.iucnredlist.org/species/9660/288662014"
+        },
+        {
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: pelēkais ronis",
+          "url": "https://animaldiversity.org/accounts/Halichoerus_grypus/"
+        },
+        {
+          "label": "Krievijas Dabas resursu un vides ministrijas 2020. gada 24. marta rīkojums Nr. 162: Krievijas Federācijas Sarkanajā grāmatā ierakstīto dzīvnieku sugu saraksts (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Polijas Likumu vēstnesis 2016, 2183. pozīcija: Vides ministra 2016. gada 16. decembra rīkojums par dzīvnieku sugu aizsardzību (Dziennik Ustaw 2016 poz. 2183)",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183"
+        },
+        {
+          "label": "Ministru kabineta noteikumi Nr. 396: Noteikumi par īpaši aizsargājamo sugu un ierobežoti izmantojamo īpaši aizsargājamo sugu sarakstu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "Pelēkais ronis guļ uz oļu pludmales Ilbonavantīras un Persē klints nacionālajā parkā Kvebekā, Kanādā.",
+        "credit": "Foto: Nanosanchez, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

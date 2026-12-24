@@ -872,6 +872,33 @@
         "licenseLabel": "Public domain",
         "filePageLabel": "File page"
       }
+    },
+    "pinta-giant-tortoise": {
+      "commonName": "Pinta giant tortoise",
+      "nameSource": "https://www.iucnredlist.org/species/9017/217759270",
+      "hook": "A saddlebacked giant tortoise of Pinta Island in the Galápagos, whose last known individual, Lonesome George, died in 2012.",
+      "imageAlt": "A close view of Lonesome George, the last Pinta giant tortoise, with a raised saddle-shaped shell, a long wrinkled neck and a broad scaled front leg, on rocky ground",
+      "what": "The Pinta giant tortoise (Chelonoidis abingdonii) was a giant tortoise with a black shell shaped like a saddle, up to 98 cm long, very narrow and slightly turned up at the front. This shape and its long neck allowed it to browse on higher vegetation, especially low-hanging cactus pads. The International Union for Conservation of Nature lists the species as Extinct.",
+      "range": "The species lived only on Pinta, formerly called Abingdon Island, in the Galápagos Islands of Ecuador. Pinta has an area of 59.4 square kilometres. Before people arrived, the population is estimated to have been about 2,500 adults. The habitat was largely dry brushland and grassland at lower elevations, with limited moister forest higher up, and prickly pear cactus trees were an important food.",
+      "story": "The last known individual, Lonesome George, was found on Pinta in 1972 and lived in captivity from then on. He died on 24 June 2012 without leaving offspring. Extensive surveys have not found other tortoises of this species on Pinta. Tortoises with some Pinta giant tortoise ancestry have been found on northern Isabela Island, but no pure individuals are known.",
+      "when": "Assessed on 11 August 2015 and published in 2022 as Extinct on the Global Red List of the International Union for Conservation of Nature. In 1996 the species was listed as Extinct in the Wild.",
+      "humanRole": "In the 19th century whalers and other sailors took large numbers of these tortoises as food for their ships, which severely reduced the population. By the 20th century few remained, and some were still taken by local fishermen. Feral goats, introduced to Pinta in 1959, destroyed much of the tortoise habitat. The vegetation has been recovering since the goats were removed.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Chelonoidis abingdonii, The IUCN Red List of Threatened Species (2022)",
+          "url": "https://www.iucnredlist.org/species/9017/217759270"
+        },
+        {
+          "label": "Naturalis Biodiversity Center, Turtles of the World: Geochelone abingdoni",
+          "url": "https://turtles.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=8165"
+        }
+      ],
+      "image": {
+        "caption": "Lonesome George, the last Pinta giant tortoise, on Santa Cruz Island, Galápagos, in 2010.",
+        "credit": "Photo: Rein Ketelaars, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 2.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

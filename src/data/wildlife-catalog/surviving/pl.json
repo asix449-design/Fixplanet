@@ -589,6 +589,45 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "grey-seal": {
+      "commonName": "Foka szara",
+      "nameSource": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183",
+      "hook": "Duża foka północnego Atlantyku i Morza Bałtyckiego, której liczebność mocno się odbudowała po tym, jak polowania i zanieczyszczenie doprowadziły niektóre populacje do bardzo niskiego poziomu.",
+      "imageAlt": "Foka szara o długim pysku, ciemnoszarej cętkowanej sierści i małych płetwach leżąca na żwirowej plaży, z załamującymi się falami w tle",
+      "what": "Foka szara (Halichoerus grypus) to duża foka właściwa, a samce są większe od samic. Dorosłe osobniki mają od 1,8 do 2,2 m długości i ważą od 150 do 220 kg. Żywi się rybami, w tym gatunkami poławianymi przez człowieka, a czasem wyjada ryby z sieci i uszkadza sieci oraz pułapki. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek najmniejszej troski.",
+      "range": "Foki szare żyją w chłodnych wodach umiarkowanych i subarktycznych północnego Atlantyku nad szelfem kontynentalnym. Wyróżnia się trzy populacje: w północno-zachodnim Atlantyku, od Zatoki Maine po południowy Labrador, w północno-wschodnim Atlantyku, wokół Wielkiej Brytanii i Irlandii, Islandii, Wysp Owczych i wybrzeży kontynentalnej Europy, oraz w Morzu Bałtyckim.",
+      "story": "Obecnie foka szara występuje w tym samym zasięgu co pod koniec 19 wieku. Obszary, z których na pewien czas zniknęła, zostały ponownie zasiedlone na przestrzeni od 40 do 50 lat, a liczebność w ostatnich dziesięcioleciach wzrosła we wszystkich regionach. Populacja bałtycka liczyła niegdyś od 80 000 do 100 000 osobników, ale do lat 1940. spadła do około 20 000 z powodu nadmiernych polowań, a następnie do poziomu od 1 500 do 2 000 osobników z powodu wysokiego poziomu zanieczyszczenia polichlorowanymi bifenylami. Po dziesięcioleciach bardzo niskiej liczebności w ciągu ostatnich 20 lat szybko wzrosła i liczy obecnie około 50 000 osobników.",
+      "when": "Oceniona 21 lipca 2025 roku i opublikowana w 2026 roku jako gatunek najmniejszej troski na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, z tendencją wzrostową liczebności. Całkowita liczba fok szarych na świecie przekracza 600 000 osobników.",
+      "humanRole": "W przeszłości nadmierne polowania znacznie zmniejszyły liczebność fok szarych, zwłaszcza w Morzu Bałtyckim, gdzie zanieczyszczenie polichlorowanymi bifenylami doprowadziło do dalszego załamania populacji. W wielu krajach stosowano i nadal stosuje się odstrzał, nagrody za zabite foki i dozwolone odłowy, aby chronić rybołówstwo, ponieważ foki szare zjadają ryby poławiane przez człowieka i uszkadzają sieci oraz pułapki. W północno-zachodnim Atlantyku wzrost populacji znacznie zwolnił, co sugeruje, że czynnikiem ograniczającym staje się pokarm.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Halichoerus grypus, Czerwona lista gatunków zagrożonych (2026)",
+          "url": "https://www.iucnredlist.org/species/9660/288662014"
+        },
+        {
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: foka szara",
+          "url": "https://animaldiversity.org/accounts/Halichoerus_grypus/"
+        },
+        {
+          "label": "Ministerstwo Zasobów Naturalnych i Środowiska Rosji, rozporządzenie nr 162 z 24 marca 2020 r.: wykaz gatunków zwierząt wpisanych do Czerwonej księgi Federacji Rosyjskiej (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Dziennik Ustaw 2016 poz. 2183: Rozporządzenie Ministra Środowiska z dnia 16 grudnia 2016 r. w sprawie ochrony gatunkowej zwierząt",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183"
+        },
+        {
+          "label": "Rozporządzenie Gabinetu Ministrów Łotwy nr 396: wykaz gatunków szczególnie chronionych i gatunków szczególnie chronionych o ograniczonym wykorzystaniu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "Foka szara leżąca na żwirowej plaży w Parku Narodowym Île-Bonaventure-et-du-Rocher-Percé w Quebecu w Kanadzie.",
+        "credit": "Zdjęcie: Nanosanchez, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

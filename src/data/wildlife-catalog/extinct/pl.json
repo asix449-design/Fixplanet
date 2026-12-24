@@ -880,6 +880,32 @@
         "licenseLabel": "Domena publiczna",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "pinta-giant-tortoise": {
+      "commonName": "Chelonoidis abingdonii",
+      "hook": "Wielki żółw o siodłowatej skorupie z wyspy Pinta na Galapagos, którego ostatni znany osobnik, Samotny George, zmarł w 2012 roku.",
+      "imageAlt": "Zbliżenie Samotnego George’a, ostatniego wielkiego żółwia z wyspy Pinta, z uniesioną siodłowatą skorupą, długą pomarszczoną szyją i szeroką pokrytą łuskami przednią nogą na skalistym podłożu",
+      "what": "Chelonoidis abingdonii był wielkim żółwiem z czarną skorupą w kształcie siodła, o długości do 98 cm, bardzo wąską i lekko wygiętą ku górze z przodu. Taki kształt i długa szyja pozwalały mu zgryzać wyżej rosnącą roślinność, zwłaszcza nisko zwisające części kaktusów. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek wymarły.",
+      "range": "Gatunek żył tylko na wyspie Pinta, dawniej zwanej wyspą Abingdon, na Galapagos w Ekwadorze. Powierzchnia Pinty wynosi 59,4 kilometra kwadratowego. Szacuje się, że przed przybyciem ludzi populacja liczyła około 2500 dorosłych osobników. Siedliska stanowiły głównie suche zarośla i murawy na niższych wysokościach, z ograniczonymi obszarami bardziej wilgotnego lasu wyżej, a drzewiaste kaktusy opuncji były ważnym pokarmem.",
+      "story": "Ostatni znany osobnik, Samotny George, został znaleziony na Pincie w 1972 roku i od tego czasu żył w niewoli. Zmarł 24 czerwca 2012 roku, nie pozostawiając potomstwa. Szeroko zakrojone badania nie wykazały innych żółwi tego gatunku na Pincie. Na północy wyspy Isabela znaleziono żółwie, które mają część pochodzenia od wielkiego żółwia z Pinty, ale nie są znane osobniki czystej krwi.",
+      "when": "Oceniony 11 sierpnia 2015 roku i opublikowany w 2022 roku jako gatunek wymarły na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody. W 1996 roku gatunek był uznawany za gatunek wymarły na wolności.",
+      "humanRole": "W 19 wieku wielorybnicy i inni żeglarze zabierali wiele tych żółwi jako prowiant na swoje statki, co poważnie zmniejszyło populację. Do 20 wieku pozostało ich niewiele, a część żółwi nadal była pozyskiwana przez miejscowych rybaków. Zdziczałe kozy, wprowadzone na Pintę w 1959 roku, zniszczyły znaczną część siedlisk żółwi. Po usunięciu kóz roślinność zaczęła się odradzać.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Chelonoidis abingdonii, Czerwona lista gatunków zagrożonych (2022)",
+          "url": "https://www.iucnredlist.org/species/9017/217759270"
+        },
+        {
+          "label": "Centrum Bioróżnorodności Naturalis, Żółwie świata: Geochelone abingdoni (Turtles of the World)",
+          "url": "https://turtles.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=8165"
+        }
+      ],
+      "image": {
+        "caption": "Samotny George, ostatni wielki żółw z wyspy Pinta, na wyspie Santa Cruz na Galapagos w 2010 roku.",
+        "credit": "Zdjęcie: Rein Ketelaars, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 2.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

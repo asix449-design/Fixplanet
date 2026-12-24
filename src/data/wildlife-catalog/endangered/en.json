@@ -1355,6 +1355,45 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 3.0",
         "filePageLabel": "File page"
       }
+    },
+    "emperor-penguin": {
+      "commonName": "Emperor penguin",
+      "nameSource": "https://www.iucnredlist.org/species/22697752/197622453",
+      "hook": "The largest penguin, which breeds on Antarctic sea ice in the dark winter and is threatened by the loss of that ice as the climate warms.",
+      "imageAlt": "An adult emperor penguin with a black back, white belly and yellow patches on the neck, bending over three fluffy grey chicks with white face masks on snow",
+      "what": "The emperor penguin (Aptenodytes forsteri) is the largest penguin. Adults are 101 to 132 cm tall, have a flipper span of 76 to 89 cm and weigh 25 to 45 kg. It has a black back, head and throat, a white underside and yellow-orange patches on the sides of the head and neck. It feeds mainly on fish, krill and squid. The International Union for Conservation of Nature lists the species as Endangered.",
+      "range": "The emperor penguin lives around the coast of Antarctica, where there are more than 60 breeding sites. The largest colonies, with more than 15,000 breeding pairs, are in the Ross Sea and the Weddell Sea. It breeds almost only on coastal sea ice that is attached to the shore, and it feeds and moults in drifting pack ice with cracks and open water.",
+      "story": "Emperor penguins breed during the Antarctic winter. Adults arrive at their colonies in late March or April and lay their eggs from May to June. The chicks hatch after about 65 days and leave the colony from December to January. Satellite images of 54 colonies showed about 256,500 breeding pairs, and an index of the spring population at 50 sites fell by 9.6% from 2009 to 2018.",
+      "when": "Assessed on 26 February 2026 and published in 2026 as Endangered on the Global Red List of the International Union for Conservation of Nature, with a decreasing population trend. From 2012 to 2020 the species was listed as Near Threatened. The population is estimated at 190,000 to 280,000 mature individuals.",
+      "humanRole": "The main threat is the loss of sea ice used for breeding, feeding and moulting because of climate change, as the extent, area, concentration, thickness and duration of sea ice decrease. Models estimate a 45% probability that the global population will decline by more than 50% by 2073. Only a significant reduction in greenhouse gas emissions will reduce these threats.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Aptenodytes forsteri, The IUCN Red List of Threatened Species (2026)",
+          "url": "https://www.iucnredlist.org/species/22697752/197622453"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Aptenodytes forsteri (emperor penguin)",
+          "url": "https://animaldiversity.org/accounts/Aptenodytes_forsteri/"
+        },
+        {
+          "label": "State Darwin Museum, Moscow: The emperor penguin (Императорский пингвин)",
+          "url": "https://www.darwinmuseum.ru/subprojects/exposition?hall=3&id=100305&showcase=4&zone=1"
+        },
+        {
+          "label": "Mielczarek, P. and Cichocki, W., Polish naming of the birds of the world (Polskie nazewnictwo ptaków świata) (PDF)",
+          "url": "https://mto-kr.pl/dmdocuments/polskienazewnictwoptakowswiata.pdf"
+        },
+        {
+          "label": "University of Latvia, Tēzaurs: imperatorpingvīns",
+          "url": "https://tezaurs.lv/imperatorpingv%C4%ABns"
+        }
+      ],
+      "image": {
+        "caption": "An adult emperor penguin with three chicks on the snow in Antarctica.",
+        "credit": "Photo: Dafna Ben nun, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

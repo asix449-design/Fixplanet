@@ -2062,6 +2062,140 @@
         "added": "2026-12-24",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "grey-seal",
+      "scientificName": "Halichoerus grypus",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "surviving",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Carnivora",
+        "family": "Phocidae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-24",
+        "assessmentUrl": "https://www.iucnredlist.org/species/9660/288662014",
+        "iucnTaxonId": "9660"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "marine",
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "EU",
+            "NA"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 2.0,
+          "unit": "m",
+          "mean": 2.0,
+          "range": [
+            1.8,
+            2.2
+          ],
+          "confidence": "range_midpoint",
+          "basis": "body length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-seal-len",
+              "url": "https://animaldiversity.org/accounts/Halichoerus_grypus/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Halichoerus grypus (grey seal)",
+              "use": "counted",
+              "unit": "m",
+              "range": [
+                1.8,
+                2.2
+              ],
+              "quote": "Range length 1.8 to 2.2 m"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        },
+        "mass": {
+          "value": 185,
+          "unit": "kg",
+          "mean": 185,
+          "range": [
+            150,
+            220
+          ],
+          "confidence": "range_midpoint",
+          "basis": "adult body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-seal-mass",
+              "url": "https://animaldiversity.org/accounts/Halichoerus_grypus/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Halichoerus grypus (grey seal)",
+              "use": "counted",
+              "unit": "kg",
+              "range": [
+                150,
+                220
+              ],
+              "quote": "Range mass 150 to 220 kg"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        }
+      },
+      "image": {
+        "file": "grey-seal.webp",
+        "kind": "photo",
+        "credit": "Nanosanchez / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Halichoerus_grypus_Bonaventure2.jpg",
+        "width": 700,
+        "height": 467,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Halichoerus grypus, The IUCN Red List of Threatened Species (2026)",
+          "url": "https://www.iucnredlist.org/species/9660/288662014"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Halichoerus grypus (grey seal)",
+          "url": "https://animaldiversity.org/accounts/Halichoerus_grypus/"
+        },
+        {
+          "label": "Ministry of Natural Resources and Environment of Russia, Order No. 162 of 24 March 2020: List of wildlife species listed in the Red Data Book of the Russian Federation (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Polish Journal of Laws 2016, item 2183: Regulation of the Minister of the Environment of 16 December 2016 on the protection of animal species",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-overnight-batch3-2026-12-24",
+        "added": "2026-12-24",
+        "suppliedBy": []
+      }
     }
   ]
 }

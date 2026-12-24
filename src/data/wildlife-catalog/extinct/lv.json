@@ -883,6 +883,32 @@
         "licenseLabel": "publiskais domēns",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "pinta-giant-tortoise": {
+      "commonName": "Chelonoidis abingdonii",
+      "hook": "Milzu bruņrupucis ar seglveida bruņām no Pintas salas Galapagu salās, kura pēdējais zināmais īpatnis, Vientuļais Džordžs, nomira 2012. gadā.",
+      "imageAlt": "Tuvplāns Vientuļajam Džordžam, pēdējam Pintas salas milzu bruņrupucim, ar paceltām seglveida bruņām, garu krunkainu kaklu un platu zvīņainu priekškāju uz akmeņainas zemes",
+      "what": "Chelonoidis abingdonii bija milzu bruņrupucis ar melnām seglu formā veidotām bruņām, kuru garums bija līdz 98 cm, ļoti šaurām un priekšpusē nedaudz uz augšu izliektām. Šāda forma un garais kakls ļāva tam apgrauzt augstāk augošu veģetāciju, īpaši zemu nokarājušās kaktusu daļas. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā izmirušu.",
+      "range": "Suga dzīvoja tikai Pintas salā, ko agrāk sauca par Abingdonas salu, Galapagu salās Ekvadorā. Pintas platība ir 59,4 kvadrātkilometri. Tiek lēsts, ka pirms cilvēku ierašanās populācijā bija aptuveni 2500 pieaugušu īpatņu. Dzīvotnes pārsvarā bija sausi krūmāji un zālāji zemākās vietās, ar nelieliem mitrāka meža apgabaliem augstāk, un kokveida opunciju kaktusi bija svarīga barība.",
+      "story": "Pēdējais zināmais īpatnis, Vientuļais Džordžs, tika atrasts Pintā 1972. gadā un kopš tā laika dzīvoja nebrīvē. Viņš nomira 2012. gada 24. jūnijā, neatstājot pēcnācējus. Plašās pārbaudēs citi šīs sugas bruņrupuči Pintā nav atrasti. Isabela salas ziemeļos ir atrasti bruņrupuči, kuriem ir daļa Pintas milzu bruņrupuča izcelsmes, bet tīršķirnes īpatņi nav zināmi.",
+      "when": "Novērtēts 2015. gada 11. augustā un publicēts 2022. gadā kā izmirusi suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā. 1996. gadā suga tika vērtēta kā savvaļā izmirusi.",
+      "humanRole": "19. gadsimtā vaļu mednieki un citi jūrnieki ņēma daudz šo bruņrupuču kā pārtiku saviem kuģiem, kas stipri samazināja populāciju. Līdz 20. gadsimtam to bija palicis maz, un daļu bruņrupuču joprojām ieguva vietējie zvejnieki. Savvaļā nonākušas kazas, kas 1959. gadā tika ievestas Pintā, iznīcināja ievērojamu daļu bruņrupuču dzīvotņu. Pēc kazu aizvākšanas veģetācija ir sākusi atjaunoties.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Chelonoidis abingdonii, Apdraudēto sugu Sarkanais saraksts (2022)",
+          "url": "https://www.iucnredlist.org/species/9017/217759270"
+        },
+        {
+          "label": "Naturalis Bioloģiskās daudzveidības centrs, Pasaules bruņrupuči: Geochelone abingdoni (Turtles of the World)",
+          "url": "https://turtles.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=8165"
+        }
+      ],
+      "image": {
+        "caption": "Vientuļais Džordžs, pēdējais Pintas salas milzu bruņrupucis, Santakrusas salā Galapagu salās 2010. gadā.",
+        "credit": "Foto: Rein Ketelaars, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 2.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

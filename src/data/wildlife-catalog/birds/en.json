@@ -347,6 +347,45 @@
         "licenseLabel": "Creative Commons Attribution 4.0",
         "filePageLabel": "File page"
       }
+    },
+    "black-stork": {
+      "commonName": "Black stork",
+      "nameSource": "https://www.iucnredlist.org/species/22697669/281840802",
+      "hook": "A large stork with glossy black plumage and a red bill that nests alone in old forests and feeds mainly on fish.",
+      "imageAlt": "A black stork with glossy black plumage, a white belly, a long red bill and red legs, standing in shallow water among tall green reeds",
+      "what": "The black stork (Ciconia nigra) is a large bird with a sturdy build. It is 95 to 100 cm tall, has a wingspan of 144 to 155 cm and weighs about 3 kg. Its body is black with a green and purple gloss, while the breast and belly are white, and its bill and legs are scarlet red. It feeds mainly on fish, but also takes amphibians, insects, snails, crabs and small reptiles, mammals and birds. The International Union for Conservation of Nature lists the species as Least Concern.",
+      "range": "The black stork breeds across much of Europe, including Latvia, Lithuania, Poland and Belarus, and eastwards through Russia to East Asia, and it also breeds in southern Africa. European breeders are mostly migratory. It lives in old, undisturbed, open forests from sea level up to 2,000 to 2,500 m and forages in shallow streams, pools, marshes, damp meadows and flood plains.",
+      "story": "The black stork nests alone, and neighbouring pairs are usually at least 1 km apart. Its large nest of sticks sits 4 to 25 m above the ground in large forest trees, or on cliffs in southern Africa and Spain, and nests are often reused in successive years. Most populations are fully migratory and travel along well defined routes, while some breeding birds, for example in Spain, stay all year.",
+      "when": "Assessed on 5 June 2025 and published in 2025 as Least Concern on the Global Red List of the International Union for Conservation of Nature, with an unknown population trend. The global population is estimated at 32,110 to 63,100 individuals, which equals 21,400 to 42,100 mature individuals.",
+      "humanRole": "The main threat to the species is habitat degradation. Breeding habitat is being lost in Russia and Eastern Europe through deforestation, especially the loss of large old nesting trees, as well as through dams and the drainage of lakes. Wintering wetlands in Africa are threatened by conversion, agricultural intensification and pollution, and birds are also killed by collisions with power lines and by hunting, especially during migration.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Ciconia nigra, The IUCN Red List of Threatened Species (2025)",
+          "url": "https://www.iucnredlist.org/species/22697669/281840802"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Ciconia nigra (black stork)",
+          "url": "https://animaldiversity.org/accounts/Ciconia_nigra/"
+        },
+        {
+          "label": "Ministry of Natural Resources and Environment of Russia, Order No. 162 of 24 March 2020: List of wildlife species listed in the Red Data Book of the Russian Federation (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Polish Avifaunistic Commission, List of birds recorded in Poland (Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce)",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "A black stork standing in shallow water among reeds at Skala Kallonis, Lesvos, Greece.",
+        "credit": "Photo: Frank Vassen, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution 2.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

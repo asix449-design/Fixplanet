@@ -835,6 +835,163 @@
         "added": "2026-12-24",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "black-stork",
+      "scientificName": "Ciconia nigra",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "birds",
+      "tags": [],
+      "group": "bird",
+      "taxon": {
+        "class": "Aves",
+        "order": "Ciconiiformes",
+        "family": "Ciconiidae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-24",
+        "assessmentUrl": "https://www.iucnredlist.org/species/22697669/281840802",
+        "iucnTaxonId": "22697669"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial",
+          "freshwater"
+        ],
+        "current": {
+          "continents": [
+            "EU",
+            "AS",
+            "AF"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.975,
+          "unit": "m",
+          "mean": 0.975,
+          "range": [
+            0.95,
+            1.0
+          ],
+          "confidence": "range_midpoint",
+          "basis": "standing height",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-bstork-len",
+              "url": "https://animaldiversity.org/accounts/Ciconia_nigra/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Ciconia nigra (black stork)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                95,
+                100
+              ],
+              "quote": "Range length 95 to 100 cm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        },
+        "wingspan": {
+          "value": 1.495,
+          "unit": "m",
+          "mean": 1.495,
+          "range": [
+            1.44,
+            1.55
+          ],
+          "confidence": "range_midpoint",
+          "basis": "wingspan",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-bstork-ws",
+              "url": "https://animaldiversity.org/accounts/Ciconia_nigra/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Ciconia nigra (black stork)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                144,
+                155
+              ],
+              "quote": "Range wingspan 144 to 155 cm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        },
+        "mass": {
+          "value": 3.0,
+          "unit": "kg",
+          "mean": 3.0,
+          "confidence": "single_source",
+          "basis": "average adult body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-bstork-mass",
+              "url": "https://animaldiversity.org/accounts/Ciconia_nigra/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Ciconia nigra (black stork)",
+              "use": "counted",
+              "unit": "g",
+              "value": 3000,
+              "quote": "Average mass 3000 g"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        }
+      },
+      "image": {
+        "file": "black-stork.webp",
+        "kind": "photo",
+        "credit": "Frank Vassen / Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Stork_(Ciconia_nigra),_Skala_Kallonis,_Lesvos,_Greece,_11.04.2015_(17172165223).jpg",
+        "width": 700,
+        "height": 480,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Ciconia nigra, The IUCN Red List of Threatened Species (2025)",
+          "url": "https://www.iucnredlist.org/species/22697669/281840802"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Ciconia nigra (black stork)",
+          "url": "https://animaldiversity.org/accounts/Ciconia_nigra/"
+        },
+        {
+          "label": "Ministry of Natural Resources and Environment of Russia, Order No. 162 of 24 March 2020: List of wildlife species listed in the Red Data Book of the Russian Federation (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Polish Avifaunistic Commission, List of birds recorded in Poland (Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce)",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-overnight-batch3-2026-12-24",
+        "added": "2026-12-24",
+        "suppliedBy": []
+      }
     }
   ]
 }

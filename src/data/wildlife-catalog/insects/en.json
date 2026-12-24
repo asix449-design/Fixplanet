@@ -570,6 +570,45 @@
         "licenseLabel": "Creative Commons Attribution 4.0",
         "filePageLabel": "File page"
       }
+    },
+    "willowherb-hawkmoth": {
+      "commonName": "Willowherb hawkmoth",
+      "nameSource": "https://www.iucnredlist.org/species/18366/259945567",
+      "hook": "A small hawkmoth with jagged grey-green wings that visits flowers at dusk and whose caterpillars feed on willowherbs and evening primroses.",
+      "imageAlt": "A willowherb hawkmoth resting head up on dry vegetation, seen from above, with jagged grey-green forewings marked by dark bands and a grey banded body",
+      "what": "The willowherb hawkmoth (Proserpinus proserpina) is a small hawkmoth with a wingspan of up to 45 mm. Its forewings are grey-green with dark markings, and the upper side of its hindwings is yellow-orange with a broad black border. The edges of the forewings and the inner part of the hindwings are conspicuously jagged. The caterpillars vary greatly in colour, from light green through beige-brown to black-brown, and instead of the tail horn of related species they have a yellow and black ringed spot. The International Union for Conservation of Nature lists the species as Least Concern in Europe.",
+      "range": "The species occurs from North Africa across Europe, the Balkans, the Black Sea coast, the Caucasus and Anatolia to Central Asia. In Europe it lives in many countries, including Poland, Lithuania, Belarus and Ukraine. It is found wherever its caterpillar food plants grow, such as tall herb stands along streams and ditches, damp fallows and clearings, as well as gravel pits, quarries, road and railway embankments, gardens and industrial wasteland.",
+      "story": "The adults fly in one generation between May and July and visit nectar-rich flowers at dusk. The caterpillars feed on plants of the evening primrose family, such as willowherbs and evening primroses, and also on purple loosestrife. The moth spends the winter as a pupa in the ground. It is very mobile and often appears in places where it was not found before.",
+      "when": "Assessed on 2 May 2024 and published in 2026 as Least Concern in the European Red List of the International Union for Conservation of Nature, with a stable population trend. The species is strictly protected in the European Union.",
+      "humanRole": "There are no known widespread or significant threats to the species. Possible long-term risks include the drying out of damp sites through climate change, habitat loss through building and agricultural intensification, the use of herbicides and pesticides, and the mowing or clearing of ditches and banks while eggs and caterpillars are developing.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Proserpinus proserpina, The IUCN Red List of Threatened Species (Europe assessment, 2026)",
+          "url": "https://www.iucnredlist.org/species/18366/259945567"
+        },
+        {
+          "label": "Hessian Agency for Nature Conservation, Environment and Geology, species fact sheet: willowherb hawkmoth (Artensteckbrief Nachtkerzenschwärmer, Proserpinus proserpina), 2023 (PDF)",
+          "url": "https://www.hlnug.de/fileadmin/dokumente/naturschutz/artenschutz/steckbriefe/Schmetterlinge/Steckbriefe/Artensteckbrief_2023_Nachtkerzenschwaermer_Proserpinus_proserpina.pdf"
+        },
+        {
+          "label": "Board of the Eurasian Economic Commission, Decision No. 134 of 16 August 2012, section 2.7: wild fauna and flora species covered by CITES, with Russian names",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Polish Journal of Laws 2016, item 2183: Regulation of the Minister of the Environment of 16 December 2016 on the protection of animal species",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "A willowherb hawkmoth resting on vegetation near Livorno, Tuscany, Italy.",
+        "credit": "Photo: Lucarelli, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 3.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

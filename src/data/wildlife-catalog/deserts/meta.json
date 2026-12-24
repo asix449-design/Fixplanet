@@ -1676,6 +1676,141 @@
         "added": "2026-12-24",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "goitered-gazelle",
+      "scientificName": "Gazella subgutturosa",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "deserts",
+      "tags": [],
+      "group": "mammal",
+      "primaryShelfOverride": {
+        "reason": "IUCN lists the goitered gazelle as Vulnerable; placed on Deserts and drylands because Under threat takes only CR and EN and the species is a gazelle of the semi-deserts and deserts of Central Asia and the Middle East"
+      },
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Artiodactyla",
+        "family": "Bovidae"
+      },
+      "iucn": {
+        "category": "VU",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-24",
+        "assessmentUrl": "https://www.iucnredlist.org/species/8976/50187422",
+        "iucnTaxonId": "8976"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 1.1,
+          "unit": "m",
+          "mean": 1.1,
+          "range": [
+            0.94,
+            1.26
+          ],
+          "confidence": "range_midpoint",
+          "basis": "head-body length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-gaz-len",
+              "url": "https://animaldiversity.org/accounts/Gazella_subgutturosa/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Gazella subgutturosa (goitered gazelle)",
+              "use": "counted",
+              "unit": "mm",
+              "range": [
+                940,
+                1260
+              ],
+              "quote": "Range length 940 to 1260 mm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        },
+        "mass": {
+          "value": 30.25,
+          "unit": "kg",
+          "mean": 30.25,
+          "range": [
+            17.5,
+            43
+          ],
+          "confidence": "range_midpoint",
+          "basis": "adult body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-gaz-mass",
+              "url": "https://animaldiversity.org/accounts/Gazella_subgutturosa/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Gazella subgutturosa (goitered gazelle)",
+              "use": "counted",
+              "unit": "kg",
+              "range": [
+                17.5,
+                43
+              ],
+              "quote": "Range mass 17.5 to 43 kg"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        }
+      },
+      "image": {
+        "file": "goitered-gazelle.webp",
+        "kind": "photo",
+        "credit": "Elşad İbrahimov / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_goitered_gazelle,_Shirvan_National_Park,_Azerbaijan.jpg",
+        "width": 1200,
+        "height": 902,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Gazella subgutturosa, The IUCN Red List of Threatened Species (2017)",
+          "url": "https://www.iucnredlist.org/species/8976/50187422"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Gazella subgutturosa (goitered gazelle)",
+          "url": "https://animaldiversity.org/accounts/Gazella_subgutturosa/"
+        },
+        {
+          "label": "Red Data Book of the Republic of Kazakhstan, 5th edition: Goitered gazelle (Джейран)",
+          "url": "https://kazredbook.kz/ru/species/gazella-subgutturosa/"
+        },
+        {
+          "label": "GBIF: Gazella subgutturosa, vernacular names from the Catalogue of Life",
+          "url": "https://www.gbif.org/species/5220146"
+        },
+        {
+          "label": "University of Latvia, Tēzaurs: džeirāns",
+          "url": "https://tezaurs.lv/d%C5%BEeir%C4%81ns"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-overnight-batch3-2026-12-24",
+        "added": "2026-12-24",
+        "suppliedBy": []
+      }
     }
   ]
 }

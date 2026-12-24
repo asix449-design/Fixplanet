@@ -3650,6 +3650,98 @@
         "added": "2026-12-24",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "pinta-giant-tortoise",
+      "scientificName": "Chelonoidis abingdonii",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "extinct",
+      "tags": [],
+      "group": "reptile",
+      "taxon": {
+        "class": "Reptilia",
+        "order": "Testudines",
+        "family": "Testudinidae"
+      },
+      "iucn": {
+        "category": "EX",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-24",
+        "assessmentUrl": "https://www.iucnredlist.org/species/9017/217759270",
+        "iucnTaxonId": "9017"
+      },
+      "flags": {},
+      "extinction": {
+        "year": 2012,
+        "approx": false,
+        "sourceIds": []
+      },
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {},
+        "former": {
+          "continents": [
+            "SA"
+          ],
+          "countries": [
+            "EC"
+          ]
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.98,
+          "unit": "m",
+          "mean": 0.98,
+          "confidence": "single_source",
+          "basis": "carapace length, upper value (up to 98 cm)",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "naturalis-pinta-len",
+              "url": "https://turtles.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=8165",
+              "title": "Naturalis Biodiversity Center, Turtles of the World: Geochelone abingdoni",
+              "use": "counted",
+              "unit": "cm",
+              "value": 98,
+              "quote": "The black carapace (to 98 cm) is shaped like a saddle"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        }
+      },
+      "image": {
+        "file": "pinta-giant-tortoise.webp",
+        "kind": "photo",
+        "credit": "Rein Ketelaars / Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lonesome_George,_2010_(5118522305).jpg",
+        "width": 1000,
+        "height": 666,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Chelonoidis abingdonii, The IUCN Red List of Threatened Species (2022)",
+          "url": "https://www.iucnredlist.org/species/9017/217759270"
+        },
+        {
+          "label": "Naturalis Biodiversity Center, Turtles of the World: Geochelone abingdoni",
+          "url": "https://turtles.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=8165"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-overnight-batch3-2026-12-24",
+        "added": "2026-12-24",
+        "suppliedBy": []
+      }
     }
   ]
 }

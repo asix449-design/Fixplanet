@@ -1366,6 +1366,45 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 3.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "emperor-penguin": {
+      "commonName": "Pingwin cesarski",
+      "nameSource": "https://mto-kr.pl/dmdocuments/polskienazewnictwoptakowswiata.pdf",
+      "hook": "Największy pingwin, który rozmnaża się na antarktycznym lodzie morskim w ciemną zimę i któremu zagraża zanikanie tego lodu wskutek ocieplenia klimatu.",
+      "imageAlt": "Dorosły pingwin cesarski z czarnym grzbietem, białym brzuchem i żółtymi plamami na szyi pochylony nad trzema puszystymi szarymi pisklętami z białymi maskami na twarzach na śniegu",
+      "what": "Pingwin cesarski (Aptenodytes forsteri) to największy pingwin. Dorosłe ptaki osiągają od 101 do 132 cm wysokości, mają rozpiętość płetw od 76 do 89 cm i ważą od 25 do 45 kg. Ma czarny grzbiet, głowę i gardło, biały spód ciała oraz żółtopomarańczowe plamy po bokach głowy i szyi. Żywi się głównie rybami, krylem i kałamarnicami. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek zagrożony.",
+      "range": "Pingwin cesarski żyje wzdłuż wybrzeży Antarktydy, gdzie znajduje się ponad 60 miejsc lęgowych. Największe kolonie, liczące ponad 15 000 par lęgowych, znajdują się na Morzu Rossa i Morzu Weddella. Rozmnaża się niemal wyłącznie na przybrzeżnym lodzie morskim przymocowanym do brzegu, a żeruje i pierzy się w dryfującym lodzie pakowym ze szczelinami i obszarami otwartej wody.",
+      "story": "Pingwiny cesarskie rozmnażają się podczas antarktycznej zimy. Dorosłe ptaki przybywają do kolonii pod koniec marca lub w kwietniu i składają jaja od maja do czerwca. Pisklęta wykluwają się po około 65 dniach i opuszczają kolonię od grudnia do stycznia. Zdjęcia satelitarne 54 kolonii wykazały około 256 500 par lęgowych, a wskaźnik wiosennej liczebności w 50 miejscach spadł o 9,6% od 2009 do 2018 roku.",
+      "when": "Oceniony 26 lutego 2026 roku i opublikowany w 2026 roku jako gatunek zagrożony na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, z tendencją spadkową liczebności. Od 2012 do 2020 roku gatunek był uznawany za gatunek bliski zagrożenia. Populację szacuje się na od 190 000 do 280 000 dorosłych osobników.",
+      "humanRole": "Głównym zagrożeniem jest utrata lodu morskiego wykorzystywanego do rozmnażania, żerowania i pierzenia się wskutek zmiany klimatu, ponieważ zmniejszają się zasięg, powierzchnia, zwartość, grubość i czas utrzymywania się lodu morskiego. Modele szacują na 45% prawdopodobieństwo, że światowa populacja zmniejszy się o ponad 50% do 2073 roku. Tylko znaczne ograniczenie emisji gazów cieplarnianych zmniejszy te zagrożenia.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Aptenodytes forsteri, Czerwona lista gatunków zagrożonych (2026)",
+          "url": "https://www.iucnredlist.org/species/22697752/197622453"
+        },
+        {
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: pingwin cesarski",
+          "url": "https://animaldiversity.org/accounts/Aptenodytes_forsteri/"
+        },
+        {
+          "label": "Państwowe Muzeum Darwina w Moskwie: pingwin cesarski",
+          "url": "https://www.darwinmuseum.ru/subprojects/exposition?hall=3&id=100305&showcase=4&zone=1"
+        },
+        {
+          "label": "Mielczarek P., Cichocki W., Polskie nazewnictwo ptaków świata (PDF)",
+          "url": "https://mto-kr.pl/dmdocuments/polskienazewnictwoptakowswiata.pdf"
+        },
+        {
+          "label": "Słownik Uniwersytetu Łotewskiego Tēzaurs: pingwin cesarski (imperatorpingvīns)",
+          "url": "https://tezaurs.lv/imperatorpingv%C4%ABns"
+        }
+      ],
+      "image": {
+        "caption": "Dorosły pingwin cesarski z trzema pisklętami na śniegu na Antarktydzie.",
+        "credit": "Zdjęcie: Dafna Ben nun, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

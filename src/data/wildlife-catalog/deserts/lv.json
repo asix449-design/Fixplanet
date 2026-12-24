@@ -566,6 +566,45 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "goitered-gazelle": {
+      "commonName": "Džeirāns",
+      "nameSource": "https://tezaurs.lv/d%C5%BEeir%C4%81ns",
+      "hook": "Slaida pustuksnešu un tuksnešu gazele Centrālāzijā un Tuvajos Austrumos, kuras angliskais nosaukums radies no sabiezinājuma tēviņu rīklē.",
+      "imageAlt": "Džeirāna mātīte ar smilškrāsas kažoku, baltu vēderu, lielām ausīm un tumšām acīm stāv sausā zālājā un skatās kameras virzienā",
+      "what": "Džeirāns (Gazella subgutturosa) ir vidēja lieluma, viegli veidots pārnadzis ar masīvāku ķermeni nekā vairumam citu Āzijas gazeļu. Tā ķermeņa garums ir no 94 līdz 126 cm, bet masa no 17,5 līdz 43 kg. Anglisko nosaukumu suga ieguvusi no kākslim līdzīga balsenes sabiezinājuma, kas tēviņiem ir lielāks. Tēviņi ir lielāki par mātītēm un tiem ir gari melni ragi, bet mātītes parasti ir bez ragiem. Kažoka krāsa dažādās vietās atšķiras, no baltas līdz brūnai ar pelēkiem, rudiem un dzelteniem toņiem, un īsā aste ir klāta ar tumši brūniem vai melniem matiem. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā jutīgu.",
+      "range": "Džeirāns dzīvo no Mongolijas un Ķīnas ziemeļrietumiem caur Centrālāziju, tostarp Kazahstānu, Turkmenistānu un Uzbekistānu, līdz Irānai, Afganistānai un Pakistānai, kā arī Dienvidkaukāzā, kur ievērojama populācija mīt Širvānas nacionālajā parkā Azerbaidžānā. Tā vēsturiskais izplatības apgabals ir stipri sarucis. Tas apdzīvo dažādas pustuksnešu un tuksnešu dzīvotnes un dodas priekškalnēs un kalnu ielejās, Mongolijā līdz 2700 m augstumam.",
+      "story": "Džeirāni veic sezonālas pārvietošanās, meklējot ganības un ūdeni, bet izplatības apgabala ziemeļu daļā ziemā izvairās no vietām ar dziļu sniegu. Dzīvnieki no Širvānas ir no jauna ieviesti četrās vietās Azerbaidžānā un vienā vietā Gruzijas dienvidaustrumos.",
+      "when": "Novērtēts 2016. gada 8. augustā un publicēts 2017. gadā kā jutīga suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar populācijas samazināšanās tendenci. Tiek lēsts, ka samazinājums 14 gadu laikā, aptuveni trijās paaudzēs, pārsniedza 30%. Populācija tiek lēsta no 42 000 līdz 49 000 pieaugušu īpatņu.",
+      "humanRole": "Galvenie draudi ir nelikumīgas medības, galvenokārt gaļas un mazākā mērā trofeju dēļ, un dzīvotņu zudums saimnieciskās attīstības, zemju pārveidošanas lauksaimniecībai un pieaugošā mājlopu skaita dēļ. Centrālāzijā sugu ietekmē arī bargas ziemas, un šķēršļi, piemēram, ceļi, dzelzceļi un žogi, kļūst par jaunu draudu. Lielākajā daļā valstu, kur tas dzīvo, džeirāns ir aizsargāts ar likumu, lai gan aizsardzība ne vienmēr tiek īstenota.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Gazella subgutturosa, Apdraudēto sugu Sarkanais saraksts (2017)",
+          "url": "https://www.iucnredlist.org/species/8976/50187422"
+        },
+        {
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: džeirāns",
+          "url": "https://animaldiversity.org/accounts/Gazella_subgutturosa/"
+        },
+        {
+          "label": "Kazahstānas Republikas Sarkanā grāmata, 5. izdevums: džeirāns",
+          "url": "https://kazredbook.kz/ru/species/gazella-subgutturosa/"
+        },
+        {
+          "label": "GBIF: Gazella subgutturosa, tautas nosaukumi no Catalogue of Life",
+          "url": "https://www.gbif.org/species/5220146"
+        },
+        {
+          "label": "Latvijas Universitātes Tēzaurs: džeirāns",
+          "url": "https://tezaurs.lv/d%C5%BEeir%C4%81ns"
+        }
+      ],
+      "image": {
+        "caption": "Džeirāna mātīte sausā zālājā Širvānas nacionālajā parkā Azerbaidžānā.",
+        "credit": "Foto: Elşad İbrahimov, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

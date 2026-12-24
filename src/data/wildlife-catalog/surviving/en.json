@@ -590,6 +590,45 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
         "filePageLabel": "File page"
       }
+    },
+    "grey-seal": {
+      "commonName": "Grey seal",
+      "nameSource": "https://www.iucnredlist.org/species/9660/288662014",
+      "hook": "A large seal of the North Atlantic and the Baltic Sea that has recovered strongly after hunting and pollution brought some populations to very low numbers.",
+      "imageAlt": "A grey seal with a long muzzle, dark grey mottled fur and small flippers, lying on a pebble beach with breaking waves behind",
+      "what": "The grey seal (Halichoerus grypus) is a large true seal, and males are larger than females. Adults are 1.8 to 2.2 m long and weigh 150 to 220 kg. It feeds on fish, including commercial species, and sometimes takes fish from nets and damages nets and traps. The International Union for Conservation of Nature lists the species as Least Concern.",
+      "range": "Grey seals live in cold temperate to sub-Arctic waters of the North Atlantic over the continental shelf. There are three populations: in the north west Atlantic, from the Gulf of Maine to southern Labrador, in the north east Atlantic, around the United Kingdom and Ireland, Iceland, the Faroe Islands and the European mainland coast, and in the Baltic Sea.",
+      "story": "The grey seal now lives across the same range as in the late 19th century. Areas where it had disappeared for a time have been recolonized over the past 40 to 50 years, and numbers have increased in all regions in recent decades. The Baltic population once numbered 80,000 to 100,000 but fell to about 20,000 in the 1940s through overhunting, and then to 1,500 to 2,000 because of high levels of PCB pollution. After decades of very low numbers, it has increased rapidly in the past 20 years and now numbers about 50,000.",
+      "when": "Assessed on 21 July 2025 and published in 2026 as Least Concern on the Global Red List of the International Union for Conservation of Nature, with an increasing population trend. The total number of grey seals worldwide is more than 600,000.",
+      "humanRole": "In the past, overhunting greatly reduced grey seal numbers, especially in the Baltic Sea, where PCB pollution caused a further collapse. In many countries culls, bounties and licensed kills have been used, and are still used, to protect fisheries, because grey seals eat commercial fish and damage nets and traps. In the north west Atlantic, population growth has slowed greatly, which suggests that food is becoming a limiting factor.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Halichoerus grypus, The IUCN Red List of Threatened Species (2026)",
+          "url": "https://www.iucnredlist.org/species/9660/288662014"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Halichoerus grypus (grey seal)",
+          "url": "https://animaldiversity.org/accounts/Halichoerus_grypus/"
+        },
+        {
+          "label": "Ministry of Natural Resources and Environment of Russia, Order No. 162 of 24 March 2020: List of wildlife species listed in the Red Data Book of the Russian Federation (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Polish Journal of Laws 2016, item 2183: Regulation of the Minister of the Environment of 16 December 2016 on the protection of animal species",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "A grey seal lying on a pebble beach in Île-Bonaventure-et-du-Rocher-Percé National Park, Quebec, Canada.",
+        "credit": "Photo: Nanosanchez, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

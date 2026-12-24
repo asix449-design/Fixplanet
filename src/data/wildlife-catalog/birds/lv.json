@@ -347,6 +347,45 @@
         "licenseLabel": "Creative Commons Atsauce 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "black-stork": {
+      "commonName": "Melnais stārķis",
+      "nameSource": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu",
+      "hook": "Liels stārķis ar spīdīgu melnu apspalvojumu un sarkanu knābi, kas ligzdo pa vienam vecos mežos un pārtiek galvenokārt no zivīm.",
+      "imageAlt": "Melnais stārķis ar spīdīgu melnu apspalvojumu, baltu vēderu, garu sarkanu knābi un sarkanām kājām stāv seklā ūdenī starp augstām zaļām niedrēm",
+      "what": "Melnais stārķis (Ciconia nigra) ir liels putns ar spēcīgu ķermeņa uzbūvi. Tā augstums ir no 95 līdz 100 cm, spārnu plētums no 144 līdz 155 cm, un tas sver aptuveni 3 kg. Tā ķermenis ir melns ar zaļu un purpursarkanu spīdumu, bet krūtis un vēders ir balti, savukārt knābis un kājas ir koši sarkani. Tas pārtiek galvenokārt no zivīm, bet ķer arī abiniekus, kukaiņus, gliemežus, krabjus un mazus rāpuļus, zīdītājus un putnus. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā neapdraudētu.",
+      "range": "Melnais stārķis ligzdo lielākajā daļā Eiropas, tostarp Latvijā, Lietuvā, Polijā un Baltkrievijā, un tālāk uz austrumiem caur Krieviju līdz Austrumāzijai, kā arī Āfrikas dienvidos. Eiropā ligzdojošie putni pārsvarā ir gājputni. Tas dzīvo vecos, neskartos, skrajos mežos no jūras līmeņa līdz kalnu apgabaliem no 2000 līdz 2500 m augstumā un barojas seklos strautos, ūdenstilpēs, purvos, mitrās pļavās un palienēs.",
+      "story": "Melnais stārķis ligzdo pa vienam, un kaimiņu pāri parasti atrodas vismaz 1 km attālumā cits no cita. Tā lielā ligzda no zariem atrodas no 4 līdz 25 m augstumā virs zemes lielos meža kokos, bet Āfrikas dienvidos un Spānijā uz klintīm, un ligzdas bieži tiek izmantotas atkārtoti vairākus gadus pēc kārtas. Lielākā daļa populāciju ir pilnībā migrējošas un lido pa noteiktiem ceļiem, bet daļa ligzdojošo putnu, piemēram, Spānijā, paliek uz vietas visu gadu.",
+      "when": "Novērtēts 2025. gada 5. jūnijā un publicēts 2025. gadā kā neapdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā ar nezināmu populācijas tendenci. Pasaules populācija tiek lēsta no 32 110 līdz 63 100 īpatņiem, kas atbilst no 21 400 līdz 42 100 pieaugušiem īpatņiem.",
+      "humanRole": "Galvenais drauds sugai ir dzīvotņu degradācija. Ligzdošanas dzīvotnes Krievijā un Austrumeiropā samazinās mežu izciršanas dēļ, īpaši lielo veco ligzdošanas koku iznīcināšanas dēļ, kā arī dambju būves un ezeru nosusināšanas dēļ. Ziemošanas mitrājus Āfrikā apdraud to pārveidošana, lauksaimniecības intensifikācija un piesārņojums, un putni iet bojā arī sadursmēs ar elektrolīnijām un medību dēļ, īpaši migrācijas laikā.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Ciconia nigra, Apdraudēto sugu Sarkanais saraksts (2025)",
+          "url": "https://www.iucnredlist.org/species/22697669/281840802"
+        },
+        {
+          "label": "Mičiganas Universitātes vietne Animal Diversity Web: melnais stārķis",
+          "url": "https://animaldiversity.org/accounts/Ciconia_nigra/"
+        },
+        {
+          "label": "Krievijas Dabas resursu un vides ministrijas 2020. gada 24. marta rīkojums Nr. 162: Krievijas Federācijas Sarkanajā grāmatā ierakstīto dzīvnieku sugu saraksts (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Polijas Faunistikas komisija: Polijā konstatēto putnu saraksts (Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce)",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Ministru kabineta noteikumi Nr. 396: Noteikumi par īpaši aizsargājamo sugu un ierobežoti izmantojamo īpaši aizsargājamo sugu sarakstu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "Melnais stārķis stāv seklā ūdenī starp niedrēm Skala Kalonisā Lesbas salā Grieķijā.",
+        "credit": "Foto: Frank Vassen, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce 2.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

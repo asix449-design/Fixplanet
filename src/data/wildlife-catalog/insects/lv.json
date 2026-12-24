@@ -569,6 +569,45 @@
         "licenseLabel": "Creative Commons Atsauce 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "willowherb-hawkmoth": {
+      "commonName": "Zobspārnu sfings",
+      "nameSource": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu",
+      "hook": "Neliels sfings ar robainiem pelēkzaļiem spārniem, kas krēslā apmeklē ziedus un kura kāpuri barojas ar kazrozēm un naktssvecēm.",
+      "imageAlt": "Zobspārnu sfings ar galvu uz augšu atpūšas uz sausas veģetācijas, skatā no augšas, ar robainiem pelēkzaļiem priekšspārniem ar tumšām joslām un pelēku joslainu ķermeni",
+      "what": "Zobspārnu sfings (Proserpinus proserpina) ir neliels sfings, kura spārnu plētums ir līdz 45 mm. Tā priekšspārni ir pelēkzaļi ar tumšu zīmējumu, bet pakaļspārnu virspuse ir dzeltenīgi oranža ar platu melnu malu. Priekšspārnu malas un pakaļspārnu iekšējā daļa ir izteikti robainas. Kāpuru krāsa ir ļoti mainīga, no gaiši zaļas caur bēšbrūnu līdz melnbrūnai, un radniecīgo sugu astes raga vietā tiem ir plankums ar dzeltenu un melnu apmali. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu Eiropā vērtē kā neapdraudētu.",
+      "range": "Suga ir sastopama no Ziemeļāfrikas caur Eiropu, Balkāniem, Melnās jūras piekrasti, Kaukāzu un Anatoliju līdz Centrālāzijai. Eiropā tā dzīvo daudzās valstīs, tostarp Polijā, Lietuvā, Baltkrievijā un Ukrainā. To var sastapt visur, kur aug kāpuru barības augi, piemēram, augsto lakstaugu audzēs gar strautiem un grāvjiem, mitrās atmatās un izcirtumos, kā arī grants un smilts karjeros, akmeņlauztuvēs, ceļu un dzelzceļu uzbērumos, dārzos un rūpnieciskās pamestās teritorijās.",
+      "story": "Pieaugušie tauriņi lido vienā paaudzē no maija līdz jūlijam un krēslā apmeklē nektāra bagātus ziedus. Kāpuri barojas ar naktssveču dzimtas augiem, piemēram, kazrozēm un naktssvecēm, kā arī ar vītolu vējmietiņu. Tauriņš pārziemo kā kūniņa augsnē. Suga ir ļoti kustīga un bieži parādās vietās, kur agrāk tā nav konstatēta.",
+      "when": "Novērtēts 2024. gada 2. maijā un publicēts 2026. gadā kā neapdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības Eiropas Sarkanajā sarakstā ar stabilu populācijas tendenci. Eiropas Savienībā suga ir stingri aizsargājama.",
+      "humanRole": "Plaši izplatīti vai būtiski draudi sugai nav zināmi. Iespējamie ilgtermiņa riski ir mitru vietu izžūšana klimata pārmaiņu dēļ, dzīvotņu zudums apbūves un lauksaimniecības intensifikācijas dēļ, herbicīdu un pesticīdu lietošana, kā arī grāvju un krastu pļaušana vai tīrīšana olu un kāpuru attīstības laikā.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Proserpinus proserpina, Apdraudēto sugu Sarkanais saraksts (Eiropas novērtējums, 2026)",
+          "url": "https://www.iucnredlist.org/species/18366/259945567"
+        },
+        {
+          "label": "Hesenes Dabas aizsardzības, vides un ģeoloģijas aģentūra, sugas apraksts: zobspārnu sfings (Artensteckbrief Nachtkerzenschwärmer, Proserpinus proserpina), 2023 (PDF)",
+          "url": "https://www.hlnug.de/fileadmin/dokumente/naturschutz/artenschutz/steckbriefe/Schmetterlinge/Steckbriefe/Artensteckbrief_2023_Nachtkerzenschwaermer_Proserpinus_proserpina.pdf"
+        },
+        {
+          "label": "Eirāzijas Ekonomikas komisijas kolēģijas 2012. gada 16. augusta lēmums Nr. 134, 2.7. sadaļa: CITES konvencijai pakļautās savvaļas faunas un floras sugas ar krieviskajiem nosaukumiem",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Polijas Likumu vēstnesis 2016, 2183. pozīcija: Vides ministra 2016. gada 16. decembra rīkojums par dzīvnieku sugu aizsardzību (Dziennik Ustaw 2016 poz. 2183)",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183"
+        },
+        {
+          "label": "Ministru kabineta noteikumi Nr. 396: Noteikumi par īpaši aizsargājamo sugu un ierobežoti izmantojamo īpaši aizsargājamo sugu sarakstu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "Zobspārnu sfings atpūšas uz veģetācijas netālu no Livorno Toskānā, Itālijā.",
+        "credit": "Foto: Lucarelli, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 3.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

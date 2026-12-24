@@ -5053,6 +5053,170 @@
         "added": "2026-12-24",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "emperor-penguin",
+      "scientificName": "Aptenodytes forsteri",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "endangered",
+      "tags": [
+        "birds"
+      ],
+      "group": "bird",
+      "taxon": {
+        "class": "Aves",
+        "order": "Sphenisciformes",
+        "family": "Spheniscidae"
+      },
+      "iucn": {
+        "category": "EN",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-24",
+        "assessmentUrl": "https://www.iucnredlist.org/species/22697752/197622453",
+        "iucnTaxonId": "22697752"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "marine",
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AN"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 1.165,
+          "unit": "m",
+          "mean": 1.165,
+          "range": [
+            1.01,
+            1.32
+          ],
+          "confidence": "range_midpoint",
+          "basis": "standing height",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-penguin-len",
+              "url": "https://animaldiversity.org/accounts/Aptenodytes_forsteri/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Aptenodytes forsteri (emperor penguin)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                101,
+                132
+              ],
+              "quote": "Range length 101 to 132 cm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        },
+        "wingspan": {
+          "value": 0.825,
+          "unit": "m",
+          "mean": 0.825,
+          "range": [
+            0.76,
+            0.89
+          ],
+          "confidence": "range_midpoint",
+          "basis": "flipper span",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-penguin-ws",
+              "url": "https://animaldiversity.org/accounts/Aptenodytes_forsteri/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Aptenodytes forsteri (emperor penguin)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                76,
+                89
+              ],
+              "quote": "Range wingspan 76 to 89 cm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        },
+        "mass": {
+          "value": 35,
+          "unit": "kg",
+          "mean": 35,
+          "range": [
+            25,
+            45
+          ],
+          "confidence": "range_midpoint",
+          "basis": "adult body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-penguin-mass",
+              "url": "https://animaldiversity.org/accounts/Aptenodytes_forsteri/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Aptenodytes forsteri (emperor penguin)",
+              "use": "counted",
+              "unit": "kg",
+              "range": [
+                25,
+                45
+              ],
+              "quote": "Range mass 25 to 45 kg"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-24"
+        }
+      },
+      "image": {
+        "file": "emperor-penguin.webp",
+        "kind": "photo",
+        "credit": "Dafna Ben nun / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emperor_penguins_in_Antarctica.jpg",
+        "width": 1152,
+        "height": 768,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Aptenodytes forsteri, The IUCN Red List of Threatened Species (2026)",
+          "url": "https://www.iucnredlist.org/species/22697752/197622453"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Aptenodytes forsteri (emperor penguin)",
+          "url": "https://animaldiversity.org/accounts/Aptenodytes_forsteri/"
+        },
+        {
+          "label": "State Darwin Museum, Moscow: The emperor penguin (Императорский пингвин)",
+          "url": "https://www.darwinmuseum.ru/subprojects/exposition?hall=3&id=100305&showcase=4&zone=1"
+        },
+        {
+          "label": "Mielczarek, P. and Cichocki, W., Polish naming of the birds of the world (Polskie nazewnictwo ptaków świata) (PDF)",
+          "url": "https://mto-kr.pl/dmdocuments/polskienazewnictwoptakowswiata.pdf"
+        },
+        {
+          "label": "University of Latvia, Tēzaurs: imperatorpingvīns",
+          "url": "https://tezaurs.lv/imperatorpingv%C4%ABns"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-overnight-batch3-2026-12-24",
+        "added": "2026-12-24",
+        "suppliedBy": []
+      }
     }
   ]
 }

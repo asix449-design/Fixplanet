@@ -347,6 +347,45 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "black-stork": {
+      "commonName": "Bocian czarny",
+      "nameSource": "https://komisjafaunistyczna.pl/lista/",
+      "hook": "Duży bocian o lśniącym czarnym upierzeniu i czerwonym dziobie, który gnieździ się samotnie w starych lasach i żywi się głównie rybami.",
+      "imageAlt": "Bocian czarny o lśniącym czarnym upierzeniu, białym brzuchu, długim czerwonym dziobie i czerwonych nogach stojący w płytkiej wodzie wśród wysokich zielonych trzcin",
+      "what": "Bocian czarny (Ciconia nigra) to duży ptak o mocnej budowie. Osiąga od 95 do 100 cm wysokości, ma rozpiętość skrzydeł od 144 do 155 cm i waży około 3 kg. Jego ciało jest czarne z zielonym i purpurowym połyskiem, a pierś i brzuch są białe, dziób i nogi zaś szkarłatnoczerwone. Żywi się głównie rybami, ale łowi też płazy, owady, ślimaki, kraby oraz małe gady, ssaki i ptaki. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek najmniejszej troski.",
+      "range": "Bocian czarny gnieździ się w większości Europy, w tym na Łotwie, Litwie, w Polsce i na Białorusi, a dalej na wschód przez Rosję po Azję Wschodnią, a także w południowej Afryce. Ptaki lęgowe z Europy są w większości wędrowne. Żyje w starych, niezakłóconych, luźnych lasach od poziomu morza do wysokości od 2000 do 2500 m i żeruje w płytkich strumieniach, zbiornikach, bagnach, na wilgotnych łąkach i terenach zalewowych.",
+      "story": "Bocian czarny gnieździ się samotnie, a sąsiednie pary są zwykle oddalone od siebie o co najmniej 1 km. Jego duże gniazdo z gałęzi znajduje się na wysokości od 4 do 25 m nad ziemią na dużych drzewach leśnych, a w południowej Afryce i Hiszpanii na klifach, i gniazda są często wykorzystywane ponownie przez kolejne lata. Większość populacji jest w pełni wędrowna i przemieszcza się określonymi szlakami, a część ptaków lęgowych, na przykład w Hiszpanii, pozostaje na miejscu przez cały rok.",
+      "when": "Oceniony 5 czerwca 2025 roku i opublikowany w 2025 roku jako gatunek najmniejszej troski na globalnej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, z nieznaną tendencją liczebności. Światową populację szacuje się na od 32 110 do 63 100 osobników, co odpowiada od 21 400 do 42 100 dorosłym osobnikom.",
+      "humanRole": "Głównym zagrożeniem dla gatunku jest degradacja siedlisk. Siedliska lęgowe w Rosji i Europie Wschodniej kurczą się z powodu wylesiania, zwłaszcza niszczenia dużych starych drzew gniazdowych, a także budowy tam i osuszania jezior. Zimowym mokradłom w Afryce zagrażają przekształcanie, intensyfikacja rolnictwa i zanieczyszczenie, a ptaki giną również w kolizjach z liniami energetycznymi i w wyniku polowań, zwłaszcza podczas wędrówki.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Ciconia nigra, Czerwona lista gatunków zagrożonych (2025)",
+          "url": "https://www.iucnredlist.org/species/22697669/281840802"
+        },
+        {
+          "label": "Serwis Animal Diversity Web Uniwersytetu Michigan: bocian czarny",
+          "url": "https://animaldiversity.org/accounts/Ciconia_nigra/"
+        },
+        {
+          "label": "Ministerstwo Zasobów Naturalnych i Środowiska Rosji, rozporządzenie nr 162 z 24 marca 2020 r.: wykaz gatunków zwierząt wpisanych do Czerwonej księgi Federacji Rosyjskiej (PDF)",
+          "url": "https://rpn.gov.ru/upload/iblock/f19/1i6zuut8s38yv7q56iz4dc1h4oejk91i/Prikaz-Minprirody-Rossii-ot-24.03.2020-_-162-_Ob-utverzhdenii-Perechnya-obektov-zhivotnogo-mira_-zanesennykh-v-Krasnuyu-knigu-Rossiyskoy-Federatsii_.pdf"
+        },
+        {
+          "label": "Komisja Faunistyczna, Lista ptaków stwierdzonych w Polsce",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        },
+        {
+          "label": "Rozporządzenie Gabinetu Ministrów Łotwy nr 396: wykaz gatunków szczególnie chronionych i gatunków szczególnie chronionych o ograniczonym wykorzystaniu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "Bocian czarny stojący w płytkiej wodzie wśród trzcin w Skala Kallonis na Lesbos w Grecji.",
+        "credit": "Zdjęcie: Frank Vassen, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa 2.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

@@ -570,6 +570,45 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "willowherb-hawkmoth": {
+      "commonName": "Postojak wiesiołkowiec",
+      "nameSource": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183",
+      "hook": "Mały zawisak o ząbkowanych szarozielonych skrzydłach, który o zmierzchu odwiedza kwiaty i którego gąsienice żywią się wierzbownicami i wiesiołkami.",
+      "imageAlt": "Postojak wiesiołkowiec siedzący głową do góry na suchej roślinności, widziany z góry, z ząbkowanymi szarozielonymi przednimi skrzydłami z ciemnymi przepaskami i szarym prążkowanym ciałem",
+      "what": "Postojak wiesiołkowiec (Proserpinus proserpina) to mały zawisak o rozpiętości skrzydeł do 45 mm. Jego przednie skrzydła są szarozielone z ciemnym rysunkiem, a wierzchnia strona tylnych skrzydeł jest żółtopomarańczowa z szeroką czarną obwódką. Brzegi przednich skrzydeł i wewnętrzna część tylnych skrzydeł są wyraźnie ząbkowane. Ubarwienie gąsienic jest bardzo zmienne, od jasnozielonego przez beżowobrązowe po czarnobrązowe, a zamiast rogu na końcu odwłoka, jaki mają gatunki pokrewne, mają plamkę z żółtą i czarną obwódką. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek w Europie za gatunek najmniejszej troski.",
+      "range": "Gatunek występuje od Afryki Północnej przez Europę, Bałkany, wybrzeże Morza Czarnego, Kaukaz i Anatolię po Azję Środkową. W Europie żyje w wielu krajach, w tym w Polsce, na Litwie, Białorusi i Ukrainie. Można go spotkać wszędzie tam, gdzie rosną rośliny pokarmowe gąsienic, na przykład w ziołoroślach nad strumieniami i rowami, na wilgotnych ugorach i zrębach, a także w żwirowniach, kamieniołomach, na nasypach dróg i linii kolejowych, w ogrodach i na nieużytkach poprzemysłowych.",
+      "story": "Dorosłe motyle latają w jednym pokoleniu od maja do lipca i o zmierzchu odwiedzają kwiaty bogate w nektar. Gąsienice żywią się roślinami z rodziny wiesiołkowatych, takimi jak wierzbownice i wiesiołki, a także krwawnicą pospolitą. Motyl zimuje jako poczwarka w ziemi. Gatunek jest bardzo mobilny i często pojawia się w miejscach, gdzie wcześniej go nie stwierdzano.",
+      "when": "Oceniony 2 maja 2024 roku i opublikowany w 2026 roku jako gatunek najmniejszej troski na europejskiej Czerwonej liście Międzynarodowej Unii Ochrony Przyrody, ze stabilną tendencją liczebności. W Unii Europejskiej gatunek podlega ścisłej ochronie.",
+      "humanRole": "Nie są znane powszechne ani znaczące zagrożenia dla tego gatunku. Do możliwych długoterminowych zagrożeń należą wysychanie wilgotnych stanowisk wskutek zmiany klimatu, utrata siedlisk przez zabudowę i intensyfikację rolnictwa, stosowanie herbicydów i pestycydów oraz wykaszanie lub oczyszczanie rowów i brzegów w czasie rozwoju jaj i gąsienic.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Proserpinus proserpina, Czerwona lista gatunków zagrożonych (ocena europejska, 2026)",
+          "url": "https://www.iucnredlist.org/species/18366/259945567"
+        },
+        {
+          "label": "Heski Urząd Ochrony Przyrody, Środowiska i Geologii, opis gatunku: postojak wiesiołkowiec (Artensteckbrief Nachtkerzenschwärmer, Proserpinus proserpina), 2023 (PDF)",
+          "url": "https://www.hlnug.de/fileadmin/dokumente/naturschutz/artenschutz/steckbriefe/Schmetterlinge/Steckbriefe/Artensteckbrief_2023_Nachtkerzenschwaermer_Proserpinus_proserpina.pdf"
+        },
+        {
+          "label": "Kolegium Eurazjatyckiej Komisji Gospodarczej, decyzja nr 134 z 16 sierpnia 2012 r., sekcja 2.7: gatunki dzikiej fauny i flory objęte konwencją CITES, z nazwami rosyjskimi",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        },
+        {
+          "label": "Dziennik Ustaw 2016 poz. 2183: Rozporządzenie Ministra Środowiska z dnia 16 grudnia 2016 r. w sprawie ochrony gatunkowej zwierząt",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002183"
+        },
+        {
+          "label": "Rozporządzenie Gabinetu Ministrów Łotwy nr 396: wykaz gatunków szczególnie chronionych i gatunków szczególnie chronionych o ograniczonym wykorzystaniu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        }
+      ],
+      "image": {
+        "caption": "Postojak wiesiołkowiec siedzący na roślinności w pobliżu Livorno w Toskanii we Włoszech.",
+        "credit": "Zdjęcie: Lucarelli, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 3.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }
