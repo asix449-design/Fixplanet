@@ -350,7 +350,7 @@
       "nameSource": "https://www.iucnredlist.org/species/4166/213001644",
       "hook": "One of Europe’s largest longhorn beetles, an ecosystem engineer whose larvae spend years inside sunlit veteran oaks and carve shelter galleries later used by other insects and bats.",
       "imageAlt": "A greater capricorn beetle standing on a sunlit green leaf, showing its wrinkled black thorax and long segmented antennae",
-      "what": "The greater capricorn beetle (Cerambyx cerdo) is a large dark longhorn beetle with a body length of 35 to 55 mm. Its shiny black wing cases fade to reddish-brown at the tips, and the male’s segmented antennae can reach nearly twice the length of its body. In Europe, the International Union for Conservation of Nature lists the species as Near Threatened.",
+      "what": "The greater capricorn beetle (Cerambyx cerdo) is a large dark longhorn beetle with a body length of 17 to 56 mm, excluding the antennae. Its shiny black wing cases fade to reddish-brown at the tips, and the male’s segmented antennae can reach nearly twice the length of its body. In Europe, the International Union for Conservation of Nature lists the species as Near Threatened.",
       "range": "The beetle occurs across central and southern Europe, North Africa, the Caucasus and western Asia, reaching altitudes of up to 1,200 m in Switzerland. Towards the north and north-east of Europe, including Latvia, Sweden and European Russia, it is very rare and restricted to scattered sunlit stands of old oaks.",
       "story": "Adults emerge from May to early September and become active at dusk, feeding on sap from wounds on old trees. Females lay eggs in bark crevices of living, sun-exposed oaks that are usually more than 100 years old. Larvae develop for 3 to 5 years, feeding first beneath the bark and then tunnelling deeper into the wood; their abandoned galleries become microhabitats for other saproxylic beetles and roosts for bats.",
       "when": "Assessed in October 2022 and published in 2025 as Near Threatened in the European Red List assessment of the International Union for Conservation of Nature, with a decreasing population trend. A decline of at least 20% in Europe is suspected over the next three generations, even though local strongholds remain, such as more than 1,000 mapped localities in Lower Silesia in Poland.",
@@ -365,8 +365,8 @@
           "url": "https://www.iop.krakow.pl/pckz/opisa2d3.html?id=137&je=pl"
         },
         {
-          "label": "Latvijas daba: Greater capricorn beetle (Cerambyx cerdo)",
-          "url": "https://www.latvijasdaba.lv/kukaini/cerambyx-cerdo-l/"
+          "label": "Redolfi De Zan et al., Nature Conservation (2017): Guidelines for the monitoring of Cerambyx cerdo",
+          "url": "https://doi.org/10.3897/natureconservation.20.12703"
         },
         {
           "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species",

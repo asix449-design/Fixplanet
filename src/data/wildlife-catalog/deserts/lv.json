@@ -161,7 +161,7 @@
     },
     "pallass-sandgrouse": {
       "commonName": "Stepes smilšvistiņa",
-      "nameSource": "https://enciklopedija.lv/skirklis/121012-smil%C5%A1visti%C5%86veid%C4%ABgie-putni-Latvij%C4%81",
+      "nameSource": "https://www.latvijasputni.lv/en/birdlist-latvia.html",
       "hook": "Centrālāzijas stepju un pustuksnešu smilšvistiņa, kuras neregulārie masveida ielidojumi to aiznesuši tālu Eiropā, līdz pat Īrijai un Latvijai.",
       "imageAlt": "Drukns smilškrāsas putns ar oranžu rīkli un tumši plankumainu, smalki svītrotu muguru iet pa pelēku granti",
       "what": "Stepes smilšvistiņa (Syrrhaptes paradoxus) ir atklātu, sausu apvidu zemes putns, kas pēc Britu Ornitoloģijas fonda datiem parasti sver apmēram 265 g. Tā barojas ar sēklām un arī ar daudzu dažādu augu zaļajiem dzinumiem. Tā ir daļēji gājputns: daļa putnu ziemā pamet ligzdošanas vietas, citi paliek. Starptautiskā dabas aizsardzības savienība to vērtē kā neapdraudētu sugu.",
@@ -191,8 +191,8 @@
           "url": "https://dziennikustaw.gov.pl/D2016000218301.pdf"
         },
         {
-          "label": "Nacionālā enciklopēdija: Smilšvistiņveidīgie putni Latvijā",
-          "url": "https://enciklopedija.lv/skirklis/121012-smil%C5%A1visti%C5%86veid%C4%ABgie-putni-Latvij%C4%81"
+          "label": "Tēzaurs: smilšvistiņa (Syrrhaptes paradoxus)",
+          "url": "https://tezaurs.lv/smil%C5%A1visti%C5%86a"
         }
       ],
       "image": {
@@ -355,7 +355,7 @@
       "nameSource": "https://tezaurs.lv/molohs:1",
       "hook": "Austrālijas tuksnešu ķirzaka, no purna līdz astei klāta ar koniskiem dzeloņiem, kura savāc rasu un smilšu mitrumu caur mikroskopiskiem kapilāru kanāliem ādā.",
       "imageAlt": "Briesmīgais molohs ar dzeltenbrūniem dzeloņiem iet pa sarkanām Austrālijas tuksneša smiltīm ar paceltu asti",
-      "what": "Briesmīgais molohs ir neliela agāmu dzimtas ķirzaka ar kopējo garumu no 15 līdz 20 cm. Visu tā ķermeni klāj dzelkšņainas koniskas zvīņas, bet lielākie dzeloņi slejas virs acīm un uz dzeloņaina izauguma aiz kakla, kas kalpo kā viltus galva. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu ierindo zema riska kategorijā.",
+      "what": "Briesmīgais molohs ir neliela agāmu dzimtas ķirzaka ar kopējo garumu līdz 20 cm. Visu tā ķermeni klāj dzelkšņainas koniskas zvīņas, bet lielākie dzeloņi slejas virs acīm un uz dzeloņaina izauguma aiz kakla, kas kalpo kā viltus galva. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu ierindo zema riska kategorijā.",
       "range": "Suga ir endēma Austrālijas sausajiem un pussausajiem iekšzemes apgabaliem un sastopama Rietumaustrālijā, Ziemeļu teritorijā, Dienvidaustrālijā un Kvīnslendas rietumos. Tā apdzīvo smilšainus līdzenumus un tuksneša krūmājus, kur tās raibais oranžbrūnais krāsojums saplūst ar sarkano augsni.",
       "story": "Dzīvojot vidē, kur virszemes ūdens ir retums, briesmīgais molohs iegūst mitrumu no lietus, rīta rasas, miglas un mitrām smiltīm ar mikroskopisku kanālu palīdzību starp pārklājošajām zvīņām. Kapilārie spēki pasīvi novada ūdeni pa ādas virsmu tieši līdz mutes kaktiņiem. Tas ir izteikts skudru ēdājs, kas apsēžas pie skudru takām un ar lipīgu mēli pa vienai ķer skudras.",
       "when": "Novērtēts 2017. gada februārī un publicēts 2017. gadā Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā Sarkanajā sarakstā kā zema riska suga ar stabilu populācijas tendenci plašā tuksneša areālā, kurā ietilpst daudzas aizsargājamās teritorijas.",
@@ -380,6 +380,10 @@
         {
           "label": "Tēzaurs: briesmīgais molohs",
           "url": "https://tezaurs.lv/molohs:1"
+        },
+        {
+          "label": "National Museums Liverpool: Moloch horridus Gray, 1841",
+          "url": "https://www.liverpoolmuseums.org.uk/artifact/moloch-horridus-gray-1841"
         }
       ],
       "image": {

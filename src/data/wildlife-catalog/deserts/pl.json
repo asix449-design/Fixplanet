@@ -191,8 +191,8 @@
           "url": "https://dziennikustaw.gov.pl/D2016000218301.pdf"
         },
         {
-          "label": "Łotewska Encyklopedia Narodowa: stepówki na Łotwie (Smilšvistiņveidīgie putni Latvijā)",
-          "url": "https://enciklopedija.lv/skirklis/121012-smil%C5%A1visti%C5%86veid%C4%ABgie-putni-Latvij%C4%81"
+          "label": "Tēzaurs: smilšvistiņa (Syrrhaptes paradoxus)",
+          "url": "https://tezaurs.lv/smil%C5%A1visti%C5%86a"
         }
       ],
       "image": {
@@ -355,7 +355,7 @@
       "nameSource": "https://www.gbif.org/species/2466435",
       "hook": "Australijska jaszczurka pustynna pokryta od pyska po ogon stożkowatymi kolcami, która pobiera rosę i wilgoć z piasku przez mikroskopijne kanaliki kapilarne w skórze.",
       "imageAlt": "Moloch straszliwy pokryty piaskowymi i brązowymi kolcami idący po czerwonym piasku australijskiej pustyni z uniesionym ogonem",
-      "what": "Moloch straszliwy jest niewielką jaszczurką z rodziny agamowatych o całkowitej długości od 15 do 20 cm. Całe jego ciało pokrywają kolczaste stożkowate łuski, a największe wyrastają nad oczami i na kolczastej narośli za szyją, pełniącej funkcję pozornej głowy. Międzynarodowa Unia Ochrony Przyrody zalicza gatunek do kategorii najmniejszej troski.",
+      "what": "Moloch straszliwy jest niewielką jaszczurką z rodziny agamowatych o całkowitej długości do 20 cm. Całe jego ciało pokrywają kolczaste stożkowate łuski, a największe wyrastają nad oczami i na kolczastej narośli za szyją, pełniącej funkcję pozornej głowy. Międzynarodowa Unia Ochrony Przyrody zalicza gatunek do kategorii najmniejszej troski.",
       "range": "Gatunek jest endemitem suchych i półsuchych obszarów wnętrza Australii, występującym w Australii Zachodniej, Terytorium Północnym, Australii Południowej i zachodnim Queenslandzie. Zamieszkuje piaszczyste równiny i zarośla pustynne, gdzie jego pstrokate pomarańczowo-brązowe ubarwienie wtapia się w czerwoną glebę.",
       "story": "Żyjąc w miejscach niemal pozbawionych wód powierzchniowych, moloch straszliwy zbiera wilgoć z deszczu, porannej rosy, mgły i wilgotnego piasku dzięki mikroskopijnym kanalikom między zachodzącymi na siebie łuskami. Siły kapilarne samoczynnie kierują wodę po skórze prosto do kącików pyska. Jest ścisłym specjalistą żywiącym się mrówkami, które łapie pojedynczo lepkim językiem przy mrówczych ścieżkach.",
       "when": "Oceniony w lutym 2017 roku i opublikowany w 2017 roku na globalnej Czerwonej Księdze Międzynarodowej Unii Ochrony Przyrody jako gatunek najmniejszej troski ze stabilnym trendem populacji na rozległym obszarze obejmującym liczne tereny chronione.",
@@ -380,6 +380,10 @@
         {
           "label": "Słownik języka łotewskiego Tēzaurs: moloch straszliwy",
           "url": "https://tezaurs.lv/molohs:1"
+        },
+        {
+          "label": "National Museums Liverpool: Moloch horridus Gray, 1841",
+          "url": "https://www.liverpoolmuseums.org.uk/artifact/moloch-horridus-gray-1841"
         }
       ],
       "image": {

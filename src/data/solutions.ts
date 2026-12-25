@@ -80,8 +80,10 @@ export type Solution = SolutionMeta & SolutionCopy;
  * `/solutions/{tag}` and `/solutions/all`. Water encyclopedia articles
  * live at `/solutions/water/{slug}` — the shelf stays `/solutions/water`.
  * Forests encyclopedia articles live at `/solutions/forests/{slug}`.
- * Cities mobility articles live at `/solutions/cities/{slug}`. Other Cities
- * cards stay hub-only and keep their off-site source link.
+ * Cities encyclopedia articles live at `/solutions/cities/{slug}` for the
+ * slugs listed in `solutions-cities.ts`, including district heating and
+ * district cooling. Other Cities cards stay hub-only and keep their off-site
+ * source link.
  * Waste policy and stream articles live at `/solutions/waste/{slug}`.
  * The older Waste cards stay hub-only and keep their off-site source link.
  * Materials encyclopedia articles live at `/solutions/materials/{slug}`.

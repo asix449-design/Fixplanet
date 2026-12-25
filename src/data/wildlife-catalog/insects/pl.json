@@ -350,7 +350,7 @@
       "nameSource": "https://www.iop.krakow.pl/pckz/opisa2d3.html?id=137&je=pl",
       "hook": "Jeden z największych chrząszczy kózkowatych Europy: jego larwy rozwijają się latami w nasłonecznionych starych dębach, drążąc korytarze wykorzystywane później przez inne owady i nietoperze.",
       "imageAlt": "Kozioróg dębosz na oświetlonym zielonym liściu, z wyraźnym pomarszczonym czarnym przedpleczem i długimi członowanymi czułkami",
-      "what": "Kozioróg dębosz (Cerambyx cerdo) jest dużym ciemnym chrząszczem z rodziny kózkowatych o długości ciała od 35 do 55 mm. Błyszczące czarne pokrywy przechodzą na końcach w rdzawobrązowy odcień, a członowane czułki samców mogą niemal dwukrotnie przewyższać długość ciała. W Europie Międzynarodowa Unia Ochrony Przyrody zalicza ten gatunek do kategorii bliskich zagrożenia.",
+      "what": "Kozioróg dębosz (Cerambyx cerdo) jest dużym ciemnym chrząszczem z rodziny kózkowatych o długości ciała bez czułków od 17 do 56 mm. Błyszczące czarne pokrywy przechodzą na końcach w rdzawobrązowy odcień, a członowane czułki samców mogą niemal dwukrotnie przewyższać długość ciała. W Europie Międzynarodowa Unia Ochrony Przyrody zalicza ten gatunek do kategorii bliskich zagrożenia.",
       "range": "Chrząszcz występuje w środkowej i południowej Europie, Afryce Północnej, na Kaukazie i w Azji Zachodniej, sięgając w Szwajcarii wysokości do 1 200 m. Na północy i północnym wschodzie Europy, w tym na Łotwie, w Szwecji i w europejskiej części Rosji, jest bardzo rzadki i ograniczony do rozproszonych, nasłonecznionych stanowisk ze starymi dębami.",
       "story": "Owady dorosłe pojawiają się od maja do początku września i są aktywne o zmierzchu, spijając sok z ran na starych drzewach. Samice składają jaja w szczeliny kory żywych, dobrze nasłonecznionych dębów mających zazwyczaj ponad 100 lat. Larwy rozwijają się od 3 do 5 lat, żerując najpierw pod korą, a później głębiej w drewnie; opuszczone przez nie korytarze stają się siedliskiem innych chrząszczy saproksylicznych oraz schronieniem dla nietoperzy.",
       "when": "Oceniony w październiku 2022 roku i opublikowany w 2025 roku w europejskiej Czerwonej Liście Międzynarodowej Unii Ochrony Przyrody jako gatunek bliski zagrożenia o malejącym trendzie liczebności. W ciągu trzech najbliższych pokoleń w Europie przewiduje się spadek o co najmniej 20%, choć lokalnie przetrwały silne ostoje, takie jak ponad 1 000 skartowanych stanowisk na Dolnym Śląsku w Polsce.",
@@ -365,8 +365,8 @@
           "url": "https://www.iop.krakow.pl/pckz/opisa2d3.html?id=137&je=pl"
         },
         {
-          "label": "Portal Przyroda Łotwy: kozioróg dębosz (Cerambyx cerdo)",
-          "url": "https://www.latvijasdaba.lv/kukaini/cerambyx-cerdo-l/"
+          "label": "Redolfi De Zan et al., Nature Conservation (2017): Guidelines for the monitoring of Cerambyx cerdo",
+          "url": "https://doi.org/10.3897/natureconservation.20.12703"
         },
         {
           "label": "Rozporządzenie Rady Ministrów Łotwy nr 396: Wykaz gatunków szczególnie chronionych",
