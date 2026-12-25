@@ -58,6 +58,26 @@ export const grid: Record<CitiesGridSlug, SolutionCopy> = {
       'Skumulowane słupki sprzedaży autobusów elektrycznych według regionów, w tysiącach pojazdów, za każdy rok od 2020 do 2025',
     sourceLabel: 'Międzynarodowa Agencja Energetyczna, „Globalne perspektywy pojazdów elektrycznych 2026”',
   },
+  'district-heating': {
+    problemTitle: 'Budynki ogrzewane kotłem po kotle',
+    fixTitle: 'Ciepło sieciowe',
+    problem:
+      'Osobne kotły spalają paliwo w każdym budynku, a elektrownie, spalarnie i przemysł wciąż oddają ciepło, którym można ogrzać sąsiednie ulice.',
+    fix: 'Izolowane rury niosą gorącą wodę z centralnej ciepłowni do wielu budynków. Międzynarodowa Agencja Energetyczna podaje, że ciepło sieciowe obsługuje ponad 600 milionów ludzi, a światowe sieci mają ponad milion kilometrów długości.',
+    imageAlt:
+      'Spalarnia Amager Bakke w Kopenhadze ze stokiem narciarskim na dachu i parą z komina',
+    sourceLabel: 'IEA, Renewables in District Energy',
+  },
+  'district-cooling': {
+    problemTitle: 'Każda wieża z własną chłodziarką',
+    fixTitle: 'Chłód sieciowy',
+    problem:
+      'W gorących, gęstych dzielnicach każdy budynek często utrzymuje własną instalację chłodniczą, która zajmuje dach i zwiększa szczytowe zapotrzebowanie na prąd.',
+    fix: 'Centralna instalacja przygotowuje schłodzoną wodę i przesyła ją rurami do wielu budynków. SP Group nazywa Marina Bay w Singapurze największą na świecie podziemną siecią chłodu sieciowego: obsługuje 28 budynków i od 2006 roku nie miała przerw w dostawie.',
+    imageAlt:
+      'Zakład chłodu sieciowego KLCC w Kuala Lumpur nocą, z białym budynkiem na tle wież Petronas',
+    sourceLabel: 'SP Group, District Cooling and Heating',
+  },
 };
 
 export const detail: Record<CitiesEncyclopediaSlug, CitiesDetailCopy> = {
@@ -487,6 +507,99 @@ export const detail: Record<CitiesEncyclopediaSlug, CitiesDetailCopy> = {
       {
         label: 'Susdrain, brytyjska sieć zrównoważonego odwodnienia: „Bardziej zielony Grangetown”, Cardiff, studium przypadku (po angielsku)',
         url: 'https://www.susdrain.org/case-studies/pdfs/greener_grangetown_case_study_lightv2.pdf',
+      },
+    ],
+  },
+  'district-heating': {
+    title: 'Ciepło sieciowe',
+    hook: grid['district-heating'].fix,
+    imageAlt: grid['district-heating'].imageAlt,
+    caption:
+      'Spalarnia Amager Bakke w Kopenhadze. Sieci ciepła sieciowego mogą odbierać ciepło z takich zakładów i przesyłać je do budynków izolowanymi rurami.',
+    credit: 'Zdjęcie: Kritzolina, Wikimedia Commons',
+    licenseLabel: 'Creative Commons Uznanie autorstwa na tych samych warunkach 4.0 Międzynarodowa',
+    what: [
+      'Ciepło sieciowe powstaje w jednej lub kilku centralnych ciepłowniach i trafia jako gorąca woda izolowanymi rurami zasilającymi i powrotnymi do wielu budynków. Wymiennik ciepła w każdym budynku przekazuje ciepło do miejscowych grzejników albo ogrzewania podłogowego. Pierwszy komercyjny system tego rodzaju uruchomiono w Nowym Jorku w 1877 roku. Nowoczesne sieci mogą też łączyć magazyny, pompy ciepła i kilka źródeł ciepła na tych samych rurach.',
+      'Ciepło może pochodzić z elektrociepłowni, spalarni odpadów, przemysłu, centrów danych, odwiertów geotermalnych, pól kolektorów słonecznych albo dużych pomp ciepła. Wynik klimatyczny zależy od tego źródła. Sieć zasilana ciepłem odpadowym albo czystą energią zmniejsza zużycie paliwa; sieć zasilana węglem nadal spala węgiel.',
+    ],
+    why: [
+      'Raport Międzynarodowej Agencji Energetycznej Renewables in District Energy, opublikowany 10 czerwca 2026 roku, podaje, że energia sieciowa pokrywa około 10% światowego końcowego zużycia energii na ciepło. Ciepło sieciowe obsługuje ponad 600 milionów ludzi, a światowe sieci mają ponad milion kilometrów długości. Ilość ciepła dostarczonego przez ciepło sieciowe wzrosła o około 35% od 2010 roku.',
+      'Ten sam raport stwierdza, że ciepło sieciowe nadal w dużej mierze opiera się na paliwach kopalnych. Węgiel daje około połowy światowej produkcji ciepła sieciowego, a gaz ziemny blisko jedną trzecią. Odnawialne źródła dostarczają obecnie tylko 7% światowego ciepła sieciowego. We wcześniejszej nocie Międzynarodowej Agencji Energetycznej podano, że w Danii ciepło sieciowe pokrywa 65% zapotrzebowania na ciepło w budynkach.',
+      'Komentarz Międzynarodowej Agencji Energetycznej z 2025 roku dodaje, że ciepło odpadowe z centrów danych, przemysłu albo ścieków może ogrzewać mieszkania i biura, jeśli sieć przebiega wystarczająco blisko. W Sztokholmie ponad 20 centrów danych już pokrywa 1,5% zapotrzebowania na ciepło sieciowe.',
+    ],
+    read: [
+      'Wartość 10% to udział w światowym zużyciu ciepła, a nie udział w każdym mieście. Udziały są znacznie wyższe w Europie Północnej i Wschodniej, w Rosji i w Chinach. Milion kilometrów to długość światowych rur ciepła sieciowego, a nie długość sieci jednego miasta.',
+      'Dostawy ciepła od 2010 roku wzrosły o około 35%, a liczba obsługiwanych osób nadal rośnie. Przy obecnej polityce Międzynarodowa Agencja Energetyczna oczekuje około 650 milionów odbiorców ciepła sieciowego do 2030 roku.',
+    ],
+    limits: [
+      'Sieci są drogie w wykopie i najlepiej działają tam, gdzie zapotrzebowanie na ciepło jest gęste. Wysoka temperatura zasilania i starzejące się rury utrudniają przyłączanie niskotemperaturowych źródeł odnawialnych i ciepła odpadowego. Moce kopalne prawdopodobnie pozostaną do pokrycia szczytu i rezerwy w czasie przejścia. Sieć rur nie zastępuje ocieplenia budynków, które obsługuje.',
+    ],
+    sources: [
+      {
+        label: 'International Energy Agency: Renewables in District Energy (2026)',
+        url: 'https://www.iea.org/reports/renewables-in-district-energy',
+      },
+      {
+        label: 'International Energy Agency: Renewables in District Energy, Executive summary',
+        url: 'https://www.iea.org/reports/renewables-in-district-energy/executive-summary',
+      },
+      {
+        label: 'International Energy Agency: Opportunities for district heating in the changing energy landscape (8 December 2025)',
+        url: 'https://www.iea.org/commentaries/opportunities-for-district-heating-in-the-changing-energy-landscape',
+      },
+      {
+        label: 'International Energy Agency: 350 million building units connected to district energy networks by 2030, provide about 20% of space heating needs (2022)',
+        url: 'https://www.iea.org/reports/350-million-building-units-connected-to-district-energy-networks-by-2030-provide-about-20-of-space-heating-needs',
+      },
+      {
+        label: 'UNEP Copenhagen Climate Centre: District Energy Systems',
+        url: 'https://c2e2.unepccc.org/des/',
+      },
+    ],
+  },
+  'district-cooling': {
+    title: 'Chłód sieciowy',
+    hook: grid['district-cooling'].fix,
+    imageAlt: grid['district-cooling'].imageAlt,
+    caption:
+      'Zakład chłodu sieciowego KLCC w Kuala Lumpur w 2013 roku. Takie zakłady przygotowują schłodzoną wodę w jednym miejscu i przesyłają ją izolowanymi rurami do pobliskich budynków.',
+    credit: 'Zdjęcie: naim fadil, Wikimedia Commons',
+    licenseLabel: 'Creative Commons Uznanie autorstwa na tych samych warunkach 2.0 Ogólna',
+    what: [
+      'Chłód sieciowy przygotowuje schłodzoną wodę w centralnym zakładzie i przesyła ją rurami do wielu budynków, gdzie chłodzi powietrze w pomieszczeniach. Właściciele budynków nie potrzebują wtedy pełnej instalacji chłodniczej na każdym dachu. Kopenhaskie Centrum Efektywności Energetycznej Programu Narodów Zjednoczonych ds. Środowiska opisuje energię sieciową jako wspólną sieć, która może dostarczać ciepło, chłód albo ciepłą wodę kilku budynkom jednej dzielnicy.',
+      'Międzynarodowa Agencja Energetyczna podaje, że chłód sieciowy jest słabiej rozwinięty niż ciepło sieciowe, ale rozszerza się poza Bliski Wschód. Jest najbardziej opłacalny tam, gdzie zapotrzebowanie na chłód jest gęste, duże budynki stoją blisko siebie, a miasto może zaplanować wspólne rury.',
+    ],
+    why: [
+      'SP Group, największy operator chłodu sieciowego w Singapurze, nazywa sieć Marina Bay największą na świecie podziemną siecią chłodu sieciowego. Firma podaje, że od 2006 roku sieć nie miała przerw w dostawie, obecnie obsługuje 28 budynków i rozszerza się do 50 budynków do 2030 roku. Podaje też, że sieć zmniejsza emisje dwutlenku węgla o prawie 22 000 ton rocznie.',
+      'Program Narodów Zjednoczonych ds. Środowiska informuje, że nowoczesne systemy energii sieciowej mogą dawać nawet o 50% mniejsze zużycie energii pierwotnej na ogrzewanie i chłodzenie. W Radźkocie w Indiach projekt chłodu sieciowego w planie inteligentnego miasta wyceniono na 49 milionów dolarów amerykańskich i oczekuje się, że zaoszczędzi do 50% dwutlenku węgla i energii elektrycznej oraz obniży szczytowe zapotrzebowanie nawet o 30 megawatów.',
+    ],
+    read: [
+      'Liczby 28 budynków i rozszerzenia do 50 budynków do 2030 roku to dane SP Group dla Marina Bay, a nie suma światowa. Liczba 22 000 ton to szacunek operatora dotyczący emisji dwutlenku węgla unikniętych co roku w tej sieci.',
+      'Wartość 50% energii pierwotnej to górna ocena dla nowoczesnych systemów energii sieciowej jako klasy, a nie zmierzony wynik każdego zakładu. Oszczędności w Radźkocie to oczekiwania projektu, a nie zakończony audyt.',
+    ],
+    limits: [
+      'Chłód sieciowy nadal potrzebuje energii elektrycznej do napędu chłodziarek, więc wynik klimatyczny zależy od tego, jak ten prąd powstaje. Rury są drogie w układaniu w już zbudowanym mieście. Sieć schłodzonej wody nie naprawia nieszczelnej przegrody budynku i jest mniej użyteczna tam, gdzie obciążenia chłodnicze są małe i rozproszone.',
+    ],
+    sources: [
+      {
+        label: 'SP Group: District Cooling and Heating',
+        url: 'https://www.spgroup.com.sg/sustainable-energy-solutions/district-cooling-and-heating',
+      },
+      {
+        label: 'International Energy Agency: Renewables in District Energy (2026)',
+        url: 'https://www.iea.org/reports/renewables-in-district-energy',
+      },
+      {
+        label: 'International Energy Agency: Renewables in District Energy, Executive summary',
+        url: 'https://www.iea.org/reports/renewables-in-district-energy/executive-summary',
+      },
+      {
+        label: 'UN Environment Programme: District energy: a secret weapon for climate action and human health (2019)',
+        url: 'https://www.unep.org/en/news-and-stories/story/district-energy-secret-weapon-climate-action-and-human-health',
+      },
+      {
+        label: 'UNEP Copenhagen Climate Centre: District Energy Systems',
+        url: 'https://c2e2.unepccc.org/des/',
       },
     ],
   },

@@ -1054,29 +1054,29 @@
       },
       "size": {
         "length": {
-          "value": 45,
+          "value": 36.5,
           "unit": "mm",
-          "mean": 45,
+          "mean": 36.5,
           "range": [
-            35,
-            55
+            17,
+            56
           ],
           "confidence": "range_midpoint",
-          "basis": "body length",
+          "basis": "body length excluding antennae",
           "approx": true,
           "kind": "measured",
           "sources": [
             {
-              "id": "latdaba-cc-len",
-              "url": "https://www.latvijasdaba.lv/kukaini/cerambyx-cerdo-l/",
-              "title": "Latvijas daba: lielais ozolu koksngrauzis (Cerambyx cerdo)",
+              "id": "nc-cc-len",
+              "url": "https://doi.org/10.3897/natureconservation.20.12703",
+              "title": "Redolfi De Zan et al., Nature Conservation (2017): Guidelines for the monitoring of Cerambyx cerdo",
               "use": "counted",
               "unit": "mm",
               "range": [
-                35,
-                55
+                17,
+                56
               ],
-              "quote": "Liels koksngrauzis - ķermeņa garums 3,5-5,5 cm."
+              "quote": "The adult specimens of C. cerdo are 17-56 mm long (excluding the antennae)"
             }
           ],
           "suppliedBy": "bob",
@@ -1104,8 +1104,8 @@
           "url": "https://www.iop.krakow.pl/pckz/opisa2d3.html?id=137&je=pl"
         },
         {
-          "label": "Latvijas daba: lielais ozolu koksngrauzis (Cerambyx cerdo)",
-          "url": "https://www.latvijasdaba.lv/kukaini/cerambyx-cerdo-l/"
+          "label": "Redolfi De Zan et al., Nature Conservation (2017): Guidelines for the monitoring of Cerambyx cerdo",
+          "url": "https://doi.org/10.3897/natureconservation.20.12703"
         },
         {
           "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species",

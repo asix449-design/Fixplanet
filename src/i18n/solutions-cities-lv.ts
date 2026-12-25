@@ -58,6 +58,26 @@ export const grid: Record<CitiesGridSlug, SolutionCopy> = {
       'Sakrātie stabiņi elektroautobusu pārdošanai pa reģioniem, tūkstošos autobusu, katram gadam no 2020. līdz 2025.',
     sourceLabel: 'Starptautiskā enerģētikas aģentūra, „Pasaules elektrotransportlīdzekļu pārskats 2026”',
   },
+  'district-heating': {
+    problemTitle: 'Ēkas, ko silda katls pēc katla',
+    fixTitle: 'Centralizētā siltumapgāde',
+    problem:
+      'Atsevišķi katli katrā ēkā sadedzina kurināmo, bet spēkstacijas, atkritumu sadedzinātavas un rūpniecība joprojām atdod siltumu, ar ko varētu apsildīt tuvējās ielas.',
+    fix: 'Izolētas caurules nes karstu ūdeni no centrālās stacijas uz daudzām ēkām. Starptautiskā enerģētikas aģentūra norāda, ka centralizētā siltumapgāde apkalpo vairāk nekā 600 miljonus cilvēku un pasaules tīkli stiepjas vairāk nekā viena miljona kilometru garumā.',
+    imageAlt:
+      'Amager Bakke atkritumu pārstrādes stacija Kopenhāgenā ar slēpošanas nogāzi uz jumta un tvaiku no skursteņa',
+    sourceLabel: 'IEA, Renewables in District Energy',
+  },
+  'district-cooling': {
+    problemTitle: 'Katrs tornis ar savu dzesēšanas iekārtu',
+    fixTitle: 'Centralizētā aukstumapgāde',
+    problem:
+      'Karstos, blīvos rajonos katra ēka bieži uztur savu dzesēšanas iekārtu, kas aizņem jumtu un palielina elektroenerģijas maksimālo pieprasījumu.',
+    fix: 'Centrālā stacija sagatavo atdzesētu ūdeni un pa caurulēm piegādā to daudzām ēkām. SP Group Marina Bay Singapūrā sauc par pasaules lielāko pazemes centralizētās aukstumapgādes tīklu: tas apkalpo 28 ēkas un kopš 2006. gada darbojas bez piegādes pārtraukumiem.',
+    imageAlt:
+      'KLCC centralizētās aukstumapgādes stacija Kualalumpurā naktī ar baltu ēku Petronas torņu priekšā',
+    sourceLabel: 'SP Group, District Cooling and Heating',
+  },
 };
 
 export const detail: Record<CitiesEncyclopediaSlug, CitiesDetailCopy> = {
@@ -494,6 +514,99 @@ export const detail: Record<CitiesEncyclopediaSlug, CitiesDetailCopy> = {
       {
         label: 'Susdrain, Lielbritānijas ilgtspējīgas lietusūdens novadīšanas tīkls: „Zaļāka Greindžtauna”, Kārdifa, gadījuma izpēte (angļu valodā)',
         url: 'https://www.susdrain.org/case-studies/pdfs/greener_grangetown_case_study_lightv2.pdf',
+      },
+    ],
+  },
+  'district-heating': {
+    title: 'Centralizētā siltumapgāde',
+    hook: grid['district-heating'].fix,
+    imageAlt: grid['district-heating'].imageAlt,
+    caption:
+      'Amager Bakke atkritumu pārstrādes stacija Kopenhāgenā. Centralizētās siltumapgādes tīkli var ņemt siltumu no šādām stacijām un pa izolētām caurulēm nogādāt to ēkās.',
+    credit: 'Foto: Kritzolina, Vikikrātuve',
+    licenseLabel: 'Creative Commons Atsauce, tādi paši noteikumi 4.0 Starptautiskā',
+    what: [
+      'Centralizētā siltumapgāde ražo siltumu vienā vai vairākās centrālajās stacijās un kā karstu ūdeni pa izolētām pievades un atgaitas caurulēm nogādā to daudzās ēkās. Siltummainis katrā ēkā nodod siltumu vietējiem radiatoriem vai grīdas apkurei. Pirmā šāda veida komerciālā sistēma tika ierīkota Ņujorkā 1877. gadā. Mūsdienu tīkli pie tām pašām caurulēm var pieslēgt arī uzkrāšanu, siltumsūkņus un vairākus siltuma avotus.',
+      'Siltums var nākt no koģenerācijas stacijām, atkritumu pārstrādes stacijām, rūpniecības, datu centriem, ģeotermālajiem urbumiem, saules siltuma laukiem vai lieliem siltumsūkņiem. Klimata rezultāts ir atkarīgs no šī avota. Tīkls, ko baro atlikumsiltums vai tīra enerģija, samazina kurināmā patēriņu; tīkls, ko baro ogles, joprojām sadedzina ogles.',
+    ],
+    why: [
+      'Starptautiskās enerģētikas aģentūras ziņojums Renewables in District Energy, kas publicēts 2026. gada 10. jūnijā, norāda, ka centralizētā energoapgāde sedz apmēram 10% no pasaules galapatēriņa enerģijas siltumam. Centralizētā siltumapgāde apkalpo vairāk nekā 600 miljonus cilvēku, un pasaules tīkli stiepjas vairāk nekā viena miljona kilometru garumā. Siltuma daudzums, kas piegādāts ar centralizēto siltumapgādi, kopš 2010. gada ir pieaudzis par apmēram 35%.',
+      'Tas pats ziņojums norāda, ka centralizētā siltumapgāde joprojām lielā mērā balstās uz fosilo kurināmo. Ogles dod apmēram pusi no pasaules centralizētās siltumapgādes ražošanas, bet dabasgāze gandrīz vienu trešdaļu. Atjaunīgie avoti pašlaik dod tikai 7% no pasaules centralizētās siltumapgādes siltuma. Agrākā Starptautiskās enerģētikas aģentūras uzziņā norādīts, ka Dānijā centralizētā siltumapgāde sedz 65% no siltuma pieprasījuma ēkās.',
+      'Starptautiskās enerģētikas aģentūras 2025. gada komentārs piebilst, ka atlikumsiltums no datu centriem, rūpniecības vai notekūdeņiem var sildīt mājokļus un birojus, ja tīkls iet pietiekami tuvu. Stokholmā vairāk nekā 20 datu centri jau dod 1,5% no centralizētās siltumapgādes vajadzības.',
+    ],
+    read: [
+      'Skaitlis 10% ir daļa no pasaules siltuma patēriņa, nevis daļa katrā pilsētā. Daļas ir daudz lielākas Ziemeļeiropā un Austrumeiropā, Krievijā un Ķīnā. Viens miljons kilometru ir pasaules centralizētās siltumapgādes cauruļu garums, nevis vienas pilsētas tīkla garums.',
+      'Siltuma piegāde kopš 2010. gada pieauga par apmēram 35%, un apkalpoto cilvēku skaits joprojām aug. Pie pašreizējās politikas Starptautiskā enerģētikas aģentūra līdz 2030. gadam gaida apmēram 650 miljonus centralizētās siltumapgādes patērētāju.',
+    ],
+    limits: [
+      'Tīklus ir dārgi rakt, un tie vislabāk darbojas tur, kur siltuma pieprasījums ir blīvs. Augsta piegādes temperatūra un novecojošas caurules apgrūtina zemas temperatūras atjaunīgo avotu un atlikumsiltuma pieslēgšanu. Fosilās jaudas pārejas laikā, visticamāk, paliks maksimālajai un rezerves piegādei. Cauruļu tīkls neaizstāj to ēku siltināšanu, kuras tas apkalpo.',
+    ],
+    sources: [
+      {
+        label: 'International Energy Agency: Renewables in District Energy (2026)',
+        url: 'https://www.iea.org/reports/renewables-in-district-energy',
+      },
+      {
+        label: 'International Energy Agency: Renewables in District Energy, Executive summary',
+        url: 'https://www.iea.org/reports/renewables-in-district-energy/executive-summary',
+      },
+      {
+        label: 'International Energy Agency: Opportunities for district heating in the changing energy landscape (8 December 2025)',
+        url: 'https://www.iea.org/commentaries/opportunities-for-district-heating-in-the-changing-energy-landscape',
+      },
+      {
+        label: 'International Energy Agency: 350 million building units connected to district energy networks by 2030, provide about 20% of space heating needs (2022)',
+        url: 'https://www.iea.org/reports/350-million-building-units-connected-to-district-energy-networks-by-2030-provide-about-20-of-space-heating-needs',
+      },
+      {
+        label: 'UNEP Copenhagen Climate Centre: District Energy Systems',
+        url: 'https://c2e2.unepccc.org/des/',
+      },
+    ],
+  },
+  'district-cooling': {
+    title: 'Centralizētā aukstumapgāde',
+    hook: grid['district-cooling'].fix,
+    imageAlt: grid['district-cooling'].imageAlt,
+    caption:
+      'KLCC centralizētās aukstumapgādes stacija Kualalumpurā 2013. gadā. Šādas stacijas vienā vietā sagatavo atdzesētu ūdeni un pa izolētām caurulēm piegādā to tuvējām ēkām.',
+    credit: 'Foto: naim fadil, Vikikrātuve',
+    licenseLabel: 'Creative Commons Atsauce, tādi paši noteikumi 2.0 Vispārīgā',
+    what: [
+      'Centralizētā aukstumapgāde centrālajā stacijā sagatavo atdzesētu ūdeni un pa caurulēm piegādā to daudzām ēkām, kur tas dzesē iekštelpu gaisu. Ēku īpašniekiem tad nav vajadzīga pilna dzesēšanas iekārta uz katra jumta. Apvienoto Nāciju Organizācijas Vides programmas Kopenhāgenas energoefektivitātes centrs centralizēto energoapgādi raksturo kā kopīgu tīklu, kas vienā pilsētas rajonā var piegādāt siltumu, aukstumu vai karsto ūdeni vairākām ēkām.',
+      'Starptautiskā enerģētikas aģentūra norāda, ka centralizētā aukstumapgāde ir mazāk attīstīta nekā centralizētā siltumapgāde, bet izplatās ārpus Tuvajiem Austrumiem. Tā ir visizdevīgākā tur, kur aukstuma pieprasījums ir blīvs, lielas ēkas stāv tuvu cita citai un pilsēta var plānot kopīgas caurules.',
+    ],
+    why: [
+      'SP Group, Singapūras lielākais centralizētās aukstumapgādes operators, Marina Bay tīklu sauc par pasaules lielāko pazemes centralizētās aukstumapgādes tīklu. Uzņēmums norāda, ka kopš 2006. gada tīkls darbojas bez piegādes pārtraukumiem, pašlaik apkalpo 28 ēkas un līdz 2030. gadam paplašināsies līdz 50 ēkām. Tas arī norāda, ka tīkls samazina oglekļa dioksīda emisijas par gandrīz 22 000 tonnām gadā.',
+      'Apvienoto Nāciju Organizācijas Vides programma ziņo, ka mūsdienu centralizētās energoapgādes sistēmas apkurei un dzesēšanai var dot līdz 50% mazāku primārās enerģijas patēriņu. Rādžkotā Indijā centralizētās aukstumapgādes projekts viedās pilsētas plānā ir novērtēts 49 miljonu Amerikas Savienoto Valstu dolāru apmērā, un paredzams, ka tas ietaupīs līdz 50% oglekļa dioksīda un elektroenerģijas un samazinās maksimālo pieprasījumu līdz 30 megavatiem.',
+    ],
+    read: [
+      'Skaitļi 28 ēkas un paplašināšana līdz 50 ēkām līdz 2030. gadam ir SP Group dati par Marina Bay, nevis pasaules kopsumma. Skaitlis 22 000 tonnu ir operatora aplēse par oglekļa dioksīda emisijām, kas šajā tīklā tiek novērstas katru gadu.',
+      'Skaitlis 50% primārās enerģijas ir augšējā vērtība mūsdienu centralizētās energoapgādes sistēmām kā klasei, nevis izmērīts rezultāts katrai stacijai. Ietaupījumi Rādžkotā ir projekta gaidas, nevis pabeigta pārbaude.',
+    ],
+    limits: [
+      'Centralizētajai aukstumapgādei joprojām vajag elektroenerģiju dzesētāju darbināšanai, tāpēc klimata rezultāts ir atkarīgs no tā, kā šī elektroenerģija tiek ražota. Caurules jau uzbūvētā pilsētā ir dārgi ieguldīt. Atdzesēta ūdens tīkls nelabo neblīvu ēkas norobežojumu un ir mazāk noderīgs tur, kur dzesēšanas slodzes ir mazas un izkliedētas.',
+    ],
+    sources: [
+      {
+        label: 'SP Group: District Cooling and Heating',
+        url: 'https://www.spgroup.com.sg/sustainable-energy-solutions/district-cooling-and-heating',
+      },
+      {
+        label: 'International Energy Agency: Renewables in District Energy (2026)',
+        url: 'https://www.iea.org/reports/renewables-in-district-energy',
+      },
+      {
+        label: 'International Energy Agency: Renewables in District Energy, Executive summary',
+        url: 'https://www.iea.org/reports/renewables-in-district-energy/executive-summary',
+      },
+      {
+        label: 'UN Environment Programme: District energy: a secret weapon for climate action and human health (2019)',
+        url: 'https://www.unep.org/en/news-and-stories/story/district-energy-secret-weapon-climate-action-and-human-health',
+      },
+      {
+        label: 'UNEP Copenhagen Climate Centre: District Energy Systems',
+        url: 'https://c2e2.unepccc.org/des/',
       },
     ],
   },

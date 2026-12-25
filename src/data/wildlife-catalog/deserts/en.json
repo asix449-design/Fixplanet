@@ -188,8 +188,8 @@
           "url": "https://dziennikustaw.gov.pl/D2016000218301.pdf"
         },
         {
-          "label": "National Encyclopedia of Latvia: Sandgrouse in Latvia (Smilšvistiņveidīgie putni Latvijā)",
-          "url": "https://enciklopedija.lv/skirklis/121012-smil%C5%A1visti%C5%86veid%C4%ABgie-putni-Latvij%C4%81"
+          "label": "Tēzaurs: smilšvistiņa (Syrrhaptes paradoxus)",
+          "url": "https://tezaurs.lv/smil%C5%A1visti%C5%86a"
         }
       ],
       "image": {
@@ -352,7 +352,7 @@
       "nameSource": "https://www.iucnredlist.org/species/83492011/83492039",
       "hook": "An Australian desert lizard armoured from nose to tail in conical spines that drinks dew and damp sand through microscopic capillary channels in its skin.",
       "imageAlt": "A thorny devil lizard covered in tan and brown spines walking across red Australian desert sand with its tail curved upward",
-      "what": "The thorny devil (Moloch horridus) is a small agamid lizard measuring 15 to 20 cm in total length. Its entire body is covered in thorn-like conical scales, with the largest projecting above the eyes and on a spiny knob behind the neck that serves as a decoy head. The International Union for Conservation of Nature lists the species as Least Concern.",
+      "what": "The thorny devil (Moloch horridus) is a small agamid lizard measuring up to 20 cm in total length. Its entire body is covered in thorn-like conical scales, with the largest projecting above the eyes and on a spiny knob behind the neck that serves as a decoy head. The International Union for Conservation of Nature lists the species as Least Concern.",
       "range": "The species is endemic to arid and semi-arid inland Australia, occurring across Western Australia, the Northern Territory, South Australia and western Queensland. It favours sandy plains and desert shrubland where its mottled orange, tan and brown colours blend into red desert soil.",
       "story": "Living where open surface water is rare, the thorny devil harvests moisture from rain, morning dew, fog and damp sand using microscopic channels between its overlapping scales. Capillary forces pull water passively across the skin straight to the corners of the mouth. It is a strict ant specialist that sits beside ant trails and flicks out a sticky tongue to catch ants one by one.",
       "when": "Assessed in February 2017 and published in 2017 as Least Concern on the Global Red List of the International Union for Conservation of Nature, with a stable population trend across a wide desert range that includes numerous protected areas.",
@@ -377,6 +377,10 @@
         {
           "label": "Tēzaurs: Briesmīgais molohs (Moloch horridus)",
           "url": "https://tezaurs.lv/molohs:1"
+        },
+        {
+          "label": "National Museums Liverpool: Moloch horridus Gray, 1841",
+          "url": "https://www.liverpoolmuseums.org.uk/artifact/moloch-horridus-gray-1841"
         }
       ],
       "image": {

@@ -6,6 +6,8 @@ export const citiesEncyclopediaSlugs = [
   'congestion-charging',
   'low-emission-zones',
   'electric-buses',
+  'district-heating',
+  'district-cooling',
   'cool-and-green-roofs',
   'cool-and-permeable-pavements',
   'street-trees',
@@ -115,6 +117,24 @@ export const citiesEncyclopediaMeta: { slug: CitiesEncyclopediaSlug; image: Citi
       'CC BY 4.0',
       'https://creativecommons.org/licenses/by/4.0/',
       'https://www.iea.org/data-and-statistics/charts/electric-bus-sales-by-region-2020-2025',
+    ),
+  },
+  {
+    slug: 'district-heating',
+    image: img(
+      'district-heating.jpg',
+      'CC BY-SA 4.0',
+      'https://creativecommons.org/licenses/by-sa/4.0/',
+      'https://commons.wikimedia.org/wiki/File:Power_plant_with_ski_slope_Amager_Bakke_05.jpg',
+    ),
+  },
+  {
+    slug: 'district-cooling',
+    image: img(
+      'district-cooling.jpg',
+      'CC BY-SA 2.0',
+      'https://creativecommons.org/licenses/by-sa/2.0/',
+      'https://commons.wikimedia.org/wiki/File:KLCC_District_Cooling_(Kuala_Lumpur)_in_2013.jpeg',
     ),
   },
   {

@@ -62,6 +62,26 @@ export const grid: Record<CitiesGridSlug, SolutionCopy> = {
       'Stacked columns of electric bus sales by region, in thousands of buses, for each year from 2020 to 2025',
     sourceLabel: 'IEA, Global EV Outlook 2026',
   },
+  'district-heating': {
+    problemTitle: 'Buildings heated one boiler at a time',
+    fixTitle: 'District heating',
+    problem:
+      'Individual boilers burn fuel in each building, while power plants, waste plants and industry still release heat that could warm nearby streets.',
+    fix: 'Insulated pipes carry hot water from a central plant to many buildings. The International Energy Agency says district heating serves more than 600 million people and that global networks extend over more than one million kilometres.',
+    imageAlt:
+      'The Amager Bakke waste to energy plant in Copenhagen, with a ski slope on the roof and steam from the stack',
+    sourceLabel: 'IEA, Renewables in District Energy',
+  },
+  'district-cooling': {
+    problemTitle: 'Every tower running its own chillers',
+    fixTitle: 'District cooling',
+    problem:
+      'In hot, dense districts each building often keeps its own chiller plant, which takes roof space and adds to peak electricity demand.',
+    fix: 'A central plant makes chilled water and pipes it to many buildings. SP Group describes Marina Bay in Singapore as the world’s largest underground district cooling network, serving 28 buildings with no supply disruptions since 2006.',
+    imageAlt:
+      'The KLCC District Cooling plant in Kuala Lumpur at night, with the Petronas Towers behind a white plant hall',
+    sourceLabel: 'SP Group, District Cooling and Heating',
+  },
 };
 
 export const detail: Record<CitiesEncyclopediaSlug, CitiesDetailCopy> = {
@@ -485,6 +505,99 @@ export const detail: Record<CitiesEncyclopediaSlug, CitiesDetailCopy> = {
       {
         label: 'Susdrain: Greener Grangetown, Cardiff, case study (PDF)',
         url: 'https://www.susdrain.org/case-studies/pdfs/greener_grangetown_case_study_lightv2.pdf',
+      },
+    ],
+  },
+  'district-heating': {
+    title: 'District heating',
+    hook: grid['district-heating'].fix,
+    imageAlt: grid['district-heating'].imageAlt,
+    caption:
+      'The Amager Bakke waste to energy plant in Copenhagen. District heating networks can take heat from such plants and carry it to buildings through insulated pipes.',
+    credit: 'Photo: Kritzolina, Wikimedia Commons',
+    licenseLabel: 'Creative Commons Attribution-ShareAlike 4.0 International',
+    what: [
+      'District heating produces heat in one or more central plants and sends it as hot water through insulated supply and return pipes to many buildings. A heat exchanger in each building takes the heat into the local radiators or underfloor system. The first commercial system of this kind was installed in New York in 1877. Modern networks can also connect storage, heat pumps and several heat sources on the same pipes.',
+      'The heat can come from combined heat and power plants, waste to energy plants, industry, data centres, geothermal wells, solar thermal fields or large heat pumps. The climate result depends on that source. A network fed by waste heat or clean power cuts fuel use; a network fed by coal still burns coal.',
+    ],
+    why: [
+      'The International Energy Agency report Renewables in District Energy, published on 10 June 2026, says district energy supplies around 10% of global final energy consumption for heat. District heating serves more than 600 million people worldwide, and global networks extend over more than one million kilometres. The amount of heat delivered through district heating has increased by about 35% since 2010.',
+      'The same report says district heating remains largely fossil fuel based. Coal accounts for around half of global district heat production, and natural gas contributes close to one third. Renewables currently supply just 7% of global district heat. In Denmark, an earlier International Energy Agency briefing noted that district heating covers 65% of heat demand in buildings.',
+      'A 2025 commentary from the International Energy Agency adds that waste heat from data centres, industry or wastewater can heat homes and offices if the network runs close enough. In Stockholm, more than 20 data centres already provide 1.5% of district heating needs.',
+    ],
+    read: [
+      'The 10% figure is a share of global heat use, not a share of every city. Shares are much higher in Northern and Eastern Europe, Russia and China. The one million kilometre figure is the length of the world’s district heating pipes, not the length of one city network.',
+      'Heat delivered since 2010 rose by about 35%, while the number of people served is still growing. Under existing policies the International Energy Agency expects about 650 million district heating consumers by 2030.',
+    ],
+    limits: [
+      'Networks are expensive to dig, and they work best where heat demand is dense. High supply temperatures and ageing pipes make it harder to add low temperature renewables and waste heat. Fossil capacity is likely to remain for peak and backup supply during the transition. A pipe network is not a substitute for insulating the buildings it serves.',
+    ],
+    sources: [
+      {
+        label: 'International Energy Agency: Renewables in District Energy (2026)',
+        url: 'https://www.iea.org/reports/renewables-in-district-energy',
+      },
+      {
+        label: 'International Energy Agency: Renewables in District Energy, Executive summary',
+        url: 'https://www.iea.org/reports/renewables-in-district-energy/executive-summary',
+      },
+      {
+        label: 'International Energy Agency: Opportunities for district heating in the changing energy landscape (8 December 2025)',
+        url: 'https://www.iea.org/commentaries/opportunities-for-district-heating-in-the-changing-energy-landscape',
+      },
+      {
+        label: 'International Energy Agency: 350 million building units connected to district energy networks by 2030, provide about 20% of space heating needs (2022)',
+        url: 'https://www.iea.org/reports/350-million-building-units-connected-to-district-energy-networks-by-2030-provide-about-20-of-space-heating-needs',
+      },
+      {
+        label: 'UNEP Copenhagen Climate Centre: District Energy Systems',
+        url: 'https://c2e2.unepccc.org/des/',
+      },
+    ],
+  },
+  'district-cooling': {
+    title: 'District cooling',
+    hook: grid['district-cooling'].fix,
+    imageAlt: grid['district-cooling'].imageAlt,
+    caption:
+      'The KLCC District Cooling plant in Kuala Lumpur in 2013. District cooling plants make chilled water in one place and send it through insulated pipes to nearby buildings.',
+    credit: 'Photo: naim fadil, Wikimedia Commons',
+    licenseLabel: 'Creative Commons Attribution-ShareAlike 2.0 Generic',
+    what: [
+      'District cooling makes chilled water in a central plant and pipes it to many buildings, where it cools the indoor air. Building owners then do not need a full chiller plant on every roof. The UNEP Copenhagen Climate Centre describes district energy as a central network that can supply heating, cooling or hot water to several buildings in one urban area.',
+      'The International Energy Agency says district cooling is less developed than district heating but is expanding beyond the Middle East. It is most competitive where cooling demand is dense, large buildings sit close together, and the city can plan shared pipes.',
+    ],
+    why: [
+      'SP Group, Singapore’s largest district cooling operator, calls the Marina Bay network the world’s largest underground district cooling network. The company says the network has had zero supply disruptions since 2006, currently serves 28 buildings, and is expanding to 50 buildings by 2030. It also says the network reduces carbon emissions by nearly 22,000 tonnes annually.',
+      'The United Nations Environment Programme reports that modern district energy systems can deliver up to 50% less primary energy consumption for heating and cooling. In Rajkot, India, a district cooling project in the Smart City Plan is costed at 49 million US dollars and is expected to save up to 50% of carbon dioxide and electricity, and to cut peak demand by up to 30 megawatts.',
+    ],
+    read: [
+      'The 28 buildings and the 2030 expansion to 50 buildings are SP Group figures for Marina Bay, not a world total. The 22,000 tonne figure is the operator’s estimate of carbon emissions avoided each year on that network.',
+      'The 50% primary energy figure is an upper value for modern district energy systems as a class, not a measured result for every plant. Rajkot’s savings are project expectations, not a completed audit.',
+    ],
+    limits: [
+      'District cooling still needs electricity to run the chillers, so the climate result depends on how that power is made. Pipes are costly to lay in an existing city. A chilled water network does not repair a leaky building envelope, and it is less useful where cooling loads are small and scattered.',
+    ],
+    sources: [
+      {
+        label: 'SP Group: District Cooling and Heating',
+        url: 'https://www.spgroup.com.sg/sustainable-energy-solutions/district-cooling-and-heating',
+      },
+      {
+        label: 'International Energy Agency: Renewables in District Energy (2026)',
+        url: 'https://www.iea.org/reports/renewables-in-district-energy',
+      },
+      {
+        label: 'International Energy Agency: Renewables in District Energy, Executive summary',
+        url: 'https://www.iea.org/reports/renewables-in-district-energy/executive-summary',
+      },
+      {
+        label: 'UN Environment Programme: District energy: a secret weapon for climate action and human health (2019)',
+        url: 'https://www.unep.org/en/news-and-stories/story/district-energy-secret-weapon-climate-action-and-human-health',
+      },
+      {
+        label: 'UNEP Copenhagen Climate Centre: District Energy Systems',
+        url: 'https://c2e2.unepccc.org/des/',
       },
     ],
   },
