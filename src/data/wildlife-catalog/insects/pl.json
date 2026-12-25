@@ -609,6 +609,80 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 3.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "yellow-spotted-whiteface": {
+      "commonName": "Zalotka większa",
+      "nameSource": "https://www.gbif.org/species/1429194",
+      "hook": "Ciemna ważka torfowiskowa z jaskrawą cytrynowożółtą plamą na siódmym segmencie odwłoka, rozmnażająca się w ubogich w składniki odżywcze oczkach wodnych.",
+      "imageAlt": "Zalotka większa siedząca na suchej łodydze trzciny z rozłożonymi przezroczystymi skrzydłami, widoczne ciemne ciało i jaskrawożółte plamy wzdłuż odwłoka",
+      "what": "Zalotka większa (Leucorrhinia pectoralis) to średniej wielkości ważka z rodziny ważkowatych o długości ciała od 35 do 45 mm. Podobnie jak inni przedstawiciele jej rodzaju ma białą twarz i ciemne nasady skrzydeł, a dojrzałe samce wyróżniają się wyraźną jaskrawożółtą plamą na siódmym segmencie odwłoka za ciemniejszymi czerwonobrązowymi plamkami. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek w Europie za gatunek najmniejszej troski.",
+      "range": "Występuje od Europy Zachodniej i Środkowej przez region bałtycki, w tym Łotwę, aż po zachodnią Syberię. Zasiedla płytkie, nagrzewane słońcem, ubogie lub umiarkowanie zasobne w substancje odżywcze oczka torfowiskowe, jeziorka bagienne, dawne wyrobiska torfu oraz leśne stawy porośnięte turzycami i roślinnością podwodną.",
+      "story": "Dorosłe osobniki latają od maja do lipca; samce patrolują nasłonecznione fragmenty roślinności pływającej i bronią niewielkich terytoriów nad otwartym lustrem wody. Samice składają jaja bezpośrednio w płytkiej wodzie wśród mchów i pędów roślin wodnych, a wodne larwy rozwijają się od 2 do 3 lat przed przeobrażeniem w owady dorosłe.",
+      "when": "Gatunek oceniony 6 września 2022 roku i opublikowany w 2024 roku jako gatunek najmniejszej troski na europejskiej Czerwonej Liście Międzynarodowej Unii Ochrony Przyrody z rosnącym trendem liczebności. Znajduje się w załącznikach dyrektywy siedliskowej Unii Europejskiej i jest gatunkiem szczególnie chronionym na Łotwie.",
+      "humanRole": "Osuszanie torfowisk, spływ substancji odżywczych z pól uprawnych oraz zarybianie niewielkich oczek bagiennych rybami drapieżnymi niszczą miejsca jej rozrodu. Tam, gdzie dawne torfianki zostają ponownie nawodnione i pozbawione ryb, ważka potrafi szybko powracać.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Leucorrhinia pectoralis, Czerwona Lista Gatunków Zagrożonych (ocena europejska, 2024)",
+          "url": "https://www.iucnredlist.org/species/165486/208838917"
+        },
+        {
+          "label": "Państwowy Instytut Środowiska Badenii-Wirtembergii, profil gatunku: zalotka większa (Leucorrhinia pectoralis)",
+          "url": "https://www.lubw.baden-wuerttemberg.de/-/grosse-moosjungfer-leucorrhinia-pectoralis-charpentier-1825"
+        },
+        {
+          "label": "Rada Ministrów Łotwy, rozporządzenie nr 396: Wykaz gatunków szczególnie chronionych oraz gatunków szczególnie chronionych o ograniczonym użytkowaniu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Globalny System Informacji o Bioróżnorodności: Leucorrhinia pectoralis, nazwy zwyczajowe z Katalogu Życia",
+          "url": "https://www.gbif.org/species/1429194"
+        }
+      ],
+      "image": {
+        "caption": "Zalotka większa siedząca na suchej łodydze w dolinie rzeki Drugeon we wschodniej Francji.",
+        "credit": "Zdjęcie: Pmau, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "scarce-heath": {
+      "commonName": "Strzępotek hero",
+      "nameSource": "https://www.iop.krakow.pl/pckz/opis51c5.html?id=100&je=pl",
+      "hook": "Niewielki motyl śródleśnych polan, którego brązowe tylne skrzydła skrywają od spodu wyraźną białą przepaskę i rząd oczek w pomarańczowych obwódkach.",
+      "imageAlt": "Motyl strzępotek hero siedzący ze złożonymi skrzydłami na młodych zielonych pędach świerka, na spodzie brązowych skrzydeł widoczna biała przepaska i rząd czarnych oczek z pomarańczowymi obwódkami",
+      "what": "Strzępotek hero (Coenonympha hero) to niewielki brązowy motyl o rozpiętości skrzydeł 35 mm i długości przedniego skrzydła 17 mm. Wierzchnia strona jego skrzydeł jest ciemnobrązowa, natomiast na spodzie tylnego skrzydła biegnie wyraźna biała przepaska otoczona rzędem czarnych oczek z pomarańczowymi pierścieniami. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek w Europie za gatunek najmniejszej troski.",
+      "range": "Gatunek występuje lokalnie w strefie umiarkowanej Eurazji, od Europy Środkowej i Północnej przez państwa bałtyckie, w tym Łotwę, aż po wschodnią Azję. Wymaga nasłonecznionych, wilgotnych polan leśnych, podmokłych łąk śródleśnych oraz obrzeży torfowisk przejściowych bogatych w trawy i turzyce.",
+      "story": "Motyl pojawia się w jednym pokoleniu rocznie, zwykle późną wiosną i wczesnym latem, trzymając się osłoniętych trawiastych prześwitów. Gąsienice żerują na leśnych trawach i turzycach i zamykają cały cykl rozwojowy w ciągu 1 roku, zimując u podstawy kęp traw.",
+      "when": "Gatunek oceniony 18 kwietnia 2023 roku i opublikowany w 2025 roku jako gatunek najmniejszej troski na europejskiej Czerwonej Liście Międzynarodowej Unii Ochrony Przyrody z rosnącym trendem liczebności. Mimo oceny kontynentalnej podlega ścisłej ochronie w Unii Europejskiej i jest gatunkiem szczególnie chronionym na Łotwie.",
+      "humanRole": "Osuszanie wilgotnych łąk leśnych, silne zacienienie przez zwarte uprawy leśne oraz zarastanie lub intensywne koszenie polan zmniejszają powierzchnię odpowiednich siedlisk. Utrzymywanie otwartych, nasłonecznionych prześwitów leśnych i wilgotnych okrajków sprzyja przetrwaniu lokalnych kolonii.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Coenonympha hero, Czerwona Lista Gatunków Zagrożonych (ocena europejska, 2025)",
+          "url": "https://www.iucnredlist.org/species/174391/211423528"
+        },
+        {
+          "label": "Państwowy Instytut Środowiska Badenii-Wirtembergii, profil gatunku: strzępotek hero (Coenonympha hero)",
+          "url": "https://www.lubw.baden-wuerttemberg.de/-/wald-wiesenvoegelchen-coenonympha-hero-linnaeus-1761"
+        },
+        {
+          "label": "Rada Ministrów Łotwy, rozporządzenie nr 396: Wykaz gatunków szczególnie chronionych oraz gatunków szczególnie chronionych o ograniczonym użytkowaniu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Instytut Ochrony Przyrody Polskiej Akademii Nauk: Polska Czerwona Księga Zwierząt, Strzępotek hero (Coenonympha hero)",
+          "url": "https://www.iop.krakow.pl/pckz/opis51c5.html?id=100&je=pl"
+        },
+        {
+          "label": "Czerwona Księga Ukrainy: Coenonympha hero",
+          "url": "https://redbook-ua.org/ru/item/coenonympha-hero-linnaeus/"
+        }
+      ],
+      "image": {
+        "caption": "Strzępotek hero odpoczywający na młodych pędach świerka w Norwegii.",
+        "credit": "Zdjęcie: Bouke ten Cate, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

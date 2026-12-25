@@ -1402,6 +1402,107 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "aye-aye": {
+      "commonName": "Daubentonia madagascariensis",
+      "nameSource": "https://www.iucnredlist.org/species/6302/115560793",
+      "hook": "Madagaskaras lielākais nakts primāts, kas izklauvē dobus zarus un izvelk koksnē mītošus kāpurus ar neparasti tievu vidējo pirkstu.",
+      "imageAlt": "Daubentonia madagascariensis tuvplānā skatās taisni priekšā uz tumša fona, redzamas lielas noapaļotas ausis, spilgtas dzintara acis, tumšs raupjš kažoks un gari tievi pirksti uz zariņiem",
+      "what": "Daubentonia madagascariensis ir pasaulē lielākais nakts primāts, kura ķermeņa garums ir no 36 līdz 44 cm un pieaugušu īpatņu masa no 2570 līdz 2615 g. Tam ir raupjš tumšs kažoks, milzīgas ādainas ausis, nepārtraukti augoši grauzējiem līdzīgi priekšzobi un garš, ļoti tievs trešais pirksts katrā plaukstā. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā apdraudētu.",
+      "range": "Šī Madagaskaras endēmiskā suga nelielā blīvumā apdzīvo austrumu lietusmežus, ziemeļrietumu lapu koku mežus, piekrastes mežus un sekundārus mežus salas saglabātajā mežu joslā.",
+      "story": "Naktī dzīvnieks ar tievo vidējo pirkstu klauvē pa koku stumbriem un sausiem zariem, ieklausoties, kur koksnes kukaiņu kāpuri izgrauzuši dobas ejas. Atklājis dobumu, tas ar asajiem priekšzobiem pārgrauž mizu un ar garo pirkstu izvelk kāpuru, kā arī barojas ar sēklām, nektāru un sēnēm.",
+      "when": "Novērtēta 2018. gada 7. maijā un publicēta 2020. gadā kā apdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības Sarkanajā sarakstā ar sarūkošu populācijas tendenci straujas mežu izzušanas dēļ.",
+      "humanRole": "Līdumu lauksaimniecība, nelegāla mežizstrāde un kokogļu ieguve turpina samazināt un sadrumstalot Madagaskaras mežus, bet dažos salas reģionos vietējo māņticību dēļ dzīvniekus joprojām nogalina. Aizsargājamās teritorijas un dabas izglītība vietējās kopienās ir izšķiroša sugas izdzīvošanai.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Daubentonia madagascariensis, Apdraudēto sugu Sarkanais saraksts (2020)",
+          "url": "https://www.iucnredlist.org/species/6302/115560793"
+        },
+        {
+          "label": "Mičiganas Universitātes Zooloģijas muzejs, dzīvnieku daudzveidības datubāze: Daubentonia madagascariensis",
+          "url": "https://animaldiversity.org/accounts/Daubentonia_madagascariensis/"
+        },
+        {
+          "label": "Globālā bioloģiskās daudzveidības informācijas sistēma: Daubentonia madagascariensis, vietējie nosaukumi no Dzīvības kataloga",
+          "url": "https://www.gbif.org/species/5219587"
+        },
+        {
+          "label": "Eirāzijas Ekonomikas komisijas kolēģijas 2012. gada 16. augusta lēmums Nr. 134, 2.7. sadaļa: savvaļas faunas un floras sugas",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        }
+      ],
+      "image": {
+        "caption": "Daubentonia madagascariensis nofotografēts Antananarivu, Madagaskarā.",
+        "credit": "Foto: Frank Vassen, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce 2.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "kemps-ridley-sea-turtle": {
+      "commonName": "Lepidochelys kempii",
+      "nameSource": "https://www.iucnredlist.org/species/11533/155057916",
+      "hook": "Pasaulē mazākais un visvairāk apdraudētais jūras bruņurupucis, kas pazīstams ar vienlaicīgu dienas masveida olu dēšanu Meksikas līča pludmalēs.",
+      "imageAlt": "Lepidochelys kempii rāpo pa slapjām tumšām smiltīm blakus baltām okeāna putām, redzamas platas noapaļotas pelēkolīvkrāsas bruņas un zvīņainas pleznas",
+      "what": "Lepidochelys kempii ir mazākais no visiem jūras bruņurupučiem, kura bruņu garums ir no 55 līdz 75 cm, vidēji 65 cm, un pieaugušu īpatņu masa ir no 30 līdz 50 kg. Pieaugušajiem dzīvniekiem ir platas, gandrīz apaļas pelēkolīvkrāsas bruņas, gaiši dzeltena apakšpuse un spēcīgs līks knābis krabju un gliemju sasmalcināšanai. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā kritiski apdraudētu.",
+      "range": "Pieaugušie īpatņi galvenokārt uzturas seklos Meksikas līča piekrastes ūdeņos, savukārt jaunie bruņurupuči izklīst arī gar Amerikas Savienoto Valstu Atlantijas piekrasti un retumis sasniedz Eiropas ūdeņus. Gandrīz visa olu dēšana notiek Meksikas štatu Tamaulipasas un Verakrusas pludmalēs, nelielā skaitā arī Teksasā.",
+      "story": "Atšķirībā no vairuma jūras bruņurupuču, kas dēj olas vienatnē naktī, šīs sugas mātītes pulcējas piekrastē un dienā kopīgi iznāk krastā masveida dēšanas reizēs. Tās barojas seklos dūņainos un smilšainos līčos, ēdot krabjus, garneles, gliemjus un medūzas.",
+      "when": "Novērtēta 2019. gada 14. janvārī un publicēta 2019. gadā kā kritiski apdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības Sarkanajā sarakstā ar aptuveni 22 341 pieaugušu īpatni un nezināmu pašreizējo populācijas tendenci.",
+      "humanRole": "Gadu desmitiem ilga intensīva olu vākšana un nejauša noslīkšana garneļu traļu tīklos divdesmitā gadsimta beigās noveda ligzdojošo populāciju uz izzušanas robežas. Stingra pludmaļu aizsardzība Meksikā un obligātas bruņurupuču glābšanas ierīces traļos palīdzēja daļējai atjaunošanai, taču piezveja, naftas noplūdes un piekrastes apbūve joprojām ir nopietni draudi.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Lepidochelys kempii, Apdraudēto sugu Sarkanais saraksts (2019)",
+          "url": "https://www.iucnredlist.org/species/11533/155057916"
+        },
+        {
+          "label": "Mičiganas Universitātes Zooloģijas muzejs, dzīvnieku daudzveidības datubāze: Lepidochelys kempii",
+          "url": "https://animaldiversity.org/accounts/Lepidochelys_kempii/"
+        },
+        {
+          "label": "Globālā bioloģiskās daudzveidības informācijas sistēma: Lepidochelys kempii, vietējie nosaukumi no Dzīvības kataloga",
+          "url": "https://www.gbif.org/species/2442165"
+        }
+      ],
+      "image": {
+        "caption": "Lepidochelys kempii pludmalē netālu no Baradel-Tordo Tamaulipasas štatā, Meksikā.",
+        "credit": "Foto: William L. Farr, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "secretarybird": {
+      "commonName": "Sekretārputns",
+      "nameSource": "https://tezaurs.lv/sekret%C4%81rputns",
+      "hook": "Augsts, garkājains Āfrikas plēsīgais putns ar melnu spalvu cekulu, kas kājām pārstaigā atklātas savannas un nogalina čūskas ar ātriem spērieniem.",
+      "imageAlt": "Sekretārputns stāv garā sausā savannas zālē ar izplestu melnu spalvu cekulu, redzams gaiši pelēks apspalvojums, oranža kaila sejas āda un tumši spārnu gali",
+      "what": "Sekretārputns (Sagittarius serpentarius) ir liels uz zemes medījošs plēsīgais putns, kura spārnu plētums ir no 1,2 līdz 1,35 m un pieaugušu īpatņu masa no 2,3 līdz 4,27 kg. Tas apvieno ērglim līdzīgu līku knābi un kailu oranžsarkanu sejas ādu ar garām dzērvei līdzīgām kājām, gaiši pelēku apspalvojumu, melniem stilbiem un raksturīgu garu melnu spalvu cekulu pakausī. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā apdraudētu.",
+      "range": "Suga plaši sastopama Subsahāras Āfrikā, no Senegālas un Etiopijas līdz Dienvidāfrikai, izvēloties atklātus zālājus, savannas, skrajus mežus un sausas stepes, bet izvairoties no bieziem mežiem un galējiem tuksnešiem.",
+      "story": "Sekretārputni katru dienu pāros vai pa vienam kājām noiet lielus attālumus pa atklātu zāli, izbiedējot kukaiņus, ķirzakas, grauzējus un indīgas čūskas un pieveicot medījumu ar spēcīgiem, precīziem spērieniem. Lai gan lielāko dienas daļu tie pavada uz zemes, putni labi planē augšupejošās gaisa strāvās un būvē lielas plakanas žagaru ligzdas akāciju galotnēs.",
+      "when": "Novērtēts 2020. gada 30. aprīlī un publicēts 2020. gadā kā apdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības Sarkanajā sarakstā ar aptuveni 6 700 līdz 67 000 pieaugušu īpatņu un sarūkošu populācijas tendenci.",
+      "humanRole": "Strauja Āfrikas zālāju pārvēršana aramzemē un intensīva ganīšana, savannu aizaugšana ar krūmiem, bieži nekontrolēti ugunsgrēki, sadursmes ar elektrolīnijām un žogiem, kā arī traucēšana ligzdošanas vietās izraisījušas krasu skaita samazināšanos lielā daļā areāla.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Sagittarius serpentarius, Apdraudēto sugu Sarkanais saraksts (2020)",
+          "url": "https://www.iucnredlist.org/species/22696221/173647556"
+        },
+        {
+          "label": "Mičiganas Universitātes Zooloģijas muzejs, dzīvnieku daudzveidības datubāze: Sagittarius serpentarius",
+          "url": "https://animaldiversity.org/accounts/Sagittarius_serpentarius/"
+        },
+        {
+          "label": "Globālā bioloģiskās daudzveidības informācijas sistēma: Sagittarius serpentarius, vietējie nosaukumi no Dzīvības kataloga",
+          "url": "https://www.gbif.org/species/5229409"
+        },
+        {
+          "label": "Latvijas Universitātes Matemātikas un informātikas institūts: vārdnīcas Tēzaurs šķirklis par sekretārputnu",
+          "url": "https://tezaurs.lv/sekret%C4%81rputns"
+        }
+      ],
+      "image": {
+        "caption": "Sekretārputns atklātā zāļainā savannā Austrumāfrikā.",
+        "credit": "Foto: Gary T. Leavens, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

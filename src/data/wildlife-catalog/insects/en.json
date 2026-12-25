@@ -609,6 +609,80 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 3.0",
         "filePageLabel": "File page"
       }
+    },
+    "yellow-spotted-whiteface": {
+      "commonName": "Yellow-spotted whiteface",
+      "nameSource": "https://www.iucnredlist.org/species/165486/208838917",
+      "hook": "A dark bog dragonfly marked with a bright lemon-yellow spot on the seventh abdominal segment that breeds in nutrient-poor peat ponds.",
+      "imageAlt": "A yellow-spotted whiteface dragonfly perched on a dry reed stem with clear wings spread, showing its dark body and bright yellow spots along the abdomen",
+      "what": "The yellow-spotted whiteface (Leucorrhinia pectoralis) is a medium-sized darter dragonfly with a body length of 35 to 45 mm. Like other members of its genus, it has a white face and dark wing bases, while mature males carry a conspicuous bright yellow patch on the seventh abdominal segment behind darker red-brown markings. The International Union for Conservation of Nature lists the species as Least Concern in Europe.",
+      "range": "It ranges from Western and Central Europe across the Baltic region, including Latvia, eastward into Western Siberia. It inhabits shallow, sun-warmed, nutrient-poor to moderately nutrient-rich peatland pools, bog lakes, former peat cuttings and sedge-lined forest ponds with submerged aquatic plants.",
+      "story": "Adults are on the wing from May to July, when males patrol sunny stretches of floating vegetation and defend small territories over open water. Females lay eggs directly into shallow water among mosses and submerged stems, and the aquatic larvae develop over 2 to 3 years before emerging as adults.",
+      "when": "Assessed on 6 September 2022 and published in 2024 as Least Concern in the European Red List of the International Union for Conservation of Nature, with an increasing population trend. It is listed under Annexes II and IV of the European Union Habitats Directive and is a specially protected species in Latvia.",
+      "humanRole": "Drainage of peatlands, nutrient enrichment from farming runoff and the stocking of small bog ponds with predatory fish destroy its breeding pools. Where former peat cuttings are rewetted and left fish-free, the species can recolonise quickly.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Leucorrhinia pectoralis, The IUCN Red List of Threatened Species (Europe assessment, 2024)",
+          "url": "https://www.iucnredlist.org/species/165486/208838917"
+        },
+        {
+          "label": "State Institute for the Environment Baden-Württemberg, species profile: yellow-spotted whiteface (Große Moosjungfer, Leucorrhinia pectoralis)",
+          "url": "https://www.lubw.baden-wuerttemberg.de/-/grosse-moosjungfer-leucorrhinia-pectoralis-charpentier-1825"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "GBIF: Leucorrhinia pectoralis, vernacular names from the Catalogue of Life",
+          "url": "https://www.gbif.org/species/1429194"
+        }
+      ],
+      "image": {
+        "caption": "A yellow-spotted whiteface perched on a dry stem in the Drugeon valley, eastern France.",
+        "credit": "Photo: Pmau, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "scarce-heath": {
+      "commonName": "Scarce heath",
+      "nameSource": "https://www.gbif.org/species/1911168",
+      "hook": "A small woodland-edge butterfly whose brown hindwings hide a crisp white band and a row of orange-ringed eyespots underneath.",
+      "imageAlt": "A scarce heath butterfly perched with closed wings on fresh green spruce needles, showing brown wings, a white underside band and a row of black eyespots ringed in orange",
+      "what": "The scarce heath (Coenonympha hero) is a small brown butterfly with a wingspan of 35 mm and a forewing length of 17 mm. Its upper wings are dark brown, while the underside of the hindwing displays a bold white stripe bordered by a row of black eyespots with orange rings. The International Union for Conservation of Nature lists the species as Least Concern in Europe.",
+      "range": "The species occurs locally across temperate Eurasia, from Central and Northern Europe through the Baltic states, including Latvia, eastward to eastern Asia. It depends on sunlit, damp woodland clearings, wet forest meadows and transitional bog margins rich in grasses and sedges.",
+      "story": "The butterfly flies in a single generation each year, typically in late spring and early summer, staying close to sheltered grassy glades. Its caterpillars feed on woodland grasses and sedges and complete their full life cycle in 1 year, spending the winter as larvae near the base of grass tussocks.",
+      "when": "Assessed on 18 April 2023 and published in 2025 as Least Concern in the European Red List of the International Union for Conservation of Nature, with an increasing population trend. Despite its continental status, it is strictly protected in the European Union and listed as a specially protected species in Latvia.",
+      "humanRole": "Drainage of damp forest meadows, dense shading from closed-canopy plantations and the abandonment or intensive mowing of woodland glades reduce suitable habitat. Maintaining open, sunlit forest clearings and wet meadow edges helps local colonies persist.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Coenonympha hero, The IUCN Red List of Threatened Species (Europe assessment, 2025)",
+          "url": "https://www.iucnredlist.org/species/174391/211423528"
+        },
+        {
+          "label": "State Institute for the Environment Baden-Württemberg, species profile: scarce heath (Wald-Wiesenvögelchen, Coenonympha hero)",
+          "url": "https://www.lubw.baden-wuerttemberg.de/-/wald-wiesenvoegelchen-coenonympha-hero-linnaeus-1761"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Institute of Nature Conservation, Polish Academy of Sciences: Polish Red Data Book of Animals, Coenonympha hero (Strzępotek hero)",
+          "url": "https://www.iop.krakow.pl/pckz/opis51c5.html?id=100&je=pl"
+        },
+        {
+          "label": "Red Data Book of Ukraine: Coenonympha hero (Сенница-геро)",
+          "url": "https://redbook-ua.org/ru/item/coenonympha-hero-linnaeus/"
+        }
+      ],
+      "image": {
+        "caption": "A scarce heath butterfly resting on young spruce shoots in Norway.",
+        "credit": "Photo: Bouke ten Cate, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

@@ -606,6 +606,68 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "greater-roadrunner": {
+      "commonName": "Kukawka kalifornijska",
+      "nameSource": "https://www.gbif.org/species/2496459",
+      "hook": "Długoogoniasta pustynna kukułka, która błyskawicznie biega po suchych zaroślach, polując na jaszczurki, węże, skorpiony i duże owady.",
+      "imageAlt": "Kukawka kalifornijska stojąca bokiem na jasnym kamieniu przy czerwonawym pustynnym żwirze, widoczne nakrapiane brązowo-białe upierzenie, nastroszony czub, silne nogi i długi ciemny ogon",
+      "what": "Kukawka kalifornijska (Geococcyx californianus) to duży naziemny ptak z rodziny kukułkowatych o całkowitej długości od 50 do 62 cm, rozpiętości skrzydeł od 43 do 61 cm i masie ciała od 227 do 341 g. Ma nakrapiane brązowo-białe upierzenie, nastroszony ciemny czubek, mocny zakrzywiony dziób, silne nogi oraz długi stopniowany ogon służący do utrzymywania równowagi podczas biegu. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za gatunek najmniejszej troski.",
+      "range": "Zamieszkuje suche i półsuche pustynie, zakrzewienia oraz otwarte zarośla w południowo-zachodnich i południowo-środkowych Stanach Zjednoczonych oraz na znacznym obszarze północnego i środkowego Meksyku.",
+      "story": "Choć potrafi przelatywać krótkie odcinki, większość czasu spędza na ziemi, ścigając szybką zdobycz, w tym jaszczurki, węże, gryzonie, skorpiony i owady. Oszczędza wodę, czerpiąc niemal całą wilgoć z pokarmu i wydalając nadmiar soli przez gruczoły koło oczu, a w chłodne pustynne poranki ogrzewa się, wystawiając ciemną skórę grzbietu na słońce.",
+      "when": "Gatunek oceniony 29 czerwca 2022 roku i opublikowany w 2022 roku jako gatunek najmniejszej troski na Czerwonej Liście Międzynarodowej Unii Ochrony Przyrody, z szacowaną liczbą 1,4 miliona dorosłych osobników i rosnącym trendem populacji.",
+      "humanRole": "Ptak dobrze znosi umiarkowanie przekształcone otwarte krajobrazy i miejscami rozszerza zasięg tam, gdzie utrzymują się zarośla oraz otwarty teren, choć rozrost miast, ruch drogowy i fragmentacja siedlisk mogą lokalnie ograniczać jego liczebność.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Geococcyx californianus, Czerwona Lista Gatunków Zagrożonych (2022)",
+          "url": "https://www.iucnredlist.org/species/22684458/152321922"
+        },
+        {
+          "label": "Muzeum Zoologii Uniwersytetu Michigan, baza wiedzy o różnorodności zwierząt: Geococcyx californianus",
+          "url": "https://animaldiversity.org/accounts/Geococcyx_californianus/"
+        },
+        {
+          "label": "Globalny System Informacji o Bioróżnorodności: Geococcyx californianus, nazwy zwyczajowe z Katalogu Życia",
+          "url": "https://www.gbif.org/species/2496459"
+        }
+      ],
+      "image": {
+        "caption": "Kukawka kalifornijska w pobliżu Las Vegas w stanie Nevada w Stanach Zjednoczonych.",
+        "credit": "Zdjęcie: Stan Shebs, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 3.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "greater-bilby": {
+      "commonName": "Wielkouch króliczy",
+      "nameSource": "https://www.gbif.org/species/5219460",
+      "hook": "Nocny torbacz australijskich pustyń o długich uszach i spiczastym pysku, kopiący głębokie spiralne nory chroniące przed dziennym upałem.",
+      "imageAlt": "Wielkouch króliczy sfotografowany w czerwonym świetle nocnym na piaszczystym podłożu, widoczne bardzo długie stojące uszy, spiczasty pysk, miękkie futro i czarno-biały ogon",
+      "what": "Wielkouch króliczy (Macrotis lagotis) to kopiący nory pustynny torbacz o długości ciała od 29 do 55 cm i masie od 600 do 2500 g, przy czym samce są znacznie większe od samic. Łatwo go rozpoznać po długich, prawie nagich uszach, spiczastym pysku, jedwabistym niebieskoszarym futrze oraz długim ogonie zakończonym białym czubkiem. Międzynarodowa Unia Ochrony Przyrody uznaje go za gatunek narażony na wyginięcie.",
+      "range": "Niegdyś szeroko rozpowszechniony na suchych i półsuchych obszarach kontynentalnej Australii, obecnie przetrwał w rozproszonych dzikich populacjach na pustyniach Tanami, Gibsona i Wielkiej Pustyni Piaszczystej, w regionach Pilbara i Kimberley w Australii Zachodniej i na Terytorium Północnym, a także w niewielkich ostojach w południowo-zachodnim Queenslandzie i w ogrodzonych rezerwatach.",
+      "story": "Prowadzi ściśle nocny tryb życia, spędzając gorące dni w głębokich spiralnych norach ciągnących się na kilka metrów, a nocą żeruje na owadach, larwach, nasionach, cebulkach i grzybach. Polega przede wszystkim na doskonałym węchu i słuchu, a całą potrzebną wodę uzyskuje z pożywienia bez konieczności picia.",
+      "when": "Gatunek oceniony 15 czerwca 2015 roku i opublikowany w 2016 roku jako narażony na wyginięcie na Czerwonej Liście Międzynarodowej Unii Ochrony Przyrody, z szacowaną liczbą 9 000 dorosłych osobników i malejącym trendem populacji.",
+      "humanRole": "Drapieżnictwo sprowadzonych lisów rudych i zdziczałych kotów, konkurencja ze strony zdziczałych królików i bydła oraz zmieniony reżim pożarów pustynnych doprowadziły do wyginięcia gatunku na większości dawnego zasięgu. Ogrodzone ostoje wolne od drapieżników, właściwe zarządzanie pożarami i programy reintrodukcji pomagają chronić ocalałe populacje.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Macrotis lagotis, Czerwona Lista Gatunków Zagrożonych (2016)",
+          "url": "https://www.iucnredlist.org/species/12650/21967189"
+        },
+        {
+          "label": "Muzeum Zoologii Uniwersytetu Michigan, baza wiedzy o różnorodności zwierząt: Macrotis lagotis",
+          "url": "https://animaldiversity.org/accounts/Macrotis_lagotis/"
+        },
+        {
+          "label": "Globalny System Informacji o Bioróżnorodności: Macrotis lagotis, nazwy zwyczajowe z Katalogu Życia",
+          "url": "https://www.gbif.org/species/5219460"
+        }
+      ],
+      "image": {
+        "caption": "Wielkouch króliczy w czerwonym oświetleniu nocnym w Adelajdzie w Australii Południowej.",
+        "credit": "Zdjęcie: Mertie, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa 2.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

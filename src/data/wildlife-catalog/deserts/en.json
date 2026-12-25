@@ -603,6 +603,68 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
         "filePageLabel": "File page"
       }
+    },
+    "greater-roadrunner": {
+      "commonName": "Greater roadrunner",
+      "nameSource": "https://www.iucnredlist.org/species/22684458/152321922",
+      "hook": "A long-tailed desert cuckoo that sprints across arid scrub on foot to hunt lizards, snakes, scorpions and large insects.",
+      "imageAlt": "A greater roadrunner standing in side profile on pale stone beside reddish desert gravel, showing its mottled brown and white plumage, shaggy crest, sturdy legs and long dark tail",
+      "what": "The greater roadrunner (Geococcyx californianus) is a large terrestrial cuckoo measuring 50 to 62 cm in total length, with a wingspan of 43 to 61 cm and a body mass of 227 to 341 g. It has mottled brown and white plumage, a shaggy dark crest, a strong curved bill, sturdy legs and a long graduated tail used for balance while running. The International Union for Conservation of Nature lists the species as Least Concern.",
+      "range": "It inhabits arid and semi-arid deserts, scrublands, chaparral and open brush across the southwestern and south-central United States and much of northern and central Mexico.",
+      "story": "Although able to fly short distances, the greater roadrunner spends most of its time on the ground chasing fast-moving prey such as lizards, snakes, rodents, scorpions and insects. It conserves water by obtaining most of its moisture from prey and excreting excess salt through glands near its eyes, and it warms up on cool desert mornings by exposing dark skin on its back to sunlight.",
+      "when": "Assessed on 29 June 2022 and published in 2022 as Least Concern on the Red List of the International Union for Conservation of Nature, with an estimated 1.4 million mature individuals and an increasing population trend.",
+      "humanRole": "The species tolerates moderately altered open landscapes and has expanded locally where brush and open ground persist, though urban sprawl, road traffic and habitat fragmentation can reduce local numbers.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Geococcyx californianus, The IUCN Red List of Threatened Species (2022)",
+          "url": "https://www.iucnredlist.org/species/22684458/152321922"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Geococcyx californianus (greater roadrunner)",
+          "url": "https://animaldiversity.org/accounts/Geococcyx_californianus/"
+        },
+        {
+          "label": "GBIF: Geococcyx californianus, vernacular names from the Catalogue of Life",
+          "url": "https://www.gbif.org/species/2496459"
+        }
+      ],
+      "image": {
+        "caption": "A greater roadrunner near Las Vegas, Nevada, United States.",
+        "credit": "Photo: Stan Shebs, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 3.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "greater-bilby": {
+      "commonName": "Greater bilby",
+      "nameSource": "https://www.gbif.org/species/5219460",
+      "hook": "A nocturnal Australian desert marsupial with rabbit-like ears and a long pointed snout that digs deep spiral burrows to escape daytime heat.",
+      "imageAlt": "A greater bilby photographed under red nocturnal light on sandy ground, showing its very long upright ears, pointed snout, soft fur and black-and-white tail",
+      "what": "The greater bilby (Macrotis lagotis) is a burrowing desert marsupial with a head and body length of 29 to 55 cm and a body mass of 600 to 2500 g, with males growing much larger than females. It is easily recognised by its long naked ears, pointed snout, silky blue-grey fur and long tail tipped with a white crest. The International Union for Conservation of Nature lists the species as Vulnerable.",
+      "range": "Once widespread across arid and semi-arid mainland Australia, the greater bilby now survives in scattered wild populations across parts of the Tanami, Gibson and Great Sandy deserts, the Pilbara and Kimberley in Western Australia and the Northern Territory, plus small pockets in southwestern Queensland and fenced conservation reserves.",
+      "story": "Strictly nocturnal, the bilby spends hot desert days inside deep spiralling burrows up to several metres long and emerges at night to forage for insects, larvae, seeds, bulbs and fungi. It relies on an acute sense of smell and hearing rather than eyesight, and gets all the moisture it needs from its food without drinking free water.",
+      "when": "Assessed on 15 June 2015 and published in 2016 as Vulnerable on the Red List of the International Union for Conservation of Nature, with an estimated 9,000 mature individuals and a decreasing population trend.",
+      "humanRole": "Predation by introduced red foxes and feral cats, competition from feral rabbits and livestock, and altered desert fire regimes wiped the species out from most of its former range. Predator-free fenced sanctuaries, Indigenous ranger fire management and reintroduction programmes now help protect remaining populations.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Macrotis lagotis, The IUCN Red List of Threatened Species (2016)",
+          "url": "https://www.iucnredlist.org/species/12650/21967189"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Macrotis lagotis (greater bilby)",
+          "url": "https://animaldiversity.org/accounts/Macrotis_lagotis/"
+        },
+        {
+          "label": "GBIF: Macrotis lagotis, vernacular names from the Catalogue of Life",
+          "url": "https://www.gbif.org/species/5219460"
+        }
+      ],
+      "image": {
+        "caption": "A greater bilby under red nocturnal viewing light in Adelaide, South Australia.",
+        "credit": "Photo: Mertie, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution 2.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

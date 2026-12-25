@@ -1811,6 +1811,288 @@
         "added": "2026-12-24",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "greater-roadrunner",
+      "scientificName": "Geococcyx californianus",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "deserts",
+      "tags": [],
+      "group": "bird",
+      "taxon": {
+        "class": "Aves",
+        "order": "Cuculiformes",
+        "family": "Cuculidae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-25",
+        "assessmentUrl": "https://www.iucnredlist.org/species/22684458/152321922",
+        "iucnTaxonId": "22684458"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "NA"
+          ],
+          "countries": [
+            "US",
+            "MX"
+          ]
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.56,
+          "unit": "m",
+          "mean": 0.56,
+          "range": [
+            0.5,
+            0.62
+          ],
+          "confidence": "range_midpoint",
+          "basis": "total length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-roadrunner-len",
+              "url": "https://animaldiversity.org/accounts/Geococcyx_californianus/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Geococcyx californianus (greater roadrunner)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                50,
+                62
+              ],
+              "quote": "Range length 50 to 62 cm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-25"
+        },
+        "wingspan": {
+          "value": 0.52,
+          "unit": "m",
+          "mean": 0.52,
+          "range": [
+            0.43,
+            0.61
+          ],
+          "confidence": "range_midpoint",
+          "basis": "wingspan",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-roadrunner-ws",
+              "url": "https://animaldiversity.org/accounts/Geococcyx_californianus/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Geococcyx californianus (greater roadrunner)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                43,
+                61
+              ],
+              "quote": "Range wingspan 43 to 61 cm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-25"
+        },
+        "mass": {
+          "value": 0.284,
+          "unit": "kg",
+          "mean": 0.284,
+          "range": [
+            0.227,
+            0.341
+          ],
+          "confidence": "range_midpoint",
+          "basis": "adult body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-roadrunner-mass",
+              "url": "https://animaldiversity.org/accounts/Geococcyx_californianus/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Geococcyx californianus (greater roadrunner)",
+              "use": "counted",
+              "unit": "g",
+              "range": [
+                227,
+                341
+              ],
+              "quote": "Range mass 227 to 341 g"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-25"
+        }
+      },
+      "image": {
+        "file": "greater-roadrunner.webp",
+        "kind": "photo",
+        "credit": "Stan Shebs / Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geococcyx_californianus_1.jpg",
+        "width": 1200,
+        "height": 1017,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Geococcyx californianus, The IUCN Red List of Threatened Species (2022)",
+          "url": "https://www.iucnredlist.org/species/22684458/152321922"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Geococcyx californianus (greater roadrunner)",
+          "url": "https://animaldiversity.org/accounts/Geococcyx_californianus/"
+        },
+        {
+          "label": "GBIF: Geococcyx californianus, vernacular names from the Catalogue of Life",
+          "url": "https://www.gbif.org/species/2496459"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-daily-2026-12-25",
+        "added": "2026-12-25",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "greater-bilby",
+      "scientificName": "Macrotis lagotis",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "deserts",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Peramelemorphia",
+        "family": "Thylacomyidae"
+      },
+      "iucn": {
+        "category": "VU",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-25",
+        "assessmentUrl": "https://www.iucnredlist.org/species/12650/21967189",
+        "iucnTaxonId": "12650"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "OC"
+          ],
+          "countries": [
+            "AU"
+          ]
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.42,
+          "unit": "m",
+          "mean": 0.42,
+          "range": [
+            0.29,
+            0.55
+          ],
+          "confidence": "range_midpoint",
+          "basis": "head and body length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-bilby-len",
+              "url": "https://animaldiversity.org/accounts/Macrotis_lagotis/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Macrotis lagotis (greater bilby)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                29,
+                55
+              ],
+              "quote": "Range length 29 to 55 cm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-25"
+        },
+        "mass": {
+          "value": 1.55,
+          "unit": "kg",
+          "mean": 1.55,
+          "range": [
+            0.6,
+            2.5
+          ],
+          "confidence": "range_midpoint",
+          "basis": "adult body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-bilby-mass",
+              "url": "https://animaldiversity.org/accounts/Macrotis_lagotis/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Macrotis lagotis (greater bilby)",
+              "use": "counted",
+              "unit": "g",
+              "range": [
+                600,
+                2500
+              ],
+              "quote": "Range mass 600 to 2500 g"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-25"
+        }
+      },
+      "image": {
+        "file": "greater-bilby.webp",
+        "kind": "photo",
+        "credit": "Mertie / Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greater_bilby_-_Macrotis_lagotis.jpg",
+        "width": 1000,
+        "height": 666,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Macrotis lagotis, The IUCN Red List of Threatened Species (2016)",
+          "url": "https://www.iucnredlist.org/species/12650/21967189"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Macrotis lagotis (greater bilby)",
+          "url": "https://animaldiversity.org/accounts/Macrotis_lagotis/"
+        },
+        {
+          "label": "GBIF: Macrotis lagotis, vernacular names from the Catalogue of Life",
+          "url": "https://www.gbif.org/species/5219460"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-daily-2026-12-25",
+        "added": "2026-12-25",
+        "suppliedBy": []
+      }
     }
   ]
 }

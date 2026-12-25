@@ -605,6 +605,68 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "greater-roadrunner": {
+      "commonName": "Lielā skrējējdzeguze",
+      "nameSource": "https://www.gbif.org/species/2496459",
+      "hook": "Garastaina tuksnešu dzeguze, kas ātri skrien pa sausiem krūmājiem un medī ķirzakas, čūskas, skorpionus un lielus kukaiņus.",
+      "imageAlt": "Lielā skrējējdzeguze stāv sānskatā uz gaiša akmens pie sarkanīgas tuksneša grants, redzams raibs brūni balts apspalvojums, cekuls, stipras kājas un gara tumša aste",
+      "what": "Lielā skrējējdzeguze (Geococcyx californianus) ir liela uz zemes dzīvojoša dzeguze, kuras kopējais garums ir no 50 līdz 62 cm, spārnu plētums no 43 līdz 61 cm un ķermeņa masa no 227 līdz 341 g. Tai ir raibs brūni balts apspalvojums, spurains tumšs cekuls, spēcīgs izliekts knābis, stipras kājas un gara pakāpeniska aste, kas palīdz noturēt līdzsvaru skrienot. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā neapdraudētu.",
+      "range": "Suga apdzīvo sausus un pussausus tuksnešus, krūmājus un atklātus apvidus Amerikas Savienoto Valstu dienvidrietumos un dienvidu centrālajā daļā, kā arī lielā daļā Meksikas ziemeļu un centrālās teritorijas.",
+      "story": "Lai gan putns spēj lidot nelielus attālumus, lielāko daļu laika tas pavada uz zemes, dzenoties pakaļ ātram medījumam, tostarp ķirzakām, čūskām, grauzējiem, skorpioniem un kukaiņiem. Gandrīz visu nepieciešamo mitrumu tas uzņem ar barību un lieko sāli izvada caur dziedzeriem pie acīm, bet vēsos tuksneša rītos sasildās, pagriežot pret sauli tumšo muguras ādu.",
+      "when": "Novērtēta 2022. gada 29. jūnijā un publicēta 2022. gadā kā neapdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības Sarkanajā sarakstā ar aptuveni 1,4 miljoni pieaugušu īpatņu un pieaugošu populācijas tendenci.",
+      "humanRole": "Putns spēj pielāgoties mēreni pārveidotām atklātām ainavām un vietām paplašina izplatību tur, kur saglabājas krūmāji un atklāta zeme, lai gan pilsētu izplešanās, autotransports un biotopu sadrumstalotība var samazināt vietējo skaitu.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Geococcyx californianus, Apdraudēto sugu Sarkanais saraksts (2022)",
+          "url": "https://www.iucnredlist.org/species/22684458/152321922"
+        },
+        {
+          "label": "Mičiganas Universitātes Zooloģijas muzejs, dzīvnieku daudzveidības datubāze: Geococcyx californianus",
+          "url": "https://animaldiversity.org/accounts/Geococcyx_californianus/"
+        },
+        {
+          "label": "Globālā bioloģiskās daudzveidības informācijas sistēma: Geococcyx californianus, vietējie nosaukumi no Dzīvības kataloga",
+          "url": "https://www.gbif.org/species/2496459"
+        }
+      ],
+      "image": {
+        "caption": "Lielā skrējējdzeguze netālu no Lasvegasas Nevadas štatā, Amerikas Savienotajās Valstīs.",
+        "credit": "Foto: Stan Shebs, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 3.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "greater-bilby": {
+      "commonName": "Macrotis lagotis",
+      "nameSource": "https://www.iucnredlist.org/species/12650/21967189",
+      "hook": "Nakts Austrālijas tuksnešu somainis ar ļoti garām ausīm un smailu purnu, kas rok dziļas spirālveida alas, lai paslēptos no dienas svelmes.",
+      "imageAlt": "Macrotis lagotis nofotografēts sarkanā nakts apgaismojumā uz smilšainas zemes, redzamas ļoti garas stāvas ausis, smails purns, mīksts kažoks un melnbalta aste",
+      "what": "Macrotis lagotis ir alas rokošs tuksnešu somainis, kura ķermeņa garums ir no 29 līdz 55 cm un masa no 600 līdz 2500 g, turklāt tēviņi izaug ievērojami lielāki par mātītēm. To viegli atpazīt pēc garajām kailajām ausīm, smailā purna, zīdainā zilganpelēkā kažoka un garās astes ar baltu galu. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā jutīgu.",
+      "range": "Kādreiz plaši izplatīta sausajos un pussausajos Austrālijas kontinentālajos apgabalos, šodien suga saglabājusies izkliedētās savvaļas populācijās Tanami, Gibsona un Lielajā Smilšu tuksnesī, Pilbaras un Kimberlijas reģionos Rietumaustrālijā un Ziemeļu teritorijā, kā arī nelielās vietās Kvīnslendas dienvidrietumos un iežogotos rezervātos.",
+      "story": "Šis dzīvnieks ir izteikti aktīvs naktī: karsto dienu tas pavada dziļās spirālveida alās vairāku metru garumā, bet tumsā dodas meklēt kukaiņus, kāpurus, sēklas, sīpolus un sēnes. Tas galvenokārt paļaujas uz smalku ožu un dzirdi un visu nepieciešamo mitrumu uzņem ar barību, nedzerot brīvu ūdeni.",
+      "when": "Novērtēta 2015. gada 15. jūnijā un publicēta 2016. gadā kā jutīga suga Starptautiskās dabas un dabas resursu aizsardzības savienības Sarkanajā sarakstā ar aptuveni 9 000 pieaugušu īpatņu un sarūkošu populācijas tendenci.",
+      "humanRole": "Ievesto rudo lapsu un savvaļas kaķu plēsība, konkurence ar savvaļas trušiem un mājlopiem, kā arī mainītais tuksnešu ugunsgrēku režīms iznīcināja sugu lielākajā daļā tās agrākā areāla. Iežogoti rezervāti bez ievestajiem plēsējiem, ugunsgrēku apsaimniekošana un reintrodukcijas programmas palīdz aizsargāt atlikušās populācijas.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Macrotis lagotis, Apdraudēto sugu Sarkanais saraksts (2016)",
+          "url": "https://www.iucnredlist.org/species/12650/21967189"
+        },
+        {
+          "label": "Mičiganas Universitātes Zooloģijas muzejs, dzīvnieku daudzveidības datubāze: Macrotis lagotis",
+          "url": "https://animaldiversity.org/accounts/Macrotis_lagotis/"
+        },
+        {
+          "label": "Globālā bioloģiskās daudzveidības informācijas sistēma: Macrotis lagotis, vietējie nosaukumi no Dzīvības kataloga",
+          "url": "https://www.gbif.org/species/5219460"
+        }
+      ],
+      "image": {
+        "caption": "Macrotis lagotis sarkanā nakts novērošanas apgaismojumā Adelaidē, Dienvidaustrālijā.",
+        "credit": "Foto: Mertie, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce 2.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

@@ -1394,6 +1394,107 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
         "filePageLabel": "File page"
       }
+    },
+    "aye-aye": {
+      "commonName": "Aye-aye",
+      "nameSource": "https://www.iucnredlist.org/species/6302/115560793",
+      "hook": "Madagascar's largest nocturnal primate, which taps hollow branches and fishes wood-boring grubs out with a skeletal middle finger.",
+      "imageAlt": "Close-up of an aye-aye looking straight ahead against a dark background, showing its large rounded ears, bright amber eyes, dark coarse fur and long slender fingers resting on twigs",
+      "what": "The aye-aye (Daubentonia madagascariensis) is the world's largest nocturnal primate, with a head and body length of 36 to 44 cm and an adult body mass of 2570 to 2615 g. It has coarse dark fur, huge leathery ears, continuously growing rodent-like incisors and a thin, elongated third finger on each hand. The International Union for Conservation of Nature lists the species as Endangered.",
+      "range": "Endemic to Madagascar, the aye-aye lives at low densities in eastern rainforests, northwestern deciduous forests, coastal forests and secondary woodlands across much of the island's remaining forest belt.",
+      "story": "At night the aye-aye taps tree trunks and dead branches with its slender middle finger, listening for hollow tunnels made by wood-boring insect larvae. Once it locates a cavity, it gnaws through the bark with its sharp incisors and hooks the grub out with the same elongated finger, also feeding on seeds, nectar and fungi.",
+      "when": "Assessed on 7 May 2018 and published in 2020 as Endangered on the Red List of the International Union for Conservation of Nature, with a decreasing population trend driven by rapid forest loss.",
+      "humanRole": "Slash-and-burn agriculture, illegal logging and charcoal production continue to shrink and fragment Madagascar's forests, while local beliefs in parts of the island still lead people to kill aye-ayes on sight. Protected areas and community conservation education are central to its survival.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Daubentonia madagascariensis, The IUCN Red List of Threatened Species (2020)",
+          "url": "https://www.iucnredlist.org/species/6302/115560793"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Daubentonia madagascariensis (aye-aye)",
+          "url": "https://animaldiversity.org/accounts/Daubentonia_madagascariensis/"
+        },
+        {
+          "label": "GBIF: Daubentonia madagascariensis, vernacular names from the Catalogue of Life",
+          "url": "https://www.gbif.org/species/5219587"
+        },
+        {
+          "label": "Board of the Eurasian Economic Commission, Decision No. 134 of 16 August 2012, section 2.7: wild fauna and flora species covered by CITES, with Russian names",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        }
+      ],
+      "image": {
+        "caption": "An aye-aye photographed in Antananarivo, Madagascar.",
+        "credit": "Photo: Frank Vassen, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution 2.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "kemps-ridley-sea-turtle": {
+      "commonName": "Kemp's ridley",
+      "nameSource": "https://www.iucnredlist.org/species/11533/155057916",
+      "hook": "The smallest and most imperilled sea turtle in the world, famous for synchronised daytime mass nestings on Gulf of Mexico beaches.",
+      "imageAlt": "A Kemp's ridley sea turtle crawling across wet dark sand beside white ocean surf, showing its broad grey-olive rounded carapace and scaly flippers",
+      "what": "Kemp's ridley (Lepidochelys kempii) is the smallest of all marine turtles, with a carapace length of 55 to 75 cm, averaging 65 cm, and an adult body mass of 30 to 50 kg. Adults have a broad, nearly circular grey-olive shell and a pale yellowish underside, with a strong hooked beak suited for crushing crabs and shellfish. The International Union for Conservation of Nature lists the species as Critically Endangered.",
+      "range": "Adults live mainly in shallow coastal waters of the Gulf of Mexico, while juveniles also disperse along the Atlantic coast of the United States and occasionally reach European waters. Nearly all nesting is concentrated on beaches in Tamaulipas and Veracruz in Mexico, with smaller numbers in Texas.",
+      "story": "Unlike most sea turtles that nest alone at night, female Kemp's ridleys gather offshore and come ashore together in daytime mass nesting events known as arribadas. They forage in shallow muddy and sandy bays on swimming crabs, shrimp, molluscs and jellyfish.",
+      "when": "Assessed on 14 January 2019 and published in 2019 as Critically Endangered on the Red List of the International Union for Conservation of Nature, with an estimated 22,341 mature individuals and an unknown recent population trend.",
+      "humanRole": "Decades of intense egg harvesting and accidental drowning in shrimp trawl nets drove the nesting population to the brink of collapse in the late twentieth century. Strict beach protection in Mexico and mandatory turtle excluder devices in trawl fisheries aided partial recovery, though bycatch, oil spills and coastal development remain serious threats.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Lepidochelys kempii, The IUCN Red List of Threatened Species (2019)",
+          "url": "https://www.iucnredlist.org/species/11533/155057916"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Lepidochelys kempii (Kemp's ridley)",
+          "url": "https://animaldiversity.org/accounts/Lepidochelys_kempii/"
+        },
+        {
+          "label": "GBIF: Lepidochelys kempii, vernacular names from the Catalogue of Life",
+          "url": "https://www.gbif.org/species/2442165"
+        }
+      ],
+      "image": {
+        "caption": "A Kemp's ridley sea turtle on the beach near Barra del Tordo in Tamaulipas, Mexico.",
+        "credit": "Photo: William L. Farr, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "secretarybird": {
+      "commonName": "Secretarybird",
+      "nameSource": "https://www.iucnredlist.org/species/22696221/173647556",
+      "hook": "A tall, long-legged African raptor crowned with black quill-like plumes that stalks open grasslands on foot and kills snakes with rapid stomping kicks.",
+      "imageAlt": "A secretarybird standing in tall dry savanna grass with its crown of black crest feathers fanned out, showing its pale grey plumage, orange bare facial skin and dark wingtips",
+      "what": "The secretarybird (Sagittarius serpentarius) is a large terrestrial bird of prey with a wingspan of 1.2 to 1.35 m and an adult body mass of 2.3 to 4.27 kg. It combines an eagle-like hooked bill and bare orange-red face with long crane-like legs, pale grey body feathers, black thighs and a distinctive crest of long black plumes behind its head. The International Union for Conservation of Nature lists the species as Endangered.",
+      "range": "It occurs widely across sub-Saharan Africa, from Senegal and Ethiopia south to South Africa, favouring open grasslands, savannas, lightly wooded plains and arid steppes while avoiding dense forests and extreme deserts.",
+      "story": "Secretarybirds walk long distances each day across open grass in pairs or alone, flushing insects, lizards, rodents and venomous snakes and subduing prey with powerful, precisely aimed kicks before swallowing it. Despite spending most of the day on foot, they soar high on thermals and build large flat stick nests atop flat-crowned acacia trees.",
+      "when": "Assessed on 30 April 2020 and published in 2020 as Endangered on the Red List of the International Union for Conservation of Nature, with an estimated 6,700 to 67,000 mature individuals and a decreasing population trend.",
+      "humanRole": "Rapid conversion of African grasslands to cropland and intensive grazing, bush encroachment, frequent uncontrolled fires, collisions with power lines and fences, and disturbance at nest sites have driven steep declines across much of its range.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Sagittarius serpentarius, The IUCN Red List of Threatened Species (2020)",
+          "url": "https://www.iucnredlist.org/species/22696221/173647556"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Sagittarius serpentarius (secretarybird)",
+          "url": "https://animaldiversity.org/accounts/Sagittarius_serpentarius/"
+        },
+        {
+          "label": "GBIF: Sagittarius serpentarius, vernacular names from the Catalogue of Life",
+          "url": "https://www.gbif.org/species/5229409"
+        },
+        {
+          "label": "Institute of Mathematics and Computer Science, University of Latvia: Tēzaurs dictionary entry for sekretārputns",
+          "url": "https://tezaurs.lv/sekret%C4%81rputns"
+        }
+      ],
+      "image": {
+        "caption": "A secretarybird in open savanna grass in East Africa.",
+        "credit": "Photo: Gary T. Leavens, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }
