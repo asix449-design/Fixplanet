@@ -1405,6 +1405,107 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "aye-aye": {
+      "commonName": "Palczak madagaskarski",
+      "nameSource": "https://www.gbif.org/species/5219587",
+      "hook": "Największy nocny naczelny Madagaskaru, który opukuje puste gałęzie i wydobywa larwy owadów z drewna wyjątkowo cienkim środkowym palcem.",
+      "imageAlt": "Zbliżenie palczaka madagaskarskiego patrzącego na wprost na ciemnym tle, widoczne duże zaokrąglone uszy, jasne bursztynowe oczy, szorstkie ciemne futro i długie smukłe palce na gałązkach",
+      "what": "Palczak madagaskarski (Daubentonia madagascariensis) jest największym nocnym naczelnym świata o długości ciała od 36 do 44 cm i masie dorosłych osobników od 2570 do 2615 g. Ma szorstkie ciemne futro, ogromne skórzaste uszy, stale rosnące siekacze podobne do gryzoni oraz długi, bardzo cienki trzeci palec u każdej dłoni. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za zagrożony wyginięciem.",
+      "range": "Jest endemitem Madagaskaru, żyjącym w niewielkim zagęszczeniu we wschodnich lasach deszczowych, północno-zachodnich lasach liściastych, lasach przybrzeżnych oraz wtórnych zadrzewieniach w obrębie zachowanego pasa leśnego wyspy.",
+      "story": "Nocą palczak opukuje pnie i martwe gałęzie smukłym środkowym palcem, nasłuchując pustych korytarzy wydrążonych przez larwy owadów. Po odnalezieniu komory przegryza korę ostrymi siekaczami i wyciąga larwę wydłużonym palcem; zjada również nasiona, nektar i grzyby.",
+      "when": "Gatunek oceniony 7 maja 2018 roku i opublikowany w 2020 roku jako zagrożony wyginięciem na Czerwonej Liście Międzynarodowej Unii Ochrony Przyrody z malejącym trendem populacji wywołanym szybką utratą lasów.",
+      "humanRole": "Rolnictwo żarowe, nielegalna wycinka i produkcja węgla drzewnego nadal zmniejszają i dzielą lasy Madagaskaru, a lokalne przesądy w części wyspy wciąż prowadzą do zabijania napotkanych zwierząt. Obszary chronione i edukacja przyrodnicza wśród mieszkańców są kluczowe dla przetrwania gatunku.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Daubentonia madagascariensis, Czerwona Lista Gatunków Zagrożonych (2020)",
+          "url": "https://www.iucnredlist.org/species/6302/115560793"
+        },
+        {
+          "label": "Muzeum Zoologii Uniwersytetu Michigan, baza wiedzy o różnorodności zwierząt: Daubentonia madagascariensis",
+          "url": "https://animaldiversity.org/accounts/Daubentonia_madagascariensis/"
+        },
+        {
+          "label": "Globalny System Informacji o Bioróżnorodności: Daubentonia madagascariensis, nazwy zwyczajowe z Katalogu Życia",
+          "url": "https://www.gbif.org/species/5219587"
+        },
+        {
+          "label": "Kolegium Euroazjatyckiej Komisji Gospodarczej, decyzja nr 134 z 16 sierpnia 2012 roku, sekcja 2.7: gatunki dzikiej fauny i flory",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        }
+      ],
+      "image": {
+        "caption": "Palczak madagaskarski sfotografowany w Antananarywie na Madagaskarze.",
+        "credit": "Zdjęcie: Frank Vassen, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa 2.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "kemps-ridley-sea-turtle": {
+      "commonName": "Żółw zatokowy",
+      "nameSource": "https://www.gbif.org/species/2442165",
+      "hook": "Najmniejszy i najbardziej zagrożony żółw morski na świecie, słynący ze zsynchronizowanych dziennych masowych lęgów na plażach Zatoki Meksykańskiej.",
+      "imageAlt": "Żółw zatokowy pełznący po mokrym ciemnym piasku obok białej piany fal morskich, widoczny szeroki zaokrąglony szarooliwkowy pancerz i łuskowate płetwy",
+      "what": "Żółw zatokowy (Lepidochelys kempii) jest najmniejszym ze wszystkich żółwi morskich, osiągając długość karapaksu od 55 do 75 cm, średnio 65 cm, oraz masę dorosłych osobników od 30 do 50 kg. Dorosłe osobniki mają szeroki, niemal okrągły szarooliwkowy pancerz, jasnożółtawy spód i silny haczykowaty dziób przystosowany do rozgryzania krabów i mięczaków. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za krytycznie zagrożony wyginięciem.",
+      "range": "Dorosłe żółwie zamieszkują głównie płytkie wody przybrzeżne Zatoki Meksykańskiej, podczas gdy młode rozpraszają się także wzdłuż atlantyckiego wybrzeża Stanów Zjednoczonych i sporadycznie docierają do wód europejskich. Niemal wszystkie lęgi skupiają się na plażach meksykańskich stanów Tamaulipas i Veracruz oraz w mniejszej liczbie w Teksasie.",
+      "story": "W przeciwieństwie do większości żółwi morskich składających jaja samotnie nocą, samice żółwia zatokowego gromadzą się przy brzegu i wychodzą wspólnie w ciągu dnia podczas masowych lęgów. Żerują w płytkich mulistych i piaszczystych zatokach, żywiąc się krabami, krewetkami, mięczakami i meduzami.",
+      "when": "Gatunek oceniony 14 stycznia 2019 roku i opublikowany w 2019 roku jako krytycznie zagrożony wyginięciem na Czerwonej Liście Międzynarodowej Unii Ochrony Przyrody, z szacowaną liczbą 22 341 dorosłych osobników i nieznanym bieżącym trendem populacji.",
+      "humanRole": "Dziesięciolecia intensywnego wybierania jaj oraz przypadkowe topienie się w sieciach krewetkowych doprowadziły populację lęgową na skraj załamania pod koniec dwudziestego wieku. Ścisła ochrona plaż w Meksyku oraz obowiązkowe urządzenia umożliwiające żółwiom ucieczkę z włoków przyniosły częściową odbudowę, lecz przyłów, wycieki ropy i zabudowa wybrzeży pozostają poważnym zagrożeniem.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Lepidochelys kempii, Czerwona Lista Gatunków Zagrożonych (2019)",
+          "url": "https://www.iucnredlist.org/species/11533/155057916"
+        },
+        {
+          "label": "Muzeum Zoologii Uniwersytetu Michigan, baza wiedzy o różnorodności zwierząt: Lepidochelys kempii",
+          "url": "https://animaldiversity.org/accounts/Lepidochelys_kempii/"
+        },
+        {
+          "label": "Globalny System Informacji o Bioróżnorodności: Lepidochelys kempii, nazwy zwyczajowe z Katalogu Życia",
+          "url": "https://www.gbif.org/species/2442165"
+        }
+      ],
+      "image": {
+        "caption": "Żółw zatokowy na plaży w pobliżu Barra del Tordo w stanie Tamaulipas w Meksyku.",
+        "credit": "Zdjęcie: William L. Farr, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "secretarybird": {
+      "commonName": "Sekretarz",
+      "nameSource": "https://www.gbif.org/species/5229409",
+      "hook": "Wysoki, długonogi afrykański ptak drapieżny z czubem z czarnych piór, który przemierza pieszo otwarte sawanny i zabija węże szybkimi kopnięciami.",
+      "imageAlt": "Sekretarz stojący w wysokiej suchej trawie sawanny z rozłożonym czubem czarnych piór, widoczne jasnoszare upierzenie, pomarańczowa naga skóra na głowie i ciemne końce skrzydeł",
+      "what": "Sekretarz (Sagittarius serpentarius) to duży naziemny ptak drapieżny o rozpiętości skrzydeł od 1,2 do 1,35 m i masie dorosłych osobników od 2,3 do 4,27 kg. Łączy orli haczykowaty dziób i nagą pomarańczowoczerwoną skórę twarzy z długimi nogami przypominającymi żurawia, jasnoszarym upierzeniem, czarnymi nogawicami oraz charakterystycznym czubem długich czarnych piór z tyłu głowy. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za zagrożony wyginięciem.",
+      "range": "Występuje szeroko w Afryce Subsaharyjskiej, od Senegalu i Etiopii po Republikę Południowej Afryki, wybierając otwarte łąki, sawanny, rzadkie zadrzewienia i suche stepy, a unikając gęstych lasów i skrajnych pustyń.",
+      "story": "Sekretarze codziennie przemierzają pieszo duże odległości przez otwarte trawy w parach lub samotnie, wypłaszając owady, jaszczurki, gryzonie oraz jadowite węże i obezwładniając zdobycz silnymi, precyzyjnymi kopnięciami. Mimo naziemnego trybu życia potrafią wysoko szybować na prądach wznoszących i budują rozległe płaskie gniazda z gałęzi na szczytach akacji.",
+      "when": "Gatunek oceniony 30 kwietnia 2020 roku i opublikowany w 2020 roku jako zagrożony wyginięciem na Czerwonej Liście Międzynarodowej Unii Ochrony Przyrody, z szacowaną liczbą od 6 700 do 67 000 dorosłych osobników i malejącym trendem populacji.",
+      "humanRole": "Szybkie przekształcanie afrykańskich obszarów trawiastych w pola uprawne i intensywny wypas, zarastanie sawann krzewami, częste niekontrolowane pożary, kolizje z liniami energetycznymi i ogrodzeniami oraz niepokojenie przy gniazdach spowodowały gwałtowny spadek liczebności na znacznej części zasięgu.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Sagittarius serpentarius, Czerwona Lista Gatunków Zagrożonych (2020)",
+          "url": "https://www.iucnredlist.org/species/22696221/173647556"
+        },
+        {
+          "label": "Muzeum Zoologii Uniwersytetu Michigan, baza wiedzy o różnorodności zwierząt: Sagittarius serpentarius",
+          "url": "https://animaldiversity.org/accounts/Sagittarius_serpentarius/"
+        },
+        {
+          "label": "Globalny System Informacji o Bioróżnorodności: Sagittarius serpentarius, nazwy zwyczajowe z Katalogu Życia",
+          "url": "https://www.gbif.org/species/5229409"
+        },
+        {
+          "label": "Instytut Matematyki i Informatyki Uniwersytetu Łotwy: hasło słownikowe dla sekretārputns w słowniku Tēzaurs",
+          "url": "https://tezaurs.lv/sekret%C4%81rputns"
+        }
+      ],
+      "image": {
+        "caption": "Sekretarz w otwartej trawiastej sawannie we wschodniej Afryce.",
+        "credit": "Zdjęcie: Gary T. Leavens, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

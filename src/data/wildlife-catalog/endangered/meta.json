@@ -5217,6 +5217,391 @@
         "added": "2026-12-24",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "aye-aye",
+      "scientificName": "Daubentonia madagascariensis",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "endangered",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Primates",
+        "family": "Daubentoniidae"
+      },
+      "iucn": {
+        "category": "EN",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-25",
+        "assessmentUrl": "https://www.iucnredlist.org/species/6302/115560793",
+        "iucnTaxonId": "6302"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AF"
+          ],
+          "countries": [
+            "MG"
+          ]
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.4,
+          "unit": "m",
+          "mean": 0.4,
+          "range": [
+            0.36,
+            0.44
+          ],
+          "confidence": "range_midpoint",
+          "basis": "head and body length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-ayeaye-len",
+              "url": "https://animaldiversity.org/accounts/Daubentonia_madagascariensis/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Daubentonia madagascariensis (aye-aye)",
+              "use": "counted",
+              "unit": "mm",
+              "range": [
+                360,
+                440
+              ],
+              "quote": "Range length 360 to 440 mm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-25"
+        },
+        "mass": {
+          "value": 2.59,
+          "unit": "kg",
+          "mean": 2.59,
+          "range": [
+            2.57,
+            2.615
+          ],
+          "confidence": "range_midpoint",
+          "basis": "adult body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-ayeaye-mass",
+              "url": "https://animaldiversity.org/accounts/Daubentonia_madagascariensis/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Daubentonia madagascariensis (aye-aye)",
+              "use": "counted",
+              "unit": "g",
+              "range": [
+                2570,
+                2615
+              ],
+              "quote": "Range mass 2570 to 2615 g"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-25"
+        }
+      },
+      "image": {
+        "file": "aye-aye.webp",
+        "kind": "photo",
+        "credit": "Frank Vassen / Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aye-aye_(Daubentonia_madagascariensis),_Tsimbazaza_Zoo,_Madagascar_(3897947810).jpg",
+        "width": 960,
+        "height": 720,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Daubentonia madagascariensis, The IUCN Red List of Threatened Species (2020)",
+          "url": "https://www.iucnredlist.org/species/6302/115560793"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Daubentonia madagascariensis (aye-aye)",
+          "url": "https://animaldiversity.org/accounts/Daubentonia_madagascariensis/"
+        },
+        {
+          "label": "GBIF: Daubentonia madagascariensis, vernacular names from the Catalogue of Life",
+          "url": "https://www.gbif.org/species/5219587"
+        },
+        {
+          "label": "Board of the Eurasian Economic Commission, Decision No. 134 of 16 August 2012, section 2.7: wild fauna and flora species covered by CITES, with Russian names",
+          "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=236611"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-daily-2026-12-25",
+        "added": "2026-12-25",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "kemps-ridley-sea-turtle",
+      "scientificName": "Lepidochelys kempii",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "endangered",
+      "tags": [],
+      "group": "reptile",
+      "taxon": {
+        "class": "Reptilia",
+        "order": "Testudines",
+        "family": "Cheloniidae"
+      },
+      "iucn": {
+        "category": "CR",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-25",
+        "assessmentUrl": "https://www.iucnredlist.org/species/11533/155057916",
+        "iucnTaxonId": "11533"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "marine"
+        ],
+        "current": {
+          "continents": [
+            "NA"
+          ],
+          "countries": [
+            "MX",
+            "US"
+          ]
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.65,
+          "unit": "m",
+          "mean": 0.65,
+          "range": [
+            0.55,
+            0.75
+          ],
+          "confidence": "range_midpoint",
+          "basis": "carapace length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-kemps-len",
+              "url": "https://animaldiversity.org/accounts/Lepidochelys_kempii/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Lepidochelys kempii (Kemp's ridley)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                55,
+                75
+              ],
+              "quote": "Range length 55 to 75 cm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-25"
+        },
+        "mass": {
+          "value": 40,
+          "unit": "kg",
+          "mean": 40,
+          "range": [
+            30,
+            50
+          ],
+          "confidence": "range_midpoint",
+          "basis": "adult body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-kemps-mass",
+              "url": "https://animaldiversity.org/accounts/Lepidochelys_kempii/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Lepidochelys kempii (Kemp's ridley)",
+              "use": "counted",
+              "unit": "kg",
+              "range": [
+                30,
+                50
+              ],
+              "quote": "Range mass 30 to 50 kg"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-25"
+        }
+      },
+      "image": {
+        "file": "kemps-ridley-sea-turtle.webp",
+        "kind": "photo",
+        "credit": "William L. Farr / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lepidochelys_kempii,_Kemp%E2%80%99s_Ridley_Sea_Turtle,_Tamaulipas.jpg",
+        "width": 1200,
+        "height": 600,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Lepidochelys kempii, The IUCN Red List of Threatened Species (2019)",
+          "url": "https://www.iucnredlist.org/species/11533/155057916"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Lepidochelys kempii (Kemp's ridley)",
+          "url": "https://animaldiversity.org/accounts/Lepidochelys_kempii/"
+        },
+        {
+          "label": "GBIF: Lepidochelys kempii, vernacular names from the Catalogue of Life",
+          "url": "https://www.gbif.org/species/2442165"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-daily-2026-12-25",
+        "added": "2026-12-25",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "secretarybird",
+      "scientificName": "Sagittarius serpentarius",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "endangered",
+      "tags": [],
+      "group": "bird",
+      "taxon": {
+        "class": "Aves",
+        "order": "Accipitriformes",
+        "family": "Sagittariidae"
+      },
+      "iucn": {
+        "category": "EN",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-25",
+        "assessmentUrl": "https://www.iucnredlist.org/species/22696221/173647556",
+        "iucnTaxonId": "22696221"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AF"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "wingspan": {
+          "value": 1.275,
+          "unit": "m",
+          "mean": 1.275,
+          "range": [
+            1.2,
+            1.35
+          ],
+          "confidence": "range_midpoint",
+          "basis": "wingspan",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-secretarybird-ws",
+              "url": "https://animaldiversity.org/accounts/Sagittarius_serpentarius/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Sagittarius serpentarius (secretarybird)",
+              "use": "counted",
+              "unit": "m",
+              "range": [
+                1.2,
+                1.35
+              ],
+              "quote": "Range wingspan 1.2 to 1.35 m"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-25"
+        },
+        "mass": {
+          "value": 3.285,
+          "unit": "kg",
+          "mean": 3.285,
+          "range": [
+            2.3,
+            4.27
+          ],
+          "confidence": "range_midpoint",
+          "basis": "adult body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-secretarybird-mass",
+              "url": "https://animaldiversity.org/accounts/Sagittarius_serpentarius/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Sagittarius serpentarius (secretarybird)",
+              "use": "counted",
+              "unit": "g",
+              "range": [
+                2300,
+                4270
+              ],
+              "quote": "Range mass 2300 to 4270 g"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-25"
+        }
+      },
+      "image": {
+        "file": "secretarybird.webp",
+        "kind": "photo",
+        "credit": "Gary T. Leavens / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sagittarius_serpentarius_376735149.jpg",
+        "width": 1000,
+        "height": 666,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Sagittarius serpentarius, The IUCN Red List of Threatened Species (2020)",
+          "url": "https://www.iucnredlist.org/species/22696221/173647556"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Sagittarius serpentarius (secretarybird)",
+          "url": "https://animaldiversity.org/accounts/Sagittarius_serpentarius/"
+        },
+        {
+          "label": "GBIF: Sagittarius serpentarius, vernacular names from the Catalogue of Life",
+          "url": "https://www.gbif.org/species/5229409"
+        },
+        {
+          "label": "Institute of Mathematics and Computer Science, University of Latvia: Tēzaurs dictionary entry for sekretārputns",
+          "url": "https://tezaurs.lv/sekret%C4%81rputns"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-daily-2026-12-25",
+        "added": "2026-12-25",
+        "suppliedBy": []
+      }
     }
   ]
 }

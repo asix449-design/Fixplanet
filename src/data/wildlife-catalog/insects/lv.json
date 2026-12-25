@@ -608,6 +608,80 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 3.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "yellow-spotted-whiteface": {
+      "commonName": "Spilgtā purvspāre",
+      "nameSource": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu",
+      "hook": "Tumša purvu spāre ar košu citrondzeltenu plankumu uz septītā vēdera posma, kas vairojas barības vielām nabadzīgos kūdras ūdeņos.",
+      "imageAlt": "Spilgtā purvspāre sēž uz sausa niedres stiebra ar izplestiem caurspīdīgiem spārniem, redzams tumšais ķermenis un košie dzeltenie plankumi uz vēdera",
+      "what": "Spilgtā purvspāre (Leucorrhinia pectoralis) ir vidēja izmēra spāre, kuras ķermeņa garums ir no 35 līdz 45 mm. Tāpat kā citām šīs ģints sugām, tai ir balta seja un tumšas spārnu pamatnes, bet pieaugušajiem tēviņiem izceļas košs dzeltens plankums uz septītā vēdera posma aiz tumšākiem sarkanbrūniem plankumiem. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu Eiropā vērtē kā neapdraudētu.",
+      "range": "Suga izplatīta no Rietumeiropas un Centrāleiropas pāri Baltijas reģionam, tostarp Latvijai, uz austrumiem līdz Rietumsibīrijai. Tā apdzīvo seklus, saules sasildītus, barības vielām nabadzīgus līdz vidēji bagātus kūdras purvu dīķus, purva ezeriņus, vecus kūdras karjerus un meža dīķus ar grīšļiem un zemūdens augiem.",
+      "story": "Pieaugušās spāres lido no maija līdz jūlijam, kad tēviņi patrulē saulainas peldošās veģetācijas joslas un sargā nelielas teritorijas virs atklāta ūdens. Mātītes dēj olas tieši seklā ūdenī starp sūnām un ūdensaugiem, bet ūdenī mītošie kāpuri attīstās no 2 līdz 3 gadiem, pirms kļūst par pieaugušiem kukaiņiem.",
+      "when": "Novērtēta 2022. gada 6. septembrī un publicēta 2024. gadā kā neapdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības Eiropas Sarkanajā sarakstā ar pieaugošu populācijas tendenci. Tā ir iekļauta Eiropas Savienības Biotopu direktīvas pielikumos un ir īpaši aizsargājama suga Latvijā.",
+      "humanRole": "Purvu nosusināšana, barības vielu noplūde no lauksaimniecības zemēm un plēsīgu zivju ielaišana nelielos purva dīķos iznīcina šīs sugas vairošanās vietas. Kad vecas kūdras ieguves vietas tiek atkārtoti appludinātas un tajās nav zivju, spāre spēj tās ātri atkal apdzīvot.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Leucorrhinia pectoralis, Apdraudēto sugu Sarkanais saraksts (Eiropas novērtējums, 2024)",
+          "url": "https://www.iucnredlist.org/species/165486/208838917"
+        },
+        {
+          "label": "Bādenes-Virtembergas Vides valsts institūts, sugas apraksts: spilgtā purvspāre (Leucorrhinia pectoralis)",
+          "url": "https://www.lubw.baden-wuerttemberg.de/-/grosse-moosjungfer-leucorrhinia-pectoralis-charpentier-1825"
+        },
+        {
+          "label": "Ministru kabineta noteikumi Nr. 396: Noteikumi par īpaši aizsargājamo sugu un ierobežoti izmantojamo īpaši aizsargājamo sugu sarakstu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Globālā bioloģiskās daudzveidības informācijas sistēma: Leucorrhinia pectoralis, vietējie nosaukumi no Dzīvības kataloga",
+          "url": "https://www.gbif.org/species/1429194"
+        }
+      ],
+      "image": {
+        "caption": "Spilgtā purvspāre sēž uz sausa stiebra Drižonas ielejā Francijas austrumos.",
+        "credit": "Foto: Pmau, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "scarce-heath": {
+      "commonName": "Meža sīksamtenis",
+      "nameSource": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu",
+      "hook": "Neliels meža lauču tauriņš, kura brūno pakaļspārnu apakšpusē slēpjas skaidra balta josla un rinda acveida plankumu ar oranžu apmali.",
+      "imageAlt": "Meža sīksamtenis sēž ar sakļautiem spārniem uz jauniem zaļiem egles dzinumiem, uz brūno spārnu apakšpuses redzama balta josla un rinda melnu acveida plankumu ar oranžu apmali",
+      "what": "Meža sīksamtenis (Coenonympha hero) ir neliels brūns tauriņš, kura spārnu plētums ir 35 mm un priekšspārna garums ir 17 mm. Tā spārnu virspuse ir tumši brūna, bet pakaļspārna apakšpusē stiepjas izteikta balta josla, ko ieskauj rinda melnu acveida plankumu ar oranžiem gredzeniem. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu Eiropā vērtē kā neapdraudētu.",
+      "range": "Suga sastopama vietām mērenajā Eirāzijā, no Centrāleiropas un Ziemeļeiropas caur Baltijas valstīm, tostarp Latviju, līdz Austrumāzijai. Tai nepieciešami saulaini, mitri meža klajumi, slapjas meža pļavas un pārejas purvu malas ar bagātu graudzāļu un grīšļu segumu.",
+      "story": "Tauriņš attīstās vienā paaudzē gadā, parasti lidojot vēlā pavasarī un vasaras sākumā aizvējainos zāļainos meža klajumos. Kāpuri barojas ar meža graudzālēm un grīšļiem un pabeidz pilnu attīstības ciklu 1 gada laikā, ziemojot pie zāles ceru pamatnes.",
+      "when": "Novērtēts 2023. gada 18. aprīlī un publicēts 2025. gadā kā neapdraudēta suga Starptautiskās dabas un dabas resursu aizsardzības savienības Eiropas Sarkanajā sarakstā ar pieaugošu populācijas tendenci. Neraugoties uz Eiropas statusu, tauriņš ir stingri aizsargāts Eiropas Savienībā un iekļauts Latvijas īpaši aizsargājamo sugu sarakstā.",
+      "humanRole": "Mitru meža pļavu nosusināšana, blīvu meža stādījumu radīts noēnojums un lauču aizaugšana vai intensīva pļaušana samazina piemērotos biotopus. Atklātu, saulainu meža klajumu un mitru mežmalu uzturēšana palīdz saglabāt vietējās kolonijas.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Coenonympha hero, Apdraudēto sugu Sarkanais saraksts (Eiropas novērtējums, 2025)",
+          "url": "https://www.iucnredlist.org/species/174391/211423528"
+        },
+        {
+          "label": "Bādenes-Virtembergas Vides valsts institūts, sugas apraksts: meža sīksamtenis (Coenonympha hero)",
+          "url": "https://www.lubw.baden-wuerttemberg.de/-/wald-wiesenvoegelchen-coenonympha-hero-linnaeus-1761"
+        },
+        {
+          "label": "Ministru kabineta noteikumi Nr. 396: Noteikumi par īpaši aizsargājamo sugu un ierobežoti izmantojamo īpaši aizsargājamo sugu sarakstu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Polijas Zinātņu akadēmijas Dabas aizsardzības institūts: Polijas Dzīvnieku Sarkanā grāmata, Coenonympha hero",
+          "url": "https://www.iop.krakow.pl/pckz/opis51c5.html?id=100&je=pl"
+        },
+        {
+          "label": "Ukrainas Sarkanā grāmata: Coenonympha hero",
+          "url": "https://redbook-ua.org/ru/item/coenonympha-hero-linnaeus/"
+        }
+      ],
+      "image": {
+        "caption": "Meža sīksamtenis atpūšas uz jauniem egles dzinumiem Norvēģijā.",
+        "credit": "Foto: Bouke ten Cate, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

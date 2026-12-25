@@ -1558,5 +1558,54 @@
     "artist": "Rein Ketelaars / Wikimedia Commons",
     "license": "CC BY-SA 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lonesome_George,_2010_(5118522305).jpg"
+  },
+  {
+    "file": "yellow-spotted-whiteface.webp",
+    "slug": "yellow-spotted-whiteface",
+    "artist": "Pmau / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leucorrhinia_pectoralis,_Drugeon_-_img_21335.jpg"
+  },
+  {
+    "file": "scarce-heath.webp",
+    "slug": "scarce-heath",
+    "artist": "Bouke ten Cate / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scarce_heath_-_Coenonympha_hero.jpg"
+  },
+  {
+    "file": "greater-roadrunner.webp",
+    "slug": "greater-roadrunner",
+    "artist": "Stan Shebs / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geococcyx_californianus_1.jpg"
+  },
+  {
+    "file": "greater-bilby.webp",
+    "slug": "greater-bilby",
+    "artist": "Mertie / Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greater_bilby_-_Macrotis_lagotis.jpg"
+  },
+  {
+    "file": "aye-aye.webp",
+    "slug": "aye-aye",
+    "artist": "Frank Vassen / Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aye-aye_(Daubentonia_madagascariensis),_Tsimbazaza_Zoo,_Madagascar_(3897947810).jpg"
+  },
+  {
+    "file": "kemps-ridley-sea-turtle.webp",
+    "slug": "kemps-ridley-sea-turtle",
+    "artist": "William L. Farr / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lepidochelys_kempii,_Kemp%E2%80%99s_Ridley_Sea_Turtle,_Tamaulipas.jpg"
+  },
+  {
+    "file": "secretarybird.webp",
+    "slug": "secretarybird",
+    "artist": "Gary T. Leavens / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sagittarius_serpentarius_376735149.jpg"
   }
 ]

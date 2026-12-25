@@ -1735,6 +1735,204 @@
         "added": "2026-12-24",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "yellow-spotted-whiteface",
+      "scientificName": "Leucorrhinia pectoralis",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "insects",
+      "tags": [],
+      "group": "insect",
+      "taxon": {
+        "class": "Insecta",
+        "order": "Odonata",
+        "family": "Libellulidae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "europe",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-25",
+        "assessmentUrl": "https://www.iucnredlist.org/species/165486/208838917",
+        "iucnTaxonId": "165486"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial",
+          "freshwater"
+        ],
+        "current": {
+          "continents": [
+            "EU",
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 40,
+          "unit": "mm",
+          "mean": 40,
+          "range": [
+            35,
+            45
+          ],
+          "confidence": "range_midpoint",
+          "basis": "body length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "lubw-leucorrhinia-len",
+              "url": "https://www.lubw.baden-wuerttemberg.de/-/grosse-moosjungfer-leucorrhinia-pectoralis-charpentier-1825",
+              "title": "State Institute for the Environment Baden-Württemberg, species profile: yellow-spotted whiteface (Große Moosjungfer, Leucorrhinia pectoralis)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                3.5,
+                4.5
+              ],
+              "quote": "Körperlänge: 3,5 bis 4,5 cm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-25"
+        }
+      },
+      "image": {
+        "file": "yellow-spotted-whiteface.webp",
+        "kind": "photo",
+        "credit": "Pmau / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leucorrhinia_pectoralis,_Drugeon_-_img_21335.jpg",
+        "width": 1200,
+        "height": 800,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Leucorrhinia pectoralis, The IUCN Red List of Threatened Species (Europe assessment, 2024)",
+          "url": "https://www.iucnredlist.org/species/165486/208838917"
+        },
+        {
+          "label": "State Institute for the Environment Baden-Württemberg, species profile: yellow-spotted whiteface (Große Moosjungfer, Leucorrhinia pectoralis)",
+          "url": "https://www.lubw.baden-wuerttemberg.de/-/grosse-moosjungfer-leucorrhinia-pectoralis-charpentier-1825"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "GBIF: Leucorrhinia pectoralis, vernacular names from the Catalogue of Life",
+          "url": "https://www.gbif.org/species/1429194"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-daily-2026-12-25",
+        "added": "2026-12-25",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "scarce-heath",
+      "scientificName": "Coenonympha hero",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "insects",
+      "tags": [],
+      "group": "insect",
+      "taxon": {
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Nymphalidae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "europe",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-25",
+        "assessmentUrl": "https://www.iucnredlist.org/species/174391/211423528",
+        "iucnTaxonId": "174391"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "EU",
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "wingspan": {
+          "value": 35,
+          "unit": "mm",
+          "mean": 35,
+          "confidence": "single_source",
+          "basis": "wingspan (forewing length 17 mm)",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "lubw-coenonympha-ws",
+              "url": "https://www.lubw.baden-wuerttemberg.de/-/wald-wiesenvoegelchen-coenonympha-hero-linnaeus-1761",
+              "title": "State Institute for the Environment Baden-Württemberg, species profile: scarce heath (Wald-Wiesenvögelchen, Coenonympha hero)",
+              "use": "counted",
+              "unit": "mm",
+              "value": 35,
+              "quote": "Flügellänge: 17 mm Flügelspannweite: 35 mm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-25"
+        }
+      },
+      "image": {
+        "file": "scarce-heath.webp",
+        "kind": "photo",
+        "credit": "Bouke ten Cate / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scarce_heath_-_Coenonympha_hero.jpg",
+        "width": 1200,
+        "height": 867,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Coenonympha hero, The IUCN Red List of Threatened Species (Europe assessment, 2025)",
+          "url": "https://www.iucnredlist.org/species/174391/211423528"
+        },
+        {
+          "label": "State Institute for the Environment Baden-Württemberg, species profile: scarce heath (Wald-Wiesenvögelchen, Coenonympha hero)",
+          "url": "https://www.lubw.baden-wuerttemberg.de/-/wald-wiesenvoegelchen-coenonympha-hero-linnaeus-1761"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Institute of Nature Conservation, Polish Academy of Sciences: Polish Red Data Book of Animals, Coenonympha hero (Strzępotek hero)",
+          "url": "https://www.iop.krakow.pl/pckz/opis51c5.html?id=100&je=pl"
+        },
+        {
+          "label": "Red Data Book of Ukraine: Coenonympha hero (Сенница-геро)",
+          "url": "https://redbook-ua.org/ru/item/coenonympha-hero-linnaeus/"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-daily-2026-12-25",
+        "added": "2026-12-25",
+        "suppliedBy": []
+      }
     }
   ]
 }
