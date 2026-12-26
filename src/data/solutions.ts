@@ -81,9 +81,9 @@ export type Solution = SolutionMeta & SolutionCopy;
  * live at `/solutions/water/{slug}` — the shelf stays `/solutions/water`.
  * Forests encyclopedia articles live at `/solutions/forests/{slug}`.
  * Cities encyclopedia articles live at `/solutions/cities/{slug}` for the
- * slugs listed in `solutions-cities.ts`, including district heating and
- * district cooling. Other Cities cards stay hub-only and keep their off-site
- * source link.
+ * slugs listed in `solutions-cities.ts`, including district heating,
+ * district cooling, sponge cities and street cooling. Other Cities cards
+ * stay hub-only and keep their off-site source link.
  * Waste policy and stream articles live at `/solutions/waste/{slug}`.
  * The older Waste cards stay hub-only and keep their off-site source link.
  * Materials encyclopedia articles live at `/solutions/materials/{slug}`.
@@ -734,6 +734,26 @@ export const solutionMeta: SolutionMeta[] = [
       cite(
         'SP Group: district cooling and heating',
         'https://www.spgroup.com.sg/sustainable-energy-solutions/district-cooling-and-heating',
+      ),
+    ],
+  },
+  {
+    slug: 'sponge-cities',
+    tag: 'cities',
+    sources: [
+      cite(
+        'World Bank: The Gray, Green, Blue Continuum',
+        'https://documents1.worldbank.org/curated/en/510361622787005043/pdf/The-Gray-Green-Blue-Continuum-Valuing-the-Benefit-of-Nature-Based-Solutions-for-Integrated-Urban-Flood-Management-in-China.pdf',
+      ),
+    ],
+  },
+  {
+    slug: 'street-cooling',
+    tag: 'cities',
+    sources: [
+      cite(
+        'World Health Organization: Urban health',
+        'https://www.who.int/news-room/fact-sheets/detail/urban-health',
       ),
     ],
   },
