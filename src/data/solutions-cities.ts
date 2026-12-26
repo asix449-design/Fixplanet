@@ -8,6 +8,8 @@ export const citiesEncyclopediaSlugs = [
   'electric-buses',
   'district-heating',
   'district-cooling',
+  'sponge-cities',
+  'street-cooling',
   'cool-and-green-roofs',
   'cool-and-permeable-pavements',
   'street-trees',
@@ -135,6 +137,24 @@ export const citiesEncyclopediaMeta: { slug: CitiesEncyclopediaSlug; image: Citi
       'CC BY-SA 2.0',
       'https://creativecommons.org/licenses/by-sa/2.0/',
       'https://commons.wikimedia.org/wiki/File:KLCC_District_Cooling_(Kuala_Lumpur)_in_2013.jpeg',
+    ),
+  },
+  {
+    slug: 'sponge-cities',
+    image: img(
+      'sponge-cities.jpg',
+      'CC BY 2.0',
+      'https://creativecommons.org/licenses/by/2.0/',
+      'https://commons.wikimedia.org/wiki/File:Bioswale_and_curb_extension_with_cutouts_(38067594726).jpg',
+    ),
+  },
+  {
+    slug: 'street-cooling',
+    image: img(
+      'street-cooling.jpg',
+      'CC BY-SA 4.0',
+      'https://creativecommons.org/licenses/by-sa/4.0/',
+      'https://commons.wikimedia.org/wiki/File:Midtown_Sacramento_Tree_Canopy.jpg',
     ),
   },
   {

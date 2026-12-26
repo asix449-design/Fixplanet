@@ -78,6 +78,26 @@ export const grid: Record<CitiesGridSlug, SolutionCopy> = {
       'KLCC centralizētās aukstumapgādes stacija Kualalumpurā naktī ar baltu ēku Petronas torņu priekšā',
     sourceLabel: 'SP Group, District Cooling and Heating',
   },
+  'sponge-cities': {
+    problemTitle: 'Noblīvētas ielas, kas lietu pārvērš plūdos',
+    fixTitle: 'Sūkļa pilsētas',
+    problem:
+      'Kad jumti, ceļi un stāvlaukumi ir noblīvēti, lietus skrien caurulēs, appludina ielas un nes netīrumus uz upēm.',
+    fix: 'Sūkļa pilsēta uzsūc lietu tur, kur tas nolijis: caurlaidīgi segumi, bioievalkas, lietus dārzi, mitrāji un parki, un pēc tam lēni atdod ūdeni. Pasaules Banka Ķīnas sūkļa pilsētu programmu apraksta kā šo pasākumu savienojumu ar parastajām notekām un izvirza mērķi, lai līdz 2030. gadam tā darbotos 80 procenti pilsētu teritoriju.',
+    imageAlt:
+      'Apstādīta ielas bioievalka un apmales paplašinājums ar izgriezumiem, kas uztver noteci pie novietotām automašīnām',
+    sourceLabel: 'World Bank, The Gray, Green, Blue Continuum',
+  },
+  'street-cooling': {
+    problemTitle: 'Karstas ielas ar maz ēnas un tumšām virsmām',
+    fixTitle: 'Ielu dzesēšana',
+    problem:
+      'Tumši jumti, asfalts un koku trūkums uzkrāj dienas siltumu un uztur pilsētas gaisu siltāku nekā laukos, īpaši naktī.',
+    fix: 'Ielu dzesēšana savieno koku vainagu, ēnas konstrukcijas, atstarojošus jumtus un segumus un vēsuma koridorus no parkiem un ūdens. Pasaules Veselības organizācija norāda, ka iekšzemes pilsētas var būt no 3 līdz 5 °C karstākas par apkārtējiem laukiem lielu betona platību un zaļumu trūkuma dēļ.',
+    imageAlt:
+      'Dzīvojamā iela, ko pilnībā noēno blīvs, savijies pieaugušu koku vainags',
+    sourceLabel: 'World Health Organization, Urban health',
+  },
 };
 
 export const detail: Record<CitiesEncyclopediaSlug, CitiesDetailCopy> = {
@@ -607,6 +627,128 @@ export const detail: Record<CitiesEncyclopediaSlug, CitiesDetailCopy> = {
       {
         label: 'UNEP Copenhagen Climate Centre: District Energy Systems',
         url: 'https://c2e2.unepccc.org/des/',
+      },
+    ],
+  },
+  'sponge-cities': {
+    title: 'Sūkļa pilsētas',
+    hook: grid['sponge-cities'].fix,
+    imageAlt: grid['sponge-cities'].imageAlt,
+    caption:
+      'Apstādīta bioievalka un apmales izgriezumi pie pilsētas ielas. Lietus no brauktuves ieiet gultnē, palēninās un iesūcas augsnē un grantī, nevis uzreiz skrien uz noteku.',
+    credit: 'Foto: Eric Fischer, Vikikrātuve',
+    licenseLabel: 'Creative Commons Atsauce 2.0 Vispārīgā',
+    what: [
+      'Sūkļa pilsētu plāno tā, lai lietus tiktu aizturēts, uzsūkts un attīrīts tuvu nokrišņu vietai un pēc tam lēni novadīts. Pasaules Banka šo pieeju apraksta kā dabas pasākumus, kas atdarina dabisko ūdens apriti: caurlaidīgi ceļi un stāvlaukumi, apstādīti lietus dārzi, zaļie jumti un mākslīgie mitrāji kopā ar parastajām caurulēm un notekām. Bioievalkas ir garas apstādītas teknes gar ielām un dara to pašu darbu šaurā joslā.',
+      'Amerikas Savienoto Valstu Vides aizsardzības aģentūra par zaļo infrastruktūru sauc augu un augsnes sistēmas, caurlaidīgus segumus, lietus ūdens savākšanu un apstādījumus, kas uzkrāj, uzsūc vai iztvaicē lietus noteci un samazina pieplūdi kanalizācijai. Mākslīgie mitrāji tur seklu ūdens slāni, nosēdina netīrumus un uzņem barības vielas, pirms ūdens dodas tālāk. Aiztures parki un mitrāji dod pilsētai vietu vētrai, ko viens lietus dārzs nespēj noturēt.',
+    ],
+    why: [
+      'Ķīna sūkļa pilsētu programmu sāka 2014. gadā pēc smagiem plūdiem. Pasaules Banka ziņo, ka plūdi jau regulāri notiek 641 no Ķīnas 654 lielākajām pilsētām. Sešpadsmit izmēģinājuma pilsētas izvēlējās 2015. gadā un vēl 14 pilsētas 2016. gadā. Valsts mērķis ir, lai līdz 2030. gadam 80 procenti pilsētu teritoriju darbotos kā sūklis, pēc agrāka mērķa 20 procenti līdz 2020. gadam. Vienības izmaksas vērtēja no 15 līdz 22 miljoniem Amerikas Savienoto Valstu dolāru par kvadrātkilometru, bet tādās pilsētās kā Pekina un Šanhaja augstāk. Programmas paplašināšanu vērtēja 1 triljona Amerikas Savienoto Valstu dolāru apmērā līdz 2030. gadam.',
+      'Tas pats Pasaules Bankas pārskats ziņo, ka 2018. gada 25. maija lietusgāzē Šanhajā peļķes pazuda dzīvojamos izmēģinājuma rajonos, kas savienoja caurlaidīgus segumus un stāvlaukumus, zaļos jumtus un mākslīgos mitrājus. Šeņdžeņā darbi Futjanas upē pacēla aizsardzības standartu pret plūdiem no 20 gadu atkārtošanās perioda līdz 100 gadu periodam. Tie ir ziņoti projektu rezultāti, nevis apgalvojums, ka jebkurš sūkļa pasākums aptur jebkurus plūdus.',
+      'Apvienoto Nāciju Organizācijas Vides programmas Kopenhāgenas klimata centrs Džeņdzjanu pie Jandzi Dzjansu provincē apraksta kā sūkļa pilsētas piemēru. Pēc 2015. gada oktobra pilsēta prasīja, lai piemēroti jauni projekti atbilstu sūkļa pilsētas standartiem. Centrs ziņo par projektiem aptuveni 19 kvadrātkilometru platībā ap vienu ezeru un trim upēm un aptuveni 200 miljoniem Amerikas Savienoto Valstu dolāru, kas savākti publiskā un privātā partnerībā plānotam 23 gadu termiņam. Caurlaidīgi segumi un dabiskas teritorijas ir aprakstītas kā līdzekļi, kas uzsūc ūdeni, papildina gruntsūdeņus un palīdz dzesēt pilsētu karstuma viļņos.',
+    ],
+    read: [
+      'Skaitlis 80 procenti ir Ķīnas paziņotais mērķis 2030. gadam, nevis izmērīta jau pārbūvēto ielu daļa. Skaitlis 20 procenti bija agrāks mērķis 2020. gadam. Platība 19 kvadrātkilometri Džeņdzjanā ir projektu platība, par kuriem ziņo klimata centrs, nevis visa pilsēta.',
+      'Sūkļa pasākumi darbojas parastā un stiprā lietū, samazinot maksimālo noteci un netīro aizskalojumu. Aizsardzības standarts pret 20 vai 100 gadu plūdiem apraksta, cik retus upes plūdus būvēm jāiztur. Peļķu pazušana izmēģinājuma kvartālā ir vietējs rezultāts. Tas nenozīmē, ka visa pilsēta palika sausa.',
+    ],
+    limits: [
+      'Sūkļa pilsētai joprojām vajag caurules, sūkņus un drošus ceļus ārkārtējiem plūdiem. Lietus dārzi un caurlaidīgi segumi aizsērē, ja tos neslauka un neravē, un slikti darbojas stāvā mālā vai tur, kur zeme jau ir slapja. Pasaules Banka norāda, ka finansējums paliek galvenais ierobežojums, jo pēc centrālajiem izmēģinājuma piešķīrumiem lielākā izmaksu daļa gulstas uz vietējām varām un partneriem. Zaļajām ielām vajag arī zemi, ko blīvas pilsētas bieži atdod satiksmei un stāvvietām.',
+    ],
+    sources: [
+      {
+        label: 'World Bank: The Gray, Green, Blue Continuum, Valuing the Benefits of Nature-Based Solutions for Integrated Urban Flood Management in China (2021, PDF)',
+        url: 'https://documents1.worldbank.org/curated/en/510361622787005043/pdf/The-Gray-Green-Blue-Continuum-Valuing-the-Benefit-of-Nature-Based-Solutions-for-Integrated-Urban-Flood-Management-in-China.pdf',
+      },
+      {
+        label: 'World Bank: Valuing the Benefits of Nature-Based Solutions, A Manual for Integrated Urban Flood Management in China (PDF)',
+        url: 'https://documents1.worldbank.org/curated/en/486911622787803268/pdf/Valuing-the-Benefits-of-Nature-Based-Solutions-A-Manual-for-Integrated-Urban-Flood-Management-in-China.pdf',
+      },
+      {
+        label: 'UNEP Copenhagen Climate Centre: Sponge city soaks up rainfall to boost climate resiliency, Zhenjiang',
+        url: 'https://c2e2.unepccc.org/kms_object/sponge-city-soaks-up-rainfall-to-boost-climate-resiliency/',
+      },
+      {
+        label: 'United States Environmental Protection Agency: About Green Infrastructure',
+        url: 'https://www.epa.gov/green-infrastructure/about-green-infrastructure',
+      },
+      {
+        label: 'United States Environmental Protection Agency: Types of Green Infrastructure',
+        url: 'https://www.epa.gov/green-infrastructure/types-green-infrastructure',
+      },
+      {
+        label: 'United States Environmental Protection Agency: Constructed Wetlands',
+        url: 'https://www.epa.gov/wetlands/constructed-wetlands',
+      },
+    ],
+  },
+  'street-cooling': {
+    title: 'Ielu dzesēšana',
+    hook: grid['street-cooling'].fix,
+    imageAlt: grid['street-cooling'].imageAlt,
+    caption:
+      'Dzīvojamā iela zem sakļauta pieaugušu koku vainaga Sakramento, Kalifornijā. Ēna aizsedz sauli no seguma un no cilvēkiem, kas iet apakšā.',
+    credit: 'Foto: Treefan86, Vikikrātuve',
+    licenseLabel: 'Creative Commons Atsauce, tādi paši noteikumi 4.0 Starptautiskā',
+    what: [
+      'Ielu dzesēšana ir pārmaiņu kopums, kas atklātās pilsētas vietas karstumā uztur dzīvojamas: koku vainags, ēnas konstrukcijas, piemēram, nojumes un pārsegumi, vēsi vai atstarojoši jumti un segumi, kā arī vēsuma koridori, kas savieno parkus, kokus un ūdeni, lai ēna un kustīgs gaiss ietu cauri apkaimei. Pasaules Meteoroloģijas organizācija noēnotas publiskās vietas, pilsētas kokus un atstarojošus jumtus un virsmas nosauc starp praktiskajiem soļiem, kas pilsētas padara drošākas ārkārtējā karstumā.',
+      'Koki dzesē ar ēnu un ar ūdens atdevi. Amerikas Savienoto Valstu Vides aizsardzības aģentūra ziņo, ka viens 308 pētījumu pārskats atrada pilsētas mežus vidēji par 1,6 °C vēsākus nekā pilsētas teritorijas bez zaļumiem, un pilsētas koki var uzņemt no 15 līdz 27 procentiem gada nokrišņu. Vēsi jumti un segumi paliek vēsāki, jo atstaro vairāk saules gaismas vai, dažos segumos, tur ūdeni, kas iztvaiko.',
+    ],
+    why: [
+      'Pasaules Veselības organizācija norāda, ka iekšzemes pilsētas var būt no 3 līdz 5 °C karstākas par apkārtējiem laukiem lielu betona platību un zaļumu trūkuma dēļ. Apvienoto Nāciju Organizācijas Vides programmas Kopenhāgenas klimata centra 2021. gada ceļvedis saka, ka pilsētas siltuma sala var padarīt lielas pilsētas no 3 līdz 12 °C siltākas par laukiem, un starpība bieži ir lielāka naktī. Starptautiskās Enerģētikas aģentūras ziņojums par dzesēšanas emisijām min vērtības aptuveni 3 °C un vairāk karstās dienās un līdz 12 °C vakarā un norāda, ka līdz 10 procentiem pilsētas elektroenerģijas pieprasījuma var tikt izmantoti siltuma salas izlīdzināšanai.',
+      'Tas pats Starptautiskās Enerģētikas aģentūras ziņojums saka, ka tīrs balts jumts, kas atstaro 80 procentus saules gaismas, paliek aptuveni par 30 °C vēsāks nekā pelēks jumts, kas atstaro tikai 20 procentus, tipiskā saulainā vasaras pēcpusdienā. Starptautiskās Enerģētikas aģentūras ziņojums The Future of Cooling piebilst, ka gaisa kondicionēšana dažās pilsētās var pacelt nakts temperatūru par vairāk nekā 1 °C, jo iekārtas izmet telpu siltumu uz ielas. Parki, dārzi un vairāk atstarojošas virsmas ir nosaukti starp atbildēm.',
+      'Organizācija RMI, rakstot par Apvienoto Nāciju Organizācijas Vides programmas rokasgrāmatu Beating the Heat, norāda, ka pilsētas sakarst divreiz ātrāk par pasaules vidējo tempu siltuma salas dēļ un ka enerģijas vajadzība telpu dzesēšanai, pēc prognozes, no 2016. līdz 2050. gadam trīskāršosies. Pasaules Veselības organizācija ziņo par aptuveni 489 000 ar karstumu saistītu nāves gadījumu gadā no 2000. līdz 2019. gadam. Pētījums par 93 Eiropas pilsētām žurnālā The Lancet novērtēja, ka koku seguma palielināšana līdz 30 procentiem būtu novērsusi 2 644 priekšlaicīgas nāves 2015. gada vasarā.',
+    ],
+    read: [
+      'Siltuma salas skaitļi apraksta starpību starp pilsētu un laukiem, nevis solījumu, ka viena ielas apstrāde šo starpību aizvērs. Pasaules Veselības organizācijas diapazons no 3 līdz 5 °C attiecas uz iekšzemes pilsētām vidēji. Diapazons no 3 līdz 12 °C klimata centra ceļvedī attiecas uz lielām pilsētām un ietver nakti. Balta jumta virsmas temperatūra var kristies par desmitiem grādu, kamēr gaiss uz ielas mainās daudz mazāk.',
+      'Skaitlis 2 644 nāves no pētījuma The Lancet ir modelēts veselības ieguvums 93 Eiropas pilsētām vienā vasarā, nevis jau izglābto dzīvību skaits. Skaitlis 1,6 °C ir vidējā vērtība daudzos pilsētas mežu pētījumos, nevis rezultāts vienas jaunu koku rindas iestādīšanai.',
+    ],
+    limits: [
+      'Kokiem vajag gadus, augsni, ūdeni un kopšanu, un daudzi ielu koki agri iet bojā. Ēnas konstrukcijas palīdz ātrāk, bet neatdzesē gaisu tā, kā to dara liels parks. Atstarojoši segumi var padarīt ielu karstāku cilvēkam pusdienlaikā, pat ja virsma paliek vēsāka, tāpēc ēna joprojām ir vajadzīga. Ielas dzesēšana neaizstāj dzeramo ūdeni, vēsas telpas un brīdinājumus par karstumu bīstama karstuma viļņa laikā. Apkaimēs ar mazākiem ienākumiem bieži ir mazāk koku un vairāk tumšu virsmu, tāpēc vieta, kur pievieno dzesēšanu, ir taisnīguma, ne tikai temperatūras jautājums.',
+    ],
+    sources: [
+      {
+        label: 'World Health Organization: Urban health',
+        url: 'https://www.who.int/news-room/fact-sheets/detail/urban-health',
+      },
+      {
+        label: 'World Health Organization: Heat and health',
+        url: 'https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health',
+      },
+      {
+        label: 'World Meteorological Organization: El Niño is here, time to act on urban heat resilience (22 September 2026)',
+        url: 'https://wmo.int/secretariat/celeste-saulo/el-nino-here-time-act-urban-heat-resilience',
+      },
+      {
+        label: 'United States Environmental Protection Agency: Benefits of Trees and Vegetation',
+        url: 'https://www.epa.gov/heatislands/benefits-trees-and-vegetation',
+      },
+      {
+        label: 'United States Environmental Protection Agency: Using Cool Roofs to Reduce Heat Islands',
+        url: 'https://www.epa.gov/heatislands/using-cool-roofs-reduce-heat-islands',
+      },
+      {
+        label: 'United States Environmental Protection Agency: Using Cool Pavements to Reduce Heat Islands',
+        url: 'https://www.epa.gov/heatislands/using-cool-pavements-reduce-heat-islands',
+      },
+      {
+        label: 'International Energy Agency: The Future of Cooling (2018, PDF)',
+        url: 'https://iea.blob.core.windows.net/assets/0bb45525-277f-4c9c-8d0c-9c0cb5e7d525/The_Future_of_Cooling.pdf',
+      },
+      {
+        label: 'International Energy Agency and United Nations Environment Programme: Cooling Emissions and Policy Synthesis Report (PDF)',
+        url: 'https://iea.blob.core.windows.net/assets/71c8db7e-1137-41ef-99c3-8f2c8d3a5d86/Cooling_Emissions_and_Policy_Synthesis_Report.pdf',
+      },
+      {
+        label: 'RMI: Beating the Heat, A Sustainable Cooling Handbook for Cities',
+        url: 'https://rmi.org/resources/sustainable-urban-cooling-handbook/',
+      },
+      {
+        label: 'UNEP Copenhagen Climate Centre: Climate technologies in an urban context (2021, PDF)',
+        url: 'https://tech-action.unepccc.org/wp-content/uploads/sites/2/2021/10/2021-06-tna-cities-guidebook-web.pdf',
+      },
+      {
+        label: 'Iungman and others: Cooling cities through urban green infrastructure, a health impact assessment of European cities (The Lancet, 2023), London School of Hygiene and Tropical Medicine repository',
+        url: 'https://researchonline.lshtm.ac.uk/id/eprint/4668939/',
       },
     ],
   },

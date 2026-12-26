@@ -25,7 +25,7 @@ const build =
   'https://www.terrapower.com/terrapower-commences-construction-on-americas-first-utility-scale-advanced-nuclear-power-plant/';
 const natrium = 'https://www.terrapower.com/natrium/';
 const fr = 'https://www.govinfo.gov/content/pkg/FR-2026-03-16/html/2026-05067.htm';
-const wikiFftf = 'https://en.wikipedia.org/wiki/Fast_Flux_Test_Facility';
+const hanfordFftf = 'https://hanford.gov/page.cfm/400AreaFFTF';
 const toda =
   'https://www.toda.co.jp/english/investor_relations/pdf/20260105_Notice_01.pdf';
 const chubu =
@@ -105,7 +105,7 @@ export const energyFirmRu: Record<string, InnovationCopy> = {
         'Правительственная типография США, Федеральный реестр: US SFR Owner, LLC; станция Kemmerer, блок 1; разрешение на строительство и решение по делу (US SFR Owner, LLC; Kemmerer Power Station, Unit 1; Construction Permit and Record of Decision) (уведомление от 16 марта 2026)',
         fr,
       ),
-      cite('Википедия: Fast Flux Test Facility (Fast Flux Test Facility)', wikiFftf),
+      cite('Площадка Хэнфорд: зона 400 и Fast Flux Test Facility (400 Area/Fast Flux Test Facility)', hanfordFftf),
       cite(
         'Викисклад: вид на Fast Flux Test Facility с северо-запада (View of Fast Flux Test Facility Looking NW) (фото)',
         fftf,

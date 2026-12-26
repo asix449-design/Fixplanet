@@ -82,6 +82,26 @@ export const grid: Record<CitiesGridSlug, SolutionCopy> = {
       'The KLCC District Cooling plant in Kuala Lumpur at night, with the Petronas Towers behind a white plant hall',
     sourceLabel: 'SP Group, District Cooling and Heating',
   },
+  'sponge-cities': {
+    problemTitle: 'Sealed streets that turn rain into a flood',
+    fixTitle: 'Sponge cities',
+    problem:
+      'When roofs, roads and car parks are sealed, rain races into pipes, floods streets and carries dirt into rivers.',
+    fix: 'A sponge city soaks rain up where it falls, with permeable pavements, bioswales, rain gardens, wetlands and parks, then releases it slowly. The World Bank describes China’s sponge city programme as a mix of these measures with ordinary drains, aiming for 80 percent of urban areas to work this way by 2030.',
+    imageAlt:
+      'A planted street bioswale and kerb extension with cutouts catching runoff beside parked cars',
+    sourceLabel: 'World Bank, The Gray, Green, Blue Continuum',
+  },
+  'street-cooling': {
+    problemTitle: 'Hot streets with little shade and dark surfaces',
+    fixTitle: 'Street cooling',
+    problem:
+      'Dark roofs, asphalt and missing trees store the heat of the day and keep city air warmer than the countryside, especially at night.',
+    fix: 'Street cooling joins tree canopy, shade structures, reflective roofs and pavements, and cool corridors of parks and water. The World Health Organization says inland cities may be 3 to 5 °C hotter than surrounding rural areas because of large concrete expanses and a lack of green cover.',
+    imageAlt:
+      'A residential street fully shaded by a dense interlocking canopy of mature trees',
+    sourceLabel: 'World Health Organization, Urban health',
+  },
 };
 
 export const detail: Record<CitiesEncyclopediaSlug, CitiesDetailCopy> = {
@@ -598,6 +618,128 @@ export const detail: Record<CitiesEncyclopediaSlug, CitiesDetailCopy> = {
       {
         label: 'UNEP Copenhagen Climate Centre: District Energy Systems',
         url: 'https://c2e2.unepccc.org/des/',
+      },
+    ],
+  },
+  'sponge-cities': {
+    title: 'Sponge cities',
+    hook: grid['sponge-cities'].fix,
+    imageAlt: grid['sponge-cities'].imageAlt,
+    caption:
+      'A planted bioswale and kerb cutouts beside a city street. Rain from the road enters the bed, slows down and soaks into soil and gravel instead of rushing straight to the drain.',
+    credit: 'Photo: Eric Fischer, Wikimedia Commons',
+    licenseLabel: 'Creative Commons Attribution 2.0 Generic',
+    what: [
+      'A sponge city is planned so that rain is held, soaked up and cleaned close to where it falls, then released slowly. The World Bank describes the approach as nature based measures that copy a natural water cycle: permeable roads and parking lots, vegetated rain gardens, green roofs and constructed wetlands, used together with ordinary pipes and drains. Bioswales are the long planted channels along streets that do the same job in a narrow strip.',
+      'The United States Environmental Protection Agency uses the term green infrastructure for plant and soil systems, permeable pavement, rainwater harvest and landscaping that store, soak up or evaporate stormwater and reduce flows to sewers. Constructed wetlands hold a shallow pool, settle dirt and take up nutrients before water moves on. Retention parks and wetlands give a city room to store a storm that a single rain garden cannot hold.',
+    ],
+    why: [
+      'China introduced its Sponge City Initiative in 2014, after heavy floods. The World Bank reports that flooding is already a regular occurrence in 641 of China’s 654 largest cities. Sixteen pilot cities were chosen in 2015 and 14 more in 2016. The national aim is for 80 percent of urban areas to be sponge like by 2030, after an earlier target of 20 percent by 2020. Unit costs have been estimated at US$15 million to US$22 million per square kilometre, and higher in cities such as Beijing and Shanghai. Scaling the programme up has been estimated at US$1 trillion by 2030.',
+      'The same World Bank review reports that during a rainstorm on 25 May 2018 in Shanghai, ponding was eliminated in residential pilot areas that combined permeable pavements and parking lots, green roofs and constructed wetlands. In Shenzhen, work on the Futian River raised the flood protection standard from a 20 year return period to a 100 year return period. These are reported project results, not a claim that every sponge measure stops every flood.',
+      'The UNEP Copenhagen Climate Centre describes Zhenjiang, on the Yangtze in Jiangsu, as a sponge city case. After October 2015 the city required relevant new projects to meet sponge city standards. It reports projects covering about 19 square kilometres, focused on one lake and three rivers, and about 200 million US dollars raised through public and private partnership over a planned 23 year life. Permeable pavements and naturalised areas are described as soaking up water, recharging groundwater and helping to cool the city in heat waves.',
+    ],
+    read: [
+      'The 80 percent figure is China’s stated aim for 2030, not a measured share of streets already rebuilt. The 20 percent figure was the earlier 2020 target. The 19 square kilometres in Zhenjiang is the area of projects the climate centre reports, not the whole city.',
+      'Sponge measures work on ordinary and heavy rain by cutting peak flow and dirty runoff. A 20 year or 100 year flood standard describes how rare a river flood the works are built to hold. Ponding in a pilot neighbourhood is a local result. It does not mean a whole city stayed dry.',
+    ],
+    limits: [
+      'A sponge city still needs pipes, pumps and safe paths for extreme floods. Rain gardens and permeable paving clog if they are not swept and weeded, and they work poorly on steep clay or where the ground is already wet. The World Bank notes that finance is a main constraint, because most of the cost sits with local government and partners after the central pilot grants. Green streets also need land that dense cities often give to traffic and parking.',
+    ],
+    sources: [
+      {
+        label: 'World Bank: The Gray, Green, Blue Continuum, Valuing the Benefits of Nature-Based Solutions for Integrated Urban Flood Management in China (2021, PDF)',
+        url: 'https://documents1.worldbank.org/curated/en/510361622787005043/pdf/The-Gray-Green-Blue-Continuum-Valuing-the-Benefit-of-Nature-Based-Solutions-for-Integrated-Urban-Flood-Management-in-China.pdf',
+      },
+      {
+        label: 'World Bank: Valuing the Benefits of Nature-Based Solutions, A Manual for Integrated Urban Flood Management in China (PDF)',
+        url: 'https://documents1.worldbank.org/curated/en/486911622787803268/pdf/Valuing-the-Benefits-of-Nature-Based-Solutions-A-Manual-for-Integrated-Urban-Flood-Management-in-China.pdf',
+      },
+      {
+        label: 'UNEP Copenhagen Climate Centre: Sponge city soaks up rainfall to boost climate resiliency, Zhenjiang',
+        url: 'https://c2e2.unepccc.org/kms_object/sponge-city-soaks-up-rainfall-to-boost-climate-resiliency/',
+      },
+      {
+        label: 'United States Environmental Protection Agency: About Green Infrastructure',
+        url: 'https://www.epa.gov/green-infrastructure/about-green-infrastructure',
+      },
+      {
+        label: 'United States Environmental Protection Agency: Types of Green Infrastructure',
+        url: 'https://www.epa.gov/green-infrastructure/types-green-infrastructure',
+      },
+      {
+        label: 'United States Environmental Protection Agency: Constructed Wetlands',
+        url: 'https://www.epa.gov/wetlands/constructed-wetlands',
+      },
+    ],
+  },
+  'street-cooling': {
+    title: 'Street cooling',
+    hook: grid['street-cooling'].fix,
+    imageAlt: grid['street-cooling'].imageAlt,
+    caption:
+      'A residential street under a closed canopy of mature trees in Sacramento, California. Shade keeps sun off the pavement and off the people walking below.',
+    credit: 'Photo: Treefan86, Wikimedia Commons',
+    licenseLabel: 'Creative Commons Attribution-ShareAlike 4.0 International',
+    what: [
+      'Street cooling is the set of changes that keep outdoor city spaces liveable in heat: tree canopy, shade structures such as awnings and canopies, cool or reflective roofs and pavements, and cool corridors that join parks, trees and water so that shade and moving air run through a neighbourhood. The World Meteorological Organization lists shaded public spaces, urban trees, and reflective roofs and surfaces among the practical steps that make cities safer in extreme heat.',
+      'Trees cool by shade and by giving off water. The United States Environmental Protection Agency reports that one review of 308 studies found urban forests on average 1.6 °C cooler than urban areas without green cover, and that urban trees can absorb 15 to 27 percent of annual rainfall. Cool roofs and pavements stay cooler because they reflect more sunlight or, in some pavements, hold water that evaporates.',
+    ],
+    why: [
+      'The World Health Organization says inland cities may be 3 to 5 °C hotter than surrounding rural areas because of large concrete expanses and a lack of green cover. A 2021 guidebook from the UNEP Copenhagen Climate Centre says the urban heat island can make large cities 3 to 12 °C warmer than the countryside, with the gap often larger at night. The International Energy Agency Cooling Emissions and Policy Synthesis Report cites figures of around 3 °C or more on hot days and up to 12 °C more in the evenings, and notes that up to 10 percent of urban electricity demand may be used to compensate for the heat island.',
+      'The same IEA report says a clean white roof that reflects 80 percent of sunlight will stay about 30 °C cooler than a grey roof that reflects only 20 percent, on a typical sunny summer afternoon. The IEA Future of Cooling report adds that air conditioning can raise night temperatures by more than 1 °C in some cities, because the machines dump indoor heat into the street. Parks, gardens and more reflective surfaces are among the responses it names.',
+      'RMI, writing with the United Nations Environment Programme handbook Beating the Heat, says cities are heating at twice the global average rate because of the heat island, and that energy needs for space cooling are predicted to triple from 2016 to 2050. The World Health Organization reports about 489,000 heat related deaths a year between 2000 and 2019. A Lancet study of 93 European cities estimated that raising tree cover to 30 percent would have prevented 2,644 premature deaths in the summer of 2015.',
+    ],
+    read: [
+      'Heat island figures describe a gap between city and countryside, not a promise that one street treatment will close that gap. The WHO range of 3 to 5 °C is for inland cities on average. The 3 to 12 °C range in the climate centre guidebook is for large cities and includes night. Surface temperatures on a white roof can fall by tens of degrees while the air in the street changes by much less.',
+      'The Lancet figure of 2,644 deaths is a modelled health gain for 93 European cities in one summer, not a count of lives already saved. The 1.6 °C figure is an average across many studies of urban forests, not the result of planting a single row of young trees.',
+    ],
+    limits: [
+      'Trees need years, soil, water and care, and many street trees die young. Shade structures help sooner but do not cool the air the way a large park can. Reflective pavements can make a street feel hotter for a person at midday even while the surface stays cooler, so shade remains necessary. Cooling a street does not replace drinking water, cool rooms and heat warnings during a dangerous heat wave. Lower income neighbourhoods often have fewer trees and more dark surfaces, so where cooling is added is a question of fairness as well as of temperature.',
+    ],
+    sources: [
+      {
+        label: 'World Health Organization: Urban health',
+        url: 'https://www.who.int/news-room/fact-sheets/detail/urban-health',
+      },
+      {
+        label: 'World Health Organization: Heat and health',
+        url: 'https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health',
+      },
+      {
+        label: 'World Meteorological Organization: El Niño is here, time to act on urban heat resilience (22 September 2026)',
+        url: 'https://wmo.int/secretariat/celeste-saulo/el-nino-here-time-act-urban-heat-resilience',
+      },
+      {
+        label: 'United States Environmental Protection Agency: Benefits of Trees and Vegetation',
+        url: 'https://www.epa.gov/heatislands/benefits-trees-and-vegetation',
+      },
+      {
+        label: 'United States Environmental Protection Agency: Using Cool Roofs to Reduce Heat Islands',
+        url: 'https://www.epa.gov/heatislands/using-cool-roofs-reduce-heat-islands',
+      },
+      {
+        label: 'United States Environmental Protection Agency: Using Cool Pavements to Reduce Heat Islands',
+        url: 'https://www.epa.gov/heatislands/using-cool-pavements-reduce-heat-islands',
+      },
+      {
+        label: 'International Energy Agency: The Future of Cooling (2018, PDF)',
+        url: 'https://iea.blob.core.windows.net/assets/0bb45525-277f-4c9c-8d0c-9c0cb5e7d525/The_Future_of_Cooling.pdf',
+      },
+      {
+        label: 'International Energy Agency and United Nations Environment Programme: Cooling Emissions and Policy Synthesis Report (PDF)',
+        url: 'https://iea.blob.core.windows.net/assets/71c8db7e-1137-41ef-99c3-8f2c8d3a5d86/Cooling_Emissions_and_Policy_Synthesis_Report.pdf',
+      },
+      {
+        label: 'RMI: Beating the Heat, A Sustainable Cooling Handbook for Cities',
+        url: 'https://rmi.org/resources/sustainable-urban-cooling-handbook/',
+      },
+      {
+        label: 'UNEP Copenhagen Climate Centre: Climate technologies in an urban context (2021, PDF)',
+        url: 'https://tech-action.unepccc.org/wp-content/uploads/sites/2/2021/10/2021-06-tna-cities-guidebook-web.pdf',
+      },
+      {
+        label: 'Iungman and others: Cooling cities through urban green infrastructure, a health impact assessment of European cities (The Lancet, 2023), London School of Hygiene and Tropical Medicine repository',
+        url: 'https://researchonline.lshtm.ac.uk/id/eprint/4668939/',
       },
     ],
   },
