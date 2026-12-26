@@ -669,6 +669,72 @@
         "licenseLabel": "Creative Commons Attribution 2.0",
         "filePageLabel": "File page"
       }
+    },
+    "gemsbok": {
+      "commonName": "Gemsbok",
+      "nameSource": "https://www.iucnredlist.org/species/15573/166485425",
+      "hook": "A spear-horned desert antelope that lets its body temperature climb to 45 degrees Celsius rather than waste water sweating.",
+      "imageAlt": "A gemsbok standing in dry golden grass against thorny desert scrub in Etosha National Park, showing long straight ringed horns and bold black-and-white face stripes",
+      "what": "The gemsbok (Oryx gazella) is the largest antelope in its genus, standing 115 to 125 cm at the shoulder with a total body length of 180 to 195 cm. Females weigh 180 to 225 kg and males 180 to 240 kg, and both sexes carry straight, ringed horns 60 to 150 cm long. The International Union for Conservation of Nature lists the species globally as Least Concern.",
+      "range": "The species is native to the arid and semi-arid regions of southern Africa, centered on Namibia, Botswana and northern South Africa. It inhabits sand dunes, stony plains, dry scrubland and rocky hills across the Namib and Kalahari deserts.",
+      "story": "Built for extreme heat, the gemsbok can raise its internal body temperature from 35.7 to 45 degrees Celsius during the day to delay sweating and conserve water, while cooling blood before it reaches the brain. It grazes tough desert grasses and digs up water-rich roots, bulbs and wild melons.",
+      "when": "Assessed on 7 January 2016, with an amended global version published in 2020, as Least Concern on the Red List of the International Union for Conservation of Nature, with a stable population trend. Large herds persist inside protected parks and on private wildlife ranches across southern Africa.",
+      "humanRole": "Historical hunting and livestock fencing restricted natural seasonal movements in parts of its range, yet strong protection in national parks and widespread reintroduction onto private conservation land have kept overall numbers healthy.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Oryx gazella, The IUCN Red List of Threatened Species (2020 amended version of 2016 assessment)",
+          "url": "https://www.iucnredlist.org/species/15573/166485425"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Oryx gazella (gemsbok)",
+          "url": "https://animaldiversity.org/accounts/Oryx_gazella/"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Oryx gazella (Linnaeus, 1758)",
+          "url": "https://www.gbif.org/species/5220166"
+        }
+      ],
+      "image": {
+        "caption": "A gemsbok in western Etosha National Park, Namibia.",
+        "credit": "Photo: Hans Hillewaert, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "egyptian-spiny-tailed-lizard": {
+      "commonName": "Egyptian spiny-tailed lizard",
+      "nameSource": "https://www.iucnredlist.org/species/164729/115304711",
+      "hook": "A heavy, plant-eating desert lizard that blocks its burrow with a club-like tail ringed in sharp spikes.",
+      "imageAlt": "An Egyptian spiny-tailed lizard resting across pale desert rocks, showing its stout dusty grey body, wrinkled flanks and thick tail covered in rings of pointed scales",
+      "what": "The Egyptian spiny-tailed lizard (Uromastyx aegyptia) is the largest member of its genus, with large adults reaching nearly 3 kg in body mass. Its stocky body shifts in colour from dark when cool to pale yellow or sandy white as it warms, and its thick tail is armoured with rings of sharp conical scales. The International Union for Conservation of Nature lists the species globally as Vulnerable.",
+      "range": "The lizard occurs across arid gravel plains and compacted sandy deserts from eastern Egypt and Sudan through Jordan, Syria, Iraq and southern Iran across the Arabian Peninsula. It digs deep burrows in firm soil, often forming loose colonies.",
+      "story": "Active during the hottest hours of the day, the species maintains field body temperatures of 35 to 40 degrees Celsius and can tolerate up to 47 degrees Celsius while foraging on desert leaves and flowers. When threatened, it bolts head-first into its burrow and wedges its spiny tail across the entrance.",
+      "when": "Assessed on 7 February 2012, with an errata version published in 2017, as Vulnerable on the Red List of the International Union for Conservation of Nature, with a decreasing population trend. The species is also listed on Appendix 2 of the Convention on International Trade in Endangered Species to regulate commercial trade.",
+      "humanRole": "Urban expansion, road construction, off-road driving, overgrazing by livestock and collection for meat and the pet trade have reduced local colonies across the Middle East. Protected desert reserves and habitat monitoring in countries such as the United Arab Emirates help safeguard remaining burrows.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Uromastyx aegyptia, The IUCN Red List of Threatened Species (2012 assessment, errata 2017)",
+          "url": "https://www.iucnredlist.org/species/164729/115304711"
+        },
+        {
+          "label": "PLOS ONE (McWhorter et al., 2013): Paracellular Absorption Is Relatively Low in the Herbivorous Egyptian Spiny-Tailed Lizard, Uromastyx aegyptia",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0061869"
+        },
+        {
+          "label": "Environment Agency Abu Dhabi: Egyptian Spiny-tailed Lizard species profile",
+          "url": "https://www.ead.gov.ae/en/Discover-Our-Biodiversity/Amphibians-and-Reptiles/Egyptian-Spiny-tailed-Lizard"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Uromastyx aegyptia (Forsskål, 1775)",
+          "url": "https://www.gbif.org/species/9013567"
+        }
+      ],
+      "image": {
+        "caption": "An Egyptian spiny-tailed lizard resting on stones, showing the rings of spines along its tail.",
+        "credit": "Photo: Adrian Pingstone, via Wikimedia Commons, licence",
+        "licenseLabel": "Public domain",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

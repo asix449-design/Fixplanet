@@ -1495,6 +1495,76 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
         "filePageLabel": "File page"
       }
+    },
+    "chimpanzee": {
+      "commonName": "Chimpanzee",
+      "nameSource": "https://www.iucnredlist.org/species/15933/129038584",
+      "hook": "One of humanity's closest living relatives, living in complex communities that fashion sticks and stones into tools.",
+      "imageAlt": "An adult male chimpanzee with dark hair and folded arms sitting on the mossy forest floor among green understory plants in Kibale Forest National Park",
+      "what": "The chimpanzee (Pan troglodytes) is an African great ape with a head and body length of 635 to 925 mm and a standing height of 1 to 1.7 m. In the wild, adult males weigh 34 to 70 kg and females 26 to 50 kg, with long arms spanning roughly 1.5 times body height. The International Union for Conservation of Nature lists the species globally as Endangered.",
+      "range": "Chimpanzees inhabit equatorial Africa from Senegal and Guinea in the west across the Congo Basin to Uganda and western Tanzania in the east. They occupy lowland and montane tropical forests, forest-savanna mosaics and dry gallery woodlands.",
+      "story": "Chimpanzees live in fluid communities that split into smaller foraging parties by day and build fresh leafy sleeping nests high in trees each night. Across different regions, groups pass down learned tool traditions, using stripped twigs to fish for termites, chewed leaves as water sponges and stones to crack hard nuts.",
+      "when": "Assessed on 24 March 2016, with an errata version published in 2018, as Endangered on the Red List of the International Union for Conservation of Nature, with a decreasing population trend. The western subspecies is separately assessed as Critically Endangered.",
+      "humanRole": "Poaching for bushmeat, deforestation for agriculture and logging, illegal capture of infants and infectious diseases transmitted between people and apes drive steep declines. Strong anti-poaching patrols, protected forest corridors and disease hygiene around ecotourism sites are essential for survival.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Pan troglodytes, The IUCN Red List of Threatened Species (2016 assessment, errata 2018)",
+          "url": "https://www.iucnredlist.org/species/15933/129038584"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Pan troglodytes (chimpanzee)",
+          "url": "https://animaldiversity.org/accounts/Pan_troglodytes/"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Pan troglodytes (Blumenbach, 1775)",
+          "url": "https://www.gbif.org/species/5219534"
+        },
+        {
+          "label": "Tēzaurs, Dictionary of the Latvian Language: šimpanze",
+          "url": "https://tezaurs.lv/%C5%A1impanze"
+        }
+      ],
+      "image": {
+        "caption": "An alpha male chimpanzee resting on the forest floor in Kibale Forest National Park, Uganda.",
+        "credit": "Photo: Giles Laurent, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "egyptian-vulture": {
+      "commonName": "Egyptian vulture",
+      "nameSource": "https://www.iucnredlist.org/species/22695180/205187871",
+      "hook": "A small white-and-black vulture that drops stones to crack ostrich eggs and flies up to 11,000 km on its annual migration.",
+      "imageAlt": "An adult Egyptian vulture standing on green grass with a bare bright yellow face, spiky cream neck feathers, creamy white body and dark flight feathers",
+      "what": "The Egyptian vulture (Neophron percnopterus) is Europe's smallest vulture, measuring 58 to 70 cm in length with a wingspan of 1.5 to 1.7 m and a body mass of 1.9 to 2.4 kg. Adults have a bare yellow face, spiky white ruff, creamy plumage and contrasting black flight feathers. The International Union for Conservation of Nature lists the species globally as Endangered, with 12,400 to 36,000 mature individuals estimated worldwide.",
+      "range": "The species breeds across southern Europe, North and East Africa, the Middle East, Central Asia and the Indian subcontinent. European birds undertake long-distance migrations of 7,000 to 11,000 km round trip each year to winter in sub-Saharan Africa.",
+      "story": "It is the only vulture known to use tools regularly, picking up smooth stones in its bill and hurling them at thick-shelled ostrich eggs until they crack open. It feeds on carrion, small reptiles, insects and organic waste, nesting on cliff ledges in open, dry landscapes.",
+      "when": "Assessed on 21 July 2021 as Endangered on the Red List of the International Union for Conservation of Nature, with a decreasing population trend. European populations have fallen by roughly 50 percent over 40 years, with even steeper losses across the Balkans.",
+      "humanRole": "Poisoned baits set for predators, toxic veterinary drugs in livestock carcasses, electrocution on uninsulated power lines and wind-turbine collisions cause heavy mortality along breeding grounds and migration flyways. Insulating power poles, banning lethal veterinary drugs and running safe supplementary feeding stations help stabilize remaining pairs.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Neophron percnopterus, The IUCN Red List of Threatened Species (2021 assessment)",
+          "url": "https://www.iucnredlist.org/species/22695180/205187871"
+        },
+        {
+          "label": "Vulture Conservation Foundation: Egyptian Vulture (Neophron percnopterus)",
+          "url": "https://4vultures.org/vultures/egyptian-vulture/"
+        },
+        {
+          "label": "Red Data Book of Ukraine: Neophron percnopterus (Стервятник)",
+          "url": "https://redbook-ua.org/ru/item/neophron-percnopterus-linnaeus/"
+        },
+        {
+          "label": "Polish Avifaunistic Commission: List of Polish Avifauna (Neophron percnopterus, ścierwnik)",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        }
+      ],
+      "image": {
+        "caption": "An adult Egyptian vulture photographed in Karnataka, India.",
+        "credit": "Photo: T. R. Shankar Raman, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

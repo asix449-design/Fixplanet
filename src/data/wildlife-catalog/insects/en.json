@@ -683,6 +683,84 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
         "filePageLabel": "File page"
       }
+    },
+    "green-hawker": {
+      "commonName": "Green hawker",
+      "nameSource": "https://www.iucnredlist.org/species/563/208812845",
+      "hook": "A large emerald-sided dragonfly whose larvae live almost exclusively among floating rosettes of water soldier.",
+      "imageAlt": "A female green hawker dragonfly with bright green thorax and transparent wings laying eggs on serrated green water soldier leaves over dark water",
+      "what": "The green hawker (Aeshna viridis) is a large hawker dragonfly with a total body length of 65 to 75 mm, an abdomen of 43 to 54 mm and a hindwing length of 38 to 45 mm. Both sexes have bright green sides on the thorax, while mature males develop pale blue spots along the abdomen and females remain mostly green. The International Union for Conservation of Nature lists the species as Near Threatened in Europe.",
+      "range": "The species is distributed across northern, central and eastern Europe, including Latvia, and extends eastward into western Siberia. It inhabits slow-flowing ditches, oxbow lakes, ponds and marshy waters that support dense floating mats of water soldier.",
+      "story": "Unlike most dragonflies, the green hawker depends tightly on one aquatic plant, water soldier. Females insert their eggs directly into the serrated leaves, and the aquatic larvae shelter between the spiny rosettes to avoid predatory fish, rising to the surface with the plants in summer and sinking with them in autumn.",
+      "when": "Assessed on 7 September 2022 and published in 2024 as Near Threatened in the European Red List of the International Union for Conservation of Nature, with a decreasing population trend. The dragonfly is strictly protected under Annex 4 of the European Union Habitats Directive and listed as a specially protected species in Latvia.",
+      "humanRole": "Water pollution, nutrient enrichment, mechanical clearing of ditches and the loss of floating water soldier beds destroy breeding sites across Europe. Protecting clean standing waters and avoiding full-channel dredging during plant growth help local populations survive.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Aeshna viridis, The IUCN Red List of Threatened Species (Europe assessment, 2024)",
+          "url": "https://www.iucnredlist.org/species/563/208812845"
+        },
+        {
+          "label": "Odonata.dk, Danish Odonata Atlas: Aeshna viridis",
+          "url": "https://www.odonata.dk/portfolio-item/aeshna-viridis/"
+        },
+        {
+          "label": "German Federal Agency for Nature Conservation: Aeshna viridis species portrait",
+          "url": "https://www.bfn.de/artenportraits/aeshna-viridis"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Aeshna viridis Eversmann, 1836",
+          "url": "https://www.gbif.org/species/1425187"
+        }
+      ],
+      "image": {
+        "caption": "A female green hawker laying eggs into water soldier leaves in Kirchwerder, Germany.",
+        "credit": "Photo: Aiwok, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution 3.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "marsh-fritillary": {
+      "commonName": "Marsh fritillary",
+      "nameSource": "https://www.iucnredlist.org/species/174182/211388066",
+      "hook": "A stained-glass meadow butterfly whose caterpillars spin communal silk webs over devil's-bit scabious.",
+      "imageAlt": "A male marsh fritillary butterfly with open wings showing orange, cream and dark brown chequered patterns resting on a purple flower head",
+      "what": "The marsh fritillary (Euphydryas aurinia) is a medium-sized brush-footed butterfly with a wingspan of 30 to 50 mm, measuring 30 to 42 mm in males and 40 to 50 mm in females. Its upper wings show a warm mosaic of orange, yellow and dark brown squares bordered by a row of orange spots containing tiny black dots on the hindwings. The International Union for Conservation of Nature lists the species as Least Concern in Europe.",
+      "range": "The butterfly ranges across Europe, including Latvia, as well as parts of North Africa and temperate Asia. It lives in damp, unimproved meadows, fen edges, forest clearings and calcareous grasslands where its larval food plants grow abundantly.",
+      "story": "Adult butterflies fly in a single generation in late spring and early summer. Females lay large batches of eggs on the underside of devil's-bit scabious leaves, and the newly hatched caterpillars spin a shared silk web in which they feed together, bask in the sun and hibernate through winter.",
+      "when": "Assessed on 18 April 2023 and published in 2025 as Least Concern in the European Red List of the International Union for Conservation of Nature, with a stable continental population trend. Despite its European category, it has declined sharply in many countries and is protected under Annex 2 of the European Union Habitats Directive and listed as a specially protected species in Latvia.",
+      "humanRole": "Drainage of wet meadows, heavy fertilization, intensive mowing and the overgrowth of abandoned grasslands by shrubs and trees fragment local colonies. Light grazing and extensive management keep open, sunny meadows suitable for the host plants.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Euphydryas aurinia, The IUCN Red List of Threatened Species (Europe assessment, 2025)",
+          "url": "https://www.iucnredlist.org/species/174182/211388066"
+        },
+        {
+          "label": "UK Butterflies: Marsh Fritillary (Euphydryas aurinia)",
+          "url": "https://www.ukbutterflies.co.uk/species.php?species=aurinia"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Institute of Nature Conservation, Polish Academy of Sciences: Polish Red Data Book of Animals, Euphydryas aurinia (Przeplatka aurinia)",
+          "url": "https://www.iop.krakow.pl/pckz/opis6bd7.html?id=96&je=pl"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Euphydryas aurinia (Rottemburg, 1775)",
+          "url": "https://www.gbif.org/species/4535809"
+        }
+      ],
+      "image": {
+        "caption": "A male marsh fritillary perched on a purple blossom in Dorset, United Kingdom.",
+        "credit": "Photo: Charles J. Sharp, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

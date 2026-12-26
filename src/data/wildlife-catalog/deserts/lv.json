@@ -671,6 +671,72 @@
         "licenseLabel": "Creative Commons Atsauce 2.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "gemsbok": {
+      "commonName": "Oryx gazella",
+      "nameSource": "https://www.iucnredlist.org/species/15573/166485425",
+      "hook": "Tuksneša antilope ar gariem, taisniem ragiem, kas karstā dienā ļauj ķermeņa temperatūrai uzkāpt līdz 45 grādiem pēc Celsija, lai taupītu ūdeni.",
+      "imageAlt": "Tuksneša antilope sausā zeltainā zālē pie ērkšķainiem krūmiem Etošas nacionālajā parkā ar gariem taisniem rievotiem ragiem un melnbaltām svītrām uz purna",
+      "what": "Šī suga ir lielākā savas ģints antilope, sasniedzot no 115 līdz 125 cm augstumu skaustā un kopējo ķermeņa garumu no 180 līdz 195 cm. Mātītes sver no 180 līdz 225 kg, bet tēviņi no 180 līdz 240 kg, un abiem dzimumiem ir taisni, rievoti ragi garumā no 60 līdz 150 cm. Starptautiskā dabas un dabas resursu aizsardzības savienība pasaulē sugu ierindo vismazāk apdraudēto kategorijā.",
+      "range": "Suga mājo Āfrikas dienvidu sausajos un pussausajos apgabalos, galvenokārt Namībijā, Botsvānā un Dienvidāfrikas ziemeļos. Tā apdzīvo smilšu kāpas, akmeņainus līdzenumus, sausus krūmājus un klinšainus pakalnus Namiba un Kalahari tuksnešos.",
+      "story": "Pielāgojusies ārkārtīgam karstumam, antilope dienā spēj paaugstināt ķermeņa temperatūru no 35,7 līdz 45 grādiem pēc Celsija, lai aizkavētu svīšanu un saglabātu mitrumu, vienlaikus atdzesējot smadzenēm pieplūstošās asinis. Tā ēd cietas tuksneša zāles un izrok sulīgas saknes, sīpolus un savvaļas melones.",
+      "when": "Novērtēta 2016. gada 7. janvārī, un precizētā globālā versija publicēta 2020. gadā Starptautiskās dabas un dabas resursu aizsardzības savienības Sarkanajā sarakstā kā vismazāk apdraudēta suga ar stabilu populācijas tendenci. Lieli ganāmpulki saglabājas nacionālajos parkos un privātos dabas liegumos Āfrikas dienvidos.",
+      "humanRole": "Agrāk medības un ganību žogi daļā areāla ierobežoja sezonālo pārvietošanos, taču stingra aizsardzība nacionālajos parkos un plaša sugas atjaunošana privātās aizsargājamās teritorijās nodrošina stabilu skaitu.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Oryx gazella, Apdraudēto sugu Sarkanais saraksts (2016. gada novērtējuma 2020. gada precizētā versija)",
+          "url": "https://www.iucnredlist.org/species/15573/166485425"
+        },
+        {
+          "label": "Mičiganas Universitātes Zooloģijas muzejs, Animal Diversity Web: Oryx gazella",
+          "url": "https://animaldiversity.org/accounts/Oryx_gazella/"
+        },
+        {
+          "label": "Globālā bioloģiskās daudzveidības informācijas sistēma: Oryx gazella",
+          "url": "https://www.gbif.org/species/5220166"
+        }
+      ],
+      "image": {
+        "caption": "Tuksneša antilope Etošas nacionālā parka rietumu daļā, Namībijā.",
+        "credit": "Foto: Hans Hillewaert, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "egyptian-spiny-tailed-lizard": {
+      "commonName": "Uromastyx aegyptia",
+      "nameSource": "https://www.iucnredlist.org/species/164729/115304711",
+      "hook": "Masīva augēdāja tuksneša ķirzaka, kas briesmās aizsprosto alas ieeju ar biezu, asiem dzeloņu gredzeniem klātu asti.",
+      "imageAlt": "Tuksneša ķirzaka uz gaišiem akmeņiem ar masīvu pelēku ķermeni, krokotiem sāniem un biezu asti ar asu zvīņu gredzeniem",
+      "what": "Šī tuksneša ķirzaka ir lielākā suga savā ģintī, un pieauguši īpatņi sasniedz gandrīz 3 kg ķermeņa masu. Tās druknā ķermeņa krāsa mainās no tumšas vēsā laikā līdz gaiši dzeltenai vai smilšu baltai saulē, bet biezo asti apņem asu, konisku zvīņu gredzeni. Starptautiskā dabas un dabas resursu aizsardzības savienība pasaulē sugu ierindo jutīgo kategorijā.",
+      "range": "Ķirzaka apdzīvo akmeņainus līdzenumus un blīvus smilšu tuksnešus no Ēģiptes austrumiem un Sudānas cauri Jordānijai, Sīrijai, Irākai un Irānas dienvidiem līdz Arābijas pussalai. Cietā augsnē tā rok dziļas alas un bieži dzīvo kolonijās.",
+      "story": "Aktīva dienas karstākajās stundās, suga uztur ķermeņa temperatūru no 35 līdz 40 grādiem pēc Celsija un spēj izturēt līdz 47 grādiem pēc Celsija, barojoties galvenokārt ar tuksneša augu lapām un ziediem. Briesmu brīdī tā ieskrien alā ar galvu pa priekšu un aizsedz ieeju ar dzeloņaino asti.",
+      "when": "Novērtēta 2012. gada 7. februārī, un precizētā versija publicēta 2017. gadā Starptautiskās dabas un dabas resursu aizsardzības savienības Sarkanajā sarakstā kā jutīga suga ar sarūkošu populācijas tendenci. Lai regulētu tirdzniecību, suga ir iekļauta arī Apdraudēto savvaļas dzīvnieku un augu sugu starptautiskās tirdzniecības konvencijas 2. pielikumā.",
+      "humanRole": "Apbūve, ceļu būvniecība, bezceļu braukšana, lopu pārganīšana un ķeršana gaļai vai tirdzniecībai samazina kolonijas Tuvajos Austrumos. Aizsargājamie tuksneša liegumi un populāciju uzraudzība palīdz saglabāt atlikušās alas.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Uromastyx aegyptia, Apdraudēto sugu Sarkanais saraksts (2012. gada novērtējums, 2017. gada labojums)",
+          "url": "https://www.iucnredlist.org/species/164729/115304711"
+        },
+        {
+          "label": "Žurnāls PLOS ONE (McWhorter et al., 2013): pētījums par Uromastyx aegyptia gremošanas fizioloģiju",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0061869"
+        },
+        {
+          "label": "Abū Dabī Vides aģentūra: sugas apraksts Uromastyx aegyptia",
+          "url": "https://www.ead.gov.ae/en/Discover-Our-Biodiversity/Amphibians-and-Reptiles/Egyptian-Spiny-tailed-Lizard"
+        },
+        {
+          "label": "Globālā bioloģiskās daudzveidības informācijas sistēma: Uromastyx aegyptia",
+          "url": "https://www.gbif.org/species/9013567"
+        }
+      ],
+      "image": {
+        "caption": "Tuksneša ķirzaka uz akmeņiem ar labi redzamiem dzeloņu gredzeniem uz astes.",
+        "credit": "Foto: Adrian Pingstone, caur Vikikrātuvi, licence",
+        "licenseLabel": "publiskais domēns",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }
