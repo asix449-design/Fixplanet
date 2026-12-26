@@ -1933,6 +1933,216 @@
         "added": "2026-12-25",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "green-hawker",
+      "scientificName": "Aeshna viridis",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "insects",
+      "tags": [],
+      "group": "insect",
+      "taxon": {
+        "class": "Insecta",
+        "order": "Odonata",
+        "family": "Aeshnidae"
+      },
+      "iucn": {
+        "category": "NT",
+        "scope": "europe",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-26",
+        "assessmentUrl": "https://www.iucnredlist.org/species/563/208812845",
+        "iucnTaxonId": "563"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial",
+          "freshwater"
+        ],
+        "current": {
+          "continents": [
+            "EU",
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 70,
+          "unit": "mm",
+          "mean": 70,
+          "range": [
+            65,
+            75
+          ],
+          "confidence": "range_midpoint",
+          "basis": "total body length (abdomen 43 to 54 mm, hindwing 38 to 45 mm)",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "odonatadk-aeshna-viridis-len",
+              "url": "https://www.odonata.dk/portfolio-item/aeshna-viridis/",
+              "title": "Odonata.dk, Danish Odonata Atlas: Aeshna viridis",
+              "use": "counted",
+              "unit": "mm",
+              "range": [
+                65,
+                75
+              ],
+              "quote": "Total: 65-75 mm. Abdomen: 43-54 mm. Hindwing: 38-45 mm."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-26"
+        }
+      },
+      "image": {
+        "file": "green-hawker.webp",
+        "kind": "photo",
+        "credit": "Aiwok / Wikimedia Commons",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aeshna_viridis_f1.JPG",
+        "width": 1200,
+        "height": 797,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Aeshna viridis, The IUCN Red List of Threatened Species (Europe assessment, 2024)",
+          "url": "https://www.iucnredlist.org/species/563/208812845"
+        },
+        {
+          "label": "Odonata.dk, Danish Odonata Atlas: Aeshna viridis",
+          "url": "https://www.odonata.dk/portfolio-item/aeshna-viridis/"
+        },
+        {
+          "label": "German Federal Agency for Nature Conservation: Aeshna viridis species portrait",
+          "url": "https://www.bfn.de/artenportraits/aeshna-viridis"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Aeshna viridis Eversmann, 1836",
+          "url": "https://www.gbif.org/species/1425187"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-daily-2026-12-26",
+        "added": "2026-12-26",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "marsh-fritillary",
+      "scientificName": "Euphydryas aurinia",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "insects",
+      "tags": [],
+      "group": "insect",
+      "taxon": {
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Nymphalidae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "europe",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-26",
+        "assessmentUrl": "https://www.iucnredlist.org/species/174182/211388066",
+        "iucnTaxonId": "174182"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "EU",
+            "AS",
+            "AF"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "wingspan": {
+          "value": 40,
+          "unit": "mm",
+          "mean": 40,
+          "range": [
+            30,
+            50
+          ],
+          "confidence": "range_midpoint",
+          "basis": "wingspan (males 30 to 42 mm, females 40 to 50 mm)",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "ukb-euphydryas-aurinia-ws",
+              "url": "https://www.ukbutterflies.co.uk/species.php?species=aurinia",
+              "title": "UK Butterflies: Marsh Fritillary (Euphydryas aurinia)",
+              "use": "counted",
+              "unit": "mm",
+              "range": [
+                30,
+                50
+              ],
+              "quote": "Wingspan ♂ 30 - 42 mm, ♀ 40 - 50 mm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-26"
+        }
+      },
+      "image": {
+        "file": "marsh-fritillary.webp",
+        "kind": "photo",
+        "credit": "Charles J. Sharp / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marsh_fritillary_(Euphydryas_aurinia)_male.jpg",
+        "width": 1200,
+        "height": 800,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Euphydryas aurinia, The IUCN Red List of Threatened Species (Europe assessment, 2025)",
+          "url": "https://www.iucnredlist.org/species/174182/211388066"
+        },
+        {
+          "label": "UK Butterflies: Marsh Fritillary (Euphydryas aurinia)",
+          "url": "https://www.ukbutterflies.co.uk/species.php?species=aurinia"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Institute of Nature Conservation, Polish Academy of Sciences: Polish Red Data Book of Animals, Euphydryas aurinia (Przeplatka aurinia)",
+          "url": "https://www.iop.krakow.pl/pckz/opis6bd7.html?id=96&je=pl"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Euphydryas aurinia (Rottemburg, 1775)",
+          "url": "https://www.gbif.org/species/4535809"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-daily-2026-12-26",
+        "added": "2026-12-26",
+        "suppliedBy": []
+      }
     }
   ]
 }

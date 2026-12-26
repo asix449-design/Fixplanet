@@ -682,6 +682,84 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "green-hawker": {
+      "commonName": "Zaļā dižspāre",
+      "nameSource": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu",
+      "hook": "Liela spāre ar koši zaļiem krūšu sāniem, kuras kāpuri attīstās gandrīz tikai peldošās elodejas radinieka, ūdensrozītes, audzēs.",
+      "imageAlt": "Zaļās dižspāres mātīte ar koši zaļām krūtīm un caurspīdīgiem spārniem dēj olas robotās zaļās ūdensaugu lapās virs tumša ūdens",
+      "what": "Zaļā dižspāre ir liela spāre, kuras kopējais ķermeņa garums ir no 65 līdz 75 mm, vēdera garums no 43 līdz 54 mm un pakaļspārna garums no 38 līdz 45 mm. Abiem dzimumiem krūšu sāni ir koši zaļi, pieaugušiem tēviņiem uz vēdera veidojas gaiši zili plankumi, bet mātītes saglabā pārsvarā zaļu krāsojumu. Starptautiskā dabas un dabas resursu aizsardzības savienība Eiropā šo sugu ierindo gandrīz apdraudēto kategorijā.",
+      "range": "Suga sastopama Ziemeļeiropā, Centrāleiropā un Austrumeiropā, tostarp Latvijā, un tālāk uz austrumiem līdz Rietumsibīrijai. Tā apdzīvo lēni tekošus grāvjus, vecupes, dīķus un pārpurvotas ūdenstilpes ar blīvām peldošām ūdensrozītes audzēm.",
+      "story": "Atšķirībā no vairākuma spāru zaļā dižspāre ir cieši saistīta ar vienu ūdensaugu, parasto ūdensrozīti. Mātītes ievieto olas tieši auga asajās lapās, un kāpuri slēpjas starp dzeloņainajām rozetēm no plēsīgām zivīm, vasarā paceļoties līdz ūdens virsmai un rudenī nogrimstot kopā ar augu.",
+      "when": "Novērtēta 2022. gada 7. septembrī un 2024. gadā iekļauta Starptautiskās dabas un dabas resursu aizsardzības savienības Eiropas Sarkanajā sarakstā kā gandrīz apdraudēta suga ar sarūkošu populācijas tendenci. Spāre ir stingri aizsargāta Eiropas Savienības Biotopu direktīvas 4. pielikumā un iekļauta Latvijas īpaši aizsargājamo sugu sarakstā.",
+      "humanRole": "Ūdens piesārņojums, barības vielu pārpalikums, grāvju mehāniska tīrīšana un ūdensrozītes audžu izzušana iznīcina vairošanās vietas visā Eiropā. Tīru stāvošu ūdeņu saglabāšana un saudzīga kanālu kopšana palīdz vietējām populācijām izdzīvot.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Aeshna viridis, Apdraudēto sugu Sarkanais saraksts (Eiropas novērtējums, 2024)",
+          "url": "https://www.iucnredlist.org/species/563/208812845"
+        },
+        {
+          "label": "Dānijas spāru atlants Odonata.dk: Aeshna viridis",
+          "url": "https://www.odonata.dk/portfolio-item/aeshna-viridis/"
+        },
+        {
+          "label": "Vācijas Federālā dabas aizsardzības aģentūra: sugas apraksts Aeshna viridis",
+          "url": "https://www.bfn.de/artenportraits/aeshna-viridis"
+        },
+        {
+          "label": "Ministru kabineta noteikumi Nr. 396: Noteikumi par īpaši aizsargājamo sugu un ierobežoti izmantojamo īpaši aizsargājamo sugu sarakstu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Globālā bioloģiskās daudzveidības informācijas sistēma: Aeshna viridis",
+          "url": "https://www.gbif.org/species/1425187"
+        }
+      ],
+      "image": {
+        "caption": "Zaļās dižspāres mātīte dēj olas ūdensrozītes lapās Kirhverderē, Vācijā.",
+        "credit": "Foto: Aiwok, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce 3.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "marsh-fritillary": {
+      "commonName": "Skabiozu pļavraibenis",
+      "nameSource": "https://www.gbif.org/species/4535809",
+      "hook": "Košs pļavu tauriņš, kura kāpuri auž kopīgus zīda tīmekļus uz pļavas skabiozas lapām.",
+      "imageAlt": "Skabiozu pļavraibeņa tēviņš ar atvērtiem spārniem oranžā, krēmkrāsas un tumši brūnā mozaīkas rakstā uz violeta zieda",
+      "what": "Skabiozu pļavraibenis ir vidēja lieluma dienas tauriņš ar spārnu plētumu no 30 līdz 50 mm, tēviņiem no 30 līdz 42 mm un mātītēm no 40 līdz 50 mm. Spārnu virspusi klāj silta oranžu, dzeltenu un tumši brūnu laukumu mozaīka, bet pakaļspārnu malā redzama oranžu plankumu rinda ar sīkiem melniem punktiem. Starptautiskā dabas un dabas resursu aizsardzības savienība Eiropā šo sugu iekļauj vismazāk apdraudēto kategorijā.",
+      "range": "Tauriņš sastopams visā Eiropā, tostarp Latvijā, kā arī Ziemeļāfrikā un mērenajā Āzijā. Tas apdzīvo mitras, nemēslotas pļavas, zemo purvu malas, meža lauces un kaļķainus zālājus, kur bagātīgi aug kāpuru barības augi.",
+      "story": "Pieaugušie tauriņi lido vienā paaudzē pavasara beigās un vasaras sākumā. Mātītes dēj lielas olu kaudzītes uz pļavas skabiozas lapu apakšpuses, un izšķīlušies kāpuri auž kopīgu zīda tīmekli, kurā barojas, sildās saulē un pārziemo.",
+      "when": "Novērtēts 2023. gada 18. aprīlī un 2025. gadā iekļauts Starptautiskās dabas un dabas resursu aizsardzības savienības Eiropas Sarkanajā sarakstā kā vismazāk apdraudēta suga ar stabilu populācijas tendenci. Neraugoties uz Eiropas mēroga kategoriju, daudzās valstīs suga ir strauji sarukusi, tāpēc tā ir aizsargāta Eiropas Savienības Biotopu direktīvas 2. pielikumā un iekļauta Latvijas īpaši aizsargājamo sugu sarakstā.",
+      "humanRole": "Mitru pļavu nosusināšana, intensīva mēslošana, bieža pļaušana un pamestu zālāju aizaugšana ar krūmiem un kokiem sadrumstalo vietējās kolonijas. Mērena ganīšana un ekstensīva apsaimniekošana saglabā atklātas, saulainas pļavas barības augiem.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Euphydryas aurinia, Apdraudēto sugu Sarkanais saraksts (Eiropas novērtējums, 2025)",
+          "url": "https://www.iucnredlist.org/species/174182/211388066"
+        },
+        {
+          "label": "Apvienotās Karalistes tauriņu katalogs UK Butterflies: Euphydryas aurinia",
+          "url": "https://www.ukbutterflies.co.uk/species.php?species=aurinia"
+        },
+        {
+          "label": "Ministru kabineta noteikumi Nr. 396: Noteikumi par īpaši aizsargājamo sugu un ierobežoti izmantojamo īpaši aizsargājamo sugu sarakstu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Polijas Zinātņu akadēmijas Dabas aizsardzības institūts: Polijas Dzīvnieku Sarkanā grāmata, Euphydryas aurinia",
+          "url": "https://www.iop.krakow.pl/pckz/opis6bd7.html?id=96&je=pl"
+        },
+        {
+          "label": "Globālā bioloģiskās daudzveidības informācijas sistēma: Euphydryas aurinia",
+          "url": "https://www.gbif.org/species/4535809"
+        }
+      ],
+      "image": {
+        "caption": "Skabiozu pļavraibeņa tēviņš uz violeta zieda Dorsetā, Apvienotajā Karalistē.",
+        "credit": "Foto: Charles J. Sharp, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

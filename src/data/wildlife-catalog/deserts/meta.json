@@ -2097,6 +2097,222 @@
         "added": "2026-12-25",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "gemsbok",
+      "scientificName": "Oryx gazella",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "deserts",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Artiodactyla",
+        "family": "Bovidae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-26",
+        "assessmentUrl": "https://www.iucnredlist.org/species/15573/166485425",
+        "iucnTaxonId": "15573"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AF"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 1.875,
+          "unit": "m",
+          "mean": 1.875,
+          "range": [
+            1.8,
+            1.95
+          ],
+          "confidence": "range_midpoint",
+          "basis": "total body length (shoulder height 1.15 to 1.25 m)",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-oryx-gazella-len",
+              "url": "https://animaldiversity.org/accounts/Oryx_gazella/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Oryx gazella (gemsbok)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                180,
+                195
+              ],
+              "quote": "Gemsbok measure 115 to 125 cm high at the shoulder, and have total body lengths between 180 and 195 cm."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-26"
+        },
+        "mass": {
+          "value": 210,
+          "unit": "kg",
+          "mean": 210,
+          "range": [
+            180,
+            240
+          ],
+          "confidence": "range_midpoint",
+          "basis": "adult body mass (females 180 to 225 kg, males 180 to 240 kg)",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-oryx-gazella-mass",
+              "url": "https://animaldiversity.org/accounts/Oryx_gazella/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Oryx gazella (gemsbok)",
+              "use": "counted",
+              "unit": "kg",
+              "range": [
+                180,
+                240
+              ],
+              "quote": "Females weigh from 180 to 225 kg, whereas males are slightly larger, weighing between 180 and 240 kg."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-26"
+        }
+      },
+      "image": {
+        "file": "gemsbok.webp",
+        "kind": "photo",
+        "credit": "Hans Hillewaert / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oryx_gazella_(Okevi).jpg",
+        "width": 700,
+        "height": 525,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Oryx gazella, The IUCN Red List of Threatened Species (2020 amended version of 2016 assessment)",
+          "url": "https://www.iucnredlist.org/species/15573/166485425"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Oryx gazella (gemsbok)",
+          "url": "https://animaldiversity.org/accounts/Oryx_gazella/"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Oryx gazella (Linnaeus, 1758)",
+          "url": "https://www.gbif.org/species/5220166"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-daily-2026-12-26",
+        "added": "2026-12-26",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "egyptian-spiny-tailed-lizard",
+      "scientificName": "Uromastyx aegyptia",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "deserts",
+      "tags": [],
+      "group": "reptile",
+      "taxon": {
+        "class": "Reptilia",
+        "order": "Squamata",
+        "family": "Agamidae"
+      },
+      "iucn": {
+        "category": "VU",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-26",
+        "assessmentUrl": "https://www.iucnredlist.org/species/164729/115304711",
+        "iucnTaxonId": "164729"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AF",
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "mass": {
+          "value": 3,
+          "unit": "kg",
+          "mean": 3,
+          "confidence": "single_source",
+          "basis": "maximum adult body mass (nearly 3 kg)",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "plosone-uromastyx-aegyptia-mass",
+              "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0061869",
+              "title": "PLOS ONE (McWhorter et al., 2013): Paracellular Absorption Is Relatively Low in the Herbivorous Egyptian Spiny-Tailed Lizard, Uromastyx aegyptia",
+              "use": "counted",
+              "unit": "kg",
+              "value": 3,
+              "quote": "U. aegyptia is the largest member of the genus, reaching over 700 mm snout-vent length (SVL) and nearly 3 kg body mass"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-26"
+        }
+      },
+      "image": {
+        "file": "egyptian-spiny-tailed-lizard.webp",
+        "kind": "photo",
+        "credit": "Adrian Pingstone / Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egyptian.spiny.tail.lizard.arp.jpg",
+        "width": 740,
+        "height": 527,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Uromastyx aegyptia, The IUCN Red List of Threatened Species (2012 assessment, errata 2017)",
+          "url": "https://www.iucnredlist.org/species/164729/115304711"
+        },
+        {
+          "label": "PLOS ONE (McWhorter et al., 2013): Paracellular Absorption Is Relatively Low in the Herbivorous Egyptian Spiny-Tailed Lizard, Uromastyx aegyptia",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0061869"
+        },
+        {
+          "label": "Environment Agency Abu Dhabi: Egyptian Spiny-tailed Lizard species profile",
+          "url": "https://www.ead.gov.ae/en/Discover-Our-Biodiversity/Amphibians-and-Reptiles/Egyptian-Spiny-tailed-Lizard"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Uromastyx aegyptia (Forsskål, 1775)",
+          "url": "https://www.gbif.org/species/9013567"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-daily-2026-12-26",
+        "added": "2026-12-26",
+        "suppliedBy": []
+      }
     }
   ]
 }

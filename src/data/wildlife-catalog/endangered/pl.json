@@ -1506,6 +1506,76 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "chimpanzee": {
+      "commonName": "Szympans zwyczajny",
+      "nameSource": "https://www.gbif.org/species/5219534",
+      "hook": "Jeden z najbliższych żyjących krewnych człowieka, żyjący w złożonych społecznościach wytwarzających narzędzia z gałązek i kamieni.",
+      "imageAlt": "Dorosły samiec szympansa zwyczajnego o ciemnej sierści siedzący na leśnym runie wśród zielonych roślin w Parku Narodowym Kibale",
+      "what": "Szympans zwyczajny to afrykańska małpa człekokształtna o długości głowy i tułowia od 635 do 925 mm oraz wysokości w pozycji wyprostowanej od 1 do 1,7 m. Na wolności dorosłe samce ważą od 34 do 70 kg, a samice od 26 do 50 kg, przy czym rozpiętość ramion jest około 1,5 razy większa od wzrostu. Międzynarodowa Unia Ochrony Przyrody klasyfikuje gatunek globalnie jako zagrożony.",
+      "range": "Szympansy zamieszkują równikową Afrykę od Senegalu i Gwinei na zachodzie przez Kotlinę Konga po Ugandę i zachodnią Tanzanię na wschodzie. Zasiedlają nizinne i górskie lasy tropikalne, mozaiki lasów i sawann oraz lasy galeriowe.",
+      "story": "Szympansy żyją w zmiennych społecznościach, które w dzień dzielą się na mniejsze grupy żerujące, a każdego wieczoru budują świeże gniazda z liści wysoko w koronach drzew. Poszczególne populacje przekazują młodym lokalne tradycje posługiwania się narzędziami, w tym patykami do wybierania termitów, gąbkami z liści i kamieniami do rozłupywania orzechów.",
+      "when": "Gatunek oceniono 24 marca 2016 roku, a poprawioną wersję opublikowano w 2018 roku w Czerwonej Liście Międzynarodowej Unii Ochrony Przyrody jako zagrożony z malejącym trendem populacji. Podgatunek zachodni oceniono osobno jako krytycznie zagrożony.",
+      "humanRole": "Kłusownictwo na mięso, wycinka lasów pod uprawy i pozyskiwanie drewna, nielegalny odłów młodych oraz choroby zakaźne przenoszone między ludźmi a małpami powodują szybki spadek liczebności. Kluczowe dla przetrwania są patrole antykłusownicze, ochrona korytarzy leśnych i rygory sanitarne w rezerwatach.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Pan troglodytes, Czerwona Lista Gatunków Zagrożonych (ocena z 2016 roku, korekta z 2018 roku)",
+          "url": "https://www.iucnredlist.org/species/15933/129038584"
+        },
+        {
+          "label": "Muzeum Zoologiczne Uniwersytetu Michigan, Animal Diversity Web: Pan troglodytes",
+          "url": "https://animaldiversity.org/accounts/Pan_troglodytes/"
+        },
+        {
+          "label": "Globalny System Informacji o Różnorodności Biologicznej: Pan troglodytes",
+          "url": "https://www.gbif.org/species/5219534"
+        },
+        {
+          "label": "Słownik języka łotewskiego Tēzaurs: šimpanze",
+          "url": "https://tezaurs.lv/%C5%A1impanze"
+        }
+      ],
+      "image": {
+        "caption": "Dorosły samiec szympansa zwyczajnego odpoczywający na dnie lasu w Parku Narodowym Kibale w Ugandzie.",
+        "credit": "Zdjęcie: Giles Laurent, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "egyptian-vulture": {
+      "commonName": "Ścierwnik",
+      "nameSource": "https://komisjafaunistyczna.pl/lista/",
+      "hook": "Niewielki czarno-biały sęp, który rozbija strusie jaja kamieniami i pokonuje do 11 000 km podczas corocznych wędrówek.",
+      "imageAlt": "Dorosły ścierwnik stojący na zielonej trawie, z nagą jaskrawożółtą głową, nastroszoną jasną kryzą, kremowobiałym ciałem i ciemnymi lotkami",
+      "what": "Ścierwnik jest najmniejszym sępem Europy, osiągającym długość ciała od 58 do 70 cm, rozpiętość skrzydeł od 1,5 do 1,7 m oraz masę od 1,9 do 2,4 kg. Dorosłe ptaki mają nagą żółtą głowę, nastroszony biały kołnierz, kremowe upierzenie i kontrastowo czarne lotki. Międzynarodowa Unia Ochrony Przyrody klasyfikuje gatunek globalnie jako zagrożony, szacując światową liczebność na od 12 400 do 36 000 dorosłych osobników.",
+      "range": "Gatunek gniazduje w południowej Europie, północnej i wschodniej Afryce, na Bliskim Wschodzie, w Azji Środkowej i na subkontynencie indyjskim. Ptaki europejskie odbywają co roku dalekie przeloty o długości od 7 000 do 11 000 km w obie strony na zimowiska w Afryce subsaharyjskiej.",
+      "story": "To jedyny sęp regularnie używający narzędzi: chwyta w dziób kamień i rzuca nim w grubą skorupę strusiego jaja, aż ta pęknie. Żywi się padliną, drobnymi gadami, owadami i odpadkami organicznymi, a gniazda zakłada na skalnych półkach w otwartym, suchym krajobrazie.",
+      "when": "Gatunek oceniono 21 lipca 2021 roku w Czerwonej Liście Międzynarodowej Unii Ochrony Przyrody jako zagrożony z malejącym trendem populacji. W ciągu 40 lat populacja europejska zmniejszyła się o około 50 procent, a na Półwyspie Bałkańskim spadek był jeszcze głębszy.",
+      "humanRole": "Zatrute przynęty wykładane na drapieżniki, toksyczne leki weterynaryjne w padlinie, porażenia prądem na nieizolowanych liniach energetycznych i kolizje z turbinami wiatrowymi powodują wysoką śmiertelność na lęgowiskach oraz trasach przelotu. Izolowanie słupów, zakaz szkodliwych leków i bezpieczne dokarmianie wspierają przetrwanie pozostałych par.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Neophron percnopterus, Czerwona Lista Gatunków Zagrożonych (ocena z 2021 roku)",
+          "url": "https://www.iucnredlist.org/species/22695180/205187871"
+        },
+        {
+          "label": "Fundacja Ochrony Sępów: profil gatunku Neophron percnopterus",
+          "url": "https://4vultures.org/vultures/egyptian-vulture/"
+        },
+        {
+          "label": "Czerwona Księga Ukrainy: Neophron percnopterus",
+          "url": "https://redbook-ua.org/ru/item/neophron-percnopterus-linnaeus/"
+        },
+        {
+          "label": "Komisja Faunistyczna Sekcji Ornitologicznej Polskiego Towarzystwa Zoologicznego: lista awifauny krajowej, Neophron percnopterus (ścierwnik)",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        }
+      ],
+      "image": {
+        "caption": "Dorosły ścierwnik sfotografowany w stanie Karnataka w Indiach.",
+        "credit": "Zdjęcie: T. R. Shankar Raman, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

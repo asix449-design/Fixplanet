@@ -672,6 +672,72 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa 2.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "gemsbok": {
+      "commonName": "Oryks południowy",
+      "nameSource": "https://www.gbif.org/species/5220166",
+      "hook": "Pustynna antylopa o prostych rogach jak włócznie, która pozwala temperaturze ciała wzrosnąć do 45 stopni Celsjusza, by oszczędzać wodę.",
+      "imageAlt": "Oryks południowy stojący w suchej złocistej trawie na tle ciernistych zarośli w Parku Narodowym Etosha, z długimi prostymi karbowanymi rogami i kontrastową czarno-białą maską na pysku",
+      "what": "Oryks południowy to największa antylopa w swoim rodzaju, osiągająca od 115 do 125 cm wysokości w kłębie oraz od 180 do 195 cm długości ciała. Samice ważą od 180 do 225 kg, a samce od 180 do 240 kg, przy czym obie płcie noszą proste, karbowane rogi długości od 60 do 150 cm. Międzynarodowa Unia Ochrony Przyrody klasyfikuje gatunek globalnie jako najmniejszej troski.",
+      "range": "Gatunek zamieszkuje suche i półsuche obszary południowej Afryki, zwłaszcza Namibię, Botswanę oraz północną część Republiki Południowej Afryki. Zasiedla wydmy piaszczyste, kamieniste równiny, suche zarośla i skaliste wzgórza pustyń Namib oraz Kalahari.",
+      "story": "Przystosowany do skrajnego upału, oryks południowy pozwala w dzień temperaturze swojego ciała wzrosnąć z 35,7 do 45 stopni Celsjusza, aby opóźnić pocenie i zatrzymać wodę, jednocześnie schładzając krew dopływającą do mózgu. Zjada twarde pustynne trawy oraz wykopuje soczyste korzenie, cebule i dzikie melony.",
+      "when": "Gatunek oceniono 7 stycznia 2016 roku, a poprawioną wersję globalną opublikowano w 2020 roku w Czerwonej Liście Międzynarodowej Unii Ochrony Przyrody jako gatunek najmniejszej troski ze stabilnym trendem populacji. Liczne stada utrzymują się w parkach narodowych i prywatnych rezerwatach południowej Afryki.",
+      "humanRole": "Dawne polowania oraz ogrodzenia pastwisk ograniczały sezonowe wędrówki na części zasięgu, jednak skuteczna ochrona w parkach narodowych i szerokie przywracanie gatunku na prywatnych terenach przyrodniczych utrzymują jego liczebność w dobrej kondycji.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Oryx gazella, Czerwona Lista Gatunków Zagrożonych (poprawiona wersja z 2020 roku oceny z 2016 roku)",
+          "url": "https://www.iucnredlist.org/species/15573/166485425"
+        },
+        {
+          "label": "Muzeum Zoologiczne Uniwersytetu Michigan, Animal Diversity Web: Oryx gazella",
+          "url": "https://animaldiversity.org/accounts/Oryx_gazella/"
+        },
+        {
+          "label": "Globalny System Informacji o Różnorodności Biologicznej: Oryx gazella",
+          "url": "https://www.gbif.org/species/5220166"
+        }
+      ],
+      "image": {
+        "caption": "Oryks południowy w zachodniej części Parku Narodowego Etosha w Namibii.",
+        "credit": "Zdjęcie: Hans Hillewaert, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "egyptian-spiny-tailed-lizard": {
+      "commonName": "Biczogon egipski",
+      "nameSource": "https://www.gbif.org/species/9013567",
+      "hook": "Masywna roślinożerna jaszczurka pustynna, która blokuje wejście do nory ciężkim ogonem pokrytym pierścieniami ostrych kolców.",
+      "imageAlt": "Biczogon egipski spoczywający na jasnych pustynnych kamieniach, z krępym szarym ciałem i grubym ogonem uzbrojonym w pierścienie kolczastych łusek",
+      "what": "Biczogon egipski to największy przedstawiciel swojego rodzaju, którego dorosłe osobniki osiągają masę ciała niemal 3 kg. Jego krępe ciało zmienia barwę z ciemnej w chłodzie na jasnożółtą lub piaskową po nagrzaniu, a gruby ogon otaczają pierścienie ostrych łusek. Międzynarodowa Unia Ochrony Przyrody klasyfikuje gatunek globalnie jako narażony.",
+      "range": "Jaszczurka zamieszkuje żwirowe równiny i zwięzłe pustynie piaszczyste od wschodniego Egiptu i Sudanu przez Jordanię, Syrię, Irak oraz południowy Iran po Półwysep Arabski. W twardym podłożu kopie głębokie nory, często tworząc kolonie.",
+      "story": "Aktywny w najgorętszej porze dnia biczogon utrzymuje temperaturę ciała od 35 do 40 stopni Celsjusza i znosi nawet 47 stopni Celsjusza, żywiąc się głównie liśćmi i kwiatami pustynnych roślin. W razie zagrożenia wbiega głową do nory i zagradza wejście kolczastym ogonem.",
+      "when": "Gatunek oceniono 7 lutego 2012 roku, a poprawioną wersję opublikowano w 2017 roku w Czerwonej Liście Międzynarodowej Unii Ochrony Przyrody jako narażony z malejącym trendem populacji. Dla kontroli handlu gatunek figuruje także w załączniku 2 Konwencji o międzynarodowym handlu dzikimi zwierzętami i roślinami gatunków zagrożonych wyginięciem.",
+      "humanRole": "Rozbudowa miast i dróg, ruch pojazdów terenowych, nadmierny wypas bydła oraz odłów na mięso i do hodowli zmniejszają liczebność kolonii na Bliskim Wschodzie. Rezerwaty pustynne i monitoring populacji pomagają chronić pozostałe stanowiska.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Uromastyx aegyptia, Czerwona Lista Gatunków Zagrożonych (ocena z 2012 roku, korekta z 2017 roku)",
+          "url": "https://www.iucnredlist.org/species/164729/115304711"
+        },
+        {
+          "label": "Czasopismo PLOS ONE (McWhorter et al., 2013): badania fizjologii biczogona egipskiego Uromastyx aegyptia",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0061869"
+        },
+        {
+          "label": "Agencja Środowiska Abu Zabi: profil gatunku Uromastyx aegyptia",
+          "url": "https://www.ead.gov.ae/en/Discover-Our-Biodiversity/Amphibians-and-Reptiles/Egyptian-Spiny-tailed-Lizard"
+        },
+        {
+          "label": "Globalny System Informacji o Różnorodności Biologicznej: Uromastyx aegyptia",
+          "url": "https://www.gbif.org/species/9013567"
+        }
+      ],
+      "image": {
+        "caption": "Biczogon egipski na kamieniach, z wyraźnie widocznymi pierścieniami kolców na ogonie.",
+        "credit": "Zdjęcie: Adrian Pingstone, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Domena publiczna",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }
