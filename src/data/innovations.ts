@@ -730,8 +730,8 @@ export const innovationMeta: InnovationMeta[] = [
         'https://www.govinfo.gov/content/pkg/FR-2026-03-16/html/2026-05067.htm',
       ),
       cite(
-        'Wikipedia: Fast Flux Test Facility',
-        'https://en.wikipedia.org/wiki/Fast_Flux_Test_Facility',
+        'Hanford Site: 400 Area and Fast Flux Test Facility',
+        'https://hanford.gov/page.cfm/400AreaFFTF',
       ),
       cite(
         'Wikimedia Commons: View of Fast Flux Test Facility Looking NW (photo)',

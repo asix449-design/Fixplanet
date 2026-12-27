@@ -80,7 +80,7 @@ export const energyFirmLv: Record<string, InnovationCopy> = {
         'ASV Valdības izdevniecība, Federālais reģistrs: US SFR Owner, LLC; Kemmerer stacija, 1. bloks; būvatļauja un lēmums (US SFR Owner, LLC; Kemmerer Power Station, Unit 1; Construction Permit and Record of Decision) (2026. g. 16. marta paziņojums)',
         'https://www.govinfo.gov/content/pkg/FR-2026-03-16/html/2026-05067.htm',
       ),
-      cite('Vikipēdija: Fast Flux Test Facility (Fast Flux Test Facility)', 'https://en.wikipedia.org/wiki/Fast_Flux_Test_Facility'),
+      cite('Hanfordas objekts: 400. zona un Fast Flux Test Facility (400 Area/Fast Flux Test Facility)', 'https://hanford.gov/page.cfm/400AreaFFTF'),
       cite(
         'Vikikrātuve: skats uz Fast Flux Test Facility no ziemeļrietumiem (View of Fast Flux Test Facility Looking NW) (foto)',
         fftf,

@@ -78,6 +78,26 @@ export const grid: Record<CitiesGridSlug, SolutionCopy> = {
       'Zakład chłodu sieciowego KLCC w Kuala Lumpur nocą, z białym budynkiem na tle wież Petronas',
     sourceLabel: 'SP Group, District Cooling and Heating',
   },
+  'sponge-cities': {
+    problemTitle: 'Uszczelnione ulice, które zamieniają deszcz w powódź',
+    fixTitle: 'Miasta gąbki',
+    problem:
+      'Gdy dachy, drogi i parkingi są uszczelnione, deszcz pędzi do rur, zalewa ulice i niesie brud do rzek.',
+    fix: 'Miasto gąbka wchłania deszcz tam, gdzie spadł: przepuszczalne nawierzchnie, biokoryta, ogrody deszczowe, mokradła i parki, a potem powoli oddaje wodę. Bank Światowy opisuje chiński program miast gąbek jako połączenie tych środków ze zwykłymi kanałami i stawia cel, by do 2030 roku tak działało 80 procent terenów miejskich.',
+    imageAlt:
+      'Obsadzone uliczne biokoryto i poszerzenie krawężnika z wycięciami, które zbierają spływ przy zaparkowanych samochodach',
+    sourceLabel: 'World Bank, The Gray, Green, Blue Continuum',
+  },
+  'street-cooling': {
+    problemTitle: 'Gorące ulice z małą ilością cienia i ciemnymi powierzchniami',
+    fixTitle: 'Chłodzenie ulic',
+    problem:
+      'Ciemne dachy, asfalt i brak drzew magazynują ciepło dnia i utrzymują powietrze w mieście cieplejsze niż na wsi, zwłaszcza nocą.',
+    fix: 'Chłodzenie ulic łączy koronę drzew, konstrukcje cienia, odbijające dachy i nawierzchnie oraz korytarze chłodu z parków i wody. Światowa Organizacja Zdrowia podaje, że miasta śródlądowe mogą być od 3 do 5 °C gorętsze niż otaczające tereny wiejskie z powodu dużych połaci betonu i braku zieleni.',
+    imageAlt:
+      'Ulica mieszkaniowa całkowicie zacieniona przez gęstą, splatającą się koronę dojrzałych drzew',
+    sourceLabel: 'World Health Organization, Urban health',
+  },
 };
 
 export const detail: Record<CitiesEncyclopediaSlug, CitiesDetailCopy> = {
@@ -600,6 +620,128 @@ export const detail: Record<CitiesEncyclopediaSlug, CitiesDetailCopy> = {
       {
         label: 'UNEP Copenhagen Climate Centre: District Energy Systems',
         url: 'https://c2e2.unepccc.org/des/',
+      },
+    ],
+  },
+  'sponge-cities': {
+    title: 'Miasta gąbki',
+    hook: grid['sponge-cities'].fix,
+    imageAlt: grid['sponge-cities'].imageAlt,
+    caption:
+      'Obsadzone biokoryto i wycięcia w krawężniku przy miejskiej ulicy. Deszcz z jezdni wchodzi do niecki, zwalnia i wsiąka w glebę i żwir, zamiast od razu pędzić do kanału.',
+    credit: 'Zdjęcie: Eric Fischer, Wikimedia Commons',
+    licenseLabel: 'Creative Commons Uznanie autorstwa 2.0 Ogólna',
+    what: [
+      'Miasto gąbkę planuje się tak, by deszcz był zatrzymany, wchłonięty i oczyszczony blisko miejsca opadu, a potem powoli odprowadzony. Bank Światowy opisuje to podejście jako środki przyrodnicze, które naśladują naturalny obieg wody: przepuszczalne drogi i parkingi, obsadzone ogrody deszczowe, zielone dachy i sztuczne mokradła, używane razem ze zwykłymi rurami i kanałami. Biokoryta to długie obsadzone rynny wzdłuż ulic, które wykonują tę samą pracę w wąskim pasie.',
+      'Agencja Ochrony Środowiska Stanów Zjednoczonych nazywa zieloną infrastrukturą systemy roślin i gleby, przepuszczalne nawierzchnie, zbieranie deszczówki i zieleń, które magazynują, wchłaniają albo odparowują wody opadowe i zmniejszają dopływ do kanalizacji. Sztuczne mokradła utrzymują płytką warstwę wody, osadzają brud i pobierają składniki odżywcze, zanim woda popłynie dalej. Parki i mokradła retencyjne dają miastu miejsce na burzę, której jeden ogród deszczowy nie utrzyma.',
+    ],
+    why: [
+      'Chiny rozpoczęły program miast gąbek w 2014 roku po ciężkich powodziach. Bank Światowy podaje, że powodzie już regularnie występują w 641 z 654 największych miast Chin. Szesnaście miast pilotażowych wybrano w 2015 roku i kolejne 14 w 2016 roku. Celem krajowym jest, by do 2030 roku 80 procent terenów miejskich działało jak gąbka, po wcześniejszym celu 20 procent do 2020 roku. Koszty jednostkowe szacowano na od 15 do 22 milionów dolarów amerykańskich za kilometr kwadratowy, a w miastach takich jak Pekin i Szanghaj wyżej. Rozszerzenie programu szacowano na 1 bilion dolarów amerykańskich do 2030 roku.',
+      'Ten sam przegląd Banku Światowego podaje, że podczas ulewy 25 maja 2018 roku w Szanghaju kałuże zniknęły w pilotażowych osiedlach, które łączyły przepuszczalne nawierzchnie i parkingi, zielone dachy i sztuczne mokradła. W Shenzhen prace na rzece Futian podniosły standard ochrony przeciwpowodziowej z okresu powtarzalności 20 lat do okresu 100 lat. To zgłoszone wyniki projektów, a nie twierdzenie, że każdy środek gąbki zatrzymuje każdą powódź.',
+      'Kopenhaskie Centrum Klimatyczne Programu Narodów Zjednoczonych ds. Środowiska opisuje Zhenjiang nad Jangcy w prowincji Jiangsu jako przykład miasta gąbki. Po październiku 2015 roku miasto wymagało, by odpowiednie nowe projekty spełniały standardy miasta gąbki. Centrum podaje projekty o powierzchni około 19 kilometrów kwadratowych wokół jednego jeziora i trzech rzek oraz około 200 milionów dolarów amerykańskich zebranych w partnerstwie publiczno-prywatnym na planowany okres 23 lat. Przepuszczalne nawierzchnie i tereny naturalne opisano jako środki, które wchłaniają wodę, zasilają wody podziemne i pomagają chłodzić miasto podczas fal upałów.',
+    ],
+    read: [
+      'Liczba 80 procent to zgłoszony cel Chin na 2030 rok, a nie zmierzony udział już przebudowanych ulic. Liczba 20 procent była wcześniejszym celem na 2020 rok. Powierzchnia 19 kilometrów kwadratowych w Zhenjiang to powierzchnia projektów, o których mówi centrum klimatyczne, a nie całe miasto.',
+      'Środki gąbki działają przy zwykłym i silnym deszczu, zmniejszając szczytowy spływ i brudny odpływ. Standard ochrony przed powodzią na 20 albo 100 lat opisuje, jak rzadką powódź rzeczną mają wytrzymać budowle. Zniknięcie kałuż w pilotażowej dzielnicy to wynik lokalny. Nie oznacza, że całe miasto zostało suche.',
+    ],
+    limits: [
+      'Miasto gąbka nadal potrzebuje rur, pomp i bezpiecznych dróg dla skrajnych powodzi. Ogrody deszczowe i przepuszczalne nawierzchnie zatykają się, jeśli nie są zamiatane i pielone, i słabo działają na stromej glinie albo tam, gdzie grunt jest już mokry. Bank Światowy zauważa, że finansowanie pozostaje głównym ograniczeniem, bo po centralnych grantach pilotażowych większość kosztów spada na władze lokalne i partnerów. Zielone ulice potrzebują też ziemi, którą gęste miasta często oddają ruchowi i parkingom.',
+    ],
+    sources: [
+      {
+        label: 'World Bank: The Gray, Green, Blue Continuum, Valuing the Benefits of Nature-Based Solutions for Integrated Urban Flood Management in China (2021, PDF)',
+        url: 'https://documents1.worldbank.org/curated/en/510361622787005043/pdf/The-Gray-Green-Blue-Continuum-Valuing-the-Benefit-of-Nature-Based-Solutions-for-Integrated-Urban-Flood-Management-in-China.pdf',
+      },
+      {
+        label: 'World Bank: Valuing the Benefits of Nature-Based Solutions, A Manual for Integrated Urban Flood Management in China (PDF)',
+        url: 'https://documents1.worldbank.org/curated/en/486911622787803268/pdf/Valuing-the-Benefits-of-Nature-Based-Solutions-A-Manual-for-Integrated-Urban-Flood-Management-in-China.pdf',
+      },
+      {
+        label: 'UNEP Copenhagen Climate Centre: Sponge city soaks up rainfall to boost climate resiliency, Zhenjiang',
+        url: 'https://c2e2.unepccc.org/kms_object/sponge-city-soaks-up-rainfall-to-boost-climate-resiliency/',
+      },
+      {
+        label: 'United States Environmental Protection Agency: About Green Infrastructure',
+        url: 'https://www.epa.gov/green-infrastructure/about-green-infrastructure',
+      },
+      {
+        label: 'United States Environmental Protection Agency: Types of Green Infrastructure',
+        url: 'https://www.epa.gov/green-infrastructure/types-green-infrastructure',
+      },
+      {
+        label: 'United States Environmental Protection Agency: Constructed Wetlands',
+        url: 'https://www.epa.gov/wetlands/constructed-wetlands',
+      },
+    ],
+  },
+  'street-cooling': {
+    title: 'Chłodzenie ulic',
+    hook: grid['street-cooling'].fix,
+    imageAlt: grid['street-cooling'].imageAlt,
+    caption:
+      'Ulica mieszkaniowa pod zwartą koroną dojrzałych drzew w Sacramento w Kalifornii. Cień zasłania słońce przed nawierzchnią i przed ludźmi idącymi poniżej.',
+    credit: 'Zdjęcie: Treefan86, Wikimedia Commons',
+    licenseLabel: 'Creative Commons Uznanie autorstwa na tych samych warunkach 4.0 Międzynarodowa',
+    what: [
+      'Chłodzenie ulic to zestaw zmian, które utrzymują otwarte przestrzenie miasta zdatne do życia w upale: korona drzew, konstrukcje cienia takie jak markizy i zadaszenia, chłodne albo odbijające dachy i nawierzchnie oraz korytarze chłodu, które łączą parki, drzewa i wodę, by cień i ruch powietrza przechodziły przez dzielnicę. Światowa Organizacja Meteorologiczna wymienia zacienione miejsca publiczne, drzewa miejskie oraz odbijające dachy i powierzchnie wśród praktycznych kroków, które czynią miasta bezpieczniejszymi w skrajnym upale.',
+      'Drzewa chłodzą cieniem i oddawaniem wody. Agencja Ochrony Środowiska Stanów Zjednoczonych podaje, że jeden przegląd 308 badań wykazał, iż lasy miejskie były średnio o 1,6 °C chłodniejsze niż miejskie tereny bez zieleni, a drzewa miejskie mogą pochłaniać od 15 do 27 procent rocznych opadów. Chłodne dachy i nawierzchnie zostają chłodniejsze, bo odbijają więcej światła słonecznego albo, w niektórych nawierzchniach, zatrzymują wodę, która paruje.',
+    ],
+    why: [
+      'Światowa Organizacja Zdrowia podaje, że miasta śródlądowe mogą być od 3 do 5 °C gorętsze niż otaczające tereny wiejskie z powodu dużych połaci betonu i braku zieleni. Przewodnik z 2021 roku Kopenhaskiego Centrum Klimatycznego Programu Narodów Zjednoczonych ds. Środowiska mówi, że miejska wyspa ciepła może czynić duże miasta od 3 do 12 °C cieplejszymi niż wieś, a różnica często jest większa nocą. Raport Międzynarodowej Agencji Energetycznej o emisjach z chłodzenia przytacza wartości około 3 °C i więcej w gorące dni oraz do 12 °C wieczorem i zauważa, że do 10 procent miejskiego zapotrzebowania na prąd może iść na wyrównanie wyspy ciepła.',
+      'Ten sam raport Międzynarodowej Agencji Energetycznej mówi, że czysty biały dach, który odbija 80 procent światła słonecznego, zostaje około 30 °C chłodniejszy niż szary dach, który odbija tylko 20 procent, w typowe słoneczne letnie popołudnie. Raport Międzynarodowej Agencji Energetycznej The Future of Cooling dodaje, że klimatyzacja może podnosić temperaturę nocną o ponad 1 °C w niektórych miastach, bo urządzenia wyrzucają ciepło z wnętrz na ulicę. Parki, ogrody i bardziej odbijające powierzchnie są wymienione wśród odpowiedzi.',
+      'Organizacja RMI, pisząc o podręczniku Programu Narodów Zjednoczonych ds. Środowiska Beating the Heat, podaje, że miasta nagrzewają się dwa razy szybciej niż średnie tempo światowe z powodu wyspy ciepła i że zapotrzebowanie na energię do chłodzenia pomieszczeń ma się potroić od 2016 do 2050 roku. Światowa Organizacja Zdrowia podaje około 489 000 zgonów związanych z upałem rocznie od 2000 do 2019 roku. Badanie 93 miast europejskich w czasopiśmie The Lancet oszacowało, że podniesienie pokrycia drzewami do 30 procent zapobiegłoby 2 644 przedwczesnym zgonom latem 2015 roku.',
+    ],
+    read: [
+      'Liczby wyspy ciepła opisują różnicę między miastem a wsią, a nie obietnicę, że jedna obróbka ulicy zamknie tę różnicę. Zakres Światowej Organizacji Zdrowia od 3 do 5 °C dotyczy miast śródlądowych średnio. Zakres od 3 do 12 °C w przewodniku centrum klimatycznego dotyczy dużych miast i obejmuje noc. Temperatura powierzchni białego dachu może spaść o dziesiątki stopni, podczas gdy powietrze na ulicy zmienia się znacznie mniej.',
+      'Liczba 2 644 zgonów z badania The Lancet to modelowany zysk zdrowotny dla 93 miast europejskich w jedno lato, a nie liczba już uratowanych istnień. Liczba 1,6 °C to średnia z wielu badań lasów miejskich, a nie wynik posadzenia jednego rzędu młodych drzew.',
+    ],
+    limits: [
+      'Drzewa potrzebują lat, gleby, wody i opieki, a wiele drzew ulicznych wcześnie ginie. Konstrukcje cienia pomagają szybciej, ale nie chłodzą powietrza tak jak duży park. Odbijające nawierzchnie mogą czynić ulicę gorętszą dla człowieka w południe, nawet gdy powierzchnia zostaje chłodniejsza, więc cień nadal jest potrzebny. Chłodzenie ulicy nie zastępuje wody pitnej, chłodnych pomieszczeń i ostrzeżeń przed upałem podczas groźnej fali ciepła. Dzielnice o niższych dochodach często mają mniej drzew i więcej ciemnych powierzchni, więc miejsce, gdzie dodaje się chłodzenie, jest pytaniem o sprawiedliwość, a nie tylko o temperaturę.',
+    ],
+    sources: [
+      {
+        label: 'World Health Organization: Urban health',
+        url: 'https://www.who.int/news-room/fact-sheets/detail/urban-health',
+      },
+      {
+        label: 'World Health Organization: Heat and health',
+        url: 'https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health',
+      },
+      {
+        label: 'World Meteorological Organization: El Niño is here, time to act on urban heat resilience (22 September 2026)',
+        url: 'https://wmo.int/secretariat/celeste-saulo/el-nino-here-time-act-urban-heat-resilience',
+      },
+      {
+        label: 'United States Environmental Protection Agency: Benefits of Trees and Vegetation',
+        url: 'https://www.epa.gov/heatislands/benefits-trees-and-vegetation',
+      },
+      {
+        label: 'United States Environmental Protection Agency: Using Cool Roofs to Reduce Heat Islands',
+        url: 'https://www.epa.gov/heatislands/using-cool-roofs-reduce-heat-islands',
+      },
+      {
+        label: 'United States Environmental Protection Agency: Using Cool Pavements to Reduce Heat Islands',
+        url: 'https://www.epa.gov/heatislands/using-cool-pavements-reduce-heat-islands',
+      },
+      {
+        label: 'International Energy Agency: The Future of Cooling (2018, PDF)',
+        url: 'https://iea.blob.core.windows.net/assets/0bb45525-277f-4c9c-8d0c-9c0cb5e7d525/The_Future_of_Cooling.pdf',
+      },
+      {
+        label: 'International Energy Agency and United Nations Environment Programme: Cooling Emissions and Policy Synthesis Report (PDF)',
+        url: 'https://iea.blob.core.windows.net/assets/71c8db7e-1137-41ef-99c3-8f2c8d3a5d86/Cooling_Emissions_and_Policy_Synthesis_Report.pdf',
+      },
+      {
+        label: 'RMI: Beating the Heat, A Sustainable Cooling Handbook for Cities',
+        url: 'https://rmi.org/resources/sustainable-urban-cooling-handbook/',
+      },
+      {
+        label: 'UNEP Copenhagen Climate Centre: Climate technologies in an urban context (2021, PDF)',
+        url: 'https://tech-action.unepccc.org/wp-content/uploads/sites/2/2021/10/2021-06-tna-cities-guidebook-web.pdf',
+      },
+      {
+        label: 'Iungman and others: Cooling cities through urban green infrastructure, a health impact assessment of European cities (The Lancet, 2023), London School of Hygiene and Tropical Medicine repository',
+        url: 'https://researchonline.lshtm.ac.uk/id/eprint/4668939/',
       },
     ],
   },

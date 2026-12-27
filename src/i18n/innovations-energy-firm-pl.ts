@@ -80,7 +80,7 @@ export const energyFirmPl: Record<string, InnovationCopy> = {
         'Rządowe Biuro Wydawnicze USA, Rejestr Federalny: US SFR Owner, LLC; elektrownia Kemmerer, blok 1; pozwolenie na budowę i decyzja (US SFR Owner, LLC; Kemmerer Power Station, Unit 1; Construction Permit and Record of Decision) (obwieszczenie z 16 marca 2026)',
         'https://www.govinfo.gov/content/pkg/FR-2026-03-16/html/2026-05067.htm',
       ),
-      cite('Wikipedia: Fast Flux Test Facility (Fast Flux Test Facility)', 'https://en.wikipedia.org/wiki/Fast_Flux_Test_Facility'),
+      cite('Teren Hanford: strefa 400 i Fast Flux Test Facility (400 Area/Fast Flux Test Facility)', 'https://hanford.gov/page.cfm/400AreaFFTF'),
       cite(
         'Wikimedia Commons: widok na Fast Flux Test Facility od północnego zachodu (View of Fast Flux Test Facility Looking NW) (zdjęcie)',
         fftf,
