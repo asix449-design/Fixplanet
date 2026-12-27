@@ -2143,6 +2143,215 @@
         "added": "2026-12-26",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "woodland-brown",
+      "scientificName": "Lopinga achine",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "insects",
+      "tags": [],
+      "group": "insect",
+      "taxon": {
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Nymphalidae"
+      },
+      "iucn": {
+        "category": "NT",
+        "scope": "europe",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-27",
+        "assessmentUrl": "https://www.iucnredlist.org/species/174299/211407740",
+        "iucnTaxonId": "174299"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "EU",
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "wingspan": {
+          "value": 49.0,
+          "unit": "mm",
+          "mean": 49.0,
+          "range": [
+            46,
+            52
+          ],
+          "confidence": "range_midpoint",
+          "basis": "wingspan",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "woodland-brown-wingspan",
+              "url": "https://api.gbif.org/v1/species/4535614/descriptions?limit=100",
+              "title": "Global Biodiversity Information Facility: Lopinga achine, species descriptions from the Red Data Book of Lithuania",
+              "use": "counted",
+              "unit": "mm",
+              "range": [
+                46,
+                52
+              ],
+              "quote": "atstumas tarp išskleistų sparnų kraštų – 46 – 52 mm."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-27"
+        }
+      },
+      "image": {
+        "file": "woodland-brown.webp",
+        "kind": "photo",
+        "credit": "Johannes S. / Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lopinga_achine_677211411.jpg",
+        "width": 1100,
+        "height": 734,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Lopinga achine, The IUCN Red List of Threatened Species (Europe assessment, 2025)",
+          "url": "https://www.iucnredlist.org/species/174299/211407740"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Lopinga achine, species descriptions from the Red Data Book of Lithuania",
+          "url": "https://api.gbif.org/v1/species/4535614/descriptions?limit=100"
+        },
+        {
+          "label": "Institute of Nature Conservation, Polish Academy of Sciences: Polish Red Data Book of Animals, Lopinga achine",
+          "url": "https://www.iop.krakow.pl/pckz/opisee21.html?id=98&je=pl"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Lopinga achine, vernacular names",
+          "url": "https://api.gbif.org/v1/species/4535614/vernacularNames?limit=1000"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-daily-2026-12-27",
+        "added": "2026-12-27",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "sedgling",
+      "scientificName": "Nehalennia speciosa",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "insects",
+      "tags": [],
+      "group": "insect",
+      "taxon": {
+        "class": "Insecta",
+        "order": "Odonata",
+        "family": "Coenagrionidae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "europe",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-27",
+        "assessmentUrl": "https://www.iucnredlist.org/species/60265/208819395",
+        "iucnTaxonId": "60265"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial",
+          "freshwater"
+        ],
+        "current": {
+          "continents": [
+            "EU",
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 25.0,
+          "unit": "mm",
+          "mean": 25.0,
+          "range": [
+            24,
+            26
+          ],
+          "confidence": "range_midpoint",
+          "basis": "total body length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "sedgling-length",
+              "url": "https://api.gbif.org/v1/species/1423114/descriptions?limit=100",
+              "title": "Global Biodiversity Information Facility: Nehalennia speciosa, species descriptions from the Red Data Book of Lithuania",
+              "use": "counted",
+              "unit": "mm",
+              "range": [
+                24,
+                26
+              ],
+              "quote": "Kūno ilgis – 24 – 26 mm, pilvelio ilgis – 19 – 25 mm, vabzdžio užpakalinių sparnų ilgis – 11 – 16 mm."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-27"
+        }
+      },
+      "image": {
+        "file": "sedgling.webp",
+        "kind": "photo",
+        "credit": "Andreas Thomas Hein / Wikimedia Commons",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nehalennia_speciosa_female_andreas_thomas_hein_IMG_9209.JPG",
+        "width": 1200,
+        "height": 800,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Nehalennia speciosa, The IUCN Red List of Threatened Species (Europe assessment, 2024)",
+          "url": "https://www.iucnredlist.org/species/60265/208819395"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Nehalennia speciosa, species descriptions from the Red Data Book of Lithuania",
+          "url": "https://api.gbif.org/v1/species/1423114/descriptions?limit=100"
+        },
+        {
+          "label": "Institute of Nature Conservation, Polish Academy of Sciences: Polish Red Data Book of Animals, Nehalennia speciosa",
+          "url": "https://www.iop.krakow.pl/pckz/opis34ea.html?id=14&je=pl"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Nehalennia speciosa, vernacular names",
+          "url": "https://api.gbif.org/v1/species/1423114/vernacularNames?limit=1000"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-daily-2026-12-27",
+        "added": "2026-12-27",
+        "suppliedBy": []
+      }
     }
   ]
 }

@@ -1565,6 +1565,76 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
         "filePageLabel": "File page"
       }
+    },
+    "helmeted-hornbill": {
+      "commonName": "Helmeted hornbill",
+      "nameSource": "https://www.iucnredlist.org/species/22682464/184587039",
+      "hook": "This hornbill lives in tropical rainforests, and its loud call can be heard more than 2 km away.",
+      "imageAlt": "A helmeted hornbill flying against a blue sky, showing a red head, a large casque, white edged wings and a very long tail",
+      "what": "The helmeted hornbill (Rhinoplax vigil) measures 1.1 to 1.3 m in length, and its elongated central tail feathers add another 30 to 45 cm. Reported weights are 3060 g for a male and 2610 to 2840 g for females. The International Union for Conservation of Nature lists it globally as Critically Endangered.",
+      "range": "It lives in the lowland forests of southern Myanmar, Thailand, Malaysia, Brunei, Borneo and Sumatra. It prefers rugged terrain and large forests with a closed canopy, and it avoids open areas.",
+      "story": "The bird feeds mainly on fruit, especially figs, and spreads the seeds of forest trees. It also hunts small animals. The female remains sealed inside a tree cavity while incubating and raising her chick, and the male brings food to both. Pairs sometimes clash their solid casques together in flight.",
+      "when": "Assessed on 8 September 2020, the global assessment of the International Union for Conservation of Nature classifies the species as Critically Endangered, with a decreasing population trend.",
+      "humanRole": "Hunting for its casque, which is carved into ornaments, and the loss of forests are the main threats. International commercial trade is restricted under the Convention on International Trade in Endangered Species of Wild Fauna and Flora. Protecting large forests and stopping illegal trade are essential to its survival.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Rhinoplax vigil, The IUCN Red List of Threatened Species (global assessment, 2020)",
+          "url": "https://www.iucnredlist.org/species/22682464/184587039"
+        },
+        {
+          "label": "International Union for Conservation of Nature, Hornbill Specialist Group: Helmeted Hornbill",
+          "url": "https://iucnhornbills.org/helmeted-hornbill/"
+        },
+        {
+          "label": "European Commission: Commission Regulation (EU) 2019/2117 amending Council Regulation (EC) No 338/97 on the protection of species of wild fauna and flora by regulating trade therein",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Rhinoplax vigil, vernacular names",
+          "url": "https://api.gbif.org/v1/species/2475951/vernacularNames?limit=1000"
+        }
+      ],
+      "image": {
+        "caption": "A helmeted hornbill in flight in Thailand.",
+        "credit": "Photo: Ian Dugdale, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution 4.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "european-sturgeon": {
+      "commonName": "European sturgeon",
+      "nameSource": "https://www.iucnredlist.org/species/230/242530547",
+      "hook": "A long lived fish covered in bony plates that spends most of its life at sea and returns to rivers to spawn.",
+      "imageAlt": "A European sturgeon swimming in shallow water, with an elongated body, rows of pale bony plates and an uneven tail",
+      "what": "The European sturgeon (Acipenser sturio) has an elongated body protected by five rows of bony plates instead of scales. Today most males are 1.0 to 1.5 m long and females 1.3 to 2.2 m long. The International Union for Conservation of Nature lists it globally as Critically Endangered.",
+      "range": "It once ranged along the Atlantic coast of Europe, the North Sea, the Baltic Sea, the northern Mediterranean and parts of the Black Sea. Its last remaining natural population is restricted to the Garonne river system in France.",
+      "story": "It has a pointed snout with four barbels on its underside. It eats crustaceans, molluscs, worms and small fish. Adults migrate upriver to spawn over stony bottoms in strong currents, then return to the sea.",
+      "when": "Assessed on 15 September 2020, with an errata version published in 2023, the global assessment of the International Union for Conservation of Nature classifies the species as Critically Endangered, with a decreasing population trend.",
+      "humanRole": "Accidental capture in fishing nets, poaching, dams, pollution and the loss of spawning grounds have brought the species close to extinction. Reducing bycatch and restoring free flowing rivers are important for its recovery.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Acipenser sturio, The IUCN Red List of Threatened Species (global assessment, 2022)",
+          "url": "https://www.iucnredlist.org/species/230/242530547"
+        },
+        {
+          "label": "FishBase: Acipenser sturio, Sturgeon",
+          "url": "https://www.fishbase.se/summary/Acipenser-sturio.html"
+        },
+        {
+          "label": "European Commission: Commission Regulation (EU) 2019/2117 amending Council Regulation (EC) No 338/97 on the protection of species of wild fauna and flora by regulating trade therein",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Acipenser sturio, vernacular names",
+          "url": "https://api.gbif.org/v1/species/2402203/vernacularNames?limit=1000"
+        }
+      ],
+      "image": {
+        "caption": "A European sturgeon swimming over a sandy bottom.",
+        "credit": "Photo: Aah-Yeah, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution 2.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

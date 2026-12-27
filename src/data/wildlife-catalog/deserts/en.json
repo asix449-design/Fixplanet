@@ -735,6 +735,72 @@
         "licenseLabel": "Public domain",
         "filePageLabel": "File page"
       }
+    },
+    "common-ostrich": {
+      "commonName": "Common ostrich",
+      "nameSource": "https://www.iucnredlist.org/species/45020636/280828427",
+      "hook": "The largest living birds cannot fly, but their powerful two toed feet carry them across dry African plains.",
+      "imageAlt": "A male common ostrich with black body feathers, white wing feathers and a long grey neck walking across a gravel road",
+      "what": "The common ostrich (Struthio camelus) stands 2.0 to 3.0 m tall and weighs 90 to 130 kg. Males are black with white wings and tail feathers, while females are brownish grey. The International Union for Conservation of Nature lists the species globally as Least Concern.",
+      "range": "It lives in many parts of Africa, including Namibia, Botswana, Kenya and Ethiopia. It inhabits semiarid plains and open woodlands. The population that once lived in the Middle East is extinct.",
+      "story": "Ostriches eat grasses, shrubs, berries, seeds and succulents, as well as insects and small reptiles. Several females lay their eggs in the same nest, and the male helps guard the eggs and young. In the dry season, large groups of up to 700 birds may gather at a water source.",
+      "when": "Assessed on 27 May 2025, the global assessment of the International Union for Conservation of Nature classifies the species as Least Concern, with a decreasing population trend.",
+      "humanRole": "Ostriches were heavily hunted for their feathers, and farming began to spread in the nineteenth century. Today, settlements, roads and agriculture reduce their habitat, while tourism and conservation projects support local communities living alongside them.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Struthio camelus, The IUCN Red List of Threatened Species (global assessment, 2025)",
+          "url": "https://www.iucnredlist.org/species/45020636/280828427"
+        },
+        {
+          "label": "African Wildlife Foundation: Ostrich",
+          "url": "https://www.awf.org/wildlife-conservation/ostrich"
+        },
+        {
+          "label": "European Commission: Commission Regulation (EU) 2019/2117 amending Council Regulation (EC) No 338/97 on the protection of species of wild fauna and flora by regulating trade therein",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Struthio camelus, vernacular names",
+          "url": "https://api.gbif.org/v1/species/2495150/vernacularNames?limit=1000"
+        }
+      ],
+      "image": {
+        "caption": "A male common ostrich crossing a road in Etosha National Park, Namibia.",
+        "credit": "Photo: Yathin S Krishnappa, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "sidewinder": {
+      "commonName": "Sidewinder",
+      "nameSource": "https://api.gbif.org/v1/species/2444360/vernacularNames?limit=1000",
+      "hook": "A horned desert rattlesnake that moves sideways across the sand, reducing its contact with the hot ground.",
+      "imageAlt": "A pale brown sidewinder coiled on rocky ground, showing raised scales above its eyes and a rattle at the end of its tail",
+      "what": "The sidewinder (Crotalus cerastes) is a venomous rattlesnake recognized by the hornlike scales above its eyes. Adults measure 45 to 62 cm from snout to vent and weigh 94 to 304 g. The International Union for Conservation of Nature lists the species globally as Least Concern.",
+      "range": "It lives in the southwestern United States and northwestern Mexico, including the Mojave and Sonoran deserts. It prefers open desert with fine sand, sandy washes and dunes with scattered shrubs.",
+      "story": "Sidewinding allows the snake to cross hot sand while keeping much of its body off the ground. It hunts mainly lizards and small mammals, detecting prey with heat sensing pits on its head. Females give birth to live young, usually 4 to 11 in a litter.",
+      "when": "Assessed on 1 March 2007, the global assessment of the International Union for Conservation of Nature classifies the species as Least Concern, with a stable population trend. That assessment is marked as needing an update.",
+      "humanRole": "The snake occurs in many protected areas, including Death Valley and Joshua Tree national parks. These reserves preserve sandy desert habitats and the rodent and tortoise burrows where sidewinders spend the winter.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Crotalus cerastes, The IUCN Red List of Threatened Species (global assessment, 2007)",
+          "url": "https://www.iucnredlist.org/species/64315/12764960"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Crotalus cerastes (Sidewinder)",
+          "url": "https://animaldiversity.org/accounts/Crotalus_cerastes/"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Crotalus cerastes, vernacular names",
+          "url": "https://api.gbif.org/v1/species/2444360/vernacularNames?limit=1000"
+        }
+      ],
+      "image": {
+        "caption": "A sidewinder coiled on gravel in California.",
+        "credit": "Photo: Philip Kahn, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

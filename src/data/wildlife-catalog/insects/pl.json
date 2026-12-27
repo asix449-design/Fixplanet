@@ -761,6 +761,84 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "woodland-brown": {
+      "commonName": "Osadnik wielkooki",
+      "nameSource": "https://www.iop.krakow.pl/pckz/opisee21.html?id=98&je=pl",
+      "hook": "Leśny motyl, który rzadko odwiedza kwiaty, a woli sok drzew i słodką spadź pozostawianą przez owady.",
+      "imageAlt": "Osadnik wielkooki spoczywa na zielonym liściu; na brązowych skrzydłach widać rzędy czarnych oczek w żółtych obwódkach",
+      "what": "Osadnik wielkooki to ciemnobrązowy motyl o rozpiętości skrzydeł od 46 do 52 mm. Na jego skrzydłach znajdują się czarne oczka otoczone żółtawymi obwódkami. Międzynarodowa Unia Ochrony Przyrody uznaje go w Europie za gatunek bliski zagrożenia.",
+      "range": "Występuje w dużej części umiarkowanej Europy, w tym na Łotwie, a na wschód jego zasięg sięga przez Azję Środkową do Korei i Japonii. Preferuje wilgotne lasy liściaste i mieszane z dobrze rozwiniętą warstwą krzewów i roślin zielnych.",
+      "story": "Dorosłe motyle żywią się głównie spadzią, wilgocią z pąków oraz sokiem wypływającym z uszkodzonych drzew. Samice składają jaja na trawach i turzycach, a gąsienice zimują w kępach traw. W ciągu roku rozwija się jedno pokolenie.",
+      "when": "W ocenie europejskiej Międzynarodowej Unii Ochrony Przyrody, przeprowadzonej 18 kwietnia 2023 roku i opublikowanej w 2025 roku, gatunek uznano za bliski zagrożenia, a jego populację za malejącą.",
+      "humanRole": "Głównym zagrożeniem są zmiany w lasach i sposobie gospodarowania nimi, a osuszanie terenu również niszczy siedliska motyla. Gatunek jest objęty szczególną ochroną na Łotwie i ścisłą ochroną na mocy dyrektywy siedliskowej Unii Europejskiej. Zachowanie naturalnych lasów i niewielkich śródleśnych prześwitów pomaga mu przetrwać.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Lopinga achine, Czerwona Lista Gatunków Zagrożonych (ocena europejska, 2025 rok)",
+          "url": "https://www.iucnredlist.org/species/174299/211407740"
+        },
+        {
+          "label": "Globalny System Informacji o Różnorodności Biologicznej: Lopinga achine, opis gatunku z Czerwonej Księgi Litwy",
+          "url": "https://api.gbif.org/v1/species/4535614/descriptions?limit=100"
+        },
+        {
+          "label": "Instytut Ochrony Przyrody Polskiej Akademii Nauk: Polska Czerwona Księga Zwierząt, Lopinga achine",
+          "url": "https://www.iop.krakow.pl/pckz/opisee21.html?id=98&je=pl"
+        },
+        {
+          "label": "Gabinet Ministrów Łotwy, rozporządzenie nr 396: Wykaz gatunków objętych szczególną ochroną oraz gatunków szczególnie chronionych o ograniczonym użytkowaniu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Globalny System Informacji o Różnorodności Biologicznej: Lopinga achine, nazwy zwyczajowe",
+          "url": "https://api.gbif.org/v1/species/4535614/vernacularNames?limit=1000"
+        }
+      ],
+      "image": {
+        "caption": "Osadnik wielkooki na liściu w Austrii.",
+        "credit": "Zdjęcie: Johannes S., za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa 4.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "sedgling": {
+      "commonName": "Iglica mała",
+      "nameSource": "https://www.iop.krakow.pl/pckz/opis34ea.html?id=14&je=pl",
+      "hook": "Maleńka, metalicznie zielona ważka, która kryje się wśród turzyc na płytkich, nasłonecznionych torfowiskach.",
+      "imageAlt": "Smukła samica iglicy małej trzyma się cienkiej łodygi; ma metalicznie zielone i niebieskie ciało oraz przezroczyste skrzydła",
+      "what": "Iglica mała to delikatna ważka o długości ciała od 24 do 26 mm. Jej smukłe ciało jest metalicznie zielone, a boki tułowia i koniec odwłoka są jasnoniebieskie. Międzynarodowa Unia Ochrony Przyrody uznaje ją w Europie za gatunek najmniejszej troski.",
+      "range": "Jej nieciągły zasięg rozciąga się od Europy Zachodniej przez Syberię do Korei Północnej i Japonii oraz obejmuje Łotwę. Zamieszkuje torfowiska i płytkie brzegi kwaśnych jezior ubogich w składniki odżywcze, zwykle otoczonych lasem sosnowym lub świerkowym.",
+      "story": "Zarówno larwy, jak i dorosłe ważki są drapieżnikami. Larwy zjadają bezkręgowce wodne w płytkiej wodzie, która szybko się nagrzewa i zwykle nie sprzyja rybom, natomiast dorosłe osobniki polują na drobne bezkręgowce lądowe. Dorosłe latają nisko między turzycami i rzadko je opuszczają.",
+      "when": "W ocenie europejskiej Międzynarodowej Unii Ochrony Przyrody, przeprowadzonej 19 września 2022 roku i opublikowanej w 2024 roku, gatunek uznano za najmniejszej troski, choć jego populacja maleje. W kilku krajach europejskich już wyginął.",
+      "humanRole": "Osuszanie, zagospodarowywanie terenu i zanieczyszczenie związkami azotu zniszczyły lub zmieniły wiele jego siedlisk. Gatunek jest objęty szczególną ochroną na Łotwie. Dla zachowania pozostałych populacji ważne jest przywracanie naturalnych stosunków wodnych i ograniczanie zanieczyszczeń.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Nehalennia speciosa, Czerwona Lista Gatunków Zagrożonych (ocena europejska, 2024 rok)",
+          "url": "https://www.iucnredlist.org/species/60265/208819395"
+        },
+        {
+          "label": "Globalny System Informacji o Różnorodności Biologicznej: Nehalennia speciosa, opis gatunku z Czerwonej Księgi Litwy",
+          "url": "https://api.gbif.org/v1/species/1423114/descriptions?limit=100"
+        },
+        {
+          "label": "Instytut Ochrony Przyrody Polskiej Akademii Nauk: Polska Czerwona Księga Zwierząt, Nehalennia speciosa",
+          "url": "https://www.iop.krakow.pl/pckz/opis34ea.html?id=14&je=pl"
+        },
+        {
+          "label": "Gabinet Ministrów Łotwy, rozporządzenie nr 396: Wykaz gatunków objętych szczególną ochroną oraz gatunków szczególnie chronionych o ograniczonym użytkowaniu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Globalny System Informacji o Różnorodności Biologicznej: Nehalennia speciosa, nazwy zwyczajowe",
+          "url": "https://api.gbif.org/v1/species/1423114/vernacularNames?limit=1000"
+        }
+      ],
+      "image": {
+        "caption": "Samica iglicy małej na łodydze rośliny w Brandenburgii w Niemczech.",
+        "credit": "Zdjęcie: Andreas Thomas Hein, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa 3.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

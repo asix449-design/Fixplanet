@@ -760,6 +760,84 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "woodland-brown": {
+      "commonName": "Gāršas samtenis",
+      "nameSource": "https://api.gbif.org/v1/species/4535614/vernacularNames?limit=1000",
+      "hook": "Meža tauriņš, kas reti apmeklē ziedus un labprātāk barojas ar koku sulu un kukaiņu atstāto saldo rasu.",
+      "imageAlt": "Gāršas samtenis uz zaļas lapas ar brūniem spārniem, kuros redzamas melnu acu plankumu rindas ar dzelteniem gredzeniem",
+      "what": "Gāršas samtenis ir tumši brūns tauriņš, kura spārnu izpletums ir no 46 līdz 52 mm. Uz tā spārniem ir melni acu plankumi ar dzeltenīgiem gredzeniem. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu Eiropā vērtē kā gandrīz apdraudētu.",
+      "range": "Tauriņš dzīvo lielākajā daļā Eiropas mērenās joslas, arī Latvijā, un tā areāls austrumu virzienā caur Vidusāziju sniedzas līdz Korejai un Japānai. Tas dod priekšroku mitriem lapu koku un jauktiem mežiem ar labi attīstītu krūmu un lakstaugu stāvu.",
+      "story": "Pieaugušie tauriņi galvenokārt barojas ar kukaiņu saldo rasu, mitrumu uz pumpuriem un sulu, kas tek no bojātiem kokiem. Mātītes dēj olas uz graudzālēm un grīšļiem, bet kāpuri ziemo zāles ciņos. Gadā attīstās viena paaudze.",
+      "when": "Starptautiskās dabas un dabas resursu aizsardzības savienības Eiropas novērtējumā, kas veikts 2023. gada 18. aprīlī un publicēts 2025. gadā, suga atzīta par gandrīz apdraudētu, un tās populācija samazinās.",
+      "humanRole": "Galvenie draudi ir pārmaiņas mežos un to apsaimniekošanā, un arī zemes nosusināšana bojā tauriņa dzīvotnes. Suga ir īpaši aizsargājama Latvijā un stingri aizsargāta saskaņā ar Eiropas Savienības Dzīvotņu direktīvu. Dabisku mežu un nelielu meža lauču saglabāšana palīdz tai izdzīvot.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Lopinga achine, Apdraudēto sugu Sarkanais saraksts (Eiropas novērtējums, 2025. gads)",
+          "url": "https://www.iucnredlist.org/species/174299/211407740"
+        },
+        {
+          "label": "Globālā bioloģiskās daudzveidības informācijas sistēma: Lopinga achine, sugas apraksts no Lietuvas Sarkanās grāmatas",
+          "url": "https://api.gbif.org/v1/species/4535614/descriptions?limit=100"
+        },
+        {
+          "label": "Polijas Zinātņu akadēmijas Dabas aizsardzības institūts: Polijas dzīvnieku Sarkanā grāmata, Lopinga achine",
+          "url": "https://www.iop.krakow.pl/pckz/opisee21.html?id=98&je=pl"
+        },
+        {
+          "label": "Latvijas Republikas Ministru kabineta noteikumi Nr. 396: Noteikumi par īpaši aizsargājamo sugu un ierobežoti izmantojamo īpaši aizsargājamo sugu sarakstu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Globālā bioloģiskās daudzveidības informācijas sistēma: Lopinga achine, sugas nosaukumi dažādās valodās",
+          "url": "https://api.gbif.org/v1/species/4535614/vernacularNames?limit=1000"
+        }
+      ],
+      "image": {
+        "caption": "Gāršas samtenis uz lapas Austrijā.",
+        "credit": "Foto: Johannes S., caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce 4.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "sedgling": {
+      "commonName": "Sīkspāre",
+      "nameSource": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu",
+      "hook": "Sīka, metāliski zaļa spāre, kas slēpjas grīšļos seklos un saulainos purvos.",
+      "imageAlt": "Slaida sīkspāres mātīte turas pie tieva auga stublāja; tās ķermenis ir metāliski zaļš un zils, spārni caurspīdīgi",
+      "what": "Sīkspāre ir trausla spāre, kuras ķermeņa garums ir no 24 līdz 26 mm. Tās slaidais ķermenis ir metāliski zaļš, bet krūšu sāni un vēdera gals ir gaiši zili. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu Eiropā vērtē kā vismazāk apdraudētu.",
+      "range": "Tās sadrumstalotais areāls stiepjas no Rietumeiropas caur Sibīriju līdz Ziemeļkorejai un Japānai un ietver Latviju. Spāre apdzīvo purvus un skābu, ar barības vielām nabadzīgu ezeru seklās malas, ko parasti ieskauj priežu vai egļu mežs.",
+      "story": "Gan kāpuri, gan pieaugušās spāres ir plēsēji. Kāpuri ēd ūdens bezmugurkaulniekus seklā ūdenī, kas ātri sasilst un parasti nav piemērots zivīm, bet pieaugušās spāres ķer sīkus bezmugurkaulniekus uz sauszemes. Pieaugušās spāres lido zemu starp grīšļiem un reti tos pamet.",
+      "when": "Starptautiskās dabas un dabas resursu aizsardzības savienības Eiropas novērtējumā, kas veikts 2022. gada 19. septembrī un publicēts 2024. gadā, suga atzīta par vismazāk apdraudētu, lai gan tās populācija samazinās. Vairākās Eiropas valstīs tā ir izzudusi.",
+      "humanRole": "Nosusināšana, zemes pārveidošana un piesārņojums ar slāpekļa savienojumiem ir iznīcinājuši vai mainījuši daudzas tās dzīvotnes. Suga ir īpaši aizsargājama Latvijā. Lai saglabātu atlikušās populācijas, ir svarīgi atjaunot dabisko ūdens režīmu un mazināt piesārņojumu.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Nehalennia speciosa, Apdraudēto sugu Sarkanais saraksts (Eiropas novērtējums, 2024. gads)",
+          "url": "https://www.iucnredlist.org/species/60265/208819395"
+        },
+        {
+          "label": "Globālā bioloģiskās daudzveidības informācijas sistēma: Nehalennia speciosa, sugas apraksts no Lietuvas Sarkanās grāmatas",
+          "url": "https://api.gbif.org/v1/species/1423114/descriptions?limit=100"
+        },
+        {
+          "label": "Polijas Zinātņu akadēmijas Dabas aizsardzības institūts: Polijas dzīvnieku Sarkanā grāmata, Nehalennia speciosa",
+          "url": "https://www.iop.krakow.pl/pckz/opis34ea.html?id=14&je=pl"
+        },
+        {
+          "label": "Latvijas Republikas Ministru kabineta noteikumi Nr. 396: Noteikumi par īpaši aizsargājamo sugu un ierobežoti izmantojamo īpaši aizsargājamo sugu sarakstu",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Globālā bioloģiskās daudzveidības informācijas sistēma: Nehalennia speciosa, sugas nosaukumi dažādās valodās",
+          "url": "https://api.gbif.org/v1/species/1423114/vernacularNames?limit=1000"
+        }
+      ],
+      "image": {
+        "caption": "Sīkspāres mātīte uz auga stublāja Brandenburgā, Vācijā.",
+        "credit": "Foto: Andreas Thomas Hein, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce 3.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

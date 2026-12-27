@@ -1649,5 +1649,47 @@
     "artist": "T. R. Shankar Raman / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:EgVulture_DSC_0734.jpg"
+  },
+  {
+    "file": "woodland-brown.webp",
+    "slug": "woodland-brown",
+    "artist": "Johannes S. / Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lopinga_achine_677211411.jpg"
+  },
+  {
+    "file": "sedgling.webp",
+    "slug": "sedgling",
+    "artist": "Andreas Thomas Hein / Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nehalennia_speciosa_female_andreas_thomas_hein_IMG_9209.JPG"
+  },
+  {
+    "file": "common-ostrich.webp",
+    "slug": "common-ostrich",
+    "artist": "Yathin S Krishnappa / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Struthio_camelus_-_Etosha_2014_(1).jpg"
+  },
+  {
+    "file": "sidewinder.webp",
+    "slug": "sidewinder",
+    "artist": "Philip Kahn / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crotalus_cerastes_ssp._cerastes.jpg"
+  },
+  {
+    "file": "helmeted-hornbill.webp",
+    "slug": "helmeted-hornbill",
+    "artist": "Ian Dugdale / Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhinoplax_vigil_546751601.jpg"
+  },
+  {
+    "file": "european-sturgeon.webp",
+    "slug": "european-sturgeon",
+    "artist": "Aah-Yeah / Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:St%C3%B6r_Sturgeon.jpg"
   }
 ]
