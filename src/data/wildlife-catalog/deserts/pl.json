@@ -738,6 +738,72 @@
         "licenseLabel": "Domena publiczna",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "common-ostrich": {
+      "commonName": "Struś",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Te największe żyjące ptaki nie potrafią latać, lecz silne nogi zakończone dwoma palcami niosą je przez suche równiny Afryki.",
+      "imageAlt": "Samiec strusia z czarnym upierzeniem ciała, białymi piórami skrzydeł i długą szarą szyją przechodzi przez żwirową drogę",
+      "what": "Struś osiąga wysokość od 2,0 do 3,0 m i waży od 90 do 130 kg. Samce są czarne i mają białe pióra skrzydeł oraz ogona, natomiast samice są brązowoszare. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek na świecie za najmniejszej troski.",
+      "range": "Żyje w wielu częściach Afryki, między innymi w Namibii, Botswanie, Kenii i Etiopii. Zamieszkuje półsuche równiny i rzadkie lasy. Populacja, która dawniej żyła na Bliskim Wschodzie, wyginęła.",
+      "story": "Strusie jedzą trawy, krzewy, jagody, nasiona i sukulenty, a także owady i małe gady. Kilka samic składa jaja w tym samym gnieździe, a samiec pomaga pilnować jaj i piskląt. W porze suchej przy wodopojach mogą gromadzić się duże grupy liczące do 700 ptaków.",
+      "when": "W ocenie globalnej Międzynarodowej Unii Ochrony Przyrody z 27 maja 2025 roku gatunek uznano za najmniejszej troski, a jego populację za malejącą.",
+      "humanRole": "Na strusie intensywnie polowano dla piór, a w dziewiętnastym wieku zaczęła się rozpowszechniać ich hodowla. Obecnie osiedla, drogi i rolnictwo ograniczają ich siedliska, natomiast turystyka i projekty ochrony przyrody wspierają lokalne społeczności żyjące w sąsiedztwie tych ptaków.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Struthio camelus, Czerwona Lista Gatunków Zagrożonych (ocena globalna, 2025 rok)",
+          "url": "https://www.iucnredlist.org/species/45020636/280828427"
+        },
+        {
+          "label": "Afrykańska Fundacja Dzikiej Przyrody: Struś",
+          "url": "https://www.awf.org/wildlife-conservation/ostrich"
+        },
+        {
+          "label": "Komisja Europejska: Rozporządzenie Komisji (UE) 2019/2117 zmieniające rozporządzenie Rady (WE) nr 338/97 w sprawie ochrony gatunków dzikiej fauny i flory w drodze regulacji handlu nimi",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        },
+        {
+          "label": "Globalny System Informacji o Różnorodności Biologicznej: Struthio camelus, nazwy zwyczajowe",
+          "url": "https://api.gbif.org/v1/species/2495150/vernacularNames?limit=1000"
+        }
+      ],
+      "image": {
+        "caption": "Samiec strusia przechodzi przez drogę w Parku Narodowym Etosha w Namibii.",
+        "credit": "Zdjęcie: Yathin S Krishnappa, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "sidewinder": {
+      "commonName": "Grzechotnik rogaty",
+      "nameSource": "https://api.gbif.org/v1/species/2444360/vernacularNames?limit=1000",
+      "hook": "Rogaty pustynny grzechotnik, który porusza się bokiem po piasku, ograniczając kontakt z gorącym podłożem.",
+      "imageAlt": "Jasnobrązowy grzechotnik rogaty zwinięty na kamienistym podłożu; widoczne są uniesione łuski nad oczami i grzechotka na końcu ogona",
+      "what": "Grzechotnik rogaty to jadowity wąż, którego można rozpoznać po łuskach przypominających rogi nad oczami. Dorosłe osobniki mierzą od 45 do 62 cm od końca pyska do kloaki i ważą od 94 do 304 g. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek na świecie za najmniejszej troski.",
+      "range": "Żyje w południowo-zachodnich Stanach Zjednoczonych i północno-zachodnim Meksyku, w tym na pustyniach Mojave i Sonora. Preferuje otwarte pustynie z drobnym piaskiem, piaszczyste koryta okresowych strumieni i wydmy porośnięte rzadkimi krzewami.",
+      "story": "Poruszając się bokiem, wąż przemierza gorący piasek, a znaczna część jego ciała nie dotyka podłoża. Poluje głównie na jaszczurki i małe ssaki, wykrywając ofiary dzięki wrażliwym na ciepło dołkom na głowie. Samice rodzą żywe młode, zwykle od 4 do 11 w jednym miocie.",
+      "when": "W ocenie globalnej Międzynarodowej Unii Ochrony Przyrody z 1 marca 2007 roku gatunek uznano za najmniejszej troski, a jego populację za stabilną. Ocena ta jest oznaczona jako wymagająca aktualizacji.",
+      "humanRole": "Wąż występuje na wielu obszarach chronionych, między innymi w parkach narodowych Doliny Śmierci i Joshua Tree. Obszary te chronią piaszczyste siedliska pustynne oraz nory gryzoni i żółwi, w których grzechotniki rogate spędzają zimę.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Crotalus cerastes, Czerwona Lista Gatunków Zagrożonych (ocena globalna, 2007 rok)",
+          "url": "https://www.iucnredlist.org/species/64315/12764960"
+        },
+        {
+          "label": "Muzeum Zoologiczne Uniwersytetu Michigan, Animal Diversity Web: Crotalus cerastes",
+          "url": "https://animaldiversity.org/accounts/Crotalus_cerastes/"
+        },
+        {
+          "label": "Globalny System Informacji o Różnorodności Biologicznej: Crotalus cerastes, nazwy zwyczajowe",
+          "url": "https://api.gbif.org/v1/species/2444360/vernacularNames?limit=1000"
+        }
+      ],
+      "image": {
+        "caption": "Grzechotnik rogaty zwinięty na żwirze w Kalifornii.",
+        "credit": "Zdjęcie: Philip Kahn, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

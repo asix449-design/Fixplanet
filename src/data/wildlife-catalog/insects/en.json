@@ -761,6 +761,84 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
         "filePageLabel": "File page"
       }
+    },
+    "woodland-brown": {
+      "commonName": "Woodland brown",
+      "nameSource": "https://www.iucnredlist.org/species/174299/211407740",
+      "hook": "A forest butterfly that rarely visits flowers, preferring tree sap and the sweet honeydew left by insects.",
+      "imageAlt": "A woodland brown butterfly resting on a green leaf, with brown wings marked by rows of black eyespots ringed in yellow",
+      "what": "The woodland brown (Lopinga achine) is a dark brown butterfly with a wingspan of 46 to 52 mm. Its wings carry black eyespots surrounded by yellowish rings. The International Union for Conservation of Nature lists it as Near Threatened in Europe.",
+      "range": "It lives across much of temperate Europe, including Latvia, and its range continues eastward through Central Asia to Korea and Japan. It favours damp deciduous and mixed forests with a well developed layer of shrubs and herbs.",
+      "story": "Adults feed mainly on honeydew, moisture on buds and sap flowing from damaged trees. Females lay their eggs on grasses and sedges, and the caterpillars spend the winter in grass tussocks. There is one generation each year.",
+      "when": "Assessed on 18 April 2023 and published in 2025, the European assessment of the International Union for Conservation of Nature classifies the species as Near Threatened, with a decreasing population trend.",
+      "humanRole": "Changes in forests and their management are the main threats, and land drainage also damages its habitat. The species is specially protected in Latvia and strictly protected under the European Union Habitats Directive. Preserving natural forests and their small clearings helps it survive.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Lopinga achine, The IUCN Red List of Threatened Species (Europe assessment, 2025)",
+          "url": "https://www.iucnredlist.org/species/174299/211407740"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Lopinga achine, species descriptions from the Red Data Book of Lithuania",
+          "url": "https://api.gbif.org/v1/species/4535614/descriptions?limit=100"
+        },
+        {
+          "label": "Institute of Nature Conservation, Polish Academy of Sciences: Polish Red Data Book of Animals, Lopinga achine",
+          "url": "https://www.iop.krakow.pl/pckz/opisee21.html?id=98&je=pl"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Lopinga achine, vernacular names",
+          "url": "https://api.gbif.org/v1/species/4535614/vernacularNames?limit=1000"
+        }
+      ],
+      "image": {
+        "caption": "A woodland brown resting on a leaf in Austria.",
+        "credit": "Photo: Johannes S., via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution 4.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "sedgling": {
+      "commonName": "Sedgling",
+      "nameSource": "https://www.iucnredlist.org/species/60265/208819395",
+      "hook": "A tiny metallic green damselfly that hides among sedges in shallow, sunlit bogs.",
+      "imageAlt": "A slender female sedgling clinging to a thin plant stem, with a metallic green and blue body and transparent wings",
+      "what": "The sedgling (Nehalennia speciosa) is a delicate damselfly with a body length of 24 to 26 mm. Its slender body is metallic green, with pale blue on the sides of the thorax and the tip of the abdomen. The International Union for Conservation of Nature lists it as Least Concern in Europe.",
+      "range": "Its fragmented range extends from western Europe across Siberia to North Korea and Japan, and includes Latvia. It inhabits bogs, fens and the shallow edges of acidic, nutrient poor lakes, usually surrounded by pine or spruce forest.",
+      "story": "Both larvae and adults are predators. The larvae eat aquatic invertebrates in shallow water, which warms quickly and is generally unsuitable for fish, while adults catch small invertebrates on land. Adults fly low among sedges and rarely leave them.",
+      "when": "Assessed on 19 September 2022 and published in 2024, the European assessment of the International Union for Conservation of Nature classifies the species as Least Concern, although its population is decreasing. It has disappeared from several European countries.",
+      "humanRole": "Drainage, land reclamation and nitrogen pollution have destroyed or altered many of its habitats. The species is specially protected in Latvia. Restoring natural water levels and reducing pollution are important for protecting the remaining populations.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Nehalennia speciosa, The IUCN Red List of Threatened Species (Europe assessment, 2024)",
+          "url": "https://www.iucnredlist.org/species/60265/208819395"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Nehalennia speciosa, species descriptions from the Red Data Book of Lithuania",
+          "url": "https://api.gbif.org/v1/species/1423114/descriptions?limit=100"
+        },
+        {
+          "label": "Institute of Nature Conservation, Polish Academy of Sciences: Polish Red Data Book of Animals, Nehalennia speciosa",
+          "url": "https://www.iop.krakow.pl/pckz/opis34ea.html?id=14&je=pl"
+        },
+        {
+          "label": "Cabinet of Ministers of Latvia, Regulation No. 396: List of specially protected species and specially protected species of limited use",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Nehalennia speciosa, vernacular names",
+          "url": "https://api.gbif.org/v1/species/1423114/vernacularNames?limit=1000"
+        }
+      ],
+      "image": {
+        "caption": "A female sedgling on a plant stem in Brandenburg, Germany.",
+        "credit": "Photo: Andreas Thomas Hein, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution 3.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

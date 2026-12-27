@@ -737,6 +737,72 @@
         "licenseLabel": "publiskais domēns",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "common-ostrich": {
+      "commonName": "Āfrikas strauss",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Šie lielākie dzīvojošie putni nespēj lidot, taču spēcīgas kājas ar diviem pirkstiem tos nes pāri sausajiem Āfrikas līdzenumiem.",
+      "imageAlt": "Āfrikas strausa tēviņš ar melnu ķermeņa apspalvojumu, baltām spārnu spalvām un garu pelēku kaklu iet pāri grants ceļam",
+      "what": "Āfrikas strauss ir no 2,0 līdz 3,0 m augsts un sver no 90 līdz 130 kg. Tēviņi ir melni ar baltām spārnu un astes spalvām, bet mātītes ir brūngani pelēkas. Starptautiskā dabas un dabas resursu aizsardzības savienība pasaulē šo sugu vērtē kā vismazāk apdraudētu.",
+      "range": "Strauss dzīvo daudzviet Āfrikā, tostarp Namībijā, Botsvānā, Kenijā un Etiopijā. Tas apdzīvo pussausus līdzenumus un skrajus mežus. Populācija, kas agrāk dzīvoja Tuvajos Austrumos, ir izmirusi.",
+      "story": "Strausi ēd zāli, krūmus, ogas, sēklas un sukulentus, kā arī kukaiņus un sīkus rāpuļus. Vairākas mātītes dēj olas vienā ligzdā, un tēviņš palīdz sargāt olas un mazuļus. Sausajā sezonā pie ūdenskrātuvēm var sapulcēties lielas grupas līdz pat 700 putnu.",
+      "when": "Starptautiskās dabas un dabas resursu aizsardzības savienības 2025. gada 27. maija globālajā novērtējumā suga atzīta par vismazāk apdraudētu, un tās populācija samazinās.",
+      "humanRole": "Strausus intensīvi medīja spalvu dēļ, bet deviņpadsmitajā gadsimtā sāka izplatīties to audzēšana fermās. Mūsdienās apdzīvotas vietas, ceļi un lauksaimniecība samazina to dzīvotnes, savukārt tūrisms un dabas aizsardzības projekti atbalsta vietējās kopienas, kas dzīvo šo putnu tuvumā.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Struthio camelus, Apdraudēto sugu Sarkanais saraksts (globālais novērtējums, 2025. gads)",
+          "url": "https://www.iucnredlist.org/species/45020636/280828427"
+        },
+        {
+          "label": "Āfrikas Savvaļas dzīvnieku fonds: Āfrikas strauss",
+          "url": "https://www.awf.org/wildlife-conservation/ostrich"
+        },
+        {
+          "label": "Eiropas Komisija: Komisijas regula (ES) 2019/2117, ar ko groza Padomes Regulu (EK) Nr. 338/97 par savvaļas dzīvnieku un augu sugu aizsardzību, reglamentējot to tirdzniecību",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        },
+        {
+          "label": "Globālā bioloģiskās daudzveidības informācijas sistēma: Struthio camelus, sugas nosaukumi dažādās valodās",
+          "url": "https://api.gbif.org/v1/species/2495150/vernacularNames?limit=1000"
+        }
+      ],
+      "image": {
+        "caption": "Āfrikas strausa tēviņš šķērso ceļu Etošas nacionālajā parkā, Namībijā.",
+        "credit": "Foto: Yathin S Krishnappa, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "sidewinder": {
+      "commonName": "Crotalus cerastes",
+      "nameSource": "https://www.iucnredlist.org/species/64315/12764960",
+      "hook": "Indīga tuksneša klaburčūska ar ragveida zvīņām, kas pa smiltīm pārvietojas sāniski, mazāk saskaroties ar karsto zemi.",
+      "imageAlt": "Gaiši brūna klaburčūska, saritinājusies uz akmeņainas zemes; redzamas paceltas zvīņas virs acīm un klabeklis astes galā",
+      "what": "Šī indīgā klaburčūska ir atpazīstama pēc ragveida zvīņām virs acīm. Pieaugušu čūsku garums no purna līdz kloākai ir no 45 līdz 62 cm, un tās sver no 94 līdz 304 g. Starptautiskā dabas un dabas resursu aizsardzības savienība pasaulē šo sugu vērtē kā vismazāk apdraudētu.",
+      "range": "Čūska dzīvo Amerikas Savienoto Valstu dienvidrietumos un Meksikas ziemeļrietumos, tostarp Mohaves un Sonoras tuksnesī. Tā dod priekšroku atklātiem tuksnešiem ar smalkām smiltīm, smilšainām periodisku straumju gultnēm un kāpām ar retiem krūmiem.",
+      "story": "Pārvietojoties sāniski, čūska šķērso karstas smiltis tā, ka liela daļa tās ķermeņa nepieskaras zemei. Tā medī galvenokārt ķirzakas un sīkus zīdītājus, atrodot medījumu ar siltumjutīgām bedrītēm uz galvas. Mātītes laiž pasaulē dzīvus mazuļus, parasti no 4 līdz 11 vienā metienā.",
+      "when": "Starptautiskās dabas un dabas resursu aizsardzības savienības 2007. gada 1. marta globālajā novērtējumā suga atzīta par vismazāk apdraudētu, un tās populācija ir stabila. Šis novērtējums ir atzīmēts kā tāds, kas jāatjaunina.",
+      "humanRole": "Čūska sastopama daudzās aizsargājamās teritorijās, tostarp Nāves ielejas un Džošua Trī nacionālajos parkos. Šīs teritorijas saglabā smilšainas tuksneša dzīvotnes, kā arī grauzēju un bruņurupuču alas, kurās šīs čūskas pārziemo.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Crotalus cerastes, Apdraudēto sugu Sarkanais saraksts (globālais novērtējums, 2007. gads)",
+          "url": "https://www.iucnredlist.org/species/64315/12764960"
+        },
+        {
+          "label": "Mičiganas Universitātes Zooloģijas muzejs, Animal Diversity Web: Crotalus cerastes",
+          "url": "https://animaldiversity.org/accounts/Crotalus_cerastes/"
+        },
+        {
+          "label": "Globālā bioloģiskās daudzveidības informācijas sistēma: Crotalus cerastes, sugas nosaukumi dažādās valodās",
+          "url": "https://api.gbif.org/v1/species/2444360/vernacularNames?limit=1000"
+        }
+      ],
+      "image": {
+        "caption": "Klaburčūska, saritinājusies uz grants Kalifornijā.",
+        "credit": "Foto: Philip Kahn, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

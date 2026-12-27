@@ -5891,6 +5891,236 @@
         "added": "2026-12-26",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "helmeted-hornbill",
+      "scientificName": "Rhinoplax vigil",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "endangered",
+      "tags": [
+        "birds"
+      ],
+      "group": "bird",
+      "taxon": {
+        "class": "Aves",
+        "order": "Bucerotiformes",
+        "family": "Bucerotidae"
+      },
+      "iucn": {
+        "category": "CR",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-27",
+        "assessmentUrl": "https://www.iucnredlist.org/species/22682464/184587039",
+        "iucnTaxonId": "22682464"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 1.185,
+          "unit": "m",
+          "mean": 1.185,
+          "range": [
+            1.1,
+            1.27
+          ],
+          "confidence": "range_midpoint",
+          "basis": "length excluding elongated central tail feathers",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "helmeted-hornbill-length",
+              "url": "https://iucnhornbills.org/helmeted-hornbill/",
+              "title": "International Union for Conservation of Nature, Hornbill Specialist Group: Helmeted Hornbill",
+              "use": "counted",
+              "unit": "m",
+              "range": [
+                1.1,
+                1.27
+              ],
+              "quote": "Description : 110-127 cm. Male 3060 g; female 2610-2840 g. Very large hornbill with characteristic elongated central tail feathers of extra 30-45 cm;"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-27"
+        },
+        "mass": {
+          "value": 2835.0,
+          "unit": "g",
+          "mean": 2835.0,
+          "range": [
+            2610,
+            3060
+          ],
+          "confidence": "range_midpoint",
+          "basis": "reported adult body mass (male 3060 g, females 2610 to 2840 g)",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "helmeted-hornbill-mass",
+              "url": "https://iucnhornbills.org/helmeted-hornbill/",
+              "title": "International Union for Conservation of Nature, Hornbill Specialist Group: Helmeted Hornbill",
+              "use": "counted",
+              "unit": "g",
+              "range": [
+                2610,
+                3060
+              ],
+              "quote": "Male 3060 g; female 2610-2840 g."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-27"
+        }
+      },
+      "image": {
+        "file": "helmeted-hornbill.webp",
+        "kind": "photo",
+        "credit": "Ian Dugdale / Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhinoplax_vigil_546751601.jpg",
+        "width": 1200,
+        "height": 900,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Rhinoplax vigil, The IUCN Red List of Threatened Species (global assessment, 2020)",
+          "url": "https://www.iucnredlist.org/species/22682464/184587039"
+        },
+        {
+          "label": "International Union for Conservation of Nature, Hornbill Specialist Group: Helmeted Hornbill",
+          "url": "https://iucnhornbills.org/helmeted-hornbill/"
+        },
+        {
+          "label": "European Commission: Commission Regulation (EU) 2019/2117 amending Council Regulation (EC) No 338/97 on the protection of species of wild fauna and flora by regulating trade therein",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Rhinoplax vigil, vernacular names",
+          "url": "https://api.gbif.org/v1/species/2475951/vernacularNames?limit=1000"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-daily-2026-12-27",
+        "added": "2026-12-27",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "european-sturgeon",
+      "scientificName": "Acipenser sturio",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "endangered",
+      "tags": [],
+      "group": "fish",
+      "taxon": {
+        "class": "Actinopterygii",
+        "order": "Acipenseriformes",
+        "family": "Acipenseridae"
+      },
+      "iucn": {
+        "category": "CR",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-27",
+        "assessmentUrl": "https://www.iucnredlist.org/species/230/242530547",
+        "iucnTaxonId": "230"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "freshwater",
+          "marine"
+        ],
+        "current": {
+          "continents": [
+            "EU"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 1.575,
+          "unit": "m",
+          "mean": 1.575,
+          "range": [
+            1.0,
+            2.15
+          ],
+          "confidence": "range_midpoint",
+          "basis": "typical present day adult length (males 100 to 150 cm, females 130 to 215 cm)",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "european-sturgeon-length",
+              "url": "https://www.fishbase.se/summary/Acipenser-sturio.html",
+              "title": "FishBase: Acipenser sturio, Sturgeon",
+              "use": "counted",
+              "unit": "m",
+              "range": [
+                1.0,
+                2.15
+              ],
+              "quote": "Today most males only reach 100-150 cm length, females 130-215 cm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-27"
+        }
+      },
+      "image": {
+        "file": "european-sturgeon.webp",
+        "kind": "photo",
+        "credit": "Aah-Yeah / Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:St%C3%B6r_Sturgeon.jpg",
+        "width": 1200,
+        "height": 528,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Acipenser sturio, The IUCN Red List of Threatened Species (global assessment, 2022)",
+          "url": "https://www.iucnredlist.org/species/230/242530547"
+        },
+        {
+          "label": "FishBase: Acipenser sturio, Sturgeon",
+          "url": "https://www.fishbase.se/summary/Acipenser-sturio.html"
+        },
+        {
+          "label": "European Commission: Commission Regulation (EU) 2019/2117 amending Council Regulation (EC) No 338/97 on the protection of species of wild fauna and flora by regulating trade therein",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Acipenser sturio, vernacular names",
+          "url": "https://api.gbif.org/v1/species/2402203/vernacularNames?limit=1000"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-daily-2026-12-27",
+        "added": "2026-12-27",
+        "suppliedBy": []
+      }
     }
   ]
 }

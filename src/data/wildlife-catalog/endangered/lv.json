@@ -1573,6 +1573,76 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "helmeted-hornbill": {
+      "commonName": "Bruņcepures degunragputns",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Šis degunragputns dzīvo tropiskajos lietusmežos, un tā skaļais sauciens ir dzirdams vairāk nekā 2 km tālumā.",
+      "imageAlt": "Bruņcepures degunragputns lido zilās debesīs; redzama sarkana galva, liels knābja izaugums, spārni ar baltām malām un ļoti gara aste",
+      "what": "Bruņcepures degunragputna garums ir no 1,1 līdz 1,3 m, un pagarinātās centrālās astes spalvas tam pievieno vēl no 30 līdz 45 cm. Reģistrētā tēviņa masa ir 3060 g, bet mātīšu masa ir no 2610 līdz 2840 g. Starptautiskā dabas un dabas resursu aizsardzības savienība pasaulē šo sugu vērtē kā kritiski apdraudētu.",
+      "range": "Putns dzīvo zemieņu mežos Mjanmas dienvidos, Taizemē, Malaizijā, Brunejā, Borneo un Sumatrā. Tas dod priekšroku nelīdzenam reljefam un lieliem mežiem ar noslēgtu koku vainagu klāju un izvairās no atklātām vietām.",
+      "story": "Putns galvenokārt barojas ar augļiem, īpaši vīģēm, un izplata meža koku sēklas. Tas medī arī sīkus dzīvniekus. Mātīte paliek iemūrēta koka dobumā, kamēr perē olu un audzina mazuli, bet tēviņš nes barību abiem. Dažkārt pāri lidojumā saduras ar saviem cietajiem knābja izaugumiem.",
+      "when": "Starptautiskās dabas un dabas resursu aizsardzības savienības 2020. gada 8. septembra globālajā novērtējumā suga atzīta par kritiski apdraudētu, un tās populācija samazinās.",
+      "humanRole": "Galvenie draudi ir medības knābja izauguma dēļ, no kura izgrebj rotājumus, un mežu izzušana. Starptautisko komerciālo tirdzniecību ierobežo Konvencija par starptautisko tirdzniecību ar apdraudētajām savvaļas dzīvnieku un augu sugām. Lai suga izdzīvotu, ir būtiski aizsargāt lielus mežus un apturēt nelegālo tirdzniecību.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Rhinoplax vigil, Apdraudēto sugu Sarkanais saraksts (globālais novērtējums, 2020. gads)",
+          "url": "https://www.iucnredlist.org/species/22682464/184587039"
+        },
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība, Degunragputnu speciālistu grupa: Bruņcepures degunragputns",
+          "url": "https://iucnhornbills.org/helmeted-hornbill/"
+        },
+        {
+          "label": "Eiropas Komisija: Komisijas regula (ES) 2019/2117, ar ko groza Padomes Regulu (EK) Nr. 338/97 par savvaļas dzīvnieku un augu sugu aizsardzību, reglamentējot to tirdzniecību",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        },
+        {
+          "label": "Globālā bioloģiskās daudzveidības informācijas sistēma: Rhinoplax vigil, sugas nosaukumi dažādās valodās",
+          "url": "https://api.gbif.org/v1/species/2475951/vernacularNames?limit=1000"
+        }
+      ],
+      "image": {
+        "caption": "Bruņcepures degunragputns lidojumā Taizemē.",
+        "credit": "Foto: Ian Dugdale, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce 4.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "european-sturgeon": {
+      "commonName": "Atlantijas store",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Ilgmūžīga zivs, ko klāj kaula plātnītes un kas lielāko dzīves daļu pavada jūrā, bet nārstot atgriežas upēs.",
+      "imageAlt": "Atlantijas store peld seklā ūdenī; redzams izstiepts ķermenis, gaišu kaula plātnīšu rindas un nevienāda aste",
+      "what": "Atlantijas storei ir izstiepts ķermenis, ko zvīņu vietā aizsargā piecas kaula plātnīšu rindas. Mūsdienās vairums tēviņu ir no 1,0 līdz 1,5 m gari, bet mātītes no 1,3 līdz 2,2 m garas. Starptautiskā dabas un dabas resursu aizsardzības savienība pasaulē šo sugu vērtē kā kritiski apdraudētu.",
+      "range": "Agrāk tā bija sastopama pie Eiropas Atlantijas okeāna krastiem, Ziemeļjūrā, Baltijas jūrā, Vidusjūras ziemeļu daļā un daļā Melnās jūras. Pēdējā saglabājusies dabiskā populācija dzīvo tikai Garonnas upes sistēmā Francijā.",
+      "story": "Tai ir smails purns ar četrām ūsiņām apakšpusē. Tā ēd vēžveidīgos, gliemjus, tārpus un sīkas zivis. Pieaugušas zivis migrē augšup pa upēm, lai nārstotu uz akmeņainas gultnes spēcīgā straumē, un pēc tam atgriežas jūrā.",
+      "when": "Starptautiskās dabas un dabas resursu aizsardzības savienības 2020. gada 15. septembra globālajā novērtējumā, kura labotā versija publicēta 2023. gadā, suga atzīta par kritiski apdraudētu, un tās populācija samazinās.",
+      "humanRole": "Nejauša nokļūšana zvejas tīklos, malumedniecība, aizsprosti, piesārņojums un nārsta vietu zudums ir novedis sugu līdz izzušanas robežai. Lai to atjaunotu, ir svarīgi samazināt piezveju un atjaunot brīvi tekošas upes.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Acipenser sturio, Apdraudēto sugu Sarkanais saraksts (globālais novērtējums, 2022. gads)",
+          "url": "https://www.iucnredlist.org/species/230/242530547"
+        },
+        {
+          "label": "Zinātniskā zivju datubāze FishBase: Acipenser sturio, Atlantijas store",
+          "url": "https://www.fishbase.se/summary/Acipenser-sturio.html"
+        },
+        {
+          "label": "Eiropas Komisija: Komisijas regula (ES) 2019/2117, ar ko groza Padomes Regulu (EK) Nr. 338/97 par savvaļas dzīvnieku un augu sugu aizsardzību, reglamentējot to tirdzniecību",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        },
+        {
+          "label": "Globālā bioloģiskās daudzveidības informācijas sistēma: Acipenser sturio, sugas nosaukumi dažādās valodās",
+          "url": "https://api.gbif.org/v1/species/2402203/vernacularNames?limit=1000"
+        }
+      ],
+      "image": {
+        "caption": "Atlantijas store peld virs smilšainas gultnes.",
+        "credit": "Foto: Aah-Yeah, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce 2.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

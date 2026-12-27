@@ -1576,6 +1576,76 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "helmeted-hornbill": {
+      "commonName": "Hełmoróg tęgodzioby",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Ten dzioborożec żyje w tropikalnych lasach deszczowych, a jego głośny krzyk słychać z odległości ponad 2 km.",
+      "imageAlt": "Hełmoróg tęgodzioby leci na tle błękitnego nieba; widać czerwoną głowę, duży hełm, skrzydła z białym obrzeżeniem i bardzo długi ogon",
+      "what": "Hełmoróg tęgodzioby ma długość od 1,1 do 1,3 m, a wydłużone środkowe pióra ogona dodają jeszcze od 30 do 45 cm. Odnotowana masa samca wynosi 3060 g, a samic od 2610 do 2840 g. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek na świecie za krytycznie zagrożony.",
+      "range": "Żyje w nizinnych lasach południowej Mjanmy, Tajlandii, Malezji, Brunei, Borneo i Sumatry. Preferuje urozmaicony teren i rozległe lasy o zwartym sklepieniu koron, a unika otwartych przestrzeni.",
+      "story": "Ptak żywi się głównie owocami, zwłaszcza figami, i rozsiewa nasiona leśnych drzew. Poluje także na małe zwierzęta. Samica pozostaje zamurowana w dziupli drzewa podczas wysiadywania jaja i wychowywania pisklęcia, a samiec przynosi pokarm dla nich obojga. Pary czasami zderzają się w locie swoimi litymi hełmami.",
+      "when": "W ocenie globalnej Międzynarodowej Unii Ochrony Przyrody z 8 września 2020 roku gatunek uznano za krytycznie zagrożony, a jego populację za malejącą.",
+      "humanRole": "Głównymi zagrożeniami są polowania dla hełmu, z którego rzeźbi się ozdoby, oraz utrata lasów. Międzynarodowy handel komercyjny jest ograniczony przez Konwencję o międzynarodowym handlu dzikimi zwierzętami i roślinami gatunków zagrożonych wyginięciem. Dla przetrwania gatunku niezbędne są ochrona rozległych lasów i powstrzymanie nielegalnego handlu.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Rhinoplax vigil, Czerwona Lista Gatunków Zagrożonych (ocena globalna, 2020 rok)",
+          "url": "https://www.iucnredlist.org/species/22682464/184587039"
+        },
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody, Grupa Specjalistów do spraw Dzioborożców: Hełmoróg tęgodzioby",
+          "url": "https://iucnhornbills.org/helmeted-hornbill/"
+        },
+        {
+          "label": "Komisja Europejska: Rozporządzenie Komisji (UE) 2019/2117 zmieniające rozporządzenie Rady (WE) nr 338/97 w sprawie ochrony gatunków dzikiej fauny i flory w drodze regulacji handlu nimi",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        },
+        {
+          "label": "Globalny System Informacji o Różnorodności Biologicznej: Rhinoplax vigil, nazwy zwyczajowe",
+          "url": "https://api.gbif.org/v1/species/2475951/vernacularNames?limit=1000"
+        }
+      ],
+      "image": {
+        "caption": "Hełmoróg tęgodzioby w locie w Tajlandii.",
+        "credit": "Zdjęcie: Ian Dugdale, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa 4.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "european-sturgeon": {
+      "commonName": "Jesiotr zachodni",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Długo żyjąca ryba pokryta płytkami kostnymi, która większość życia spędza w morzu, a na tarło wraca do rzek.",
+      "imageAlt": "Jesiotr zachodni płynie w płytkiej wodzie; widać wydłużone ciało, rzędy jasnych płytek kostnych i asymetryczny ogon",
+      "what": "Jesiotr zachodni ma wydłużone ciało, które zamiast łusek chroni pięć rzędów płytek kostnych. Obecnie większość samców ma długość od 1,0 do 1,5 m, a samice od 1,3 do 2,2 m. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek na świecie za krytycznie zagrożony.",
+      "range": "Dawniej występował u atlantyckich wybrzeży Europy, w Morzu Północnym i Bałtyckim, w północnej części Morza Śródziemnego oraz w części Morza Czarnego. Ostatnia zachowana naturalna populacja żyje tylko w dorzeczu Garonny we Francji.",
+      "story": "Ma spiczasty pysk z czterema wąsikami na spodniej stronie. Zjada skorupiaki, mięczaki, robaki i małe ryby. Dorosłe ryby wędrują w górę rzek, aby odbyć tarło na kamienistym dnie w silnym nurcie, a następnie wracają do morza.",
+      "when": "W ocenie globalnej Międzynarodowej Unii Ochrony Przyrody z 15 września 2020 roku, której poprawioną wersję opublikowano w 2023 roku, gatunek uznano za krytycznie zagrożony, a jego populację za malejącą.",
+      "humanRole": "Przypadkowe odłowy w sieci rybackie, kłusownictwo, tamy, zanieczyszczenia i utrata tarlisk doprowadziły gatunek na skraj wyginięcia. Dla jego odbudowy ważne jest ograniczenie przyłowu i przywracanie swobodnie płynących rzek.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Acipenser sturio, Czerwona Lista Gatunków Zagrożonych (ocena globalna, 2022 rok)",
+          "url": "https://www.iucnredlist.org/species/230/242530547"
+        },
+        {
+          "label": "Naukowa baza danych o rybach FishBase: Acipenser sturio, jesiotr zachodni",
+          "url": "https://www.fishbase.se/summary/Acipenser-sturio.html"
+        },
+        {
+          "label": "Komisja Europejska: Rozporządzenie Komisji (UE) 2019/2117 zmieniające rozporządzenie Rady (WE) nr 338/97 w sprawie ochrony gatunków dzikiej fauny i flory w drodze regulacji handlu nimi",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        },
+        {
+          "label": "Globalny System Informacji o Różnorodności Biologicznej: Acipenser sturio, nazwy zwyczajowe",
+          "url": "https://api.gbif.org/v1/species/2402203/vernacularNames?limit=1000"
+        }
+      ],
+      "image": {
+        "caption": "Jesiotr zachodni płynie nad piaszczystym dnem.",
+        "credit": "Zdjęcie: Aah-Yeah, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa 2.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }
