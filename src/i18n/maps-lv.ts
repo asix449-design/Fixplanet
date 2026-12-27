@@ -93,7 +93,7 @@ export const lv: Record<string, MapCopy> = {
     title: 'Reliģiskais sastāvs pa valstīm',
     hook: 'Pew aplēses, kā cilvēki nosauc savu reliģiju: piederība, ne dievbijība un ne „civilizāciju” karte.',
     description:
-      'Pew pētniecības centrs publicē valstu reliģiskā sastāva aplēses (kristieši, musulmaņi, hinduisti, budisti, ebreji, tautas reliģijas, nepiesaistītie un citi), tostarp pārskatu 2010-2050. Tās ir aptauju un tautas skaitīšanu identifikācijas aplēses.',
+      'Pew pētniecības centrs publicē valstu reliģiskā sastāva aplēses (kristieši, musulmaņi, hinduisti, budisti, ebreji, tautas reliģijas, nepiesaistītie un citi), tostarp pārskatu no 2010. līdz 2050. gadam. Tās ir aptauju un tautas skaitīšanu identifikācijas aplēses.',
     howToRead:
       'Valsts vairākuma etiķete ir statistiska aplēse. Minoritātes tur tik un tā dzīvo. „Nepiesaistītie” nav viena kultūra. Valstu robežas slikti tur ticību. Lieto Pew tabulas, ne saukli.',
     caveats:
@@ -105,7 +105,7 @@ export const lv: Record<string, MapCopy> = {
   },
   'homicide-rates': {
     title: 'Tīšu slepkavību rādītāji',
-    cardMeta: 'Apvienoto Nāciju Organizācijas Narkotiku un noziedzības birojs un Our World in Data, 2019-2023.',
+    cardMeta: 'Apvienoto Nāciju Organizācijas Narkotiku un noziedzības birojs un Our World in Data, no 2019. līdz 2023. gadam.',
     gridSource: {
       label: 'Apvienoto Nāciju Organizācijas Narkotiku un noziedzības birojs, pētījums par tīšām slepkavībām',
       url: 'https://www.unodc.org/unodc/en/data-and-analysis/global-study-on-homicide.html',
@@ -288,7 +288,7 @@ export const lv: Record<string, MapCopy> = {
   },
   'oil-gas-reserves': {
     title: 'Nafta un gāze pasaulē',
-    cardMeta: 'Amerikas Savienoto Valstu Enerģētikas informācijas pārvalde, nafta un dabasgāze, 2023-2024',
+    cardMeta: 'Amerikas Savienoto Valstu Enerģētikas informācijas pārvalde, nafta un dabasgāze, no 2023. līdz 2024. gadam',
     hook: 'Naftas un dabasgāzes atradnes, rezerves un tirdzniecība pēc Amerikas Savienoto Valstu Enerģētikas informācijas pārvaldes datiem.',
     description:
       'Amerikas Savienoto Valstu Enerģētikas informācijas pārvalde publicē starptautisku statistiku, valstu analīzes un naftas un gāzes kartes. Amerikas Savienoto Valstu Ģeoloģijas dienesta pasaules naftas novērtējumi aplēš neatklātos resursus, ko tehniski var iegūt. Datu rindas aptver atradnes, rezerves un tirdzniecības plūsmas.',
@@ -692,7 +692,7 @@ export const lv: Record<string, MapCopy> = {
     title: 'Meža ainavu integritātes indekss (FLII)',
     hook: 'Grantham u.c. nepārtrauktais mežu integritātes vērtējums (~2019): antropogēna modificēšana un savienojamība, nevis tikai Hansen un nevis WDPA pārklājums.',
     description:
-      'Meža ainavu integritātes indekss (FLII) apvieno meža platību, kartētus cilvēka spiedienus, izsecinātus saistītos spiedienus un savienojamības zudumu nepārtrauktā 0-10 vērtējumā pasaules mežiem (Grantham u.c., Nature Communications 2020). Aptuveni 40% atlikušo mežu iekrita autoru ilustratīvajā augstas integritātes joslā; tikai daļa no tās ir aizsargājamās teritorijās.',
+      'Meža ainavu integritātes indekss (FLII) apvieno meža platību, kartētus cilvēka spiedienus, izsecinātus saistītos spiedienus un savienojamības zudumu nepārtrauktā vērtējumā no 0 līdz 10 pasaules mežiem (Grantham u.c., Nature Communications 2020). Aptuveni 40% atlikušo mežu iekrita autoru ilustratīvajā augstas integritātes joslā; tikai daļa no tās ir aizsargājamās teritorijās.',
     howToRead:
       'Augsts vērtējums nozīmē mazāku modelētu antropogēnu modificēšanu ainavas mērogā, ne „neskarts uz visiem laikiem” un ne oglekļa blīvumu. Zems vērtējums joprojām var būt zem vainaga. FLII nav IFL un nav vainagu zuduma datums. Zema / vidēja / augsta griezumi ir ilustrācija; produkts ir nepārtrauktais vērtējums.',
     caveats:

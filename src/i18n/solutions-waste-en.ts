@@ -44,6 +44,26 @@ const munich =
   'https://commons.wikimedia.org/wiki/File:Lithium-Ion_Battery_for_BMW_i3_-_Battery_Pack.JPG';
 const produce =
   'https://commons.wikimedia.org/wiki/File:Treasure_trove_of_wasted_food.JPG';
+const shafdan =
+  'https://commons.wikimedia.org/wiki/File:%D7%9E%D7%A2%D7%9B%D7%9C%D7%99%D7%9D_%D7%90%D7%A0%D7%90%D7%99%D7%A8%D7%95%D7%91%D7%99%D7%99%D7%9D_%D7%91%D7%9E%D7%9B%D7%95%D7%9F_%D7%94%D7%A9%D7%A4%D7%93%22%D7%9F.jpg';
+const frauenfeld =
+  'https://commons.wikimedia.org/wiki/File:PET-Flaschen-Recycling_in_Frauenfeld_(2021).jpg';
+const adHub = 'https://www.epa.gov/anaerobic-digestion';
+const adBasic =
+  'https://www.epa.gov/anaerobic-digestion/basic-information-about-anaerobic-digestion';
+const adData =
+  'https://www.epa.gov/anaerobic-digestion/anaerobic-digestion-data-collection-project';
+const adSurvey =
+  'https://www.epa.gov/anaerobic-digestion/anaerobic-digestion-facilities-processing-food-waste-us-2022-2023';
+const petSup = 'https://environment.ec.europa.eu/topics/plastics/single-use-plastics_en';
+const petPack = 'https://environment.ec.europa.eu/topics/waste-and-recycling/packaging-waste_en';
+const petEurostat =
+  'https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20241024-3';
+const petFood =
+  'https://food.ec.europa.eu/food-safety/chemical-safety/food-contact-materials/plastic-recycling_en';
+const petEpa =
+  'https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/plastics-material-specific-data';
+const petMech = 'https://www.epa.gov/plastics/advanced-recycling-plastics';
 const ccBy = 'https://creativecommons.org/licenses/by/4.0/';
 const ccBySa4 = 'https://creativecommons.org/licenses/by-sa/4.0/';
 const ccBySa3 = 'https://creativecommons.org/licenses/by-sa/3.0/';
@@ -95,6 +115,24 @@ export const grid: Record<WasteEncyclopediaSlug, SolutionCopy> = {
     fix: 'Cutting food waste keeps meals in the human food chain and saves the farm resources already spent on them. In 2022 the world wasted 1.05 billion tonnes of food, which is 19 percent of the food available to consumers.',
     imageAlt: 'Fresh vegetables and fruit discarded from a hypermarket after one or two days on the shelves.',
     sourceLabel: 'UNEP, Food Waste Index Report 2024',
+  },
+  'anaerobic-digesters': {
+    problemTitle: 'Food waste rotting in landfills and releasing methane',
+    fixTitle: 'Anaerobic digesters',
+    problem: 'Food waste rotting in landfills and releasing methane',
+    fix: 'Anaerobic digesters break down food waste and other organic material without oxygen, producing biogas and a nutrient-rich digestate. The United States Environmental Protection Agency estimates that 43 percent of the 40 million tons of wasted food from manufacturers and processors is already managed this way.',
+    imageAlt:
+      'Aerial view of circular anaerobic digester tanks and process buildings at the Shafdan wastewater plant',
+    sourceLabel: 'EPA, Anaerobic digestion',
+  },
+  'pet-bottle-recycling': {
+    problemTitle: 'Clear drink bottles used once and then lost',
+    fixTitle: 'Bottle-to-bottle recycling',
+    problem: 'Clear drink bottles used once and then lost',
+    fix: 'Mechanical recycling sorts, washes and remelts used polyethylene terephthalate bottles so the plastic can become new bottles. In the European Union, PET drink bottles must contain at least 25 percent recycled plastic from 2025, and all plastic drink bottles at least 30 percent from 2030.',
+    imageAlt:
+      'Stacked bales of compressed plastic drink bottles in the yard of a recycling plant in Frauenfeld, Switzerland',
+    sourceLabel: 'European Commission, Single-use plastics',
   },
 };
 
@@ -273,6 +311,82 @@ export const detail: Record<WasteEncyclopediaSlug, WasteDetailCopy> = {
         label:
           'United States Environmental Protection Agency (EPA): United States 2030 Food Loss and Waste Reduction Goal',
         url: fwGoal,
+      },
+    ],
+  },
+  'anaerobic-digesters': {
+    title: 'Anaerobic digesters',
+    hook: grid['anaerobic-digesters'].fix,
+    imageAlt: grid['anaerobic-digesters'].imageAlt,
+    caption:
+      'Anaerobic digesters at the Shafdan wastewater plant in Israel, June 2017. This page has no operating figures for this plant; its numbers come from United States surveys of digesters that process food waste.',
+    credit: `Photo: Shosh27, via Wikimedia Commons, resized, licence Creative Commons Attribution 4.0 (${ccBy}). File page: ${shafdan}`,
+    what: [
+      'Anaerobic digestion is the process in which microorganisms break down organic materials such as food waste, grease, manure and wastewater solids in the absence of oxygen. The built tank or covered lagoon where this happens is called a digester. The process produces two outputs: biogas, which is mostly methane and carbon dioxide, and digestate, a wet leftover that is usually split into solid and liquid portions. Co-digestion means treating more than one feedstock in the same digester, for example food waste with manure or sewage sludge. The United States Environmental Protection Agency says the same basic process is used whether the plant mainly treats food waste, farm manure or wastewater solids.',
+    ],
+    why: [
+      'The Environmental Protection Agency ranks anaerobic digestion with beneficial use of the digestate above composting on its Wasted Food Scale, and well above landfill, incineration and sending food down the drain. In the United States the agency estimates that of 40 million tons of wasted food from manufacturers and processors, 43 percent is managed by anaerobic digestion. Of the 66 million tons generated in food retail, food service and households, only an estimated 1 percent is managed this way, while 75 percent is landfilled or incinerated and 24 percent follows other paths. The agency also estimates that food is 24 percent of material in municipal landfills and is responsible for 58 percent of landfill methane emissions to the atmosphere, because it decays quickly and much of that methane escapes before gas wells can catch it.',
+      'The agency identified 313 United States digesters that process food waste in 2024: 96 stand-alone plants, 89 on-farm co-digesters and 128 systems at water resource recovery facilities. That count rose from 154 in 2017. In the final survey, 65 operating plants in 29 states reported processing 16,021,588 tons of food waste in 2022 and 7,681,322 tons in 2023. Without beverage-processing waste the totals were 1,357,046 tons and 1,428,154 tons. Respondents produced biogas equivalent to 49 megawatts in 2022 and 51 megawatts in 2023, enough in the agency conversion to power 30,087 and 31,336 homes for a year.',
+    ],
+    read: [
+      'The survey totals undercount the national flow, because only 21 percent of operating plants replied. Nearly half of responding stand-alone plants sit at breweries and treat brewery waste, which is heavy because it is mostly water, so a drop in brewery tonnage largely explains the fall from 2022 to 2023. Most plants co-digest food waste with other organics: wastewater plants mainly treat sewage sludge, and farm plants mainly treat manure. Of 44 respondents, 55 percent said they had spare capacity for off-site feedstock. Of 60 respondents, 80 percent charged a tipping fee; in 2023 the median fee among plants that shared figures was 22.23 United States dollars per ton and the average was 32.27 dollars. Of 55 plants, 84 percent cleaned the biogas, most often removing hydrogen sulfide, sulfur and moisture. Of 62 plants, 84 percent flared some or all of the gas. Most systems in the survey, 52 of 60, were wet and mesophilic.',
+    ],
+    limits: [
+      'Prevention, donation and upcycling still rank above digestion, because they keep food as food. Digestion helps only when the leftover digestate is used, for example as fertiliser or soil amendment; if it is landfilled, the nutrients are lost. Survey response rates have fallen, and the agency says year to year totals should not be treated as a trend. Farm digesters that mainly make electricity or pipeline gas belong with farm biogas power. Packaging, grit and the wrong mix of feedstocks still limit how much food waste a plant can take.',
+    ],
+    sources: [
+      { label: 'United States Environmental Protection Agency (EPA): Anaerobic Digestion (AD)', url: adHub },
+      {
+        label: 'United States Environmental Protection Agency (EPA): Basic Information about Anaerobic Digestion',
+        url: adBasic,
+      },
+      {
+        label: 'United States Environmental Protection Agency (EPA): Anaerobic Digestion Data Collection Project',
+        url: adData,
+      },
+      {
+        label:
+          'United States Environmental Protection Agency (EPA): Anaerobic Digestion Facilities Processing Food Waste in the U.S. (2022 and 2023)',
+        url: adSurvey,
+      },
+      { label: 'United States Environmental Protection Agency (EPA): Wasted Food Scale', url: fwScale },
+    ],
+  },
+  'pet-bottle-recycling': {
+    title: 'Bottle-to-bottle recycling',
+    hook: grid['pet-bottle-recycling'].fix,
+    imageAlt: grid['pet-bottle-recycling'].imageAlt,
+    caption:
+      'Bales of crushed PET drink bottles at a recycling facility in Frauenfeld, Switzerland, in 2021.',
+    credit: `Photo: JoachimKohler-HB, via Wikimedia Commons, licence Creative Commons Attribution-ShareAlike 4.0 (${ccBySa4}). File page: ${frauenfeld}`,
+    what: [
+      'Bottle-to-bottle recycling takes used drink bottles made of polyethylene terephthalate, the clear plastic marked with resin identification code 1, and turns them back into food-grade bottles. Mechanical recycling, still the main method, separates the bottles, washes them, grinds them into flake and remelts the flake into pellets. The United States Environmental Protection Agency says near-infrared sorters can pick this plastic from other plastics, but a full-wrap label can confuse them and they cannot sort black plastic. In the European Union, recycled plastic meant for food contact must be made by an authorised process. Mechanical recycling of polyethylene terephthalate is one of two recycling technologies already recognised as suitable, and each process must decontaminate the plastic to the safety level set with the European Food Safety Authority.',
+    ],
+    why: [
+      'The European Commission says single-use plastic items account for half of marine litter on European beaches. From 2025, Member States must separately collect 77 percent of plastic bottles, rising to 90 percent by 2029, and drink bottles made mainly of polyethylene terephthalate must contain at least 25 percent recycled plastic, rising to 30 percent for all plastic drink bottles from 2030. Eurostat reports that the European Union recycled 41 percent of plastic packaging waste in 2022, up from 38 percent in 2012. In that year each person generated 36.1 kilograms of plastic packaging waste and 14.7 kilograms were recycled. The Commission packaging page later records 42.4 percent of plastic packaging waste recycled in 2024. In the United States, the Environmental Protection Agency reports that 29.1 percent of polyethylene terephthalate bottles and jars were recycled in 2018, while only 8.7 percent of all plastics in municipal waste were recycled.',
+    ],
+    read: [
+      'A recycling rate is not the same as recycled content in a new bottle. Collection and sorting decide how much clean plastic reaches a recycler. Deposit-return systems, which have their own page, are one way to raise collection quality. Recycled polyethylene terephthalate is also used for fibre, strapping and trays, so not every recycled bottle becomes a new bottle. Food-contact rules focus on the recycling plant: officials audit whether the input, equipment and operating conditions match the authorised process, because the identity of every possible contaminant in collected plastic cannot be known in advance.',
+    ],
+    limits: [
+      'Mechanical recycling cannot handle every bottle. Mixed colours, labels, caps of other plastics and food residue lower the yield. Plastic also wears with heat, light and use, so it can be recycled only a limited number of times before the resin degrades. The Environmental Protection Agency says chemical and thermal recycling are not yet in widespread use. Higher collection targets and recycled-content rules do not by themselves cut the number of new bottles placed on the market. The Ellen MacArthur Foundation treats recycling as one part of a circular system that also has to eliminate unnecessary packaging and scale reuse.',
+    ],
+    sources: [
+      { label: 'European Commission: Single-use plastics', url: petSup },
+      { label: 'European Commission: Packaging waste', url: petPack },
+      { label: 'Eurostat: 41% of plastic packaging waste recycled in 2022', url: petEurostat },
+      { label: 'European Commission: Plastic recycling for food contact', url: petFood },
+      {
+        label: 'United States Environmental Protection Agency (EPA): Plastics, material-specific data',
+        url: petEpa,
+      },
+      {
+        label: 'United States Environmental Protection Agency (EPA): Advanced recycling of plastics',
+        url: petMech,
+      },
+      {
+        label: 'Ellen MacArthur Foundation: Designing out plastic pollution with the circular economy',
+        url: 'https://ellenmacarthurfoundation.org/topics/plastics/overview',
       },
     ],
   },

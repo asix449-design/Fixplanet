@@ -69,7 +69,7 @@ export const pl: Record<string, InnovationCopy> = {
     imageAlt: 'Zdrowy ogród koralowców rozgałęzionych w czystej wodzie: żywy cel sprzętu restauracyjnego',
     what: 'Zestawy restauracyjne próbują przywrócić koral na uszkodzone rafy: farmy lądowe (Coral Vita), obsiew larwami i płytki osadnicze (SECORE) oraz ramy modułowe takie jak wspomagana restauracja raf firmy Mars („reef stars”). Fragmenty rosną szybciej niż dziki rekrut; larwy mogą zasiać szerszy areał, jeśli woda wciąż nadaje się do życia.',
     problem:
-      'Ocieplenie i zakwaszenie wybieliły rafy w masowych zdarzeniach (w tym globalnie w latach 2023-2024). Szkody lokalne: dynamitowe połowy, osad, turystyka: dokładają się do upału. Martwa rafa traci rybołówstwo, ochronę brzegu i dużą część gatunków morskich, które potrzebują struktury.',
+      'Ocieplenie i zakwaszenie wybieliły rafy w masowych zdarzeniach (w tym globalnie w latach od 2023 do 2024). Szkody lokalne: dynamitowe połowy, osad, turystyka: dokładają się do upału. Martwa rafa traci rybołówstwo, ochronę brzegu i dużą część gatunków morskich, które potrzebują struktury.',
     how: 'Nurkowie albo łodzie wysadzają fragmenty albo osiadłe larwy na stabilne podłoże. Część projektów wybiera kolonie odporniejsze na ciepło. Sukces liczy się przeżyciem i latami wzrostu, nie zdjęciami prasowymi. Metoda jest prawdziwa; skala jest lokalna.',
     players:
       'SECORE International; Mars Sustainable Solutions (MARRS) w Indonezji i gdzie indziej; Coral Vita (hodowla lądowa, Bahamy); szkółki rządowe i NGO na Karaibach, Pacyfiku i w Trójkącie Koralowym. NOAA i ICRI publikują metody i limity.',
