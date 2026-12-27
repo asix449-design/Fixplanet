@@ -13,6 +13,10 @@ const tsukuba =
 const munich =
   'https://commons.wikimedia.org/wiki/File:Lithium-Ion_Battery_for_BMW_i3_-_Battery_Pack.JPG';
 const produce = 'https://commons.wikimedia.org/wiki/File:Treasure_trove_of_wasted_food.JPG';
+const shafdan =
+  'https://commons.wikimedia.org/wiki/File:%D7%9E%D7%A2%D7%9B%D7%9C%D7%99%D7%9D_%D7%90%D7%A0%D7%90%D7%99%D7%A8%D7%95%D7%91%D7%99%D7%99%D7%9D_%D7%91%D7%9E%D7%9B%D7%95%D7%9F_%D7%94%D7%A9%D7%A4%D7%93%22%D7%9F.jpg';
+const frauenfeld =
+  'https://commons.wikimedia.org/wiki/File:PET-Flaschen-Recycling_in_Frauenfeld_(2021).jpg';
 const ccBy = 'https://creativecommons.org/licenses/by/4.0/';
 const ccBySa4 = 'https://creativecommons.org/licenses/by-sa/4.0/';
 const ccBySa3 = 'https://creativecommons.org/licenses/by-sa/3.0/';
@@ -63,6 +67,24 @@ export const grid: Record<WasteEncyclopediaSlug, SolutionCopy> = {
     fix: 'Ograniczanie marnowania żywności zostawia jedzenie w łańcuchu żywieniowym ludzi i oszczędza zasoby gospodarstw, które już zużyto na jego wytworzenie. W 2022 roku świat zmarnował 1,05 miliarda ton żywności, czyli 19 procent żywności dostępnej dla konsumentów.',
     imageAlt: 'Świeże warzywa i owoce wyrzucone z hipermarketu po jednym lub dwóch dniach na półkach.',
     sourceLabel: 'Program Narodów Zjednoczonych ds. Środowiska, Indeks marnowania żywności 2024',
+  },
+  'anaerobic-digesters': {
+    problemTitle: 'Odpady spożywcze gniją na składowiskach i uwalniają metan',
+    fixTitle: 'Fermentatory beztlenowe',
+    problem: 'Odpady spożywcze gniją na składowiskach i uwalniają metan',
+    fix: 'Fermentatory beztlenowe rozkładają odpady spożywcze i inną materię organiczną bez tlenu, dając biogaz i bogaty w składniki odżywcze poferment. Agencja Ochrony Środowiska Stanów Zjednoczonych szacuje, że w ten sposób zagospodarowuje się już 43 procent z 40 milionów ton zmarnowanej żywności od producentów i przetwórców.',
+    imageAlt:
+      'Widok z lotu ptaka na okrągłe zbiorniki fermentatorów beztlenowych i budynki technologiczne oczyszczalni Szafdan',
+    sourceLabel: 'Agencja Ochrony Środowiska Stanów Zjednoczonych, fermentacja beztlenowa',
+  },
+  'pet-bottle-recycling': {
+    problemTitle: 'Przezroczyste butelki po napojach używa się raz i traci',
+    fixTitle: 'Recykling butelka w butelkę',
+    problem: 'Przezroczyste butelki po napojach używa się raz i traci',
+    fix: 'Recykling mechaniczny sortuje, myje i przetapia zużyte butelki z politereftalanu etylenu, aby tworzywo znów stało się butelkami. W Unii Europejskiej butelki na napoje z tego tworzywa od 2025 roku muszą zawierać co najmniej 25 procent tworzywa z recyklingu, a wszystkie plastikowe butelki na napoje od 2030 roku co najmniej 30 procent.',
+    imageAlt:
+      'Stosy sprasowanych bel plastikowych butelek na placu zakładu recyklingu we Frauenfeld w Szwajcarii',
+    sourceLabel: 'Komisja Europejska, tworzywa sztuczne jednorazowego użytku',
   },
 };
 
@@ -265,6 +287,110 @@ export const detail: Record<WasteEncyclopediaSlug, WasteDetailCopy> = {
         label:
           'Agencja Ochrony Środowiska Stanów Zjednoczonych: cel Stanów Zjednoczonych na 2030 rok dotyczący ograniczenia strat i marnowania żywności (United States Environmental Protection Agency (EPA): United States 2030 Food Loss and Waste Reduction Goal)',
         url: src('food-waste-reduction', 4),
+      },
+    ],
+  },
+  'anaerobic-digesters': {
+    title: grid['anaerobic-digesters'].fixTitle,
+    hook: grid['anaerobic-digesters'].fix,
+    imageAlt: grid['anaerobic-digesters'].imageAlt,
+    caption:
+      'Fermentatory beztlenowe na oczyszczalni Szafdan w Izraelu, czerwiec 2017 roku. Ta strona nie podaje wskaźników pracy tej instalacji: liczby pochodzą z ankiet Stanów Zjednoczonych o fermentatorach przyjmujących odpady spożywcze.',
+    credit: `Zdjęcie: Shosh27, za pośrednictwem Wikimedia Commons, zmniejszone, licencja Creative Commons Uznanie autorstwa 4.0 (${ccBy}). Strona pliku: ${shafdan}`,
+    what: [
+      'Fermentacja beztlenowa to proces, w którym mikroorganizmy rozkładają materiały organiczne, takie jak odpady spożywcze, tłuszcz, obornik i osady ściekowe, bez dostępu tlenu. Zbudowany zbiornik albo przykryta laguna, w której to zachodzi, nazywa się fermentatorem. Proces daje dwa produkty: biogaz, złożony głównie z metanu i dwutlenku węgla, oraz poferment, wilgotną pozostałość, którą zwykle dzieli się na część stałą i ciekłą. Kofermentacja oznacza przetwarzanie więcej niż jednego surowca w tym samym fermentatorze, na przykład odpadów spożywczych razem z obornikiem albo osadem ściekowym. Agencja Ochrony Środowiska Stanów Zjednoczonych pisze, że podstawowy proces jest ten sam, gdy instalacja przyjmuje głównie odpady spożywcze, obornik z gospodarstw albo osady ściekowe.',
+    ],
+    why: [
+      'Agencja Ochrony Środowiska Stanów Zjednoczonych stawia fermentację beztlenową z pożytecznym wykorzystaniem pofermentu wyżej niż kompostowanie na swojej skali zmarnowanej żywności i znacznie wyżej niż składowanie, spalanie i spuszczanie jedzenia do kanalizacji. W Stanach Zjednoczonych agencja szacuje, że z 40 milionów ton zmarnowanej żywności od producentów i przetwórców 43 procent zagospodarowuje się fermentacją beztlenową. Z 66 milionów ton powstających w handlu detalicznym, gastronomii i gospodarstwach domowych w ten sposób trafia tylko około 1 procenta, podczas gdy 75 procent składuje się albo spala, a 24 procent idzie innymi drogami. Agencja szacuje też, że żywność stanowi 24 procent materiału na składowiskach komunalnych i odpowiada za 58 procent emisji metanu ze składowisk do atmosfery, bo szybko się rozkłada i duża część tego metanu uchodzi, zanim zdążą go zebrać studnie gazowe.',
+      'W 2024 roku agencja naliczyła 313 fermentatorów w Stanach Zjednoczonych, które przyjmują odpady spożywcze: 96 samodzielnych instalacji, 89 gospodarskich instalacji kofermentacji i 128 systemów przy oczyszczalniach ścieków. Ta liczba wzrosła ze 154 w 2017 roku. W ostatniej ankiecie 65 działających instalacji w 29 stanach podało, że przetworzyło 16 021 588 ton odpadów spożywczych w 2022 roku i 7 681 322 tony w 2023 roku. Bez odpadów z produkcji napojów sumy wyniosły 1 357 046 ton i 1 428 154 tony. Instalacje, które odpowiedziały, wytworzyły biogaz równoważny 49 megawatom w 2022 roku i 51 megawatom w 2023 roku, co według przeliczenia agencji wystarcza, by przez rok zasilić 30 087 i 31 336 domów.',
+    ],
+    read: [
+      'Sumy z ankiety zaniżają krajowy strumień, bo odpowiedziało tylko 21 procent działających instalacji. Niemal połowa samodzielnych instalacji, które odpowiedziały, stoi przy browarach i przyjmuje odpady browarnicze, które są ciężkie, bo składają się głównie z wody, więc spadek tonażu browarów w dużej mierze wyjaśnia spadek z 2022 roku do 2023 roku. Większość instalacji kofermentuje odpady spożywcze z inną materią organiczną: oczyszczalnie przyjmują głównie osad ściekowy, a instalacje gospodarskie głównie obornik. Spośród 44 respondentów 55 procent podało, że ma wolną moc na surowiec z zewnątrz. Spośród 60 respondentów 80 procent pobierało opłatę za przyjęcie; w 2023 roku mediana opłaty wśród instalacji, które podały liczby, wyniosła 22,23 dolara amerykańskiego za tonę, a średnia 32,27 dolara. Spośród 55 instalacji 84 procent oczyszczało biogaz, najczęściej usuwając siarkowodór, siarkę i wilgoć. Spośród 62 instalacji 84 procent spalało na pochodni część albo cały gaz. Większość systemów w ankiecie, 52 z 60, była mokra i mezofilna.',
+    ],
+    limits: [
+      'Zapobieganie marnotrawstwu, przekazywanie żywności potrzebującym i przetwarzanie jej na nowe produkty nadal stoją wyżej niż fermentacja, bo zostawiają jedzenie jedzeniem. Fermentacja pomaga tylko wtedy, gdy pozostały poferment jest wykorzystywany, na przykład jako nawóz albo dodatek do gleby; jeśli trafia na składowisko, składniki odżywcze giną. Odsetek odpowiedzi w ankietach spadł, a agencja pisze, że sum z kolejnych lat nie należy czytać jako trendu. Fermentatory gospodarskie, które głównie dają prąd albo gaz do sieci, należą do strony o biogazie rolniczym. Opakowania, piasek i zła mieszanka surowców nadal ograniczają, ile odpadów spożywczych może przyjąć instalacja.',
+    ],
+    sources: [
+      {
+        label:
+          'Agencja Ochrony Środowiska Stanów Zjednoczonych: fermentacja beztlenowa (United States Environmental Protection Agency (EPA): Anaerobic Digestion (AD))',
+        url: src('anaerobic-digesters', 0),
+      },
+      {
+        label:
+          'Agencja Ochrony Środowiska Stanów Zjednoczonych: podstawowe informacje o fermentacji beztlenowej (United States Environmental Protection Agency (EPA): Basic Information about Anaerobic Digestion)',
+        url: src('anaerobic-digesters', 1),
+      },
+      {
+        label:
+          'Agencja Ochrony Środowiska Stanów Zjednoczonych: projekt zbierania danych o fermentacji beztlenowej (United States Environmental Protection Agency (EPA): Anaerobic Digestion Data Collection Project)',
+        url: src('anaerobic-digesters', 2),
+      },
+      {
+        label:
+          'Agencja Ochrony Środowiska Stanów Zjednoczonych: instalacje fermentacji beztlenowej przetwarzające odpady spożywcze w Stanach Zjednoczonych w latach 2022 i 2023 (United States Environmental Protection Agency (EPA): Anaerobic Digestion Facilities Processing Food Waste in the U.S. (2022 and 2023))',
+        url: src('anaerobic-digesters', 3),
+      },
+      {
+        label:
+          'Agencja Ochrony Środowiska Stanów Zjednoczonych: skala zmarnowanej żywności (United States Environmental Protection Agency (EPA): Wasted Food Scale)',
+        url: src('anaerobic-digesters', 4),
+      },
+    ],
+  },
+  'pet-bottle-recycling': {
+    title: grid['pet-bottle-recycling'].fixTitle,
+    hook: grid['pet-bottle-recycling'].fix,
+    imageAlt: grid['pet-bottle-recycling'].imageAlt,
+    caption:
+      'Bele sprasowanych butelek z politereftalanu etylenu w zakładzie recyklingu we Frauenfeld w Szwajcarii w 2021 roku.',
+    credit: `Zdjęcie: JoachimKohler-HB, za pośrednictwem Wikimedia Commons, licencja Creative Commons Uznanie autorstwa na tych samych warunkach 4.0 (${ccBySa4}). Strona pliku: ${frauenfeld}`,
+    what: [
+      'Recykling butelka w butelkę bierze zużyte butelki z politereftalanu etylenu, przezroczystego tworzywa oznaczonego kodem żywicy 1, i znów robi z nich butelki nadające się do kontaktu z żywnością. Recykling mechaniczny, nadal główna metoda, oddziela butelki, myje je, miele na płatki i przetapia płatki na granulat. Agencja Ochrony Środowiska Stanów Zjednoczonych pisze, że sortery bliskiej podczerwieni mogą oddzielić to tworzywo od innych tworzyw, ale etykieta na całej powierzchni może je zmylić, a czarnego tworzywa nie potrafią sortować. W Unii Europejskiej tworzywo z recyklingu przeznaczone do kontaktu z żywnością musi powstawać w procesie objętym zezwoleniem. Recykling mechaniczny politereftalanu etylenu należy do dwóch technologii recyklingu już uznanych za odpowiednie, a każdy proces musi odkazić tworzywo do poziomu bezpieczeństwa ustalonego razem z Europejskim Urzędem ds. Bezpieczeństwa Żywności.',
+    ],
+    why: [
+      'Komisja Europejska pisze, że jednorazowe wyroby z tworzyw sztucznych stanowią połowę odpadów morskich na plażach Europy. Od 2025 roku państwa członkowskie muszą selektywnie zbierać 77 procent butelek plastikowych, a do 2029 roku 90 procent; butelki na napoje wykonane głównie z politereftalanu etylenu muszą zawierać co najmniej 25 procent tworzywa z recyklingu, a od 2030 roku wszystkie plastikowe butelki na napoje co najmniej 30 procent. Eurostat podaje, że w 2022 roku Unia Europejska poddała recyklingowi 41 procent odpadów opakowań z tworzyw sztucznych, podczas gdy w 2012 roku ten udział wynosił 38 procent. W tamtym roku na mieszkańca przypadło 36,1 kilograma odpadów opakowań z tworzyw, z czego poddano recyklingowi 14,7 kilograma. Na stronie Komisji o opakowaniach później zapisano, że w 2024 roku poddano recyklingowi 42,4 procent odpadów opakowań z tworzyw. W Stanach Zjednoczonych Agencja Ochrony Środowiska podaje, że w 2018 roku poddano recyklingowi 29,1 procent butelek i słoików z politereftalanu etylenu, podczas gdy ze wszystkich tworzyw w odpadach komunalnych poddano recyklingowi tylko 8,7 procent.',
+    ],
+    read: [
+      'Wskaźnik recyklingu to nie to samo co zawartość materiału z recyklingu w nowej butelce. Zbiórka i sortowanie decydują, ile czystego tworzywa trafia do recyklera. Systemy kaucyjne, które mają własną stronę, są jednym ze sposobów podniesienia jakości zbiórki. Politereftalan etylenu z recyklingu idzie też na włókno, taśmę i tacki, więc nie każda przetworzona butelka staje się nową butelką. Przepisy o kontakcie z żywnością skupiają się na zakładzie recyklingu: kontrolerzy sprawdzają, czy surowiec, urządzenia i warunki pracy odpowiadają procesowi objętemu zezwoleniem, bo z góry nie da się znać wszystkich możliwych zanieczyszczeń w zebranym tworzywie.',
+    ],
+    limits: [
+      'Recykling mechaniczny nie przyjmie każdej butelki. Mieszane kolory, etykiety, zakrętki z innych tworzyw i resztki jedzenia obniżają uzysk. Tworzywo zużywa się też od ciepła, światła i użytkowania, więc można je przetworzyć tylko ograniczoną liczbę razy, zanim żywica się rozłoży. Agencja Ochrony Środowiska Stanów Zjednoczonych pisze, że recykling chemiczny i termiczny nie jest jeszcze powszechnie stosowany. Wyższe cele zbiórki i przepisy o zawartości materiału z recyklingu same nie zmniejszają liczby nowych butelek na rynku. Fundacja Ellen MacArthur traktuje recykling jako jedną część systemu obiegu zamkniętego, który musi też eliminować zbędne opakowania i rozwijać ponowne użycie.',
+    ],
+    sources: [
+      {
+        label:
+          'Komisja Europejska: tworzywa sztuczne jednorazowego użytku (European Commission: Single-use plastics)',
+        url: src('pet-bottle-recycling', 0),
+      },
+      {
+        label: 'Komisja Europejska: odpady opakowaniowe (European Commission: Packaging waste)',
+        url: src('pet-bottle-recycling', 1),
+      },
+      {
+        label:
+          'Eurostat: w 2022 roku poddano recyklingowi 41 procent odpadów opakowań z tworzyw sztucznych (Eurostat: 41% of plastic packaging waste recycled in 2022)',
+        url: src('pet-bottle-recycling', 2),
+      },
+      {
+        label:
+          'Komisja Europejska: recykling tworzyw do kontaktu z żywnością (European Commission: Plastic recycling for food contact)',
+        url: src('pet-bottle-recycling', 3),
+      },
+      {
+        label:
+          'Agencja Ochrony Środowiska Stanów Zjednoczonych: tworzywa sztuczne, dane według materiału (United States Environmental Protection Agency (EPA): Plastics, material-specific data)',
+        url: src('pet-bottle-recycling', 4),
+      },
+      {
+        label:
+          'Agencja Ochrony Środowiska Stanów Zjednoczonych: zaawansowany recykling tworzyw sztucznych (United States Environmental Protection Agency (EPA): Advanced recycling of plastics)',
+        url: src('pet-bottle-recycling', 5),
+      },
+      {
+        label:
+          'Fundacja Ellen MacArthur: projektowanie bez zanieczyszczenia tworzywami dzięki gospodarce o obiegu zamkniętym (Ellen MacArthur Foundation: Designing out plastic pollution with the circular economy)',
+        url: src('pet-bottle-recycling', 6),
       },
     ],
   },

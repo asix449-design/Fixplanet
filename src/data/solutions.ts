@@ -206,8 +206,8 @@ export const solutionMeta: SolutionMeta[] = [
     tag: 'waste',
     sources: [
       cite(
-        'United States Environmental Protection Agency, farm digester programme',
-        'https://www.epa.gov/agstar',
+        'United States Environmental Protection Agency, anaerobic digestion',
+        'https://www.epa.gov/anaerobic-digestion',
       ),
     ],
   },
@@ -216,8 +216,8 @@ export const solutionMeta: SolutionMeta[] = [
     tag: 'waste',
     sources: [
       cite(
-        'Ellen MacArthur Foundation, plastics',
-        'https://ellenmacarthurfoundation.org/topics/plastics/overview',
+        'European Commission, single-use plastics',
+        'https://environment.ec.europa.eu/topics/plastics/single-use-plastics_en',
       ),
     ],
   },

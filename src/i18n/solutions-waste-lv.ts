@@ -13,6 +13,10 @@ const tsukuba =
 const munich =
   'https://commons.wikimedia.org/wiki/File:Lithium-Ion_Battery_for_BMW_i3_-_Battery_Pack.JPG';
 const produce = 'https://commons.wikimedia.org/wiki/File:Treasure_trove_of_wasted_food.JPG';
+const shafdan =
+  'https://commons.wikimedia.org/wiki/File:%D7%9E%D7%A2%D7%9B%D7%9C%D7%99%D7%9D_%D7%90%D7%A0%D7%90%D7%99%D7%A8%D7%95%D7%91%D7%99%D7%99%D7%9D_%D7%91%D7%9E%D7%9B%D7%95%D7%9F_%D7%94%D7%A9%D7%A4%D7%93%22%D7%9F.jpg';
+const frauenfeld =
+  'https://commons.wikimedia.org/wiki/File:PET-Flaschen-Recycling_in_Frauenfeld_(2021).jpg';
 const ccBy = 'https://creativecommons.org/licenses/by/4.0/';
 const ccBySa4 = 'https://creativecommons.org/licenses/by-sa/4.0/';
 const ccBySa3 = 'https://creativecommons.org/licenses/by-sa/3.0/';
@@ -62,6 +66,24 @@ export const grid: Record<WasteEncyclopediaSlug, SolutionCopy> = {
     fix: 'Pārtikas atkritumu samazināšana atstāj ēdienu cilvēku pārtikas ķēdē un saudzē lauksaimniecības resursus, kas jau iztērēti tā ražošanai. 2022. gadā pasaule izmeta 1,05 miljardus tonnu pārtikas, tas ir 19 procentus no patērētājiem pieejamās pārtikas.',
     imageAlt: 'Svaigi dārzeņi un augļi, kas izmesti no hipermārketa pēc vienas vai divām dienām plauktos.',
     sourceLabel: 'Apvienoto Nāciju Organizācijas Vides programma, Pārtikas atkritumu indekss 2024',
+  },
+  'anaerobic-digesters': {
+    problemTitle: 'Pārtikas atkritumi pūst poligonos un izdala metānu',
+    fixTitle: 'Anaerobās digestācijas iekārtas',
+    problem: 'Pārtikas atkritumi pūst poligonos un izdala metānu',
+    fix: 'Anaerobās digestācijas iekārtas noārda pārtikas atkritumus un citu organisko vielu bez skābekļa, dodot biogāzi un barības vielām bagātu digestātu. Amerikas Savienoto Valstu Vides aizsardzības aģentūra lēš, ka šādi jau apsaimnieko 43 procentus no 40 miljoniem tonnu izmestās pārtikas no ražotājiem un pārstrādātājiem.',
+    imageAlt:
+      'Skats no gaisa uz apaļām anaerobo digestoru tvertnēm un tehnoloģiskajām ēkām Šafdanas notekūdeņu attīrīšanas stacijā',
+    sourceLabel: 'Amerikas Savienoto Valstu Vides aizsardzības aģentūra, anaerobā digestācija',
+  },
+  'pet-bottle-recycling': {
+    problemTitle: 'Caurspīdīgās dzērienu pudeles izmanto vienreiz un pazaudē',
+    fixTitle: 'Pārstrāde no pudeles pudelē',
+    problem: 'Caurspīdīgās dzērienu pudeles izmanto vienreiz un pazaudē',
+    fix: 'Mehāniskā pārstrāde šķiro, mazgā un pārkausē izlietotās polietilēntereftalāta pudeles, lai plastmasa atkal kļūtu par pudelēm. Eiropas Savienībā dzērienu pudelēm no šīs plastmasas no 2025. gada jāsatur vismaz 25 procenti pārstrādātas plastmasas, bet visām plastmasas dzērienu pudelēm no 2030. gada vismaz 30 procenti.',
+    imageAlt:
+      'Saspiestu plastmasas pudeļu ķīpu kaudzes pārstrādes rūpnīcas pagalmā Frāuenfeldē, Šveicē',
+    sourceLabel: 'Eiropas Komisija, vienreizlietojamā plastmasa',
   },
 };
 
@@ -262,6 +284,109 @@ export const detail: Record<WasteEncyclopediaSlug, WasteDetailCopy> = {
         label:
           'Amerikas Savienoto Valstu Vides aizsardzības aģentūra: Amerikas Savienoto Valstu 2030. gada mērķis pārtikas zudumu un atkritumu samazināšanai (United States Environmental Protection Agency (EPA): United States 2030 Food Loss and Waste Reduction Goal)',
         url: src('food-waste-reduction', 4),
+      },
+    ],
+  },
+  'anaerobic-digesters': {
+    title: grid['anaerobic-digesters'].fixTitle,
+    hook: grid['anaerobic-digesters'].fix,
+    imageAlt: grid['anaerobic-digesters'].imageAlt,
+    caption:
+      'Anaerobās digestācijas iekārtas Šafdanas notekūdeņu attīrīšanas stacijā Izraēlā, 2017. gada jūnijā. Šajā lapā nav šīs stacijas darbības rādītāju: skaitļi nāk no Amerikas Savienoto Valstu aptaujām par digestoriem, kas pieņem pārtikas atkritumus.',
+    credit: `Foto: Shosh27, caur Vikikrātuvi, samazināts, licence Creative Commons Atsauce 4.0 (${ccBy}). Faila lapa: ${shafdan}`,
+    what: [
+      'Anaerobā digestācija ir process, kurā mikroorganismi bez skābekļa noārda organiskus materiālus, piemēram, pārtikas atkritumus, taukus, kūtsmēslus un notekūdeņu nogulsnes. Uzbūvētā tvertne vai nosegtā lagūna, kur tas notiek, saucas digestors. Process dod divus produktus: biogāzi, kas galvenokārt sastāv no metāna un oglekļa dioksīda, un digestātu, mitru atlikumu, ko parasti sadala cietajā un šķidrajā daļā. Kopdigestācija nozīmē vairāku izejvielu apstrādi vienā digestorā, piemēram, pārtikas atkritumus kopā ar kūtsmēsliem vai notekūdeņu nogulsnēm. Amerikas Savienoto Valstu Vides aizsardzības aģentūra raksta, ka pamatprocess ir tas pats, ja stacija galvenokārt pieņem pārtikas atkritumus, saimniecību kūtsmēslus vai notekūdeņu nogulsnes.',
+    ],
+    why: [
+      'Amerikas Savienoto Valstu Vides aizsardzības aģentūra savā izmestās pārtikas skalā anaerobo digestāciju ar digestāta lietderīgu izmantošanu liek augstāk par kompostēšanu un krietni augstāk par apglabāšanu, sadedzināšanu un ēdiena novadīšanu kanalizācijā. Amerikas Savienotajās Valstīs aģentūra lēš, ka no 40 miljoniem tonnu izmestās pārtikas no ražotājiem un pārstrādātājiem 43 procentus apsaimnieko ar anaerobo digestāciju. No 66 miljoniem tonnu, kas rodas mazumtirdzniecībā, ēdināšanā un mājsaimniecībās, šādi nonāk tikai aptuveni 1 procents, kamēr 75 procentus apglabā vai sadedzina un 24 procenti iet citos ceļos. Aģentūra arī lēš, ka pārtika veido 24 procentus materiāla pašvaldību poligonos un atbild par 58 procentiem poligonu metāna emisiju atmosfērā, jo tā ātri sadalās un liela daļa šī metāna aizplūst, pirms to pagūst savākt gāzes akas.',
+      '2024. gadā aģentūra saskaitīja 313 digestorus Amerikas Savienotajās Valstīs, kas pieņem pārtikas atkritumus: 96 atsevišķas stacijas, 89 saimniecību kopdigestācijas iekārtas un 128 sistēmas pie notekūdeņu attīrīšanas stacijām. Šis skaits pieauga no 154 2017. gadā. Pēdējā aptaujā 65 strādājošas stacijas 29 štatos ziņoja, ka 2022. gadā pārstrādāja 16 021 588 tonnas pārtikas atkritumu un 2023. gadā 7 681 322 tonnas. Bez dzērienu ražošanas atkritumiem kopsummas bija 1 357 046 tonnas un 1 428 154 tonnas. Stacijas, kas atbildēja, saražoja biogāzi, kas atbilst 49 megavatiem 2022. gadā un 51 megavatam 2023. gadā, un pēc aģentūras pārrēķina ar to pietiek, lai gadu apgādātu 30 087 un 31 336 mājas.',
+    ],
+    read: [
+      'Aptaujas kopsummas samazina valsts plūsmu, jo atbildēja tikai 21 procents strādājošo staciju. Gandrīz puse atsevišķo staciju, kas atbildēja, atrodas pie alus darītavām un pieņem alus darītavu atkritumus, kas ir smagi, jo galvenokārt sastāv no ūdens, tāpēc alus darītavu tonnāžas kritums lielā mērā izskaidro kritumu no 2022. gada uz 2023. gadu. Lielākā daļa staciju pārtikas atkritumus kopdigestē ar citu organisko vielu: notekūdeņu stacijas galvenokārt pieņem notekūdeņu nogulsnes, bet saimniecību iekārtas galvenokārt kūtsmēslus. No 44 respondentiem 55 procenti teica, ka viņiem ir brīva jauda izejvielai no ārpuses. No 60 respondentiem 80 procenti iekasēja pieņemšanas maksu; 2023. gadā mediānā maksa starp stacijām, kas sniedza skaitļus, bija 22,23 Amerikas Savienoto Valstu dolāri par tonnu, bet vidējā 32,27 dolāri. No 55 stacijām 84 procenti attīrīja biogāzi, visbiežāk atdalot sērūdeņradi, sēru un mitrumu. No 62 stacijām 84 procenti sadedzināja lāpā daļu vai visu gāzi. Lielākā daļa sistēmu aptaujā, 52 no 60, bija mitras un mezofīlas.',
+    ],
+    limits: [
+      'Atkritumu novēršana, pārtikas nodošana tiem, kam tā vajadzīga, un tās pārstrāde jaunos produktos joprojām stāv augstāk par digestāciju, jo atstāj ēdienu kā ēdienu. Digestācija palīdz tikai tad, ja atlikušo digestātu izmanto, piemēram, kā mēslojumu vai augsnes piedevu; ja to apglabā, barības vielas zūd. Atbilžu īpatsvars aptaujās ir krities, un aģentūra raksta, ka dažādu gadu kopsummas nevajadzētu lasīt kā tendenci. Saimniecību digestori, kas galvenokārt dod elektrību vai gāzi cauruļvadiem, pieder lapai par saimniecību biogāzi. Iepakojums, smiltis un nepareizs izejvielu maisījums joprojām ierobežo, cik daudz pārtikas atkritumu stacija var pieņemt.',
+    ],
+    sources: [
+      {
+        label:
+          'Amerikas Savienoto Valstu Vides aizsardzības aģentūra: anaerobā digestācija (United States Environmental Protection Agency (EPA): Anaerobic Digestion (AD))',
+        url: src('anaerobic-digesters', 0),
+      },
+      {
+        label:
+          'Amerikas Savienoto Valstu Vides aizsardzības aģentūra: pamatinformācija par anaerobo digestāciju (United States Environmental Protection Agency (EPA): Basic Information about Anaerobic Digestion)',
+        url: src('anaerobic-digesters', 1),
+      },
+      {
+        label:
+          'Amerikas Savienoto Valstu Vides aizsardzības aģentūra: anaerobās digestācijas datu vākšanas projekts (United States Environmental Protection Agency (EPA): Anaerobic Digestion Data Collection Project)',
+        url: src('anaerobic-digesters', 2),
+      },
+      {
+        label:
+          'Amerikas Savienoto Valstu Vides aizsardzības aģentūra: anaerobās digestācijas iekārtas, kas pārstrādā pārtikas atkritumus Amerikas Savienotajās Valstīs 2022. un 2023. gadā (United States Environmental Protection Agency (EPA): Anaerobic Digestion Facilities Processing Food Waste in the U.S. (2022 and 2023))',
+        url: src('anaerobic-digesters', 3),
+      },
+      {
+        label:
+          'Amerikas Savienoto Valstu Vides aizsardzības aģentūra: izmestās pārtikas skala (United States Environmental Protection Agency (EPA): Wasted Food Scale)',
+        url: src('anaerobic-digesters', 4),
+      },
+    ],
+  },
+  'pet-bottle-recycling': {
+    title: grid['pet-bottle-recycling'].fixTitle,
+    hook: grid['pet-bottle-recycling'].fix,
+    imageAlt: grid['pet-bottle-recycling'].imageAlt,
+    caption:
+      'Saspiestu polietilēntereftalāta dzērienu pudeļu ķīpas pārstrādes uzņēmumā Frāuenfeldē, Šveicē, 2021. gadā.',
+    credit: `Foto: JoachimKohler-HB, caur Vikikrātuvi, licence Creative Commons Atsauce, tādi paši noteikumi 4.0 (${ccBySa4}). Faila lapa: ${frauenfeld}`,
+    what: [
+      'Pārstrāde no pudeles pudelē ņem izlietotas polietilēntereftalāta pudeles, caurspīdīgu plastmasu ar sveķu kodu 1, un atkal taisa no tām pudeles, kas der pārtikai. Mehāniskā pārstrāde, joprojām galvenā metode, atdala pudeles, mazgā tās, samaļ pārslās un pārkausē pārslas granulās. Amerikas Savienoto Valstu Vides aizsardzības aģentūra raksta, ka tuvās infrasarkanās gaismas šķirotāji var atdalīt šo plastmasu no citām plastmasām, bet etiķete pa visu virsmu var tos maldināt, un melnu plastmasu tie šķirot nespēj. Eiropas Savienībā pārstrādātai plastmasai, kas paredzēta saskarei ar pārtiku, jātop atļautā procesā. Polietilēntereftalāta mehāniskā pārstrāde ir viena no divām pārstrādes tehnoloģijām, kas jau atzītas par piemērotām, un katram procesam plastmasa jāattīra līdz drošības līmenim, kas noteikts kopā ar Eiropas Pārtikas nekaitīguma iestādi.',
+    ],
+    why: [
+      'Eiropas Komisija raksta, ka vienreizlietojamie plastmasas izstrādājumi veido pusi no jūras atkritumiem Eiropas pludmalēs. No 2025. gada dalībvalstīm atsevišķi jāsavāc 77 procenti plastmasas pudeļu, bet līdz 2029. gadam 90 procenti; dzērienu pudelēm, kas galvenokārt izgatavotas no polietilēntereftalāta, jāsatur vismaz 25 procenti pārstrādātas plastmasas, bet no 2030. gada visām plastmasas dzērienu pudelēm vismaz 30 procenti. Eurostat ziņo, ka 2022. gadā Eiropas Savienība pārstrādāja 41 procentu plastmasas iepakojuma atkritumu, kamēr 2012. gadā šī daļa bija 38 procenti. Tajā gadā uz vienu iedzīvotāju radās 36,1 kilograms plastmasas iepakojuma atkritumu, no kuriem pārstrādāja 14,7 kilogramus. Komisijas iepakojuma lapā vēlāk ierakstīts, ka 2024. gadā pārstrādāja 42,4 procentus plastmasas iepakojuma atkritumu. Amerikas Savienotajās Valstīs Vides aizsardzības aģentūra ziņo, ka 2018. gadā pārstrādāja 29,1 procentu polietilēntereftalāta pudeļu un burku, kamēr no visas plastmasas pašvaldību atkritumos pārstrādāja tikai 8,7 procentus.',
+    ],
+    read: [
+      'Pārstrādes rādītājs nav tas pats, kas pārstrādātā materiāla saturs jaunā pudelē. Savākšana un šķirošana izšķir, cik daudz tīras plastmasas nonāk pie pārstrādātāja. Depozīta sistēmas, kurām ir sava lapa, ir viens veids, kā celt savākšanas kvalitāti. Pārstrādāts polietilēntereftalāts iet arī šķiedrā, lentē un paplātēs, tāpēc ne katra pārstrādātā pudele kļūst par jaunu pudeli. Noteikumi par saskari ar pārtiku koncentrējas uz pārstrādes rūpnīcu: kontrolieri pārbauda, vai izejviela, iekārtas un darba apstākļi atbilst atļautajam procesam, jo iepriekš nevar zināt visus iespējamos piesārņotājus savāktajā plastmasā.',
+    ],
+    limits: [
+      'Mehāniskā pārstrāde nepieņems jebkuru pudeli. Jauktas krāsas, etiķetes, vāciņi no citām plastmasām un ēdiena atlikumi samazina iznākumu. Plastmasa arī nolietojas no karstuma, gaismas un lietošanas, tāpēc to var pārstrādāt tikai ierobežotu reižu skaitu, pirms sveķi sadalās. Amerikas Savienoto Valstu Vides aizsardzības aģentūra raksta, ka ķīmiskā un termiskā pārstrāde vēl nav plaši izplatīta. Augstāki savākšanas mērķi un noteikumi par pārstrādātā materiāla saturu paši par sevi nesamazina jauno pudeļu skaitu tirgū. Ellen MacArthur fonds uzskata pārstrādi par vienu daļu no aprites sistēmas, kurai arī jāizslēdz nevajadzīgs iepakojums un jāpaplašina atkārtota izmantošana.',
+    ],
+    sources: [
+      {
+        label: 'Eiropas Komisija: vienreizlietojamā plastmasa (European Commission: Single-use plastics)',
+        url: src('pet-bottle-recycling', 0),
+      },
+      {
+        label: 'Eiropas Komisija: iepakojuma atkritumi (European Commission: Packaging waste)',
+        url: src('pet-bottle-recycling', 1),
+      },
+      {
+        label:
+          'Eurostat: 2022. gadā pārstrādāti 41 procents plastmasas iepakojuma atkritumu (Eurostat: 41% of plastic packaging waste recycled in 2022)',
+        url: src('pet-bottle-recycling', 2),
+      },
+      {
+        label:
+          'Eiropas Komisija: plastmasas pārstrāde saskarei ar pārtiku (European Commission: Plastic recycling for food contact)',
+        url: src('pet-bottle-recycling', 3),
+      },
+      {
+        label:
+          'Amerikas Savienoto Valstu Vides aizsardzības aģentūra: plastmasas, dati par materiāliem (United States Environmental Protection Agency (EPA): Plastics, material-specific data)',
+        url: src('pet-bottle-recycling', 4),
+      },
+      {
+        label:
+          'Amerikas Savienoto Valstu Vides aizsardzības aģentūra: padziļināta plastmasu pārstrāde (United States Environmental Protection Agency (EPA): Advanced recycling of plastics)',
+        url: src('pet-bottle-recycling', 5),
+      },
+      {
+        label:
+          'Ellen MacArthur fonds: plastmasas piesārņojuma novēršana ar aprites ekonomiku (Ellen MacArthur Foundation: Designing out plastic pollution with the circular economy)',
+        url: src('pet-bottle-recycling', 6),
       },
     ],
   },

@@ -94,7 +94,7 @@ export const pl: Record<string, MapCopy> = {
     title: 'Skład religijny według krajów',
     hook: 'Szacunki Pew, jak ludzie określają swoją religię: przynależność, nie pobożność i nie mapa „cywilizacji”.',
     description:
-      'Ośrodek Badawczy Pew publikuje szacunki składu religijnego krajów (chrześcijanie, muzułmanie, hinduiści, buddyści, żydzi, religie ludowe, osoby bez afiliacji i inni), w tym opracowanie 2010-2050. To szacunki identyfikacji z ankiet i spisów.',
+      'Ośrodek Badawczy Pew publikuje szacunki składu religijnego krajów (chrześcijanie, muzułmanie, hinduiści, buddyści, żydzi, religie ludowe, osoby bez afiliacji i inni), w tym opracowanie od 2010 do 2050 roku. To szacunki identyfikacji z ankiet i spisów.',
     howToRead:
       'Etykieta większości w kraju to szacunek statystyczny. Mniejszości i tak tam mieszkają. „Bez afiliacji” to nie jedna kultura. Granice państw słabo trzymają wiarę. Korzystaj z tabel Pew, nie z hasła.',
     caveats:
@@ -107,7 +107,7 @@ export const pl: Record<string, MapCopy> = {
   'homicide-rates': {
     title: 'Wskaźniki umyślnych zabójstw',
     cardMeta:
-      'Biuro Narodów Zjednoczonych ds. Narkotyków i Przestępczości oraz Our World in Data, 2019-2023.',
+      'Biuro Narodów Zjednoczonych ds. Narkotyków i Przestępczości oraz Our World in Data, od 2019 do 2023 roku.',
     gridSource: {
       label: 'Biuro Narodów Zjednoczonych ds. Narkotyków i Przestępczości, badanie umyślnych zabójstw',
       url: 'https://www.unodc.org/unodc/en/data-and-analysis/global-study-on-homicide.html',
@@ -290,7 +290,7 @@ export const pl: Record<string, MapCopy> = {
   },
   'oil-gas-reserves': {
     title: 'Ropa i gaz na świecie',
-    cardMeta: 'Amerykańska Agencja Informacji Energetycznej, ropa i gaz ziemny, 2023-2024',
+    cardMeta: 'Amerykańska Agencja Informacji Energetycznej, ropa i gaz ziemny, od 2023 do 2024 roku',
     hook: 'Złoża, rezerwy i handel ropą oraz gazem ziemnym według Amerykańskiej Agencji Informacji Energetycznej.',
     description:
       'Amerykańska Agencja Informacji Energetycznej publikuje międzynarodowe statystyki, analizy krajów oraz mapy ropy i gazu. Oceny Służby Geologicznej Stanów Zjednoczonych opisują nieodkryte zasoby, które da się wydobyć technicznie. Szeregi obejmują złoża, rezerwy i przepływy handlowe.',
@@ -693,7 +693,7 @@ export const pl: Record<string, MapCopy> = {
     title: 'Wskaźnik integralności krajobrazów leśnych (FLII)',
     hook: 'Ciągła ocena integralności lasów Grantham i in. (~2019): antropogeniczna modyfikacja i łączność, nie sam Hansen i nie pokrycie WDPA.',
     description:
-      'Wskaźnik integralności krajobrazów leśnych (FLII) składa zasięg lasu, zmapowane presje człowieka, wnioskowane presje towarzyszące i utratę łączności w ciągłą ocenę 0-10 dla lasów świata (Grantham i in., Nature Communications 2020). Około 40% pozostałych lasów wpadło w ilustracyjne pasmo wysokiej integralności; tylko część tego pasma leży w obszarach chronionych.',
+      'Wskaźnik integralności krajobrazów leśnych (FLII) składa zasięg lasu, zmapowane presje człowieka, wnioskowane presje towarzyszące i utratę łączności w ciągłą ocenę od 0 do 10 dla lasów świata (Grantham i in., Nature Communications 2020). Około 40% pozostałych lasów wpadło w ilustracyjne pasmo wysokiej integralności; tylko część tego pasma leży w obszarach chronionych.',
     howToRead:
       'Wysoki wynik to niższa modelowana antropogeniczna modyfikacja w skali krajobrazu, nie „nietknięte na zawsze” i nie gęstość węgla. Niski wynik może nadal być pod koroną. FLII to nie IFL i nie data utraty koron. Cięcia niska / średnia / wysoka są ilustracją; produktem jest wynik ciągły.',
     caveats:

@@ -6,6 +6,8 @@ export const wasteEncyclopediaSlugs = [
   'e-waste-recycling',
   'lithium-ion-battery-recycling',
   'food-waste-reduction',
+  'anaerobic-digesters',
+  'pet-bottle-recycling',
 ] as const;
 
 export type WasteEncyclopediaSlug = (typeof wasteEncyclopediaSlugs)[number];
@@ -107,6 +109,28 @@ export const wasteEncyclopediaMeta: { slug: WasteEncyclopediaSlug; image: WasteI
       'CC0 1.0',
       cc0,
       'https://commons.wikimedia.org/wiki/File:Treasure_trove_of_wasted_food.JPG',
+    ),
+  },
+  {
+    slug: 'anaerobic-digesters',
+    image: img(
+      'anaerobic-digesters.jpg',
+      1280,
+      681,
+      'CC BY 4.0',
+      by,
+      'https://commons.wikimedia.org/wiki/File:%D7%9E%D7%A2%D7%9B%D7%9C%D7%99%D7%9D_%D7%90%D7%A0%D7%90%D7%99%D7%A8%D7%95%D7%91%D7%99%D7%99%D7%9D_%D7%91%D7%9E%D7%9B%D7%95%D7%9F_%D7%94%D7%A9%D7%A4%D7%93%22%D7%9F.jpg',
+    ),
+  },
+  {
+    slug: 'pet-bottle-recycling',
+    image: img(
+      'pet-bottle-recycling.jpg',
+      1280,
+      960,
+      'CC BY-SA 4.0',
+      bySa4,
+      'https://commons.wikimedia.org/wiki/File:PET-Flaschen-Recycling_in_Frauenfeld_(2021).jpg',
     ),
   },
 ];

@@ -69,7 +69,7 @@ export const lv: Record<string, InnovationCopy> = {
     imageAlt: 'Veselīgs zarains koraļļu dārzs dzidrā ūdenī: dzīvais mērķis atjaunošanas aparatūrai',
     what: 'Atjaunošanas komplekti mēģina likt koraļļus atpakaļ uz bojātiem rifiem: sauszemes fermas (Coral Vita), kāpuru sēšana un nosēšanās flīzes (SECORE) un modulāri rāmji, piemēram, Mars atbalstītā rifu atjaunošana («reef stars»). Fragmenti aug ātrāk nekā savvaļas rekrūts; kāpuri var pārsēt plašāku laukumu, ja ūdens vēl ir dzīvojams.',
     problem:
-      'Sasilšana un paskābināšanās ir balējušas rifus masveida notikumos (tostarp 2023.-2024. gadā globāli). Vietējie bojājumi: spridzināšanas zveja, nogulsnes, tūrisms: pievienojas karstumam. Miris rifs zaudē zvejniecību, krasta aizsardzību un lielu daļu jūras sugu, kam vajag struktūru.',
+      'Sasilšana un paskābināšanās ir balējušas rifus masveida notikumos (tostarp no 2023. līdz 2024. gadam globāli). Vietējie bojājumi: spridzināšanas zveja, nogulsnes, tūrisms: pievienojas karstumam. Miris rifs zaudē zvejniecību, krasta aizsardzību un lielu daļu jūras sugu, kam vajag struktūru.',
     how: 'Ūdenslīdēji vai laivas izstāda fragmentus vai nosēdušos kāpurus uz stabila substrāta. Daži projekti atlasa karstumizturīgas kolonijas. Veiksmi mēra izdzīvošanā un gadu augšanā, ne preses fotogrāfijās. Metode ir īsta; mērogs ir vietējs.',
     players:
       'SECORE International; Mars Sustainable Solutions (MARRS) Indonēzijā un citur; Coral Vita (sauszemes audzēšana, Bahamas); valdību un NVO audzētavas Karību jūrā, Klusajā okeānā un Koraļļu trīsstūrī. NOAA un ICRI publicē metodes un robežas.',

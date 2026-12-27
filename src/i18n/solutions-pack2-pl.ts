@@ -21,7 +21,7 @@ export const pack2Pl: Record<string, SolutionCopy> = {
     problemTitle: 'Ulice, które magazynują dzienne ciepło',
     fixTitle: 'Chłodne nawierzchnie',
     problem:
-      'Ciemny asfalt chłonie słońce, a potem grzeje powietrze i wodę opadową. EPA przytacza pilotaż w Arizonie, w którym zwykła nawierzchnia osiągała 152°F w południe, a chłodniejsze powierzchnie były o 10-16°F niższe.',
+      'Ciemny asfalt chłonie słońce, a potem grzeje powietrze i wodę opadową. EPA przytacza pilotaż w Arizonie, w którym zwykła nawierzchnia osiągała 152°F w południe, a chłodniejsze powierzchnie były niższe o wartość od 10 do 16°F.',
     fix: 'EPA nazywa „chłodną nawierzchnią” materiały, które odbijają więcej słońca, zatrzymują wodę do parowania albo są inaczej zmienione, by zostać chłodniejsze niż zwykły asfalt. Liczą się beton i asfalt, powłoki i ażurowe płyty z trawą. Nie ma oficjalnego amerykańskiego oznaczenia; zestaw jest mniej dojrzały niż chłodne dachy. Jaśniejsza ulica nie zastępuje cienia drzew i różni się od nawierzchni przepuszczalnej kładzionej głównie dla drenażu.',
     imageAlt: 'Robotnicy drogowi kotwią pręty w świeżo ułożonej jasnej płycie betonowej',
   },
@@ -85,7 +85,7 @@ export const pack2Pl: Record<string, SolutionCopy> = {
     problemTitle: 'Łąki, które znikają po zakwitach glonów',
     fixTitle: 'Odtwarzanie łąk trawy morskiej',
     problem:
-      'Trawa morska trzyma osad, chroni narybek i karmi manaty. NOAA pisze, że zakwity glonów zniszczyły niemal 75% trawy w lagunie Indian River na Florydzie w latach 2011-2020.',
+      'Trawa morska trzyma osad, chroni narybek i karmi manaty. NOAA pisze, że zakwity glonów zniszczyły niemal 75% trawy w lagunie Indian River na Florydzie w latach od 2011 do 2020.',
     fix: 'NOAA finansuje nasadzenia w tej lagunie z hrabstwem Indian River: około 13 akrów w Big Slough i 10 akrów w Preacher’s Hole w 2025 r., z klatkami chroniącymi sadzonki przed łodziami i płaszczkami do roku. Personel celuje w 80% przeżywalności i widzi naturalną odbudowę na części nieobsadzonych miejsc. Sadzenie jest wolne, zależy od głębokości i ginie w brudnej wodzie. To nie zezwolenie na dalszy zrzut składników odżywczych.',
     imageAlt: 'Pracownicy na płyciznie florydzkiej laguny sadzą kępki trawy morskiej w projekcie NASA Kennedy',
   },
@@ -93,7 +93,7 @@ export const pack2Pl: Record<string, SolutionCopy> = {
     problemTitle: 'Rafy giną szybciej, niż rosną',
     fixTitle: 'Odtwarzanie koralowców',
     problem:
-      'NOAA pisze, że świat stracił już 30-50% raf koralowych przez ciepło, zakwaszenie, zanieczyszczenia, gatunki inwazyjne i uszkodzenia fizyczne. Lokalny ogród nie przepisze chemii oceanu.',
+      'NOAA pisze, że świat stracił już od 30 do 50% raf koralowych przez ciepło, zakwaszenie, zanieczyszczenia, gatunki inwazyjne i uszkodzenia fizyczne. Lokalny ogród nie przepisze chemii oceanu.',
     fix: 'Szkółki hodują fragmenty i wsadzają je cementem, opaskami i gwoździami. NOAA podaje ponad 20 szkółek na Karaibach, które dostarczają ponad 40 000 koralowców rocznie. Mission: Iconic Reefs ma podnieść pokrycie koralem na siedmiu stanowiskach Floryda Keys z 2% do średnio 25%. Ekipy awaryjne przytwierdzają odłamki po sztormach. Odtwarzanie to lokalna przerwa. Nie zastępuje cięcia emisji, spływu i niszczycielskich połowów.',
     imageAlt: 'Fragmenty koralowca rogatego na podwodnym „drzewie” szkółki NOAA',
   },
