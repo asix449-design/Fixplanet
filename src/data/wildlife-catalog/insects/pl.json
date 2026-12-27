@@ -683,6 +683,84 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "green-hawker": {
+      "commonName": "Żagnica zielona",
+      "nameSource": "https://www.gbif.org/species/1425187",
+      "hook": "Duża ważka o szmaragdowych bokach tułowia, której larwy rozwijają się niemal wyłącznie wśród pływających rozet osoki aloesowatej.",
+      "imageAlt": "Samica żagnicy zielonej o jasnozielonym tułowiu i przezroczystych skrzydłach składająca jaja w ząbkowane zielone liście osoki aloesowatej nad ciemną wodą",
+      "what": "Żagnica zielona to duża ważka o całkowitej długości ciała od 65 do 75 mm, długości odwłoka od 43 do 54 mm oraz długości tylnego skrzydła od 38 do 45 mm. Obie płcie mają jasnozielone boki tułowia, u dojrzałych samców pojawiają się jasnoniebieskie plamy na odwłoku, natomiast samice pozostają głównie zielone. Międzynarodowa Unia Ochrony Przyrody klasyfikuje gatunek w Europie jako bliski zagrożenia.",
+      "range": "Gatunek występuje w północnej, środkowej i wschodniej Europie, w tym na Łotwie, a dalej na wschód sięga zachodniej Syberii. Zasiedla wolno płynące rowy, starorzecza, stawy i podmokłe zbiorniki ze zwartymi pływającymi płatami osoki aloesowatej.",
+      "story": "W przeciwieństwie do większości ważek żagnica zielona jest ściśle związana z jedną rośliną wodną, osoką aloesowatą. Samice wciskają jaja w jej kolczaste liście, a wodne larwy chronią się między rozetami przed drapieżnymi rybami, wynurzając się z rośliną latem i opadając na dno jesienią.",
+      "when": "Gatunek oceniono 7 września 2022 roku i opublikowano w 2024 roku w europejskiej Czerwonej Liście Międzynarodowej Unii Ochrony Przyrody jako bliski zagrożenia z malejącym trendem liczebności. Ważka podlega ścisłej ochronie w załączniku 4 dyrektywy siedliskowej Unii Europejskiej i znajduje się na liście gatunków szczególnie chronionych na Łotwie.",
+      "humanRole": "Zanieczyszczenie wód, nadmiar związków odżywczych, mechaniczne pogłębianie rowów oraz zanik płatów osoki aloesowatej niszczą miejsca rozrodu w całej Europie. Ochrona czystych wód stojących i ograniczenie całkowitego czyszczenia kanałów sprzyjają utrzymaniu lokalnych populacji.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Aeshna viridis, Czerwona Lista Gatunków Zagrożonych (ocena europejska, 2024)",
+          "url": "https://www.iucnredlist.org/species/563/208812845"
+        },
+        {
+          "label": "Duński atlas ważek Odonata.dk: Aeshna viridis",
+          "url": "https://www.odonata.dk/portfolio-item/aeshna-viridis/"
+        },
+        {
+          "label": "Federalny Urząd Ochrony Przyrody Niemiec: profil gatunku Aeshna viridis",
+          "url": "https://www.bfn.de/artenportraits/aeshna-viridis"
+        },
+        {
+          "label": "Rozporządzenie Rady Ministrów Łotwy nr 396: lista gatunków szczególnie chronionych",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Globalny System Informacji o Różnorodności Biologicznej: Aeshna viridis",
+          "url": "https://www.gbif.org/species/1425187"
+        }
+      ],
+      "image": {
+        "caption": "Samica żagnicy zielonej składająca jaja w liście osoki aloesowatej w Kirchwerder w Niemczech.",
+        "credit": "Zdjęcie: Aiwok, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa 3.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "marsh-fritillary": {
+      "commonName": "Przeplatka aurinia",
+      "nameSource": "https://www.iop.krakow.pl/pckz/opis6bd7.html?id=96&je=pl",
+      "hook": "Łąkowy motyl o mozaikowym wzorze skrzydeł, którego gąsienice budują wspólne oprzędy z przędzy na czarcikęsie łąkowym.",
+      "imageAlt": "Samiec przeplatki aurinii z rozłożonymi skrzydłami o pomarańczowo-kremowo-brązowym szachownicowym wzorze siedzący na fioletowym kwiecie",
+      "what": "Przeplatka aurinia to średniej wielkości motyl dzienny o rozpiętości skrzydeł od 30 do 50 mm, u samców od 30 do 42 mm, a u samic od 40 do 50 mm. Górna strona skrzydeł tworzy ciepłą mozaikę pomarańczowych, żółtych i ciemnobrązowych pól, a przy brzegu tylnych skrzydeł biegnie rząd pomarańczowych plam z czarnymi kropkami. Międzynarodowa Unia Ochrony Przyrody klasyfikuje ten gatunek w Europie jako najmniejszej troski.",
+      "range": "Motyl występuje w całej Europie, w tym na Łotwie, a także w północnej Afryce i strefie umiarkowanej Azji. Zamieszkuje wilgotne, nienawożone łąki, skraje torfowisk niskich, polany leśne oraz murawy wapienne z obfitością roślin żywicielskich.",
+      "story": "Dorosłe motyle latają w jednym pokoleniu późną wiosną i wczesnym latem. Samice składają liczne jaja na spodniej stronie liści czarcikęsu łąkowego, a wyklute gąsienice przędą wspólne gniazdo, w którym razem żerują, wygrzewają się na słońcu i zimują.",
+      "when": "Gatunek oceniono 18 kwietnia 2023 roku i opublikowano w 2025 roku w europejskiej Czerwonej Liście Międzynarodowej Unii Ochrony Przyrody jako gatunek najmniejszej troski ze stabilnym trendem populacji. Mimo ogólnoeuropejskiej kategorii motyl silnie ustąpił w wielu krajach, jest chroniony w załączniku 2 dyrektywy siedliskowej Unii Europejskiej oraz widnieje na liście gatunków szczególnie chronionych na Łotwie.",
+      "humanRole": "Osuszanie wilgotnych łąk, intensywne nawożenie, częste koszenie i zarastanie porzuconych polan krzewami oraz drzewami dzielą lokalne kolonie. Ekstensywne użytkowanie i umiarkowany wypas utrzymują otwarte, nasłonecznione siedliska dla roślin żywicielskich.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Euphydryas aurinia, Czerwona Lista Gatunków Zagrożonych (ocena europejska, 2025)",
+          "url": "https://www.iucnredlist.org/species/174182/211388066"
+        },
+        {
+          "label": "Atlas motyli Wielkiej Brytanii UK Butterflies: Euphydryas aurinia",
+          "url": "https://www.ukbutterflies.co.uk/species.php?species=aurinia"
+        },
+        {
+          "label": "Rozporządzenie Rady Ministrów Łotwy nr 396: lista gatunków szczególnie chronionych",
+          "url": "https://likumi.lv/ta/id/12821-noteikumi-par-ipasi-aizsargajamo-sugu-un-ierobezoti-izmantojamo-ipasi-aizsargajamo-sugu-sarakstu"
+        },
+        {
+          "label": "Instytut Ochrony Przyrody Polskiej Akademii Nauk: Polska Czerwona Księga Zwierząt, Euphydryas aurinia (Przeplatka aurinia)",
+          "url": "https://www.iop.krakow.pl/pckz/opis6bd7.html?id=96&je=pl"
+        },
+        {
+          "label": "Globalny System Informacji o Różnorodności Biologicznej: Euphydryas aurinia",
+          "url": "https://www.gbif.org/species/4535809"
+        }
+      ],
+      "image": {
+        "caption": "Samiec przeplatki aurinii na fioletowym kwiecie w hrabstwie Dorset w Wielkiej Brytanii.",
+        "credit": "Zdjęcie: Charles J. Sharp, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

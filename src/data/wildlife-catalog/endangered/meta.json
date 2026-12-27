@@ -5602,6 +5602,295 @@
         "added": "2026-12-25",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "chimpanzee",
+      "scientificName": "Pan troglodytes",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "endangered",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Primates",
+        "family": "Hominidae"
+      },
+      "iucn": {
+        "category": "EN",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-26",
+        "assessmentUrl": "https://www.iucnredlist.org/species/15933/129038584",
+        "iucnTaxonId": "15933"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AF"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.78,
+          "unit": "m",
+          "mean": 0.78,
+          "range": [
+            0.635,
+            0.925
+          ],
+          "confidence": "range_midpoint",
+          "basis": "head and body length (standing height 1 to 1.7 m)",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-pan-troglodytes-len",
+              "url": "https://animaldiversity.org/accounts/Pan_troglodytes/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Pan troglodytes (chimpanzee)",
+              "use": "counted",
+              "unit": "mm",
+              "range": [
+                635,
+                925
+              ],
+              "quote": "Adult chimpanzees have a head and body length ranging between 635 and 925 mm. When standing erect, they are 1 to 1.7 m tall."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-26"
+        },
+        "mass": {
+          "value": 48,
+          "unit": "kg",
+          "mean": 48,
+          "range": [
+            26,
+            70
+          ],
+          "confidence": "range_midpoint",
+          "basis": "wild adult body mass (females 26 to 50 kg, males 34 to 70 kg)",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "adw-pan-troglodytes-mass",
+              "url": "https://animaldiversity.org/accounts/Pan_troglodytes/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Pan troglodytes (chimpanzee)",
+              "use": "counted",
+              "unit": "kg",
+              "range": [
+                26,
+                70
+              ],
+              "quote": "In the wild, males weigh between 34 and 70 kg, whereas females are slightly smaller, weighing between 26 and 50 kg."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-26"
+        }
+      },
+      "image": {
+        "file": "chimpanzee.webp",
+        "kind": "photo",
+        "credit": "Giles Laurent / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:013_Alpha_male_chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg",
+        "width": 860,
+        "height": 573,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Pan troglodytes, The IUCN Red List of Threatened Species (2016 assessment, errata 2018)",
+          "url": "https://www.iucnredlist.org/species/15933/129038584"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Pan troglodytes (chimpanzee)",
+          "url": "https://animaldiversity.org/accounts/Pan_troglodytes/"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Pan troglodytes (Blumenbach, 1775)",
+          "url": "https://www.gbif.org/species/5219534"
+        },
+        {
+          "label": "Tēzaurs, Dictionary of the Latvian Language: šimpanze",
+          "url": "https://tezaurs.lv/%C5%A1impanze"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-daily-2026-12-26",
+        "added": "2026-12-26",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "egyptian-vulture",
+      "scientificName": "Neophron percnopterus",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "endangered",
+      "tags": [
+        "birds"
+      ],
+      "group": "bird",
+      "taxon": {
+        "class": "Aves",
+        "order": "Accipitriformes",
+        "family": "Accipitridae"
+      },
+      "iucn": {
+        "category": "EN",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-26",
+        "assessmentUrl": "https://www.iucnredlist.org/species/22695180/205187871",
+        "iucnTaxonId": "22695180"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "EU",
+            "AF",
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.64,
+          "unit": "m",
+          "mean": 0.64,
+          "range": [
+            0.58,
+            0.7
+          ],
+          "confidence": "range_midpoint",
+          "basis": "total body length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "vcf-neophron-len",
+              "url": "https://4vultures.org/vultures/egyptian-vulture/",
+              "title": "Vulture Conservation Foundation: Egyptian Vulture (Neophron percnopterus)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                58,
+                70
+              ],
+              "quote": "Size 58-70 cm"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-26"
+        },
+        "wingspan": {
+          "value": 1.6,
+          "unit": "m",
+          "mean": 1.6,
+          "range": [
+            1.5,
+            1.7
+          ],
+          "confidence": "range_midpoint",
+          "basis": "wingspan",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "vcf-neophron-ws",
+              "url": "https://4vultures.org/vultures/egyptian-vulture/",
+              "title": "Vulture Conservation Foundation: Egyptian Vulture (Neophron percnopterus)",
+              "use": "counted",
+              "unit": "m",
+              "range": [
+                1.5,
+                1.7
+              ],
+              "quote": "Wingspan 1.5-1.7m"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-26"
+        },
+        "mass": {
+          "value": 2.15,
+          "unit": "kg",
+          "mean": 2.15,
+          "range": [
+            1.9,
+            2.4
+          ],
+          "confidence": "range_midpoint",
+          "basis": "adult body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "vcf-neophron-mass",
+              "url": "https://4vultures.org/vultures/egyptian-vulture/",
+              "title": "Vulture Conservation Foundation: Egyptian Vulture (Neophron percnopterus)",
+              "use": "counted",
+              "unit": "kg",
+              "range": [
+                1.9,
+                2.4
+              ],
+              "quote": "Weight 1.9-2.4 kg"
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-26"
+        }
+      },
+      "image": {
+        "file": "egyptian-vulture.webp",
+        "kind": "photo",
+        "credit": "T. R. Shankar Raman / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:EgVulture_DSC_0734.jpg",
+        "width": 1200,
+        "height": 797,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Neophron percnopterus, The IUCN Red List of Threatened Species (2021 assessment)",
+          "url": "https://www.iucnredlist.org/species/22695180/205187871"
+        },
+        {
+          "label": "Vulture Conservation Foundation: Egyptian Vulture (Neophron percnopterus)",
+          "url": "https://4vultures.org/vultures/egyptian-vulture/"
+        },
+        {
+          "label": "Red Data Book of Ukraine: Neophron percnopterus (Стервятник)",
+          "url": "https://redbook-ua.org/ru/item/neophron-percnopterus-linnaeus/"
+        },
+        {
+          "label": "Polish Avifaunistic Commission: List of Polish Avifauna (Neophron percnopterus, ścierwnik)",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-daily-2026-12-26",
+        "added": "2026-12-26",
+        "suppliedBy": []
+      }
     }
   ]
 }

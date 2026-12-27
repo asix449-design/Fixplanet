@@ -1503,6 +1503,76 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "chimpanzee": {
+      "commonName": "Šimpanze",
+      "nameSource": "https://tezaurs.lv/%C5%A1impanze",
+      "hook": "Viens no cilvēka tuvākajiem dzīvajiem radiniekiem, kas dzīvo sarežģītās kopienās un gatavo darbarīkus no zariem un akmeņiem.",
+      "imageAlt": "Pieaudzis šimpanzes tēviņš ar tumšu apmatojumu sēž uz meža zemsedzes starp zaļiem augiem Kibales nacionālajā parkā",
+      "what": "Šimpanze ir Āfrikas cilvēkpērtiķis ar galvas un ķermeņa garumu no 635 līdz 925 mm un augumu stāvus no 1 līdz 1,7 m. Savvaļā pieauguši tēviņi sver no 34 līdz 70 kg, bet mātītes no 26 līdz 50 kg, un garo roku izvērsums ir aptuveni 1,5 reizes lielāks par augumu. Starptautiskā dabas un dabas resursu aizsardzības savienība pasaulē sugu ierindo apdraudēto kategorijā.",
+      "range": "Šimpanzes apdzīvo ekvatoriālo Āfriku no Senegālas un Gvinejas rietumos pāri Kongo baseinam līdz Ugandai un Tanzānijas rietumiem austrumos. Tās mājo zemieņu un kalnu tropu mežos, mežsavannās un galeriju mežos.",
+      "story": "Šimpanzes dzīvo mainīgās kopienās, kas dienā sadalās mazākās barošanās grupās, bet katru vakaru augstu koku zaros veido jaunas lapu guļamligzdas. Dažādos reģionos grupas nodod tālāk darbarīku lietošanas prasmes, izmantojot notīrītus zarus termītu medīšanai, sakošļātas lapas ūdens uzsūkšanai un akmeņus cietu riekstu pārsišana.",
+      "when": "Novērtēta 2016. gada 24. martā, un precizētā versija publicēta 2018. gadā Starptautiskās dabas un dabas resursu aizsardzības savienības Sarkanajā sarakstā kā apdraudēta suga ar sarūkošu populācijas tendenci. Rietumu pasuga atsevišķi novērtēta kā kritiski apdraudēta.",
+      "humanRole": "Malumedniecība, mežu izciršana lauksaimniecībai un kokmateriāliem, nelikumīga mazuļu ķeršana un infekcijas slimības, kas pārnēsājas starp cilvēkiem un pērtiķiem, izraisa strauju skaita samazināšanos. Izdzīvošanai izšķiroša ir aizsargājamo meža koridoru saglabāšana, patruļas pret malumedniekiem un stingra higiēna dabas parkos.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Pan troglodytes, Apdraudēto sugu Sarkanais saraksts (2016. gada novērtējums, 2018. gada labojums)",
+          "url": "https://www.iucnredlist.org/species/15933/129038584"
+        },
+        {
+          "label": "Mičiganas Universitātes Zooloģijas muzejs, Animal Diversity Web: Pan troglodytes",
+          "url": "https://animaldiversity.org/accounts/Pan_troglodytes/"
+        },
+        {
+          "label": "Globālā bioloģiskās daudzveidības informācijas sistēma: Pan troglodytes",
+          "url": "https://www.gbif.org/species/5219534"
+        },
+        {
+          "label": "Latviešu valodas vārdnīca Tēzaurs: šimpanze",
+          "url": "https://tezaurs.lv/%C5%A1impanze"
+        }
+      ],
+      "image": {
+        "caption": "Pieaudzis šimpanzes tēviņš meža zemsedzē Kibales nacionālajā parkā, Ugandā.",
+        "credit": "Foto: Giles Laurent, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "egyptian-vulture": {
+      "commonName": "Neophron percnopterus",
+      "nameSource": "https://www.iucnredlist.org/species/22695180/205187871",
+      "hook": "Neliels melnbalts grifs, kas strausu olas pāršķeļ ar akmeņiem un ikgadējā migrācijā nolido līdz 11 000 km.",
+      "imageAlt": "Pieaudzis balts grifs zaļā zālē ar kailu koši dzeltenu seju, spurainu krēmkrāsas kakla apspalvojumu un tumšām lidspalvām",
+      "what": "Šis grifs ir Eiropas mazākais maitas putns, kura ķermeņa garums ir no 58 līdz 70 cm, spārnu plētums no 1,5 līdz 1,7 m un ķermeņa masa no 1,9 līdz 2,4 kg. Pieaugušiem putniem ir kaila dzeltena seja, spuraina balta apkakle, krēmbalts apspalvojums un kontrastējošas melnas lidspalvas. Starptautiskā dabas un dabas resursu aizsardzības savienība pasaulē sugu ierindo apdraudēto kategorijā, lēšot, ka pasaulē dzīvo no 12 400 līdz 36 000 pieaugušu īpatņu.",
+      "range": "Suga ligzdo Dienvideiropā, Ziemeļāfrikā un Austrumāfrikā, Tuvajos Austrumos, Centrālāzijā un Indijas subkontinentā. Eiropas putni katru gadu veic tālu pārlidojumu no 7 000 līdz 11 000 km abos virzienos uz ziemošanas vietām Subsahāras Āfrikā.",
+      "story": "Tas ir vienīgais grifs, kas regulāri lieto darbarīkus, knābī paceļot gludu akmeni un metot to uz biezas strausa olas čaumalas, līdz tā ieplīst. Putns barojas ar maitu, sīkiem rāpuļiem, kukaiņiem un organiskajiem atkritumiem, bet ligzdas veido uz klinšu dzegām atklātās, sausās ainavās.",
+      "when": "Novērtēts 2021. gada 21. jūlijā Starptautiskās dabas un dabas resursu aizsardzības savienības Sarkanajā sarakstā kā apdraudēta suga ar sarūkošu populācijas tendenci. Pēdējo 40 gadu laikā Eiropas populācija ir samazinājusies par aptuveni 50 procentiem, bet Balkānos kritums ir bijis vēl straujāks.",
+      "humanRole": "Plēsējiem izliktas saindētas ēsmas, toksiski veterinārie medikamenti mājlopu līķos, bojāeja uz neizolētām elektrolīnijām un sadursmes ar vēja turbīnām rada augstu mirstību ligzdošanas vietās un migrācijas ceļos. Elektrolīniju izolēšana, bīstamu zāļu aizliegums un drošas barotavas palīdz nosargāt atlikušos pārus.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Neophron percnopterus, Apdraudēto sugu Sarkanais saraksts (2021. gada novērtējums)",
+          "url": "https://www.iucnredlist.org/species/22695180/205187871"
+        },
+        {
+          "label": "Grifu aizsardzības fonds: sugas apraksts Neophron percnopterus",
+          "url": "https://4vultures.org/vultures/egyptian-vulture/"
+        },
+        {
+          "label": "Ukrainas Sarkanā grāmata: Neophron percnopterus",
+          "url": "https://redbook-ua.org/ru/item/neophron-percnopterus-linnaeus/"
+        },
+        {
+          "label": "Polijas Faunistiskā komisija: Polijas putnu saraksts, Neophron percnopterus",
+          "url": "https://komisjafaunistyczna.pl/lista/"
+        }
+      ],
+      "image": {
+        "caption": "Pieaudzis grifs Karnātakas štatā, Indijā.",
+        "credit": "Foto: T. R. Shankar Raman, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

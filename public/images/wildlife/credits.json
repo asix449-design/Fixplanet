@@ -1607,5 +1607,47 @@
     "artist": "Gary T. Leavens / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sagittarius_serpentarius_376735149.jpg"
+  },
+  {
+    "file": "green-hawker.webp",
+    "slug": "green-hawker",
+    "artist": "Aiwok / Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aeshna_viridis_f1.JPG"
+  },
+  {
+    "file": "marsh-fritillary.webp",
+    "slug": "marsh-fritillary",
+    "artist": "Charles J. Sharp / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marsh_fritillary_(Euphydryas_aurinia)_male.jpg"
+  },
+  {
+    "file": "gemsbok.webp",
+    "slug": "gemsbok",
+    "artist": "Hans Hillewaert / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oryx_gazella_(Okevi).jpg"
+  },
+  {
+    "file": "egyptian-spiny-tailed-lizard.webp",
+    "slug": "egyptian-spiny-tailed-lizard",
+    "artist": "Adrian Pingstone / Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egyptian.spiny.tail.lizard.arp.jpg"
+  },
+  {
+    "file": "chimpanzee.webp",
+    "slug": "chimpanzee",
+    "artist": "Giles Laurent / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:013_Alpha_male_chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg"
+  },
+  {
+    "file": "egyptian-vulture.webp",
+    "slug": "egyptian-vulture",
+    "artist": "T. R. Shankar Raman / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:EgVulture_DSC_0734.jpg"
   }
 ]
