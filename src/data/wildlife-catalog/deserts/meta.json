@@ -2570,6 +2570,265 @@
         "added": "2026-12-27",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "short-beaked-echidna",
+      "scientificName": "Tachyglossus aculeatus",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "deserts",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Monotremata",
+        "family": "Tachyglossidae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-28",
+        "assessmentUrl": "https://www.iucnredlist.org/species/41312/21964662",
+        "iucnTaxonId": "41312"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "OC",
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.35,
+          "unit": "m",
+          "mean": 0.35,
+          "range": [
+            0.3,
+            0.4
+          ],
+          "confidence": "range_midpoint",
+          "basis": "body length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "short-beaked-echidna-length",
+              "url": "https://animaldiversity.org/accounts/Tachyglossus_aculeatus/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Tachyglossus aculeatus (short-beaked echidna)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                30,
+                40
+              ],
+              "quote": "Short-beaked echidnas are medium-sized mammals ranging in length from about 30 to 40 cm and in weight from about 2 to 7 kg."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-28"
+        },
+        "mass": {
+          "value": 4.5,
+          "unit": "kg",
+          "mean": 4.5,
+          "range": [
+            2,
+            7
+          ],
+          "confidence": "range_midpoint",
+          "basis": "body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "short-beaked-echidna-mass",
+              "url": "https://animaldiversity.org/accounts/Tachyglossus_aculeatus/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Tachyglossus aculeatus (short-beaked echidna)",
+              "use": "counted",
+              "unit": "kg",
+              "range": [
+                2,
+                7
+              ],
+              "quote": "Short-beaked echidnas are medium-sized mammals ranging in length from about 30 to 40 cm and in weight from about 2 to 7 kg."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-28"
+        }
+      },
+      "image": {
+        "file": "short-beaked-echidna.webp",
+        "kind": "photo",
+        "credit": "Charles J. Sharp / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Short-beaked_echidna_(Tachyglossus_aculeatus_setosus)_Scottsdale.jpg",
+        "width": 800,
+        "height": 533,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Tachyglossus aculeatus, The IUCN Red List of Threatened Species (global assessment, 2016)",
+          "url": "https://www.iucnredlist.org/species/41312/21964662"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Tachyglossus aculeatus (short-beaked echidna)",
+          "url": "https://animaldiversity.org/accounts/Tachyglossus_aculeatus/"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Tachyglossus aculeatus, vernacular names",
+          "url": "https://api.gbif.org/v1/species/2433378/vernacularNames?limit=1000"
+        },
+        {
+          "label": "Tēzaurs, Latvian language dictionary: ehidna",
+          "url": "https://tezaurs.lv/ehidna"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-daily-2026-12-28",
+        "added": "2026-12-28",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "burrowing-owl",
+      "scientificName": "Athene cunicularia",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "deserts",
+      "tags": [
+        "birds"
+      ],
+      "group": "bird",
+      "taxon": {
+        "class": "Aves",
+        "order": "Strigiformes",
+        "family": "Strigidae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-28",
+        "assessmentUrl": "https://www.iucnredlist.org/species/22689353/281015958",
+        "iucnTaxonId": "22689353"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "NA",
+            "SA"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "height": {
+          "value": 0.22,
+          "unit": "m",
+          "mean": 0.22,
+          "range": [
+            0.19,
+            0.25
+          ],
+          "confidence": "range_midpoint",
+          "basis": "body height",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "burrowing-owl-height",
+              "url": "https://animaldiversity.org/accounts/Athene_cunicularia/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Athene cunicularia (burrowing owl)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                19,
+                25
+              ],
+              "quote": "They are small in stature measuring between 19 to 25 cm tall and have a wingspan roughly 53 to 61 cm."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-28"
+        },
+        "mass": {
+          "value": 191.0,
+          "unit": "g",
+          "mean": 191.0,
+          "range": [
+            127,
+            255
+          ],
+          "confidence": "range_midpoint",
+          "basis": "adult body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "burrowing-owl-mass",
+              "url": "https://animaldiversity.org/accounts/Athene_cunicularia/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Athene cunicularia (burrowing owl)",
+              "use": "counted",
+              "unit": "g",
+              "range": [
+                127,
+                255
+              ],
+              "quote": "Both male and female burrowing owls weigh in at 127 to 255 grams."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-28"
+        }
+      },
+      "image": {
+        "file": "burrowing-owl.webp",
+        "kind": "photo",
+        "credit": "Frank Schulenburg / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Western_burrowing_owl,_Glenn_County-0550.jpg",
+        "width": 1200,
+        "height": 857,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Athene cunicularia, The IUCN Red List of Threatened Species (global assessment, 2025)",
+          "url": "https://www.iucnredlist.org/species/22689353/281015958"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Athene cunicularia (burrowing owl)",
+          "url": "https://animaldiversity.org/accounts/Athene_cunicularia/"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Athene cunicularia, vernacular names",
+          "url": "https://api.gbif.org/v1/species/2497240/vernacularNames?limit=1000"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-daily-2026-12-28",
+        "added": "2026-12-28",
+        "suppliedBy": []
+      },
+      "primaryShelfOverride": {
+        "reason": "Least Concern bird placed on Deserts and drylands because it nests in burrows in open dry landscapes, including deserts"
+      }
     }
   ]
 }

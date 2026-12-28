@@ -801,6 +801,72 @@
         "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
         "filePageLabel": "File page"
       }
+    },
+    "short-beaked-echidna": {
+      "commonName": "Short-beaked echidna",
+      "nameSource": "https://www.iucnredlist.org/species/41312/21964662",
+      "hook": "This spiny mammal lays eggs and uses a long, sticky tongue to feed on ants and termites.",
+      "imageAlt": "A short-beaked echidna with dense brown fur, pale spines and a narrow snout walking on green grass",
+      "what": "The short-beaked echidna (Tachyglossus aculeatus) is a mammal covered in fur and spines. It is from 30 to 40 cm long and weighs from 2 to 7 kg. The International Union for Conservation of Nature lists it as Least Concern.",
+      "range": "It lives throughout Australia, including Tasmania, and in New Guinea. Its habitats range from deserts and dry open woodlands to savannas and rainforests.",
+      "story": "With its strong front feet, the echidna digs into the nests of ants and termites. It has no teeth and grinds its food with hard pads at the back of its mouth. The female lays a single soft egg in her pouch, where it hatches after about 10 days.",
+      "when": "The global assessment of the International Union for Conservation of Nature, carried out in 2015 and published in 2016, classifies the species as Least Concern, with a stable population trend. This assessment is marked as needing an update.",
+      "humanRole": "There are no major threats across most of its range, but excessive hunting for food threatens it in parts of New Guinea. Echidnas are also killed on roads. Protecting natural habitats and monitoring road deaths help safeguard local populations.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Tachyglossus aculeatus, The IUCN Red List of Threatened Species (global assessment, 2016)",
+          "url": "https://www.iucnredlist.org/species/41312/21964662"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Tachyglossus aculeatus (short-beaked echidna)",
+          "url": "https://animaldiversity.org/accounts/Tachyglossus_aculeatus/"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Tachyglossus aculeatus, vernacular names",
+          "url": "https://api.gbif.org/v1/species/2433378/vernacularNames?limit=1000"
+        },
+        {
+          "label": "Tēzaurs, Latvian language dictionary: ehidna",
+          "url": "https://tezaurs.lv/ehidna"
+        }
+      ],
+      "image": {
+        "caption": "A short-beaked echidna foraging in Tasmania, Australia.",
+        "credit": "Photo: Charles J. Sharp, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "burrowing-owl": {
+      "commonName": "Burrowing owl",
+      "nameSource": "https://www.iucnredlist.org/species/22689353/281015958",
+      "hook": "This small owl is often active in daylight and raises its young underground.",
+      "imageAlt": "A burrowing owl standing on long legs, with bright yellow eyes, white eyebrows and brown feathers covered in white spots",
+      "what": "The burrowing owl (Athene cunicularia) is a small owl from 19 to 25 cm tall, weighing from 127 to 255 g. It has long legs, a short tail and yellow eyes. The International Union for Conservation of Nature lists it as Least Concern.",
+      "range": "It lives in North and South America, from Canada to Argentina, as well as in parts of the Caribbean. It prefers open places with sparse vegetation, including deserts, grasslands and savannas.",
+      "story": "These owls often nest in burrows abandoned by prairie dogs and other animals. They hunt mainly around sunrise and sunset, catching insects, small mammals and other small animals, and sometimes hover above the ground while searching for prey.",
+      "when": "The global assessment of the International Union for Conservation of Nature, carried out in 2025 and published in 2025, classifies the species as Least Concern, with a stable population trend.",
+      "humanRole": "The main threat is the loss of habitat as human settlements and activities expand. Preserving open landscapes and the burrows that these owls depend on gives them places to nest and shelter.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Athene cunicularia, The IUCN Red List of Threatened Species (global assessment, 2025)",
+          "url": "https://www.iucnredlist.org/species/22689353/281015958"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Athene cunicularia (burrowing owl)",
+          "url": "https://animaldiversity.org/accounts/Athene_cunicularia/"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Athene cunicularia, vernacular names",
+          "url": "https://api.gbif.org/v1/species/2497240/vernacularNames?limit=1000"
+        }
+      ],
+      "image": {
+        "caption": "A burrowing owl standing on open ground in California, United States.",
+        "credit": "Photo: Frank Schulenburg, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

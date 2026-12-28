@@ -1643,6 +1643,76 @@
         "licenseLabel": "Creative Commons Atsauce 2.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "indri": {
+      "commonName": "Īsastes indrs",
+      "nameSource": "https://www.vestnesis.lv/ta/id/203722",
+      "hook": "Lielākais dzīvojošais lemurs piepilda Madagaskaras lietus mežus ar skaļām dziesmām, kas dzirdamas kilometriem tālu.",
+      "imageAlt": "Melns un balts īsastes indrs ar lielām apaļām ausīm un dzeltenām acīm sēž kokā starp zaļām lapām",
+      "what": "Īsastes indrs ir lielākais no mūsdienās dzīvojošajiem lemuriem. Tā galvas un ķermeņa garums ir no 60 līdz 90 cm, un pieauguši dzīvnieki sver no 7 līdz 10 kg. Atšķirībā no vairuma lemuru tam ir ļoti īsa aste. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā kritiski apdraudētu.",
+      "range": "Tas dzīvo tikai Madagaskaras ziemeļaustrumu lietus mežos no piekrastes zemienēm līdz kalniem.",
+      "story": "Šie lemuri ir aktīvi dienā un vertikālā stāvoklī lec no viena koka stumbra uz citu. Tie dzīvo nelielās ģimeņu grupās un pārtiek galvenokārt no lapām, kā arī no augļiem un ziediem. To skaļie saucieni iezīmē teritoriju un palīdz grupai turēties kopā.",
+      "when": "Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā novērtējumā, kas veikts 2018. gadā un publicēts 2020. gadā, suga atzīta par kritiski apdraudētu, un tās populācija samazinās.",
+      "humanRole": "Mežus izcērt lauksaimniecības vajadzībām, kokmateriāliem un malkai pat aizsargājamās teritorijās, un nopietns drauds ir arī nelegālas medības. Lai suga izdzīvotu, ir būtiski aizsargāt atlikušos mežus un savienot atdalītos tās dzīvotņu fragmentus.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Indri indri, Apdraudēto sugu Sarkanais saraksts (globālais novērtējums, 2020. gads)",
+          "url": "https://www.iucnredlist.org/species/10826/115565566"
+        },
+        {
+          "label": "Mičiganas Universitātes Zooloģijas muzejs, Animal Diversity Web: Indri indri",
+          "url": "https://animaldiversity.org/accounts/Indri_indri/"
+        },
+        {
+          "label": "Globālā bioloģiskās daudzveidības informācijas sistēma: Indri indri, sugas nosaukumi dažādās valodās",
+          "url": "https://api.gbif.org/v1/species/2436432/vernacularNames?limit=1000"
+        },
+        {
+          "label": "Latvijas Zinātņu akadēmijas Terminoloģijas komisijas 2009. gada 9. jūnija lēmums Nr. 83: Par primātu latvisko nosaukumu apstiprināšanu",
+          "url": "https://www.vestnesis.lv/ta/id/203722"
+        }
+      ],
+      "image": {
+        "caption": "Īsastes indrs Andasibes mežā Madagaskarā.",
+        "credit": "Foto: Gerry Zambonini, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 2.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "philippine-cockatoo": {
+      "commonName": "Filipīnu kakadu",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Šis trokšņainais baltais kakadu kādreiz bija plaši sastopams Filipīnās, bet tagad saglabājies tikai nelielā daļā no sava agrākā areāla.",
+      "imageAlt": "Balts Filipīnu kakadu uz zara izpleš gaiši dzeltenus spārnus, un zem astes redzamas sarkanas spalvas",
+      "what": "Filipīnu kakadu ir mazs balts papagailis, kura garums ir aptuveni 31 cm. Tam ir īss cekuls, ko tas var pacelt, un sarkanas spalvas zem astes. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā kritiski apdraudētu.",
+      "range": "Tas sastopams tikai Filipīnās, un tā galvenā mītne ir Palavanas reģions. Putns dzīvo zemieņu mežos, gar upēm un mangrovju audzēs, un dažkārt lido nakšņot uz piekrastes salām.",
+      "story": "Šie kakadu ir sabiedriski un ārpus vairošanās sezonas pulcējas trokšņainos baros. Tie ēd sēklas, augļus, ziedus un pumpurus. Pāri ligzdo koku dobumos, un mātīte parasti izdēj divas vai trīs olas.",
+      "when": "Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā novērtējumā, kas veikts 2017. gadā un publicēts 2017. gadā, suga atzīta par kritiski apdraudētu, un tās populācija samazinās.",
+      "humanRole": "Putnu ķeršana tirdzniecībai un mežu un mangrovju izciršana izraisīja strauju skaita samazināšanos. Ligzdu apsargāšana un to koku aizsardzība, kuros putni ligzdo un barojas, ir palīdzējusi atlikušajām populācijām.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Cacatua haematuropygia, Apdraudēto sugu Sarkanais saraksts (globālais novērtējums, 2017. gads)",
+          "url": "https://www.iucnredlist.org/species/22684795/117578604"
+        },
+        {
+          "label": "Katalas fonds: Filipīnu kakadu",
+          "url": "https://www.philippinecockatoo.org/philippine%20cockatoo.htm"
+        },
+        {
+          "label": "Eiropas Komisija: Komisijas regula (ES) 2019/2117, ar ko groza Padomes Regulu (EK) Nr. 338/97 par savvaļas dzīvnieku un augu sugu aizsardzību, reglamentējot to tirdzniecību",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        },
+        {
+          "label": "Globālā bioloģiskās daudzveidības informācijas sistēma: Cacatua haematuropygia, sugas nosaukumi dažādās valodās",
+          "url": "https://api.gbif.org/v1/species/2479882/vernacularNames?limit=1000"
+        }
+      ],
+      "image": {
+        "caption": "Filipīnu kakadu izpleš spārnus Palavanā, Filipīnās.",
+        "credit": "Foto: Ranieljosecastaneda, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

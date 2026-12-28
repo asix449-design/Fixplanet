@@ -6121,6 +6121,228 @@
         "added": "2026-12-27",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "indri",
+      "scientificName": "Indri indri",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "endangered",
+      "tags": [],
+      "group": "mammal",
+      "taxon": {
+        "class": "Mammalia",
+        "order": "Primates",
+        "family": "Indriidae"
+      },
+      "iucn": {
+        "category": "CR",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-28",
+        "assessmentUrl": "https://www.iucnredlist.org/species/10826/115565566",
+        "iucnTaxonId": "10826"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AF"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.75,
+          "unit": "m",
+          "mean": 0.75,
+          "range": [
+            0.6,
+            0.9
+          ],
+          "confidence": "range_midpoint",
+          "basis": "head and body length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "indri-length",
+              "url": "https://animaldiversity.org/accounts/Indri_indri/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Indri indri (indri)",
+              "use": "counted",
+              "unit": "cm",
+              "range": [
+                60,
+                90
+              ],
+              "quote": "The length of the head and body is 60 to 90 cm."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-28"
+        },
+        "mass": {
+          "value": 8.5,
+          "unit": "kg",
+          "mean": 8.5,
+          "range": [
+            7,
+            10
+          ],
+          "confidence": "range_midpoint",
+          "basis": "adult body mass",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "indri-mass",
+              "url": "https://animaldiversity.org/accounts/Indri_indri/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Indri indri (indri)",
+              "use": "counted",
+              "unit": "kg",
+              "range": [
+                7,
+                10
+              ],
+              "quote": "Individuals weigh between 7 and 10 kg when fully mature."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-28"
+        }
+      },
+      "image": {
+        "file": "indri.webp",
+        "kind": "photo",
+        "credit": "Gerry Zambonini / Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indri_(30228699254).jpg",
+        "width": 700,
+        "height": 578,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Indri indri, The IUCN Red List of Threatened Species (global assessment, 2020)",
+          "url": "https://www.iucnredlist.org/species/10826/115565566"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Indri indri (indri)",
+          "url": "https://animaldiversity.org/accounts/Indri_indri/"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Indri indri, vernacular names",
+          "url": "https://api.gbif.org/v1/species/2436432/vernacularNames?limit=1000"
+        },
+        {
+          "label": "Latvian Academy of Sciences, Terminology Commission, Decision No. 83 of 9 June 2009: On the approval of Latvian names for primates",
+          "url": "https://www.vestnesis.lv/ta/id/203722"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-daily-2026-12-28",
+        "added": "2026-12-28",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "philippine-cockatoo",
+      "scientificName": "Cacatua haematuropygia",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "endangered",
+      "tags": [
+        "birds"
+      ],
+      "group": "bird",
+      "taxon": {
+        "class": "Aves",
+        "order": "Psittaciformes",
+        "family": "Cacatuidae"
+      },
+      "iucn": {
+        "category": "CR",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-28",
+        "assessmentUrl": "https://www.iucnredlist.org/species/22684795/117578604",
+        "iucnTaxonId": "22684795"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "AS"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 0.31,
+          "unit": "m",
+          "mean": 0.31,
+          "confidence": "single_source",
+          "basis": "body length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "philippine-cockatoo-length",
+              "url": "https://www.iucnredlist.org/species/22684795/117578604",
+              "title": "International Union for Conservation of Nature: Cacatua haematuropygia, The IUCN Red List of Threatened Species (global assessment, 2017)",
+              "use": "counted",
+              "unit": "cm",
+              "quote": "Identification Information: 31 cm. Small white cockatoo with red and yellow beneath tail.",
+              "value": 31
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-28"
+        }
+      },
+      "image": {
+        "file": "philippine-cockatoo.webp",
+        "kind": "photo",
+        "credit": "Ranieljosecastaneda / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_Vented_Cockatoo.jpg",
+        "width": 1200,
+        "height": 800,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Cacatua haematuropygia, The IUCN Red List of Threatened Species (global assessment, 2017)",
+          "url": "https://www.iucnredlist.org/species/22684795/117578604"
+        },
+        {
+          "label": "Katala Foundation: Philippine cockatoo",
+          "url": "https://www.philippinecockatoo.org/philippine%20cockatoo.htm"
+        },
+        {
+          "label": "European Commission: Commission Regulation (EU) 2019/2117 amending Council Regulation (EC) No 338/97 on the protection of species of wild fauna and flora by regulating trade therein",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Cacatua haematuropygia, vernacular names",
+          "url": "https://api.gbif.org/v1/species/2479882/vernacularNames?limit=1000"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-daily-2026-12-28",
+        "added": "2026-12-28",
+        "suppliedBy": []
+      }
     }
   ]
 }

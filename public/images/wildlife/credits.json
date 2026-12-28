@@ -1691,5 +1691,47 @@
     "artist": "Aah-Yeah / Wikimedia Commons",
     "license": "CC BY 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:St%C3%B6r_Sturgeon.jpg"
+  },
+  {
+    "file": "european-glowworm.webp",
+    "slug": "european-glowworm",
+    "artist": "Jasja Dekker / Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glimworm_Lampyris_noctiluca.jpg"
+  },
+  {
+    "file": "beautiful-demoiselle.webp",
+    "slug": "beautiful-demoiselle",
+    "artist": "Charles J. Sharp / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beautiful_demoiselle_(Calopteryx_virgo)_male_3.jpg"
+  },
+  {
+    "file": "short-beaked-echidna.webp",
+    "slug": "short-beaked-echidna",
+    "artist": "Charles J. Sharp / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Short-beaked_echidna_(Tachyglossus_aculeatus_setosus)_Scottsdale.jpg"
+  },
+  {
+    "file": "burrowing-owl.webp",
+    "slug": "burrowing-owl",
+    "artist": "Frank Schulenburg / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Western_burrowing_owl,_Glenn_County-0550.jpg"
+  },
+  {
+    "file": "indri.webp",
+    "slug": "indri",
+    "artist": "Gerry Zambonini / Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indri_(30228699254).jpg"
+  },
+  {
+    "file": "philippine-cockatoo.webp",
+    "slug": "philippine-cockatoo",
+    "artist": "Ranieljosecastaneda / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_Vented_Cockatoo.jpg"
   }
 ]
