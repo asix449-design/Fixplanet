@@ -14,7 +14,7 @@ export const page: MigrationPage = {
   chooseShelf: 'Choose a shelf',
   filterAria: 'Migration sections',
   back: '← Migration',
-  cardCta: 'Read entry →',
+  cardCta: 'Read entry',
   primarySource: 'Source',
   imageCredit: 'Image',
   sourcesLabel: 'Sources',
@@ -23,7 +23,7 @@ export const page: MigrationPage = {
   drivers: 'Why: drivers',
   timing: 'When',
   pressure: 'What is changing',
-  wildlifeLink: 'Wildlife species page →',
+  wildlifeLink: 'Wildlife species page',
   tiles: {
     humans:
       'Event maps first: Out of Africa, Sahul, farming, Bantu, Austronesian, the Migration Period, the slave trade. Named movements, not a year-by-year census.',
@@ -76,8 +76,8 @@ export const page: MigrationPage = {
     ],
     wildlifePointer:
       'Wildlife keeps the species frame: origin, numbers, and the large-mammal genera that vanished after first arrival. This shelf owns the deep-history journey.',
-    wildlifeCta: 'Wildlife · Homo sapiens →',
-    greatMigrationsCta: 'Great migrations →',
+    wildlifeCta: 'Wildlife · Homo sapiens',
+    greatMigrationsCta: 'Great migrations',
     greatMigrationsNote:
       'Living mass movements: wildebeest, butterflies, Arctic birds: live on a separate shelf. The Migration Period event above is the Attila-era card; it is not duplicated there.',
     mapTitle: 'Where we went, and when',
@@ -98,7 +98,7 @@ export const page: MigrationPage = {
     mapPinAmericas: '~15-10 thousand',
     mapPinIslands: 'islands · NZ ~700 years',
     mapSources:
-      'Arrival ranges, not exact years. Jebel Irhoud, Hublin et al. 2017; a Late Pleistocene expansion that left most living non-African ancestry, Bergström et al. 2020; Madjedbebe, Clarkson et al. 2017 (some researchers prefer a later Sahul date inside the 65-50 thousand window). Ice-free corridor timing, Pedersen et al. 2016. Glacial climate and sea level: IPCC AR6. Earlier Levant fossils (Skhul/Qafzeh) record presence without a lasting worldwide replacement.',
+      'Arrival ranges, not exact years. Jebel Irhoud, Hublin et al. 2017; a Late Pleistocene expansion that left most living non-African ancestry, Bergström et al. 2020; Madjedbebe, Clarkson et al. 2017 (some researchers prefer a later Sahul date inside the window from 65 to 50 thousand). Ice-free corridor timing, Pedersen et al. 2016. Glacial climate and sea level: IPCC AR6. Earlier Levant fossils (Skhul/Qafzeh) record presence without a lasting worldwide replacement.',
     mapBaseCredit:
       'Base land: NASA Blue Marble Next Generation (December 2004, public domain): cloud-free physical Earth, not a political map.',
     honesty:
@@ -107,11 +107,11 @@ export const page: MigrationPage = {
       title: 'Early migration maps',
       lead:
         'Public teaching maps, opened on their own sites. Dates stay with the named source. Not a GPS of every band.',
-      openMap: 'Open map →',
+      openMap: 'Open map',
       listedBy: 'Listed in',
       extraLabels: {
         'odyssey-exhibit': 'Exhibit page',
-        'fossil-wikipedia': 'Wikipedia fossil list',
+        'fossil-smithsonian': 'Smithsonian human fossils',
         'era-australopithecus': 'Age of Australopithecus',
         'era-erectus': 'Age of Homo erectus',
         'era-sapiens': 'Age of Homo sapiens',
@@ -131,7 +131,7 @@ export const page: MigrationPage = {
             'Cast of the Skhul 5 skull, an early modern human, seen from the front',
           imageChange: 'Cropped; black background extended.',
           hook:
-            'Global early fossil find spots, Wikipedia-sourced.',
+            'Smithsonian Human Origins Program pages on early human fossils, including a searchable collection of specimens. The map link opens a public teaching map of find spots.',
         },
         'hominid-evolution': {
           title: 'Hominid evolution maps (~7 Myr)',
@@ -164,7 +164,7 @@ export const page: MigrationPage = {
       vintageLabel: 'Dated range',
       schematicCredit:
         'Schematic base: NASA Blue Marble Next Generation (December 2004, public domain): physical Earth, not a political map and not a population raster.',
-      greatMigrationsCta: 'Great migrations →',
+      greatMigrationsCta: 'Great migrations',
       greatMigrationsNote:
         'Living mass movements live on that shelf. This plate is a regional schematic of 100-500 CE. Attila is not duplicated there.',
       coverage: {

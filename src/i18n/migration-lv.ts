@@ -71,7 +71,7 @@ export const page: MigrationPage = {
     population:
       'Ap 8,2 miljardiem cilvēku 2025. gadā (ANO, „Pasaules iedzīvotāju perspektīvas 2024”, vidējais variants). Šis skaitlis ir zemākā ceļojuma iznākums, ne cēlonis.',
     framing: [
-      'Parastais zinātnes ietvars šajā vietnē: izcelsme Āfrikā ~300 tūkstošus gadu atpakaļ; Austrālija / Sahula ap 65-50 tūkstošiem; noturīga klātbūtne Eiropā ap 45-40 tūkstošiem; Amerika ap 15-10 tūkstošiem, ar vecākām pretendētām vietām joprojām debatētām. Tie ir ierašanās logi, ne soļu gadi.',
+      'Parastais zinātnes ietvars šajā vietnē: izcelsme Āfrikā ~300 tūkstošus gadu atpakaļ; Austrālija / Sahula laikā no 65 līdz 50 tūkstošiem; noturīga klātbūtne Eiropā laikā no 45 līdz 40 tūkstošiem; Amerika laikā no 15 līdz 10 tūkstošiem, ar vecākām pretendētām vietām joprojām debatētām. Tie ir ierašanās logi, ne soļu gadi.',
       'Dzinējspēki mainās pa soļiem. Mitras un sausas fāzes Ziemeļāfrikā un Levantē atvēra vai aizvēra tuksneša koridorus. Krītošs jūras līmenis ledāja maksimumos atsedza Sundu un sašaurināja ūdens spraugas līdz Sahulai. Ledāju vaiņagi bloķēja, tad vēlāk piedāvāja, iekšzemes ceļus Amerikā. Krasti, upes un medījums bija resursi. Vēlākām salām vajadzēja laivas.',
     ],
     wildlifePointer:
@@ -85,20 +85,20 @@ export const page: MigrationPage = {
     mapLead:
       'Numurētie soļi ir publicēti ierašanās logi. Līnijas ir mācību shēma uz ASV kosmosa aģentūras attēla „Zilā bumbiņa”: ne katras grupas rekonstrukcija un ne apgalvojums, ka cilvēki gāja tikai pa šīm bultām.',
     mapAfrica: 'Āfrika: izcelsme pirms aptuveni 300 000 gadu',
-    mapOut: 'No Āfrikas: aptuveni 70 000-50 000',
-    mapAustralia: 'Austrālija / Sahula: aptuveni 65 000-50 000',
-    mapEurasia: 'Eirāzija: aptuveni 45 000-40 000',
-    mapAmericas: 'Amerika: aptuveni 15 000-10 000',
+    mapOut: 'No Āfrikas: aptuveni no 70 000 līdz 50 000',
+    mapAustralia: 'Austrālija / Sahula: aptuveni no 65 000 līdz 50 000',
+    mapEurasia: 'Eirāzija: aptuveni no 45 000 līdz 40 000',
+    mapAmericas: 'Amerika: aptuveni no 15 000 līdz 10 000',
     mapIslands: 'Vēlāk salas: pēdējie daži tūkstoši gadu (Jaunzēlande aptuveni 700)',
     mapLegend: 'Numurēti ierašanās soļi',
     mapPinAfrica: '~300 000 gadu',
-    mapPinOut: '~70-50 tūkstoši',
-    mapPinAustralia: '~65-50 tūkstoši',
-    mapPinEurasia: '~45-40 tūkstoši',
-    mapPinAmericas: '~15-10 tūkstoši',
+    mapPinOut: 'no 70 līdz 50 tūkstošiem',
+    mapPinAustralia: 'no 65 līdz 50 tūkstošiem',
+    mapPinEurasia: 'no 45 līdz 40 tūkstošiem',
+    mapPinAmericas: 'no 15 līdz 10 tūkstošiem',
     mapPinIslands: 'salas: Jaunzēlande, aptuveni 700 gadu',
     mapSources:
-      'Ierašanās diapazoni, ne precīzi gadi. Džebel Irhūda, Hublin u.c. 2017; vēlā pleistocēna izplešanās, kas atstāja lielāko daļu dzīvā ārpusāfrikas senču fonda, Bergström u.c. 2020; Madjedbebe, Clarkson u.c. 2017 (daži pētnieki dod priekšroku vēlākam Sahulas datumam 65-50 tūkstošu logā). Bezledus koridora laiks, Pedersen u.c. 2016. Ledāja klimats un jūras līmenis: Starpvaldību klimata pārmaiņu ekspertu padomes sestais novērtējuma ziņojums. Agrākās Levantes fosīlijas (Skhul/Qafzeh) fiksē klātbūtni bez noturīgas vispasaules nomaiņas.',
+      'Ierašanās diapazoni, ne precīzi gadi. Džebel Irhūda, Hublin u.c. 2017; vēlā pleistocēna izplešanās, kas atstāja lielāko daļu dzīvā ārpusāfrikas senču fonda, Bergström u.c. 2020; Madjedbebe, Clarkson u.c. 2017 (daži pētnieki dod priekšroku vēlākam Sahulas datumam no 65 līdz 50 tūkstošu logā). Bezledus koridora laiks, Pedersen u.c. 2016. Ledāja klimats un jūras līmenis: Starpvaldību klimata pārmaiņu ekspertu padomes sestais novērtējuma ziņojums. Agrākās Levantes fosīlijas (Skhul/Qafzeh) fiksē klātbūtni bez noturīgas vispasaules nomaiņas.',
     mapBaseCredit:
       'Sauszemes pamats: ASV kosmosa aģentūras attēls „Zilā bumbiņa: nākamā paaudze” (2004. gada decembris, publiskais domēns): bez mākoņiem fiziskā Zeme, ne politiskā karte.',
     honesty:
@@ -111,7 +111,7 @@ export const page: MigrationPage = {
       listedBy: 'Minēts',
       extraLabels: {
         'odyssey-exhibit': 'Ekspozīcijas lapa',
-        'fossil-wikipedia': 'Vikipēdijas fosiliju saraksts',
+        'fossil-smithsonian': 'Cilvēka fosilijas Smitsona institūtā',
         'era-australopithecus': 'Australopitēku laikmets',
         'era-erectus': 'Homo erectus laikmets',
         'era-sapiens': 'Homo sapiens laikmets',
@@ -131,7 +131,7 @@ export const page: MigrationPage = {
             'Skhul 5 galvaskausa atlējums, agrīns mūsdienu cilvēks, skats no priekšpuses',
           imageChange: 'Apgriezts; melnais fons paplašināts.',
           hook:
-            'Globāli agrīno atradumu punkti pēc Vikipēdijas.',
+            'Smitsona institūta programmas par cilvēka izcelsmi lapas par agrīnajām cilvēka fosilijām, tostarp meklējama paraugu kolekcija. Kartes saite atver publisku mācību karti ar atradumu vietām.',
         },
         'hominid-evolution': {
           title: 'Hominīdu evolūcijas kartes (~7 miljoni gadu)',
@@ -158,7 +158,7 @@ export const page: MigrationPage = {
       {
         id: 'sahul',
         title: 'Sahula: krasti, šelfi un ūdens spraugas',
-        body: 'Austrālija, Jaungvineja un Tasmanija bija savienotas kā Sahula, kad jūras līmenis bija zemāks. Lai to sasniegtu, joprojām vajadzēja ūdens šķērsojumus no Sundas. Madjedbebe ziemeļu Austrālijā datēts ap 65 000 gadiem (Clarkson u.c. 2017); citi pārskati liek datējumu vēlāk 65-50 tūkstošu logā. Jebkurā gadījumā tas ir desmitiem tūkstošu gadu pirms Amerikas. Dzinējspēku maisījums ir ledāja jūras līmeņa kritums, kas atsedz šelfus, piekrastes un salu šķērsošanas prasme, un tropu resursi: ne bezledus iekšzemes koridori.',
+        body: 'Austrālija, Jaungvineja un Tasmanija bija savienotas kā Sahula, kad jūras līmenis bija zemāks. Lai to sasniegtu, joprojām vajadzēja ūdens šķērsojumus no Sundas. Madjedbebe ziemeļu Austrālijā datēts ap 65 000 gadiem (Clarkson u.c. 2017); citi pārskati liek datējumu vēlāk no 65 līdz 50 tūkstošu logā. Jebkurā gadījumā tas ir desmitiem tūkstošu gadu pirms Amerikas. Dzinējspēku maisījums ir ledāja jūras līmeņa kritums, kas atsedz šelfus, piekrastes un salu šķērsošanas prasme, un tropu resursi: ne bezledus iekšzemes koridori.',
       },
       {
         id: 'eurasia',
@@ -168,7 +168,7 @@ export const page: MigrationPage = {
       {
         id: 'americas',
         title: 'Amerika: ledus, krasti un joprojām kustīga diskusija',
-        body: 'Beringija saistīja Sibīriju un Aļasku, kad jūras līmenis bija zems. Laurentīdas un Kordiljēru ledāju vaiņagi tad bloķēja iekšzemi. Pedersen u.c. 2016 argumentēja, ka bezledus koridors kļuva bioloģiski dzīvotspējīgs par vēlu pirmajiem cilvēkiem; tādēļ Klusā okeāna piekrastes ceļš ir parastais darba modelis ~16 000-14 000 gadu ieejai, ar Klovisu vēlāk. Šī enciklopēdija lieto vietnes 15-10 tūkstošu darba logu plašai klātbūtnei. Vecākas pretenzijas (tostarp White Sands, Ņūmeksika) pastāv un paliek apstrīdētas; šeit tās neuzskata par noslēgtiem pirmās ierašanās datumiem. Megafaunas sabrukums Amerikā ir ierašanās vilnis, ko katalogizē Savvaļa: noderīgs kā konteksts, kāpēc jauns plēsējs uz jauna kontinenta ir svarīgs, ne sugu saraksts, ko uzlīmēt šai kartei.',
+        body: 'Beringija saistīja Sibīriju un Aļasku, kad jūras līmenis bija zems. Laurentīdas un Kordiljēru ledāju vaiņagi tad bloķēja iekšzemi. Pedersen u.c. 2016 argumentēja, ka bezledus koridors kļuva bioloģiski dzīvotspējīgs par vēlu pirmajiem cilvēkiem; tādēļ Klusā okeāna piekrastes ceļš ir parastais darba modelis ~16 000-14 000 gadu ieejai, ar Klovisu vēlāk. Šī enciklopēdija lieto vietnes no 15 līdz 10 tūkstošu darba logu plašai klātbūtnei. Vecākas pretenzijas (tostarp White Sands, Ņūmeksika) pastāv un paliek apstrīdētas; šeit tās neuzskata par noslēgtiem pirmās ierašanās datumiem. Megafaunas sabrukums Amerikā ir ierašanās vilnis, ko katalogizē Savvaļa: noderīgs kā konteksts, kāpēc jauns plēsējs uz jauna kontinenta ir svarīgs, ne sugu saraksts, ko uzlīmēt šai kartei.',
       },
       {
         id: 'islands',

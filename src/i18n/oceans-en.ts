@@ -13,7 +13,7 @@ export const en: OceansPage = {
   choosePanel: 'Choose a shelf',
   heroNote:
     'Sourced figures. Ocean heat is not SST; pH is chemistry; a plastic flow is not the stock in a gyre.',
-  heroSources: 'Sources and definitions →',
+  heroSources: 'Sources and definitions',
   photoCredit: 'Photo: founder-supplied sunset over the open ocean.',
   filterAria: 'Oceans sections',
   back: '← Oceans',
@@ -81,14 +81,14 @@ export const en: OceansPage = {
     'Each plate is 1 July in a daily analysis, so years can be compared. Cloud gaps are filled by the MUR blend. Anomaly snapshots before 2020 are not on this page.',
   howToReadSalinity:
     'On the 2011 global map, purple and blue mark fresher water (Amazon and Ganges plumes, high latitudes); yellow and red mark saltier subtropical seas, especially the North Atlantic and the Arabian Sea. Units are g/kg. The second figure is a 3-D Atlantic view from the same mission.',
-  openWorldviewSst: 'Open NASA Worldview SST →',
-  openWorldviewAnom: 'Open NASA Worldview SST anomaly →',
-  openWorldviewSmap: 'Open NASA Worldview SMAP salinity →',
-  openOscar: 'Open ESR OSCAR (modelled currents) →',
-  openCopernicus: 'Open Copernicus Marine viewer →',
-  openNoaaPollution: 'Open NOAA marine-pollution surveillance →',
-  openNoaaPatches: 'Open NOAA: garbage patches →',
-  openOceanColor: 'Open NASA Ocean Color →',
+  openWorldviewSst: 'Open NASA Worldview SST',
+  openWorldviewAnom: 'Open NASA Worldview SST anomaly',
+  openWorldviewSmap: 'Open NASA Worldview SMAP salinity',
+  openOscar: 'Open ESR OSCAR (modelled currents)',
+  openCopernicus: 'Open Copernicus Marine viewer',
+  openNoaaPollution: 'Open NOAA marine-pollution surveillance',
+  openNoaaPatches: 'Open NOAA: garbage patches',
+  openOceanColor: 'Open NASA Ocean Color',
   oscarNote:
     'OSCAR (Ocean Surface Current Analyses Real-time) estimates mixed-layer velocity from satellite sea-surface height, vector winds, and SST, using geostrophy, Ekman drift, and thermal wind. Daily fields at 0.25°, from 1993.',
   smapNote:
@@ -106,7 +106,7 @@ export const en: OceansPage = {
         'Eriksen et al. 2014, PLOS ONE. Modelled count density (pieces/km²) in four size classes. CC0. Sampling 2007-2013; not a satellite photo of trash islands. NOAA education materials describe the same five subtropical gyres.',
       imageAlt:
         'Four world maps of modelled floating-plastic count density in four size classes, orange-red accumulations in five subtropical gyres',
-      seeAlso: 'Great Pacific Garbage Patch: North Pacific model ↓',
+      seeAlso: 'Great Pacific Garbage Patch: North Pacific model',
     },
     plastics: {
       title: 'Great Pacific Garbage Patch',

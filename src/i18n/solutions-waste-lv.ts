@@ -17,6 +17,10 @@ const shafdan =
   'https://commons.wikimedia.org/wiki/File:%D7%9E%D7%A2%D7%9B%D7%9C%D7%99%D7%9D_%D7%90%D7%A0%D7%90%D7%99%D7%A8%D7%95%D7%91%D7%99%D7%99%D7%9D_%D7%91%D7%9E%D7%9B%D7%95%D7%9F_%D7%94%D7%A9%D7%A4%D7%93%22%D7%9F.jpg';
 const frauenfeld =
   'https://commons.wikimedia.org/wiki/File:PET-Flaschen-Recycling_in_Frauenfeld_(2021).jpg';
+const recology =
+  'https://commons.wikimedia.org/wiki/File:Finished_Municipal_Compost_for_Resale_at_Recology%27s_Facility.jpg';
+const cappedLandfill =
+  'https://commons.wikimedia.org/wiki/File:Landfill_gas_collection_from_capped_landfill_area.jpg';
 const ccBy = 'https://creativecommons.org/licenses/by/4.0/';
 const ccBySa4 = 'https://creativecommons.org/licenses/by-sa/4.0/';
 const ccBySa3 = 'https://creativecommons.org/licenses/by-sa/3.0/';
@@ -84,6 +88,23 @@ export const grid: Record<WasteEncyclopediaSlug, SolutionCopy> = {
     imageAlt:
       'Saspiestu plastmasas pudeļu ķīpu kaudzes pārstrādes rūpnīcas pagalmā Frāuenfeldē, Šveicē',
     sourceLabel: 'Eiropas Komisija, vienreizlietojamā plastmasa',
+  },
+  'municipal-composting': {
+    problemTitle: 'Pārtikas atliekas un dārza atkritumi, ko aprok poligonos',
+    fixTitle: 'Pašvaldību organikas kompostēšana',
+    problem: 'Pārtikas atliekas un dārza atkritumi, ko aprok poligonos',
+    fix: 'Pašvaldību kompostēšana savāc pārtikas atliekas vai dārza atkritumus un pārvērš tos kompostā vadītā procesā ar gaisa piekļuvi. 2019. gadā Amerikas Savienotajās Valstīs radās 66,2 miljoni tonnu izmestas pārtikas mazumtirdzniecībā, ēdināšanā un mājās, un tikai 5 procentus šīs pārtikas kompostēja.',
+    imageAlt:
+      'Liela gatava tumša komposta kaudze pašvaldības organikas objektā, tehnika un otra kaudze fonā',
+    sourceLabel: 'Amerikas Savienoto Valstu Vides aizsardzības aģentūra, kompostēšana',
+  },
+  'landfill-gas-capture': {
+    problemTitle: 'Metāns, kas izplūst no pašvaldību poligoniem',
+    fixTitle: 'Poligona gāzes uztveršana un izmantošana',
+    problem: 'Metāns, kas izplūst no pašvaldību poligoniem',
+    fix: 'Akas un caurules novada poligona gāzi uz lāpu vai enerģijas iekārtu. 2024. gada septembrī Amerikas Savienotajās Valstīs darbojās 542 enerģijas projekti ar poligona gāzi. Uztveršana ir daļēja, un pārtika poligonos joprojām dod lielāko daļu metāna, kas nonāk gaisā.',
+    imageAlt: 'Gāzes uztveršanas caurules un šļūtenes, kas iznāk caur pelēku ģeomembrānu nosegtā poligona šūnā',
+    sourceLabel: 'Amerikas Savienoto Valstu Vides aizsardzības aģentūra, poligona metāna programma',
   },
 };
 
@@ -387,6 +408,114 @@ export const detail: Record<WasteEncyclopediaSlug, WasteDetailCopy> = {
         label:
           'Ellen MacArthur fonds: plastmasas piesārņojuma novēršana ar aprites ekonomiku (Ellen MacArthur Foundation: Designing out plastic pollution with the circular economy)',
         url: src('pet-bottle-recycling', 6),
+      },
+    ],
+  },
+  'municipal-composting': {
+    title: grid['municipal-composting'].fixTitle,
+    hook: grid['municipal-composting'].fix,
+    imageAlt: grid['municipal-composting'].imageAlt,
+    caption:
+      'Pašvaldības komposta kaudze no pārtikas atliekām un dārza atkritumiem Sanfrancisko. Fotogrāfijā redzams gatavs komposts pilsētas organikas objektā; skaitļi šajā lapā nāk no Amerikas Savienoto Valstu un Eiropas Savienības avotiem, nevis no šī objekta.',
+    credit: `Foto: Ckgurney, caur Vikikrātuvi, licence Creative Commons Atsauce, tādi paši noteikumi 3.0 (${ccBySa3}). Faila lapa: ${recology}`,
+    what: [
+      'Kompostēšana ir vadīta organisko materiālu sadalīšanās ar mikroorganismiem, piekļūstot gaisam. Amerikas Savienoto Valstu Vides aizsardzības aģentūra definē kompostu kā bioloģiski stabilu augsnes piedevu, kas iegūta šādā veidā. Pašvaldību kompostēšana ir vietējās pašvaldības programma, kas savāc dārza atkritumus vai pārtikas atliekas no mājām un uzņēmumiem vai nodošanas punktos. To var vadīt pilsēta, apgabals vai cieto atkritumu rajons, dažkārt pēc līguma ar privātiem pārvadātājiem. Pašvaldība var kompostēt materiālu pati vai nosūtīt to uz lielāku rūpnīcu. Vagas, garas rindas aptuveni divreiz platākas nekā augstas, ir visizplatītākā kompostēšanas metode Amerikas Savienotajās Valstīs. Slēgtās iekārtas padod materiālu mucā, tvertnē vai līdzīgā slēgtā tilpnē. Kompostēšanai vajag oglekli saturoša un slāpekli saturoša materiāla līdzsvaru, mitrumu un gaisu. Aģentūra nosauc par ideālu maisījumu aptuveni trīs daļas «brūnā» materiāla pret vienu daļu «zaļā» pēc tilpuma, aptuveni 30 pret 1 pēc elementārā oglekļa un slāpekļa. Materiāls no anaerobās digestācijas nav komposts.',
+    ],
+    why: [
+      '2019. gadā Amerikas Savienotajās Valstīs radās 66,2 miljoni tonnu izmestas pārtikas mazumtirdzniecībā, ēdināšanā un mājās, un tikai 5 procentus šīs pārtikas kompostēja. Aģentūras pārtikas tabulā kompostēšana ir 3 304 764 tonnas, 4,99 procenti no 66 216 242 tonnām, kamēr 39 621 902 tonnas, 59,84 procenti, nonāca poligonā. Agrāka materiālu faktu lapa, uz kuru atsaucas kompostēšanas lapa, raksta, ka 2018. gadā pārtika veidoja 24,1 procentu pašvaldību cieto atkritumu, kas nonāca poligonos; kopā ar dārza atkritumiem, koksni un papīru šī daļa bija 51,4 procenti. Pārtika poligonos atbild par 58 procentiem poligonu metāna emisiju atmosfērā. Pašvaldību cieto atkritumu poligoni bija trešais lielākais ar cilvēka darbību saistītā metāna avots Amerikas Savienotajās Valstīs un 2022. gadā deva aptuveni 14 procentus šo emisiju. Kompostēšana atrodas izmestās pārtikas skalas ceturtajā pakāpē, zem novēršanas, pārtikas nodošanas, pārstrādes jaunos produktos, dzīvnieku barības un anaerobās digestācijas ar digestāta lietderīgu izmantošanu. Eiropas Savienībā 2018. gadā poligonos nonāca 24 procenti pašvaldību atkritumu, un poligonu direktīva šo daļu ierobežo līdz 10 procentiem līdz 2035. gadam. Eiropas Komisijas paziņojums fiksē, ka no 2023. gada 31. decembra bioatkritumi jāsavāc atsevišķi vai jāpārstrādā rašanās vietā.',
+    ],
+    read: [
+      'Kompostēšanas rādītājs nav tas pats, kas iepakojuma pārstrādes rādītājs. Skaitlis 5 procenti attiecas uz izmesto pārtiku no mazumtirdzniecības, ēdināšanas un mājām, nevis uz dārza atkritumiem. Gatavs komposts var nonākt laukos, parkos, ceļmalās un citos augsnes lietojumos, ko uzskaita aģentūra. Kaudzes temperatūra no 131 līdz 160 grādiem pēc Fārenheita veicina ātru sadalīšanos un iznīcina patogēnus un nezāļu sēklas; tirdzniecības komposts parasti iziet šo karsto, termofilo posmu. Dalītā vākšana ir svarīga, jo plastmasa, stikls un augļu uzlīmes sabojā kaudzi. Novēršana, pārtikas nodošana un pārstrāde jaunos produktos joprojām stāv augstāk par kompostēšanu, jo atstāj pārtiku kā pārtiku.',
+    ],
+    limits: [
+      'Kompostēšana palīdz tikai tad, ja gatavo kompostu izmanto. Herbicīdi, iepakojums un uzlīmes nedrīkst nonākt izejvielā. Mājas kaudzes parasti nesakarst pietiekami, lai sadalītu gaļu, kaulus un piena produktus. 2019. gada kompostēšanas vērtējums izmantoja štatu iesniegtos datus un neaizpildīja tukšumus tur, kur ziņojumu nebija, tāpēc valsts daļa ir vērtējums. Kompostēšana neaizstāj izmestās pārtikas samazināšanu. Poligona gāzes uztveršana, kurai ir sava lapa, attiecas uz metānu no jau apraktiem atkritumiem.',
+    ],
+    sources: [
+      {
+        label:
+          'Amerikas Savienoto Valstu Vides aizsardzības aģentūra: kompostēšana (United States Environmental Protection Agency (EPA): Composting)',
+        url: src('municipal-composting', 0),
+      },
+      {
+        label:
+          'Amerikas Savienoto Valstu Vides aizsardzības aģentūra: kompostēšanas pieejas (United States Environmental Protection Agency (EPA): Approaches to Composting)',
+        url: src('municipal-composting', 1),
+      },
+      {
+        label:
+          'Amerikas Savienoto Valstu Vides aizsardzības aģentūra: pārtika, dati par materiālu (United States Environmental Protection Agency (EPA): Food, material-specific data)',
+        url: src('municipal-composting', 2),
+      },
+      {
+        label:
+          'Amerikas Savienoto Valstu Vides aizsardzības aģentūra: 2019. gada izmestās pārtikas ziņojums, dokuments (United States Environmental Protection Agency (EPA): 2019 Wasted Food Report (PDF))',
+        url: src('municipal-composting', 3),
+      },
+      {
+        label:
+          'Amerikas Savienoto Valstu Vides aizsardzības aģentūra: izmestās pārtikas skala (United States Environmental Protection Agency (EPA): Wasted Food Scale)',
+        url: src('municipal-composting', 4),
+      },
+      {
+        label: 'Eiropas Komisija: atkritumi poligonos (European Commission: Landfill waste)',
+        url: src('municipal-composting', 5),
+      },
+      {
+        label:
+          'Eiropas Komisija: Eiropas Savienības politikas satvars par biobāzētu, bioloģiski noārdāmu un kompostējamu plastmasu, COM(2022) 682 final, dokuments (European Commission: EU policy framework on biobased, biodegradable and compostable plastics, COM(2022) 682 final (PDF))',
+        url: src('municipal-composting', 6),
+      },
+    ],
+  },
+  'landfill-gas-capture': {
+    title: grid['landfill-gas-capture'].fixTitle,
+    hook: grid['landfill-gas-capture'].fix,
+    imageAlt: grid['landfill-gas-capture'].imageAlt,
+    caption:
+      'Poligona gāzes uztveršanas caurules un aku galvas nosegtā poligona šūnā, fotografēts 2015. gada 30. martā. Šajā lapā nav šī objekta darbības skaitļu; tās skaitļi nāk no Amerikas Savienoto Valstu Vides aizsardzības aģentūras poligona gāzes programmas.',
+    credit: `Foto: Z22, caur Vikikrātuvi, licence Creative Commons Atsauce, tādi paši noteikumi 4.0 (${ccBySa4}). Faila lapa: ${cappedLandfill}`,
+    what: [
+      'Poligona gāze rodas, organiskajiem atkritumiem sadaloties poligonā. Amerikas Savienoto Valstu Vides aizsardzības aģentūra raksta, ka tā aptuveni 50 procentu sastāv no metāna, 50 procentu no oglekļa dioksīda un neliela daudzuma citu organisko savienojumu. Kad atkritumus tikko aprok, tie sadalās ar gaisa piekļuvi, un metāna gandrīz nav. Parasti mazāk nekā viena gada laikā iestājas apstākļi bez gaisa, un sāk darboties baktērijas, kas veido metānu. Uztveršana parasti sākas pēc tam, kad šūnu slēdz jauniem atkritumiem. Visizplatītākā sistēma urbj vertikālas akas atkritumu masā un savieno aku galvas ar caurulēm, ko pūtējs vai retinājums velk uz vienu punktu. Horizontālas tranšejas izmanto tur, kur aizpildīšana vēl notiek. Tālāk gāzi var sadedzināt lāpā vai novirzīt uz enerģijas projektu. Elektroenerģijas ražošana, vidējas siltumspējas gāzes tieša izmantošana un kvalitātes celšana līdz atjaunīgai dabasgāzei ir trīs galvenie projektu veidi.',
+    ],
+    why: [
+      'Pašvaldību cieto atkritumu poligoni ir trešais lielākais ar cilvēka darbību saistītā metāna avots Amerikas Savienotajās Valstīs un 2022. gadā deva aptuveni 14,4 procentus šo emisiju. Aģentūra 2022. gada poligonu metānu pielīdzina gada siltumnīcefekta gāzu emisijām no vairāk nekā 24,0 miljoniem benzīna vieglo automobiļu vai oglekļa dioksīdam no vairāk nekā 13,1 miljona māju gada enerģijas patēriņa. Metāns 100 gadu laikā siltumu aiztur vismaz 28 reizes efektīvāk nekā oglekļa dioksīds, atsaucoties uz Klimata pārmaiņu starpvaldību padomes piekto novērtējuma ziņojumu. 2024. gada septembrī Amerikas Savienotajās Valstīs darbojās 542 enerģijas projekti ar poligona gāzi un bija 444 poligoni, kas bija labi kandidāti šādiem projektiem. Aptuveni 63 procenti darbojošos projektu ražo elektroenerģiju, aptuveni 17 procenti gāzi izmanto tieši, un aptuveni 20 procenti ražo atjaunīgo dabasgāzi. Poligona metāna programma, kas sākta 1994. gada decembrī ar 25 partneriem, ir brīvprātīga un veicina šīs gāzes uztveršanu un izmantošanu.',
+    ],
+    read: [
+      'Poligona gāzes siltumspēja ir no 350 līdz 600 Lielbritānijas siltuma vienībām uz kubikpēdu, aptuveni puse no dabasgāzes siltumspējas. Primārā attīrīšana atdala mitrumu; tālāka attīrīšana var atdalīt siloksānus un sēru; padziļināta attīrīšana var palielināt metāna daļu cauruļvadu gāzei vai transporta degvielai. Programmas datubāze nav pilns visu pašvaldību poligonu uzskaitījums. Pārtika ir atsevišķs ierobežojums: izmestās pārtikas skala atzīmē, ka pārtika sadalās ātri, tāpēc liela daļa no tās radītā metāna var aizplūst, pirms uztveršanas sistēma to noķer. Kompostēšana un anaerobā digestācija, kurām ir savas lapas, notur organiku ārpus poligona.',
+    ],
+    limits: [
+      'Uztveršana ir daļēja. Akas un segumi nesavāc katru gāzes kubikpēdu, un operatoriem jāregulē aku lauks. Lāpa iznīcina metānu, neizmantojot enerģiju. Gāzes projekts neaptur jaunu atkritumu pieplūdi un neatgūst apraktās pārtikas barības vielas. Projektu skaits 2024. gada septembrī ir programmas datubāzes momentuzņēmums, un aģentūra raksta, ka tā nav izsmeļoša. Izmestās pārtikas samazināšana un organikas nenovirzīšana uz poligoniem joprojām stāv augstāk atkritumu hierarhijā nekā gāzes uztveršana no jau apraktiem atkritumiem.',
+    ],
+    sources: [
+      {
+        label:
+          'Amerikas Savienoto Valstu Vides aizsardzības aģentūra: poligona metāna programma (United States Environmental Protection Agency (EPA): Landfill Methane Outreach Program (LMOP))',
+        url: src('landfill-gas-capture', 0),
+      },
+      {
+        label:
+          'Amerikas Savienoto Valstu Vides aizsardzības aģentūra: pamatinformācija par poligona gāzi (United States Environmental Protection Agency (EPA): Basic Information about Landfill Gas)',
+        url: src('landfill-gas-capture', 1),
+      },
+      {
+        label:
+          'Amerikas Savienoto Valstu Vides aizsardzības aģentūra: bieži uzdotie jautājumi par poligona gāzi (United States Environmental Protection Agency (EPA): Frequent Questions about Landfill Gas)',
+        url: src('landfill-gas-capture', 2),
+      },
+      {
+        label:
+          'Amerikas Savienoto Valstu Vides aizsardzības aģentūra: par poligona metāna programmu (United States Environmental Protection Agency (EPA): About the Landfill Methane Outreach Program)',
+        url: src('landfill-gas-capture', 3),
+      },
+      {
+        label:
+          'Amerikas Savienoto Valstu Vides aizsardzības aģentūra: poligona gāzes enerģijas projektu dati (United States Environmental Protection Agency (EPA): Landfill Gas Energy Project Data)',
+        url: src('landfill-gas-capture', 4),
+      },
+      {
+        label:
+          'Amerikas Savienoto Valstu Vides aizsardzības aģentūra: izmestās pārtikas skala (United States Environmental Protection Agency (EPA): Wasted Food Scale)',
+        url: src('landfill-gas-capture', 5),
       },
     ],
   },

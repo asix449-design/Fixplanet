@@ -71,7 +71,7 @@ export const page: MigrationPage = {
     population:
       'Około 8,2 miliarda ludzi w 2025 roku (ONZ, „Perspektywy ludności świata 2024”, wariant średni). Ta liczba jest wynikiem drogi poniżej, nie jej przyczyną.',
     framing: [
-      'Zwykła rama naukowa tej witryny: pochodzenie w Afryce ~300 tysięcy lat temu; Australia / Sahul około 65-50 tysięcy; trwała obecność w Europie około 45-40 tysięcy; Ameryki około 15-10 tysięcy, ze starszymi stanowiskami wciąż spornymi. To okna przybycia, nie lata marszu.',
+      'Zwykła rama naukowa tej witryny: pochodzenie w Afryce ~300 tysięcy lat temu; Australia / Sahul w oknie od 65 do 50 tysięcy; trwała obecność w Europie w oknie od 45 do 40 tysięcy; Ameryki w oknie od 15 do 10 tysięcy, ze starszymi stanowiskami wciąż spornymi. To okna przybycia, nie lata marszu.',
       'Czynniki zmieniają się krokiem. Mokre i suche fazy w Afryce Północnej i Lewancie otwierały albo zamykały pustynne korytarze. Spadek poziomu morza w maksimach glacjalnych odsłonił Sundę i zwęził przerwy wodne do Sahulu. Lądolody blokowały, potem później oferowały, drogi w głąb Ameryk. Wybrzeża, rzeki i zwierzyna były zasobami. Późniejsze wyspy wymagały łodzi.',
     ],
     wildlifePointer:
@@ -85,20 +85,20 @@ export const page: MigrationPage = {
     mapLead:
       'Ponumerowane kroki to opublikowane okna przybycia. Linie to schemat dydaktyczny na zdjęciu „Błękitna kulka” amerykańskiej agencji kosmicznej, nie rekonstrukcja każdej grupy ani twierdzenie, że ludzie szli tylko tymi strzałkami.',
     mapAfrica: 'Afryka: pochodzenie około 300 000 lat temu',
-    mapOut: 'Z Afryki: około 70 000-50 000',
-    mapAustralia: 'Australia / Sahul: około 65 000-50 000',
-    mapEurasia: 'Eurazja: około 45 000-40 000',
-    mapAmericas: 'Ameryki: około 15 000-10 000',
+    mapOut: 'Z Afryki: w zakresie od 70 000 do 50 000',
+    mapAustralia: 'Australia / Sahul: w zakresie od 65 000 do 50 000',
+    mapEurasia: 'Eurazja: w zakresie od 45 000 do 40 000',
+    mapAmericas: 'Ameryki: w zakresie od 15 000 do 10 000',
     mapIslands: 'Później wyspy: ostatnie kilka tysięcy lat (Nowa Zelandia około 700)',
     mapLegend: 'Ponumerowane etapy przybycia',
     mapPinAfrica: '~300 000 lat',
-    mapPinOut: '~70-50 tysięcy',
-    mapPinAustralia: '~65-50 tysięcy',
-    mapPinEurasia: '~45-40 tysięcy',
-    mapPinAmericas: '~15-10 tysięcy',
+    mapPinOut: 'od 70 do 50 tysięcy',
+    mapPinAustralia: 'od 65 do 50 tysięcy',
+    mapPinEurasia: 'od 45 do 40 tysięcy',
+    mapPinAmericas: 'od 15 do 10 tysięcy',
     mapPinIslands: 'wyspy: Nowa Zelandia, około 700 lat',
     mapSources:
-      'Zakresy przybycia, nie dokładne lata. Dżabal Irhud, Hublin i in. 2017; ekspansja późnego plejstocenu, która zostawiła większość żyjącego nieafrykańskiego pochodzenia, Bergström i in. 2020; Madjedbebe, Clarkson i in. 2017 (część badaczy woli późniejszą datę Sahulu wewnątrz okna 65-50 tysięcy). Czas korytarza wolnego od lodu, Pedersen i in. 2016. Klimat glacjalny i poziom morza: szósty raport oceniający Międzyrządowego Zespołu do spraw Zmian Klimatu. Wcześniejsze skamieniałości Lewantu (Skhul/Qafzeh) zapisują obecność bez trwałego ogólnoświatowego zastąpienia.',
+      'Zakresy przybycia, nie dokładne lata. Dżabal Irhud, Hublin i in. 2017; ekspansja późnego plejstocenu, która zostawiła większość żyjącego nieafrykańskiego pochodzenia, Bergström i in. 2020; Madjedbebe, Clarkson i in. 2017 (część badaczy woli późniejszą datę Sahulu wewnątrz okna od 65 do 50 tysięcy). Czas korytarza wolnego od lodu, Pedersen i in. 2016. Klimat glacjalny i poziom morza: szósty raport oceniający Międzyrządowego Zespołu do spraw Zmian Klimatu. Wcześniejsze skamieniałości Lewantu (Skhul/Qafzeh) zapisują obecność bez trwałego ogólnoświatowego zastąpienia.',
     mapBaseCredit:
       'Podstawa lądu: zdjęcie „Błękitna kulka: następne pokolenie” amerykańskiej agencji kosmicznej (grudzień 2004, domena publiczna): bezchmurna fizyczna Ziemia, nie mapa polityczna.',
     honesty:
@@ -111,7 +111,7 @@ export const page: MigrationPage = {
       listedBy: 'Wymienione w',
       extraLabels: {
         'odyssey-exhibit': 'Strona wystawy',
-        'fossil-wikipedia': 'Lista skamieniałości w Wikipedii',
+        'fossil-smithsonian': 'Skamieniałości człowieka w Instytucie Smithsona',
         'era-australopithecus': 'Epoka australopiteków',
         'era-erectus': 'Epoka Homo erectus',
         'era-sapiens': 'Epoka Homo sapiens',
@@ -131,7 +131,7 @@ export const page: MigrationPage = {
             'Odlew czaszki Skhul 5, wczesnego człowieka współczesnego, widok z przodu',
           imageChange: 'Przycięto; rozszerzono czarne tło.',
           hook:
-            'Globalne miejsca wczesnych znalezisk, ze źródeł Wikipedii.',
+            'Strony programu Instytutu Smithsona o pochodzeniu człowieka, z opisem wczesnych skamieniałości i przeszukiwalną kolekcją okazów. Odnośnik mapy otwiera publiczną mapę dydaktyczną miejsc znalezisk.',
         },
         'hominid-evolution': {
           title: 'Mapy ewolucji hominidów (~7 mln lat)',
@@ -153,22 +153,22 @@ export const page: MigrationPage = {
       {
         id: 'out-of-africa',
         title: 'Z Afryki: korytarze klimatyczne',
-        body: 'Ekspansja późnego plejstocenu około 70 000-50 000 lat temu to ta, która zostawiła większość pochodzenia ludzi żyjących dziś poza Afryką (syntezy genetyczne jak Bergström i in. 2020). Czynnikiem nie był jeden „pęd do odkrywania”. Okna zielonej Sahary i Lewantu, potem suche bariery, sterowały, kiedy pustynia była drogą, a kiedy murem. Nil, wybrzeża Morza Czerwonego i Bab al-Mandab to wielokrotnie omawiane korytarze; ta witryna nie wybiera jednego nieudowodnionego szlaku i nie rysuje go jako faktu.',
+        body: 'Ekspansja późnego plejstocenu w zakresie od 70 000 do 50 000 lat temu to ta, która zostawiła większość pochodzenia ludzi żyjących dziś poza Afryką (syntezy genetyczne jak Bergström i in. 2020). Czynnikiem nie był jeden „pęd do odkrywania”. Okna zielonej Sahary i Lewantu, potem suche bariery, sterowały, kiedy pustynia była drogą, a kiedy murem. Nil, wybrzeża Morza Czerwonego i Bab al-Mandab to wielokrotnie omawiane korytarze; ta witryna nie wybiera jednego nieudowodnionego szlaku i nie rysuje go jako faktu.',
       },
       {
         id: 'sahul',
         title: 'Sahul: wybrzeża, szelfy i przerwy wodne',
-        body: 'Australia, Nowa Gwinea i Tasmania były połączone jako Sahul, gdy poziom morza był niższy. Dotarcie i tak wymagało przepraw wodnych z Sundy. Madjedbebe w północnej Australii datowano na około 65 000 lat (Clarkson i in. 2017); inne przeglądy siadają później w oknie 65-50 tysięcy. Tak czy inaczej to dziesiątki tysiącleci przed Amerykami. Mieszanka czynników to glacjalny spadek poziomu morza odsłaniający szelfy, umiejętność wybrzeża i skakania po wyspach oraz tropikalne zasoby: nie wolne od lodu korytarze w głębi lądu.',
+        body: 'Australia, Nowa Gwinea i Tasmania były połączone jako Sahul, gdy poziom morza był niższy. Dotarcie i tak wymagało przepraw wodnych z Sundy. Madjedbebe w północnej Australii datowano na około 65 000 lat (Clarkson i in. 2017); inne przeglądy siadają później w oknie od 65 do 50 tysięcy. Tak czy inaczej to dziesiątki tysiącleci przed Amerykami. Mieszanka czynników to glacjalny spadek poziomu morza odsłaniający szelfy, umiejętność wybrzeża i skakania po wyspach oraz tropikalne zasoby: nie wolne od lodu korytarze w głębi lądu.',
       },
       {
         id: 'eurasia',
         title: 'Eurazja: zimny step i spóźniona Europa',
-        body: 'Współcześni ludzie byli w częściach Azji, zanim stali się liczni w Europie. Trwałą obecność europejską zwykle kładzie się około 45 000-40 000 lat temu, po populacjach neandertalczyków. Czynniki obejmują produktywność łowieckich krajobrazów stepu mamutowego w chłodnych stadiach, systemy rzeczne i powolne otwieranie wyższych szerokości, gdy klimat pozwolił. To nie ten sam zegar co Sahul.',
+        body: 'Współcześni ludzie byli w częściach Azji, zanim stali się liczni w Europie. Trwałą obecność europejską zwykle kładzie się w zakresie od 45 000 do 40 000 lat temu, po populacjach neandertalczyków. Czynniki obejmują produktywność łowieckich krajobrazów stepu mamutowego w chłodnych stadiach, systemy rzeczne i powolne otwieranie wyższych szerokości, gdy klimat pozwolił. To nie ten sam zegar co Sahul.',
       },
       {
         id: 'americas',
         title: 'Ameryki: lód, wybrzeża i wciąż ruchoma debata',
-        body: 'Beringia łączyła Syberię i Alaskę, gdy poziom morza był niski. Lądolody laurentyjski i kordylierski potem zablokowały wnętrze. Pedersen i in. 2016 argumentowali, że korytarz wolny od lodu stał się biologicznie drożny za późno dla pierwszych ludów, dlatego pacyficzna trasa przybrzeżna jest zwykłym modelem roboczym dla wejścia ~16 000-14 000 lat, z Clovis później. Ta encyklopedia używa roboczego okna witryny 15-10 tysięcy dla szerokiej obecności. Starsze twierdzenia (w tym White Sands, Nowy Meksyk) istnieją i pozostają sporne; nie są tu traktowane jako ustalone daty pierwszego przybycia. Załamanie megafauny w Amerykach to fala przybycia, którą kataloguje Przyroda: użyteczna jako kontekst, dlaczego nowy drapieżnik na nowym kontynencie ma znaczenie, nie lista gatunków do wklejenia na tę mapę.',
+        body: 'Beringia łączyła Syberię i Alaskę, gdy poziom morza był niski. Lądolody laurentyjski i kordylierski potem zablokowały wnętrze. Pedersen i in. 2016 argumentowali, że korytarz wolny od lodu stał się biologicznie drożny za późno dla pierwszych ludów, dlatego pacyficzna trasa przybrzeżna jest zwykłym modelem roboczym dla wejścia ~16 000-14 000 lat, z Clovis później. Ta encyklopedia używa roboczego okna witryny od 15 do 10 tysięcy dla szerokiej obecności. Starsze twierdzenia (w tym White Sands, Nowy Meksyk) istnieją i pozostają sporne; nie są tu traktowane jako ustalone daty pierwszego przybycia. Załamanie megafauny w Amerykach to fala przybycia, którą kataloguje Przyroda: użyteczna jako kontekst, dlaczego nowy drapieżnik na nowym kontynencie ma znaczenie, nie lista gatunków do wklejenia na tę mapę.',
       },
       {
         id: 'islands',

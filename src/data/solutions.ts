@@ -49,7 +49,7 @@ export type SolutionMeta = {
    * or image file with the Materials mass-timber card.
    */
   detailSlug?: string;
-  /** Official project pages and agency briefs — not image credits. */
+  /** Official project pages and agency briefs, not image credits. */
   sources?: readonly PrimarySource[];
 };
 
@@ -75,10 +75,10 @@ export type Solution = SolutionMeta & SolutionCopy;
  *
  * Slugs stay English in every language. Prefer technologies already running
  * at scale or in serious deployment. Label pilots honestly. Do not invent
- * impact statistics. Primary sources are official agency or project pages —
+ * impact statistics. Primary sources are official agency or project pages,
  * not blogs. Hub tiles stay on `/solutions` (no All tile). Cards live on
  * `/solutions/{tag}` and `/solutions/all`. Water encyclopedia articles
- * live at `/solutions/water/{slug}` — the shelf stays `/solutions/water`.
+ * live at `/solutions/water/{slug}`; the shelf stays `/solutions/water`.
  * Forests encyclopedia articles live at `/solutions/forests/{slug}`.
  * Cities encyclopedia articles live at `/solutions/cities/{slug}` for the
  * slugs listed in `solutions-cities.ts`, including district heating,
@@ -227,7 +227,7 @@ export const solutionMeta: SolutionMeta[] = [
     sources: [
       cite(
         'United States Environmental Protection Agency, composting wasted food',
-        'https://www.epa.gov/sustainable-management-food/reducing-impact-wasted-food-feeding-soil-and-composting',
+        'https://www.epa.gov/sustainable-management-food/composting',
       ),
     ],
   },
@@ -635,7 +635,7 @@ export const solutionMeta: SolutionMeta[] = [
     sources: [
       cite(
         'United States Environmental Protection Agency, energy recovery from waste',
-        'https://archive.epa.gov/epawaste/nonhaz/municipal/web/html/basic.html',
+        'https://www.epa.gov/smm/energy-recovery-combustion-municipal-solid-waste-msw',
       ),
     ],
   },
