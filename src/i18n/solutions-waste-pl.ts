@@ -17,6 +17,10 @@ const shafdan =
   'https://commons.wikimedia.org/wiki/File:%D7%9E%D7%A2%D7%9B%D7%9C%D7%99%D7%9D_%D7%90%D7%A0%D7%90%D7%99%D7%A8%D7%95%D7%91%D7%99%D7%99%D7%9D_%D7%91%D7%9E%D7%9B%D7%95%D7%9F_%D7%94%D7%A9%D7%A4%D7%93%22%D7%9F.jpg';
 const frauenfeld =
   'https://commons.wikimedia.org/wiki/File:PET-Flaschen-Recycling_in_Frauenfeld_(2021).jpg';
+const recology =
+  'https://commons.wikimedia.org/wiki/File:Finished_Municipal_Compost_for_Resale_at_Recology%27s_Facility.jpg';
+const cappedLandfill =
+  'https://commons.wikimedia.org/wiki/File:Landfill_gas_collection_from_capped_landfill_area.jpg';
 const ccBy = 'https://creativecommons.org/licenses/by/4.0/';
 const ccBySa4 = 'https://creativecommons.org/licenses/by-sa/4.0/';
 const ccBySa3 = 'https://creativecommons.org/licenses/by-sa/3.0/';
@@ -85,6 +89,23 @@ export const grid: Record<WasteEncyclopediaSlug, SolutionCopy> = {
     imageAlt:
       'Stosy sprasowanych bel plastikowych butelek na placu zakładu recyklingu we Frauenfeld w Szwajcarii',
     sourceLabel: 'Komisja Europejska, tworzywa sztuczne jednorazowego użytku',
+  },
+  'municipal-composting': {
+    problemTitle: 'Resztki jedzenia i odpady ogrodowe zakopywane na składowiskach',
+    fixTitle: 'Kompostowanie organiki komunalnej',
+    problem: 'Resztki jedzenia i odpady ogrodowe zakopywane na składowiskach',
+    fix: 'Kompostowanie komunalne zbiera resztki jedzenia albo odpady ogrodowe i zamienia je w kompost w kontrolowanym procesie z dostępem powietrza. W 2019 roku Stany Zjednoczone wytworzyły 66,2 miliona ton zmarnowanej żywności w handlu, gastronomii i domach, a tylko 5 procent tej żywności skompostowano.',
+    imageAlt:
+      'Wielka pryzma gotowego ciemnego kompostu w zakładzie komunalnym, maszyny i druga pryzma w tle',
+    sourceLabel: 'Agencja Ochrony Środowiska Stanów Zjednoczonych, kompostowanie',
+  },
+  'landfill-gas-capture': {
+    problemTitle: 'Metan uchodzący ze składowisk komunalnych',
+    fixTitle: 'Ujęcie i wykorzystanie gazu składowiskowego',
+    problem: 'Metan uchodzący ze składowisk komunalnych',
+    fix: 'Studnie i rury odprowadzają gaz składowiskowy do pochodni albo do instalacji energetycznej. We wrześniu 2024 roku w Stanach Zjednoczonych działały 542 projekty energetyczne na gazie składowiskowym. Ujęcie jest częściowe, a żywność na składowiskach nadal odpowiada za większość metanu, który trafia do powietrza.',
+    imageAlt: 'Rury i węże ujęcia gazu wystające przez szarą geomembranę na zamkniętej kwaterze składowiska',
+    sourceLabel: 'Agencja Ochrony Środowiska Stanów Zjednoczonych, program metanu składowiskowego',
   },
 };
 
@@ -391,6 +412,114 @@ export const detail: Record<WasteEncyclopediaSlug, WasteDetailCopy> = {
         label:
           'Fundacja Ellen MacArthur: projektowanie bez zanieczyszczenia tworzywami dzięki gospodarce o obiegu zamkniętym (Ellen MacArthur Foundation: Designing out plastic pollution with the circular economy)',
         url: src('pet-bottle-recycling', 6),
+      },
+    ],
+  },
+  'municipal-composting': {
+    title: grid['municipal-composting'].fixTitle,
+    hook: grid['municipal-composting'].fix,
+    imageAlt: grid['municipal-composting'].imageAlt,
+    caption:
+      'Komunalna pryzma kompostu z resztek jedzenia i odpadów ogrodowych w San Francisco. Zdjęcie pokazuje gotowy kompost w zakładzie miejskim; liczby na tej stronie pochodzą ze źródeł Stanów Zjednoczonych i Unii Europejskiej, nie z tego obiektu.',
+    credit: `Zdjęcie: Ckgurney, za pośrednictwem Wikimedia Commons, licencja Creative Commons Uznanie autorstwa na tych samych warunkach 3.0 (${ccBySa3}). Strona pliku: ${recology}`,
+    what: [
+      'Kompostowanie to kontrolowany rozkład materiałów organicznych przez mikroorganizmy przy dostępie powietrza. Agencja Ochrony Środowiska Stanów Zjednoczonych określa kompost jako biologicznie stabilny dodatek do gleby powstały w ten sposób. Kompostowanie komunalne to program samorządu, który zbiera odpady ogrodowe albo resztki jedzenia z domów i firm albo w punktach odbioru. Może je prowadzić miasto, hrabstwo albo związek odpadów stałych, czasem na podstawie umowy z prywatnymi przewoźnikami. Gmina może kompostować materiał sama albo wysłać go do większego zakładu. Pryzmy, długie rzędy mniej więcej dwa razy szersze niż wyższe, to najczęstsza metoda kompostowania w Stanach Zjednoczonych. Systemy zamknięte podają materiał do bębna, silosu albo podobnego zamkniętego urządzenia. Kompostowanie wymaga równowagi materiału bogatego w węgiel i w azot, wilgoci i powietrza. Agencja podaje idealną mieszankę mniej więcej trzech części materiału „brązowego” na jedną część „zielonego” objętościowo, około 30 do 1 w przeliczeniu na pierwiastkowy węgiel i azot. Materiał z fermentacji beztlenowej nie jest kompostem.',
+    ],
+    why: [
+      'W 2019 roku Stany Zjednoczone wytworzyły 66,2 miliona ton zmarnowanej żywności w handlu, gastronomii i domach, a tylko 5 procent tej żywności skompostowano. Tabela agencji dotycząca żywności podaje kompostowanie na poziomie 3 304 764 ton, czyli 4,99 procent z 66 216 242 ton, podczas gdy 39 621 902 tony, czyli 59,84 procent, trafiły na składowisko. Wcześniejsza karta materiałowa, do której odsyła strona o kompostowaniu, podaje, że w 2018 roku żywność stanowiła 24,1 procent odpadów komunalnych kierowanych na składowiska; razem z odpadami ogrodowymi, drewnem i papierem było to 51,4 procent. Żywność na składowiskach odpowiada za 58 procent emisji metanu ze składowisk do atmosfery. Składowiska odpadów komunalnych były trzecim co do wielkości źródłem metanu związanego z działalnością człowieka w Stanach Zjednoczonych i dały około 14 procent tych emisji w 2022 roku. Kompostowanie zajmuje czwarty szczebel skali zmarnowanej żywności, poniżej zapobiegania, przekazywania żywności, przetwarzania na nowe produkty, paszy dla zwierząt oraz fermentacji beztlenowej z pożytecznym użyciem pofermentu. W Unii Europejskiej w 2018 roku na składowiska trafiło 24 procent odpadów komunalnych, a dyrektywa składowiskowa ogranicza ten udział do 10 procent do 2035 roku. Komunikat Komisji Europejskiej zapisuje, że od 31 grudnia 2023 roku bioodpady muszą być zbierane selektywnie albo przetwarzane u źródła.',
+    ],
+    read: [
+      'Wskaźnik kompostowania to nie to samo co wskaźnik recyklingu opakowań. Liczba 5 procent dotyczy zmarnowanej żywności z handlu, gastronomii i domów, a nie odpadów ogrodowych. Gotowy kompost może trafić na pola, do parków, na pobocza i do innych zastosowań glebowych, które wymienia agencja. Temperatura pryzmy od 131 do 160 stopni Fahrenheita sprzyja szybkiemu rozkładowi i niszczy patogeny oraz nasiona chwastów; kompost handlowy zwykle przechodzi ten gorący, termofilny etap. Selektywna zbiórka ma znaczenie, bo plastik, szkło i naklejki z owoców psują pryzmę. Zapobieganie, przekazywanie żywności i przetwarzanie na nowe produkty nadal stoją wyżej niż kompostowanie, bo zostawiają żywność jako żywność.',
+    ],
+    limits: [
+      'Kompostowanie pomaga tylko wtedy, gdy gotowy kompost jest używany. Herbicydy, opakowania i naklejki muszą pozostać poza surowcem. Pryzmy przydomowe zwykle nie nagrzewają się na tyle, by rozłożyć mięso, kości i nabiał. Szacunek kompostowania za 2019 rok korzystał z danych zgłoszonych przez stany i nie uzupełniał luk tam, gdzie raportów nie było, więc udział krajowy jest szacunkiem. Kompostowanie nie zastępuje ograniczania marnowania żywności. Ujęcie gazu składowiskowego, które ma własną stronę, dotyczy metanu z odpadów już zakopanych.',
+    ],
+    sources: [
+      {
+        label:
+          'Agencja Ochrony Środowiska Stanów Zjednoczonych: kompostowanie (United States Environmental Protection Agency (EPA): Composting)',
+        url: src('municipal-composting', 0),
+      },
+      {
+        label:
+          'Agencja Ochrony Środowiska Stanów Zjednoczonych: podejścia do kompostowania (United States Environmental Protection Agency (EPA): Approaches to Composting)',
+        url: src('municipal-composting', 1),
+      },
+      {
+        label:
+          'Agencja Ochrony Środowiska Stanów Zjednoczonych: żywność, dane o materiale (United States Environmental Protection Agency (EPA): Food, material-specific data)',
+        url: src('municipal-composting', 2),
+      },
+      {
+        label:
+          'Agencja Ochrony Środowiska Stanów Zjednoczonych: raport o zmarnowanej żywności za 2019 rok, dokument (United States Environmental Protection Agency (EPA): 2019 Wasted Food Report (PDF))',
+        url: src('municipal-composting', 3),
+      },
+      {
+        label:
+          'Agencja Ochrony Środowiska Stanów Zjednoczonych: skala zmarnowanej żywności (United States Environmental Protection Agency (EPA): Wasted Food Scale)',
+        url: src('municipal-composting', 4),
+      },
+      {
+        label: 'Komisja Europejska: odpady składowane (European Commission: Landfill waste)',
+        url: src('municipal-composting', 5),
+      },
+      {
+        label:
+          'Komisja Europejska: unijne ramy polityki dotyczące tworzyw biopochodnych, biodegradowalnych i kompostowalnych, COM(2022) 682 final, dokument (European Commission: EU policy framework on biobased, biodegradable and compostable plastics, COM(2022) 682 final (PDF))',
+        url: src('municipal-composting', 6),
+      },
+    ],
+  },
+  'landfill-gas-capture': {
+    title: grid['landfill-gas-capture'].fixTitle,
+    hook: grid['landfill-gas-capture'].fix,
+    imageAlt: grid['landfill-gas-capture'].imageAlt,
+    caption:
+      'Rury i głowice studni ujęcia gazu składowiskowego na zamkniętej kwaterze, zdjęcie z 30 marca 2015 roku. Ta strona nie podaje liczb pracy tego obiektu; jej liczby pochodzą z programu Agencji Ochrony Środowiska Stanów Zjednoczonych dotyczącego gazu składowiskowego.',
+    credit: `Zdjęcie: Z22, za pośrednictwem Wikimedia Commons, licencja Creative Commons Uznanie autorstwa na tych samych warunkach 4.0 (${ccBySa4}). Strona pliku: ${cappedLandfill}`,
+    what: [
+      'Gaz składowiskowy powstaje przy rozkładzie odpadów organicznych na składowisku. Agencja Ochrony Środowiska Stanów Zjednoczonych podaje, że składa się mniej więcej w 50 procentach z metanu, w 50 procentach z dwutlenku węgla i z niewielkiej ilości innych związków organicznych. Gdy odpady dopiero trafiają na składowisko, rozkładają się przy dostępie powietrza i metanu prawie nie ma. Zwykle w czasie krótszym niż jeden rok ustalają się warunki bez powietrza i zaczynają działać bakterie wytwarzające metan. Ujęcie zwykle zaczyna się po zamknięciu kwatery na nowe odpady. Najczęstszy układ wierci pionowe studnie w masie odpadów i łączy głowice rurami, które dmuchawa albo podciśnienie ciągną do jednego punktu. Poziome rowy stosuje się tam, gdzie składowanie jeszcze trwa. Dalej gaz można spalić w pochodni albo skierować do projektu energetycznego. Wytwarzanie energii elektrycznej, bezpośrednie użycie gazu o średniej wartości opałowej i podniesienie jakości do gazu odnawialnego to trzy główne typy projektów.',
+    ],
+    why: [
+      'Składowiska odpadów komunalnych są trzecim co do wielkości źródłem metanu związanego z działalnością człowieka w Stanach Zjednoczonych i dały około 14,4 procent tych emisji w 2022 roku. Agencja przyrównuje metan ze składowisk w 2022 roku do rocznych emisji gazów cieplarnianych ponad 24,0 miliona benzynowych samochodów osobowych albo do dwutlenku węgla z rocznego zużycia energii ponad 13,1 miliona domów. Metan zatrzymuje ciepło co najmniej 28 razy skuteczniej niż dwutlenek węgla w okresie 100 lat, według piątego raportu oceniającego Międzyrządowego Zespołu do spraw Zmian Klimatu. We wrześniu 2024 roku w Stanach Zjednoczonych działały 542 projekty energetyczne na gazie składowiskowym i było 444 składowiska będące dobrymi kandydatami do takich projektów. Około 63 procent działających projektów wytwarza energię elektryczną, około 17 procent używa gazu bezpośrednio, a około 20 procent wytwarza gaz odnawialny. Program metanu składowiskowego, uruchomiony w grudniu 1994 roku z 25 partnerami, jest dobrowolny i zachęca do ujęcia oraz wykorzystania tego gazu.',
+    ],
+    read: [
+      'Wartość opałowa gazu składowiskowego wynosi od 350 do 600 brytyjskich jednostek cieplnych na stopę sześcienną, mniej więcej połowę wartości gazu ziemnego. Oczyszczanie wstępne usuwa wilgoć; dalsze oczyszczanie może usunąć siloksany i siarkę; oczyszczanie zaawansowane może podnieść udział metanu do gazu sieciowego albo paliwa do pojazdów. Baza programu nie jest pełnym spisem wszystkich składowisk komunalnych. Żywność to osobne ograniczenie: skala zmarnowanej żywności zauważa, że żywność rozkłada się szybko, więc duża część powstającego z niej metanu może ujść, zanim system ujęcia go złapie. Kompostowanie i fermentacja beztlenowa, które mają własne strony, zatrzymują organikę poza składowiskiem.',
+    ],
+    limits: [
+      'Ujęcie jest częściowe. Studnie i przykrycia nie zbierają każdej stopy sześciennej gazu, a operatorzy muszą stroić pole studni. Pochodnia niszczy metan bez wykorzystania energii. Projekt gazowy nie zatrzymuje napływu nowych odpadów i nie odzyskuje składników odżywczych zakopanej żywności. Liczba projektów z września 2024 roku to migawka bazy programu, która według agencji nie jest wyczerpująca. Ograniczanie marnowania żywności i niewyrzucanie organiki na składowiska nadal stoją wyżej w hierarchii odpadów niż ujęcie gazu z odpadów już zakopanych.',
+    ],
+    sources: [
+      {
+        label:
+          'Agencja Ochrony Środowiska Stanów Zjednoczonych: program metanu składowiskowego (United States Environmental Protection Agency (EPA): Landfill Methane Outreach Program (LMOP))',
+        url: src('landfill-gas-capture', 0),
+      },
+      {
+        label:
+          'Agencja Ochrony Środowiska Stanów Zjednoczonych: podstawowe informacje o gazie składowiskowym (United States Environmental Protection Agency (EPA): Basic Information about Landfill Gas)',
+        url: src('landfill-gas-capture', 1),
+      },
+      {
+        label:
+          'Agencja Ochrony Środowiska Stanów Zjednoczonych: częste pytania o gaz składowiskowy (United States Environmental Protection Agency (EPA): Frequent Questions about Landfill Gas)',
+        url: src('landfill-gas-capture', 2),
+      },
+      {
+        label:
+          'Agencja Ochrony Środowiska Stanów Zjednoczonych: o programie metanu składowiskowego (United States Environmental Protection Agency (EPA): About the Landfill Methane Outreach Program)',
+        url: src('landfill-gas-capture', 3),
+      },
+      {
+        label:
+          'Agencja Ochrony Środowiska Stanów Zjednoczonych: dane projektów energetycznych na gazie składowiskowym (United States Environmental Protection Agency (EPA): Landfill Gas Energy Project Data)',
+        url: src('landfill-gas-capture', 4),
+      },
+      {
+        label:
+          'Agencja Ochrony Środowiska Stanów Zjednoczonych: skala zmarnowanej żywności (United States Environmental Protection Agency (EPA): Wasted Food Scale)',
+        url: src('landfill-gas-capture', 5),
       },
     ],
   },

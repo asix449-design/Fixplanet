@@ -8,6 +8,8 @@ export const wasteEncyclopediaSlugs = [
   'food-waste-reduction',
   'anaerobic-digesters',
   'pet-bottle-recycling',
+  'municipal-composting',
+  'landfill-gas-capture',
 ] as const;
 
 export type WasteEncyclopediaSlug = (typeof wasteEncyclopediaSlugs)[number];
@@ -131,6 +133,28 @@ export const wasteEncyclopediaMeta: { slug: WasteEncyclopediaSlug; image: WasteI
       'CC BY-SA 4.0',
       bySa4,
       'https://commons.wikimedia.org/wiki/File:PET-Flaschen-Recycling_in_Frauenfeld_(2021).jpg',
+    ),
+  },
+  {
+    slug: 'municipal-composting',
+    image: img(
+      'municipal-composting.jpg',
+      1280,
+      960,
+      'CC BY-SA 3.0',
+      bySa3,
+      'https://commons.wikimedia.org/wiki/File:Finished_Municipal_Compost_for_Resale_at_Recology%27s_Facility.jpg',
+    ),
+  },
+  {
+    slug: 'landfill-gas-capture',
+    image: img(
+      'landfill-gas-capture.jpg',
+      1280,
+      960,
+      'CC BY-SA 4.0',
+      bySa4,
+      'https://commons.wikimedia.org/wiki/File:Landfill_gas_collection_from_capped_landfill_area.jpg',
     ),
   },
 ];

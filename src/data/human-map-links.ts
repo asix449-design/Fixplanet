@@ -11,7 +11,7 @@ export type HumanMapLinkId = (typeof humanMapLinkIds)[number];
 
 export type HumanMapExtraId =
   | 'odyssey-exhibit'
-  | 'fossil-wikipedia'
+  | 'fossil-smithsonian'
   | 'era-australopithecus'
   | 'era-erectus'
   | 'era-sapiens';
@@ -25,14 +25,14 @@ export type HumanMapLinkMeta = {
   image: ImageCredit;
 };
 
-/** Cartetika listed these maps — attribution only, not a primary paper. */
+/** Cartetika listed these maps: attribution only, not a primary paper. */
 export const cartetikaRoundup = cite(
   'Cartetika: maps of early human migrations',
   'https://cartetika.ru/tpost/xbc3v1db01-karti-rannih-migratsii-lyudei',
 );
 
 /**
- * Public teaching maps for the Humans shelf. Link out only — no iframes.
+ * Public teaching maps for the Humans shelf. Link out only, no iframes.
  * Verify hosts before changing URLs. Do not invent arrival years here.
  */
 export const humanMapLinkMeta: readonly HumanMapLinkMeta[] = [
@@ -67,13 +67,13 @@ export const humanMapLinkMeta: readonly HumanMapLinkMeta[] = [
     href: 'https://googlemapsmania.blogspot.com/2020/03/out-of-africa-story-of-human-migration.html',
     extras: [
       {
-        id: 'fossil-wikipedia',
-        href: 'https://en.wikipedia.org/wiki/List_of_human_evolution_fossils',
+        id: 'fossil-smithsonian',
+        href: 'https://humanorigins.si.edu/evidence/human-fossils',
       },
     ],
     source: cite(
-      'Wikipedia: List of human evolution fossils',
-      'https://en.wikipedia.org/wiki/List_of_human_evolution_fossils',
+      'Smithsonian Institution Human Origins Program: Human Fossils',
+      'https://humanorigins.si.edu/evidence/human-fossils',
     ),
   },
   {

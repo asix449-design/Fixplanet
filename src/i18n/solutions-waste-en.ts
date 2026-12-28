@@ -64,6 +64,24 @@ const petFood =
 const petEpa =
   'https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/plastics-material-specific-data';
 const petMech = 'https://www.epa.gov/plastics/advanced-recycling-plastics';
+const compostPage = 'https://www.epa.gov/sustainable-management-food/composting';
+const compostApproaches = 'https://www.epa.gov/sustainable-management-food/approaches-composting';
+const foodData =
+  'https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/food-material-specific-data';
+const wastedFoodPdf =
+  'https://www.epa.gov/system/files/documents/2024-04/2019-wasted-food-report_508_opt_ec_4.23correction.pdf';
+const landfillEu = 'https://environment.ec.europa.eu/topics/waste-and-recycling/landfill-waste_en';
+const biowastePdf =
+  'https://environment.ec.europa.eu/system/files/2022-12/COM_2022_682_1_EN_ACT_part1_v4.pdf';
+const lmopHub = 'https://www.epa.gov/lmop';
+const lfgBasics = 'https://www.epa.gov/lmop/basic-information-about-landfill-gas';
+const lfgFaq = 'https://www.epa.gov/lmop/frequent-questions-about-landfill-gas';
+const lmopAbout = 'https://www.epa.gov/lmop/about-landfill-methane-outreach-program';
+const lmopData = 'https://www.epa.gov/lmop/landfill-gas-energy-project-data';
+const recology =
+  'https://commons.wikimedia.org/wiki/File:Finished_Municipal_Compost_for_Resale_at_Recology%27s_Facility.jpg';
+const cappedLandfill =
+  'https://commons.wikimedia.org/wiki/File:Landfill_gas_collection_from_capped_landfill_area.jpg';
 const ccBy = 'https://creativecommons.org/licenses/by/4.0/';
 const ccBySa4 = 'https://creativecommons.org/licenses/by-sa/4.0/';
 const ccBySa3 = 'https://creativecommons.org/licenses/by-sa/3.0/';
@@ -133,6 +151,23 @@ export const grid: Record<WasteEncyclopediaSlug, SolutionCopy> = {
     imageAlt:
       'Stacked bales of compressed plastic drink bottles in the yard of a recycling plant in Frauenfeld, Switzerland',
     sourceLabel: 'European Commission, Single-use plastics',
+  },
+  'municipal-composting': {
+    problemTitle: 'Food scraps and garden waste buried in landfills',
+    fixTitle: 'Municipal organics composting',
+    problem: 'Food scraps and garden waste buried in landfills',
+    fix: 'Municipal composting collects food scraps or yard trimmings and turns them into compost in a managed aerobic process. In 2019 the United States generated 66.2 million tons of wasted food in retail, food service and homes, and only 5 percent of that wasted food was composted.',
+    imageAlt:
+      'A large pile of finished dark compost at a municipal organics facility, with machinery and a second pile behind it',
+    sourceLabel: 'EPA, Composting',
+  },
+  'landfill-gas-capture': {
+    problemTitle: 'Methane escaping from municipal landfills',
+    fixTitle: 'Landfill gas capture and use',
+    problem: 'Methane escaping from municipal landfills',
+    fix: 'Wells and pipes pull landfill gas to a flare or an energy plant. As of September 2024 the United States had 542 operational landfill-gas energy projects. Capture is partial, and food waste in landfills still accounts for most of the methane that reaches the air.',
+    imageAlt: 'Gas-collection pipes and hoses rising through a gray geomembrane cap on a landfill cell',
+    sourceLabel: 'EPA, Landfill Methane Outreach Program',
   },
 };
 
@@ -388,6 +423,92 @@ export const detail: Record<WasteEncyclopediaSlug, WasteDetailCopy> = {
         label: 'Ellen MacArthur Foundation: Designing out plastic pollution with the circular economy',
         url: 'https://ellenmacarthurfoundation.org/topics/plastics/overview',
       },
+    ],
+  },
+  'municipal-composting': {
+    title: 'Municipal organics composting',
+    hook: grid['municipal-composting'].fix,
+    imageAlt: grid['municipal-composting'].imageAlt,
+    caption:
+      'A municipal compost pile made from food scraps and yard debris in San Francisco. The photograph shows finished compost at a city organics facility; the figures on this page come from United States and European Union sources, not from this plant.',
+    credit: `Photo: Ckgurney, via Wikimedia Commons, licence Creative Commons Attribution-ShareAlike 3.0 (${ccBySa3}). File page: ${recology}`,
+    what: [
+      'Composting is the managed, aerobic decomposition of organic materials by microorganisms. The United States Environmental Protection Agency defines compost as a biologically stable soil amendment produced that way. Municipal composting is a local government programme that collects yard trimmings or food scraps from homes and businesses, or at drop-off sites. A town, city, county or solid-waste district may run it, sometimes under contract with private haulers. The municipality may compost the material itself or send it to a larger plant. Windrows, long rows roughly twice as wide as they are high, are the most common composting method in the United States. In-vessel systems feed material into a drum, silo or similar enclosed unit. Composting needs a balance of carbon-rich and nitrogen-rich material, moisture and oxygen. The agency gives an ideal mix of roughly three parts browns to one part greens by volume, about 30 to 1 as elemental carbon to nitrogen. Material produced by anaerobic digestion is not compost.',
+    ],
+    why: [
+      'In 2019 the United States generated 66.2 million tons of wasted food in food retail, food service and homes, and only 5 percent of that wasted food was composted. The agency food table puts composting at 3,304,764 tons, 4.99 percent of 66,216,242 tons, while 39,621,902 tons, 59.84 percent, went to landfill. An earlier materials fact sheet cited on the composting page says food was 24.1 percent of municipal solid waste sent to landfills in 2018; with yard trimmings, wood and paper it was 51.4 percent. Food in landfills is responsible for 58 percent of landfill methane emissions to the atmosphere. Municipal solid waste landfills were the third largest source of human-related methane in the United States, accounting for about 14 percent of those emissions in 2022. Composting sits in the fourth tier of the Wasted Food Scale, below prevention, donation, upcycling, animal feed, and anaerobic digestion with beneficial use of the digestate. In the European Union, 24 percent of municipal waste was landfilled in 2018, and the Landfill Directive limits that share to 10 percent by 2035. A European Commission communication records that, as of 31 December 2023, biowaste must be separately collected or recycled at source.',
+    ],
+    read: [
+      'A composting rate is not the same as a recycling rate for packaging. The 5 percent figure covers wasted food from retail, food service and homes, not yard trimmings. Finished compost can go to farms, parks, roadside work and other soil uses listed by the agency. Pile temperatures of 131 to 160 degrees Fahrenheit support rapid decomposition and destroy pathogens and weed seeds; commercial compost typically goes through that hot, thermophilic stage. Separate collection matters because plastic, glass and produce stickers spoil a pile. Prevention, donation and upcycling still rank above composting, because they keep food as food.',
+    ],
+    limits: [
+      'Composting helps only when the finished compost is used. Contaminants such as herbicides, packaging and stickers have to stay out of the feedstock. Home piles usually do not get hot enough to break down meat, bones and dairy. The 2019 composting estimate used state-reported data and did not fill gaps for states without reports, so the national share is an estimate. Composting does not replace cutting wasted food in the first place. Landfill-gas capture, which has its own page, treats methane from waste that has already been buried.',
+    ],
+    sources: [
+      { label: 'United States Environmental Protection Agency (EPA): Composting', url: compostPage },
+      {
+        label: 'United States Environmental Protection Agency (EPA): Approaches to Composting',
+        url: compostApproaches,
+      },
+      {
+        label: 'United States Environmental Protection Agency (EPA): Food, material-specific data',
+        url: foodData,
+      },
+      {
+        label: 'United States Environmental Protection Agency (EPA): 2019 Wasted Food Report (PDF)',
+        url: wastedFoodPdf,
+      },
+      { label: 'United States Environmental Protection Agency (EPA): Wasted Food Scale', url: fwScale },
+      { label: 'European Commission: Landfill waste', url: landfillEu },
+      {
+        label:
+          'European Commission: EU policy framework on biobased, biodegradable and compostable plastics, COM(2022) 682 final (PDF)',
+        url: biowastePdf,
+      },
+    ],
+  },
+  'landfill-gas-capture': {
+    title: 'Landfill gas capture and use',
+    hook: grid['landfill-gas-capture'].fix,
+    imageAlt: grid['landfill-gas-capture'].imageAlt,
+    caption:
+      'Landfill-gas collection pipes and wellheads on a capped landfill cell, photographed on 30 March 2015. This page has no operating figures for this site; its numbers come from the United States Environmental Protection Agency landfill-gas programme.',
+    credit: `Photo: Z22, via Wikimedia Commons, licence Creative Commons Attribution-ShareAlike 4.0 (${ccBySa4}). File page: ${cappedLandfill}`,
+    what: [
+      'Landfill gas is a natural product of organic waste decomposing in a landfill. The United States Environmental Protection Agency says it is roughly 50 percent methane, 50 percent carbon dioxide and a small amount of other organic compounds. When waste is first buried it decays with oxygen and little methane forms. Typically within less than one year, conditions without oxygen take over and methane-producing bacteria begin to work. Collection usually starts after a cell is closed to new waste. The most common system drills vertical wells into the waste and connects the wellheads to pipes that a blower or vacuum draws toward a central point. Horizontal trenches are used where filling is still active. From there the gas can be flared or sent to an energy project. Electricity generation, direct use of the medium-heating-value gas, and upgrading to renewable natural gas are the three main project types.',
+    ],
+    why: [
+      'Municipal solid waste landfills are the third-largest source of human-related methane emissions in the United States, accounting for about 14.4 percent of those emissions in 2022. The agency equates the 2022 landfill methane with the yearly greenhouse-gas emissions of more than 24.0 million gasoline passenger vehicles, or the carbon dioxide from the yearly energy use of more than 13.1 million homes. Methane is at least 28 times more effective than carbon dioxide at trapping heat over 100 years, citing the fifth assessment report of the Intergovernmental Panel on Climate Change. As of September 2024 there were 542 operational landfill-gas energy projects in the United States and 444 landfills that were good candidates for projects. About 63 percent of operational projects generate electricity, about 17 percent use the gas directly, and about 20 percent make renewable natural gas. The Landfill Methane Outreach Program, launched in December 1994 with 25 partners, is a voluntary programme that encourages recovery and use of this gas.',
+    ],
+    read: [
+      'Landfill gas has a heating value of 350 to 600 British thermal units per cubic foot, about half that of natural gas. Primary treatment removes moisture; further cleaning can take out siloxanes and sulfur; advanced treatment can raise the methane share for pipeline gas or vehicle fuel. The programme database is not a full census of every municipal landfill. Food waste is a separate limit: the Wasted Food Scale notes that food decays quickly, so much of the methane it produces can escape before a collection system captures it. Composting and anaerobic digestion, which have their own pages, keep organics out of the landfill in the first place.',
+    ],
+    limits: [
+      'Capture is partial. Wells and covers do not collect every cubic foot of gas, and operators have to tune the wellfield. Flaring destroys methane without using the energy. A gas project does not stop new waste from arriving, and it does not recover the nutrients in buried food. The September 2024 project count is a snapshot of the programme database, which the agency says is not exhaustive. Cutting wasted food and keeping organics out of landfills still sit higher on the waste hierarchy than capturing gas from waste that has already been buried.',
+    ],
+    sources: [
+      {
+        label: 'United States Environmental Protection Agency (EPA): Landfill Methane Outreach Program (LMOP)',
+        url: lmopHub,
+      },
+      {
+        label: 'United States Environmental Protection Agency (EPA): Basic Information about Landfill Gas',
+        url: lfgBasics,
+      },
+      {
+        label: 'United States Environmental Protection Agency (EPA): Frequent Questions about Landfill Gas',
+        url: lfgFaq,
+      },
+      {
+        label:
+          'United States Environmental Protection Agency (EPA): About the Landfill Methane Outreach Program',
+        url: lmopAbout,
+      },
+      {
+        label: 'United States Environmental Protection Agency (EPA): Landfill Gas Energy Project Data',
+        url: lmopData,
+      },
+      { label: 'United States Environmental Protection Agency (EPA): Wasted Food Scale', url: fwScale },
     ],
   },
 };
