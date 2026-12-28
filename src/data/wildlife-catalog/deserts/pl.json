@@ -804,6 +804,72 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "short-beaked-echidna": {
+      "commonName": "Kolczatka australijska",
+      "nameSource": "https://api.gbif.org/v1/species/2433378/vernacularNames?limit=1000",
+      "hook": "Ten kolczasty ssak składa jaja i długim, lepkim językiem zbiera mrówki oraz termity.",
+      "imageAlt": "Kolczatka australijska z gęstym brązowym futrem, jasnymi kolcami i wąskim pyskiem idzie po zielonej trawie",
+      "what": "Kolczatka australijska to ssak pokryty futrem i kolcami. Ma od 30 do 40 cm długości i waży od 2 do 7 kg. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za najmniejszej troski.",
+      "range": "Występuje w całej Australii, w tym na Tasmanii, oraz na Nowej Gwinei. Zamieszkuje pustynie i suche, rzadkie lasy, a także sawanny i lasy deszczowe.",
+      "story": "Silnymi przednimi łapami kolczatka rozkopuje gniazda mrówek i termitów. Nie ma zębów i rozciera pokarm twardymi zgrubieniami w głębi pyska. Samica składa do torby jedno miękkie jajo, z którego po około 10 dniach wykluwa się młode.",
+      "when": "W ocenie globalnej Międzynarodowej Unii Ochrony Przyrody, przeprowadzonej w 2015 roku i opublikowanej w 2016 roku, gatunek uznano za najmniejszej troski, a jego populację za stabilną. Ocena ta jest oznaczona jako wymagająca aktualizacji.",
+      "humanRole": "W większości zasięgu nie ma poważnych zagrożeń, ale w niektórych częściach Nowej Gwinei kolczatki są nadmiernie odławiane dla mięsa. Giną również na drogach. Ochrona naturalnych siedlisk i monitorowanie śmiertelności na drogach pomagają zachować lokalne populacje.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Tachyglossus aculeatus, Czerwona Lista Gatunków Zagrożonych (ocena globalna, 2016 rok)",
+          "url": "https://www.iucnredlist.org/species/41312/21964662"
+        },
+        {
+          "label": "Muzeum Zoologiczne Uniwersytetu Michigan, Animal Diversity Web: Tachyglossus aculeatus",
+          "url": "https://animaldiversity.org/accounts/Tachyglossus_aculeatus/"
+        },
+        {
+          "label": "Globalny System Informacji o Różnorodności Biologicznej: Tachyglossus aculeatus, nazwy zwyczajowe",
+          "url": "https://api.gbif.org/v1/species/2433378/vernacularNames?limit=1000"
+        },
+        {
+          "label": "Tēzaurs, słownik języka łotewskiego: ehidna",
+          "url": "https://tezaurs.lv/ehidna"
+        }
+      ],
+      "image": {
+        "caption": "Kolczatka australijska szukająca pokarmu na Tasmanii w Australii.",
+        "credit": "Zdjęcie: Charles J. Sharp, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "burrowing-owl": {
+      "commonName": "Pójdźka ziemna",
+      "nameSource": "https://api.gbif.org/v1/species/2497240/vernacularNames?limit=1000",
+      "hook": "Ta mała sowa często jest aktywna w ciągu dnia i wychowuje młode pod ziemią.",
+      "imageAlt": "Pójdźka ziemna stoi na długich nogach; ma jasnożółte oczy, białe brwi i brązowe pióra pokryte białymi plamkami",
+      "what": "Pójdźka ziemna to mała sowa o wysokości od 19 do 25 cm i masie od 127 do 255 g. Ma długie nogi, krótki ogon i żółte oczy. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za najmniejszej troski.",
+      "range": "Występuje w Ameryce Północnej i Południowej, od Kanady po Argentynę, a także w części Karaibów. Preferuje otwarte tereny z rzadką roślinnością, w tym pustynie, łąki i sawanny.",
+      "story": "Sowy te często gniazdują w norach opuszczonych przez pieski preriowe i inne zwierzęta. Polują głównie o świcie i o zmierzchu, chwytając owady, małe ssaki i inne drobne zwierzęta, a czasem zawisają nad ziemią w poszukiwaniu zdobyczy.",
+      "when": "W ocenie globalnej Międzynarodowej Unii Ochrony Przyrody, przeprowadzonej w 2025 roku i opublikowanej w 2025 roku, gatunek uznano za najmniejszej troski, a jego populację za stabilną.",
+      "humanRole": "Głównym zagrożeniem jest utrata siedlisk w związku z rozwojem osiedli i działalności człowieka. Zachowanie otwartych krajobrazów i nor, od których zależą te sowy, zapewnia im miejsca do gniazdowania i schronienia.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Athene cunicularia, Czerwona Lista Gatunków Zagrożonych (ocena globalna, 2025 rok)",
+          "url": "https://www.iucnredlist.org/species/22689353/281015958"
+        },
+        {
+          "label": "Muzeum Zoologiczne Uniwersytetu Michigan, Animal Diversity Web: Athene cunicularia",
+          "url": "https://animaldiversity.org/accounts/Athene_cunicularia/"
+        },
+        {
+          "label": "Globalny System Informacji o Różnorodności Biologicznej: Athene cunicularia, nazwy zwyczajowe",
+          "url": "https://api.gbif.org/v1/species/2497240/vernacularNames?limit=1000"
+        }
+      ],
+      "image": {
+        "caption": "Pójdźka ziemna na otwartym terenie w Kalifornii w Stanach Zjednoczonych.",
+        "credit": "Zdjęcie: Frank Schulenburg, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

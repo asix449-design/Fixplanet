@@ -803,6 +803,72 @@
         "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "short-beaked-echidna": {
+      "commonName": "Īspurna skudrezis",
+      "nameSource": "https://tezaurs.lv/ehidna",
+      "hook": "Šis dzeloņainais zīdītājs dēj olas un ar garu, lipīgu mēli ķer skudras un termītus.",
+      "imageAlt": "Īspurna skudrezis ar biezu brūnu kažoku, gaišām adatām un šauru purnu iet pa zaļu zāli",
+      "what": "Īspurna skudrezis ir zīdītājs, kura ķermeni klāj kažoks un adatas. Tā garums ir no 30 līdz 40 cm, un svars ir no 2 līdz 7 kg. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā vismazāk apdraudētu.",
+      "range": "Tas dzīvo visā Austrālijā, arī Tasmānijā, un Jaungvinejā. Tā dzīvotnes ir tuksneši un sausi, skraji meži, kā arī savannas un lietus meži.",
+      "story": "Ar spēcīgajām priekškājām skudrezis izrok skudru un termītu ligzdas. Tam nav zobu, un barību tas saberž ar cietiem spilventiņiem mutes dziļumā. Mātīte savā somā iedēj vienu mīkstu olu, no kuras pēc aptuveni 10 dienām izšķiļas mazulis.",
+      "when": "Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā novērtējumā, kas veikts 2015. gadā un publicēts 2016. gadā, suga atzīta par vismazāk apdraudētu, un tās populācija ir stabila. Šis novērtējums ir atzīmēts kā tāds, kas jāatjaunina.",
+      "humanRole": "Lielākajā daļā areāla nav nopietnu draudu, taču dažos Jaungvinejas apgabalos skudrežus pārāk daudz medī pārtikai. Tie iet bojā arī uz ceļiem. Dabisko dzīvotņu aizsardzība un uz ceļiem bojā gājušo dzīvnieku uzskaite palīdz saglabāt vietējās populācijas.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Tachyglossus aculeatus, Apdraudēto sugu Sarkanais saraksts (globālais novērtējums, 2016. gads)",
+          "url": "https://www.iucnredlist.org/species/41312/21964662"
+        },
+        {
+          "label": "Mičiganas Universitātes Zooloģijas muzejs, Animal Diversity Web: Tachyglossus aculeatus",
+          "url": "https://animaldiversity.org/accounts/Tachyglossus_aculeatus/"
+        },
+        {
+          "label": "Globālā bioloģiskās daudzveidības informācijas sistēma: Tachyglossus aculeatus, sugas nosaukumi dažādās valodās",
+          "url": "https://api.gbif.org/v1/species/2433378/vernacularNames?limit=1000"
+        },
+        {
+          "label": "Tēzaurs, latviešu valodas vārdnīca: ehidna",
+          "url": "https://tezaurs.lv/ehidna"
+        }
+      ],
+      "image": {
+        "caption": "Īspurna skudrezis meklē barību Tasmānijā, Austrālijā.",
+        "credit": "Foto: Charles J. Sharp, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "burrowing-owl": {
+      "commonName": "Racējapogs",
+      "nameSource": "https://api.gbif.org/v1/species/2497240/vernacularNames?limit=1000",
+      "hook": "Šī mazā pūce bieži ir aktīva dienas laikā un mazuļus audzina pazemē.",
+      "imageAlt": "Racējapogs stāv uz garām kājām; tam ir spilgti dzeltenas acis, baltas uzacis un brūnas spalvas ar baltiem plankumiem",
+      "what": "Racējapogs ir maza pūce, kuras augstums ir no 19 līdz 25 cm un svars ir no 127 līdz 255 g. Tam ir garas kājas, īsa aste un dzeltenas acis. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā vismazāk apdraudētu.",
+      "range": "Tas dzīvo Ziemeļamerikā un Dienvidamerikā no Kanādas līdz Argentīnai, kā arī dažviet Karību jūras reģionā. Pūce dod priekšroku atklātām vietām ar skraju veģetāciju, tostarp tuksnešiem, zālājiem un savannām.",
+      "story": "Šīs pūces bieži ligzdo alās, ko pametuši prēriju suņi un citi dzīvnieki. Tās medī galvenokārt saullēktā un saulrietā, ķerot kukaiņus, mazus zīdītājus un citus sīkus dzīvniekus, un dažkārt, meklējot medījumu, lidinās virs zemes.",
+      "when": "Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā novērtējumā, kas veikts 2025. gadā un publicēts 2025. gadā, suga atzīta par vismazāk apdraudētu, un tās populācija ir stabila.",
+      "humanRole": "Galvenais drauds ir dzīvotņu zudums, paplašinoties apdzīvotām vietām un cilvēku darbībai. Saglabājot atklātas ainavas un alas, no kurām šīs pūces ir atkarīgas, tām tiek nodrošinātas ligzdošanas un patvēruma vietas.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Athene cunicularia, Apdraudēto sugu Sarkanais saraksts (globālais novērtējums, 2025. gads)",
+          "url": "https://www.iucnredlist.org/species/22689353/281015958"
+        },
+        {
+          "label": "Mičiganas Universitātes Zooloģijas muzejs, Animal Diversity Web: Athene cunicularia",
+          "url": "https://animaldiversity.org/accounts/Athene_cunicularia/"
+        },
+        {
+          "label": "Globālā bioloģiskās daudzveidības informācijas sistēma: Athene cunicularia, sugas nosaukumi dažādās valodās",
+          "url": "https://api.gbif.org/v1/species/2497240/vernacularNames?limit=1000"
+        }
+      ],
+      "image": {
+        "caption": "Racējapogs atklātā vietā Kalifornijā, Amerikas Savienotajās Valstīs.",
+        "credit": "Foto: Frank Schulenburg, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }

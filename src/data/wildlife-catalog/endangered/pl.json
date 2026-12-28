@@ -1646,6 +1646,76 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa 2.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "indri": {
+      "commonName": "Indris krótkoogonowy",
+      "nameSource": "https://api.gbif.org/v1/species/2436432/vernacularNames?limit=1000",
+      "hook": "Największy żyjący lemur wypełnia lasy deszczowe Madagaskaru głośnymi pieśniami, które niosą się na wiele kilometrów.",
+      "imageAlt": "Czarno-biały indris krótkoogonowy z dużymi okrągłymi uszami i żółtymi oczami siedzi wśród zielonych liści na drzewie",
+      "what": "Indris krótkoogonowy jest największym żyjącym lemurem. Długość jego głowy i tułowia wynosi od 60 do 90 cm, a dorosłe osobniki ważą od 7 do 10 kg. W przeciwieństwie do większości lemurów ma bardzo krótki ogon. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za krytycznie zagrożony.",
+      "range": "Żyje wyłącznie w lasach deszczowych północno-wschodniego Madagaskaru, od nadbrzeżnych nizin po góry.",
+      "story": "Indrisy są aktywne w dzień i skaczą w pozycji pionowej między pniami drzew. Żyją w małych grupach rodzinnych i żywią się głównie liśćmi, a także owocami i kwiatami. Ich głośne nawoływania wyznaczają granice terytorium i pomagają utrzymać grupę razem.",
+      "when": "W ocenie globalnej Międzynarodowej Unii Ochrony Przyrody, przeprowadzonej w 2018 roku i opublikowanej w 2020 roku, gatunek uznano za krytycznie zagrożony, a jego populację za malejącą.",
+      "humanRole": "Lasy są wycinane pod uprawy, dla drewna i na opał, nawet na obszarach chronionych, a poważnym zagrożeniem są także nielegalne polowania. Dla przetrwania gatunku niezbędna jest ochrona pozostałych lasów i łączenie oddzielonych od siebie fragmentów jego siedlisk.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Indri indri, Czerwona Lista Gatunków Zagrożonych (ocena globalna, 2020 rok)",
+          "url": "https://www.iucnredlist.org/species/10826/115565566"
+        },
+        {
+          "label": "Muzeum Zoologiczne Uniwersytetu Michigan, Animal Diversity Web: Indri indri",
+          "url": "https://animaldiversity.org/accounts/Indri_indri/"
+        },
+        {
+          "label": "Globalny System Informacji o Różnorodności Biologicznej: Indri indri, nazwy zwyczajowe",
+          "url": "https://api.gbif.org/v1/species/2436432/vernacularNames?limit=1000"
+        },
+        {
+          "label": "Łotewska Akademia Nauk, Komisja Terminologiczna, decyzja nr 83 z 9 czerwca 2009 roku: W sprawie zatwierdzenia łotewskich nazw naczelnych",
+          "url": "https://www.vestnesis.lv/ta/id/203722"
+        }
+      ],
+      "image": {
+        "caption": "Indris krótkoogonowy w lesie Andasibe na Madagaskarze.",
+        "credit": "Zdjęcie: Gerry Zambonini, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 2.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "philippine-cockatoo": {
+      "commonName": "Kakadu filipińska",
+      "nameSource": "https://publications.europa.eu/resource/celex/32019R2117",
+      "hook": "Ta hałaśliwa biała kakadu była niegdyś pospolita na Filipinach, a dziś przetrwała tylko na niewielkiej części dawnego zasięgu.",
+      "imageAlt": "Biała kakadu filipińska rozkłada na gałęzi bladożółte skrzydła, ukazując czerwone pióra pod ogonem",
+      "what": "Kakadu filipińska to mała biała papuga o długości około 31 cm. Ma krótki czub, który może podnosić, oraz czerwone pióra pod ogonem. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za krytycznie zagrożony.",
+      "range": "Występuje tylko na Filipinach, a jej główną ostoją jest region Palawanu. Żyje w lasach nizinnych, wzdłuż rzek i w namorzynach, a czasem odlatuje na nocleg na pobliskie wyspy.",
+      "story": "Kakadu te są towarzyskie i poza sezonem lęgowym zbierają się w hałaśliwe stada. Jedzą nasiona, owoce, kwiaty i pąki. Pary gniazdują w dziuplach drzew, a samica zwykle składa dwa lub trzy jaja.",
+      "when": "W ocenie globalnej Międzynarodowej Unii Ochrony Przyrody, przeprowadzonej w 2017 roku i opublikowanej w 2017 roku, gatunek uznano za krytycznie zagrożony, a jego populację za malejącą.",
+      "humanRole": "Odławianie ptaków do handlu oraz wycinanie lasów i namorzynów spowodowały gwałtowny spadek liczebności. Pilnowanie gniazd i ochrona drzew, w których ptaki gniazdują i żerują, pomogły pozostałym populacjom.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Cacatua haematuropygia, Czerwona Lista Gatunków Zagrożonych (ocena globalna, 2017 rok)",
+          "url": "https://www.iucnredlist.org/species/22684795/117578604"
+        },
+        {
+          "label": "Fundacja Katala: Kakadu filipińska",
+          "url": "https://www.philippinecockatoo.org/philippine%20cockatoo.htm"
+        },
+        {
+          "label": "Komisja Europejska: Rozporządzenie Komisji (UE) 2019/2117 zmieniające rozporządzenie Rady (WE) nr 338/97 w sprawie ochrony gatunków dzikiej fauny i flory w drodze regulacji handlu nimi",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        },
+        {
+          "label": "Globalny System Informacji o Różnorodności Biologicznej: Cacatua haematuropygia, nazwy zwyczajowe",
+          "url": "https://api.gbif.org/v1/species/2479882/vernacularNames?limit=1000"
+        }
+      ],
+      "image": {
+        "caption": "Kakadu filipińska rozpościerająca skrzydła na Palawanie na Filipinach.",
+        "credit": "Zdjęcie: Ranieljosecastaneda, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

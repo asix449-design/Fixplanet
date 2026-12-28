@@ -2352,6 +2352,194 @@
         "added": "2026-12-27",
         "suppliedBy": []
       }
+    },
+    {
+      "slug": "european-glowworm",
+      "scientificName": "Lampyris noctiluca",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "insects",
+      "tags": [],
+      "group": "insect",
+      "taxon": {
+        "class": "Insecta",
+        "order": "Coleoptera",
+        "family": "Lampyridae"
+      },
+      "iucn": {
+        "category": "NT",
+        "scope": "global",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-28",
+        "assessmentUrl": "https://www.iucnredlist.org/species/216125791/216918599",
+        "iucnTaxonId": "216125791"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial"
+        ],
+        "current": {
+          "continents": [
+            "EU"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 16.0,
+          "unit": "mm",
+          "mean": 16.0,
+          "range": [
+            12,
+            20
+          ],
+          "confidence": "range_midpoint",
+          "basis": "adult female body length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "european-glowworm-length",
+              "url": "https://animaldiversity.org/accounts/Lampyris_noctiluca/",
+              "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Lampyris noctiluca (common glow-worm)",
+              "use": "counted",
+              "unit": "mm",
+              "range": [
+                12,
+                20
+              ],
+              "quote": "The adult female is 12-20 mm long, while the males are much smaller."
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-28"
+        }
+      },
+      "image": {
+        "file": "european-glowworm.webp",
+        "kind": "photo",
+        "credit": "Jasja Dekker / Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glimworm_Lampyris_noctiluca.jpg",
+        "width": 1200,
+        "height": 803,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Lampyris noctiluca, The IUCN Red List of Threatened Species (global assessment, 2024)",
+          "url": "https://www.iucnredlist.org/species/216125791/216918599"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Lampyris noctiluca (common glow-worm)",
+          "url": "https://animaldiversity.org/accounts/Lampyris_noctiluca/"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Lampyris noctiluca, vernacular names",
+          "url": "https://api.gbif.org/v1/species/5744295/vernacularNames?limit=1000"
+        },
+        {
+          "label": "Tēzaurs, Latvian language dictionary: Lampyris noctiluca",
+          "url": "https://tezaurs.lv/Lampyris%20noctiluca"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-daily-2026-12-28",
+        "added": "2026-12-28",
+        "suppliedBy": []
+      }
+    },
+    {
+      "slug": "beautiful-demoiselle",
+      "scientificName": "Calopteryx virgo",
+      "rank": "species",
+      "parentSpecies": null,
+      "primaryShelf": "insects",
+      "tags": [],
+      "group": "insect",
+      "taxon": {
+        "class": "Insecta",
+        "order": "Odonata",
+        "family": "Calopterygidae"
+      },
+      "iucn": {
+        "category": "LC",
+        "scope": "europe",
+        "verifiedVia": "iucn",
+        "checkedAt": "2026-12-28",
+        "assessmentUrl": "https://www.iucnredlist.org/species/165505/208845263",
+        "iucnTaxonId": "165505"
+      },
+      "flags": {},
+      "range": {
+        "realm": [
+          "terrestrial",
+          "freshwater"
+        ],
+        "current": {
+          "continents": [
+            "EU"
+          ],
+          "countries": []
+        }
+      },
+      "size": {
+        "length": {
+          "value": 45.0,
+          "unit": "mm",
+          "mean": 45.0,
+          "confidence": "single_source",
+          "basis": "adult body length",
+          "approx": true,
+          "kind": "measured",
+          "sources": [
+            {
+              "id": "beautiful-demoiselle-length",
+              "url": "https://british-dragonflies.org.uk/species/beautiful-demoiselle/",
+              "title": "British Dragonfly Society: Beautiful Demoiselle",
+              "use": "counted",
+              "unit": "mm",
+              "quote": "Length: 45mm",
+              "value": 45
+            }
+          ],
+          "suppliedBy": "bob",
+          "checked": "2026-12-28"
+        }
+      },
+      "image": {
+        "file": "beautiful-demoiselle.webp",
+        "kind": "photo",
+        "credit": "Charles J. Sharp / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beautiful_demoiselle_(Calopteryx_virgo)_male_3.jpg",
+        "width": 1200,
+        "height": 800,
+        "noText": true
+      },
+      "primarySources": [
+        {
+          "label": "International Union for Conservation of Nature: Calopteryx virgo, The IUCN Red List of Threatened Species (Europe assessment, 2024)",
+          "url": "https://www.iucnredlist.org/species/165505/208845263"
+        },
+        {
+          "label": "British Dragonfly Society: Beautiful Demoiselle",
+          "url": "https://british-dragonflies.org.uk/species/beautiful-demoiselle/"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Calopteryx virgo, vernacular names",
+          "url": "https://api.gbif.org/v1/species/1427037/vernacularNames?limit=1000"
+        }
+      ],
+      "provenance": {
+        "batch": "wildlife-daily-2026-12-28",
+        "added": "2026-12-28",
+        "suppliedBy": []
+      }
     }
   ]
 }

@@ -1635,6 +1635,76 @@
         "licenseLabel": "Creative Commons Attribution 2.0",
         "filePageLabel": "File page"
       }
+    },
+    "indri": {
+      "commonName": "Indri",
+      "nameSource": "https://www.iucnredlist.org/species/10826/115565566",
+      "hook": "The largest living lemur fills the rainforests of Madagascar with loud songs that carry for kilometres.",
+      "imageAlt": "A black and white indri with large round ears and yellow eyes sitting among green leaves in a tree",
+      "what": "The indri (Indri indri) is the largest surviving lemur. Its head and body measure from 60 to 90 cm, and adults weigh from 7 to 10 kg. Unlike most lemurs, it has only a very short tail. The International Union for Conservation of Nature lists it as Critically Endangered.",
+      "range": "It lives only in the rainforests of northeastern Madagascar, from coastal lowlands to mountains.",
+      "story": "Indris are active during the day and leap upright between tree trunks. They live in small family groups and feed mainly on leaves, along with fruit and flowers. Their loud calls announce their territory and keep the group together.",
+      "when": "The global assessment of the International Union for Conservation of Nature, carried out in 2018 and published in 2020, classifies the species as Critically Endangered, with a decreasing population trend.",
+      "humanRole": "Forests are cleared for farming, timber and firewood, even inside protected areas, and illegal hunting is also a serious threat. Protecting remaining forests and connecting separated patches of habitat are essential for its survival.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Indri indri, The IUCN Red List of Threatened Species (global assessment, 2020)",
+          "url": "https://www.iucnredlist.org/species/10826/115565566"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Indri indri (indri)",
+          "url": "https://animaldiversity.org/accounts/Indri_indri/"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Indri indri, vernacular names",
+          "url": "https://api.gbif.org/v1/species/2436432/vernacularNames?limit=1000"
+        },
+        {
+          "label": "Latvian Academy of Sciences, Terminology Commission, Decision No. 83 of 9 June 2009: On the approval of Latvian names for primates",
+          "url": "https://www.vestnesis.lv/ta/id/203722"
+        }
+      ],
+      "image": {
+        "caption": "An indri in the forest at Andasibe, Madagascar.",
+        "credit": "Photo: Gerry Zambonini, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 2.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "philippine-cockatoo": {
+      "commonName": "Philippine cockatoo",
+      "nameSource": "https://www.iucnredlist.org/species/22684795/117578604",
+      "hook": "Once common across the Philippines, this noisy white cockatoo now survives in only a fraction of its former range.",
+      "imageAlt": "A white Philippine cockatoo spreading its pale yellow wings on a branch, showing red feathers beneath its tail",
+      "what": "The Philippine cockatoo (Cacatua haematuropygia) is a small white parrot about 31 cm long. It has a short crest that it can raise and red feathers under its tail. The International Union for Conservation of Nature lists it as Critically Endangered.",
+      "range": "It is found only in the Philippines, where its main stronghold is the region of Palawan. It lives in lowland forests, along rivers and in mangroves, and sometimes flies to offshore islands to roost.",
+      "story": "These cockatoos are social and gather in noisy flocks outside the breeding season. They eat seeds, fruit, flowers and buds. Pairs nest in tree holes, and the female usually lays two or three eggs.",
+      "when": "The global assessment of the International Union for Conservation of Nature, carried out in 2017 and published in 2017, classifies the species as Critically Endangered, with a decreasing population trend.",
+      "humanRole": "Capturing birds for the cage trade and clearing forests and mangroves caused a steep decline. Guarding nests and protecting the trees used for nesting and feeding have helped the remaining populations.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Cacatua haematuropygia, The IUCN Red List of Threatened Species (global assessment, 2017)",
+          "url": "https://www.iucnredlist.org/species/22684795/117578604"
+        },
+        {
+          "label": "Katala Foundation: Philippine cockatoo",
+          "url": "https://www.philippinecockatoo.org/philippine%20cockatoo.htm"
+        },
+        {
+          "label": "European Commission: Commission Regulation (EU) 2019/2117 amending Council Regulation (EC) No 338/97 on the protection of species of wild fauna and flora by regulating trade therein",
+          "url": "https://publications.europa.eu/resource/celex/32019R2117"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Cacatua haematuropygia, vernacular names",
+          "url": "https://api.gbif.org/v1/species/2479882/vernacularNames?limit=1000"
+        }
+      ],
+      "image": {
+        "caption": "A Philippine cockatoo spreading its wings in Palawan, Philippines.",
+        "credit": "Photo: Ranieljosecastaneda, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

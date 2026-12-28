@@ -839,6 +839,72 @@
         "licenseLabel": "Creative Commons Attribution 3.0",
         "filePageLabel": "File page"
       }
+    },
+    "european-glowworm": {
+      "commonName": "European glow-worm",
+      "nameSource": "https://www.iucnredlist.org/species/216125791/216918599",
+      "hook": "On summer nights, flightless female glowworms light up the grass to attract flying males.",
+      "imageAlt": "A female European glowworm curved over a twig, showing dark segments, pink sides and a green glow at the end of its abdomen",
+      "what": "The European glowworm (Lampyris noctiluca) is a beetle, not a worm. Adult females are from 12 to 20 mm long and cannot fly, whereas males have wings. The International Union for Conservation of Nature lists the species as Near Threatened.",
+      "range": "It is native to much of Europe, including Latvia. It lives in grasslands, shrublands and along hedges, especially where there are moist places for it to shelter during the day.",
+      "story": "In June, July and August, females climb plant stems and raise the glowing end of the abdomen. Their larvae hunt small snails and slugs among leaf litter, injecting venom before feeding on them.",
+      "when": "The global assessment of the International Union for Conservation of Nature, carried out in 2022 and published in 2024, classifies the species as Near Threatened, with a decreasing population trend.",
+      "humanRole": "Intensive agriculture removes and divides its habitat, while drought and traffic on roads harm the beetles. Artificial light at night can also make it harder for males to find glowing females. Keeping gardens dark and preserving grassy, damp areas helps the species.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Lampyris noctiluca, The IUCN Red List of Threatened Species (global assessment, 2024)",
+          "url": "https://www.iucnredlist.org/species/216125791/216918599"
+        },
+        {
+          "label": "University of Michigan Museum of Zoology, Animal Diversity Web: Lampyris noctiluca (common glow-worm)",
+          "url": "https://animaldiversity.org/accounts/Lampyris_noctiluca/"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Lampyris noctiluca, vernacular names",
+          "url": "https://api.gbif.org/v1/species/5744295/vernacularNames?limit=1000"
+        },
+        {
+          "label": "Tēzaurs, Latvian language dictionary: Lampyris noctiluca",
+          "url": "https://tezaurs.lv/Lampyris%20noctiluca"
+        }
+      ],
+      "image": {
+        "caption": "A female European glowworm glowing on a twig.",
+        "credit": "Photo: Jasja Dekker, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 2.0",
+        "filePageLabel": "File page"
+      }
+    },
+    "beautiful-demoiselle": {
+      "commonName": "Beautiful demoiselle",
+      "nameSource": "https://www.iucnredlist.org/species/165505/208845263",
+      "hook": "With dark, shimmering wings and a fluttering flight, this damselfly looks almost like a butterfly above cool streams.",
+      "imageAlt": "A male beautiful demoiselle perched on a broken branch, with a metallic green and blue body and broad dark wings",
+      "what": "The beautiful demoiselle (Calopteryx virgo) is a large damselfly about 45 mm long. Males have a metallic blue body and dark wings, while females are metallic green or bronze with pale brown wings. The International Union for Conservation of Nature lists it as Least Concern in Europe.",
+      "range": "It is widespread across Europe, including Latvia. It prefers small and medium sized streams and rivers that are cool, rich in oxygen and partly shaded by trees.",
+      "story": "Its larvae develop in flowing water. Adult males rest on vegetation along the banks and wait for females.",
+      "when": "The European assessment of the International Union for Conservation of Nature, carried out in 2022 and published in 2024, classifies the species as Least Concern, with a stable population trend.",
+      "humanRole": "Water pollution, dams, changes to riverbanks and the drying of streams threaten local populations. Keeping streams clean, maintaining their flow and preserving trees along the banks protects its breeding habitat.",
+      "sources": [
+        {
+          "label": "International Union for Conservation of Nature: Calopteryx virgo, The IUCN Red List of Threatened Species (Europe assessment, 2024)",
+          "url": "https://www.iucnredlist.org/species/165505/208845263"
+        },
+        {
+          "label": "British Dragonfly Society: Beautiful Demoiselle",
+          "url": "https://british-dragonflies.org.uk/species/beautiful-demoiselle/"
+        },
+        {
+          "label": "Global Biodiversity Information Facility: Calopteryx virgo, vernacular names",
+          "url": "https://api.gbif.org/v1/species/1427037/vernacularNames?limit=1000"
+        }
+      ],
+      "image": {
+        "caption": "A male beautiful demoiselle in England.",
+        "credit": "Photo: Charles J. Sharp, via Wikimedia Commons, licence",
+        "licenseLabel": "Creative Commons Attribution-ShareAlike 4.0",
+        "filePageLabel": "File page"
+      }
     }
   }
 }

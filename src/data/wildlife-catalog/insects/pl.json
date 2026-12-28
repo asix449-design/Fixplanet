@@ -839,6 +839,72 @@
         "licenseLabel": "Creative Commons Uznanie autorstwa 3.0",
         "filePageLabel": "Strona pliku"
       }
+    },
+    "european-glowworm": {
+      "commonName": "Świetlik świętojański",
+      "nameSource": "https://api.gbif.org/v1/species/5744295/vernacularNames?limit=1000",
+      "hook": "W letnie noce nielotne samice świetlików rozświetlają trawę, aby przyciągnąć latające samce.",
+      "imageAlt": "Samica świetlika świętojańskiego wygięta na gałązce, z ciemnymi segmentami, różowymi bokami i zielonym światłem na końcu odwłoka",
+      "what": "Świetlik świętojański jest chrząszczem, a nie robakiem. Dorosłe samice mają od 12 do 20 mm długości i nie potrafią latać, natomiast samce mają skrzydła. Międzynarodowa Unia Ochrony Przyrody uznaje ten gatunek za bliski zagrożenia.",
+      "range": "Występuje naturalnie w dużej części Europy, w tym na Łotwie. Żyje na łąkach, wśród krzewów i wzdłuż żywopłotów, zwłaszcza tam, gdzie w ciągu dnia może schronić się w wilgotnym miejscu.",
+      "story": "W czerwcu, lipcu i sierpniu samice wspinają się na łodygi roślin i unoszą świecący koniec odwłoka. Ich larwy polują w opadłych liściach na małe ślimaki, wstrzykując im jad przed zjedzeniem.",
+      "when": "W ocenie globalnej Międzynarodowej Unii Ochrony Przyrody, przeprowadzonej w 2022 roku i opublikowanej w 2024 roku, gatunek uznano za bliski zagrożenia, a jego populację za malejącą.",
+      "humanRole": "Intensywne rolnictwo niszczy i dzieli jego siedliska, a susza i ruch na drogach szkodzą tym chrząszczom. Sztuczne światło w nocy utrudnia też samcom odnalezienie świecących samic. Gatunkowi pomaga utrzymywanie ciemności w ogrodach oraz zachowanie wilgotnych, trawiastych miejsc.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Lampyris noctiluca, Czerwona Lista Gatunków Zagrożonych (ocena globalna, 2024 rok)",
+          "url": "https://www.iucnredlist.org/species/216125791/216918599"
+        },
+        {
+          "label": "Muzeum Zoologiczne Uniwersytetu Michigan, Animal Diversity Web: Lampyris noctiluca",
+          "url": "https://animaldiversity.org/accounts/Lampyris_noctiluca/"
+        },
+        {
+          "label": "Globalny System Informacji o Różnorodności Biologicznej: Lampyris noctiluca, nazwy zwyczajowe",
+          "url": "https://api.gbif.org/v1/species/5744295/vernacularNames?limit=1000"
+        },
+        {
+          "label": "Tēzaurs, słownik języka łotewskiego: Lampyris noctiluca",
+          "url": "https://tezaurs.lv/Lampyris%20noctiluca"
+        }
+      ],
+      "image": {
+        "caption": "Samica świetlika świętojańskiego świecąca na gałązce.",
+        "credit": "Zdjęcie: Jasja Dekker, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 2.0",
+        "filePageLabel": "Strona pliku"
+      }
+    },
+    "beautiful-demoiselle": {
+      "commonName": "Świtezianka dziewica",
+      "nameSource": "https://api.gbif.org/v1/species/1427037/vernacularNames?limit=1000",
+      "hook": "Dzięki ciemnym, połyskującym skrzydłom i trzepoczącemu lotowi ta ważka nad chłodnymi strumieniami przypomina niemal motyla.",
+      "imageAlt": "Samiec świtezianki dziewicy siedzi na złamanej gałęzi; ma metalicznie zielone i niebieskie ciało oraz szerokie ciemne skrzydła",
+      "what": "Świtezianka dziewica to duża ważka równoskrzydła o długości około 45 mm. Samce mają metalicznie niebieskie ciało i ciemne skrzydła, a samice metalicznie zielone lub brązowe ciało i jasnobrązowe skrzydła. Międzynarodowa Unia Ochrony Przyrody uznaje ją w Europie za gatunek najmniejszej troski.",
+      "range": "Jest szeroko rozpowszechniona w Europie, w tym na Łotwie. Preferuje małe i średnie, chłodne strumienie i rzeki, bogate w tlen i częściowo ocienione przez drzewa.",
+      "story": "Jej larwy rozwijają się w płynącej wodzie. Dorosłe samce odpoczywają na roślinności przybrzeżnej i czekają na samice.",
+      "when": "W ocenie europejskiej Międzynarodowej Unii Ochrony Przyrody, przeprowadzonej w 2022 roku i opublikowanej w 2024 roku, gatunek uznano za najmniejszej troski, a jego populację za stabilną.",
+      "humanRole": "Zanieczyszczenie wody, tamy, zmiany brzegów i wysychanie strumieni zagrażają lokalnym populacjom. Utrzymywanie czystości strumieni, zachowanie ich przepływu i drzew wzdłuż brzegów chroni miejsca rozrodu tego gatunku.",
+      "sources": [
+        {
+          "label": "Międzynarodowa Unia Ochrony Przyrody: Calopteryx virgo, Czerwona Lista Gatunków Zagrożonych (ocena europejska, 2024 rok)",
+          "url": "https://www.iucnredlist.org/species/165505/208845263"
+        },
+        {
+          "label": "Brytyjskie Towarzystwo Badań nad Ważkami: Świtezianka dziewica",
+          "url": "https://british-dragonflies.org.uk/species/beautiful-demoiselle/"
+        },
+        {
+          "label": "Globalny System Informacji o Różnorodności Biologicznej: Calopteryx virgo, nazwy zwyczajowe",
+          "url": "https://api.gbif.org/v1/species/1427037/vernacularNames?limit=1000"
+        }
+      ],
+      "image": {
+        "caption": "Samiec świtezianki dziewicy w Anglii.",
+        "credit": "Zdjęcie: Charles J. Sharp, za pośrednictwem Wikimedia Commons, licencja",
+        "licenseLabel": "Creative Commons Uznanie autorstwa na tych samych warunkach 4.0",
+        "filePageLabel": "Strona pliku"
+      }
     }
   }
 }

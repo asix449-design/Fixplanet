@@ -838,6 +838,72 @@
         "licenseLabel": "Creative Commons Atsauce 3.0",
         "filePageLabel": "Faila lapa"
       }
+    },
+    "european-glowworm": {
+      "commonName": "Jāņtārpiņš",
+      "nameSource": "https://tezaurs.lv/Lampyris%20noctiluca",
+      "hook": "Vasaras naktīs jāņtārpiņu mātītes, kas nespēj lidot, zālē iededz gaismiņu, lai pievilinātu lidojošus tēviņus.",
+      "imageAlt": "Jāņtārpiņa mātīte izliekusies uz zariņa; redzami tumši posmi, rozā sāni un zaļš spīdums vēdera galā",
+      "what": "Jāņtārpiņš patiesībā ir vabole, nevis tārps. Pieaugušu mātīšu garums ir no 12 līdz 20 mm, un tās nespēj lidot, savukārt tēviņiem ir spārni. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu vērtē kā gandrīz apdraudētu.",
+      "range": "Suga dabiski sastopama lielākajā daļā Eiropas, arī Latvijā. Tā dzīvo pļavās, krūmājos un gar dzīvžogiem, īpaši tur, kur dienā var paslēpties mitrās vietās.",
+      "story": "Jūnijā, jūlijā un augustā mātītes uzrāpjas uz augu stublājiem un paceļ spīdošo vēdera galu. To kāpuri nobirušajās lapās medī mazus gliemežus, pirms apēšanas ievadot tiem indi.",
+      "when": "Starptautiskās dabas un dabas resursu aizsardzības savienības globālajā novērtējumā, kas veikts 2022. gadā un publicēts 2024. gadā, suga atzīta par gandrīz apdraudētu, un tās populācija samazinās.",
+      "humanRole": "Intensīvā lauksaimniecība iznīcina un sadala sugas dzīvotnes, bet sausums un satiksme uz ceļiem vabolēm kaitē. Arī mākslīgais apgaismojums naktī traucē tēviņiem atrast spīdošās mātītes. Sugai palīdz tumši dārzi un saglabātas mitras, zālainas vietas.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Lampyris noctiluca, Apdraudēto sugu Sarkanais saraksts (globālais novērtējums, 2024. gads)",
+          "url": "https://www.iucnredlist.org/species/216125791/216918599"
+        },
+        {
+          "label": "Mičiganas Universitātes Zooloģijas muzejs, Animal Diversity Web: Lampyris noctiluca",
+          "url": "https://animaldiversity.org/accounts/Lampyris_noctiluca/"
+        },
+        {
+          "label": "Globālā bioloģiskās daudzveidības informācijas sistēma: Lampyris noctiluca, sugas nosaukumi dažādās valodās",
+          "url": "https://api.gbif.org/v1/species/5744295/vernacularNames?limit=1000"
+        },
+        {
+          "label": "Tēzaurs, latviešu valodas vārdnīca: Lampyris noctiluca",
+          "url": "https://tezaurs.lv/Lampyris%20noctiluca"
+        }
+      ],
+      "image": {
+        "caption": "Jāņtārpiņa mātīte spīd uz zariņa.",
+        "credit": "Foto: Jasja Dekker, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 2.0",
+        "filePageLabel": "Faila lapa"
+      }
+    },
+    "beautiful-demoiselle": {
+      "commonName": "Strautu zilspāre",
+      "nameSource": "https://api.gbif.org/v1/species/1427037/vernacularNames?limit=1000",
+      "hook": "Ar tumšiem, vizuļojošiem spārniem un plivinošu lidojumu šī spāre virs vēsiem strautiem gandrīz atgādina tauriņu.",
+      "imageAlt": "Strautu zilspāres tēviņš uz nolūzuša zara ar metāliski zaļu un zilu ķermeni un platiem tumšiem spārniem",
+      "what": "Strautu zilspāre ir liela vienādspārnu spāre, kuras garums ir aptuveni 45 mm. Tēviņiem ir metāliski zils ķermenis un tumši spārni, bet mātītēm metāliski zaļš vai bronzas krāsas ķermenis un gaiši brūni spārni. Starptautiskā dabas un dabas resursu aizsardzības savienība šo sugu Eiropā vērtē kā vismazāk apdraudētu.",
+      "range": "Suga ir plaši izplatīta Eiropā, arī Latvijā. Tā dod priekšroku maziem un vidēji lieliem vēsiem strautiem un upēm, kas ir bagāti ar skābekli un ko daļēji noēno koki.",
+      "story": "Tās kāpuri attīstās tekošā ūdenī. Pieauguši tēviņi atpūšas uz krasta augiem un gaida mātītes.",
+      "when": "Starptautiskās dabas un dabas resursu aizsardzības savienības Eiropas novērtējumā, kas veikts 2022. gadā un publicēts 2024. gadā, suga atzīta par vismazāk apdraudētu, un tās populācija ir stabila.",
+      "humanRole": "Ūdens piesārņojums, aizsprosti, upju krastu pārveidošana un strautu izžūšana apdraud vietējās populācijas. Tīri strauti, saglabāta to plūsma un koki gar krastiem aizsargā šīs spāres vairošanās vietas.",
+      "sources": [
+        {
+          "label": "Starptautiskā dabas un dabas resursu aizsardzības savienība: Calopteryx virgo, Apdraudēto sugu Sarkanais saraksts (Eiropas novērtējums, 2024. gads)",
+          "url": "https://www.iucnredlist.org/species/165505/208845263"
+        },
+        {
+          "label": "Britu Spāru biedrība: Strautu zilspāre",
+          "url": "https://british-dragonflies.org.uk/species/beautiful-demoiselle/"
+        },
+        {
+          "label": "Globālā bioloģiskās daudzveidības informācijas sistēma: Calopteryx virgo, sugas nosaukumi dažādās valodās",
+          "url": "https://api.gbif.org/v1/species/1427037/vernacularNames?limit=1000"
+        }
+      ],
+      "image": {
+        "caption": "Strautu zilspāres tēviņš Anglijā.",
+        "credit": "Foto: Charles J. Sharp, caur Vikikrātuvi, licence",
+        "licenseLabel": "Creative Commons Atsauce, tādi paši noteikumi 4.0",
+        "filePageLabel": "Faila lapa"
+      }
     }
   }
 }
